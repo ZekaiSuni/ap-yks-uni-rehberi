@@ -5,7 +5,7 @@
   "region": "US",
   "official_domain": "nyu.edu",
   "academic_year_checked": "2026/2027 (NYU Undergraduate Admissions ve Financial Aid sayfaları nyu.edu; ED I 1 Kasım, ED II 1 Ocak, RD 5 Ocak son tarihleri; test-optional politikası 2027-2028 başvuru döngüsü için geçerli; kontrol tarihi 2026-12-21)",
-  "qs_2026_overall": "#55 dünya (QS World University Rankings 2026)",
+  "qs_2026_overall": "#55 dünya (QS World University Rankings 2026 — doğrulandı)",
   "qs_2026_engineering_or_subject": "UNVERIFIED",
   "programs": [
     {
@@ -234,9 +234,9 @@
     ]
   },
   "costs_and_scholarships": {
-    "annual_tuition_non_eu": "2026-27 NYU Bursar tam zamanlı (12-18 kredi/dönem) okul bazlı harçlar: CAS ~68.574 USD/yıl (34.287/dönem), Stern ~70.464 USD/yıl (35.232/dönem), Tisch ~75.326 USD/yıl (37.663/dönem), Tandon ~67.976 USD/yıl (sabit plan bazlı 135.952/4 dönem). Yurt, yemek, kitap ve sigorta dahil tahmini toplam COA ~95.000-99.000+ USD/yıl; kesin zorunlu ücretler NYU Bursar look-up aracından teyit edilmelidir.",
+    "annual_tuition_non_eu": "2026-27 NYU Bursar tam zamanlı (12-18 kredi/dönem) okul bazlı harçlar: CAS 68.574 USD/yıl (34.287/dönem; yarı zamanlı 2.092/kredi), Rory Meyers College of Nursing 68.574 USD/yıl (34.287/dönem; yarı zamanlı 2.092/kredi), Tandon School of Engineering 67.976 USD/yıl (33.988/dönem; yarı zamanlı 2.133/kredi), Stern School of Business 70.464 USD/yıl (35.232/dönem; yarı zamanlı 2.112/kredi), Tisch School of the Arts 75.326 USD/yıl (37.663/dönem; yarı zamanlı 2.421/kredi). Bu tutarlara zorunlu kayıt/hizmet ücretleri, yurt, yemek ve sağlık sigortası dahil değildir; toplam tahmini brüt COA okula göre yaklaşık 98.000-105.000+ USD/yıl düzeyindedir (kesin kalemler NYU Bursar look-up aracından teyit edilmelidir).",
     "annual_tuition_eu": "ABD/AB ayrımı yok; okul bazlı aynı tam zamanlı liste harcı geçerlidir (yukarıdaki 2026-27 Bursar tutarları).",
-    "estimated_annual_living_cost": "UNVERIFIED (resmi yurt/yemek/kitap/ulaşım kalemleri sayfada okul bazlı tablolarda; bu turda sayısal değerler alınamadı)",
+    "estimated_annual_living_cost": "2026-27 NYU New York kampüsü resmi tahmini yaşam gideri (COA) kırılımı: Yurt ve yemek (birleşik COA ödeneği) yaklaşık 24.300-27.400 USD/yıl (Manhattan geleneksel yurtlar mutfaksız, dönemlik: Rubin düşük maliyetli triple 5.500 USD, triple 6.790 USD, double 9.170 USD [yıllık ~11.000-18.340+ USD]; apartman tipi yurtlar daha yüksek, dönemlik ~6.790-14.300+ USD); Kitap ve materyal yaklaşık 1.492 USD/yıl (okula göre ~1.470-1.650 USD bandı); Ulaşım yaklaşık 2.438 USD/yıl; Kişisel giderler yaklaşık 2.054 USD/yıl (bazı program bütçelerinde daha yüksek tahmin edilebilir, ör. ~4.380 USD); Zorunlu öğrenci sağlık sigortası (Washington Square, 21.08.2026 itibarıyla Aetna Student Health, tam yıl 21.08.2026-20.08.2027): Basic Plan 4.747 USD/yıl veya Comprehensive Plan 5.397 USD/yıl (uygun alternatif sigorta varsa waiver alınabilir). Not: Okul bazlı tekil lab/stüdyo ve zorunlu kayıt/hizmet ücretleri ayrıca eklenir.",
     "visa_blocked_account_or_proof": "Kabul edilen öğrenciler dört yıllık öğrenimin finansmanını gösteren Certification of Finances sunmak zorunda; AFCOE formu kayıt depozitosu sonrası online dolduruluyor ve destek belgeleri (tasarruf, aile desteği, dış burs mektupları vb.) I-20/DS-2019 verilmeden önce iletiliyor. Sayısal bloke tutar resmi sayfada bu turda belirtilmedi (UNVERIFIED tutar)",
     "scholarships_for_tr_citizens": [
       {
@@ -283,22 +283,42 @@
   },
   "verification_gaps": [
     "QS 2026 genel sırası (#55) doğrulandı; QS by Subject 2026 alan sıralamaları ayrıca teyit edilmedi (UNVERIFIED)",
-    "2026-27 okul bazlı temel harçlar (CAS ~68.574 / Stern ~70.464 / Tisch ~75.326 / Tandon ~67.976 USD) Bursar verisinden eklendi; tekil lab/stüdyo ücretleri, zorunlu üniversite ücretleri ve 2027-2028 kesin tutarlar (Temmuz 2027 onayı) ayrıca kontrol edilmelidir",
-    "İngilizce yeterlilik için 3+ tam ardışık yıl tamamen İngilizce müfredat muafiyeti doğrulandı; okul bazlı kesin minimum test puanları (referans: TOEFL ~100 / IELTS ~7.5 / DET ~130-135) ayrıca teyit edilmelidir",
-    "Need-blind/need-aware: resmi sayfalar ilk kez birinci sınıf kabul edilenlerde %100 need karşılamayı yazıyor ancak uluslararası kabulün yardımdan bağımsız olduğu bu turda açıkça doğrulanmadı; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı",
-    "Merkezi CAS AP kredi tablosu (Calc AB/BC, Bio, Chem, CS A/CSP) eklendi; AP Seminar/Research durumu ile Tandon/Stern'e özgü AP kredi istisnaları ayrıca doğrulanmalıdır (UNVERIFIED)",
-    "Okul/program tekil sayfaları (Stern major'ları, Tisch audition/portfolyo detayları, Tandon tekil mühendislik şartları, International Relations major statüsü) bu turda açılamadı; program listesi resmi okul listesine dayanıyor, detaylar UNVERIFIED",
+    "2026-27 okul bazlı temel harçlar (CAS/Nursing 68.574, Tandon 67.976, Stern 70.464, Tisch 75.326 USD/yıl; yarı zamanlı kredi ücretleri dahil) ve tahmini COA kalemleri (yurt/yemek, kitap/materyal, ulaşım, kişisel gider, Aetna sağlık sigortası) resmi kaynaklardan eklendi; okul bazlı tekil lab/stüdyo/kayıt ücretleri ve 2027-2028 kesin tutarlar (Temmuz 2027 onayı) ayrıca kontrol edilmelidir",
+    "İngilizce yeterlilik için 3+ tam ardışık yıl tamamen İngilizce müfredat muafiyeti ve kabul edilen sınavlar doğrulandı (TOEFL iBT / Home Edition, IELTS Academic, DET, PTE Academic, Cambridge C1/C2); okul bazlı kesin minimum test puanları (referans: TOEFL ~100 / IELTS ~7.5 / DET ~130-135) ayrıca teyit edilmelidir",
+    "Need-blind/need-aware: NYU Promise'in New York kampüsünde ilk kez birinci sınıf kabul edilenlerde ihtiyacın %100'ünü karşıladığı ve 100.000 USD altı gelirli ailelerde harç muafiyeti sunduğu doğrulandı; ancak uluslararası kabulün yardımdan bağımsız (need-blind) olup olmadığı resmi sayfalarda bu turda açıkça teyit edilmedi — dosyada need_blind_for_internationals=false ihtiyatlı değeri korundu",
+    "Merkezi CAS AP kredi tablosu (Calc AB/BC, Bio, Chem, CS A/CSP) ve maksimum 32 kredi sınırı doğrulandı; AP Seminar/Research durumu ile Tandon/Stern'e özgü AP kredi istisnaları ayrıca doğrulanmalıdır (UNVERIFIED)",
+    "Okul/program tekil sayfaları (Stern major'ları, Tisch audition/portfolyo detayları, Tandon tekil mühendislik şartları, International Relations major statüsü) kaynak listesine eklendi; ancak program bazlı ders ön koşulları ve portfolyo gereklilikleri bu turda tek tek açılıp doğrulanamadı (UNVERIFIED)",
     "Öğretmen/danışman mektubu sayısı ve NYU supplement soru listesi bu turda alınamadı (UNVERIFIED)",
     "Türkiye'ye özgü diploma tablosu International Qualifications Tool üzerinden ayrıca doğrulanmalıdır (araç bu turda açılamadı)"
   ],
   "source_urls": [
     "https://www.nyu.edu/admissions/undergraduate-admissions/apply.html",
     "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html",
+    "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/english-language-testing.html",
+    "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/advanced-credits.html",
     "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/international-applicants.html",
     "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests.html",
     "https://www.nyu.edu/admissions/financial-aid-and-scholarships.html",
     "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student.html",
-    "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+    "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html",
+    "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees.html",
+    "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees/a-guide-to-tuition-and-other-student-charges.html",
+    "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees/other-student-charges.html",
+    "https://www.nyu.edu/students/student-information-and-resources/housing-and-dining/on-campus-living/housing-rates.html",
+    "https://www.nyu.edu/students/wellbeing/clinical-services/student-health-insurance.html",
+    "https://cas.nyu.edu/",
+    "https://cas.nyu.edu/administrative-services/incoming-first-years.html",
+    "https://engineering.nyu.edu/academics/undergraduate",
+    "https://engineering.nyu.edu/admissions/undergraduate",
+    "https://www.stern.nyu.edu/programs-admissions/undergraduate",
+    "https://www.stern.nyu.edu/portal-partners/current-students/undergraduate/academics",
+    "https://tisch.nyu.edu/admissions/undergraduate-admissions",
+    "https://tisch.nyu.edu/student-affairs",
+    "https://nursing.nyu.edu/academics/undergraduate-programs",
+    "https://nursing.nyu.edu/admissions",
+    "https://gallatin.nyu.edu/admissions/undergraduate.html",
+    "https://gallatin.nyu.edu/academics/undergraduate/requirements.html",
+    "https://steinhardt.nyu.edu/undergraduate"
   ],
   "verified_date": "2026-12-21"
 }

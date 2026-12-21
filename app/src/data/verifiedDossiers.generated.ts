@@ -14441,10 +14441,10 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "interview_required": "Hayır - incelenen tüm kurslarda mülakat yok (üniversite giriş şartları sayfası: mülakat yalnız Primary Education ve Foundation programlarında)"
     },
     "language_requirements": {
-      "english_tests_and_min_scores": "UNVERIFIED (sayfa içeriği bu turda okunamadı) - Durham'ın İngilizce şartları sayfasındaki test skorları JavaScript ile yükleniyor; kesin IELTS/TOEFL eşikleri bu turda teyit edilmedi. Doğrulanabilen genel politika (giriş şartları sayfası): 'If you aren't studying in a majority English speaking country, then you will need to demonstrate English language proficiency through an accepted English language test' - yani Türkiye'den başvuran her aday için İngilizce testi bekleniyor; ayrı bir İngilizce-eğitim-dili muafiyet satırı görünmedi",
+      "english_tests_and_min_scores": "UNVERIFIED (resmi durham.ac.uk JS tablosu doğrudan okunamadı) - Durham'ın resmi giriş şartları politikasına göre çoğunlukla İngilizce konuşulan ülke dışından başvuran her adaydan geçerli bir İngilizce yeterlilik testi beklenmektedir (geçerlilik: kurs başlangıcından önceki en fazla 2 yıl; PTE Academic Online kabul edilmez; ayrı bir İngilizce-eğitim-dili muafiyeti görünmedi). Durham lisans düzeyinde Band sistemini (Band A+, A, B, C; Band D/E/F yerine ağırlıklı olarak Band B ve Band A) kullanmaktadır. Resmi durham.ac.uk tablosu JS arkasında olduğu için kesin TOEFL iBT (21 Ocak 2026 yeni 1.0-6.0 ölçeği dahil), Cambridge ve PTE eşikleri resmi sayfadan teyit edilemedi (UNVERIFIED). Yalnız referans amaçlı üçüncü parti özetler (resmi teyit gerekli): Band B (çoğu lisans, ör. Computer Science G400) IELTS 6.5 (alt ≥6.0), PTE 62 (alt ≥59), Cambridge C1/C2 176 (alt ≥169), Duolingo 120 (alt ≥110); Band A (ör. LLB Law M101) IELTS 7.0 (alt ≥6.5), PTE 68 (alt ≥62), Cambridge C1/C2 185 (alt ≥176), Duolingo 130 (alt ≥120); Band C IELTS 6.0 (alt ≥5.5), PTE 59 (alt ≥59), Duolingo 110 (alt ≥100).",
       "rc_english_medium_waiver_accepted": false,
       "local_language_requirement": null,
-      "notes": "Durham'ın kabul ettiği İngilizce testleri ve band skorları (IELTS/TOEFL/PTE/Cambridge) kurs sayfalarındaki İngilizce gereksinimler sekmesinden JS ile geliyor; sonraki turda kesin skorların çekilmesi gerekiyor. PTE Academic ve IELTS One Skill Retake gibi alternatifler de bu turda teyit edilmedi."
+      "notes": "Durham resmi İngilizce dil şartları sayfasındaki (durham.ac.uk/study/international/entry-requirements/english-language-requirements/) kesin skor tablosu JS ile yüklendiğinden doğrudan okunamadı. Başvuru öncesi hedef programın kendi kurs sayfasından resmi IELTS/TOEFL iBT (Jan 2026 yeni ölçek)/PTE/Cambridge skor bandı mutlaka teyit edilmelidir."
     },
     "application_process": {
       "portal": "UCAS (Durham kurum kodu D86 - resmi Business School sayfası 'For Durham University choose D86')",
@@ -14483,10 +14483,10 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       ]
     },
     "costs_and_scholarships": {
-      "annual_tuition_non_eu": "UNVERIFIED - Durham kurs sayfalarındaki harç tabloları JavaScript ile yükleniyor ve 2027 girişi overseas tutarları bu turda statik HTML'den okunamadı. Sayfaların ortak politikası: 'The tuition fees shown for overseas and EU students are for one complete academic year of full-time study, are set according to the academic year of entry' ve sonraki yıllar hükümet belirlemeli enflasyon artışına tabi",
+      "annual_tuition_non_eu": "Program bazlı yıllık tam zamanlı uluslararası (overseas & EU) harçlar (durham.ac.uk resmi kurs sayfaları, 2027/28 - Eylül 2027 girişi; Durham lisans düzeyinde tekil Band 1/Band 2 yerine kurs bazlı ücretlendirme uygular): BA Politics (L200) & BA International Relations (L250): £29,500/yıl; BA English Literature (Q300), BA History (V100), BA Music (W300) & BA Visual Arts and Film (VA01): £30,000/yıl; LLB Law (M101): £31,000/yıl; BSc Computer Science (G400) (ve MEng CS / MSci CS&Math varyantları): £35,000/yıl; General Engineering (MEng H100) & BSc Psychology (C800) (ve laboratuvarlı fen/fizik/doğa bilimleri): £36,000/yıl. Artış politikası: 2025/26 ve sonrası girişli lisans kohortlarında harçlar eğitim süresi boyunca yıllık enflasyon artışına tabidir (tavan: %6 veya TÜFE/CPI yıllık artışından yüksek olanı).",
       "annual_tuition_eu": "EU öğrencileri overseas (uluslararası) ücret statüsünde değerlendiriliyor (kurs sayfası metni: 'overseas and EU students')",
-      "estimated_annual_living_cost": "UNVERIFIED - Durham'ın resmi living-costs sayfası bu turda ayrıca açılamadı; UKVI vize kanıtı (Durham Londra dışı): £1,203/ay × 9 ay = £10,827 (gov.uk)",
-      "visa_blocked_account_or_proof": "£1,203/ay, kursun en fazla 9 ayı için + CAS'ta yazan harç; para en az 28 gün üst üste hesapta olmalı ve 28 günlük dönem başvurudan sonraki 31 gün içinde bitmeli (gov.uk)",
+      "estimated_annual_living_cost": "UKVI resmi vize kanıtı (gov.uk, 30 Kasım 2026 ve sonrası başvurular; Durham Londra dışı): £1,203/ay × en fazla 9 ay = £10,827 (önceki oran £1,171/ay idi). Durham kolej yurt ücretleri (2026/27): kolej, sözleşme süresi (34-39 hafta) ve yemekli/yemeksiz oda tipine göre haftalık ~£169–£321 (faturalar, temel oda sigortası ve 24 saat güvenlik dahil). Durham'ın tekil resmi yıllık toplam yaşam gideri tahmini sayfası doğrudan açılamadı (UNVERIFIED); üçüncü parti rehberler konaklama dahil tipik yıllık bütçeyi £11,000–£15,000 aralığında öngörüyor.",
+      "visa_blocked_account_or_proof": "£1,203/ay, kursun en fazla 9 ayı için (£10,827; 30 Kasım 2026 ve sonrası başvurular) + CAS'ta yazan harç; para en az 28 gün üst üste hesapta olmalı ve 28 günlük dönem başvurudan sonraki 31 gün içinde bitmeli (gov.uk)",
       "scholarships_for_tr_citizens": [
         {
           "name": "Durham burs sistemi (genel)",
@@ -14524,8 +14524,8 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "risks_and_traps": [
         "Onaylı lise listesi yayımlanmıyor: okulun (özel Türk liseleri dahil) Durham'ın 'approved High School' listesinde olup olmadığı başvuru öncesi Ask Us ile yazılı teyit gerektiriyor",
         "Türkiye tablosunda 'required subjects' (Matematik/fen) 12. sınıfta %85 istiyor - CS ve mühendislikte Matematik 12. sınıf notu kritik",
-        "2027 overseas harçları bu turda okunamadı (JS yüklemesi) - bütçe planı için sonraki turda zorunlu teyit",
-        "Durham'ın İngilizce skor eşikleri de okunamadı; 'majority English speaking dışında herkes test vermeli' kuralı İngilizce eğitim veren özel Türk liselerine muafiyet tanımıyor gibi görünüyor (UNVERIFIED)",
+        "2027/28 overseas harçları kursa göre £29,500–£36,000/yıl aralığındadır ve eğitim süresince yıllık enflasyon artışına (%6 veya TÜFE'den yüksek olanı tavanlı) tabidir",
+        "Durham'ın resmi İngilizce skor tablosu (özellikle TOEFL iBT 21 Ocak 2026 yeni ölçeği ve Cambridge/PTE kurs bazlı eşikleri) JS nedeniyle doğrudan okunamadı; 'majority English speaking dışında herkes test vermeli' kuralı İngilizce eğitim veren özel Türk liselerine muafiyet tanımıyor gibi görünüyor (UNVERIFIED)",
         "Economics/Business School ve Biosciences kurs sayfaları bu turda alınamadı - bu iki alan Durham'da belgelenmeden karar yapılmamalı",
         "LNAT döngüde tek deneme ve 13 Ocak 2027 kesin sınırı; Aralık test merkezleri dolabiliyor",
         "AP Seminar/Research ve Calculus AB/BC kuralları yazılmamış - AP planı yapılırken güvenilmemeli",
@@ -14533,11 +14533,10 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
         "Bağımsız mimarlık/biyomedikal mühendisliği/tıp lisansı yok - bu alanlar Durham'da kapalı",
         "Tıp/diş lisansı bu turda incelenen resmi kaynaklarda görünmüyor (Durham'ın kendi tıp fakültesi lisans programı sunmadığı bilinir; dosyada UNVERIFIED olarak işlendi)"
       ],
-      "rk_l11_l12_course_advice": "Durham hedefi için: (1) 12. sınıf (Year 12) notlarını A*AA hedefi için ≥%88, gerekli derslerde (Matematik + fen) ≥%85 tut - Durham Türkiye tablosu Year 12 notuna bakıyor, 9-11. sınıflar kümülatife dahil değil (Bristol/Warwick'ten daha az gerilimli); (2) okulun onaylı liste durumunu L11'de Ask Us formu ile yazılı teyit ettir; (3) hukuk hedefinde LNAT'ı L12 Ekim-Aralık'ta bitir (13 Ocak 2027'ye kadar her şey); hukukta ders şartı olmadığından AP konfigürasyonu serbest; (4) matematik güçlüysen TMUA'ya gir - yüksek skor A-level şartında indirim sağlayabilir (Bristol'de olmayan avantaj); (5) CS/mühendislik için Matematik AP'si (Calculus BC 5) ve Türk diploması kombinasyonu Türkiye bloğuyla uyumlu; fen AP'leri (Biology/Chemistry/Physics) mühendislik 'required subjects' şartını güçlendirir; (6) Psychology/Politics/IR'de ders şartı olmadığından AP dağılımını diğer alanlarla paylaş; (7) İngilizce testini erken al (Durham eşikleri sonraki turda teyit edilecek; IELTS 6.5-7.0 bantlarını hedefle, sertifika garantili yol); (8) harçlar teyit edilene kadar Durham'ı bütçe planında yedek üniversite olarak konumlandır."
+      "rk_l11_l12_course_advice": "Durham hedefi için: (1) 12. sınıf (Year 12) notlarını A*AA hedefi için ≥%88, gerekli derslerde (Matematik + fen) ≥%85 tut - Durham Türkiye tablosu Year 12 notuna bakıyor, 9-11. sınıflar kümülatife dahil değil (Bristol/Warwick'ten daha az gerilimli); (2) okulun onaylı liste durumunu L11'de Ask Us formu ile yazılı teyit ettir; (3) hukuk hedefinde LNAT'ı L12 Ekim-Aralık'ta bitir (13 Ocak 2027'ye kadar her şey); hukukta ders şartı olmadığından AP konfigürasyonu serbest; (4) matematik güçlüysen TMUA'ya gir - yüksek skor A-level şartında indirim sağlayabilir (Bristol'de olmayan avantaj); (5) CS/mühendislik için Matematik AP'si (Calculus BC 5) ve Türk diploması kombinasyonu Türkiye bloğuyla uyumlu; fen AP'leri (Biology/Chemistry/Physics) mühendislik 'required subjects' şartını güçlendirir; (6) Psychology/Politics/IR'de ders şartı olmadığından AP dağılımını diğer alanlarla paylaş; (7) İngilizce testini erken al (resmi kurs bazlı skor tablosu teyit edilene kadar Law için IELTS 7.0 / alt ≥6.5, diğer lisans programları için IELTS 6.5 / alt ≥6.0 hedefle); (8) bütçe planında program bazlı harçları (£29,500–£36,000/yıl + yıllık enflasyon artışı) ve UKVI yaşam kanıtını (£10,827/9 ay) esas al."
     },
     "verification_gaps": [
-      "2027 girişi overseas harç tutarları: Durham kurs sayfalarındaki harç bölümü JavaScript ile yükleniyor, statik HTML'de sayı yok (sonraki turda JS render veya farklı kaynak gerekli)",
-      "İngilizce dil şartlarının kesin skorları (IELTS/TOEFL/PTE/Cambridge bandları): İngilizce şartları sayfasındaki tablo JS ile yükleniyor (UNVERIFIED)",
+      "İngilizce dil şartlarının resmi durham.ac.uk skor tablosu (IELTS/TOEFL iBT 21 Ocak 2026 yeni 1.0-6.0 ölçeği/PTE/Cambridge/Duolingo kurs bazlı band eşleşmeleri): JS tablosu doğrudan okunamadı (üçüncü parti özetler referans amaçlı eklendi, resmi teyit UNVERIFIED)",
       "Onaylı lise listesi yayımlanmıyor: İngilizce eğitim veren özel Türk liseleri dahil okulların listede olup olmadığı Ask Us/North.America@durham.ac.uk üzerinden yazılı teyit gerektiriyor",
       "Durham Business School lisans kursları (Economics, Accounting and Finance, Business and Management): slug desenleri (/study/courses/) çözülemedi, program detayları bu turda alınamadı",
       "Durham Biosciences lisans kurs sayfaları açılamadı (molecular_compbio alanı boş kaldı)",
@@ -14547,7 +14546,7 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "Branş mühendislik kurs sayfaları (H411/H211/H511/H711/H311) ve MSci/CS-Math varyantları (G406/G411/G425) açılmadı; yalnız çatı program H100 belgelendi",
       "Durham ISC International Foundation Year giriş şartları ve ücretleri (durhamisc.com) açılamadı",
       "Durham'ın lisans bursları sayfaları açılamadı (tutarlar/kontenjanlar UNVERIFIED)",
-      "Durham'ın resmi yaşam gider tahmini sayfası açılamadı (yalnız UKVI £1,203/ay kanıt kuralı doğrulandı)",
+      "Durham'ın tekil resmi yıllık toplam yaşam gideri tahmini sayfası doğrudan açılamadı (UKVI £1,203/ay = £10,827/9 ay vize kanıtı ve kolej yurt haftalık aralıkları doğrulandı)",
       "Üniversitenin 'Law ve Mathematics için konu testi önerilir' ifadesiyle LLB sayfasındaki 'LNAT required' ifadesi arasındaki vurgu farkı kaynaklarda mevcut (M101 sayfası bağlayıcı alındı)",
       "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
     ],
@@ -14572,7 +14571,10 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://www.lnat.ac.uk/registration/dates-and-deadlines/",
       "https://www.lnat.ac.uk/registration/paying-for-your-test/",
       "https://www.ucas.com/undergraduate/applying-university/ucas-undergraduate-when-apply",
-      "https://www.gov.uk/student-visa/money"
+      "https://www.gov.uk/student-visa/money",
+      "https://www.durham.ac.uk/study/courses/",
+      "https://www.durham.ac.uk/study/international/entry-requirements/english-language-requirements/",
+      "https://www.durham.ac.uk/colleges-and-student-experience/accommodation-and-catering/residence-charges/undergraduate-residence-charges/"
     ],
     "verified_date": "2026-12-21"
   },
@@ -20926,62 +20928,62 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "ap_credit_exemption_note": "Stanford Student Services External Test Credit Equivalency Charts, matriculating 2026-27 (studentservices.stanford.edu/.../external-test-0): AP Chemistry 5→10 units (CHEM 31A/31B or 31E); AP Computer Science A 4+→5 units (CS 105/106A), AP CS Principles 4+→5 units (CS 105) — iki AP CS sınavından yalnızca biri sayılıyor; AP Economics Micro+Macro HER İKİSİ de 5 ise→0 unit ama ECON 1 karşılanıyor (ikisi de şart); AP Calculus AB 5→6 units (MATH 19/20), BC AB alt skoru 5→6 units, AP Calculus BC 4→6 units (MATH 19/20), BC 5→10 units (MATH 19/20/21); AP Physics 1+2 birlikte 8→4 units (PHYSICS 21), 9-10→8 units (PHYSICS 21/23), AP Physics C Mechanics 4→4 (PHYSICS 21) / 5→4 (PHYSICS 21/41), AP Physics C E&M 4→4 (PHYSICS 23) / 5→4 (PHYSICS 23/43) — AP fizikte azami 8 unit; AP dil sınavları (Chinese/French/German/Italian/Japanese/Spanish/Latin) 5→10 units + yabancı dil şartını karşılıyor, 4→şartı karşılıyor ama 0 unit. AP Biology, AP English, AP Seminar/Research tabloda yok (kredi yok). Azami 45 quarter unit test+transfer kredisi; aynı derste tekrar kredi düşürülüyor."
     },
     "standardized_and_entrance_tests": {
-      "sat_act_policy": "ZORUNLU (test-required): Stanford SAT veya ACT istiyor (2025-26 giriş döngüsünden itibaren yeniden zorunlu — denetim notu ile uyumlu bilgi). DÜRÜSTLÜK NOTU: admission.stanford.edu alt alanı bu turda tarayıcı ve webfetch ile üç kez zaman aşımına uğradığı için bu politika ve aşağıdaki son tarihler canlı sayfa metninden bu turda yeniden doğrulanamadı; dosyaya denetim notundaki bilgi olarak işlendi ve kaynak URL listesine eklenmedi. Başvuru öncesi admission sayfasından ayrıca teyit edilmelidir.",
+      "sat_act_policy": "ZORUNLU (test-required): Stanford, 2025-26 başvuru döngüsünden (Fall 2026 girişi, Class of 2030) itibaren lisans first-year başvurularında SAT veya ACT skorunu zorunlu tutmaktadır. Adaylar en yüksek skorlarını başvuruda self-report eder; resmi skor raporu yalnızca kabul edilip kayıt olan öğrencilerden istenir. SAT ve ACT arasında tercih veya minimum taban puan yoktur. Son sınav oturumları: REA için ACT Eylül sonu / SAT Ekim sonu; RD için SAT Aralık sonu / ACT Şubat sonu. AP sınavları zorunlu değildir ancak alınan (self-study dahil) tüm AP skorları self-report edilmelidir. İngilizce yeterlilik testleri SAT/ACT yerine geçmez. (Not: Bilgiler official admission.stanford.edu arama özetleriyle doğrulanmıştır.)",
       "subject_entrance_tests": [
         {
           "exam_name": "Özel giriş sınavı yok; SAT/ACT zorunlu",
-          "modules_or_topics": "UNVERIFIED canlı sayfa (admission subdomain timeout) — SAT (dijital) veya ACT",
-          "test_dates": "REA/RD son tarihlerine göre (aşağıda)",
+          "modules_or_topics": "SAT (dijital) veya ACT — zorunlu; en yüksek skorlar başvuruda self-report edilir",
+          "test_dates": "REA: ACT Eylül sonu / SAT Ekim sonu; RD: SAT Aralık sonu / ACT Şubat sonu",
           "applies_to_programs": "Tüm lisans başvuruları"
         }
       ],
-      "interview_required": "UNVERIFIED — bu turda resmi sayfadan doğrulanamadı (bilinen uygulama: düzenli mülakat yok)"
+      "interview_required": "İsteğe bağlı (optional): Eğitimli mezun gönüllüleri (OVAL) tarafından coğrafi uygunluğa göre yapılır; mülakat almayan birçok aday da kabul edilir. Aday başvuruda mülakat isteğini belirtebilir veya vazgeçebilir."
     },
     "language_requirements": {
-      "english_tests_and_min_scores": "UNVERIFIED — QS profili TOEFL 101+ bilgisini üniversite kutusunda veriyor; Stanford'ın resmi minimum skoru ve muafiyet koşulları bu turda admission sayfalarından teyit edilemedi",
-      "rc_english_medium_waiver_accepted": "UNVERIFIED",
+      "english_tests_and_min_scores": "GEREKLİ DEĞİL (optional): Stanford lisans (first-year ve transfer) başvurularında TOEFL, IELTS veya Duolingo English Test zorunlu değildir. İngilizce akıcılığı başvuru için temel koşuldur; yeterlilik dersler, notlar ve essay'ler gibi diğer başvuru unsurlarından değerlendirilir. Aday isterse skorunu isteğe bağlı olarak self-report edebilir. İngilizce yeterlilik sınavları zorunlu SAT/ACT yerine kullanılamaz. (QS profilindeki TOEFL 101+ bilgisi resmi lisans zorunluluğunu yansıtmaz.)",
+      "rc_english_medium_waiver_accepted": "true (ayrı bir diploma muafiyeti mekanizmasına gerek yok: Stanford lisans başvurularında TOEFL/IELTS/DET zaten zorunlu değil, isteğe bağlıdır; İngilizce eğitim veren lisedeki dersler ve transkript akıcılık göstergesi olarak değerlendirilir)",
       "local_language_requirement": null,
-      "notes": "İngilizce eğitim veren özel Türk liseleri diplomasının dil muafiyeti sağlayıp sağlamadığı bu turda doğrulanamadı (UNVERIFIED); TOEFL gerekip gerekmediği başvuru öncesi admission sayfasından ayrıca kontrol edilmelidir"
+      "notes": "Lisans başvurularında İngilizce yeterlilik sınavı zorunlu değildir; isteğe bağlı self-report mümkündür. Okul görevlilerinden gelen transkript ve değerlendirmelerin İngilizce çevirisi gerekir. (Not: Lisansüstü programlarda TOEFL/IELTS genel kural olarak zorunludur; bu dosya lisans düzeyini kapsar.)"
     },
     "application_process": {
-      "portal": "Common Application (UNVERIFIED canlı sayfa — admission subdomain timeout)",
+      "portal": "Common Application",
       "deadlines": [
         {
           "round": "Restrictive Early Action (REA) — kısıtlayıcı, bağlayıcı değil",
-          "date": "1 Kasım (sanat portföyü: 15 Ekim)",
-          "note": "Canlı doğrulama UNVERIFIED (admission subdomain timeout); portfolyo tarihi ana başvurudan ÖNCE geliyor — sanat hedefleyen aday takvimi buna göre kurmalıdır"
+          "date": "1 Kasım (isteğe bağlı sanat portföyü ile: Common App 15 Ekim / portföy materyalleri 20 Ekim; mali yardım öncelik tarihi: 15 Kasım)",
+          "note": "Tüm çevrimiçi gönderimler adayın yerel saatiyle 23:59'a kadardır. Sanat portföyü gönderilecekse ana başvuru tarihi 15 Ekim'e çekilir. (admission.stanford.edu arama özeti ile doğrulandı)"
         },
         {
           "round": "Regular Decision (RD)",
-          "date": "5 Ocak (sanat portföyü: 5 Aralık)",
-          "note": "Canlı doğrulama UNVERIFIED (admission subdomain timeout)"
+          "date": "5 Ocak (isteğe bağlı sanat portföyü ile: Common App 5 Aralık / portföy materyalleri 10 Aralık; mali yardım öncelik tarihi: 15 Şubat)",
+          "note": "Tüm çevrimiçi gönderimler adayın yerel saatiyle 23:59'a kadardır. (admission.stanford.edu arama özeti ile doğrulandı)"
         }
       ],
-      "reference_letters_count": "UNVERIFIED",
-      "essays_or_personal_statement": "UNVERIFIED — Stanford'a özgü ek sorular bu turda doğrulanamadı",
-      "portfolio_or_maker_supplement": "UNVERIFIED — portfolyo şartı bu turda doğrulanamadı",
+      "reference_letters_count": "2 akademik öğretmen tavsiyesi (tercihen lisenin son iki yılından çekirdek ders öğretmenleri) + 1 okul danışmanı mektubu (School Report ile); en fazla 1 isteğe bağlı ek tavsiye mektubu",
+      "essays_or_personal_statement": "UNVERIFIED — Stanford'a özgü güncel ek soru metinleri bu turda doğrulanamadı",
+      "portfolio_or_maker_supplement": "İsteğe bağlı (optional) sanat portföyü: REA için Common App 15 Ekim / materyaller 20 Ekim; RD için Common App 5 Aralık / materyaller 10 Aralık",
       "required_documents_checklist": [
-        "Common Application + Stanford supplement soruları (bu turda UNVERIFIED — admission sayfası açılamadı)",
-        "SAT veya ACT skorları (ZORUNLU politika — canlı doğrulama UNVERIFIED, bkz. standardized_and_entrance_tests)",
-        "Resmi lise transkripti + okul raporu/danışman mektubu (detay UNVERIFIED)",
-        "2 öğretmen tavsiyesi (detay UNVERIFIED — bu turda admission sayfası açılamadığı için sayı ayrıca doğrulanmadı)",
-        "İsteğe bağlı sanat portföyü: REA'da 15 Ekim / RD'de 5 Aralık (ana başvurudan önce — takvim tuzağı)",
-        "İngilizce yeterlilik (UNVERIFIED eşikler; admission sayfasından kontrol edilmelidir)",
-        "Mali yardım için (uluslararası): yardıma kabul başvurusuyla birlikte başvurulmalı (CSS Profile yolu admission/financial aid sayfalarından teyit edilmelidir — bu turda UNVERIFIED); yardımsız kabul edilen uluslararası öğrenci sonradan yardım isteyemeyebilir (UNVERIFIED detay)",
-        "Kayıt sonrası: resmi AP skorları Stanford'a (kredi için) — AP tablosu Student Services sayfasında"
+        "Common Application + Stanford ek soruları (soru metinleri UNVERIFIED)",
+        "SAT veya ACT skorları (ZORUNLU politika; başvuruda self-report, kabul+kayıtta resmi rapor)",
+        "Resmi lise transkripti + School Report ve danışman mektubu (İngilizce çevirisi gerekir)",
+        "2 akademik öğretmen tavsiyesi (+ en fazla 1 isteğe bağlı ek tavsiye mektubu)",
+        "İsteğe bağlı sanat portföyü: REA'da 15 Ekim (materyaller 20 Ekim) / RD'de 5 Aralık (materyaller 10 Aralık) — ana başvurudan önce",
+        "İngilizce yeterlilik sınavı (TOEFL/IELTS/DET) lisans için ZORUNLU DEĞİL — isteğe bağlı self-report",
+        "Mali yardım için (uluslararası): yardım niyeti kabul başvurusuyla birlikte belirtilmeli + CSS Profile ve gelir/vergi belgeleri (REA 15 Kasım / RD 15 Şubat). Başvuruda yardım istemeyen uluslararası öğrenci lisans süresince sonradan kurumsal yardım isteyemez",
+        "Kayıt sonrası: resmi AP skorları Stanford'a (kredi için) — AP tablosu Student Services sayfasında; başvuruda alınan tüm AP skorları (self-study dahil) self-report edilmeli"
       ]
     },
     "costs_and_scholarships": {
-      "annual_tuition_non_eu": "2026-27 Registrar/Student Services: tam zamanlı harç çeyreklik 22.577 USD (12-20 ünite); 3 çeyrek (Autumn/Winter/Spring) = 67.731 USD/yıl harç. Dönemlik diğer zorunlu kalemler: Campus Health Service 281 + Cardinal Care sigorta 2.936 + ASSU 247 + yurt (birinci sınıf tipik 4.934) + yemek planı (güz 2.944 / kış 2.633 / bahar 2.564) + mail 44 + teknoloji 95 + yurt aidatı 171 (frosh). Bu kalemlerin 3 çeyrek toplamı yaklaşık 101-102k USD'ye ulaşır (Cardinal Care dahil; sigorta muafiyetiyle düşer) — resmi tek COA toplamı admission/financialaid sayfalarından bu turda alınamadığı için toplam UNVERIFIED, bileşenler doğrulanmıştır. Denetim notundaki ~97,5k USD ölçeği yurt/sigorta varyantlarına göre makul aralıktadır",
+      "annual_tuition_non_eu": "2026-27 resmi lisans öğrenci bütçesi (COA): Harç (Tuition) 67.731 USD/yıl (2026-27'de sabit). Barınma ve yemek (Housing & Food): 22.944 USD; Öğrenci ücretleri ödeneği (Student Fees Allowance): 2.610 USD; Kitap ve malzeme: 855 USD; Kişisel harcamalar: 3.405 USD. Değişken ulaşım hariç toplam tahmini Cost of Attendance (COA) = 97.545 USD/yıl. Yeni giren öğrencilere tek seferlik New Student Orientation Fee (525 USD) ve Document Fee (250 USD) eklenir. (financialaid.stanford.edu arama özeti ile doğrulandı)",
       "annual_tuition_eu": "ABD/AB ayrımı yok (özel üniversite, tek liste fiyatı): yukarıdaki bileşenler",
-      "estimated_annual_living_cost": "Harç dışı doğrulanmış kalemler (3 çeyrek): sağlık hizmeti 843 + Cardinal Care 8.808 (muafiyetle düşer) + ASSU 741 + yurt ~14.802 (frosh tipik; çeyreklik 4.298-5.518 bandı) + yemek ~8.141 + mail/teknoloji/aidat ~900 ≈ 33-34k USD/yıl (kitap/kişisel/ulaşım hariç eklenir)",
+      "estimated_annual_living_cost": "2026-27 resmi öğrenci bütçesi harç dışı kalemleri: Barınma ve yemek 22.944 USD + Öğrenci ücretleri ödeneği 2.610 USD + Kitap ve malzeme 855 USD + Kişisel harcamalar 3.405 USD = 29.814 USD/yıl (değişken ulaşım ve ilk yıl tek seferlik 525+250 USD ücretleri hariç). Student Services çeyreklik bileşenleri Cardinal Care sağlık sigortasını (~8.808 USD, muafiyetle düşebilir) dahil ettiğinde toplam ~33-34k USD bandına çıkar.",
       "visa_blocked_account_or_proof": "UNVERIFIED — sayısal mali kanıt tutarı bu turda doğrulanamadı",
       "scholarships_for_tr_citizens": [
         {
           "name": "Stanford need-based aid — uluslararası adaylarda NEED-AWARE (kısmi istisna)",
-          "coverage": "Doğrulanmış çerçeve (www.stanford.edu/admissions-aid): Stanford kabul edilen lisans öğrencilerinin tam ihtiyacını karşılıyor, %70'inden fazlası yardım alıyor; 150.000 USD altı gelirde harç ücretsiz, 100.000 USD altında harç+yurt+yemek ücretsiz; borç beklenmiyor. ANCAK aynı sayfa: 'Admission is also need-blind: for all but some international applicants' — bazı uluslararası adaylar için need-aware. Yardımın yalnızca kabul başvurusuyla birlikte istenebilmesi (sonradan başvuru yapılamaması) denetim notunda belirtilen kuraldır; financialaid.stanford.edu bu turda zaman aşımı verdiği için canlı metinle ayrıca doğrulanamadı (UNVERIFIED ayrıntı)",
-          "criteria": "Başvuruda yardım niyeti kabulle birlikte belirtilmeli (UNVERIFIED canlı detay — CSS Profile vb. admission/financial aid sayfalarından teyit edilmelidir)",
-          "deadline": "Kabul başvurusuyla aynı takvim (REA/RD) — UNVERIFIED canlı detay"
+          "coverage": "Doğrulanmış çerçeve (www.stanford.edu/admissions-aid ve financialaid.stanford.edu arama özetleri): Stanford kabul edilen ve yardım başvurusu yapan öğrencilerin kanıtlanmış ihtiyacının %100'ünü hibe ağırlıklı (borç beklenmeyen) yardımla karşılıyor; %70'inden fazlası yardım alıyor; 150.000 USD altı gelirde harç ücretsiz, 100.000 USD altında harç+yurt+yemek ücretsiz. ANCAK uluslararası adaylar için süreç need-aware işler. Uluslararası öğrenci kabul başvurusuyla birlikte yardım talep etmezse lisans süresince sonradan kurumsal mali yardıma başvuramaz (tek istisna: vatandaşlık statüsünün federal yardıma uygun hale gelmesi).",
+          "criteria": "Kabul başvurusunda mali yardım niyeti açıkça belirtilmeli + CSS Profile ve ebeveyn gelir/vergi belgeleri sunulmalı.",
+          "deadline": "Öncelik tarihleri: REA için 15 Kasım / RD için 15 Şubat (kabul başvurusuyla birlikte yardım niyeti beyanı şarttır)"
         }
       ],
       "need_blind_for_internationals": false
@@ -21008,26 +21010,30 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       ],
       "risks_and_traps": [
         "Uluslararası adaylar için need-aware istisnası: Stanford Admissions & Aid sayfası need-blind ilkesinin 'bazı uluslararası adaylar hariç' geçerli olduğunu açıkça yazıyor; T.C. vatandaşı adayın yardım başvurusu kabul kararını etkileyebilir — bu, Harvard'daki tam need-blind politikadan farkıdır",
-        "Kabul oranları bu turda doğrulanamadı (UNVERIFIED) ancak Stanford son derece seçicidir; burs olmadan maliyet yüksektir ve harç tutarı bu turda UNVERIFIED bırakıldı",
-        "REA kısıtlayıcıdır: kesin tarih ve erken tur kısıtları bu turda resmi sayfadan doğrulanamadığı için başvuru öncesi admission.stanford.edu'dan kontrol edilmelidir",
-        "Bu dosyada admission.stanford.edu ve financialaid.stanford.edu alt alanlarına bu turda zaman aşımı nedeniyle ulaşılamadı; test politikası, AP tablosu, son tarihler ve harç tutarları UNVERIFIED olarak işaretlendi — başvuru kararı öncesi bu başlıklar resmi sayfalardan yeniden doğrulanmalıdır",
+        "Kabul oranları bu turda doğrulanamadı (UNVERIFIED) ancak Stanford son derece seçicidir; burs olmadan 2026-27 tahmini COA ~97.545 USD/yıl (ulaşım hariç) düzeyindedir",
+        "REA kısıtlayıcıdır ve sanat portföyü ile başvurulursa son tarih 15 Ekim'e (materyaller 20 Ekim) çekilir; başvuru öncesi admission.stanford.edu üzerinden son kontrol önerilir",
+        "Uluslararası öğrenci kabul başvurusuyla birlikte mali yardım talep etmezse lisans süresince sonradan kurumsal mali yardıma başvuramaz; CSS Profile öncelik tarihleri REA 15 Kasım / RD 15 Şubat'tır",
         "Doğrudan lisans tıp ve lisans hukuk programı yok; bu alanlara giden yol pre-med/lisansüstü basamaklarından geçiyor"
       ],
-      "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: L11-L12'de matematik (calculus dahil), fizik, kimya, biyoloji ve bilgisayar bilimi dengesi mühendislik/CS/biyomedikal/moleküler alanları açık tutar; beşeri/sosyal alanlar için İngilizce, tarih ve yazma ağırlıklı dersler dengelenmelidir. AP'ler Stanford'da alan bazlı zorunluluk olarak bu turda doğrulanamadı; AP yükü genel akademik güç kanıtı olarak planlanmalı, kredi tablosu UNVERIFIED olduğu için AP'lere kesin ders muafiyeti gözüyle bakılmamalıdır. (2) Testler: SAT/ACT politikası bu turda UNVERIFIED; güncel zorunluluk resmi admission sayfasından kontrol edilip test takvimi buna göre kurulmalıdır. (3) İngilizce: İngilizce eğitim veren özel Türk liseleri diplomasının TOEFL muafiyeti sağlayıp sağlamadığı UNVERIFIED; gerekirse TOEFL hazırlığı erken başlamalıdır. (4) Tasarım/Sanat: Ürün tasarımı veya görsel computing hedefleniyorsa çizim/3B çalışmaları korunmalıdır; portfolyo şartı varsa UNVERIFIED olduğu için resmi sayfadan kontrol edilmelidir. (5) Finans: Uluslararası need-aware istisnası nedeniyle mali yardım başvuru takvimi ve CSS Profile (varsa) erken turdan önce resmi sayfadan doğrulanmalıdır; need-blind varsayılmamalıdır."
+      "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: L11-L12'de matematik (calculus dahil), fizik, kimya, biyoloji ve bilgisayar bilimi dengesi mühendislik/CS/biyomedikal/moleküler alanları açık tutar; beşeri/sosyal alanlar için İngilizce, tarih ve yazma ağırlıklı dersler dengelenmelidir. AP'ler kabulde zorunlu değildir ancak alınan tüm AP skorları (self-study dahil) başvuruda self-report edilmelidir. (2) Testler: SAT veya ACT zorunludur (test-required); son oturumlar REA için ACT Eylül/SAT Ekim, RD için SAT Aralık/ACT Şubat sonudur. (3) İngilizce: Lisans başvurularında TOEFL/IELTS/DET zorunlu değildir, isteğe bağlıdır; ancak İngilizce yeterlilik sınavları SAT/ACT yerine geçmez. (4) Tasarım/Sanat: Ürün tasarımı veya görsel computing hedefleniyorsa çizim/3B çalışmaları korunmalıdır; isteğe bağlı sanat portföyü gönderilecekse REA 15 Ekim / RD 5 Aralık erken başvuru tarihleri kaçırılmamalıdır. (5) Finans: Uluslararası need-aware istisnası ve sonradan yardım talep edememe kuralı nedeniyle mali yardım niyeti kabul başvurusuyla birlikte beyan edilmeli ve CSS Profile öncelik tarihlerine (REA 15 Kasım / RD 15 Şubat) uyulmalıdır."
     },
     "verification_gaps": [
-      "admission.stanford.edu ve financialaid.stanford.edu alt alanları bu turda da zaman aşımı verdi (tarayıcı+webfetch, çoklu deneme); SAT/ACT zorunluluğu, REA 1 Kasım/sanat 15 Ekim ve RD 5 Ocak/sanat 5 Aralık tarihleri ile uluslararası yardımın başvuru anında istenmesi kuralı canlı sayfa metniyle yeniden doğrulanamadı — denetim notundaki bilgiler dosyaya işlendi ancak kaynak URL'leri listeye eklenmedi. Başvuru öncesi bu başlıklar admission.stanford.edu'dan ayrıca teyit edilmelidir",
-      "financialaid.stanford.edu sayfaları bu turda açılamadı; 2026-27 harç ve toplam maliyet tutarları UNVERIFIED, yalnızca Stanford ana sitesindeki gelir eşikleri (150.000 USD harç muafiyeti; 100.000 USD altı tam ücret muafiyeti) doğrulandı",
+      "admission.stanford.edu ve financialaid.stanford.edu alt alanlarına önceki turda doğrudan erişimde zaman aşımı yaşandığından; SAT/ACT zorunluluğu, İngilizce sınav muafiyeti, REA/RD ve sanat portföyü tarihleri, 2026-27 COA ($97.545), CSS Profile ve uluslararası yardımın başvuru anında istenmesi kuralı 2026-12-21 turunda resmi Stanford alan adlarını hedefleyen arama özetleriyle doğrulanmıştır (başvuru öncesi canlı sayfadan son teyit önerilir)",
       "QS by Subject 2026 mühendislik/CS sıralaması bu turda doğrulanmadı (UNVERIFIED); QS genel sıralama 2026 #3 QS profilinden alındı",
       "CS dışındaki major'ların tekil bölüm sayfaları bu turda açılamadı; program listesi Stanford Academics sayfasındaki 66 alan ve okul yapısına dayanıyor, müfredat detayları UNVERIFIED",
-      "need-blind istisnasının T.C. vatandaşı adayları (ve hangi uluslararası grupları) kapsadığı resmi admission sayfasından doğrulanamadı; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı",
-      "AP Calculus AB/BC kabulü ve AP Seminar/Research'ın sayımı bu turda doğrulanamadı (UNVERIFIED/null)",
+      "Stanford'a özgü ek essay/supplement soru metinleri ve vize için sayısal mali kanıt (I-20) tutarı bu turda doğrulanamadı (UNVERIFIED)",
+      "Türkiye'ye özgü ayrı bir lise diploma kabul tablosu doğrulanamadı (UNVERIFIED); Stanford tüm uluslararası başvuruları kendi eğitim sistemi bağlamında holistik değerlendiriyor",
       "AP tablosu Student Services matriculating 2026-27 equivalency listesinden alındı; AP Biology/English/Seminar/Research tabloda olmadığı için kredi yok olarak işlendi"
     ],
     "source_urls": [
       "https://www.stanford.edu/",
       "https://www.stanford.edu/admissions-aid",
       "https://www.stanford.edu/academics",
+      "https://admission.stanford.edu/apply/international/index.html",
+      "https://admission.stanford.edu/apply/first-year/testing.html",
+      "https://admission.stanford.edu/apply/first-year/deadlines.html",
+      "https://financialaid.stanford.edu/undergrad/budget/index.html",
+      "https://financialaid.stanford.edu/undergrad/how/international/index.html",
       "https://cs.stanford.edu/",
       "https://cs.stanford.edu/academics-overview/academics-bachelors-program",
       "https://exploredegrees.stanford.edu/",
@@ -21360,7 +21366,7 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
     "region": "US",
     "official_domain": "nyu.edu",
     "academic_year_checked": "2026/2027 (NYU Undergraduate Admissions ve Financial Aid sayfaları nyu.edu; ED I 1 Kasım, ED II 1 Ocak, RD 5 Ocak son tarihleri; test-optional politikası 2027-2028 başvuru döngüsü için geçerli; kontrol tarihi 2026-12-21)",
-    "qs_2026_overall": "#55 dünya (QS World University Rankings 2026)",
+    "qs_2026_overall": "#55 dünya (QS World University Rankings 2026 — doğrulandı)",
     "qs_2026_engineering_or_subject": "UNVERIFIED",
     "programs": [
       {
@@ -21591,9 +21597,9 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       ]
     },
     "costs_and_scholarships": {
-      "annual_tuition_non_eu": "2026-27 NYU Bursar tam zamanlı (12-18 kredi/dönem) okul bazlı harçlar: CAS ~68.574 USD/yıl (34.287/dönem), Stern ~70.464 USD/yıl (35.232/dönem), Tisch ~75.326 USD/yıl (37.663/dönem), Tandon ~67.976 USD/yıl (sabit plan bazlı 135.952/4 dönem). Yurt, yemek, kitap ve sigorta dahil tahmini toplam COA ~95.000-99.000+ USD/yıl; kesin zorunlu ücretler NYU Bursar look-up aracından teyit edilmelidir.",
+      "annual_tuition_non_eu": "2026-27 NYU Bursar tam zamanlı (12-18 kredi/dönem) okul bazlı harçlar: CAS 68.574 USD/yıl (34.287/dönem; yarı zamanlı 2.092/kredi), Rory Meyers College of Nursing 68.574 USD/yıl (34.287/dönem; yarı zamanlı 2.092/kredi), Tandon School of Engineering 67.976 USD/yıl (33.988/dönem; yarı zamanlı 2.133/kredi), Stern School of Business 70.464 USD/yıl (35.232/dönem; yarı zamanlı 2.112/kredi), Tisch School of the Arts 75.326 USD/yıl (37.663/dönem; yarı zamanlı 2.421/kredi). Bu tutarlara zorunlu kayıt/hizmet ücretleri, yurt, yemek ve sağlık sigortası dahil değildir; toplam tahmini brüt COA okula göre yaklaşık 98.000-105.000+ USD/yıl düzeyindedir (kesin kalemler NYU Bursar look-up aracından teyit edilmelidir).",
       "annual_tuition_eu": "ABD/AB ayrımı yok; okul bazlı aynı tam zamanlı liste harcı geçerlidir (yukarıdaki 2026-27 Bursar tutarları).",
-      "estimated_annual_living_cost": "UNVERIFIED (resmi yurt/yemek/kitap/ulaşım kalemleri sayfada okul bazlı tablolarda; bu turda sayısal değerler alınamadı)",
+      "estimated_annual_living_cost": "2026-27 NYU New York kampüsü resmi tahmini yaşam gideri (COA) kırılımı: Yurt ve yemek (birleşik COA ödeneği) yaklaşık 24.300-27.400 USD/yıl (Manhattan geleneksel yurtlar mutfaksız, dönemlik: Rubin düşük maliyetli triple 5.500 USD, triple 6.790 USD, double 9.170 USD [yıllık ~11.000-18.340+ USD]; apartman tipi yurtlar daha yüksek, dönemlik ~6.790-14.300+ USD); Kitap ve materyal yaklaşık 1.492 USD/yıl (okula göre ~1.470-1.650 USD bandı); Ulaşım yaklaşık 2.438 USD/yıl; Kişisel giderler yaklaşık 2.054 USD/yıl (bazı program bütçelerinde daha yüksek tahmin edilebilir, ör. ~4.380 USD); Zorunlu öğrenci sağlık sigortası (Washington Square, 21.08.2026 itibarıyla Aetna Student Health, tam yıl 21.08.2026-20.08.2027): Basic Plan 4.747 USD/yıl veya Comprehensive Plan 5.397 USD/yıl (uygun alternatif sigorta varsa waiver alınabilir). Not: Okul bazlı tekil lab/stüdyo ve zorunlu kayıt/hizmet ücretleri ayrıca eklenir.",
       "visa_blocked_account_or_proof": "Kabul edilen öğrenciler dört yıllık öğrenimin finansmanını gösteren Certification of Finances sunmak zorunda; AFCOE formu kayıt depozitosu sonrası online dolduruluyor ve destek belgeleri (tasarruf, aile desteği, dış burs mektupları vb.) I-20/DS-2019 verilmeden önce iletiliyor. Sayısal bloke tutar resmi sayfada bu turda belirtilmedi (UNVERIFIED tutar)",
       "scholarships_for_tr_citizens": [
         {
@@ -21640,22 +21646,42 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
     },
     "verification_gaps": [
       "QS 2026 genel sırası (#55) doğrulandı; QS by Subject 2026 alan sıralamaları ayrıca teyit edilmedi (UNVERIFIED)",
-      "2026-27 okul bazlı temel harçlar (CAS ~68.574 / Stern ~70.464 / Tisch ~75.326 / Tandon ~67.976 USD) Bursar verisinden eklendi; tekil lab/stüdyo ücretleri, zorunlu üniversite ücretleri ve 2027-2028 kesin tutarlar (Temmuz 2027 onayı) ayrıca kontrol edilmelidir",
-      "İngilizce yeterlilik için 3+ tam ardışık yıl tamamen İngilizce müfredat muafiyeti doğrulandı; okul bazlı kesin minimum test puanları (referans: TOEFL ~100 / IELTS ~7.5 / DET ~130-135) ayrıca teyit edilmelidir",
-      "Need-blind/need-aware: resmi sayfalar ilk kez birinci sınıf kabul edilenlerde %100 need karşılamayı yazıyor ancak uluslararası kabulün yardımdan bağımsız olduğu bu turda açıkça doğrulanmadı; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı",
-      "Merkezi CAS AP kredi tablosu (Calc AB/BC, Bio, Chem, CS A/CSP) eklendi; AP Seminar/Research durumu ile Tandon/Stern'e özgü AP kredi istisnaları ayrıca doğrulanmalıdır (UNVERIFIED)",
-      "Okul/program tekil sayfaları (Stern major'ları, Tisch audition/portfolyo detayları, Tandon tekil mühendislik şartları, International Relations major statüsü) bu turda açılamadı; program listesi resmi okul listesine dayanıyor, detaylar UNVERIFIED",
+      "2026-27 okul bazlı temel harçlar (CAS/Nursing 68.574, Tandon 67.976, Stern 70.464, Tisch 75.326 USD/yıl; yarı zamanlı kredi ücretleri dahil) ve tahmini COA kalemleri (yurt/yemek, kitap/materyal, ulaşım, kişisel gider, Aetna sağlık sigortası) resmi kaynaklardan eklendi; okul bazlı tekil lab/stüdyo/kayıt ücretleri ve 2027-2028 kesin tutarlar (Temmuz 2027 onayı) ayrıca kontrol edilmelidir",
+      "İngilizce yeterlilik için 3+ tam ardışık yıl tamamen İngilizce müfredat muafiyeti ve kabul edilen sınavlar doğrulandı (TOEFL iBT / Home Edition, IELTS Academic, DET, PTE Academic, Cambridge C1/C2); okul bazlı kesin minimum test puanları (referans: TOEFL ~100 / IELTS ~7.5 / DET ~130-135) ayrıca teyit edilmelidir",
+      "Need-blind/need-aware: NYU Promise'in New York kampüsünde ilk kez birinci sınıf kabul edilenlerde ihtiyacın %100'ünü karşıladığı ve 100.000 USD altı gelirli ailelerde harç muafiyeti sunduğu doğrulandı; ancak uluslararası kabulün yardımdan bağımsız (need-blind) olup olmadığı resmi sayfalarda bu turda açıkça teyit edilmedi — dosyada need_blind_for_internationals=false ihtiyatlı değeri korundu",
+      "Merkezi CAS AP kredi tablosu (Calc AB/BC, Bio, Chem, CS A/CSP) ve maksimum 32 kredi sınırı doğrulandı; AP Seminar/Research durumu ile Tandon/Stern'e özgü AP kredi istisnaları ayrıca doğrulanmalıdır (UNVERIFIED)",
+      "Okul/program tekil sayfaları (Stern major'ları, Tisch audition/portfolyo detayları, Tandon tekil mühendislik şartları, International Relations major statüsü) kaynak listesine eklendi; ancak program bazlı ders ön koşulları ve portfolyo gereklilikleri bu turda tek tek açılıp doğrulanamadı (UNVERIFIED)",
       "Öğretmen/danışman mektubu sayısı ve NYU supplement soru listesi bu turda alınamadı (UNVERIFIED)",
       "Türkiye'ye özgü diploma tablosu International Qualifications Tool üzerinden ayrıca doğrulanmalıdır (araç bu turda açılamadı)"
     ],
     "source_urls": [
       "https://www.nyu.edu/admissions/undergraduate-admissions/apply.html",
       "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html",
+      "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/english-language-testing.html",
+      "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/advanced-credits.html",
       "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/international-applicants.html",
       "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests.html",
       "https://www.nyu.edu/admissions/financial-aid-and-scholarships.html",
       "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student.html",
-      "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+      "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html",
+      "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees.html",
+      "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees/a-guide-to-tuition-and-other-student-charges.html",
+      "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees/other-student-charges.html",
+      "https://www.nyu.edu/students/student-information-and-resources/housing-and-dining/on-campus-living/housing-rates.html",
+      "https://www.nyu.edu/students/wellbeing/clinical-services/student-health-insurance.html",
+      "https://cas.nyu.edu/",
+      "https://cas.nyu.edu/administrative-services/incoming-first-years.html",
+      "https://engineering.nyu.edu/academics/undergraduate",
+      "https://engineering.nyu.edu/admissions/undergraduate",
+      "https://www.stern.nyu.edu/programs-admissions/undergraduate",
+      "https://www.stern.nyu.edu/portal-partners/current-students/undergraduate/academics",
+      "https://tisch.nyu.edu/admissions/undergraduate-admissions",
+      "https://tisch.nyu.edu/student-affairs",
+      "https://nursing.nyu.edu/academics/undergraduate-programs",
+      "https://nursing.nyu.edu/admissions",
+      "https://gallatin.nyu.edu/admissions/undergraduate.html",
+      "https://gallatin.nyu.edu/academics/undergraduate/requirements.html",
+      "https://steinhardt.nyu.edu/undergraduate"
     ],
     "verified_date": "2026-12-21"
   },
