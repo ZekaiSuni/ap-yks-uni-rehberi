@@ -1302,5 +1302,135 @@
       "Nicel problem çözme ve tablo/grafik yorumlama odaklı 70 dk HSG testine hazırlanın.",
       "L12 Haziran'da hedeflenen alanda YKS 4 yıllık yerleşimini garantiye alın; BLaw/BLE/BCS için Almanca C1 planlayın."
     ]
+  },
+  {
+    "id": "comm_eu_ie_spain",
+    "dossierId": "eu_ie",
+    "region": "EU",
+    "country": "İspanya",
+    "university": "IE University (Madrid & Segovia)",
+    "program": "BBA / Economics / CS & AI / Architecture / Design / LLB / BIR / PPLE",
+    "qsRankLabel": "İspanya • %100 EN Özel",
+    "qsRankNumeric": 438,
+    "title": "IE University — İşletme, CS & AI, Hukuk, Uİ, Mimarlık & Tasarım (%100 EN)",
+    "degreeDuration": "4–5 Yıl • İngilizce (Madrid / Segovia)",
+    "tuitionBand": "moderate",
+    "tuitionLabel": "Tek €27.300–€29.880/yıl (2027/28; Çift €31.800–€34.020) • IE Foundation €50M+ burs",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["econ_business_finance", "law_ir_politics", "design_3d_industrial", "cs_software_modeling", "humanities_arts_media", "psychology_cogsci"],
+    "examplePrograms": [
+      "BBA, Global BBA (€45.120), Economics, Data & Business Analytics, CS & AI, Applied Math",
+      "LLB (Jean Monnet), BIR (APSIA), PPLE, Political Science, Behavior & Social Sciences",
+      "Architectural Studies (5 yıl NAAB ICert), Design (4 yıl), Fashion Design, Comm & Digital Media, Humanities + 11 Çift Diploma"
+    ],
+    "requiredExams": [
+      "YKS ve UNEDasiss PCE zorunlu değil — Türk 12 yıllık MEB diploması için İspanya homologación zorunlu",
+      "IE Admissions Test (ieGAT, ömür boyu tek deneme) VEYA SAT ≥1300 / ACT ≥28 / LNAT ≥22 / OMPT-B/D",
+      "Kira Talent çevrimiçi değerlendirme + seçici mülakat • IELTS ≥7.0 / TOEFL ≥100 (yeni ≥5.0)"
+    ],
+    "deadlineNote": "Rolling / Turlar: Early 18 Eyl • R1 6 Kas • R2 15 Oca • R3 5 Mar • Mayıs+ kontenjanlı",
+    "sourceNote": "Resmî ie.edu / static.ie.edu / unedasiss.uned.es (56 canlı URL, 2027/28 harçlar) doğrulandı. Genel QS 2026 UNVERIFIED.",
+    "rules": {
+      "minGpa": 80,
+      "budgetGate": "moderate"
+    },
+    "advantages": [
+      "Tamamı %100 İngilizce 28 program (17 tek + 11 beş yıllık çift diploma) ve Common App / IE portal üzerinden esnek kabul.",
+      "IE Foundation yılda €50M+ burs dağıtıyor (%35 öğrenci); AB/AB-dışı ücret ayrımı yok."
+    ],
+    "risks": [
+      "Türk MEB diploması için Apostilli/çevirili İspanya homologación süreci zorunludur (son teslim 15/31 Ekim çelişkisi teyit edilmeli).",
+      "Çekirdek mühendislik, biyomedikal, moleküler biyoloji ve tıp lisansı bulunmaz; AP doğrudan ECTS muafiyeti sağlamaz."
+    ],
+    "bridgeActions": [
+      "SAT ≥1300 (STEM Math ≥700) veya tek denemelik ieGAT hazırlığını L11 sonbahar–ilkbaharında planlayın.",
+      "Burs için erken turlara (R1/R2) başvurun; homologación evraklarını L12 yazında başlatın."
+    ]
+  },
+  {
+    "id": "comm_eu_unimi_milan",
+    "dossierId": "eu_unimi",
+    "region": "EU",
+    "country": "İtalya",
+    "university": "University of Milan (Statale — UniMi)",
+    "program": "IMAT IMS Tıp (EN) / Ortak AI (EN) / IPLE / Economics BDP / ACCW",
+    "qsRankLabel": "QS 2026 #276 • Med #65",
+    "qsRankNumeric": 276,
+    "title": "UniMi Milano — IMAT Tıp (#65), Ortak AI, IPLE & Düşük ISEE / DSU Lombardia",
+    "degreeDuration": "3–6 Yıl • EN & IT",
+    "tuitionBand": "low_scholarship",
+    "tuitionLabel": "Türkiye Grup B ~€1.086–€1.340/yıl (ISEE ≤€30k muaf) • DSU Lombardia €8.248'e kadar",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["medicine_health", "cs_software_modeling", "law_ir_politics", "econ_business_finance", "molbio_compbio", "humanities_arts_media"],
+    "examplePrograms": [
+      "IMAT International Medical School (IMS, 6 yıl EN — 60 AB + 15 AB-dışı, tek seçim kuralı!)",
+      "BSc Artificial Intelligence (ortak UniPv+UniMi+UniMiB, EN — AB-dışı yalnız SAT ≥979)",
+      "IPLE (EN, CEnT-S, 25 AB-dışı) • Economics: Behavior, Data & Policy (EN, CEnT-S) • ACCW (EN, 25 AB-dışı)"
+    ],
+    "requiredExams": [
+      "Türk MEB diploması + YKS (TYT+AYT) + CIMEA veya DoV zorunlu (AP YKS yerine geçmez)",
+      "IMS Tıp: IMAT (29 Eyl 2026) • AI: SAT ≥979 (DI 62940) • IPLE/Econ BDP: CEnT-S • ACCW: English Test HUM",
+      "SLAM B2 İngilizce (IELTS 5.5–6.5 / TOEFL 72–94; İngilizce eğitim veren özel Türk liseleri muaf değil)"
+    ],
+    "deadlineNote": "AI (SAT): 28 Nis–18 May • IPLE/Econ: 12 Mar–6 Tem • IMAT: 29 Eyl • DSU: 30 Eyl",
+    "sourceNote": "Resmî unimi.it / bai.unipv.it / cisiaonline.it (27 kaynak, QS 2026 #276, Medicine #65 İtalya #1) doğrulandı.",
+    "rules": {
+      "requiresYks": true
+    },
+    "advantages": [
+      "QS Subject 2026 Life Sciences & Medicine #76 ve Medicine #65 (İtalya #1); Türkiye Grup B sabit ~€1.086–€1.340/yıl.",
+      "DSU Lombardia ile ISEE ≤€26.887,93 diliminde €8.248/yıl'a kadar nakit + ücretsiz yemekhane."
+    ],
+    "risks": [
+      "IMS Tıp AB-dışı kotası çok dar (15 koltuk, Universitaly tek seçim); çekirdek mühendislik/mimarlık/biyomedikal lisansı yok.",
+      "İtalyanca Tıp semestre aperto/filtro reformuna tabi; Psikoloji yalnız 2 AB-dışı koltukla İtalyanca."
+    ],
+    "bridgeActions": [
+      "L12 Haziran'da YKS'ye (TYT+AYT) mutlaka girin; AI için SAT ≥979+, IMS için biyoloji/kimya/mantık odaklı IMAT çalışın.",
+      "CIMEA/DoV ve ISEE-Parificato aile gelir belgelerini ilkbahardan itibaren hazırlayın."
+    ]
+  },
+  {
+    "id": "comm_eu_pavia_it",
+    "dossierId": "eu_pavia",
+    "region": "EU",
+    "country": "İtalya",
+    "university": "University of Pavia (UniPv)",
+    "program": "IMAT Harvey Tıp (EN) / Ortak AI (EN) / Social Sciences (EN) / Phys. Sci. (EN)",
+    "qsRankLabel": "IMAT Harvey • Collegi",
+    "qsRankNumeric": 395,
+    "title": "Pavia — IMAT Harvey Tıp, Ortak AI, EDiSU Pavia & Collegi di Merito",
+    "degreeDuration": "3–6 Yıl • EN & IT",
+    "tuitionBand": "low_scholarship",
+    "tuitionLabel": "Türkiye Bracket 2 €1.020–€1.520/yıl (ISEE ≤€32k No-Tax) • EDiSU €8.248'e kadar",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["medicine_health", "cs_software_modeling", "biomed_medtech", "core_engineering_cad", "molbio_compbio", "humanities_arts_media"],
+    "examplePrograms": [
+      "IMAT Harvey Medicine and Surgery (6 yıl EN — 103 AB + 35 AB-dışı + 5 Marco Polo)",
+      "BSc Artificial Intelligence (ortak UniPv+UniMi+UniMiB, EN — AB-dışı SAT ≥979)",
+      "BA Social Sciences for Global Challenges (EN) • BSc Physical Sciences for Innovative Tech. (EN) • IT: Biyomüh., İnş.-Mim."
+    ],
+    "requiredExams": [
+      "Türk MEB diploması + YKS (TYT+AYT) + CIMEA/DoV zorunlu (AP yalnız ABD diploması rotasında)",
+      "Harvey Tıp: IMAT (29 Eyl 2026, tek seçim) • AI: SAT ≥979 • IT programlar: TOLC/CEnT-S/ARCHED",
+      "İngilizce B2 (IELTS 5.5 / TOEFL 72); IT lisanslarda CLIQ B2 / CISIA İtalyanca"
+    ],
+    "deadlineNote": "2027/28 açık erişim AB-dışı: 12–18 Kas / 12–20 Oca • Universitaly: 24 May (açık) / 31 Ağu",
+    "sourceNote": "Resmî unipv.it / apply.unipv.eu / edisu.pv.it (40 resmî URL) doğrulandı. QS 2026 UNVERIFIED (QS 2027 #395).",
+    "rules": {
+      "requiresYks": true
+    },
+    "advantages": [
+      "IMAT Harvey Tıp'ta İtalya'nın görece geniş AB-dışı kontenjanlarından biri (35 koltuk + kullanılmayan Marco Polo).",
+      "Tarihî Collegi di Merito yurt/burs ağı (Borromeo, Ghislieri, Nuovo, Santa Caterina) ve EDiSU Pavia (€8.248'e kadar)."
+    ],
+    "risks": [
+      "Biyomühendislik, diğer mühendislikler, mimarlık, ekonomi, hukuk ve psikoloji lisansları İtalyanca öğretimlidir.",
+      "Açık erişim vizeye tabi AB-dışı başvuruları erken kapanır (Kasım / Ocak pencereleri)."
+    ],
+    "bridgeActions": [
+      "L12 Haziran'da YKS'ye girin; Collegi di Merito (Borromeo/Ghislieri) sınavlarını ve EDiSU Pavia (Ağu/Eyl) takvimini izleyin.",
+      "Tıp için IMAT, ortak AI için SAT ≥979 hazırlığını L11–L12'de tamamlayın."
+    ]
   }
 ]

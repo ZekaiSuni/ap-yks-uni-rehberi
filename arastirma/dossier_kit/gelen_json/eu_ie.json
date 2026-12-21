@@ -1,0 +1,672 @@
+{
+  "id": "eu_ie",
+  "university_name": "IE University",
+  "country": "İspanya",
+  "region": "EU",
+  "official_domain": "ie.edu",
+  "academic_year_checked": "2027-2028 akademik yılı (2026-2027 başvuru/takvim geçiş verileriyle)",
+  "qs_2026_overall": "UNVERIFIED (Resmî ie.edu/university/about/who-we-are/ie-university-recognition/ sayfası genel QS 2026 sırası yayımlamamaktadır; arama dizinlerinde QS 2026 #438 ve topuniversities.com QS 2027 #446 olarak görünse de doğrudan canlı QS 2026 sayfasından teyit edilememiştir. Kurumsal tanınırlık sayfasındaki güncel resmî göstergeler: QS World University Rankings International Students 2027 #1 dünya, QS Diversity 2027 #1 dünya, THE Global Employability 2027 #6 Avrupa / #17 dünya.)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (Lisans konu bazlı QS Subject 2026 sıralamaları bu turda resmî ie.edu/topuniversities tablolarından doğrudan doğrulanamadı. IE Business School lisansüstü/uzmanlık QS sıralamaları arama sonuçlarındaki resmî IE duyurularında yer almaktadır: Master in Management dünya #7, Global Online MBA #2, International MBA #11, Master in Strategic Marketing & Communication #5. IE School of Architecture & Design lisans ve yüksek lisansı ABD NAAB International Certification [ICert] taşır; BBA ise Triple Crown [AACSB, EQUIS, AMBA] akreditasyonludur.)",
+  "programs": [
+    {
+      "field_category": "econ_business_finance",
+      "name": "Bachelor in Business Administration (BBA)",
+      "ucas_or_program_code": null,
+      "degree_type": "BBA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "AACSB, EQUIS ve AMBA (Triple Crown) akreditasyonlu amiral gemisi işletme programı",
+        "Kampüs: Segovia veya Madrid (4 yıl tam zamanlı, yüz yüze; Eylül girişi)",
+        "Giriş testi: IE Admissions Test (BBA için ek 15 dakikalık cebir/kalkülüs matematik modülü, hesap makinesiz) veya SAT ≥1300 / ACT ≥28",
+        "US Diploma / AP yönlendirmesi: AP Calculus tercih edilir (zorunlu sabit AP eşiği yayımlanmamıştır)",
+        "2027-2028 yıllık öğrenim ücreti: €29,880 (€498/ECTS); yer ayırtma depozitosu €5,000 (1. yıl harcından düşülür)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-business-administration/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Global Bachelor in Business Administration (Global BBA)",
+      "ucas_or_program_code": null,
+      "degree_type": "Global BBA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Çok-kampüslü yeni küresel işletme programı: 1. yıl Madrid | 2. yıl Singapur | 3. yıl Dubai | 4. yıl Madrid veya New York City (IENYC 3+1 yüksek lisans opsiyonu)",
+        "Giriş testi: IE Admissions Test (matematik modüllü) veya SAT ≥1300 / ACT ≥28",
+        "2027-2028 yıllık öğrenim ücreti: €45,120 (€752/ECTS; IENYC 3+1 son yıl ücreti değişebilir); yer ayırtma depozitosu €5,000"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/global-bachelor-business-administration/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Bachelor in Economics",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor (BIE)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kampüs: Segovia veya Madrid (4 yıl tam zamanlı; Eylül girişi)",
+        "Giriş testi: IE Admissions Test (BIE için ek 15 dakikalık cebir/kalkülüs matematik modülü) veya SAT ≥1300 / ACT ≥28",
+        "US Diploma / AP yönlendirmesi: AP Calculus tercih edilir",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS); yer ayırtma depozitosu €3,000"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-economics/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Bachelor in Computer Science and Artificial Intelligence",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor (BSc)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "IE School of Science & Technology — Kampüs: Segovia veya Madrid (4 yıl; Eylül girişi)",
+        "Giriş testi: IE Admissions Test + zorunlu 60 dakikalık Fen-Teknoloji Matematik Sınavı (Cebir, Lineer Cebir, Kalkülüs, Geometri, Olasılık & İstatistik) VEYA SAT ≥1300 (Math alt skor min 700/800) / ACT ≥28 / OMPT-B veya OMPT-D",
+        "US Diploma / AP yönlendirmesi: AP Calculus AB ve BC VEYA AP Calculus + AP Computer Science A/Principles",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS); yer ayırtma depozitosu €3,000"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-computer-science-artificial-intelligence/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Bachelor in Data and Business Analytics",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor (BSc)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "IE School of Science & Technology — Kampüs: Segovia veya Madrid (4 yıl; Eylül girişi)",
+        "Giriş testi: IE Admissions Test + 60 dakikalık Fen-Teknoloji Matematik Sınavı VEYA SAT ≥1300 (Math min 700/800) / ACT ≥28 / OMPT-B veya OMPT-D",
+        "US Diploma / AP yönlendirmesi: En az biri — AP Calculus AB, AP Calculus BC, AP Statistics veya AP Computer Science",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS); yer ayırtma depozitosu €3,000"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-data-business-analytics/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Bachelor in Applied Mathematics",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor (BSc)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "IE School of Science & Technology — Kampüs: Segovia veya Madrid (4 yıl; Eylül girişi)",
+        "Giriş testi: IE Admissions Test + 60 dakikalık Fen-Teknoloji Matematik Sınavı VEYA SAT ≥1300 (Math min 700/800) / ACT ≥28 / OMPT-B veya OMPT-D",
+        "US Diploma / AP yönlendirmesi: En az ikisi — AP Calculus AB, AP Calculus BC, AP Physics 1/2/C",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS); yer ayırtma depozitosu €3,000"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-applied-mathematics/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Bachelor in Architectural Studies",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor (5-year)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "IE School of Architecture & Design — Kampüs: Segovia (5 yıl; Bologna/EHEA ve İspanya devlet akreditasyonlu + ABD NAAB International Certification [ICert])",
+        "İsteğe bağlı ek diploma seçenekleri: Product Design, Graphic Design veya Interior Design",
+        "US Diploma / AP yönlendirmesi: AP Calculus ve Geometri (Geometry) hazırlığı önerilir",
+        "Portfolyo: IE başvuru formu Architecture & Design adayları için portfolyoyu ek değerlendirme öğesi olarak öne çıkarır (kesin zorunluluk durumu program bazında UNVERIFIED; başvuru portalında doğrulanmalıdır)",
+        "2027-2028 yıllık öğrenim ücreti: €28,020 (€467/ECTS); yer ayırtma depozitosu €3,000"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-architectural-studies/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Bachelor in Design",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "IE School of Architecture & Design — Kampüs: ilk 2 yıl Segovia Creative Campus, son 2 yıl Madrid",
+        "Seçmeli uzmanlaşma diplomaları: Interior Design, Visual Communication, Product Design veya Experience Design",
+        "2027-2028 yıllık öğrenim ücreti: €28,020 (€467/ECTS); Diploma opsiyonlu paket: €31,020/yıl"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-design/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Bachelor in Fashion Design",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "IE School of Architecture & Design — Kampüs: Segovia ve Madrid (4 yıl; Eylül girişi)",
+        "Zanaatkârlık, sürdürülebilirlik, moda teknolojisi ve işletme odaklı müfredat",
+        "2027-2028 yıllık öğrenim ücreti: €28,020 (€467/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-in-fashion-design/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor of Laws (LL.B.)",
+      "ucas_or_program_code": null,
+      "degree_type": "LL.B.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kampüs: Segovia veya Madrid (4 yıl; Eylül girişi) — karşılaştırmalı hukuk (Comparative Law) ve AB Jean Monnet Module akreditasyonlu",
+        "İspanya pazarına yönelik isteğe bağlı Concentration in Spanish Business Law; uluslararası çift diploma/LL.M. geçiş yolları: King's College London, Northwestern, Fordham, UCLA, Duke, ITAM, LUISS (4. yıl ortak okul harcı ayrıca ödenir)",
+        "Giriş testi: IE Admissions Test veya SAT ≥1300 / ACT ≥28 veya LNAT ≥22 (yalnız Hukuk Fakültesi programları için kabul edilir)",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-laws/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor in International Relations",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor (BIR)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "IE School of Politics, Economics & Global Affairs (APSIA üyesi) — Kampüs: Segovia veya Madrid (4 yıl)",
+        "Zorunlu yabancı dil eğitimi yıllık öğrenim ücretine dahildir (ek ikinci dil: €455/ECTS)",
+        "Giriş testi: IE Admissions Test veya SAT ≥1300 / ACT ≥28",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-international-relations/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor in Philosophy, Politics, Law and Economics (PPLE)",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor (PPLE)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kampüs: Segovia veya Madrid (4 yıl; Eylül girişi)",
+        "Giriş testi: IE Admissions Test (PPLE için ek 15 dakikalık cebir/kalkülüs matematik modülü) veya SAT ≥1300 / ACT ≥28",
+        "US Diploma / AP yönlendirmesi: AP Calculus tercih edilir",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-philosophy-politics-law-economics-pple/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor in Political Science",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kampüs: Segovia ve Madrid (4 yıl; Eylül girişi)",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-political-science/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Bachelor in Behavior and Social Sciences",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kampüs: Segovia veya Madrid (4 yıl; Eylül girişi)",
+        "ÖNEMLİ AYRIM: IE University resmî SSS'de bu programın klasik BSc Psychology OLMADIĞINI, psikolojiyle örtüşen daha geniş disiplinlerarası bir davranış bilimleri (behavioral science) lisansı olduğunu açıkça belirtir",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-in-behavior-and-social-sciences/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Bachelor in Communication and Digital Media",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kampüs: Segovia veya Madrid (4 yıl; Eylül girişi)",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-communication/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Bachelor in Humanities",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kampüs: Segovia ve Madrid (4 yıl; Eylül girişi)",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-in-humanities/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Bachelor in Environmental Sciences for Sustainability",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor (BSc)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "IE School of Science & Technology — Kampüs: Segovia (4 yıl; Eylül girişi)",
+        "ÖNEMLİ AYRIM: Moleküler biyoloji, genetik veya biyoinformatik programı DEĞİLDİR; doğa/çevre bilimleri ve sürdürülebilirlik odağı taşır",
+        "Giriş testi: IE Admissions Test + 60 dakikalık Fen-Teknoloji Matematik Sınavı VEYA SAT ≥1300 (Math min 700/800) / ACT ≥28 / OMPT-B veya OMPT-D",
+        "US Diploma / AP yönlendirmesi: AP Calculus AB/BC + AP Biology, AP Chemistry, AP Environmental Science veya AP Physics 1/2 olumlu değerlendirilir",
+        "2027-2028 yıllık öğrenim ücreti: €27,300 (€455/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/bachelor-environmental-sciences-sustainability/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Dual Degree in Business Administration & Laws (LL.B.)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (BBA + LL.B.)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 tam akredite lisans diploması (İspanya / EHEA); sabit yıllık 60 ECTS ücretlendirmesi (üst kredi ücretsiz)",
+        "IE Admissions Test (BBA matematik modülü dahil) veya SAT ≥1300 / ACT ≥28 / LNAT ≥22",
+        "2027-2028 yıllık öğrenim ücreti: €34,020 (€567/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-bachelor-business-administration-laws/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Dual Degree in Business Administration & International Relations",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (BBA + BIR)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 diploma; IR zorunlu dili + 1 ek tamamlayıcı dil ücrete dahildir",
+        "2027-2028 yıllık öğrenim ücreti: €34,020 (€567/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-business-administration-international-relations/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Dual Degree in Business Administration & Computer Science and Artificial Intelligence",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (BBA + BSc CS&AI)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 diploma; Fen-Teknoloji 60 dakikalık Matematik Sınavı veya SAT ≥1300 (Math ≥700) / ACT ≥28 / OMPT-B veya OMPT-D",
+        "2027-2028 yıllık öğrenim ücreti: €34,020 (€567/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-computer-science-and-artificial-intelligence/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Dual Degree in Business Administration & Data and Business Analytics",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (BBA + BSc Data)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 diploma; Fen-Teknoloji 60 dakikalık Matematik Sınavı veya SAT ≥1300 (Math ≥700) / ACT ≥28 / OMPT-B veya OMPT-D",
+        "2027-2028 yıllık öğrenim ücreti: €34,020 (€567/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-data-and-business-analytics/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Dual Degree in Business Administration & Design",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (BBA + Design)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 diploma; IE Business School + School of Architecture & Design ortak müfredatı",
+        "2027-2028 yıllık öğrenim ücreti: €34,020 (€567/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-design/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Dual Degree in Business Administration & Fashion Design",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (BBA + Fashion Design)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 diploma; moda tasarımı ve işletme entegrasyonu",
+        "2027-2028 yıllık öğrenim ücreti: €34,020 (€567/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-fashion-design/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Dual Degree in Business Administration & Political Science",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (BBA + Political Science)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 diploma; IE Admissions Test (BBA matematik modülü dahil) veya SAT ≥1300 / ACT ≥28",
+        "2027-2028 yıllık öğrenim ücreti: €34,020 (€567/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-bachelor-political-science/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Dual Degree in Business Administration & Humanities",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (BBA + Humanities)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 diploma; IE Admissions Test (BBA matematik modülü dahil) veya SAT ≥1300 / ACT ≥28",
+        "2027-2028 yıllık öğrenim ücreti: €34,020 (€567/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-bachelor-in-humanities/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Dual Degree in Economics & Applied Mathematics",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (BIE + BSc Applied Math)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 diploma; Fen-Teknoloji 60 dakikalık Matematik Sınavı veya SAT ≥1300 (Math ≥700) / ACT ≥28 / OMPT-B veya OMPT-D",
+        "2027-2028 yıllık öğrenim ücreti: €31,800 (€530/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-economics-applied-mathematics/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Dual Degree in Economics & International Relations",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (BIE + BIR)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 diploma; IR zorunlu dili + 1 ek tamamlayıcı dil ücrete dahildir",
+        "2027-2028 yıllık öğrenim ücreti: €31,800 (€530/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-economics-international-relations/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Dual Degree in Laws (LL.B.) & International Relations",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (LL.B. + BIR)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yılda 2 diploma; IR zorunlu dili + 1 ek tamamlayıcı dil ücrete dahildir",
+        "IE Admissions Test veya SAT ≥1300 / ACT ≥28 veya LNAT ≥22",
+        "2027-2028 yıllık öğrenim ücreti: €31,800 (€530/ECTS)"
+      ],
+      "official_program_url": "https://www.ie.edu/university/studies/academic-programs/dual-degree-bachelor-laws-international-relations/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_homologacion",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": false,
+    "minimum_gpa_percent": "UNVERIFIED (IE resmî freshmen-students sayfasında Türkiye satırı yayımlanmamıştır; karşılaştırma ölçütü olarak US Diploma min 3.4/4.0 unweighted GPA, IB tipik 34–45 [ort. 36], A-Level AAB–A*A*A* verilmektedir).",
+    "details": "IE University, İspanya devleti tarafından tanınan özel bir üniversitedir. Resmî IEU_Requirements_Freshmen_Students.pdf belgesine göre İspanya ile ikili anlaşması bulunmayan (AB/İsviçre/IB/EB/Çin dışı) eğitim sistemlerinden gelen adayların — Türk 12 yıllık MEB lise diploması dahil — İspanya Eğitim Bakanlığı (Ministerio de Educación, Formación Profesional y Deportes) üzerinden 'homologación' (İspanyol Bachillerato denkliği) alması ZORUNLUDUR. (UNEDasiss PCE sınavları ve YKS, IE özel üniversite kabulü için şart koşulmamaktadır; ancak devlet üniversitelerinden farklı olarak Türk MEB lise diplomasının Apostil + yeminli İspanyolca çeviri ile homologación başvurusu yapılmalıdır.) Türkiye Lahey Apostil Sözleşmesi'ne taraf olduğundan orijinal diploma ve son 2 yıl transkriptlerine tek bir Apostil şerhi yeterlidir; ardından yeminli İspanyolca çeviri ve İspanya Büyükelçiliği/Konsolosluğu veya İspanya'da noter onaylı pasaport sureti IE Admissions'a teslim edilir. Süreç 3–6 ay sürebildiğinden homologación başvuru alındı belgesi (volante) ile geçici kayıt yapılabilir; kesin belge teslimi için web sayfasında 15 Ekim, resmî PDF broşüründe 31 Ekim tarihi yazılıdır (belge tamamlanmazsa kayıt iptal edilebilir). ABD Lise Diploması (US Diploma) ile mezun olanlarda İspanya Eğitim Bakanlığı son 3 yılın (10, 11, 12. sınıf) resmî transkriptlerini ister; yıl atlamaya izin verilmez. Uzaktan/çevrimiçi yabancı lise diplomaları İspanya Anayasa Mahkemesi 133/2010 kararı gereği tanınmaz; hazırlık/foundation yılları kabul değerlendirmesine alınmaz."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "recommended_for_admission_not_mandatory",
+    "min_ap_count": "Zorunlu asgari AP sayısı yoktur (IE bütünsel değerlendirme yapar; ilgili alanlarda 1–2+ AP güçlü avantaj sağlar)",
+    "min_ap_scores": "UNVERIFIED (IE resmî tablolarında sabit asgari AP puan eşiği yayımlanmamıştır; yalnızca ilk sınav sonuçları dikkate alınır, final retake kabul edilmez)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Applied Mathematics: AP Calculus AB, AP Calculus BC, AP Physics 1/2/C içinden en az 2'si önerilir",
+        "Computer Science & AI: AP Calculus AB ve BC VEYA AP Calculus + AP Computer Science A/Principles önerilir",
+        "Data & Business Analytics: AP Calculus AB, AP Calculus BC, AP Statistics, AP Computer Science içinden en az 1'i önerilir"
+      ],
+      "core_engineering": [],
+      "design_3d_modeling": [
+        "Architectural Studies: AP Calculus ve Geometri (Geometry) hazırlığı önerilir"
+      ],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [
+        "Environmental Sciences for Sustainability: AP Calculus AB/BC + AP Biology, AP Chemistry, AP Environmental Science ve AP Physics 1/2 olumlu değerlendirilir"
+      ],
+      "medicine_health": [],
+      "econ_business_finance": [
+        "BBA ve Economics: AP Calculus tercih edilir ('desirable')"
+      ],
+      "law_ir_politics": [
+        "PPLE: AP Calculus tercih edilir ('desirable')"
+      ],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "Resmî IE University transfer-students ve payment-methods sayfalarında AP sınavlarıyla doğrudan 1. sınıf ECTS kredi muafiyeti (credit transfer) tanımlanmamaktadır. Kredi tanıma (maksimum 120 ECTS, %80 müfredat örtüşmesi şartıyla, tanınan kredi başına €300 ücret) yalnızca akredite üniversitelerde alınmış önceki yükseköğretim dersleri için geçerlidir. AP dersleri IE'de kabul sürecinde akademik hazırlık göstergesi ve Fen-Teknoloji/Ekonomi giriş yeterliğini desteklemek için kullanılır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "IE Admissions Test yerine küresel standart sınavlar kabul edilir: SAT min 1300 (kurum kodu: 6293; School of Science & Technology programları için SAT Math alt skor min 700/800 beklenir), ACT min 28 (kurum kodu: 5360), LNAT min 22 (yalnız Hukuk Fakültesi programları için), ayrıca özellikle Science & Technology için OMPT-B veya OMPT-D kabul edilmektedir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "IE University Admissions Test (eski adıyla ieGAT; 24/7 çevrimiçi gözetimli)",
+        "modules_or_topics": "Sadece İngilizce; Numerical Reasoning (12 dk / 37 soru), Verbal Reasoning (12 dk / 49 soru), Deductive Logical Thinking (6 dk), Learning Efficiency (5 dk). Yanlış cevaplar/süre toplam skoru etkiler; resmî hazırlık kursu yoktur. ÖMÜR BOYU YALNIZCA 1 KEZ GİRİLEBİLİR. Başlamak için başvurunun min %25'i ve €150 ücret ödenmelidir. Sonuç adayla paylaşılmaz.",
+        "test_dates": "7/24 isteğe bağlı (machine-proctored); ilgili başvuru turu son tarihine kadar tamamlanması gerekir (toplam 70–90 dk, yönerge/pratiklerle 1,5–2 saat)",
+        "applies_to_programs": "SAT/ACT/LNAT/OMPT sunmayan tüm lisans adayları"
+      },
+      {
+        "exam_name": "IE Mathematics Assessment — School of Science & Technology",
+        "modules_or_topics": "60 dakika; Cebir, Lineer Cebir, Kalkülüs, Geometri, Olasılık & İstatistik",
+        "test_dates": "IE Admissions Test oturumunun parçası olarak (7/24)",
+        "applies_to_programs": "Applied Mathematics, CS & AI, Data & Business Analytics, Environmental Sciences for Sustainability ve bu programların çift diplomaları"
+      },
+      {
+        "exam_name": "IE Mathematics Assessment — BBA, BIE & PPLE",
+        "modules_or_topics": "15 dakika; hesap makinesiz; Cebir ve Kalkülüs temelli nicel akıl yürütme",
+        "test_dates": "IE Admissions Test oturumunun parçası olarak (7/24)",
+        "applies_to_programs": "BBA, Economics (BIE), PPLE ve bu programları içeren çift diplomalar"
+      },
+      {
+        "exam_name": "Kira Talent Online Assessment (Kısa Yazılı + Video)",
+        "modules_or_topics": "Kısa zamanlı yazılı ve video yanıtlarla kişilik, iletişim, İngilizce ifadesi ve motivasyon ölçümü",
+        "test_dates": "Önceki başvuru adımları tamamlandığında davet üzerine",
+        "applies_to_programs": "Tüm lisans adayları"
+      }
+    ],
+    "interview_required": "Seçici / gerektiğinde: Kira Talent çevrimiçi değerlendirmesinin ardından Admissions Committee bazı adayları ek görüşme için Personal Interview'a davet edebilir. IE resmî sayfasına göre mülakata davet edilmek veya edilmemek tek başına olumlu ya da olumsuz bir işaret değildir; bütünsel değerlendirme ihtiyacına bağlıdır."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce yeterlik belgesi (sınav tarihinden itibaren 2 yıl geçerli; kurumlarca doğrudan IE'ye gönderilmeli): TOEFL iBT min 100 (105 önerilir; yeni 1–6 ölçeğinde min 5.0; IE kurum kodu: 3032) | IELTS Academic min 7.0 (7.5 önerilir) | Cambridge C1 Advanced (CAE) veya C2 Proficiency (CPE) | Duolingo English Test min 130.",
+    "rc_english_medium_waiver_accepted": "UNVERIFIED",
+    "local_language_requirement": "Tüm IE lisans programları %100 İngilizce öğretildiği için girişte İspanyolca yeterliği ARANMAZ. Yeni öğrenciler için 2027-2028 itibarıyla ilk 2 yılda başlangıç/orta düzey İspanyolca (Spanish for Beginners / Intermediate Spanish) dersleri öğrenim ücretine dahildir. Bachelor in International Relations ve IR çift diplomalarında zorunlu yabancı dil dersi de harca dahildir.",
+    "notes": "IE resmî metnine göre İngilizce eğitim veren bir ülkede 2 yıldan fazla yaşamış veya eğitimlerinin tamamında (ya da lisenin en az son 2 yılında) 'İngilizce konuşulan bir eğitim sisteminde (American High School, İngilizce IB veya A-Levels gibi)' okumuş adaylar dil sertifikasından muaf olabilir. Ancak İngilizce eğitim veren özel Türk liseleri (Türk MEB müfredatlı) listede açıkça sayılmadığından ve komite her zaman sertifika isteyebileceğinden, adayların IELTS ≥7.0 / TOEFL ≥100 (yeni 5.0) / Duolingo ≥130 / Cambridge C1-C2 belgesi hazırlaması güvenli yaklaşımdır."
+  },
+  "application_process": {
+    "portal": "IE University Online Application Portal (ie.edu) VEYA Common App. İade edilmeyen başvuru ücreti: €150. Başvuru kaydedilip 1 ay içinde tamamlanmalıdır.",
+    "deadlines": [
+      { "round": "2027-2028 Early Round", "date": "18 Eylül 2026", "note": "Karar bildirimi en geç: 23 Ekim 2026" },
+      { "round": "2027-2028 Round 1", "date": "6 Kasım 2026", "note": "Karar bildirimi en geç: 11 Aralık 2026" },
+      { "round": "2027-2028 Round 2", "date": "15 Ocak 2027", "note": "Karar bildirimi en geç: 19 Şubat 2027 (IE Foundation bursları için erken başvuru kritik)" },
+      { "round": "2027-2028 Round 3 (Transfer son tarihi dahil)", "date": "5 Mart 2027", "note": "Karar bildirimi en geç: 23 Nisan 2027 (transfer başvuruları 3. tur sonrası kapanır)" },
+      { "round": "Post-rounds (Rolling / Kontenjana bağlı)", "date": "Mayıs 2027 ve sonrası", "note": "İlk gelen ilk değerlendirilir (first-come, first-served); kontenjanlar azalmış olabilir" },
+      { "round": "2028-2029 Early Round (ön bilgi)", "date": "17 Eylül 2027", "note": "Bir yıl önceden başvuran adaylar kendi döngülerinin Early Round turuna alınır" },
+      { "round": "Homologación / Yasal Kayıt Belge Teslimi", "date": "15 Ekim / 31 Ekim", "note": "Resmî enrollment web sayfasında 15 Ekim, PDF broşürde 31 Ekim yazılıdır; her iki tarihi gözeterek en erken teslim önerilir" },
+      { "round": "İspanya Öğrenci Vizesi (Non-EU)", "date": "Program başlangıcından en az 60 gün önce", "note": "Türkiye'de yetkili İspanya Büyükelçiliği/Konsolosluğu (Ankara/İstanbul) ve BLS International üzerinden başvuru" }
+    ],
+    "reference_letters_count": "1 adet zorunlu tavsiye mektubu (öğretmen/tutor veya bölüm başkanı/müdür yardımcısı/dekan). İsteğe bağlı olarak ek mektup yüklenebilir.",
+    "essays_or_personal_statement": "Online başvuru formunda 'Express Yourself' bölümü (konusu başvuru formu içinde açıklanır). Burs/Financial Aid başvurusu için ayrıca kısa finansal durum ve motivasyon denemesi gerekir (bazı IE Foundation burslarında ek özel essay istenebilir).",
+    "portfolio_or_maker_supplement": "Architecture & Design (Mimarlık, Tasarım, Moda Tasarımı) adayları için başvuru formunda portfolyo özel destekleyici dosya olarak tanıtılmaktadır; ancak zorunlu dosya boyutu/sayfa limiti veya kesin zorunluluk statüsü açık sayfada yayımlanmadığından başvuru portalından doğrulanmalıdır (UNVERIFIED).",
+    "required_documents_checklist": [
+      "IE University Online Application veya Common App formu + €150 iade edilmeyen başvuru ücreti",
+      "Son 2 akademik yılın lise transkriptleri ve mevcut yılın yayımlanmış notları (orijinal dil + İngilizce/İspanyolca/Fransızca/Almanca dışındaki belgeler için İngilizce çeviri; US Diploma için son 3 yıl: 10–12. sınıflar)",
+      "Giriş sınavı: IE Admissions Test (7/24 tek deneme) VEYA SAT ≥1300 (kod 6293; STEM Math ≥700) / ACT ≥28 (kod 5360) / LNAT ≥22 (Hukuk) / OMPT-B veya D (Science & Tech)",
+      "İngilizce yeterlik belgesi (muafiyet yoksa): TOEFL iBT ≥100 (yeni ölçek ≥5.0, kod 3032) / IELTS ≥7.0 / Cambridge C1-C2 / Duolingo ≥130",
+      "1 adet tavsiye mektubu (öğretmen, rehber/danışman veya yönetici)",
+      "Güncel CV (akademik başarılar, deneyimler ve ders dışı etkinlikler)",
+      "Pasaport, kimlik veya NIE kopyası + vesikalık fotoğraf",
+      "'Express Yourself' yanıtı + varsa portfolyo/ödül/sertifikalar (özellikle Architecture & Design için)",
+      "Kira Talent çevrimiçi yazılı/video değerlendirmesi (+ davet edilirse Personal Interview)",
+      "Kabul sonrası kayıt & homologación: Apostilli Türk MEB diploması ve son 2 yıl transkripti + yeminli İspanyolca çeviri + onaylı pasaport sureti (veya geçici volante belgesi) + €3,000 / €5,000 yer ayırtma depozitosu + €1,200 IE Foundation tek seferlik katkı payı",
+      "Vize aşaması (T.C. vatandaşları): En az 60 gün önce ulusal öğrenci vizesi (IPREM 600 €/ay finansal kanıt + tam kapsamlı/repatriation sağlık sigortası + kabul mektubu)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027-2028 resmî ilk yıl öğrenim ücretleri (IE AB ve AB-dışı ayrımı yapmaz; tek fiyat uygulanır; her yıl yıllık güncelleme yapılır): Standart tek lisanslar (Applied Math, Behavior & Social Sciences, Communication & Digital Media, CS & AI, Data & Business Analytics, Economics, Environmental Sciences, Humanities, IR, LL.B., PPLE, Political Science) €27,300/yıl (€455/ECTS) | Architectural Studies, Design, Fashion Design €28,020/yıl (€467/ECTS; Design + Diploma €31,020/yıl) | BBA €29,880/yıl (€498/ECTS) | Global BBA €45,120/yıl (€752/ECTS; IENYC 3+1 son yıl farklılaşabilir) | Çift Diplomalar (5 yıl, sabit 60 ECTS/yıl): BBA tabanlı 8 çift diploma €34,020/yıl (€567/ECTS); Economics+Applied Math, Economics+IR, LL.B.+IR €31,800/yıl (€530/ECTS). Zorunlu ek ilk yıl ücreti: €1,200 tek seferlik IE Foundation Contribution. Yer ayırtma depozitosu: BBA/Global BBA €5,000, diğerleri €3,000 (1. yıl harcından düşülür; koşul sağlanamazsa iade edilir). 2026-2027 kesin arşiv tablosu resmî siteden artık kaldırıldığından UNVERIFIED.",
+    "annual_tuition_eu": "AB-dışı öğrencilerle birebir aynı özel üniversite ücretleri uygulanır (2027-2028: tek lisans €27,300–€29,880, Global BBA €45,120, çift diploma €31,800–€34,020 + tek seferlik €1,200 IE Foundation Contribution).",
+    "estimated_annual_living_cost": "Resmî IE Student Services & Beyond Campus tahminleri: (1) Madrid: paylaşımlı dairede oda €600–1,100/ay, özel öğrenci yurdu €800–1,800/ay, stüdyo/1+1 €800–1,600+/ay; faturalar (elektrik/gaz/su) €100–250/ay, internet/telefon €50–100/ay, market €200–400/ay, toplu taşıma ~€20–55/ay (26 yaş altı Abono Joven indirimli), sağlık sigortası €35–57/ay (toplam yaklaşık €1,000–2,000+/ay ≈ €12,000–24,000/yıl). (2) Segovia (daha ekonomik ve yürünebilir): paylaşımlı oda €400–1,000/ay (living-in-segovia SSS: €400–600/ay), özel yurt €900–2,000/ay (Reyes Católicos kampüs içi, The Village 7 dk yürüme), faturalar €90–215/ay, internet/telefon ~€70/ay, market €200–400/ay, sağlık sigortası €35–57/ay. Not: IE mezunlarının kurduğu Beyond Campus platformu İngilizce sözleşmeli denetimli yurt/daire imkânı sunar.",
+    "visa_blocked_account_or_proof": "İspanya Dışişleri Bakanlığı (exteriores.gob.es) resmî öğrenci vizesi kuralı: Aylık %100 IPREM = €600/ay (12 ay için toplam €7,200; öğrenim ücreti ve dönüş bileti hariçtir, konaklama önceden ödendiyse ilgili tutar düşülebilir). T.C. vatandaşları için başvurular en geç program başlangıcından 60 gün önce Ankara Büyükelçiliği / İstanbul Başkonsolosluğu görev bölgesinde BLS International üzerinden yapılır. Tam kapsamlı ve ülkelerine dönüş (repatriation) teminatlı sağlık sigortası zorunludur (seyahat sigortası geçersiz; IE Adeslas/Cigna/Sanitas anlaşmalı). İspanya'ya varış sonrası NIE/TIE kartı alınır. Kesin 2026/27 vize harç tutarı (BLS/konsolosluk TRY karşılığı) dönemsel değiştiği için UNVERIFIED.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Direct Awards (IE Academic Excellence Award / IE High Potential Award)",
+        "coverage": "Değişken kısmi öğrenim ücreti indirimi (kesin % adayın akademik başarısı ve fon havuzuna göre belirlenir; yenileme kriterleri sağlanırsa tüm lisans boyunca yenilenir)",
+        "criteria": "Otomatik değerlendirme — ayrı burs başvurusu GEREKMEZ; kabul kararıyla birlikte bildirilir. Üst düzey lise ortalaması ve erken tur başvurusu avantaj sağlar (ör. US GPA ~3.9/4.0, IB ~40–43/45, A-Level A* ağırlıklı profil kıyaslama ölçütüdür).",
+        "deadline": "Kabul başvurusuyla eşzamanlı (Early / Round 1–2 önerilir)"
+      },
+      {
+        "name": "IE Awards (Need + Merit)",
+        "coverage": "Öğrenim ücretinin %10–%60 arası (yer ayırtma depozitosunda kullanılamaz; yalnızca harçtan düşülür)",
+        "criteria": "Kabul veya şartlı kabul alındıktan sonra Financial Aid başvurusu + aile gelir/vergi belgeleri + kısa motivasyon/ihtiyaç denemesi; tek seferde en fazla 3 bursa başvurulabilir, en yüksek tutarlı tek burs verilir.",
+        "deadline": "Rolling — program başlangıç tarihine kadar açık (fonlar sınırlı olduğundan erken tur / Şubat sonu öncesi başvuru kritik)"
+      },
+      {
+        "name": "IE Foundation — Parents Young Talented Leaders Scholarship (Full-Ride)",
+        "coverage": "Öğrenim ücretinin %100'ü + yaşam giderleri ve konaklama desteği",
+        "criteria": "Üstün akademik/kişisel başarı + ciddi finansal ihtiyaç; çok seçicidir ve ayrı başvuru/özel essay gerektirir.",
+        "deadline": "Özel son tarih (resmî finansal yardım portalından kontrol edilmelidir — UNVERIFIED)"
+      },
+      {
+        "name": "IE Women in STEM Award / IE Collaboration Award / IE Foundation Partner Bursları",
+        "coverage": "Değişken kısmi veya tam harç desteği (ör. Women in STEM: CS&AI, Data, Applied Math, Env Sci kadın adaylara; Collaboration Award: haftada 3–5 saat kampüs projesi karşılığı destek; IE Foundation genel yılda €50M+ ve öğrencilerin %35'i destekleniyor)",
+        "criteria": "Akademik liyakat + finansal ihtiyaç (+ kategoriye göre kadın/STEM veya alan uyumu); tek burs birleştirme yasağı vardır.",
+        "deadline": "Rolling — program başlangıcından önce (Round 1–2 kabulü sonrası hemen başvuru önerilir)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "IE University 4 yıllık tek lisans veya 5 yıllık çift lisans sunar. Ayrıca Global BBA'da 3+1 IENYC (New York City) yüksek lisans yolu, LL.B.'de King's College London / Northwestern / Fordham / UCLA / Duke / ITAM / LUISS ile LL.B.+LL.M. ortak yolları ve IE mezunlarına lisansüstü programlarda avantajlı kabul imkânı bulunur.",
+  "fit_by_field": {
+    "cs_software": "Güçlü ve %100 İngilizce: Computer Science & Artificial Intelligence, Data & Business Analytics ve Applied Mathematics (tümü Segovia/Madrid, €27,300/yıl) ile BBA çift diplomaları (€34,020 / Economics+Applied Math €31,800). School of Science & Technology için 60 dakikalık matematik sınavı veya SAT Math ≥700 gerekir.",
+    "core_engineering": null,
+    "design_3d_modeling": "Çok güçlü: 5 yıllık Architectural Studies (Segovia, NAAB ICert sertifikalı, Bologna/EHEA akreditasyonlu, €28,020), 4 yıllık Design (Segovia+Madrid; Interior/Product/Visual Comm/Experience diplomaları) ve Fashion Design (€28,020).",
+    "biomedical_bioeng": null,
+    "molecular_compbio": "Moleküler biyoloji, genetik veya biyoinformatik lisansı YOKTUR. En yakın doğa bilimi seçeneği Segovia'daki Bachelor in Environmental Sciences for Sustainability (€27,300/yıl) programıdır.",
+    "medicine_health": null,
+    "econ_business_finance": "IE'nin amiral gemisi alanı: Triple Crown (AACSB/EQUIS/AMBA) akreditasyonlu BBA (€29,880), Madrid–Singapur–Dubai–NYC rotalı Global BBA (€45,120), Economics (€27,300) ve 5 yıllık çift diplomalar (BBA+LL.B., BBA+IR, BBA+CS&AI, BBA+Data vb. €34,020).",
+    "law_ir_politics": "Çok güçlü ve %100 İngilizce: Jean Monnet modüllü LL.B. (Spanish Business Law opsiyonlu + KCL/Northwestern/UCLA vb. LL.M. geçişli), APSIA üyesi International Relations (zorunlu dil ücrete dahil), PPLE ve Political Science (€27,300/yıl) + çift diplomalar.",
+    "psychology_cogsci": "Klasik BSc Psychology (klinik/deneysel psikoloji) lisansı YOKTUR. En yakın seçenek disiplinlerarası Bachelor in Behavior and Social Sciences (€27,300/yıl) programıdır.",
+    "humanities_arts_media": "Mevcut ve %100 İngilizce: Communication and Digital Media, Bachelor in Humanities (€27,300/yıl) ve BBA+Humanities çift diploması (€34,020/yıl)."
+  },
+  "general_notes": {
+    "advantages": [
+      "Tüm lisans ve çift diploma programları %100 İngilizce öğretilir; girişte İspanyolca şartı yoktur ve ilk 2 yıl İspanyolca dersleri öğrenim ücretine dahildir",
+      "YKS veya İspanya devlet üniversitelerindeki UNEDasiss PCE sınavlarına gerek kalmadan kendi başvuru turları (veya Common App) ve SAT/ACT/IE Admissions Test ile kabul imkânı",
+      "80%+ uluslararası öğrenci (140+ ülke); 2027 QS International Students #1 ve Diversity #1; THE Global Employability 2027 #6 Avrupa / #17 dünya",
+      "Triple Crown (AACSB/EQUIS/AMBA) işletme okulu, NAAB ICert sertifikalı 5 yıllık mimarlık, APSIA üyesi Uİ ve KCL/Northwestern/UCLA gibi okullarla LL.B.+LL.M. köprüleri",
+      "Yıllık €50M+ finansal yardım havuzu (öğrencilerin %35'i destekleniyor); %10–%60 IE Awards, otomatik Direct Awards ve sınırlı %100 full-ride IE Foundation bursları"
+    ],
+    "risks_and_traps": [
+      "YÜKSEK MALİYET: Özel üniversite olduğu için AB/AB-dışı ayrımı yoktur; tek lisans €27,300–€45,120/yıl + €1,200 tek seferlik IE Foundation + Madrid/Segovia yaşam gideriyle yıllık toplam bütçe çok yüksektir (yer ayırtma depozitosu €3,000–€5,000 burstan düşülemez!)",
+      "HOMOLOGACIÓN ZORUNLULUĞU: Türk MEB lise diploması İspanya Eğitim Bakanlığı denkliği (Apostil + yeminli İspanyolca çeviri) olmadan kesin kayıt yapılamaz; süreç 3–6 ay sürer ve web (15 Ekim) / PDF (31 Ekim) son tarihleri kaçırılırsa kayıt iptal riski doğar",
+      "TEK DENEME SINAV RİSKİ: IE Admissions Test (ieGAT) ömür boyu yalnızca 1 kez alınabilir; iyi hazırlanılmadıysa SAT (≥1300; STEM Math ≥700) veya ACT (≥28) veya LNAT (≥22) sunmak çok daha kontrollüdür",
+      "YOK ALANLAR & PSİKOLOJİ AYRIMI: Çekirdek Mühendislik (Makine/EE/Havacılık), Biyomedikal Mühendisliği, Moleküler Biyoloji/Genetik, Tıp/Diş/Eczacılık ve klasik BSc Psychology lisansı yoktur",
+      "BURS ZAMANLAMASI: Burs başvurusu yalnızca kabul/şartlı kabul alındıktan sonra açılır ve fonlar rolling dağıtılır; Mayıs sonrası başvurularda hem kontenjan hem burs bütçesi ciddi biçimde daralır",
+      "İNGİLİZCE MUAFİYET BELİRSİZLİĞİ: Türk MEB müfredatlı İngilizce eğitim veren özel liseler muafiyet listesinde açıkça geçmez; kesin güvenlik için sınav belgesi şarttır"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre IE University hedefleyen Türk MEB lisesi (AP sunan) adayları için L11–L12 stratejisi: (1) IE'de Çekirdek Mühendislik, Biyomedikal, Moleküler Biyoloji, Tıp ve klasik Psikoloji bulunmadığını dikkate alarak hedefi İşletme/Ekonomi/Global BBA, CS&AI/Veri/Uygulamalı Matematik, Mimarlık/Tasarım/Moda, Hukuk/Uİ/PPLE/Siyaset, Davranış Bilimleri veya İletişim/Beşeri Bilimler olarak netleştirin. (2) L11–L12 AP seçimi: School of Science & Technology (CS&AI, Data, Applied Math, Env Sci) için AP Calculus AB veya BC + AP Physics / AP Computer Science A / AP Statistics; Ekonomi/BBA/PPLE için AP Calculus; Mimarlık için AP Calculus ve geometri güçlü hazırlık sağlar. (3) Tek deneme hakkı olan IE Admissions Test yerine SAT (≥1300; STEM için Math ≥700/800) veya ACT (≥28) ya da Hukuk için LNAT (≥22) alternatifini L11 sonu/L12 başında değerlendirin. (4) İngilizce muafiyet belirsizliğinden kaçınmak için IELTS ≥7.0 / TOEFL iBT ≥100 (yeni ölçek ≥5.0) / Duolingo ≥130 / Cambridge C1-C2 belgesini hazırlayın. (5) Burs hedefliyorsanız Early Round (Eylül) veya Round 1–2 (Kasım / 15 Ocak) içinde kabul alıp hemen Financial Aid başvurusu yapın; Apostil ve yeminli İspanyolca homologación hazırlıklarını L12 mezuniyetinde bekletmeden planlayın."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sırası (#438 arama dizinlerinde ve QS 2027 #446 topuniversities.com önizlemesinde görünmektedir) canlı resmî topuniversities.com / ie.edu tablolarından bu turda doğrudan çekilemediği için UNVERIFIED olarak işaretlenmiştir; QS Subject 2026 lisans alan sıralamaları da resmî sayfadan doğrulanamadı.",
+    "Resmî ie.edu/university/admission/access-to-university/freshmen-students/ sayfasında Türkiye / Türk MEB lise diploması için ayrı bir ülke kutusu ve sabit not ortalaması eşiği yayımlanmamıştır; Türk adayların yasal erişim kuralı IEU_Requirements_Freshmen_Students.pdf Section C (homologación) ve İspanya Eğitim Bakanlığı genel kurallarından doğrulanmıştır.",
+    "2026-2027 akademik yılı arşiv öğrenim ücretleri güncel payment-methods sayfasında 2027-2028 tablosuyla değiştirilmiş olduğundan kesin rakamlarla teyit edilememiştir (2027-2028 resmî ücret tablosu eksiksiz doğrulanmıştır).",
+    "Homologación belge teslim son tarihi resmî enrollment web sayfasında '15 Ekim', resmî IEU_Requirements_Freshmen_Students.pdf broşüründe ise '31 Ekim' olarak iki farklı tarihte geçmektedir; kesin son tarih kabul danışmanından teyit edilmelidir.",
+    "Architecture & Design (Architectural Studies, Design, Fashion Design) lisans başvurularında portfolyonun kesin zorunluluk durumu ve sayfa/boyut limitleri açık program sayfalarında yayımlanmamıştır; başvuru portalından doğrulanmalıdır.",
+    "IE Foundation — Parents Young Talented Leaders Scholarship özel başvuru son tarihi ve bireysel IE Foundation burslarının kesin %/tarih listesi (scholarship-list sayfası dinamik istemci taraflı yüklendiği için) tam olarak çekilememiştir.",
+    "AP Seminar / AP Research (AP Capstone) derslerinin kabul değerlendirmesinde nasıl sayıldığına dair resmî yazılı politika yayımlanmamıştır.",
+    "İngilizce eğitim veren özel Türk liselerinin (Türk MEB müfredatlı) IE İngilizce muafiyetine otomatik girip girmediği açıkça listelenmemiştir (yalnızca 'American High School, IB in English, A-levels' örnekleri yazmaktadır).",
+    "İspanya Ankara Büyükelçiliği ve İstanbul Başkonsolosluğu güncel ulusal öğrenci vizesi harç tutarı (BLS hizmet bedeli ve TRY karşılığı) dönemsel kur değişimi nedeniyle doğrulanamamıştır (IPREM 600 €/ay kuralı doğrulanmıştır)."
+  ],
+  "source_urls": [
+    "https://www.ie.edu/university/about/who-we-are/ie-university-recognition/",
+    "https://www.ie.edu/university/studies/academic-programs/",
+    "https://www.ie.edu/university/studies/dual-degrees/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-business-administration/",
+    "https://www.ie.edu/university/studies/academic-programs/global-bachelor-business-administration/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-economics/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-applied-mathematics/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-computer-science-artificial-intelligence/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-data-business-analytics/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-architectural-studies/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-design/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-in-fashion-design/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-laws/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-international-relations/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-philosophy-politics-law-economics-pple/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-political-science/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-in-behavior-and-social-sciences/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-communication/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-in-humanities/",
+    "https://www.ie.edu/university/studies/academic-programs/bachelor-environmental-sciences-sustainability/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-bachelor-business-administration-laws/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-business-administration-international-relations/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-computer-science-and-artificial-intelligence/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-data-and-business-analytics/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-design/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-fashion-design/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-bachelor-political-science/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-business-administration-bachelor-in-humanities/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-economics-applied-mathematics/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-in-economics-international-relations/",
+    "https://www.ie.edu/university/studies/academic-programs/dual-degree-bachelor-laws-international-relations/",
+    "https://www.ie.edu/university/admission/",
+    "https://www.ie.edu/university/admission/admission-process/",
+    "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+    "https://www.ie.edu/university/admission/admission-process/admissions-test/",
+    "https://www.ie.edu/university/admission/admission-process/application-form/",
+    "https://www.ie.edu/university/admission/admission-process/committee-decision/",
+    "https://www.ie.edu/university/admission/online-assessment-personal-interview/",
+    "https://www.ie.edu/university/admission/access-to-university/",
+    "https://www.ie.edu/university/admission/access-to-university/freshmen-students/",
+    "https://www.ie.edu/university/admission/access-to-university/transfer-students/",
+    "https://www.ie.edu/university/admission/enrollment/",
+    "https://www.ie.edu/university/admission/payment-methods/",
+    "https://static.ie.edu/marketing/web/IEU/IEU_Requirements_Freshmen_Students.pdf",
+    "https://www.ie.edu/financial-aid/",
+    "https://www.ie.edu/financial-aid/undergraduate/awardsandscholarships/",
+    "https://www.ie.edu/financial-aid/undergraduate/how-to-apply/",
+    "https://www.ie.edu/financial-aid/undergraduate/frequently-asked-questions/",
+    "https://www.ie.edu/financial-aid/undergraduate/loans/",
+    "https://www.ie.edu/ie-foundation/our-pillars/scholarships-and-talent-development/",
+    "https://www.ie.edu/student-services/undergraduate/non-european-students/",
+    "https://www.ie.edu/student-services/living-in-madrid/",
+    "https://www.ie.edu/student-services/living-in-segovia/",
+    "https://unedasiss.uned.es/home",
+    "https://www.educacionfpydeportes.gob.es/mc/convalidacion-homologacion/convalidacion-no-universitaria/informacion-especifica-paises.html",
+    "https://www.exteriores.gob.es/Embajadas/ankara/es/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+  ],
+  "verified_date": "2026-12-21"
+}

@@ -802,7 +802,7 @@
       "country": "İspanya",
       "region": "EU",
       "official_domain": "ie.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "law_ir_politics",
@@ -810,8 +810,8 @@
         "cs_software",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: İşletme, Hukuk, Mimarlık, Veri/CS & burslar"
+      "verified_date": "2026-12-21",
+      "notes": "28 program (17 tek + 11 çift diploma, tümü %100 EN, Madrid/Segovia), 56 canlı resmî URL, 9 doğrulama boşluğu. Genel QS 2026 UNVERIFIED (uzman kurum; QS 2027 #446 dizin). YKS/PCE yok; Türk 12 yıllık MEB diploması için İspanya homologación zorunlu. ieGAT (ömür boyu tek deneme) veya SAT >=1300 / ACT >=28 / LNAT >=22 / OMPT-B/D + Kira Talent + mülakat. AP zorunlu değil, ECTS muafiyeti yok (Calc AB/BC kabul). 2027-28 harç (AB/AB-dışı aynı): tek lisans 27.300–29.880 EUR (Global BBA 45.120), çift diploma 31.800–34.020 EUR + 1.200 EUR IE Foundation. Yıllık 50M+ EUR burs (%35 öğrenci). IELTS >=7.0 / TOEFL >=100 (yeni >=5.0); vize IPREM 600 EUR/ay."
     },
     {
       "order": 50,
@@ -820,15 +820,15 @@
       "country": "İtalya",
       "region": "EU",
       "official_domain": "unimi.it",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "cs_software",
         "law_ir_politics",
         "econ_business_finance"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: IMS İngilizce Tıp (IMAT), AI & Sosyal Bilimler"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #276 (QS 2027 #270; Life Sciences & Medicine #76 ve Medicine #65 İtalya #1). 30 program, 27 resmî URL, 6 doğrulama boşluğu. IMAT IMS (6 yıl EN): 2026/27 kontenjan 60 AB + 15 AB-dışı, sınav 29 Eyl 2026 (AB-dışı tek seçim kuralı). İtalyanca Tıp semestre aperto/filtro reformunda. EN lisanslar: ortak Artificial Intelligence (UniPv+UniMi+UniMiB; AB-dışı yalnız SAT >=979), IPLE (CEnT-S, 25 AB-dışı), Economics: Behavior Data & Policy (CEnT-S, 15 AB-dışı), ACCW (25 AB-dışı). Türk diploması + YKS + CIMEA/DoV şart; AP YKS yerine geçmez. 2026/27 Türkiye Grup B sabit ~1.086–1.340 EUR/yıl veya ISEE-Parificato <=30k muafiyet; DSU Lombardia (8.248 EUR'ya kadar). Vize kanıtı 10.179,85 EUR/yıl."
     },
     {
       "order": 51,
@@ -837,14 +837,14 @@
       "country": "İtalya",
       "region": "EU",
       "official_domain": "unipv.it",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "cs_software",
         "biomedical_bioeng"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Harvey İngilizce Tıp (IMAT), AI & Biyomühendislik"
+      "verified_date": "2026-12-21",
+      "notes": "30 program, 40 resmî URL, 8 doğrulama boşluğu (QS 2026 UNVERIFIED; QS 2027 #395). IMAT Harvey Tıp (6 yıl EN): 2026/27 kontenjan 103 AB + 35 AB-dışı + 5 Marco Polo, sınav 29 Eyl 2026 (AB-dışı tek seçim). İtalyanca Golgi Tıp semestre aperto/filtro. EN lisanslar: ortak AI (UniPv+UniMi+UniMiB; AB-dışı SAT >=979), Social Sciences for Global Challenges, Physical Sciences for Innovative Technologies. Türk diploması + YKS + CIMEA/DoV şart; AP yalnız ABD diploması rotasında. 2027/28 açık erişim AB-dışı çağrıları: 12–18 Kas 2026 & 12–20 Oca 2027 (35 EUR). Türkiye Bracket 2 sabit 1.020–1.520 EUR/yıl veya ISEE <=32k No-Tax. EDiSU Pavia (8.248 EUR'ya kadar) ve Collegi di Merito (Borromeo, Ghislieri, Nuovo, Santa Caterina)."
     },
     {
       "order": 52,

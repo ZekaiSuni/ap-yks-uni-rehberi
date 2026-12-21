@@ -1,0 +1,676 @@
+{
+  "id": "eu_pavia",
+  "university_name": "University of Pavia (Università degli Studi di Pavia)",
+  "country": "İtalya",
+  "region": "EU",
+  "official_domain": "unipv.it",
+  "academic_year_checked": "2026-2027 ve 2027-2028 akademik yılları (açık erişim 2027-2028 başvuru takvimi; kısıtlı erişim/IMAT/AI/EDiSU/Collegi di Merito için güncel 2026-2027 resmî kılavuzları)",
+  "qs_2026_overall": "UNVERIFIED (güncel resmî unipv.it duyurusunda QS World University Rankings 2027: #395 dünya, İtalya #10 ve devlet genel üniversiteleri arasında #7 olarak yayımlanmıştır; 2026 kesin sırası resmî unipv.it arşivinden teyit edilmelidir)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (resmî unipv.it QS 2027 duyurusunda 'Citations by Faculty' göstergesinde İtalya #4 olarak öne çıkmıştır; 2026 QS by Subject alt sıralamaları resmî unipv.it kaynağından ayrıca doğrulanmalıdır)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Artificial Intelligence",
+      "ucas_or_program_code": "L-31 (Inter-university: UniPv + UniMi + UniMiB)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "UniPv (idari merkez) + University of Milan (UniMi) + University of Milano-Bicocca (UniMiB) ortak İngilizce lisans programı",
+        "2026-2027 kontenjan yapısı: toplam ~180 kontenjan — AB-dışı yurt dışı ikametli (vizeye tabi) 45 kontenjan + Marco Polo 5 kontenjan + AB/İtalya'da ikamet eden ~130 kontenjan",
+        "AB-dışı yurt dışı ikametli adaylar: geçerli SAT puanı zorunlu (resmî minimum eşik SAT ≥ 979/1600; rekabetçi sıralama yapılır)",
+        "AB ve İtalya'da ikamet eden adaylar: CEnT-S (veya geçiş dönemi kurallarına göre geçerli English TOLC-I; önceki kılavuzlarda min 21/50 veya ilgili bölümlerde min 20 normalize puan)",
+        "İngilizce sertifikası ilk yıl kabulü için ayrıca zorunlu değil (resmî kılavuz bazında teyit önerilir); başvurular apply.unipv.eu üzerinden genellikle Nisan–Mayıs penceresinde açılır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/55-discover-our-english-taught-programs"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Ingegneria Elettronica e Informatica",
+      "ucas_or_program_code": "L-8",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Açık erişim (accesso libero); başlangıç hazırlığını ölçmek için CISIA TOLC-I zorunludur (eksik çıkarsa OFA atanır)",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 (CLIQ sertifikası veya CISIA çevrimiçi İtalyanca testi ≥ 54/72) zorunludur"
+      ],
+      "official_program_url": "https://webing.unipv.eu/corsi-di-laurea/lauree-triennali/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Ingegneria Industriale",
+      "ucas_or_program_code": "L-9",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "3 yönelim (curriculum): Energia, Meccanica ve Gestionale (ayrı bir bağımsız BSc Mechanical Engineering veya Aerospace/Chemical Engineering yoktur)",
+        "Açık erişim (accesso libero); CISIA TOLC-I zorunludur (eksik puanlarda OFA); AB-dışı için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://webing.unipv.eu/corsi-di-laurea/lauree-triennali/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Ingegneria Civile e Ambientale",
+      "ucas_or_program_code": "L-7",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Açık erişim (accesso libero); CISIA TOLC-I zorunludur (eksik puanlarda OFA)",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://webing.unipv.eu/corsi-di-laurea/lauree-triennali/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Ingegneria Edile-Architettura",
+      "ucas_or_program_code": "LM-4 c.u.",
+      "degree_type": "Laurea Magistrale a Ciclo Unico (5 yıllık bütünleşik)",
+      "duration_years": 5,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Ulusal kontenjanlı (accesso programmato nazionale); giriş sınavı CISIA TEST-ARCHED (2026-2027: ARCHED@CASA 24 Temmuz 2026 ve yüz yüze 2 Eylül 2026)",
+        "2026-2027 geçici kontenjan: 80 AB/İtalya'da ikamet eden + 5 AB-dışı yurt dışı ikametli + 2 Marco Polo",
+        "UniPv'de bağımsız Endüstriyel/Ürün Tasarımı veya 3B Modelleme lisansı YOKTUR; mimarlık-inşaat mühendisliği odaklı tek bütünleşik program budur",
+        "AB-dışı için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://webing.unipv.eu/immatricolazione/requisiti-di-ammissione/ingegneria-edile-architettura/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Bioingegneria",
+      "ucas_or_program_code": "L-8 / L-9",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Sağlık teknolojileri ve yaşam bilimleri odaklı Biyomühendislik / Biyomedikal Mühendisliği lisansı (Facoltà di Ingegneria)",
+        "Açık erişim (accesso libero); CISIA TOLC-I zorunludur (eksik puanlarda OFA); AB-dışı için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://webing.unipv.eu/corsi-di-laurea/lauree-triennali/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physical Sciences for Innovative Technologies",
+      "ucas_or_program_code": "L-30 (Joint: UniMiB + UniPv)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "University of Milano-Bicocca (UniMiB) ve University of Pavia (UniPv) ortak İngilizce lisans programı (apply.unipv.eu İngilizce programlar listesinde yer alır)",
+        "Kısıtlı/kontenjanlı veya kılavuza bağlı seçim; önceki döngülerde CEnT-S (Matematik, Metin/Veri Akıl Yürütme ve Fizik bölümleri) veya eşdeğer bilim testi kullanılmıştır",
+        "İdari kayıt ve güncel 2027-2028 kontenjan/son tarihleri programın birincil yürütücü üniversitesi (UniMiB/UniPv) ortak çağrısından teyit edilmelidir"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/55-discover-our-english-taught-programs"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biotecnologie",
+      "ucas_or_program_code": "L-2",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Yerel kontenjanlı (accesso programmato locale); giriş testi CISIA TOLC-B",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Scienze Biologiche",
+      "ucas_or_program_code": "L-13",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Yerel kontenjanlı (accesso programmato locale); giriş testi CISIA TOLC-B",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://www.cisiaonline.it/tolc/tolc-b/struttura-della-prova-e-sillabo"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chimica",
+      "ucas_or_program_code": "L-27",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Yerel kontenjanlı (accesso programmato locale; önceki çağrılarda ~105 AB + 3 AB-dışı ölçeğinde); giriş testi CISIA TOLC-S",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://www.cisiaonline.it/tolc/tolc-s/struttura-della-prova-e-sillabo"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Fisica",
+      "ucas_or_program_code": "L-30",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Açık erişim (accesso libero); başlangıç değerlendirmesi için TOLC-S veya TOLC-B (eksik puanlarda OFA)",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://www.cisiaonline.it/tolc/tolc-s/struttura-della-prova-e-sillabo"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Matematica",
+      "ucas_or_program_code": "L-35",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Açık erişim (accesso libero); başlangıç değerlendirmesi için TOLC-S",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://www.cisiaonline.it/tolc/tolc-s/struttura-della-prova-e-sillabo"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine and Surgery (Harvey Course)",
+      "ucas_or_program_code": "LM-41",
+      "degree_type": "Single-Cycle Master's Degree (6 yıllık bütünleşik Tıp)",
+      "duration_years": 6,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Ulusal kontenjanlı (numerus clausus) — IMAT (International Medical Admissions Test; 60 soru, 100 dk, +1.5 doğru / -0.4 yanlış / 0 boş, max 90 puan)",
+        "2026-2027 kontenjanları (resmî UniPv çağrısı): 103 AB/eşdeğer + 35 AB-dışı yurt dışı ikametli + 5 Marco Polo (kullanılmayan Marco Polo yerleri AB-dışı kotasına aktarılır)",
+        "2026 IMAT takvimi: Universitaly kaydı 26 Ağustos–9 Eylül 2026 (15:00 CEST); sınav tarihi 29 Eylül 2026 (DM n. 1005 güncellemesi)",
+        "AB-dışı TEK SEÇİM KURALI: AB-dışı yurt dışı ikametli adaylar Universitaly'de YALNIZ 1 üniversite seçebilir ve sadece o üniversitenin yerel sıralamasında yarışır",
+        "2026-2027 AB-dışı ilk sıralama (26 Ekim 2026) taban puan referansı: resmî kaynaklardan ayrıca teyit edilmesi gereken üçüncü taraf özetlerde ~75.3 (2025-2026: ~73.0); kesin resmî PDF puan eşiği verification_gaps içinde işaretlenmiştir",
+        "Klinik staj ortakları: Policlinico San Matteo, Fondazione Salvatore Maugeri ve Mondino National Neurological Institute; %75 zorunlu devam"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/55-discover-our-english-taught-programs"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicina e Chirurgia (Golgi Course)",
+      "ucas_or_program_code": "LM-41",
+      "degree_type": "Laurea Magistrale a Ciclo Unico (6 yıllık bütünleşik Tıp)",
+      "duration_years": 6,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "İtalyanca Tıp reformu — 'Semestre Aperto / Semestre Filtro' (Legge 26/2025, D.Lgs. 71/2025, DM 941/2026): 2026-2027 için kayıt 16 Temmuz–6 Ağustos 2026 (Universitaly + UniPv StudentOnline), €250 ulusal katkı payı (ISEE ≤ €32,000 için muaf)",
+        "Dersler 1 Eylül 2026'da başlar; eleme sınav dönemleri 10 Aralık 2026 ve 11 Ocak 2027",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 zorunludur (ayrıca AB-dışı kontenjan ve reform ayrıntıları ilgili yılın bakanlık kararnamesiyle teyit edilmelidir)"
+      ],
+      "official_program_url": "https://www.universitaly.it/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Odontoiatria e Protesi Dentaria",
+      "ucas_or_program_code": "LM-46",
+      "degree_type": "Laurea Magistrale a Ciclo Unico (6 yıllık Diş Hekimliği)",
+      "duration_years": 6,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 yıl / 360 CFU; mesleki yeterlik veren bütünleşik diploma (laurea abilitante)",
+        "İtalyanca B2 zorunludur; ulusal erişim/reform kuralları ve AB-dışı kontenjanı güncel MUR/UniPv çağrısından teyit edilmelidir"
+      ],
+      "official_program_url": "https://www.universitaly.it/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Farmacia",
+      "ucas_or_program_code": "LM-13",
+      "degree_type": "Laurea Magistrale a Ciclo Unico (5 yıllık Eczacılık)",
+      "duration_years": 5,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "5 yıl / 300 CFU; zorunlu staj içeren ve eczacılık ruhsatı sağlayan diploma (laurea abilitante)",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Chimica e Tecnologia Farmaceutiche (CTF)",
+      "ucas_or_program_code": "LM-13",
+      "degree_type": "Laurea Magistrale a Ciclo Unico (5 yıllık)",
+      "duration_years": 5,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "5 yıl / 300 CFU; ilaç tasarımı, üretimi, analizi ve tıbbi cihaz/kozmetik odaklı laurea abilitante",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economia",
+      "ucas_or_program_code": "L-33",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Yerel kontenjanlı (accesso programmato locale); giriş testi CISIA TOLC-E (@UNI veya @CASA; İngilizce bölümü hariç minimum puan şartı)",
+        "UniPv'de İngilizce Ekonomi/İşletme lisansı YOKTUR (İngilizce MIBE, MEDIP ve Finance programları yüksek lisans düzeyindedir)",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://www.cisiaonline.it/tolc/tolc-e/struttura-della-prova-e-sillabo"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Management",
+      "ucas_or_program_code": "L-18",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Yerel kontenjanlı (accesso programmato locale); giriş testi CISIA TOLC-E",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://www.cisiaonline.it/tolc/tolc-e/struttura-della-prova-e-sillabo"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Amministrazione e Governance",
+      "ucas_or_program_code": "L-18",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Eski adı Amministrazione, controllo e finanza aziendale; mali yönetim, muhasebe, kontrol ve kurumsal yönetişim odağı",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://www.cisiaonline.it/tolc/tolc-e/struttura-della-prova-e-sillabo"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Social Sciences for Global Challenges",
+      "ucas_or_program_code": "L-16",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tamamen İngilizce disiplinlerarası lisans (180 CFU): siyaset ve sosyal bilimler, hukuk, ekonomi, tarih, istatistik, kamu yönetimi, küresel sağlık ve çevre",
+        "Açık erişim (accesso libero); TOLC istenmez — yalnızca eleme amacı taşımayan genel kültür/mantık-matematik giriş testi uygulanır",
+        "İngilizce B2 yeterliği zorunlu (ör. IELTS min 5.5 / TOEFL iBT min 72 / Cambridge B2 First ve üstü)",
+        "2027-2028 açık erişim takvimi (apply.unipv.eu): vizeye tabi AB-dışı adaylar için 1. pencere 12–18 Kasım 2026 ve 2. pencere 12–20 Ocak 2027 (3.–5. pencereler AB ve İtalya'da ikamet eden adaylar içindir)"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/55-discover-our-english-taught-programs"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Scienze Politiche e delle Relazioni Internazionali",
+      "ucas_or_program_code": "L-36",
+      "degree_type": "Laurea (BA)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Açık erişim (accesso libero); hukuk, ekonomi, tarih, sosyoloji, siyaset bilimi ve yabancı diller içerir",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Giurisprudenza",
+      "ucas_or_program_code": "LMG/01",
+      "degree_type": "Laurea Magistrale a Ciclo Unico (5 yıllık bütünleşik Hukuk)",
+      "duration_years": 5,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "5 yıllık klasik İtalyan Hukuk derecesi (İngilizce LLB YOKTUR)",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Scienze dei Servizi Giuridici",
+      "ucas_or_program_code": "L-14",
+      "degree_type": "Laurea (BA)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "3 yıllık uygulamalı hukuk hizmetleri lisansı",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Scienze e Tecniche Psicologiche",
+      "ucas_or_program_code": "L-24",
+      "degree_type": "Laurea (B.Sc.)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Yerel kontenjanlı (accesso programmato locale); giriş testi CISIA TOLC-PSI (@UNI veya @CASA; önceki kılavuzlarda İngilizce hariç min 18/50 puan)",
+        "TOLC-SU bu program için kabul EDİLMEZ; İngilizce psikoloji programı yalnız yüksek lisans düzeyindedir (MA Psychology, Neuroscience and Human Sciences)",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://www.cisiaonline.it/tolc/tolc-psi/struttura-della-prova-e-sillabo"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Comunicazione, Innovazione, Multimedialità (CIM)",
+      "ucas_or_program_code": "L-20",
+      "degree_type": "Laurea (BA)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Dijital medya, web tasarımı, kurumsal ve kamusal iletişim odaklı bölümlerarası program",
+        "Yerel kontenjanlı (numero programmato): TOLC-SU kabul EDİLMEZ! UniPv'nin kendi çevrimiçi seçme sınavı zorunludur (ilkbahar–yaz sonu arası çoklu pencereler)",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Lettere",
+      "ucas_or_program_code": "L-10",
+      "degree_type": "Laurea (BA)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Dipartimento di Studi Umanistici; filoloji, edebiyat, tarih ve coğrafya odağı",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Filosofia",
+      "ucas_or_program_code": "L-5",
+      "degree_type": "Laurea (BA)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Dipartimento di Studi Umanistici; felsefe tarihi ve çağdaş felsefe",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Lingue e Culture Moderne",
+      "ucas_or_program_code": "L-11",
+      "degree_type": "Laurea (BA)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Yabancı diller ve edebiyatlar",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Musicologia",
+      "ucas_or_program_code": "L-3",
+      "degree_type": "Laurea (BA)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Cremona kampüsündeki Dipartimento di Musicologia e Beni Culturali bünyesinde yürütülür",
+        "AB-dışı yurt dışı ikametli adaylar için İtalyanca B2 şarttır"
+      ],
+      "official_program_url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_YKS_and_12yr_diploma",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "if_fewer_than_12_years_or_missing_eligibility",
+    "minimum_gpa_percent": null,
+    "details": "UniPv'nin ülkeye özgü lisans kayıt kılavuzuna göre (portale.unipv.it) Türkiye'den gelen adayların 12 yıllık ortaöğretim diplomasına (Lise Diploması, Teknik Lise Diploması veya Meslek Lisesi Diploması + teknik lise tamamlama) ve yükseköğretime geçiş sınavını geçmiş olma belgesine (T.C. vatandaşları için YKS; Türk lise diplomasına sahip yabancı uyruklular için YÖS) sahip olması gerekir. Kesin bir sayısal YKS taban puanı/sıralama eşiği UniPv genel sayfasında yayımlanmamıştır (İtalyan MUR genel kuralı uyarınca yükseköğretime geçiş barajının/yeterliğinin sağlanması aranır). 11 yıllık eğitim sisteminden gelenler veya doğrudan kabul şartını sağlamayanlar UniPv Foundation Year programına başvurabilir (2026-2027/2027-2028 ücreti €5,000; İtalyanca muafiyetinde €4,000). Kesin kayıt ve vize aşamasında Türk diploma ve transkriptlerinin apostilli/resmî çevirili olması ve CIMEA Statement of Comparability + Statement of Verification veya İtalyan Büyükelçiliği/Konsolosluğu Declaration of Value (DoV) belgesi sunulması istenir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_for_us_diploma_only_not_substituting_yks",
+    "min_ap_count": "3 AP (yalnız ABD lise diploması rotasında; Harvey Tıp için 3 fen/bilim AP'si)",
+    "min_ap_scores": "3–5/5 (yalnız ABD lise diploması rotasında; Türk MEB diplomasında AP zorunlu değildir)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [
+        "Yalnız ABD lise diploması sunan adaylar için Harvey Tıp (LM-41): 3 fen/bilim alanında AP (3–5/5)"
+      ],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "AP Calculus BC (alt skorlarıyla birlikte) 2 ayrı AP değil YALNIZ 1 AP olarak sayılır (UniPv resmî notu)"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "UniPv'de AP sınavları 1. sınıf kredi/ders muafiyeti için değil, ABD lise diploması sahiplerinde İtalyan 12 yıllık diploma denkliğini ve Harvey Tıp gibi kısıtlı programlarda akademik uygunluğu sağlamak için kullanılır. Standart Türk MEB lise diplomasında AP sınavları YKS yeterlik şartının yerine geçmez; ancak AP fen/matematik dersleri IMAT, SAT, CEnT-S ve TOLC sınavlarına güçlü akademik hazırlık sağlar."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Genel açık erişim lisanslarında SAT/ACT zorunlu değildir. Kritik istisna: AB-dışı yurt dışı ikametli adaylar için İngilizce ortak BSc Artificial Intelligence (L-31) programında geçerli SAT zorunludur (resmî minimum eşik ≥ 979/1600; toplam puan ve sıralama üzerinden rekabetçi alım).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "IMAT (International Medical Admissions Test)",
+        "modules_or_topics": "60 çoktan seçmeli soru, 100 dakika: Reading Skills & General Knowledge (4), Logical Reasoning & Problem Solving (5), Biology (23), Chemistry (15), Physics & Mathematics (13). Puanlama: +1.5 doğru / -0.4 yanlış / 0 boş (max 90 puan).",
+        "test_dates": "2026 döngüsü: Universitaly kaydı 26 Ağustos–9 Eylül 2026 (15:00 CEST); sınav 29 Eylül 2026. AB-dışı adaylar için TEK ÜNİVERSİTE seçimi zorunludur.",
+        "applies_to_programs": "Medicine and Surgery — Harvey Course (EN, LM-41; 35 AB-dışı kontenjan)"
+      },
+      {
+        "exam_name": "Semestre Aperto / Semestre Filtro (İtalyanca Tıp Reformu)",
+        "modules_or_topics": "2025/2026 yasalaşan ulusal reform kapsamında ilk dönem açık dersler + dönem sonu eleme sınavları (Biyoloji, Kimya, Fizik).",
+        "test_dates": "2026-2027: kayıt 16 Temmuz–6 Ağustos 2026 (€250 katkı payı; ISEE ≤ €32,000 muaf); ders başlangıcı 1 Eylül 2026; sınav oturumları 10 Aralık 2026 ve 11 Ocak 2027.",
+        "applies_to_programs": "Medicina e Chirurgia — Golgi Course (IT, LM-41)"
+      },
+      {
+        "exam_name": "SAT (AB-dışı) / CEnT-S & English TOLC-I (AB ve İtalya ikametli)",
+        "modules_or_topics": "CISIA Kasım 2025 itibarıyla English TOLC-I / E / F testlerini tek bir CEnT-S (CISIA English Test-Sciences: 65 soru, 140 dk — Reading 10, Mathematics 15, Reasoning on texts & data 15, Biology 10, Chemistry 10, Physics 5; +1 / -0.25 / 0) sınavında birleştirmiştir. Ortak AI programında AB-dışı yurt dışı ikametli adaylar doğrudan SAT (min 979/1600) ile başvurur.",
+        "test_dates": "AI AB-dışı penceresi genellikle Nisan–Mayıs (apply.unipv.eu); CEnT-S makro dönemleri CISIA takvimine göre yıl içine yayılır.",
+        "applies_to_programs": "BSc Artificial Intelligence (EN, L-31) ve İngilizce bilim programları (Physical Sciences for Innovative Technologies — CEnT-S)"
+      },
+      {
+        "exam_name": "TEST-ARCHED (CISIA)",
+        "modules_or_topics": "Mimarlık ve İnşaat-Mimarlık programları için ulusal test.",
+        "test_dates": "2026-2027: ARCHED@CASA 24 Temmuz 2026 ve yüz yüze 2 Eylül 2026.",
+        "applies_to_programs": "Ingegneria Edile-Architettura (IT, LM-4 c.u.; 5 AB-dışı kontenjan)"
+      },
+      {
+        "exam_name": "İtalyanca CISIA TOLC Testleri (TOLC-I, TOLC-E, TOLC-B, TOLC-S, TOLC-PSI)",
+        "modules_or_topics": "İtalyanca lisanslara göre ayrılır: Mühendislik/Bioingegneria → TOLC-I (açık erişim + OFA); Ekonomi/Management → TOLC-E (kontenjanlı); Biyoteknoloji/Biyoloji → TOLC-B (kontenjanlı); Kimya (kontenjanlı) & Fizik/Matematik (açık) → TOLC-S; Psikoloji → TOLC-PSI (kontenjanlı, min 18/50). Not: CIM (L-20) TOLC-SU kabul etmez, UniPv'nin kendi online sınavını uygular.",
+        "test_dates": "Yıl boyu CISIA @UNI / @CASA tarihleri ve UniPv bölüm çağrıları.",
+        "applies_to_programs": "İlgili İtalyanca lisans programları"
+      },
+      {
+        "exam_name": "Non-selective General Knowledge Test",
+        "modules_or_topics": "Tarih, siyaset ve mantık-matematik becerilerini ölçen elemesiz (non-selective) başlangıç testi.",
+        "test_dates": "Kayıt / çağrı takvimi kapsamında duyurulur.",
+        "applies_to_programs": "BA Social Sciences for Global Challenges (EN, L-16)"
+      }
+    ],
+    "interview_required": "Standart UniPv lisans ve IMAT kabullerinde mülakat yoktur. İstisna: Collegi di Merito (Almo Collegio Borromeo, Collegio Ghislieri, Collegio Nuovo, Collegio Santa Caterina) seçme yarışmalarında yazılı sınavların yanında çevrimiçi sözlü/yetenek mülakatları zorunludur."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce lisans programları (ör. Social Sciences for Global Challenges) için B2 İngilizce yeterliği gerekir; kabul edilen tipik eşikler: IELTS min 5.5, TOEFL iBT min 72 (bazı çağrılarda 46+ kabul edilebilmektedir), Cambridge B2 First (FCE) / C1 Advanced (CAE) / C2 Proficiency (CPE) / Business Vantage (BEC), Trinity ISE II, Pearson PTE Academic 59–75, Oxford Test of English B2 (111–140), LanguageCert International ESOL B2. (BSc Artificial Intelligence ilk yıl girişinde ayrıca İngilizce sertifikası aranmadığı belirtilse de güncel çağrıdan teyit önerilir.)",
+    "rc_english_medium_waiver_accepted": "UNVERIFIED",
+    "local_language_requirement": "Tüm İtalyanca lisans programlarına başvuran AB-dışı yurt dışı ikametli adaylar için en az B2 düzeyinde İtalyanca zorunludur. Kabul edilen muafiyet sertifikaları (CLIQ): CILS, CELI, PLIDA veya Roma Tre B2+. Sertifikası olmayan adaylar CISIA'nın çevrimiçi İtalyanca değerlendirme sınavına (ücret ~€35; geçme eşiği ≥ 54/72; sertifika vermez, yalnızca kabul amaçlıdır) girmek zorundadır.",
+    "notes": "UniPv'nin İngilizce muafiyet kuralına göre, önceki lise eğitiminin 'tamamının' İngilizce verilmiş olması hâlinde haricî sertifika muafiyeti tanınabilir; kısmi dönemler (ör. değişim yılı) kabul edilmez. Ancak Türk MEB müfredatına bağlı İngilizce eğitim veren özel Türk liselerinde Türkçe zorunlu dersler (Türk Dili ve Edebiyatı, Tarih vb.) bulunduğundan, otomatik muafiyetin geçerliliği her aday için admission@unipv.it üzerinden ayrıca teyit edilmelidir; güvenli strateji için IELTS/TOEFL/Cambridge B2 belgesi hazır bulundurulmalıdır."
+  },
+  "application_process": {
+    "portal": "apply.unipv.eu (DreamApply) + vizeye tabi AB-dışı adaylar için zorunlu Universitaly (universitaly.it) ön kayıt portalı + kısıtlı erişim sınavları için StudentOnline / Esse3 / CISIA. Tek dönemde en fazla 3 programa başvurulabilir; her program için €35 iade edilmeyen başvuru ücreti (PagoPA) son tarihten ÖNCE ödenmelidir.",
+    "deadlines": [
+      { "round": "Açık Erişim Programlar — 1. Çağrı (2027-2028)", "date": "12 Kasım – 18 Kasım 2026 (23:59 CET)", "note": "Vizeye tabi AB-dışı adaylar dahil tüm adaylara açık; sonuçlar 18 Aralık 2026; €35 ücret önceden ödenmeli" },
+      { "round": "Açık Erişim Programlar — 2. Çağrı (2027-2028)", "date": "12 Ocak – 20 Ocak 2027 (23:59 CET)", "note": "Vizeye tabi AB-dışı adaylar için 2. ve son ana açık erişim şansı; sonuçlar 25 Şubat 2027" },
+      { "round": "Açık Erişim Programlar — 3. Çağrı (2027-2028)", "date": "12 Mart – 22 Mart 2027 (23:59 CET)", "note": "apply.unipv.eu güncel duyurusuna göre AB adayları ve İtalya'da yasal ikamet izni olan AB-dışı adaylar içindir (sonuç 30 Nisan 2027)" },
+      { "round": "Açık Erişim Programlar — 4. ve 5. Çağrı (2027-2028)", "date": "6–12 Haziran 2027 ve 1–8 Eylül 2027", "note": "Yalnız AB ve İtalya'da ikamet eden AB-dışı adaylar içindir" },
+      { "round": "BSc Artificial Intelligence (AB-dışı SAT rotası)", "date": "Nisan – Mayıs (yıllık çağrı)", "note": "2026-2027 referansı: apply.unipv.eu üzerinde Nisan sonu–Mayıs ortası pencere; sonuçlar Mayıs sonu" },
+      { "round": "Universitaly Ön Kayıt (Vizeye tabi AB-dışı — 2027-2028)", "date": "Açık erişim: 24 Mayıs 2027 | Kısıtlı erişim: 31 Ağustos 2027", "note": "Resmî UniPv rehberi tarihleridir; bölüm bazlı özel çağrılar kontrol edilmelidir" },
+      { "round": "EDiSU Pavia Burs ve Yurt (2026-2027 referansı)", "date": "Yurt + Burs: 4 Ağustos 2026 (15:00) | Sadece Burs: 15 Eylül 2026 (15:00)", "note": "Kesin sıralama 4 Aralık 2026'da yayımlanır" },
+      { "round": "Collegi di Merito (Borromeo / Ghislieri / IUSS — 2026-2027 referansı)", "date": "28 Ağustos 2026 (Ghislieri/IUSS 12:00, Borromeo 16:00)", "note": "Yazılı sınavlar Pavia'da 3 Eylül 2026; çevrimiçi mülakat/sözlü sınavlar 4–11 Eylül 2026" },
+      { "round": "IMAT 2026 (Harvey Course)", "date": "Kayıt: 26 Ağustos – 9 Eylül 2026 (15:00 CEST) | Sınav: 29 Eylül 2026", "note": "AB-dışı adaylar için Universitaly'de tek üniversite seçimi zorunludur" },
+      { "round": "Golgi Tıp (IT) — Semestre Filtro (2026-2027)", "date": "Kayıt: 16 Temmuz – 6 Ağustos 2026", "note": "Sınavlar: 10 Aralık 2026 ve 11 Ocak 2027" }
+    ],
+    "reference_letters_count": "Standart UniPv lisans ve IMAT başvurularında referans mektubu istenmez.",
+    "essays_or_personal_statement": "Standart lisans ve IMAT başvurularında motivasyon mektubu zorunlu değildir; ancak Collegi di Merito (Borromeo, Ghislieri vb.) üst sınıf/uluslararası çağrılarında CV ve motivasyon mektubu istenir.",
+    "portfolio_or_maker_supplement": "Yok (Ingegneria Edile-Architettura dahil giriş sınavı TEST-ARCHED üzerinden yapılır).",
+    "required_documents_checklist": [
+      "apply.unipv.eu çevrimiçi başvuru kaydı + her program için €35 iade edilmeyen başvuru ücreti ödeme dekontu (PagoPA)",
+      "Geçerli pasaport taraması",
+      "Türk MEB Lise Diploması (veya mezuniyet öncesi geçici öğrenim belgesi) — resmî çeviri (İtalyanca/İngilizce/Fransızca/İspanyolca) ve Lahey Apostili",
+      "Lise yıllarına ait tüm not dökümleri / transkriptler (resmî çeviri ile)",
+      "Yükseköğretime geçiş sınavı yeterlik belgesi (T.C. vatandaşları için YKS sonuç belgesi; Türk lise diplomasına sahip yabancılar için YÖS)",
+      "CIMEA Statement of Comparability + Statement of Verification (DiploMe) VEYA İtalyan Büyükelçiliği/Konsolosluğu Declaration of Value (DoV) — kesin kayıt/vize aşaması için",
+      "Gereken programa göre giriş sınavı belgesi: SAT (AI AB-dışı ≥ 979/1600), IMAT kaydı (Harvey), CEnT-S / TOLC / TEST-ARCHED",
+      "Dil yeterlik belgesi: İngilizce programlar için B2 (IELTS 5.5+ / TOEFL iBT 72+ / Cambridge B2+) veya İtalyanca programlar için CLIQ B2 (CILS/CELI/PLIDA/Roma Tre) ya da CISIA İtalyanca testi ≥ 54/72",
+      "Universitaly (universitaly.it) ön kayıt özeti ve Tip D Ulusal Öğrenim Vizesi dosyası (finansal yeterlik, sağlık sigortası, konaklama kanıtı)",
+      "EDiSU Pavia / ISEE Parificato için (isteğe bağlı, ücret indirimi veya burs istendiğinde): apostilli ve İtalyanca çevirili aile nüfus kayıt örneği, gelir belgeleri, 31 Aralık itibarıyla gayrimenkul metrekare/mülkiyet belgesi ve banka/menkul kıymet bakiyeleri"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "İki alternatif sistem vardır (2026-2027 resmî UniPv düzenlemesi): (1) OTOMATİK FLAT-RATE (gelir belgesi verilmezse): Türkiye, Dünya Bankası üst-orta gelir grubunda yer alan Bracket 2 (Fascia 2) kategorisindedir → Beşeri/Sosyal Bilimler alanı €1,020/yıl, Fen/Mühendislik/Tıp alanı €1,520/yıl (4 taksitte ödenir; ilk taksit ~€176 kayıt sırasında). (2) ISEE-PARIFICATO SEÇENEĞİ (yıllık olarak flat-rate'ten çıkıp gerçek aile geliri beyanı): ISEE ≤ €32,000 ise NO-TAX AREA kapsamında tam öğrenim ücreti muafiyeti uygulanır (yalnız Bölgesel Eğitim Hakkı Vergisi €130–€190 + €16 damga pulu ödenir!). Üst gelir dilimlerinde maksimum contributo onnicomprensivo tavanı alana göre ~€3,500–€4,500 düzeyine çıkabilir (2026-2027 kesin maksimum tavan PDF tablosu verification_gaps içinde işaretlenmiştir).",
+    "annual_tuition_eu": "2026-2027: ISEE ≤ €32,000 için tam muafiyet (No-Tax Area: yalnız €130–€160 bölgesel vergi + €16 damga pulu). Bölgesel vergi kademeleri: ISEE ≤ €26,887.93 → €130; ara kademe → €160; üst kademe / ISEE sunmayan → €190.",
+    "estimated_annual_living_cost": "Pavia, Milano'ya kıyasla belirgin şekilde daha ekonomik bir öğrenci şehridir. EDiSU Pavia 12 yurt (1.643 yatak) ve 4 yemekhane işletmektedir; ayrıca özel oda/daire kiralama ve Collegi di Merito seçenekleri mevcuttur. Resmi UniPv aylık toplam yaşam gideri tablosu bu turda çekilemediğinden tahmin yazılmamıştır (UNVERIFIED).",
+    "visa_blocked_account_or_proof": "Almanya'daki gibi bloke hesap şartı yoktur; ancak Tip D öğrenim vizesinde İtalyan Büyükelçiliği/Konsolosluğu önünde geçim gücü (means of subsistence), sağlık sigortası, konaklama ve dönüş imkânı belgelenmelidir. Kesin güncel asgari tutar (yıllık/aylık) İtalya Dışişleri/Konsolosluk güncel duyurusundan teyit edilmelidir.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "EDiSU Pavia Regional Right-to-Study Scholarship (Borsa di Studio)",
+        "coverage": "2026-2027 'fuori sede' (evden uzakta, en az 10 ay kira sözleşmeli) öğrenciler için 1. gelir diliminde toplam €8,248/yıl (€7,419 nakit + günlük 1 ücretsiz yemek ~€830 değerinde); 2. dilimde ~€6,343 nakit + yemek; 3. dilimde ~€5,028 nakit + yemek. EDiSU yurduna yerleşenlerde nakit kısım ~€2,088–€4,479 bandına ayarlanır + ücretsiz barınma ve yemekhane. Ayrıca öğrenim ücreti muafiyeti sağlanır.",
+        "criteria": "İhtiyaç ve başarı temelli: maksimum ISEE UNI ≤ €26,887.93 ve ISPE UNI ≤ €58,452.06 (her iki sınır birlikte sağlanmalı). 2024-2025'te 2.558 burs dağıtılmıştır.",
+        "deadline": "2026-2027 referansı: Yurt + Burs birlikte 4 Ağustos 2026 (15:00) | Sadece Burs 15 Eylül 2026 (15:00) (edisu.pv.it online tek başvuru)"
+      },
+      {
+        "name": "Almo Collegio Borromeo (Collegio di Merito)",
+        "coverage": "Tarihi yatılı liyakat koleji: konaklama, yemek, iç akademik dersler ve mentorluk; ISEE'ye göre kademeli indirim ve düşük gelir eşiğinde (ISEE ≤ €32,000) tam ücret muafiyeti (ücretsiz yurt ve yemek) ile özel araştırma/liyakat bursları.",
+        "criteria": "Lise diplomasında en az 80/100 dengi başarı + IUSS Pavia ortak kamu yarışma sınavı (Pavia'da yüz yüze 2 yazılı + çevrimiçi sözlü/yetenek mülakatları).",
+        "deadline": "2026-2027 referansı: 28 Ağustos 2026 (16:00; IUSS 12:00); yazılı sınav 3 Eylül 2026"
+      },
+      {
+        "name": "Collegio Ghislieri & Collegio Ca' della Paglia (Collegio di Merito)",
+        "coverage": "Tarihi yatılı liyakat koleji: ISEE ≤ €30,000 ve IUSS öğrencisi olan adaylara (EDiSU bursu başvurusu şartıyla) tam ücret muafiyeti (azzeramento della retta); ayrıca uluslararası öğrencilere ve başarılı adaylara yönelik özel burslar (ör. Ca' della Paglia, Tavazzani).",
+        "criteria": "IUSS Pavia ortak kamu yarışma sınavı (3 Eylül 2026 Pavia'da yüz yüze 2 yazılı + 11 Eylül 2026'dan itibaren Microsoft Teams çevrimiçi 2 sözlü) veya uluslararası/üst sınıf çağrıları.",
+        "deadline": "2026-2027 referansı: 28 Ağustos 2026 (12:00)"
+      },
+      {
+        "name": "Collegio Nuovo & Collegio Santa Caterina da Siena (Collegi di Merito — ağırlıkla kız öğrenciler)",
+        "coverage": "Ücretsiz veya indirimli barınma ve yemekli liyakat kolej yerleri (Collegio Nuovo lisansüstünde erkek öğrenci de kabul eder; Santa Caterina bünyesinde Biomedical University Residence bulunur).",
+        "criteria": "IUSS Pavia ile ortaklaşa düzenlenen kamu yarışma sınavı ve/veya başarı-gelir değerlendirmesi.",
+        "deadline": "Genellikle Ağustos sonu (2026-2027 döngüsüyle paralel)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "UniPv'de İngilizce lisans sayısı sınırlıdır (yalnız AI, Social Sciences for Global Challenges, Physical Sciences for Innovative Technologies ve 6 yıllık Harvey Tıp). Buna karşılık üniversite çok güçlü 30 civarı İngilizce program (özellikle yüksek lisans: MSc Computer Engineering, Electrical/Electronic Engineering, Industrial Automation, Civil Engineering for Mitigation of Risk, Economics/Medip, MIBE, Finance, World Politics & International Relations, Molecular Biology and Genetics, Neurobiology, Medical & Pharmaceutical Biotechnologies, Psychology Neuroscience & Human Sciences, Ancient Mediterranean World, Philosophical Knowledge) sunmaktadır. İtalyanca B2 engeli nedeniyle lisansını Türkiye'de veya başka bir İngilizce programda tamamlayan adaylar için güçlü bir MSc köprüsü oluşturur.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü İngilizce seçenek: BSc Artificial Intelligence (UniPv + UniMi + UniMiB ortak derecesi, L-31; AB-dışı 45 kontenjan, SAT ≥ 979/1600). Ayrıca İtalyanca Ingegneria Elettronica e Informatica (L-8, açık erişim + TOLC-I).",
+    "core_engineering": "Tamamı İTALYANCA: Ingegneria Industriale (Energia/Meccanica/Gestionale yönelimli) ve Ingegneria Civile e Ambientale (ikisi de açık erişim + TOLC-I). Bağımsız BSc Aerospace veya Chemical Engineering yoktur.",
+    "design_3d_modeling": "Endüstriyel/3B Ürün Tasarımı lisansı yoktur. Tek ilgili program İtalyanca 5 yıllık bütünleşik Ingegneria Edile-Architettura (LM-4 c.u.; TEST-ARCHED, 5 AB-dışı kontenjan).",
+    "biomedical_bioeng": "İtalyanca Bioingegneria (L-8/L-9, açık erişim + TOLC-I) mevcuttur; İngilizce biyomühendislik lisansı yoktur.",
+    "molecular_compbio": "İngilizce ortak BSc Physical Sciences for Innovative Technologies (UniMiB + UniPv, L-30) dikkat çekicidir. Biotecnologie (L-2, TOLC-B), Scienze Biologiche (L-13, TOLC-B), Chimica (L-27, TOLC-S), Fisica (L-30) ve Matematica (L-35) lisanslarının tamamı İTALYANCA'dır.",
+    "medicine_health": "İtalya'nın en köklü ve rekabetçi İngilizce Tıp programlarından biri: Medicine and Surgery — Harvey Course (LM-41, 6 yıl, IMAT, 2026-2027'de 35 AB-dışı kontenjan, San Matteo hastane kompleksi). İtalyanca Golgi Tıp (Semestre Filtro reformu), Diş Hekimliği (Odontoiatria), Farmacia ve CTF de mevcuttur.",
+    "econ_business_finance": "İngilizce saf Ekonomi/İşletme/Finans lisansı YOKTUR. Economia (L-33, TOLC-E), Management (L-18, TOLC-E) ve Amministrazione e Governance (L-18) İTALYANCA'dır (İngilizce MIBE, MEDIP, Finance yalnız yüksek lisanstır).",
+    "law_ir_politics": "İngilizce disiplinlerarası BA Social Sciences for Global Challenges (L-16, açık erişim, elemesiz test, B2 İngilizce) güçlü bir seçenektir. Klasik Giurisprudenza (5 yıl, LMG/01), Scienze dei Servizi Giuridici (L-14) ve Scienze Politiche e Relazioni Internazionali (L-36) İTALYANCA'dır.",
+    "psychology_cogsci": "Psikoloji lisansı (Scienze e Tecniche Psicologiche, L-24, TOLC-PSI) İTALYANCA'dır. İngilizce psikoloji/sinirbilim eğitimi yalnız yüksek lisansta (MA Psychology, Neuroscience and Human Sciences) sunulur.",
+    "humanities_arts_media": "CIM (L-20, dijital medya/iletişim — kendi online sınavıyla, TOLC-SU kabul edilmez!), Lettere, Filosofia, Lingue e Culture Moderne ve Cremona'daki Musicologia (L-3) lisanslarının tamamı İTALYANCA'dır."
+  },
+  "general_notes": {
+    "advantages": [
+      "Olağanüstü maliyet avantajı: Türkiye Dünya Bankası Bracket 2 flat-rate ile €1,020/yıl (beşeri/sosyal) veya €1,520/yıl (fen/mühendislik/tıp); ISEE-Parificato ile ≤ €32,000 No-Tax Area tam muafiyet!",
+      "EDiSU Pavia bölgesel bursu: 2026-2027 fuori sede 1. dilimde €8,248/yıl (€7,419 nakit + ücretsiz yemek) + harç muafiyeti (ISEE ≤ €26,887.93 & ISPE ≤ €58,452.06)",
+      "Eşsiz tarihi Collegi di Merito ekosistemi (Borromeo, Ghislieri, Nuovo, Santa Caterina): akademik liyakat + IUSS ortak sınavıyla ücretsiz/indirimli yatılı kolej, akademik mentorluk ve güçlü mezun ağı",
+      "Köklü ve prestijli İngilizce Harvey Tıp (LM-41) (35 AB-dışı kontenjan, San Matteo/Maugeri/Mondino klinik altyapısı)",
+      "İtalya'nın ilk ortak İngilizce yapay zekâ lisansı BSc Artificial Intelligence (UniPv + UniMi + UniMiB) ve açık erişimli BA Social Sciences for Global Challenges + BSc Physical Sciences for Innovative Technologies",
+      "apply.unipv.eu başvuru ücreti çok düşük (€35/program); 2027-2028 açık erişim erken pencereleri Kasım 2026 ve Ocak 2027'de açılıyor"
+    ],
+    "risks_and_traps": [
+      "IMAT TEK SEÇİM RİSKİ: AB-dışı yurt dışı ikametli adaylar Universitaly'de yalnızca 1 tıp fakültesi seçebilir; Harvey Pavia son yıllarda yüksek rekabetçi puan bandında kapanmaktadır",
+      "İNGİLİZCE LİSANS SINIRLILIĞI: Ekonomi, Yönetim, Hukuk, Psikoloji, Bioingegneria, Mühendislik, Biyoteknoloji, İletişim (CIM) ve Beşeri Bilimler lisanslarının TAMAMI İTALYANCA'dır (AB-dışı için B2 İtalyanca şartı!)",
+      "AÇIK ERİŞİM PENCERE TUZAĞI: 2027-2028 takviminde 3., 4. ve 5. başvurular yalnızca AB ve İtalya'da ikamet eden adaylar içindir — vizeye tabi T.C. vatandaşları 18 Kasım 2026 (1. çağrı) veya 20 Ocak 2027 (2. çağrı) tarihini kaçırmamalıdır!",
+      "YKS & EVRAK ZİNCİRİ: Türk MEB diplomasında AP sınavları YKS'nin yerine geçmez; apostil + resmî çeviri + CIMEA veya DoV + Universitaly ön kayıt süreci zaman alıcıdır",
+      "CEnT-S / TOLC KARIŞIKLIĞI: CISIA Kasım 2025'te English TOLC-I/E/F yerine CEnT-S'i getirdi; CIM (L-20) ise TOLC-SU kabul etmeyip kendi sınavını yapar; AI AB-dışı rotası ise SAT (≥ 979/1600) ister",
+      "COLLEGI DI MERITO YÜZ YÜZE SINAV: Borromeo ve Ghislieri (IUSS) ortak yazılı sınavları Eylül başında Pavia'da yüz yüze yapılır; ayrıca İtalyanca hâkimiyeti veya uluslararası özel çağrı takvimlerinin takibi gerekir"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre University of Pavia hedefleyen Türk MEB lise diploması sahipleri için L11–L12 yol haritası: (1) Hangi alanı seçerseniz seçin YKS (TYT+AYT) baraj/yeterlik belgesi Türk diploması için zorunludur; AP dersleri YKS'nin yerine geçmez ama güçlü bir akademik hazırlık sağlar. (2) Harvey Tıp (İngilizce) hedefliyorsanız AP Biology, AP Chemistry ve AP Physics/Calculus ile IMAT (özellikle 23 Biyoloji + 15 Kimya + 13 Fizik/Matematik sorusu!) pratiğini paralel yürütün ve AB-dışı tek seçim stratejisini gerçekçi puan hedefiyle belirleyin. (3) BSc Artificial Intelligence (İngilizce, ortak UniPv-UniMi-UniMiB) için L11/L12'de güçlü SAT puanı (resmî eşik 979/1600 olmakla birlikte rekabetçi sıralama için yüksek Math/Total hedefleyin) şarttır. (4) BA Social Sciences for Global Challenges (İngilizce) için Kasım 2026 / Ocak 2027 erken başvuru pencerelerini kaçırmayın ve sınav merkezinde alınmış B2+ İngilizce belgesini (IELTS/TOEFL/Cambridge — Türk MEB liselerinde otomatik muafiyet teyit edilmeden riske girmeyin) hazır tutun. (5) Mühendislik, Bioingegneria, Ekonomi, Hukuk, Psikoloji veya Beşeri Bilimler lisanslarını düşünüyorsanız en az B2 İtalyanca (CILS/CELI/PLIDA/Roma Tre) planlayın; aksi hâlde İngilizce yüksek lisans köprüsünü değerlendirin. (6) Finansal planlamada Türkiye Bracket 2 flat-rate (€1,020–€1,520/yıl) ile ISEE-Parificato (≤ €32,000 No-Tax Area) + EDiSU Pavia bursu belgelerini apostilli ve zamanında hazırlayın."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sırası ve QS by Subject 2026 alt sıralamaları doğrudan resmî unipv.it sayfalarından çekilemedi (unipv.it güncel duyurusu QS 2027 #395 / İtalya #10 verisini göstermektedir; WAF/403-405 nedeniyle ham HTML okunamamıştır).",
+    "IMAT 2026-2027 Harvey Course AB-dışı kesin taban puanı resmî unipv.it PDF sıralama tutanağından doğrudan doğrulanamadı (üçüncü taraf özetlerde ~75.3, 2025-2026 için ~73.0 olarak geçmekte olup kaynak listesine alınmamıştır).",
+    "2026-2027 ISEE-Parificato rejiminde üst gelir dilimindeki maksimum 'contributo onnicomprensivo' kesin Avro tavanı (alana göre ~€3,500–€4,500 bandı) resmî UniPv Ücret Yönetmeliği PDF dosyasından doğrudan okunamadı.",
+    "BSc Physical Sciences for Innovative Technologies (UniMiB + UniPv ortak İngilizce lisansı) için 2027-2028 kesin kontenjan, birincil başvuru portalı ve CEnT-S/TOLC-S güncel taban puanı ortak çağrı metninden ayrıca teyit edilmelidir.",
+    "BSc Artificial Intelligence (L-31) için 2027-2028 kesin bahar başvuru tarihleri ve kontenjanları (2026-2027 referansı: 45 AB-dışı + 5 Marco Polo, SAT ≥ 979/1600) yeni çağrı yayımlandığında doğrulanmalıdır.",
+    "İngilizce eğitim veren özel Türk liselerinden mezun adayların (MEB zorunlu Türkçe dersleri içerdiği için) UniPv'nin 'tamamıyla İngilizce eğitim' muafiyetinden yararlanıp yararlanamayacağı admission@unipv.it üzerinden vaka bazlı teyit edilmelidir.",
+    "AP Calculus AB'nin ve AP Seminar/AP Research derslerinin ABD diploması 3 AP kotasındaki geçerliliği incelenen resmî UniPv özetlerinde açıkça belirtilmemiştir.",
+    "İtalyan Tip D öğrenim vizesi için 2026-2027/2027-2028 güncel asgari yıllık geçim kanıtı tutarı ile UniPv tahmini aylık yaşam gideri tablosu doğrudan resmî Dışişleri/Konsolosluk duyurusundan ayrıca teyit edilmelidir."
+  ],
+  "source_urls": [
+    "https://apply.unipv.eu/",
+    "https://apply.unipv.eu/en_GB/news/new/55-discover-our-english-taught-programs",
+    "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+    "https://apply.unipv.eu/en_GB/news/new/54-applications-calendar-foundation-year-program-2027-28",
+    "https://en.unipv.it/en",
+    "https://en.unipv.it/en/education/bachelors-and-master-degree-programs/degree-programs?access_type=access_type-L",
+    "https://en.unipv.it/en/education/bachelors-and-master-degree-programs/degree-programs?access_type=access_type-P",
+    "https://en.unipv.it/en/education/bachelors-and-master-degree-programs/fees-and-funding",
+    "https://en.unipv.it/en/education/bachelors-and-masters-degree-programs/how-apply/faq-prospective-students",
+    "https://en.unipv.it/sites/sten/files/2026-09/Grafica%20APPLICATION%20CALENDAR%2027-28_accessi%20liberi.pdf",
+    "https://portale.unipv.it/it/didattica/corsi-di-laurea/ammissioni",
+    "https://portale.unipv.it/it/didattica/corsi-di-laurea/ammissioni/iscriversi-ad-un-corso-di-studio-con-titolo-conseguito-allestero/country-specific-document-requirements-bachelor-degree-enrollments",
+    "https://webing.unipv.eu/",
+    "https://webing.unipv.eu/corsi-di-laurea/lauree-triennali/",
+    "https://webing.unipv.eu/corsi-di-laurea/lauree-magistrali-a-ciclo-unico/",
+    "https://webing.unipv.eu/immatricolazione/requisiti-di-ammissione/ingegneria-edile-architettura/",
+    "https://www.edisu.pv.it/",
+    "https://www.edisu.pv.it/en/",
+    "https://www.edisu.pv.it/servizi/borsa-di-studio-ordinaria/",
+    "https://www.edisu.pv.it/servizi/bando-collegi/",
+    "https://www.edisu.pv.it/servizi/i-collegi-edisu/",
+    "https://www.collegioborromeo.it/",
+    "https://www.collegioborromeo.it/concorso-di-ammissione-2026-27/",
+    "https://www.collegioborromeo.it/borse-di-studio/",
+    "https://www.ghislieri.it/",
+    "https://www.ghislieri.it/concorso-di-ammissione-al-collegio-ghislieri/",
+    "https://www.ghislieri.it/internazionale/",
+    "https://www.ghislieri.it/premi-e-borse-di-studio/",
+    "https://collegionuovo.it/",
+    "https://www.collegiosantacaterina.it/",
+    "https://www.cisiaonline.it/",
+    "https://www.cisiaonline.it/cent/cent-s/struttura-della-prova-e-sillabo",
+    "https://www.cisiaonline.it/tolc/tolc-i/struttura-della-prova-e-sillabo",
+    "https://www.cisiaonline.it/tolc/tolc-e/struttura-della-prova-e-sillabo",
+    "https://www.cisiaonline.it/tolc/tolc-b/struttura-della-prova-e-sillabo",
+    "https://www.cisiaonline.it/tolc/tolc-s/struttura-della-prova-e-sillabo",
+    "https://www.cisiaonline.it/tolc/tolc-psi/struttura-della-prova-e-sillabo",
+    "https://www.cisiaonline.it/altri-test/test-arched/struttura-e-sillabo",
+    "https://www.cimea.it/EN/pagina-attestati-di-comparabilita-e-verifica-dei-titoli",
+    "https://www.universitaly.it/"
+  ],
+  "verified_date": "2026-12-21"
+}
