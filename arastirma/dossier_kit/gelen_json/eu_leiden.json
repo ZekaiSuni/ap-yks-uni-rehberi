@@ -1,0 +1,549 @@
+{
+  "id": "eu_leiden",
+  "university_name": "Leiden University (Universiteit Leiden)",
+  "country": "Hollanda",
+  "region": "EU",
+  "official_domain": "universiteitleiden.nl",
+  "academic_year_checked": "2027-2028 akademik yılı (2026-2027 harçları ve geçiş düzenlemeleriyle karşılaştırmalı)",
+  "qs_2026_overall": "UNVERIFIED (resmî universiteitleiden.nl sıralama sayfası 'More Than Our Rank' ilkesi gereği ticari sıralama numarası yayımlamamakta; üçüncü taraf QS 2026 indekslerinde #119 dünya olarak geçmekte, 2025'e göre +22 sıra yükseliş rapor edilmektedir)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (Leiden resmî sıralama sayfasında tekil QS Subject 2026 numaraları paylaşılmamakta; üniversite çok boyutlu CWTS Leiden Ranking Open Edition göstergelerini referans göstermektedir)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Data Science and Artificial Intelligence (BSc)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science (Leiden Institute of Advanced Computer Science - LIACS); 3 yıl / 180 EC; numerus fixus DEĞİL",
+        "Matematik ön koşulu: Hollanda VWO Wiskunde B denkliği (ABD/AP rotasında AP Calculus AB veya BC); eksiklik halinde OMPT-D min %60 veya Boswell-Bèta VWO Mathematics B sertifikası kabul edilir",
+        "Fizik zorunlu ön koşul değildir",
+        "İngilizce: IELTS Academic 6.0 genel + her alt skorda min 6.0 / TOEFL iBT 80 (eski ölçek; her alt skorda 20; 2026 yeni ölçeğe geçiş tablosu kontrol edilmeli) / Cambridge C1 Advanced veya C2 Proficiency 180 (alt skorlar min 169)",
+        "Son tarih: AB-dışı vize adayları 1 Nisan 2027 / AB-EEA 1 Mayıs 2027 (Studielink 1 Ekim 2026'da açılır); zorunlu çevrimiçi matching modülü vardır",
+        "2027-2028 AB-dışı harç: €19,200/yıl (Faculty of Science)"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/data-science-and-artificial-intelligence"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Informatica (Computer Science)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science (LIACS) — ana eğitim dili HOLLANDACA (NT2-II / TUL Advanced / CNaVT Educatief Startbekwaam gerekir; bazı üst düzey dersler ve kaynaklar İngilizcedir)",
+        "Computer Science & Economics gibi Hollandaca ortak/alt izler mevcuttur",
+        "VWO Wiskunde B denkliği gerekir; 2027-2028 AB-dışı harç: €19,200/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedische Wetenschappen (Biomedical Sciences)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca (ileri yıllarda artan İngilizce)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Leiden University Medical Center (LUMC) — resmî eğitim dili HOLLANDACA (ileri sınıflarda İngilizce materyal/ders oranı artar; NT2-II / TUL / CNaVT gerekir)",
+        "İngilizce lisans düzeyinde Biomedical Sciences yoktur (MSc Biomedical Sciences İngilizcedir)",
+        "2027-2028 AB-dışı harç: €19,200/yıl (LUMC Biomedical Sciences); kesin kontenjan ve seçim takvimi (genellikle 15 Ocak numerus fixus) Hollandaca alt sayfadan ayrıca teyit edilmelidir (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Klinische Technologie (Clinical Technology — Joint Degree)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Leiden (LUMC) + TU Delft + Erasmus MC (Medical Delta) ortak derecesi; tıp ve teknoloji kesişimi",
+        "Eğitim dili HOLLANDACA (NT2-II / Hollandaca yeterliği gerekir); İngilizce lisans versiyonu yoktur",
+        "Kesin numerus fixus kontenjanı, başvuru yöneticisi üniversite ve 2027-2028 AB-dışı harç tutarı bu turda teyit edilmedi (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biologie (Biology)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science — eğitim dili HOLLANDACA (NT2-II / TUL Advanced / CNaVT gerekir)",
+        "VWO düzeyinde fen/matematik denkliği istenir; 2027-2028 AB-dışı harç: €19,200/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Natuurkunde (Physics)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science — eğitim dili HOLLANDACA (NT2-II / Hollandaca yeterliği gerekir)",
+        "İleri matematik ve fizik VWO denkliği; 2027-2028 AB-dışı harç: €19,200/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Sterrenkunde (Astronomy)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca (kısmen İngilizce)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science — ilk yıllarda ağırlıklı olarak HOLLANDACA (NT2-II gerekir; uluslararası araştırma ortamı nedeniyle İngilizce kaynak/ders kullanımı yüksektir)",
+        "2027-2028 AB-dışı harç: €19,200/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Molecular Science & Technology (MST — Joint Degree with TU Delft)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Leiden University + TU Delft ortak kimya ve teknoloji lisansı; eğitim dili HOLLANDACA (ders kitapları sıklıkla İngilizce olsa da öğretim Hollandacadır)",
+        "Bio-Farmaceutische Wetenschappen lisansı da Hollandacadır (MSc Bio-Pharmaceutical Sciences İngilizcedir); 2027-2028 kesin ortak derece harcı ayrıca teyit edilmelidir (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Life Science & Technology (LST — Joint Degree with TU Delft)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Leiden University + TU Delft ortak moleküler/hücresel yaşam bilimleri lisansı; eğitim dili HOLLANDACA (MSc Life Science and Technology İngilizcedir)",
+        "2027-2028 kesin ortak derece harcı ve kontenjan durumu ayrıca teyit edilmelidir (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Geneeskunde (Medicine)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Leiden University Medical Center (LUMC) — klinik hasta iletişimi nedeniyle eğitim dili ZORUNLU HOLLANDACA (NT2-II veya TUL Intermediate / CNaVT; İngilizce Tıp lisansı yoktur)",
+        "Numerus fixus (15 Ocak son tarih); kesin kontenjan ve seçim ayrıntıları Hollandaca alt sayfalardan ayrıca teyit edilmelidir (UNVERIFIED)",
+        "2027-2028 AB-dışı harç: €31,400/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economie & Samenleving (Economics and Society)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Leiden'da tam zamanlı İNGİLİZCE Ekonomi, İşletme veya Ekonometri lisansı YOKTUR; bu alanda yalnız Hollandaca 'Economie & Samenleving' lisansı sunulur",
+        "İngilizce olarak ekonomi/kalkınma modülleri yalnız disiplinlerarası programlarda (LUC Global Challenges veya International Studies) seçmeli olarak alınabilir",
+        "2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science: International Relations and Organisations (IRO)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Campus The Hague — NUMERUS FIXUS: toplam 400 kontenjan (merkezi olmayan seçim / sıralama numarası; yılda en fazla 2 NF başvuru hakkından birini kullanır)",
+        "Son tarihler (2027-2028): Studielink 15 Ocak 2027 23:59 CET | uSis portal & belgeler 31 Ocak 2027 | çevrimiçi seçim değerlendirmesi (Şubat ortası) | sıralama sonucu 15 Nisan 2027 (kabul için 14 gün)",
+        "Matematik ön koşulu: VWO denkliği; lise boyunca her yıl matematik alınmış olmalı ve müfredatta olasılık ve istatistik (probability & statistics) bulunmalıdır (eksikse ek matematik sınavı istenebilir)",
+        "İngilizce: IELTS Academic 6.0 genel (alt skorlar min 6.0; teyit: eski TOEFL iBT 80 / alt 20 — 2026 yeni ölçek tablosu uSis'te doğrulanmalı)",
+        "2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "International Studies (BA)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Campus The Hague (Faculty of Humanities) — numerus fixus DEĞİL (kontenjan sınırı ve seçim sıralaması yoktur; 8 dünya bölgesinden biri + bölgesel dil içerir)",
+        "Son tarih: AB-dışı vize adayları 1 Nisan 2027 / AB-EEA 1 Mayıs 2027; zorunlu çevrimiçi matching (studiekeuzecheck) modülü",
+        "İngilizce: IELTS Academic 6.5 genel + her alt skorda min 6.0 / TOEFL iBT 90 (eski ölçek; yeni ölçek 5.0 kontrol edilmeli) / Cambridge C1 180 veya C2 / PTE Academic 66 / LanguageCert Academic 70",
+        "2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Security Studies (BSc)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Governance and Global Affairs (Campus The Hague) — numerus fixus DEĞİL (terör, siber güvenlik, kriz yönetimi ve uluslararası güvenlik)",
+        "Son tarih: AB-dışı vize adayları 1 Nisan 2027 / AB-EEA 1 Mayıs 2027; zorunlu çevrimiçi matching modülü",
+        "İngilizce: Humanities/FGGA standardı (IELTS Academic 6.5 / alt 6.0 vb. — kesin alt skorlar uSis'te teyit edilmelidir)",
+        "2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Rechtsgeleerdheid (Law, LLB)",
+      "ucas_or_program_code": null,
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Leiden Law School — tam zamanlı İNGİLİZCE LLB YOKTUR; lisans düzeyi Hollandacadır (Notarieel Recht ve Fiscaal Recht dahil; NT2-II / TUL Advanced / CNaVT gerekir)",
+        "İngilizce uluslararası hukuk / Avrupa hukuku / hava-uzay hukuku uzmanlıkları yalnız Master (LL.M.) düzeyinde sunulmaktadır",
+        "2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology / International Bachelor in Psychology (BSc)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce ve Hollandaca track",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Social and Behavioural Sciences — NUMERUS FIXUS: 2027-2028 için Hollandaca ve İngilizce track TOPLAM 600 birleşik kontenjan (Dengeli Uluslararasılaşma Yasası / WIB kapsamında ulusal mevzuat gelişmeleri takip edilmelidir)",
+        "Son tarihler (2027-2028): Studielink 15 Ocak 2027 23:59 CET | uSis portal & belgeler 31 Ocak 2027 | sıralama sonucu 15 Nisan 2027 (kabul için 14 gün)",
+        "Seçim formülü: Lise GPA eşiği (ör. >7.5 vs ≤7.5) + Çevrimiçi Bilgi/Beceri Değerlendirmesi (geçti/kaldı) kategorileri içinde kura (drawing of lots) ile sıralama numarası belirlenir",
+        "Matematik ön koşulu: VWO denkliği; lise boyunca düzenli matematik eğitimi alınmış olmalıdır (Türk Genel Lise için sosyal bilimlerde her yıl matematik >%80)",
+        "İngilizce: IELTS Academic 6.0 genel + her alt skorda min 6.0 / TOEFL iBT yeni ölçek min 4.5 (eski ölçek tablosuyla karşılaştırmalı teyit edilmelidir) / Cambridge C1/C2 / PTE / LanguageCert",
+        "2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/psychology"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Liberal Arts and Sciences: Global Challenges (BA/BSc) — Leiden University College The Hague (LUC)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA / BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Seçmeli, konutlu (residential) uluslararası honours koleji (~200 kontenjan/yıl; Anna van Buerenplein, Lahey). Major seçenekleri arasında International Justice, Earth Energy & Sustainability, Global Public Health vb. bulunur",
+        "Son tarihler: Early Bird 1 Aralık (vize, burs ve erken karar için önerilir) | Regular (nihai) 15 Mart (Studielink + uSis birlikte tamamlanmalı; ulusal 2 numerus fixus sınırından ayrı bir seçmeli süreçtir)",
+        "Kabul belgeleri: transkript, Motivation Form, LUC Form, 1 referans mektubu; uygun adaylara çevrimiçi değerlendirme/ön ders daveti",
+        "Türk Lise Diploması (LUC): yüksek akademik profil gerekir (genellikle Diploma Notu min 8.5, hiçbir not 8.0 altı olmamalı); ABD/AP rotasında GPA min 3.5 + 3 AP (4–5) veya 4 AP (3–5) ve matematik için AP Calculus AB/BC min 3 önerilir",
+        "İngilizce (LUC yüksek eşik): IELTS Academic 7.0 (alt skorlar min 6.0) / TOEFL iBT 100 (eski ölçek, alt skorlar min 20; yeni 2026 ölçek tablosu kontrol edilmeli) / Cambridge C1/C2 185 (alt skorlar min 169)",
+        "2027-2028 AB-dışı harç: €21,120/yıl (€18,050 baz kurumsal + €3,070 LUC küçük ölçekli eğitim ek ücreti) + 1. ve 2. yılda garantili kampüs stüdyosu (~€800–850/ay, huurtoeslag kira yardımına uygun)"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Urban Studies (BA)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Campus The Hague — numerus fixus DEĞİL (sürdürülebilir, çok kültürlü, güvenli ve sağlıklı şehir temaları)",
+        "Son tarih: AB-dışı 1 Nisan 2027 / AB-EEA 1 Mayıs 2027; zorunlu çevrimiçi matching modülü",
+        "İngilizce: IELTS Academic 6.5 (alt 6.0) / TOEFL iBT 90 (eski) / Cambridge C1 180 / PTE 66 / LanguageCert 70; 2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Arts, Media and Society (BA)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Humanities (Leiden) — Sanat Tarihi lisansı altında İngilizce uzmanlaşma; numerus fixus DEĞİL",
+        "Son tarih: AB-dışı 1 Nisan 2027 / AB-EEA 1 Mayıs 2027; zorunlu matching modülü",
+        "İngilizce: IELTS Academic 6.5 (alt 6.0) / TOEFL iBT 90 (eski) / Cambridge C1 180 / PTE 66 / LanguageCert 70; 2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Archaeology (BA)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Archaeology — çekirdek müfredat İngilizce; numerus fixus DEĞİL",
+        "Son tarih: AB-dışı 1 Nisan 2027 / AB-EEA 1 Mayıs 2027",
+        "2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Philosophy: Global and Comparative Perspectives (BA)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Humanities — Batı ve Batı-dışı felsefe geleneklerini birleştiren İngilizce track; numerus fixus DEĞİL",
+        "Son tarih: AB-dışı 1 Nisan 2027 / AB-EEA 1 Mayıs 2027",
+        "2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Linguistics (BA)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce (seçili uzmanlıklar)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Humanities — Language and Cognition ve Comparative Indo-European Linguistics gibi tam İngilizce uzmanlık izleri mevcut; numerus fixus DEĞİL",
+        "Son tarih: AB-dışı 1 Nisan 2027 / AB-EEA 1 Mayıs 2027",
+        "2027-2028 AB-dışı harç: €14,700/yıl"
+      ],
+      "official_program_url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_by_diploma_and_program - Türk 4 yıllık Genel Lise Diploması (Diploma Puanı min %80) doğrudan değerlendirmeye alınır; sosyal bilimler için her yıl matematik >%80 şartı vardır. LUC için daha yüksek akademik eşik (genellikle 8.5/10 ortalama, 8.0 altı not olmaması) aranır. Meslek, Teknik ve İmam-Hatip Lisesi diplomaları tek başına kabul edilmez (üniversite sonuçları / YKS gerekir).",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "case_by_case_if_insufficient - Açık Öğretim Lisesi (%80+) bireysel değerlendirilir ve bazen HBO ilk yıl (propaedeuse) önerilebilir. VWO Matematik B gibi ders eksiklikleri OMPT-D (%60) veya Boswell-Bèta sertifikasıyla tamamlanabilir.",
+    "minimum_gpa_percent": "Genel Lise Diploması: min %80 (sosyal bilimlerde her yıl matematik >%80). LUC: ~8.5/10 ortalama (hiçbir ders 8.0 altı değil). ABD Lise Diploması / AP rotası: min 3.5/4.0 GPA.",
+    "details": "İki değerlendirme rotası ayrılır: (1) Türk Ulusal Lise Diploması (Genel Lise): Diploma Puanı min %80; sosyal bilimlerde tüm yıllarda matematik >%80; fen/sayısal programlarda VWO düzeyinde fen/matematik denkliği (eksikse CCVX / Boswell-Bèta / DSAI için OMPT-D ≥%60). Meslek/Teknik/İmam-Hatip diplomaları yalnız üniversite sonuçlarıyla (YKS/yerleşim) değerlendirilir. (2) ABD Lise Diploması + College Board AP rotası: College Preparatory program + min 3.5/4.0 GPA + 3 AP (skor 4–5) VEYA 4 AP (skor 3–5). (3) Asgari şartları sağlamak özellikle seçmeli/numerus fixus programlarda (LUC, Psychology, IRO) otomatik kabul garantisi vermez. (4) Notlar/dersler yetersizse istisnai olarak SAT (>1300) veya ACT (>28) değerlendirmeye sunulabilir (Kabul Ofisi takdirinde)."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_and_mandatory_for_us_diploma_track - ABD Lise Diploması rotasında College Board AP zorunludur; Türk Genel Lise Diploması sahipleri için AP yerine doğrudan %80+ diploma puanı ve VWO konu denkliği esastır (ancak AP dersleri/sınavları kantitatif ve akademik hazırlığı güçlendirmek için değerlendirilir).",
+    "min_ap_count": "ABD Lise Diploması rotasında: 3 AP (her biri 4–5) VEYA 4 AP (her biri 3–5) genel akademik derslerde (+ min 3.5/4.0 GPA).",
+    "min_ap_scores": "3 AP için min 4/5 (4–5 aralığı) VEYA 4 AP için min 3/5 (3–5 aralığı); DSAI ve STEM programlarında ilgili AP dersleri zorunlu/beklenir; LUC için AP Calculus AB/BC min 3/5 matematik hazırlığını destekler.",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Data Science & AI (ABD/AP rotası): AP Calculus AB veya BC (VWO Wiskunde B denkliği için kritik; yoksa OMPT-D ≥%60 veya Boswell-Bèta)"
+      ],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [
+        "Biomedische Wetenschappen ve Klinische Technologie Hollandacadır; ABD/AP rotasında ilgili AP Calculus AB/BC + Biyoloji/Kimya/Fizik gerekir (kesin tablo ayrıca doğrulanmalıdır - UNVERIFIED)"
+      ],
+      "molecular_compbio": [
+        "Biologie, Natuurkunde, Sterrenkunde, MST ve LST ağırlıklı Hollandacadır; ABD/AP rotasında AP Calculus AB/BC ve ilgili AP fen dersleri gerekir (UNVERIFIED)"
+      ],
+      "medicine_health": [
+        "Geneeskunde Hollandacadır; AP Calculus AB/BC + fen kombinasyonları VWO denkliği açısından incelenir (UNVERIFIED)"
+      ],
+      "econ_business_finance": [
+        "Tam zamanlı İngilizce Ekonomi/İşletme lisansı yoktur; Economie & Samenleving Hollandacadır"
+      ],
+      "law_ir_politics": [
+        "IRO: lise boyunca her yıl matematik + olasılık/istatistik şartı (AP Statistics / AP Calculus avantajlı); belirli bir zorunlu AP listesi yoktur",
+        "International Studies & Security Studies: genel AP akademik dersler (3×4-5 veya 4×3-5)"
+      ],
+      "psychology_cogsci": [
+        "Psychology (IBP): lise boyunca düzenli matematik şartı (istatistik ağırlıklı); genel AP akademik dersler (3×4-5 veya 4×3-5)"
+      ],
+      "humanities_arts_media": [
+        "LUC (Global Challenges): AP Calculus AB veya BC min 3/5 matematik hazırlık koşulu için önerilir/destekleyicidir + genel akademik AP'ler (3×4-5 veya 4×3-5)"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Studio Art (kabul edilmez)",
+      "AP Capstone (kabul edilmez)",
+      "AP Research (kabul edilmez)",
+      "AP Seminar (kabul edilmez)",
+      "Career Kickstart programı kapsamındaki AP sınavları (kabul edilmez)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Leiden University'de College Board AP sınavları üniversite kredisi (ECTS), 1. sınıf ders muafiyeti veya ileri sınıftan başlama (advanced standing) SAĞLAMAZ; AP yalnız kabul ve ön koşul (ör. VWO matematik) denkliği içindir. Kredi transferi/muafiyet yalnız akredite bir yükseköğretim kurumunda alınan üniversite düzeyindeki dersler için Sınav Kurulu (Board of Examiners) kararıyla değerlendirilir (LUC'de azami 30 ECTS)."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Standart giriş şartı değildir; ancak Türk Lise Diploması notları veya ders içeriği yetersiz kalırsa istisnai olarak SAT (>1300) veya ACT (composite >28) sonuçları Kabul Ofisi tarafından ek kanıt olarak değerlendirilebilir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "OMPT-D / Boswell-Bèta VWO Mathematics B",
+        "modules_or_topics": "Data Science and Artificial Intelligence (BSc) için VWO Wiskunde B denkliği eksikse OMPT-D min %60 veya Boswell-Bèta sertifikası",
+        "test_dates": "Başvuru takvimi içinde (AB-dışı 1 Nisan / AB 1 Mayıs öncesi) tamamlanmalıdır",
+        "applies_to_programs": "Data Science and Artificial Intelligence (ve benzeri VWO Wiskunde B eksikliği olan fen programları)"
+      },
+      {
+        "exam_name": "Psychology Online Assessment (Numerus Fixus Seçimi)",
+        "modules_or_topics": "GPA eşiği + çevrimiçi bilgi/beceri testi kategorileri içinde kura (drawing of lots) ile sıralama numarası üretilir",
+        "test_dates": "15 Ocak Studielink / 31 Ocak uSis başvurusu sonrası; sıralama sonuçları 15 Nisan 2027",
+        "applies_to_programs": "Psychology / International Bachelor in Psychology (600 birleşik kontenjan)"
+      },
+      {
+        "exam_name": "IRO Online Assessment (Numerus Fixus Seçimi)",
+        "modules_or_topics": "Siyaset bilimi/uluslararası ilişkiler odaklı çevrimiçi değerlendirme ve akademik profil puanlaması",
+        "test_dates": "15 Ocak Studielink / 31 Ocak uSis sonrası (Şubat ortası çevrimiçi değerlendirme); sıralama sonuçları 15 Nisan 2027",
+        "applies_to_programs": "Political Science: International Relations and Organisations (400 kontenjan)"
+      }
+    ],
+    "interview_required": "Standart lisans programlarında (DSAI, IRO, Psychology, International Studies, Security Studies vb.) mülakat yoktur. LUC'de (Liberal Arts & Sciences) uygun görülen adaylar çevrimiçi ön değerlendirme/örnek ders gibi ek seçim adımlarına davet edilebilir."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Programa göre kademelidir (sonuçlar en fazla 2 yıllık ve tek oturumdan alınmış olmalıdır): (1) IELTS 6.0 seviyesi (DSAI, IRO, Psychology): IELTS Academic 6.0 genel + her alt skorda min 6.0 | TOEFL iBT 80 (eski ölçek, alt 20; Psychology için yeni 2026 ölçeğinde 4.5 referansı yayımlanmış olup güncel TOEFL dönüşüm tablosu uSis'ten kontrol edilmelidir) | Cambridge C1 Advanced / C2 Proficiency 180 (alt 169). (2) IELTS 6.5 seviyesi (International Studies, Security Studies, Urban Studies, Arts Media & Society, Humanities): IELTS Academic 6.5 (alt 6.0) | TOEFL iBT 90 (eski ölçek, alt 22; yeni ölçek 5.0 referansı) | Cambridge C1 Advanced 180 veya C2 Proficiency | PTE Academic 66 | LanguageCert Academic 70 (Test Centre). (3) LUC (Liberal Arts & Sciences): IELTS Academic 7.0 (alt 6.0) | TOEFL iBT 100 (eski ölçek, alt 20) | Cambridge C1/C2 185 (alt 169). YASAKLI FORMATLAR: IELTS General, IELTS Academic Online ve TOEFL iBT Home Edition (yerel güvenli olmayan kapanmalar hariç), TOEFL MyBest, TOEFL Essentials ve TOEFL ITP kabul EDİLMEZ.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "İngilizce lisanslar için Hollandaca gerekmez. Hollandaca lisanslar (Rechtsgeleerdheid, Geneeskunde, Biomedische Wetenschappen, Informatica, Economie & Samenleving, Biologie, Natuurkunde, Sterrenkunde, MST, LST, Klinische Technologie) için Hollandaca yeterliği şarttır: NT2-II (Science ve LUMC), TUL Intermediate (LUMC Medicine ve Bio-Farmaceutische Wetenschappen), TUL Advanced (tüm fakülteler) veya CNaVT Educatief Startbekwaam / Professioneel (tüm fakülteler).",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden alınan Türk MEB Lise Diploması Leiden'da İngilizce sınav muafiyeti SAĞLAMAZ. Muafiyet yalnız ABD, UK, İrlanda, Yeni Zelanda, Avustralya, Kanada (Fransızca programlar hariç), Singapur, Güney Afrika, Malta diplomaları, Hollanda VWO, İngilizce IB veya uygun Alman Abitur (İngilizce son yıl) gibi tanımlı durumlarda geçerlidir."
+  },
+  "application_process": {
+    "portal": "Studielink (ulusal Hollanda portalı) + uSis (Leiden University başvuru portalı). Başvuru ücreti: Hollanda-dışı diploma sahipleri için €100 (iade edilmez; tek ödeme aynı akademik yılda 3 programa kadar geçerlidir). Hollanda yasaları gereği yılda en fazla 2 numerus fixus programa başvurulabilir.",
+    "deadlines": [
+      { "round": "Studielink Başvuru Açılışı", "date": "1 Ekim 2026", "note": "2027-2028 akademik yılı için tüm programlar" },
+      { "round": "LUC — Early Bird", "date": "1 Aralık 2026", "note": "Vize ihtiyacı olan adaylar ve erken karar için önerilir" },
+      { "round": "Numerus Fixus — Psychology (600) & IRO (400)", "date": "Studielink: 15 Ocak 2027 23:59 CET | uSis belgeler: 31 Ocak 2027", "note": "Sıralama numarası 15 Nisan 2027; teklif kabulü için 14 gün" },
+      { "round": "LUC — Regular (Nihai)", "date": "15 Mart 2027", "note": "Hem Studielink hem uSis eksiksiz tamamlanmalı" },
+      { "round": "Standart AB-dışı (DSAI, International Studies, Security Studies, Urban Studies, Arts Media & Society, Archaeology, Philosophy, Linguistics)", "date": "1 Nisan 2027", "note": "Vize/oturum izni gerektiren adaylar için" },
+      { "round": "Standart AB-EEA", "date": "1 Mayıs 2027", "note": "Zorunlu çevrimiçi matching modülü tamamlanmalı" },
+      { "round": "Vize / Oturum İzni (MVV) & Finansal Kanıt (uSis)", "date": "1 Haziran 2027 (Eylül girişi)", "note": "Şubat girişi (varsa) için 1 Aralık" }
+    ],
+    "reference_letters_count": "Standart lisans başvurularında (DSAI, IRO, Psychology, International Studies vb.) referans mektubu gerekmez. LUC (Liberal Arts & Sciences) için 1 adet referans mektubu zorunludur.",
+    "essays_or_personal_statement": "LUC için Motivation Form ve LUC Form zorunludur; diğer standart ve numerus fixus lisanslarında ayrıntılı motivasyon mektubu yerine çevrimiçi seçim testleri (Psychology/IRO) veya matching modülleri uygulanır.",
+    "portfolio_or_maker_supplement": "Yok",
+    "required_documents_checklist": [
+      "Studielink kaydı + uSis portal başvurusu ve €100 iade edilmeyen başvuru ücreti (en fazla 3 program için geçerli)",
+      "Geçerli pasaport kopyası (AB-dışı vize/oturum adayı)",
+      "Türk Lise transkripti ve (mezuniyet sonrası) onaylı diploma + resmî İngilizce/Hollandaca tercüme",
+      "Varsa College Board AP resmi sınav skorları (ABD Lise Diploması rotası için zorunlu; SAT/ACT yalnız ek değerlendirme gerekiyorsa)",
+      "İngilizce yeterlik belgesi (sınav merkezinde alınmış IELTS Academic / TOEFL iBT / Cambridge / PTE Academic / LanguageCert Academic; ≤2 yıl eski)",
+      "Matematik denkliği belgesi (gerekiyorsa DSAI için OMPT-D ≥%60 veya Boswell-Bèta Wiskunde B)",
+      "Programa özgü ekler: LUC için Motivation Form + LUC Form + 1 referans mektubu; IRO/Psychology için çevrimiçi seçim değerlendirmesi; standart programlarda zorunlu matching modülü",
+      "Vize aşaması (1 Haziran'a kadar): IND yaşam gideri kanıtı (2027 normu €1,167.64/ay × 12) + IND başvuru ücreti (€254) + ilk yıl harç ödemesi"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027-2028 resmî AB-dışı kurumsal harçlar: Humanities, Archaeology, Governance & Global Affairs, Law ve Social & Behavioural Sciences (IRO, International Studies, Security Studies, Psychology, Urban Studies, Arts Media & Society vb.) €14,700/yıl. Faculty of Science (DSAI, Biology, Physics, Astronomy, Computer Science) €19,200/yıl. LUMC Biomedical Sciences €19,200/yıl. LUMC Medicine (Geneeskunde, Hollandaca) €31,400/yıl. LUC The Hague (Liberal Arts & Sciences) €21,120/yıl (€18,050 baz kurumsal + €3,070 LUC ek ücreti).",
+    "annual_tuition_eu": "Yasal ücret (Statutory, AB/EEA/İsviçre/Surinam ilk lisans): 2026-2027 €2,694/yıl → 2027-2028 €2,771/yıl. LUC AB/EEA toplamı 2027-2028: €5,841/yıl (€2,771 + €3,070 LUC ek ücreti).",
+    "estimated_annual_living_cost": "IND 2027 eğitim yaşam normu €1,167.64/ay (€14,011.68/yıl; 2026: €1,130.77/ay = €13,569.24/yıl). Leiden'ın yayımladığı kılavuz yaşam gideri referansı ~€1,150/ay (~€13,800/yıl). KONUT: Standart uluslararası öğrenciler için konut GARANTİLİ DEĞİLDİR (DUWO/PLAZA kontenjanları hızla dolar). İSTİSNA (LUC): 1. ve 2. sınıf LUC öğrencileri için Anna van Buerenplein (Lahey) kampüsünde garantili eşyalı tek kişilik stüdyo vardır (~€800–850/ay; gelir kriterlerine göre huurtoeslag kira yardımı alınabilir).",
+    "visa_blocked_account_or_proof": "MVV / oturum izni için IND 2027 resmi eğitim standardı €1,167.64/ay (12 ay = €14,011.68; Leiden portalında ~€1,150/ay = €13,800 referans olarak gösterilir — güncel yıllık endeksleme uSis'ten takip edilmelidir) + standart IND ücreti €254 + öğrenim ücreti ödemesi. Kanıt: Leiden'a iade edilebilir banka transferi, onaylı kişisel banka hesap dökümü veya resmî burs mektubu. Son tarih Eylül girişi için 1 Haziran.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Leiden University Excellence Scholarship (LExS)",
+        "coverage": "YALNIZ MASTER (Yüksek Lisans) — kısmi harç indirimi (€10,000, €15,000 veya yasal ücret üstü tamamı). Lisans öğrencilerine AÇIK DEĞİLDİR.",
+        "criteria": "Tam zamanlı Master öğrencisi olan AB-dışı adaylar (Lisans için geçersiz)",
+        "deadline": "Lisans için uygun değil"
+      },
+      {
+        "name": "NL Scholarship (Incoming — Bachelor)",
+        "coverage": "2026-2027 ve 2027-2028 akademik yıllarında Leiden University'de gelen (incoming) uluslararası lisans öğrencileri için MEVCUT DEĞİLDİR (Leiden yalnız mevcut öğrencilerin AB-dışı değişim/staj hareketliliği için 'NL Scholarship Outgoing' sunar).",
+        "criteria": "2026-27 / 2027-28 lisans başvurularına kapalı",
+        "deadline": "Son tarih yok (kapalı)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Leiden'da Law (Rechtsgeleerdheid), Medicine, Biomedical Sciences, Bio-Pharmaceutical Sciences, Life Science & Technology ve Computer Science (Informatica) lisans düzeyinde HOLLANDACA iken; Master (LL.M. / MSc) düzeyinde çok sayıda seçkin İNGİLİZCE program (Computer Science, Biomedical Sciences, Bio-Pharmaceutical Sciences, Life Science & Technology, Public International Law, European Law, Air and Space Law vb.) ve AB-dışı LExS bursu mevcuttur.",
+  "fit_by_field": {
+    "cs_software": "İngilizce BSc Data Science and Artificial Intelligence (3y, €19,200/yıl, numerus fixus DEĞİL, 1 Nisan AB-dışı) güçlü bir seçenektir; VWO Matematik B (AP Calc AB/BC veya OMPT-D %60) ister. Klasik Computer Science (Informatica) lisansı ise yalnız Hollandaca'dır.",
+    "core_engineering": null,
+    "design_3d_modeling": null,
+    "biomedical_bioeng": "Biomedische Wetenschappen ve Klinische Technologie (TU Delft & Erasmus MC ortak) mevcuttur ancak ikisi de HOLLANDACA'dır ve İngilizce lisans versiyonu yoktur.",
+    "molecular_compbio": "Biologie, Natuurkunde, Sterrenkunde, MST ve LST (TU Delft ortak) güçlü araştırma bölümleridir ancak lisans eğitim dilleri HOLLANDACA'dır (İngilizce seçenekler Master düzeyindedir).",
+    "medicine_health": "LUMC bünyesinde Geneeskunde (Medicine) mevcuttur ancak zorunlu HOLLANDACA (NT2-II/TUL/CNaVT), numerus fixus ve yüksek AB-dışı harç (€31,400/yıl) gerektirir.",
+    "econ_business_finance": "Leiden'da tam zamanlı İngilizce Ekonomi, İşletme veya Ekonometri lisansı YOKTUR (Economie & Samenleving Hollandacadır). Ekonomi/işletme odaklı adaylar için EUR veya UvA daha uygundur; Leiden'da ekonomi dersleri yalnız LUC/International Studies içinde seçmeli/disiplinlerarası olarak alınabilir.",
+    "law_ir_politics": "Lahey yerleşkesi sayesinde Leiden'ın en güçlü uluslararası alanı: IRO (İngilizce, numerus fixus 400, 15 Ocak), International Studies (İngilizce, NF değil, 1 Nisan) ve Security Studies (İngilizce, NF değil, 1 Nisan). Klasik Hukuk (LLB) ise yalnız Hollandaca'dır (İngilizce hukuk yalnız LL.M. Master düzeyinde!).",
+    "psychology_cogsci": "International Bachelor in Psychology (BSc, EN & NL birleşik 600 kontenjan, 15 Ocak numerus fixus, GPA + çevrimiçi değerlendirme + kura). IELTS 6.0 eşiği rakiplerine kıyasla daha erişilebilirdir; WIB yasası kaynaklı gelecek yıl dil kotası değişiklikleri izlenmelidir.",
+    "humanities_arts_media": "Çok zengin İngilizce yelpaze: LUC The Hague (Liberal Arts & Sciences honours, €21,120 + garantili kampüs stüdyosu, 1 Aralık / 15 Mart), Urban Studies, Arts Media & Society, Archaeology, Philosophy: Global and Comparative Perspectives ve Linguistics uzmanlıkları (tümü NF değil, 1 Nisan AB-dışı)."
+  },
+  "general_notes": {
+    "advantages": [
+      "Uluslararası ilişkiler, güvenlik, küresel yönetişim ve beşeri bilimlerde Lahey (diplomasi merkezi) konumlu çok güçlü İngilizce lisans portföyü (IRO, International Studies, Security Studies, Urban Studies, LUC)",
+      "İngilizce BSc Data Science and Artificial Intelligence (numerus fixus değil, 1 Nisan AB-dışı) ile AI/veri biliminde kaliteli erişim",
+      "Standart AB-dışı harçlar (sosyal/beşeri €14,700; fen €19,200) UK/ABD üniversitelerine göre çok daha ulaşılabilir",
+      "Türk Genel Lise Diploması (%80+) ve ABD/AP rotası (3 AP 4–5 veya 4 AP 3–5 + 3.5 GPA) net; YKS zorunluluğu yok",
+      "LUC The Hague'da ilk 2 yıl garantili kampüs içi stüdyo konut ve huurtoeslag (kira yardımı) imkânı",
+      "Psychology, IRO ve DSAI için IELTS 6.0 (alt 6.0) eşiği EUR/UvA gibi bazı Hollanda rakiplerinden daha erişilebilir",
+      "Tek €100 başvuru ücretiyle aynı yıl 3 programa başvuru hakkı"
+    ],
+    "risks_and_traps": [
+      "BURS YOKLUĞU (ÇOK KRİTİK): AB-dışı lisans öğrencileri için Leiden'da ne LExS (yalnız Master!) ne de NL Scholarship incoming (2026-27 ve 2027-28 için kapalı!) mevcuttur — tam kendi finansmanı veya dış burs şarttır",
+      "KONUT KRİZİ: LUC dışındaki tüm programlarda konut GARANTİLİ DEĞİLDİR; DUWO/PLAZA kontenjanları hızla tükenir",
+      "NUMERUS FIXUS VE 15 OCAK TUZAĞI: Hollanda genelinde yılda en fazla 2 numerus fixus programa başvurulabilir. IRO (400) ve Psychology (600 birleşik) için 15 Ocak Studielink + 31 Ocak uSis tamamlanmalıdır",
+      "AP TUZAĞI: AP Seminar, AP Research, AP Capstone, AP Studio Art ve Career Kickstart AP'leri KABUL EDİLMEZ; AP sınavları üniversitede ECTS kredisi/1. sınıf muafiyeti sağlamaz",
+      "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liselerinden alınan diploma muafiyet sağlamaz; Online IELTS/TOEFL Home/MyBest/Essentials kabul edilmez",
+      "EKSİK İNGİLİZCE ALANLAR: Klasik Mühendislik, Mimarlık/3B, İngilizce Ekonomi/İşletme, İngilizce Hukuk (LLB), İngilizce Tıp, İngilizce Biyomedikal/Moleküler Bilimler ve İngilizce Computer Science (DSAI hariç) Leiden'da YOKTUR",
+      "PSİKOLOJİDE YASA (WIB) RİSKİ: Hollanda Dengeli Uluslararasılaşma Yasası kapsamında gelecek yıllarda İngilizce Psikoloji kontenjanı/track yapısı değişebilir — her başvuru döngüsünde yeniden kontrol edilmelidir",
+      "LUC MALİYETİ: 2027-2028 AB-dışı €21,120 harç + ~€800–850/ay konut ile standart fakültelerden (~€14,700) belirgin biçimde pahalıdır"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Leiden hedefleyen adaylar için L11–L12 stratejisi: (1) DSAI hedefleniyorsa L11–L12'de AP Calculus AB veya BC mutlaka alınmalıdır (eksikse OMPT-D ≥%60 / Boswell-Bèta planlanmalı; fizik şart değil). (2) IRO ve Psychology için lise boyunca her yıl matematik (özellikle olasılık/istatistik — AP Statistics faydalı; Türk Genel Lise rotasında matematik >%80/yıl) korunmalıdır. (3) ABD/AP rotası kullanılacaksa AP Seminar, AP Research, AP Capstone ve AP Studio Art'ı geçerli 3–4 AP sayısına katmayın; en az 3 AP'de 4–5 (veya 4 AP'de 3–5) ve yüksek GPA (≥3.5/4.0; LUC için daha yüksek) hedefleyin. (4) IELTS Academic (LUC için 7.0/alt 6.0; Humanities için 6.5/alt 6.0; DSAI/IRO/Psikoloji için 6.0/alt 6.0) sınav merkezinde önceden alınmalıdır. (5) Başvuru bütçesinde LExS ve NL Scholarship lisans için OLMADIĞINDAN yıllık €29,000–€35,000+ (LUC için daha yüksek) öz kaynak/dış burs planlaması yapılmalı ve 1 Haziran vize fon kanıtı tarihi kaçırılmamalıdır. (6) Çekirdek Mühendislik, Mimarlık, İngilizce Ekonomi/İşletme, İngilizce Tıp, İngilizce Biyomedikal/Moleküler Bilimler veya İngilizce LLB hedefleyenler alternatif üniversiteler (TU Delft, EUR, UvA, İtalya/İngiltere vb.) eklemelidir."
+  },
+  "verification_gaps": [
+    "universiteitleiden.nl sitesi otomatik HTTP isteklerini WAF/bot korumasıyla engellediğinden içerikler resmî alan adlarının arama motoru indeksindeki güncel sayfaları ve ind.nl verileri üzerinden doğrulanmıştır",
+    "QS World University Rankings 2026 ve QS Subject 2026 numaraları Leiden'ın resmî sıralama sayfasında bilinçli olarak yayımlanmadığından ('More Than Our Rank') #119 genel sıra üçüncü taraf indekslerden görülmüş ve UNVERIFIED olarak işaretlenmiştir",
+    "2026-2027 (önceki yıl) AB-dışı kurumsal harç tablosunun tüm fakülte ayrımları tam liste olarak değil ağırlıklı 2027-2028 tutarlarıyla birlikte teyit edilmiştir; geçiş karşılaştırması için Tuition Fee Calculator kontrol edilmelidir",
+    "21 Ocak 2026 sonrası yeni TOEFL iBT (1–6) ölçeği dönüşüm tablosunun tüm Leiden fakülteleri (DSAI, IRO, International Studies, LUC) için kesin minimum puanları uSis/dil şartları sayfasında ayrıca doğrulanmalıdır",
+    "Hollandaca lisans programları (Geneeskunde, Biomedische Wetenschappen, Klinische Technologie, MST, LST) için kesin numerus fixus kontenjanları, 2027-2028 TU Delft ortak derece harçları ve kesin seçim takvimleri ayrıca teyit edilmelidir",
+    "Leiden University College (LUC) için Türk Lise Diploması + AP hibrit dosyalarda kesin GPA/AP skor alt sınırı ve yıllık konut/huurtoeslag güncel 2027 rakamları uSis üzerinden doğrulanmalıdır",
+    "WIB (Dengeli Uluslararasılaşma Yasası) kapsamında 2027-2028 sonrası Psychology İngilizce track statüsü ve kontenjanı her başvuru döngüsünde yeniden kontrol edilmelidir",
+    "IND yaşam standardı Leiden sayfasında yuvarlatılmış ~€1,150/ay (€13,800/yıl), ind.nl 2027 normunda ise €1,167.64/ay (€14,011.68/yıl) ve vize ücreti €254 olarak görülmektedir; 2027 yaz vize penceresindeki kesin fatura tutarı uSis üzerinden takip edilmelidir"
+  ],
+  "source_urls": [
+    "https://www.universiteitleiden.nl/en/about-us/facts-and-figures/rankings",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/data-science-and-artificial-intelligence",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/psychology",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/security-studies",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/urban-studies",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/arts-media-and-society",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/archaeology",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/philosophy",
+    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/linguistics",
+    "https://www.universiteitleiden.nl/en/education/admission-and-application/bachelors",
+    "https://www.universiteitleiden.nl/en/education/admission-and-application/bachelors/admission-requirements",
+    "https://www.universiteitleiden.nl/en/education/admission-and-application/bachelors/application-deadlines",
+    "https://www.universiteitleiden.nl/en/education/admission-and-application/bachelors/tuition-fee",
+    "https://www.universiteitleiden.nl/en/scholarships",
+    "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "https://www.universiteitleiden.nl/en/scholarships/sea/nl-scholarship",
+    "https://www.universiteitleiden.nl/en/education/international-students/prepare-your-stay/housing",
+    "https://www.universiteitleiden.nl/en/education/international-students/prepare-your-stay/visa-and-residence-permit",
+    "https://ind.nl/en/required-amounts-income-requirements",
+    "https://www.studyinnl.org/finances/nl-scholarship",
+    "https://www.studielink.nl/"
+  ],
+  "verified_date": "2026-12-21"
+}

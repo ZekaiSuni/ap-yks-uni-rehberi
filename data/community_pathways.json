@@ -1168,5 +1168,139 @@
       "L11–L12'de en az 4 bağımsız çekirdek AP (AP Calculus AB veya BC ≥4 zorunlu) + IELTS/TOEFL tamamlayın.",
       "Econometrics & OR için OMPT-D (>%75) hazırlığını L12 sonbaharında planlayın; konut başvurularını erken başlatın."
     ]
+  },
+  {
+    "id": "comm_eu_uva_amsterdam",
+    "dossierId": "eu_uva",
+    "region": "EU",
+    "country": "Hollanda",
+    "university": "University of Amsterdam (UvA)",
+    "program": "EBE / BA / Psychology (NF) / PPLE / CommSci / CompSocSci / AUC",
+    "qsRankLabel": "QS 2026 #53 • Media #1",
+    "qsRankNumeric": 53,
+    "title": "UvA Amsterdam — İletişim (#1), Psikoloji (#9), Ekonomi, PPLE & AUC",
+    "degreeDuration": "3 Yıl • İngilizce (Fen/Tıp/Hukuk Hollandaca)",
+    "tuitionBand": "moderate",
+    "tuitionLabel": "AB-dışı €15.730–€21.240/yıl (2027/28 EN; FNWI NL €21.900, Tıp €34.500) • AB €2.771",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["econ_business_finance", "psychology_cogsci", "humanities_arts_media", "law_ir_politics", "cs_software_modeling"],
+    "examplePrograms": [
+      "NF (15 Oca): EBE EN (550 yer), BA EN (500 yer), Psychology EN (270 — tek deneme!), PolSci EN (325)",
+      "Seçmeli: PPLE (1 Şub) • AUC Liberal Arts & Sciences (1 Ara / 1 Şub / 1 May)",
+      "EN veri/sosyal alternatifler: Business Analytics (€15.730), Computational Social Science (€21.240), Global CommSci"
+    ],
+    "requiredExams": [
+      "Türk Diploması: YKS gerekmez; VWO denkliği için en az 4 farklı AP (min 3/5) + AP Calc AB/BC ≥4 + GPA ≥B/77",
+      "AP Art & Design/Music Theory hariç; AP Calc AB+BC birlikte yalnız 1 ders sayılır",
+      "IELTS 6.5/6.0 (PPLE & AUC 7.0) — İngilizce eğitim veren özel Türk liseleri muaf değil"
+    ],
+    "deadlineNote": "NF: 15 Ocak 2027 • PPLE: 1 Şubat • FEB AMS bursu: 1 Mart • Standart AB-dışı: 1 Nisan",
+    "sourceNote": "Resmî uva.nl / pple.uva.nl / auc.nl (53 canlı URL, 2027/28 harçlar) + QS 2026 (#53) doğrulandı.",
+    "rules": {
+      "minCoreAp": 4,
+      "minGpa": 77,
+      "budgetGate": "moderate"
+    },
+    "advantages": [
+      "QS Subject 2026 Communication & Media Studies #1, Psychology #9; YKS şartı olmadan 4 AP rotası.",
+      "AUC kampüsünde 3 yıl DUWO yurdu garantili; AB vatandaşlığında €2.771 statutory harç."
+    ],
+    "risks": [
+      "Tüm FNWI fen/bilişim lisansları (CS, AI, Bio, Biomed), Medicine ve klasik Law yalnız Hollandaca!",
+      "Psychology EN ömür boyu tek deneme hakkına sahiptir ve Amsterdam'da ciddi konut krizi vardır."
+    ],
+    "bridgeActions": [
+      "L11–L12'de en az 4 bağımsız AP (AP Calculus AB veya BC ≥4) ve IELTS 6.5–7.0 hazırlığını tamamlayın.",
+      "Yılda en fazla 2 Hollanda NF hakkınızı dikkatli seçin; PPLE/AUC gibi NF-dışı seçmelileri yedekleyin."
+    ]
+  },
+  {
+    "id": "comm_eu_leiden_nl",
+    "dossierId": "eu_leiden",
+    "region": "EU",
+    "country": "Hollanda",
+    "university": "Leiden University",
+    "program": "IRO (NF) / Psychology (NF) / DSAI / LUC The Hague / Security & Int. Studies",
+    "qsRankLabel": "NL Klasik • Lahey & Leiden",
+    "qsRankNumeric": 119,
+    "title": "Leiden — IRO Lahey, DSAI, Psikoloji, Güvenlik & LUC (Genel Lise %80 / AP)",
+    "degreeDuration": "3 Yıl • İngilizce (Tıp/Hukuk/CS Hollandaca)",
+    "tuitionBand": "moderate",
+    "tuitionLabel": "AB-dışı €14.700–€19.200/yıl (2027/28; LUC €21.120, Tıp NL €31.400) • AB €2.771",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["law_ir_politics", "psychology_cogsci", "humanities_arts_media", "cs_software_modeling"],
+    "examplePrograms": [
+      "NF (15 Oca): IRO Lahey (400 yer EN) • Psychology (600 yer EN+NL birleşik)",
+      "EN NF-dışı: Data Science & AI (BSc), International Studies, Security Studies, Urban Studies, Arts Media & Society",
+      "LUC The Hague (Liberal Arts & Sciences — Early Bird 1 Ara / Regular 15 Mar, ilk 2 yıl garantili yurt)"
+    ],
+    "requiredExams": [
+      "Türk 4 yıllık Genel Lise Diploması min %80 (sosyal bilimlerde her yıl mat >%80; YKS gerekmez)",
+      "ABD/AP rotası: 3.5 GPA + 3 AP (4–5) veya 4 AP (3–5); AP Seminar/Research/Capstone hariç",
+      "IELTS: DSAI/IRO/Psych 6.0/6.0 • Int./Security/Urban/Humanities 6.5/6.0 • LUC 7.0/6.0"
+    ],
+    "deadlineNote": "LUC Early: 1 Ara • NF (IRO, Psych): 15 Oca • LUC Regular: 15 Mar • AB-dışı: 1 Nis",
+    "sourceNote": "Resmî universiteitleiden.nl / ind.nl (24 kaynak, 2027/28 harçlar) doğrulandı. QS 2026 UNVERIFIED.",
+    "rules": {
+      "minGpa": 80,
+      "budgetGate": "moderate"
+    },
+    "advantages": [
+      "Türk genel lise diplomasıyla %80+ ortalama üzerinden (YKS ve AP şartı olmadan!) doğrudan değerlendirme imkânı.",
+      "Lahey'de uluslararası kurumlara komşu IRO, Security Studies ve ilk 2 yıl garantili stüdyo yurtlu LUC."
+    ],
+    "risks": [
+      "Tıp, Hukuk (LLB), Biyomedikal, CS, LST/MST lisansları yalnız Hollandaca; mühendislik/mimarlık yok.",
+      "LExS yalnız Master içindir ve NL Scholarship (Bachelor) 2026–2028 yıllarında Leiden'da kapalıdır."
+    ],
+    "bridgeActions": [
+      "L11–L12 genel ortalamanızı ≥%80 (LUC için ≥%85) ve matematik notunuzu >%80 bandında koruyun.",
+      "DSAI için AP Calculus AB/BC veya OMPT-D ≥%60 planlayın; IELTS belgenizi L12 kışında tamamlayın."
+    ]
+  },
+  {
+    "id": "comm_eu_hsg_stgallen",
+    "dossierId": "eu_hsg",
+    "region": "EU",
+    "country": "İsviçre",
+    "university": "University of St. Gallen (HSG)",
+    "program": "BBWL (İşletme) / BVWL (Ekonomi) / BIA (Uİ) / BLaw / BLE / BCS",
+    "qsRankLabel": "FT EBS #7 • MiM #1",
+    "qsRankNumeric": 85,
+    "title": "St. Gallen (HSG) — Ekonomi, İşletme, Uİ (EN/DE) & CS/Hukuk (DE)",
+    "degreeDuration": "3 Yıl • İsviçre (%25 Yabancı Kotası)",
+    "tuitionBand": "moderate",
+    "tuitionLabel": "Yabancı CHF 6.687/yıl (3.343,50/dönem) • Yaşam ~CHF 25k–30k/yıl (vize CHF 24k)",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["econ_business_finance", "law_ir_politics", "cs_software_modeling"],
+    "examplePrograms": [
+      "Economic Sciences Assessment Year (EN veya DE) → BBWL (İşletme), BVWL (Ekonomi), BIA (Uİ)",
+      "BLaw (Hukuk) & BLE (Hukuk ve Ekonomi) — Almanca major",
+      "BCS (Computer Science, ayrı Assessment Year) — Almanca ağırlıklı"
+    ],
+    "requiredExams": [
+      "swissuniversities 2026/27: Türk lise diploması + YKS 4 yıllık yerleştirme belgesi",
+      "70 dk çevrimiçi HSG Selection Procedure (SAT/ACT/TestAS kabul edilmez; lise notu ve mülakat yok)",
+      "Girişte dil sertifikası zorunlu değil (C1 önerili; ECUS gerekirse B2 Almanca şart)"
+    ],
+    "deadlineNote": "CW7 (16 Şub 2027): 10 Oca başvuru / 31 Oca kayıt • CW23 (8 Haz 2027): 30 Nis",
+    "sourceNote": "Resmî unisg.ch / swissuniversities.ch (42 canlı URL) doğrulandı. Genel QS 2026 UNVERIFIED.",
+    "rules": {
+      "requiresYks": true,
+      "minGpa": 80,
+      "budgetGate": "moderate"
+    },
+    "advantages": [
+      "Avrupa'nın en prestijli işletme/ekonomi okullarından (FT 2026 European Business Schools #7, MiM #1; Triple Crown).",
+      "CHF 6.687/yıl makul İsviçre devlet harcı; girişte resmî IELTS/TOEFL veya mülakat şartı yok."
+    ],
+    "risks": [
+      "Yasal %25 yabancı kotası rekabeti artırır; AP rotası yalnız ABD lise diplomasıyla (6 AP min 3/5) geçerlidir.",
+      "YKS yerleştirme belgesiyle 30 Nisan / Haziran takvimi uyumu Kabul Ofisi'nden teyit edilmeli; girişte tam burs yok."
+    ],
+    "bridgeActions": [
+      "Nicel problem çözme ve tablo/grafik yorumlama odaklı 70 dk HSG testine hazırlanın.",
+      "L12 Haziran'da hedeflenen alanda YKS 4 yıllık yerleşimini garantiye alın; BLaw/BLE/BCS için Almanca C1 planlayın."
+    ]
   }
 ]

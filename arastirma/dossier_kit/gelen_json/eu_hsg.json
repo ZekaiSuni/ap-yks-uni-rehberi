@@ -1,0 +1,358 @@
+{
+  "id": "eu_hsg",
+  "university_name": "University of St. Gallen (HSG)",
+  "country": "İsviçre",
+  "region": "EU",
+  "official_domain": "unisg.ch",
+  "academic_year_checked": "2026-2027 ve 2027-2028 akademik yılları (2026 Güz dönemi harçları, swissuniversities 2026/27 ülke şartları ve 2027 HSG seçim testi tarihleri)",
+  "qs_2026_overall": "UNVERIFIED — HSG uzmanlaşmış işletme/ekonomi/hukuk/uluslararası ilişkiler odaklı bir üniversite olduğundan resmî rankings-results sayfasında genel QS World University Rankings sıralaması yayımlanmamaktadır; genel QS tablosunun geniş/kapsamlı araştırma üniversitelerini öne çıkardığı belirtilir.",
+  "qs_2026_engineering_or_subject": "Resmî HSG ranking-results sayfasına göre program bazlı sıralamalar: Financial Times 2026 European Business Schools #7 Avrupa (2025: #8); FT Masters in Management (SIM) #1 dünya / #1 Avrupa (2022–2026 döneminde 2023 #2 hariç sürekli #1); FT Masters in Finance (MBF) #15 dünya / #13 Avrupa; FT Full-Time MBA #58 dünya / #18 Avrupa; FT Executive MBA #29 dünya / #15 Avrupa; FT Executive Education Custom #15 dünya, Open #18 dünya. QS program bazlı sıralamalar: CEMS MIM #4 dünya (QS Master's in Management Rankings 2027); MiMM-HSG #16 dünya (QS Master's in Marketing Rankings 2027); MBF-HSG #21 dünya (QS Master's in Finance Rankings 2027); Full-time MBA #37 dünya (QS Global MBA Rankings 2027); International Executive MBA #45 dünya (QS Executive MBA Rankings 2026). WirtschaftsWoche (Almanca konuşulan ülkeler): İşletme araştırmaları #1 (2014'ten beri), Ekonomi #8. Akreditasyonlar: Triple Crown (EQUIS [2001'den beri, 2028'e kadar yenilendi], AACSB, AMBA) + İsviçre AAQ (HEdA). QS World University Rankings by Subject 2026 kesin sayısal sıra numaraları resmî unisg.ch sayfasında yayımlanmadığı için UNVERIFIED.",
+  "programs": [
+    {
+      "field_category": "econ_business_finance",
+      "name": "Major in Business Administration (BWL / BBWL)",
+      "ucas_or_program_code": "BBWL",
+      "degree_type": "B.A. HSG",
+      "duration_years": 3,
+      "language": "Almanca veya İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl (6 dönem) / 180 ECTS tam zamanlı; 1. yıl Assessment Year in Economics, Law and International Affairs (tamamen İngilizce veya tamamen Almanca track seçilebilir), ardından 4 dönem Major (ortalama toplam tamamlama Assessment sonrası ~5.7 dönem; azami 10 dönem)",
+        "Yalnızca Güz döneminde başlangıç (StartWeek CW 37 zorunlu, ders başlangıcı CW 38); Bahar dönemi başlangıcı yoktur",
+        "Yabancı uyruklu adaylar için yasal %25 uluslararası kontenjan sınırı uygulanır; giriş yalnız HSG Selection Procedure (70 dk çevrimiçi yetenek testi) sonucuna göredir",
+        "Türk MEB Lise Diploması (swissuniversities 2026/27): Anadolu Lisesi veya Fen Lisesi Diploması + tanınan bir Türk üniversitesinde hedeflenen alanda 4 yıllık lisans programına kabul/yerleştirme belgesi (YKS/ÖSYM) + HSG Selection Procedure",
+        "Başvuruda dil sertifikası zorunlu değildir; seçilen Assessment Year dilinde (EN veya DE) en az CEFR C1 düzeyi önerilir",
+        "Pazarlama, Stratejik Yönetim, Kurumsal Finans, Muhasebe/Denetim, İstatistik/Ampirik Yöntemler, İşletme İçin Bilgisayar Bilimine Giriş ve 5. dönem Capstone Project içerir",
+        "Yabancı uyruklu öğrenim ücreti (2026 Güz itibarıyla): CHF 3,343.50/dönem (CHF 6,687/yıl)"
+      ],
+      "official_program_url": "https://www.unisg.ch/en/studying/programmes/bachelor/major-in-business-administration-bwl/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Major in Economics (VWL / BEcon)",
+      "ucas_or_program_code": "BVWL",
+      "degree_type": "B.A. HSG",
+      "duration_years": 3,
+      "language": "Almanca veya İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl (6 dönem) / 180 ECTS tam zamanlı; 1. yıl Assessment Year (İngilizce veya Almanca track), ardından Economic Data Science, Business Economics veya Economic Policy uzmanlaşma seçenekleri ve lisans tezi",
+        "Yalnızca Güz döneminde başlangıç (StartWeek CW 37, dersler CW 38); Bahar dönemi girişi yoktur",
+        "Yasal %25 yabancı öğrenci kotası kapsamında HSG Selection Procedure (70 dk çevrimiçi yetenek testi) zorunludur; yalnız test puanı belirleyicidir",
+        "Türk MEB Lise Diploması (swissuniversities 2026/27): Anadolu/Fen Lisesi Diploması + YKS/ÖSYM ile hedeflenen alanda 4 yıllık lisans yerleştirme belgesi + HSG Selection Procedure",
+        "Başvuruda dil sertifikası istenmez; seçilen eğitim dilinde CEFR min C1 önerilir (Assessment Year sonrası isteğe bağlı İngilizce veya Almanca ders dengesi mümkündür)",
+        "Yabancı uyruklu öğrenim ücreti (2026 Güz itibarıyla): CHF 3,343.50/dönem (CHF 6,687/yıl)"
+      ],
+      "official_program_url": "https://www.unisg.ch/en/studying/programmes/bachelor/major-in-economics/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Major in International Affairs (BIA)",
+      "ucas_or_program_code": "BIA",
+      "degree_type": "B.A. HSG",
+      "duration_years": 3,
+      "language": "Almanca veya İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl (6 dönem) / 180 ECTS tam zamanlı; siyaset bilimi, ekonomi, işletme ve uluslararası hukuku birleştiren disiplinlerarası program (devlet-piyasa etkileşimi, diplomasi, kamu-özel sektör kesişimi)",
+        "1. yıl Assessment Year (İngilizce veya Almanca track); Major aşamasında Almanca ve İngilizce eğitim; staj kredisi tanınabilen tek HSG lisans bölümüdür",
+        "Yalnızca Güz döneminde başlangıç (StartWeek CW 37, dersler CW 38); yasal %25 yabancı kontenjanı ve HSG Selection Procedure zorunludur",
+        "Türk MEB Lise Diploması (swissuniversities 2026/27): Anadolu/Fen Lisesi Diploması + YKS/ÖSYM ile hedeflenen alanda 4 yıllık lisans yerleştirme belgesi + HSG Selection Procedure",
+        "Başvuruda dil belgesi zorunlu değildir; seçilen eğitim dilinde CEFR min C1 önerilir",
+        "Yabancı uyruklu öğrenim ücreti (2026 Güz itibarıyla): CHF 3,343.50/dönem (CHF 6,687/yıl)"
+      ],
+      "official_program_url": "https://www.unisg.ch/en/studying/programmes/bachelor/major-international-affairs-bia/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Major in Law (BLaw)",
+      "ucas_or_program_code": "BLaw",
+      "degree_type": "B.A. HSG",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl (6 dönem) / 180 ECTS tam zamanlı; eğitim dili hem Assessment Year (Hukuk uzmanlığı) hem de Major aşamasında YALNIZ ALMANCA'dır",
+        "İsviçre Medeni Hukuku (ZGB), İsviçre Borçlar/Sözleşmeler Hukuku (OR), İdare Hukuku, Vergi Hukuku, İş Hukuku, Ceza Hukuku, Usul ve Uluslararası Hukuk + Moot Courts ve lisans tezi içerir",
+        "Yalnızca Güz döneminde başlangıç (StartWeek CW 37, dersler CW 38); yasal %25 yabancı kotası ve ALMANCA HSG Selection Procedure zorunludur",
+        "Türk MEB Lise Diploması (swissuniversities 2026/27): Anadolu/Fen Lisesi Diploması + YKS/ÖSYM ile hedeflenen alanda 4 yıllık lisans yerleştirme belgesi + HSG Selection Procedure",
+        "Başvuruda dil sertifikası zorunlu değildir; ancak hukuk dili yoğunluğu nedeniyle başlangıçta güçlü CEFR C1 Almanca fiilen şarttır (factsheet uluslararası öğrenci oranı %5)",
+        "Yabancı uyruklu öğrenim ücreti (2026 Güz itibarıyla): CHF 3,343.50/dönem (CHF 6,687/yıl)"
+      ],
+      "official_program_url": "https://www.unisg.ch/en/studying/programmes/bachelor/major-law-blaw/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Major in Law and Economics (BLE)",
+      "ucas_or_program_code": "BLE",
+      "degree_type": "B.A. HSG",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl (6 dönem) / 180 ECTS tam zamanlı; isteğe bağlı 'Law for Law & Economics' ek yeterlik programıyla 3.5 yıl / 210 ECTS (İsviçre avukatlık/baro yeterlik yoluna erişim sağlar)",
+        "Eğitim dili Major aşamasında YALNIZ ALMANCA'dır (Assessment Year Ekonomi uzmanlığından geçişte DE veya EN track mümkün olsa da Major için C1 Almanca gerekir; factsheet uluslararası öğrenci oranı %2)",
+        "Özel hukuk, kamu hukuku, ceza hukuku + ekonomi, işletme ve bilişim derslerini birleştirir; uzmanlaşma odakları: Law and Technology, Law and Business, Law and Public Policy",
+        "Yalnızca Güz döneminde başlangıç (StartWeek CW 37, dersler CW 38); yasal %25 yabancı kotası ve HSG Selection Procedure zorunludur",
+        "Türk MEB Lise Diploması (swissuniversities 2026/27): Anadolu/Fen Lisesi Diploması + YKS/ÖSYM ile hedeflenen alanda 4 yıllık lisans yerleştirme belgesi + HSG Selection Procedure",
+        "Yabancı uyruklu öğrenim ücreti (2026 Güz itibarıyla): CHF 3,343.50/dönem (CHF 6,687/yıl)"
+      ],
+      "official_program_url": "https://www.unisg.ch/en/studying/programmes/bachelor/major-law-and-economics-ble/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Bachelor in Computer Science (BCS)",
+      "ucas_or_program_code": "BCS",
+      "degree_type": "B.Sc. HSG",
+      "duration_years": 3,
+      "language": "Almanca (bazı dersler İngilizce)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2022'de açıldı; 3 yıl (6 dönem) / 180 ECTS tam zamanlı; müfredat bilgisayar bilimi (yazılım, sistemler, teorik-matematiksel temeller, veri odaklı dersler, lisans projesi ve tezi) + %15 işletme/girişimcilik + %10 bağlamsal çalışmalardan oluşur",
+        "AYRI Assessment Year (Bilgisayar Bilimi) gerektirir — diğer Assessment Year (Ekonomi/Hukuk/Uİ) tamamlanarak BCS'ye doğrudan geçiş YAPILAMAZ; eğitim dili YALNIZ ALMANCA'dır (bazı dersler İngilizce)",
+        "Yalnızca Güz döneminde başlangıç (StartWeek CW 37, dersler CW 38); 1. yıl tam zamanlı olmak zorundadır; Bahar dönemi girişi yoktur",
+        "Yasal %25 yabancı kotası ve ALMANCA HSG Selection Procedure zorunludur (factsheet'e göre 2024 Güz toplam öğrenci sayısı ~95; küçük kohort)",
+        "Türk MEB Lise Diploması (swissuniversities 2026/27): Anadolu/Fen Lisesi Diploması + YKS/ÖSYM ile hedeflenen alanda 4 yıllık lisans yerleştirme belgesi + HSG Selection Procedure",
+        "Başvuruda dil sertifikası zorunlu değildir; ancak Almanca eğitim için en az CEFR C1 Almanca önerilir",
+        "Yabancı uyruklu öğrenim ücreti (2026 Güz itibarıyla): CHF 3,343.50/dönem (CHF 6,687/yıl)"
+      ],
+      "official_program_url": "https://www.unisg.ch/en/studying/programmes/bachelor/bcs/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_YKS_and_selection_test - swissuniversities 2026/27 resmî ülke tablosuna göre Türk lise diploması tek başına yeterli değildir; Anadolu Lisesi veya Fen Lisesi Diploması + tanınan bir Türk üniversitesinde hedeflenen alanda 4 yıllık lisans programına kabul/yerleştirme belgesi (YKS/ÖSYM) + HSG Selection Procedure birlikte şarttır. Açık Öğretim Lisesi diploması kabul EDİLMEZ.",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "no_studienkolleg_but_ECUS_if_unrecognized - HSG'de ayrı bir Foundation/Studienkolleg yılı yoktur; ancak yabancı ortaöğretim belgesi swissuniversities/HSG tarafından doğrudan eşdeğer sayılmazsa merkezi ECUS tamamlayıcı sınavı gerekir (ECUS tamamen Almanca yapılır ve min B2 Almanca + sınav içi C1 Almanca testi şarttır).",
+    "minimum_gpa_percent": null,
+    "details": "swissuniversities.ch (2026/27 akademik yılı resmî ülke tablosu) uyarınca Türkiye için tanınan diplomalar: Anadolu Lisesi Diploması ve Fen Lisesi Diploması (Açık Öğretim Lisesi tanınmaz). Son 3 yılda şu 6 genel eğitim alanının alınmış olması gerekir: (1) Ana dil, (2) İkinci dil, (3) Matematik, (4) Doğa bilimleri (biyoloji, kimya veya fizik), (5) Beşeri ve sosyal bilimler (coğrafya, tarih veya ekonomi/hukuk), (6) Seçmeli (2, 4 veya 5. kategoriden bir ders ya da bilgisayar bilimi/felsefe; CS ve felsefe yalnız 6. ders olabilir). University of St. Gallen satırının birebir şartı: 'Upper secondary school-leaving certificate + certificate of university admission to a 4 year programme in the desired academic subject provided by a recognised Turkish university + HSG selection procedure'. İsviçre/Liechtenstein vatandaşları, C oturum izni sahipleri ve İsviçre/Liechtenstein Matura sahipleri dışındaki yabancı adaylarda lise notları değil, YALNIZ HSG Selection Procedure puanı belirleyicidir. Önemli AP ayrımı: AP sınavlarıyla denklik rotası swissuniversities'te 'United States of America' (ABD High School Diploma) satırı altında tanımlıdır; yalnız Türk MEB diplomasıyla başvuran adaylar Türkiye satırına (Lise + 4 yıllık YKS yerleştirme) tabidir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "only_with_us_high_school_diploma - Türk MEB Lise Diploması rotasında AP zorunlu değildir (YKS 4 yıllık yerleştirme belgesi gerekir). AP denklik rotası yalnız ABD Lise Diploması (US High School Diploma) sahipleri için swissuniversities'in 'United States of America' satırında geçerlidir ve 6 bağımsız genel eğitim AP sınavı (her biri min 3/5) + HSG Selection Procedure gerektirir.",
+    "min_ap_count": "Türk MEB Diploması rotasında: AP şartı yok (YKS yerleştirme belgesi gerekir). ABD Lise Diploması rotasında (swissuniversities 2026/27): en az 6 bağımsız genel eğitim AP sınavı (6 farklı kategori).",
+    "min_ap_scores": "ABD Lise Diploması rotasında: her bir AP sınavından en az 3/5 (6 bağımsız ders; swissuniversities 2026/27).",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Türk MEB diplomasıyla AP şartı yoktur (YKS yerleştirme + Almanca HSG Selection Procedure gerekir). ABD Lise Diploması rotasında 6 AP kategorisi: (1) Ana dil, (2) İkinci dil, (3) Mathematics/Calculus, (4) Biology/Chemistry/Physics, (5) Geography/History/Economics-Law, (6) Seçmeli (2/4/5 veya Computer Science ya da Philosophy — CS/Philosophy yalnız 6. ders olabilir)."
+      ],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [
+        "Türk MEB diplomasıyla AP şartı yoktur (YKS yerleştirme + HSG Selection Procedure gerekir). ABD Lise Diploması rotasında 6 genel eğitim AP'si (her biri min 3/5; Matematik/Calculus zorunlu kategori; AP Statistics kabul edilmez)."
+      ],
+      "law_ir_politics": [
+        "Türk MEB diplomasıyla AP şartı yoktur (YKS yerleştirme + HSG Selection Procedure gerekir). ABD Lise Diploması rotasında 6 genel eğitim AP'si (her biri min 3/5; AP Comparative Gov. & Politics ve AP U.S. Gov. & Politics kabul edilmez)."
+      ],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "AP Art and Design Program (swissuniversities ABD satırında tanınmaz)",
+      "AP Art History (tanınmaz)",
+      "AP Comparative Government & Politics (tanınmaz)",
+      "AP Environmental Science (tanınmaz)",
+      "AP Music Theory (tanınmaz)",
+      "AP Psychology (tanınmaz)",
+      "AP Statistics (tanınmaz)",
+      "AP U.S. Government & Politics (tanınmaz)"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "HSG'de AP sınavları 1. sınıf ders muafiyeti veya ECTS kredi transferi için kullanılmaz; yalnızca ABD Lise Diploması sahipleri için giriş denkliği sağlar. Başvuru anında devam eden IB, A-Level veya AP sınavları varsa tahmini notlar (predicted grades) sisteme yüklenmelidir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT / ACT / TestAS KABUL EDİLMEZ — HSG lisans kabulünde yabancı adaylar için yalnızca kendi tescilli HSG Selection Procedure (70 dk çevrimiçi yetenek testi) sonucunu dikkate alır. Okul/diploma notları seçim sıralamasına katılmaz.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "HSG Selection Procedure (Online Aptitude Test)",
+        "modules_or_topics": "70 dakika, bilgisayar tabanlı çevrimiçi yetenek testi (bilgi testi değildir). İki bölüm: 'quantitative problem-solving' ve 'diagram interpretation and tables'. Assessment Year için seçilen eğitim dilinde (İngilizce veya Almanca) girilir. Kamera, mikrofon ve hoparlörlü PC/dizüstü zorunlu (tablet/telefon yasak); basit hesap makinesi serbest, sözlük ve ek kaynak yasak.",
+        "test_dates": "2027 Güz girişi için iki oturum (yalnız biri seçilebilir, akademik yıl başına tek deneme): Takvim Haftası 7 — 16 Şubat 2027 Salı 14:00–17:00 CET (10 Ocak 2027'ye kadar tam başvuru + 31 Ocak 2027'ye kadar test kaydı şart); Takvim Haftası 23 — 8 Haziran 2027 Salı 14:00–17:00 CET (10 Ocak sonrası başvurular, 30 Nisan'a kadar). Sonuç testi izleyen Perşembe öğlen Online Application hesabında ilan edilir.",
+        "applies_to_programs": "Tüm HSG lisans programları (BBWL, BVWL, BIA, BLaw, BLE, BCS) — İsviçre/Liechtenstein vatandaşı olmayan, C oturum izni bulunmayan ve İsviçre/Liechtenstein Matura sahibi olmayan tüm yabancı adaylar (yasal %25 kota)"
+      }
+    ],
+    "interview_required": "Güncel olarak mülakat/video mülakat YAPILMAMAKTADIR (resmî hsg-selection-procedure sayfası: 'A video interview is not currently being conducted.')."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Başvuru aşamasında IELTS / TOEFL / Cambridge / Goethe / TestDaF / DSH gibi resmî dil sertifikası SUNULMASI ZORUNLU DEĞİLDİR. HSG eğitim dilinde yeterli yetkinliği sağlama sorumluluğunu öğrenciye bırakır ve başlangıçta en az CEFR C1 düzeyi önerir. İngilizce track adayları için Centre for Languages and Transcultural Communication üzerinden ücretsiz Oxford English Placement Test sunulur.",
+    "rc_english_medium_waiver_accepted": "UNVERIFIED",
+    "local_language_requirement": "Almanca zorunluluğu bölüme göre değişir: (1) Economic Sciences Assessment Year (BBWL, BVWL, BIA ve BLE'ye geçiş): tamamen İngilizce veya tamamen Almanca track seçilebilir. (2) Major aşamasında BBWL, BVWL ve BIA: Almanca ve İngilizce. (3) Major BLaw (Hukuk), Major BLE (Hukuk ve Ekonomi) ve Bachelor in Computer Science (BCS — ayrı Assessment Year dahil): YALNIZ ALMANCA (BCS'de bazı dersler İngilizce); başlangıçta en az CEFR C1 Almanca önerilir. (4) ECUS tamamlayıcı sınavı gerekirse İngilizce track seçilse bile en az CEFR B2 Almanca zorunludur (ECUS yalnız Almanca yapılır ve sınav içi C1 Almanca testi içerir).",
+    "notes": "Başvuruda dil sertifikası talep edilmediğinden, İngilizce eğitim veren özel Türk liselerinden mezuniyet için ayrı bir 'waiver' başvurusu süreci uygulanmamaktadır (bununla birlikte akademik başarı için CEFR C1 düzeyinde gerçek yetkinlik kritik önemdedir). Almanca bilmeyen Assessment Year öğrencilerine üniversite tarafından yoğun A1 Almanca kursu önerilir/iletişim kurulur. Ayrıca HSG lisans öğrencilerinin mezuniyet için iki yabancı dil dersini/yeterliğini tamamlamaları beklenir."
+  },
+  "application_process": {
+    "portal": "HSG Online Application (SWITCH edu-ID hesabı ile giriş; dönem başına yalnız 1 başvuru). Başvuru ve işlem ücreti: CHF 268 (iade edilmez; PostFinance Card, VISA veya MasterCard).",
+    "deadlines": [
+      {
+        "round": "Başvuru Açılışı (Güz 2027 — tek başlangıç dönemi)",
+        "date": "1 Ekim 2026",
+        "note": "İlk lisans/Assessment Year başvuruları yalnız Güz dönemi için açılır; Bahar girişi yoktur."
+      },
+      {
+        "round": "Erken Seçim Testi (CW 7 — 16 Şubat 2027) Tam Başvuru Son Tarihi",
+        "date": "10 Ocak 2027 (test kaydı son: 31 Ocak 2027)",
+        "note": "Şubat oturumuna girmek isteyen yabancı adayların eksiksiz başvurularını 10 Ocak'a kadar tamamlamış ve Compass Mailbox üzerinden gelen onayla 31 Ocak'a kadar test kaydı yaptırmış olmaları gerekir."
+      },
+      {
+        "round": "Genel Son Başvuru Tarihi (CW 23 — 8 Haziran 2027 testi)",
+        "date": "30 Nisan 2027",
+        "note": "10 Ocak sonrası başvurular yalnız 8 Haziran 2027 (CW 23) online yetenek testine katılabilir. (Not: Bazı program factsheet sayfalarında eski 'CW 28' ibaresi kalsa da güncel merkezî Kabul Ofisi sayfası CW 23 / 8 Haziran 2027 tarihini verir.)"
+      },
+      {
+        "round": "Zorunlu StartWeek & Ders Başlangıcı (Güz 2027)",
+        "date": "StartWeek: CW 37 | Dersler: 20 Eylül 2027 (CW 38)",
+        "note": "Lise diplomasının aslı posta ile gönderilmez; StartWeek sırasında Kabul Ofisi'ne bizzat ibraz edilir."
+      },
+      {
+        "round": "HSG Loan & Scholarship Fund / Harç Muafiyeti (kayıtlı öğrenciler)",
+        "date": "1 Ekim (Güz) / 1 Mart (Bahar)",
+        "note": "Kayıtlı öğrenciler için ihtiyaç temelli burs/kredi (genellikle 2. düzenli dönemden itibaren) ve acil harç muafiyeti son tarihleri."
+      }
+    ],
+    "reference_letters_count": "Standart HSG lisans başvurusunda referans mektubu şartı yoktur.",
+    "essays_or_personal_statement": "Standart HSG lisans başvurusunda motivasyon mektubu / essay şartı yoktur; yabancı adayların seçimi HSG çevrimiçi yetenek testi puanına göre yapılır.",
+    "portfolio_or_maker_supplement": "Yok",
+    "required_documents_checklist": [
+      "SWITCH edu-ID ile oluşturulmuş HSG Online Application başvurusu ve CHF 268 iade edilmeyen başvuru ücreti ödemesi",
+      "Dijital vesikalık fotoğraf",
+      "İmzalı Kayıt Sözleşmesi (Signed Enrolment Agreement)",
+      "Geçerli pasaport veya kimlik kartı (varsa İsviçre oturum izni)",
+      "Resmî HSG şablonuna uygun Özgeçmiş (Curriculum Vitae style template)",
+      "Yabancı lise diploması (henüz mezun olunmadıysa mezuniyet sonrası / ders başlangıcına kadar yüklenir; aslı StartWeek'te bizzat ibraz edilir, posta ile gönderilmez)",
+      "Son 3 eğitim yılının yıl sonu karneleri/transkriptleri ve son dönem ara karnesi (tek PDF; IB / A-Level / AP için predicted grades)",
+      "Almanca, Fransızca, İtalyanca veya İngilizce dışındaki belgeler için onaylı Almanca veya İngilizce tercüme (resmî tasdik yönergesine uygun)",
+      "Türk MEB lise diploması rotasında: YKS/ÖSYM ile tanınan bir Türk üniversitesinde hedeflenen alanda 4 yıllık lisans programına kabul/yerleştirme belgesi (swissuniversities 2026/27 şartı)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026 Güz dönemi itibarıyla (tüm yabancı uyruklular — AB ve AB-dışı aynı ücreti öder): Bachelor CHF 3,343.50/dönem = CHF 6,687/yıl (2026 Güz öncesi enflasyon güncellemesinden önce CHF 3,126–3,129/dönem düzeyindeydi). Bilgi için diğer düzeyler: Master CHF 3,557.50/dönem; Joint Medical Master CHF 10,089.50/dönem; Ph.D. CHF 1,150.50/dönem. Başvuru ücreti: CHF 268 (tek seferlik, iade edilmez).",
+    "annual_tuition_eu": "İsviçre vatandaşları: Bachelor CHF 1,310.50/dönem = CHF 2,621/yıl (Master CHF 1,524.50/dönem; JMM CHF 960.50/dönem; Ph.D. CHF 668.50/dönem). ÖNEMLİ: AB/EEA vatandaşları da HSG'de 'foreign nationals' ücretine (Bachelor CHF 3,343.50/dönem) tabidir.",
+    "estimated_annual_living_cost": "HSG resmî önerilen yıllık toplam bütçe: CHF 25,000 – CHF 30,000/yıl (harç + yaşam giderleri). Federal İstatistik Ofisi (FSO SSEE 2024) kaynaklı HSG aylık gider tablosu: toplam CHF 2,175/ay (CHF 13,050/dönem ≈ CHF 26,100/yıl) — konaklama (kira+yan giderler) CHF 795, gıda CHF 440, iletişim CHF 45, ulaşım CHF 195, sağlık sigortası/sağlık CHF 190, giyim CHF 130, boş zaman CHF 210, diğer CHF 170. St. Gallen, Zürih/Cenevre gibi şehirlere göre daha uygun konut piyasasına sahiptir. (Not: HSG web tablosundaki iletişim satırında dönemlik sütun sehven CHF 45 yazılmıştır; yıllık hesaba göre 6×45 = CHF 270'tir.)",
+    "visa_blocked_account_or_proof": "AB-dışı adaylar İsviçre temsilciliğine ulusal D-tipi öğrenci vizesi için başvurur (dosya St. Gallen Kantonu Göç İdaresi'ne iletilir). Resmî HSG vize rehberine göre genel olarak en az CHF 24,000 tutarında finansal yeterlilik kanıtı gerekir; hesap öğrencinin kendi adına olmalı ve İsviçre'deki bir bankada ya da İsviçre'de şubesi/temsilciliği bulunan bir bankada kullanılabilir bakiye olarak belgelenmelidir (belgeler Almanca veya İngilizce). Ayrıca ülkeden ayrılma taahhüdü (written pledge to leave) istenebilir. 3 aydan uzun eğitimlerde İsviçre zorunlu temel sağlık sigortası yaptırılmalıdır. B izinli yabancı öğrenciler dönem içi haftada en fazla 15 saat çalışabilir (stajlar hariç).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "HSG Excellence Scholarships for Bachelor students",
+        "coverage": "6 dönem boyunca güncel Bachelor öğrenim ücretinin tamamını karşılar (yabancı uyruklu öğrenci için 2026 Güz tarifesiyle yılda CHF 6,687 / 3 yılda ~CHF 20,061 eşdeğeri).",
+        "criteria": "Başarı temelli; doğrudan başvuru (self-application) YOKTUR. HSG Assessment Year'da üstün akademik performans gösteren kayıtlı öğrenciler Advice Center for Study Funding tarafından belirlenip başvuruya davet edilir.",
+        "deadline": "Davet üzerine (Assessment Year performansı sonrası)"
+      },
+      {
+        "name": "St. Gallen Foundation for International Studies / St. Gallen Symposium Excellence Scholarship",
+        "coverage": "Yılda 1 Bachelor öğrencisi için ortak mükemmellik bursu (kesin tutar donors sayfasında ayrı yazılmamıştır — UNVERIFIED).",
+        "criteria": "St. Gallen Symposium ortaklığıyla HSG lisans öğrencisi için yürütülen mükemmellik bursu; seçim Advice Center for Study Funding koordinasyonundadır.",
+        "deadline": "UNVERIFIED — kayıtlı öğrenciler için Advice Center for Study Funding üzerinden duyurulur"
+      },
+      {
+        "name": "HSG Loan and Scholarship Fund & Tuition Fee Remission (İhtiyaç Temelli)",
+        "coverage": "Uygun faizli kredi, kısmi/ihtiyaç bursu veya acil/beklenmedik mali sıkıntıda kısmi/tam harç muafiyeti (yaşam maliyeti hesabında dönemlik CHF 3,000 öz-finansman katkısı düşülür).",
+        "criteria": "Kayıtlı Assessment Year, Bachelor ve Master öğrencileri; genel olarak ilk kayıttan sonraki 2. düzenli dönemden itibaren (burs/kredi için mülakat ve aile gelir/vergi belgesi ile mali durum incelemesi).",
+        "deadline": "Güz dönemi: 1 Ekim | Bahar dönemi: 1 Mart (Compass portalı)"
+      },
+      {
+        "name": "SHSG Social and Cultural Fund (Öğrenci Birliği)",
+        "coverage": "Kısa vadeli sosyal/acil mali destek (tutar başvuruya göre değişir — UNVERIFIED).",
+        "criteria": "Geçerli öğrenci kartına sahip tüm kayıtlı HSG öğrencileri (bazen HSG Loan & Scholarship Fund ret kararı ön koşul olabilir).",
+        "deadline": "Dönem içi sürekli / SHSG kurallarına göre"
+      },
+      {
+        "name": "Uygun Olmayan Burslar Uyarısı (Master / İsviçreli / EU-EFTA Sınırı)",
+        "coverage": "HSG Best Talents Programme (Starr International Foundation destekli; harç + yaşam katkısı), Monique Dornonville de la Cour Foundation ve ESKAS (İsviçre Hükûmeti) bu rehberdeki AB-dışı lisans profiline AÇIK DEĞİLDİR.",
+        "criteria": "HSG Best Talents yalnız Master düzeyi ve EU/EFTA veya İsviçre C izinli adaylara açıktır; Monique Dornonville de la Cour Foundation İsviçreli öğrencileri destekler; ESKAS yalnız lisansüstü/araştırma düzeyindedir.",
+        "deadline": "Lisans AB-dışı adaylar için uygulanmaz"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Tıp alanında HSG'de lisans (Bachelor) programı YOKTUR; yalnızca University of Zurich (UZH) ile ortak yürütülen Almanca 'Joint Medical Master in St.Gallen (JMM-HSG/UZH)' mevcuttur (tıp lisansı UZH 'St.Gallen track' üzerinden yapılır). KRİTİK UYARI (swissuniversities.ch): İsviçre'de tıp eğitimi yalnız Almanca ve Fransızca verilir (İngilizce tıp yoktur) ve İsviçre pasaportu veya oturma izni olmayan yabancılar kontenjan sınırlaması nedeniyle İsviçre tıp eğitimine kabul EDİLMEZ. Yabancı uyruklular için JMM harcı CHF 10,089.50/dönemdir.",
+  "fit_by_field": {
+    "cs_software": "Bachelor in Computer Science (BCS, B.Sc. HSG, 3 yıl / 180 ECTS, 2022'de açıldı) mevcuttur ve %15 işletme + %10 bağlamsal çalışmalar + küçük kohort avantajı sunar. ANCAK ayrı bir Assessment Year gerektirir ve eğitim dili YALNIZ ALMANCA'dır (bazı dersler İngilizce); İngilizce tam CS lisansı yoktur.",
+    "core_engineering": null,
+    "design_3d_modeling": null,
+    "biomedical_bioeng": null,
+    "molecular_compbio": null,
+    "medicine_health": "HSG'de tıp/diş/eczacılık lisansı YOKTUR. Yalnızca UZH ortaklığında Joint Medical Master (JMM-HSG/UZH, Almanca) bulunur; lisans kısmı UZH'dedir ve swissuniversities kuralı gereği İsviçre pasaportu/oturma izni olmayan yabancılar İsviçre tıp eğitimine kabul edilmez.",
+    "econ_business_finance": "HSG'nin dünya çapındaki amiral gemisi alanı (FT European Business Schools 2026 #7; FT MiM/SIM #1 dünya; Triple Crown EQUIS/AACSB/AMBA). Hem İngilizce hem Almanca tam track sunan Major in Business Administration (BBWL) ve Major in Economics (BVWL) ile Avrupa'nın en güçlü ve düşük harçlı (CHF 6,687/yıl) işletme/ekonomi seçeneklerinden biridir.",
+    "law_ir_politics": "İngilizce ve Almanca track sunan Major in International Affairs (BIA) siyaset bilimi + ekonomi + işletme + hukuk kesişiminde güçlüdür. Klasik Hukuk (BLaw) ve Hukuk & Ekonomi (BLE) ise Major aşamasında YALNIZ ALMANCA'dır ve ağırlıklı olarak İsviçre hukuku (ZGB/OR) üzerine kuruludur.",
+    "psychology_cogsci": null,
+    "humanities_arts_media": null
+  },
+  "general_notes": {
+    "advantages": [
+      "Avrupa'nın zirvesinde işletme ve ekonomi ekolü (FT European Business Schools 2026 #7, FT Masters in Management/SIM #1 dünya, Triple Crown: EQUIS/AACSB/AMBA)",
+      "Anglosakson işletme okullarına kıyasla çok düşük öğrenim ücreti (yabancı uyruklu Bachelor: CHF 3,343.50/dönem = CHF 6,687/yıl, 2026 Güz itibarıyla)",
+      "Economic Sciences Assessment Year ve ardından BBWL, BVWL, BIA bölümlerinde tam İngilizce track seçeneği",
+      "Başvuru aşamasında IELTS/TOEFL/Goethe gibi resmî dil sertifikası zorunluluğu olmaması ve kabulün lise GPA'sı yerine tek başına 70 dakikalık nesnel yetenek testine (HSG Selection Procedure) dayanması",
+      "SAT/ACT/TestAS gerektirmemesi ve güncel uygulamada video mülakat yapılmaması",
+      "Büyüklüğüne rağmen küçük CS kohortu (~95 öğrenci), yüksek iş/staj bağlantısı (St. Gallen Symposium, START Summit, HSG Entrepreneurship) ve Zürih/Cenevre'ye göre görece daha uygun yaşam maliyeti",
+      "İsteğe bağlı Certificate in Data Science Fundamentals ve Certificate in Integrative Sustainability Management ek sertifikaları"
+    ],
+    "risks_and_traps": [
+      "YASAL %25 YABANCI KONTENJANI VE TEK DENEME RİSKİ: Yabancı diploma sahipleri yasal %25 kotaya tabidir ve kabul yalnız HSG Selection Procedure (70 dk çevrimiçi yetenek testi) sonucuna göredir. Akademik yılda yalnız 1 kez girilebilir; başarısızlıkta en erken ertesi yıl tekrar denenebilir.",
+      "TÜRK DİPLOMASINDA YKS ŞARTI TUZAĞI: swissuniversities 2026/27 tablosu Türk MEB (Anadolu/Fen) lise diplomasına ek olarak hedeflenen alanda 4 yıllık bir Türk üniversitesi programına kabul/yerleştirme belgesi (YKS/ÖSYM) şart koşar; yalnız lise diploması yetmez. Açık Öğretim Lisesi kabul edilmez.",
+      "AP TUZAĞI (TÜRK DİPLOMASI vs ABD DİPLOMASI): AP denklik rotası yalnız ABD Lise Diploması ile 6 bağımsız genel eğitim AP'si (min 3/5) şeklinde geçerlidir. AP Statistics, AP Psychology, AP Environmental Science, AP Comparative/U.S. Gov. & Politics, AP Art History, AP Art & Design, AP Music Theory TANINMAZ; AP Seminar/Research durumu UNVERIFIED.",
+      "10 OCAK ERKEN TEST TUZAĞI: Genel son tarih 30 Nisan 2027 olsa da 16 Şubat 2027 (CW 7) testine girmek için eksiksiz başvurunun 10 Ocak 2027'ye kadar teslim edilmesi ve 31 Ocak'a kadar test kaydı yapılması gerekir. Ayrıca yalnız 30 Nisan başvurusu 8 Haziran (CW 23) testine kalır ve bu durum Türk YKS yerleştirme takvimi + vize süresiyle dikkatle eşleştirilmelidir.",
+      "ALMANCA ŞARTI (CS, HUKUK, BLE VE ECUS): BCS (Bilgisayar Bilimi), BLaw (Hukuk) ve BLE (Hukuk ve Ekonomi) Major aşamasında (BCS'de Assessment Year dahil) YALNIZ ALMANCA'dır. Ayrıca ECUS sınavı gerekirse İngilizce track için bile B2 Almanca zorunludur.",
+      "YÜKSEK YAŞAM MALİYETİ VE VİZE KANITI: Harç düşük olsa da St. Gallen yaşam bütçesi CHF 25,000–30,000/yıldır ve ulusal D vizesi için öğrencinin kendi adına İsviçre bağlantılı bir bankada en az CHF 24,000 bakiye kanıtı istenir.",
+      "GİRİŞTE BURS YOKLUĞU: AB-dışı lisans adayları için başvuru anında açık tam burs yoktur. HSG Best Talents (Starr destekli) yalnız Master ve EU/EFTA/C-izinli adaylara açıktır; HSG Bachelor Excellence Scholarship yalnız Assessment Year sonrası davetle verilir.",
+      "EKSİK ALANLAR: Çekirdek Mühendislik, Mimarlık/3B Tasarım, Biyomedikal, Moleküler Biyoloji, Psikoloji ve Beşeri Bilimler/Medya/Sanat lisansları HSG'de YOKTUR. Tıp lisansı ise UZH'dedir ve yabancı uyruklu adaylara kapalıdır."
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre HSG hedefleyen adaylar için L11–L12 stratejisi: (1) HSG esasen Ekonomi/İşletme/Finans (BBWL, BVWL), Uluslararası İlişkiler (BIA), Hukuk (BLaw/BLE — Almanca) ve girişimcilik odaklı Bilgisayar Bilimi (BCS — Almanca) üniversitesidir; Çekirdek Mühendislik, Mimarlık/3B, Biyomedikal, Moleküler Biyoloji, Tıp, Psikoloji veya Medya/Sanat hedefi olan adaylar başka kurumlara yönelmelidir. (2) Türk MEB diploması rotasında YKS/ÖSYM ile hedeflenen alanda 4 yıllık bir Türk üniversitesine yerleştirme belgesi (swissuniversities şartı) kritik olduğundan L11–L12'de YKS hazırlığı tamamen bırakılmamalıdır. (3) ABD Lise Diploması + AP rotası kullanılacaksa 6 farklı genel eğitim kategorisinde (ana dil, ikinci dil, Calculus, fen, sosyal/beşeri, seçmeli) en az 3/5 hedeflenmeli; tanınmayan AP'lere (Statistics, Psychology, Environmental Science, Comp./U.S. Gov., Art History, Art & Design, Music Theory) bel bağlanmamalıdır. (4) Kabulün tek ölçütü 70 dakikalık kantitatif problem çözme ve tablo/grafik yorumlama yetenek testi (HSG Selection Procedure) olduğundan SAT/ACT yerine düzenli veri yorumlama/mantık/hızlı sayısal problem çözme pratiği yapılmalıdır. (5) BCS, BLaw veya BLE hedefleniyorsa L11–L12'de C1 Almanca düzeyi inşa edilmelidir; BBWL/BVWL/BIA için İngilizce track yeterli olsa da İsviçre'de günlük yaşam ve stajlar için en az temel-orta Almanca büyük avantaj sağlar. (6) Başvuru zamanlamasında 10 Ocak (Şubat testi) vs 30 Nisan (Haziran testi), YKS sonuç belgesi tarihi ve CHF 24,000 vize kanıtı + CHF 6,687/yıl harç + CHF 25,000–30,000/yıl yaşam bütçesi önceden planlanmalıdır."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sıra numarası ve QS World University Rankings by Subject 2026 (Business & Management, Economics, Accounting & Finance) kesin sayıları resmî unisg.ch sayfalarında yayımlanmadığı için UNVERIFIED",
+    "AP Seminar ve AP Research derslerinin swissuniversities'in 'Not recognised are AP-subjects such as...' açık uçlu listesi kapsamında ABD/AP rotasında sayılıp sayılmadığı açıkça yazılı değil — HSG Kabul Ofisi'nden teyit edilmelidir",
+    "İngilizce eğitim veren özel Türk liselerinden alınan diploma için başvuru anında dil belgesi istenmediğinden ayrı bir muafiyet (waiver) politikası tanımlanmamıştır (rc_english_medium_waiver_accepted = 'UNVERIFIED')",
+    "2026-2027 ve 2027-2028 dönemlerinde Türk YKS yerleştirme belgesinin (genellikle Ağustos ayında açıklanır) 30 Nisan son başvuru tarihi ve Haziran testi sonrasında koşullu kabul kapsamında son teslim esnekliği resmî web sayfasında Türkiye'ye özel olarak detaylandırılmamıştır — admissions@unisg.ch ile teyit edilmelidir",
+    "Program factsheet sayfalarının bazılarında (BBWL, BIA, BLaw, BLE, BCS) HSG test haftası 'CW 7 ve CW 28' olarak yazarken güncel merkezî Kabul Ofisi hsg-selection-procedure sayfasında 2027 için 'CW 7 (16 Şubat 2027)' ve 'CW 23 (8 Haziran 2027)' yayımlıdır; başvuru yılında güncel tarih teyit edilmelidir",
+    "St. Gallen Foundation for International Studies / St. Gallen Symposium yıllık 1 Bachelor mükemmellik bursunun kesin tutarı ve başvuru takvimi resmî donors sayfasında sayısal olarak yer almamaktadır",
+    "SHSG Social and Cultural Fund kesin destek üst limiti resmî sayfada sayısal olarak verilmemiştir",
+    "2027-2028 harç tarifesi henüz ayrı olarak yayımlanmamıştır (2026 Güz dönemi itibarıyla geçerli olan CHF 3,343.50/dönem tarifesi baz alındı); sonraki yıllarda enflasyon uyarlaması olabilir",
+    "AP Calculus AB ile BC arasında HSG/swissuniversities ABD satırında ayrı bir kısıtlama belirtilmemiştir ('Mathematics/calculus' min 3/5); ancak kantitatif programlar için teyit önerilir",
+    "HSG %25 yasal yabancı kotasının tam kantonal kanun maddesi (St. Gallen Universitätsgesetz / Admissions Regulations) bu turda ayrı PDF'den alıntılanmamıştır; resmî HSG web sayfalarında 'limited by law' olarak teyit edilmiştir"
+  ],
+  "source_urls": [
+    "https://www.unisg.ch/en/studying/programmes/bachelor/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/assessment-year-in-economics-law-and-international-affairs/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/major-in-business-administration-bwl/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/major-in-business-administration-bwl/key-facts/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/major-in-economics/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/major-in-economics/factsheet/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/major-international-affairs-bia/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/major-international-affairs-bia/key-facts/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/major-law-blaw/",
+    "https://www.unisg.ch/en/studium/programme/bachelor/major-rechtswissenschaft-blaw-1-1/factsheet/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/major-law-and-economics-ble/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/major-law-and-economics-ble/key-facts/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/bcs/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/bcs/factsheet/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/bcs/curriculum/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/bcs/faq/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/faq-bachelors/",
+    "https://www.unisg.ch/en/studying/programmes/bachelor/additional-qualifications/",
+    "https://www.unisg.ch/en/studying/admission/admission-bachelor/",
+    "https://www.unisg.ch/en/studying/admission/admission-bachelor/admission-to-a-bachelors-degree-programme/",
+    "https://www.unisg.ch/en/studying/admission/admission-bachelor/admission-to-a-second-bachelors-degree/",
+    "https://www.unisg.ch/en/studium/zulassung/zulassung-bachelor-studium/hsg-selection-procedure/",
+    "https://www.unisg.ch/en/studying/admission/application-deadlines/",
+    "https://www.unisg.ch/en/studying/admission/online-application/",
+    "https://www.unisg.ch/en/studying/admission/recognition-of-degrees/",
+    "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/",
+    "https://www.unisg.ch/en/studying/studying-at-hsg/living-in-stgallen/",
+    "https://www.unisg.ch/en/studying/studying-at-hsg/admitted-what-next/",
+    "https://www.unisg.ch/en/studying/studying-at-hsg/semester-dates/",
+    "https://www.unisg.ch/en/studying/orientation/advice-and-support/financing-your-studies/",
+    "https://www.unisg.ch/en/studying/orientation/advice-and-support/financing-your-studies/hsg-funds-and-excellence-scholarships/",
+    "https://www.unisg.ch/en/studying/orientation/advice-and-support/financing-your-studies/our-donors/",
+    "https://www.unisg.ch/en/studying/orientation/advice-and-support/financing-your-studies/frequently-asked-questions/",
+    "https://www.unisg.ch/en/studying/why-hsg/hsg-best-talents/",
+    "https://www.unisg.ch/en/studium/programme/master/joint-medical-master-in-stgallen/",
+    "https://www.unisg.ch/en/university/about-us/rankings-and-accreditations/",
+    "https://www.unisg.ch/en/university/about-us/quality-development/ranking-results/",
+    "https://www.unisg.ch/en/university/about-us/quality-development/accreditations/",
+    "https://www.unisg.ch/en/hsg-at-a-glance/",
+    "https://www.swissuniversities.ch/en/topics/studying/admission-to-universities/countries-1",
+    "https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/ergaenzungspruefung-ecus",
+    "https://www.swissuniversities.ch/en/service/applying-to-medical-school"
+  ],
+  "verified_date": "2026-12-21"
+}

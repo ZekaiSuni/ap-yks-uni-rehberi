@@ -1,0 +1,704 @@
+{
+  "id": "eu_uva",
+  "university_name": "University of Amsterdam (UvA)",
+  "country": "Hollanda",
+  "region": "EU",
+  "official_domain": "uva.nl",
+  "academic_year_checked": "2027-2028 akademik yılı (2026-2027 karşılaştırmalı verileri ve geçiş düzenlemeleriyle)",
+  "qs_2026_overall": "#53 dünya (UvA resmî duyurusu, Haziran 2025); QS World University Rankings 2027: #60 dünya (uva.nl/en/about-the-university/rankings güncel sayfası)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (UvA resmî açıklamaları): Communication & Media Studies #1 dünya (art arda 9. yıl), Dentistry (ACTA) #3 dünya, Geography #8 dünya, Psychology #9 dünya, Anthropology #15 dünya, Sociology #16 dünya, Economics & Econometrics #61 dünya (31 alanda dünya ilk 100). Güncel THE World University Rankings 2027: #62; US News Best Global Universities 2026-2027: #39; ARWU 2026: 101-150.",
+  "programs": [
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics and Business Economics",
+      "ucas_or_program_code": "RIO 59318",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce (ayrıca seçimsiz Hollandaca track mevcut)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Economics and Business (FEB) — İngilizce track için 2027-2028 NUMERUS FIXUS: 550 kontenjan (Hollandaca track seçimsizdir)",
+        "Son tarih: 15 Ocak 2027 (Studielink + seçim testi kaydı; UvA AMS bursu için de 15 Ocak 2027)",
+        "Seçim süreci: 2,5 saatlik çevrimiçi sınav (20 Şubat 2027 Cumartesi veya 3 Mart 2027 Çarşamba) — Mathematics, Economics ve Principles of Economics & Business; Grup 1 en yüksek 300 aday sınav puanıyla sıralanır, Grup 2 (kalanların 2/3'ü) kura, Grup 3 (en düşük 1/3) sınav puanıyla sıralanır; yılda 1 olmak üzere toplam 2 seçim hakkı",
+        "Türk diploması + AP: Lise Diploması + en az 4 farklı College Board AP sınavı (min 3/5; matematik için AP Calculus AB/BC gerekliliği merkezi Diploma Finder üzerinden teyit edilmelidir)",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0) / TOEFL iBT eski 92 (alt 22) / Cambridge C1 veya C2 180; AMS bursu için IELTS 7.0 (alt 7.0; min 6.5 ile başvurulabilir) / TOEFL 100 (alt 22) / Cambridge 190"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/economics--business-economics"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Administration",
+      "ucas_or_program_code": "RIO 50897",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce (ayrıca Hollandaca track mevcut)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Economics and Business (FEB) — İngilizce track için 2027-2028 NUMERUS FIXUS: 500 kontenjan",
+        "Son tarih: 15 Ocak 2027 (Studielink + seçim testi kaydı; AMS bursu için de 15 Ocak 2027)",
+        "Seçim süreci: 2,5 saatlik çevrimiçi sınav (17 Şubat 2027 Çarşamba veya 27 Şubat 2027 Cumartesi) — Mathematics, Economics ve Strategy & Organisation; Grup 1 en yüksek 225 aday sınav puanıyla sıralanır, Grup 2 (kalanların 2/3'ü) kura, Grup 3 (en düşük 1/3) sınav puanıyla sıralanır; toplam 2 seçim hakkı",
+        "Sıralama numarası 15 Nisan 2027'de açıklanır; 1-500 arası doğrudan teklif alır",
+        "İngilizce: IELTS Academic 6.5 (alt 6.0) / TOEFL iBT eski 92 (alt 22) / Cambridge C1 veya C2 180"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Econometrics and Data Science",
+      "ucas_or_program_code": "RIO 59332",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FEB — numerus fixus DEĞİL (teori ağırlıklı ekonometrik modelleme, matematik ve istatistik)",
+        "Son tarih (uluslararası diploma): AB-dışı burs başvurusu varsa 1 Mart 2027; vize veya UvA konut başvurusu varsa 1 Nisan 2027; AB/EEA konutsuz 1 Mayıs 2027",
+        "Yüksek düzey matematik (VWO Wiskunde B dengi; Türk diplomasında kesin AP/OMPT eşlemesi UvA Diploma Finder'dan teyit edilmelidir)",
+        "Zorunlu UvA Matching (AMS burs değerlendirmesinde erken matching sonucu önemlidir)"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/econometrics-and-data-science"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Actuarial Science",
+      "ucas_or_program_code": "RIO 56411",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FEB — numerus fixus DEĞİL (sigorta/risk matematiği ve finansal modelleme)",
+        "Son tarih (uluslararası diploma): AMS bursu için 1 Mart 2027; AB-dışı vize/konut 1 Nisan 2027; AB/EEA konutsuz 1 Mayıs 2027",
+        "VWO Wiskunde B dengi ileri matematik gerekir; zorunlu UvA Matching"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/actuarial-science"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Analytics",
+      "ucas_or_program_code": "RIO 56856",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FEB (Triple Crown akreditasyonlu Amsterdam Business School) — numerus fixus DEĞİL; AI, makine öğrenmesi, programlama ve işletme karar analitiği odağı",
+        "Son tarih (uluslararası diploma): AMS bursu için 1 Mart 2027; AB-dışı vize/konut 1 Nisan 2027; AB/EEA konutsuz 1 Mayıs 2027",
+        "İleri düzey matematik (VWO Wiskunde B dengi); mezunlara UvA MSc Data Science and Business Analytics'e koşulsuz geçiş hakkı"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-analytics"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computational Social Science",
+      "ucas_or_program_code": "RIO 50980",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FMG disiplinlerarası program — numerus fixus DEĞİL; kodlama, veri bilimi, dijital teknolojiler ve sosyal bilim sentezi (UvA'nın saf CS/AI yerine sunduğu İngilizce bilişim/veri seçeneği)",
+        "Son tarih: AB-dışı ve konut/vize isteyen AB/EEA adayları 1 Nisan 2027; konut/vize istemeyen AB/EEA 1 Mayıs 2027",
+        "VWO Wiskunde A veya B dengi matematik; zorunlu UvA Matching",
+        "2027-2028 AB-dışı harç: €21,240/yıl (diğer standart FMG lisanslarından yüksektir!)"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/computational-social-science"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (Informatica)",
+      "ucas_or_program_code": "RIO 56978",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science (FNWI) — Science Park; eğitim dili HOLLANDACA (İngilizce BSc Computer Science UvA'da YOKTUR)",
+        "Hollandaca dil yeterliği (NT2-II) ve VWO Wiskunde B dengi matematik gerektirir",
+        "2027-2028 AB-dışı FNWI harcı: €21,900/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/computer-science"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Artificial Intelligence (Kunstmatige intelligentie)",
+      "ucas_or_program_code": "RIO 56981",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science (FNWI) — Science Park; eğitim dili HOLLANDACA (İngilizce BSc AI UvA'da YOKTUR)",
+        "Hollandaca dil yeterliği (NT2-II) ve matematik gerektirir; 2027-2028 AB-dışı FNWI harcı: €21,900/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/artificial-intelligence"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Information Studies (Informatiekunde)",
+      "ucas_or_program_code": "RIO 56842",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science (FNWI) — eğitim dili HOLLANDACA",
+        "2027-2028 AB-dışı FNWI harcı: €21,900/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/information-studies"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology",
+      "ucas_or_program_code": "RIO 56604",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce (ayrıca Hollandaca track: 330 kontenjan)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Psychology #9 dünya! 2027-2028 NUMERUS FIXUS: İngilizce track 270 kontenjan (2026-27'de 1.934 başvuru → 1.320 katılımcı → son yerleşen sıra #482)",
+        "Son tarih: 15 Ocak 2027 (Studielink); Hollanda'da yılda max 2 NF sınırı dahil; BU PROGRAMDA ÖMÜR BOYU YALNIZCA 1 SEÇİM HAKKI VARDIR",
+        "Seçim süreci (çevrimiçi gözetimli/proctored): Tur I (29 Ocak 2027 dersler, 6 Şubat 2027 sınav) veya Tur II (26 Şubat 2027 dersler, 6 Mart 2027 sınav); 2 farklı psikoloji konusunda ~24 saat çalışma + 2 sınav; Grup 1 en yüksek 90 aday doğrudan 1-90 sırası alır, Grup 2 ve 3 kura ile sıralanır; sonuç 15 Nisan 2027",
+        "Matematik: VWO Wiskunde A dengi (son yıla kadar matematik + geçer not) veya OMPT-A / KdVI / CCVX",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0) / TOEFL iBT yeni 4.5 (R 4.5, L 5.0, W 4.5, S 4.0) veya eski 92 (her alt 22) / Cambridge C1 175, C2 180; online/One Skill Retake/MyBest kabul edilmez",
+        "Otomatik AMS bursu adaylığı: Seçim testinde en iyi %10'a giren AB-dışı öğrenciler ayrıca başvurmadan aday gösterilir"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/psychology"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychobiology (Psychobiologie)",
+      "ucas_or_program_code": "RIO 50014",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science (FNWI) — eğitim dili HOLLANDACA",
+        "2027-2028 AB-dışı FNWI harcı: €21,900/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/psychobiology"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Politics, Psychology, Law and Economics (PPLE)",
+      "ucas_or_program_code": "RIO 59312",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "PPLE College — küçük ölçekli ve yoğun (small-scale & intensive) ÖZEL SEÇMELİ program (Studielink 2 numerus fixus kotasından AYRI değerlendirilir)",
+        "Son tarihler (Eylül 2027 girişi): Studielink + SIS tam dosya 1 Şubat 2027 23:59 CET → 2. tur (19-26 Mart çalışma/finans planı + 27 Mart 2027 14:00-16:00 CET zorunlu ve esnemez giriş sınavı) → 3. tur mülakat (10-27 Nisan 2027) → nihai sonuç 11 Mayıs 2027 öncesi",
+        "Türk diploması (resmî pple.uva.nl tablosu): Lise Diploması + en az 4 farklı College Board AP (her biri 3-5/5; Art & Design 2D/3D/Drawing ve Music Theory kabul edilmez; Calc AB+BC tek AP sayılır) + GPA min B/77 + AP Calculus AB veya BC min 4/5 (veya 1 yıl tam zamanlı üniversite)",
+        "Matematik eksiği varsa (AB-dışı 1 Mayıs öncesi): OMPT-A min %70 / KdVI Math A veya B min 6 / Boswell-Bèta veya CCVX Wiskunde A min 6 / SAT Math min 600 (kod 7932); Ekonomi major seçmek için 1. sınıf baharında ek matematik giriş sınavı şarttır",
+        "İngilizce (muafiyet YALNIZ ABD'de İngilizce lise diplomasına!): IELTS Academic 7.0 (en fazla tek alt skor 6.5, diğerleri min 7.0) / TOEFL iBT yeni 5 (her alt 5) veya eski 100 (R24, L22, W24, S25; kod 9011) / Cambridge C1/C2 185 (alt 180) / PTE 76 (alt 71) / LanguageCert 75 (alt 70); online/One Skill Retake/MyBest kabul edilmez",
+        "2027-2028 harç: AB-dışı €19,200/yıl | AB/EEA yasal €5,819/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/politics-psychology-law-and-economics"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science",
+      "ucas_or_program_code": "RIO 56606",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce (ayrıca seçimsiz çift dilli Hollandaca-İngilizce track, son tarih 1 Mayıs)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "İngilizce track için 2027-2028 NUMERUS FIXUS: 325 kontenjan — AĞIRLIKSIZ KURA (unweighted lottery)",
+        "Son tarih: 15 Ocak 2027 (Studielink); toplam 2 kura/seçim hakkı; sıralama 15 Nisan 2027",
+        "Hollanda'da yılda max 2 numerus fixus sınırına dahildir; 2027-2028 AB-dışı FMG harcı: €16,670/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "European Studies",
+      "ucas_or_program_code": "RIO 56051",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Humanities (FGw) — numerus fixus DEĞİL",
+        "2027-2028 AB-dışı FGw harcı: €17,600/yıl; son tarih AB-dışı 1 Nisan 2027"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/european-studies"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law (Rechtsgeleerdheid)",
+      "ucas_or_program_code": null,
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Amsterdam Law School (FdR) — eğitim dili HOLLANDACA (UvA'da tam zamanlı İngilizce klasik LLB yoktur; İngilizce hukuk bileşeni yalnız PPLE içindedir)",
+        "Hollandaca dil yeterliği (NT2-II) gerektirir"
+      ],
+      "official_program_url": "https://www.uva.nl/bachelor/bacheloropleidingen/rechtsgeleerdheid"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Global Communication Science (Communication Science)",
+      "ucas_or_program_code": "RIO 56615",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Communication & Media Studies #1 DÜNYA (art arda 9. yıl)! Numerus fixus DEĞİL",
+        "İngilizce: IELTS Academic 6.5 (alt 6.0) / TOEFL iBT eski 92 (alt 22) / Cambridge C1/C2 180",
+        "2027-2028 AB-dışı FMG harcı: €16,670/yıl; son tarih AB-dışı 1 Nisan 2027; FMG AMS bursu mevcut"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/communication-science"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Liberal Arts and Sciences (Amsterdam University College — AUC)",
+      "ucas_or_program_code": "RIO 55002",
+      "degree_type": "BSc / BA (Joint Degree UvA & VU)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "UvA + VU Amsterdam ortak konutlu (residential) Honors College — seçmeli program (Studielink 2 NF kotasından ayrı); Sciences, Social Sciences veya Humanities major seçenekleri",
+        "Son tarihler (Eylül 2027): Early-bird 1 Aralık 2026 (karar <10 Şub) | Regular 1 Şubat 2027 (karar <10 Nis) | Late 1 Mayıs 2027 (form 1 Mart'ta açılır, karar <10 Haz)",
+        "Matematik: seçilen major'a göre değişir (Sciences/Social Sciences/Humanities); listede yoksa OMPT zorunlu (teslim <1 Temmuz 2027; erken teslim öncelik sağlar)",
+        "İngilizce (sınav merkezinde, tek oturum): IELTS Academic 7.0 (her alt 6.5) / TOEFL iBT eski 100 (R24, L22, S25; kod 9011) / Cambridge C1/C2 190; tamamen İngilizce eğitim veren lise muafiyet kategorisi belirtilmiş olsa da onay Komiteye bağlıdır (belge teslimi <1 Temmuz 2027)",
+        "Konaklama zorunlu kampüs içi yurt (DUWO); 2026-2027 harç: AB-dışı €20,430 (2027-2028 UvA tablosu: €21,160) + tek seferlik €675 residential campus fee"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/amsterdam-university-college"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Media and Information",
+      "ucas_or_program_code": "RIO 50010",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Humanities (FGw) — numerus fixus DEĞİL; son tarih AB-dışı ve konut/vize isteyen AB/EEA için 1 Nisan 2027 (AB/EEA konutsuz 1 Mayıs 2027)",
+        "İngilizce: IELTS Academic 6.5 (alt 6.0) / TOEFL iBT eski 92 (alt 22) / Cambridge C1/C2 180",
+        "2027-2028 AB-dışı FGw harcı: €17,600/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/media-and-information"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Media and Culture",
+      "ucas_or_program_code": "RIO 50906",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FGw — numerus fixus DEĞİL; film, televizyon, dijital medya ve görsel kültür odağı",
+        "2027-2028 AB-dışı FGw harcı: €17,600/yıl; son tarih AB-dışı 1 Nisan 2027"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/media-and-culture"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Global Arts, Culture and Politics",
+      "ucas_or_program_code": "RIO 50004",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FGw — numerus fixus DEĞİL; 2027-2028 AB-dışı harç: €17,600/yıl; son tarih AB-dışı 1 Nisan 2027"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/global-arts-culture-and-politics"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Literary and Cultural Analysis",
+      "ucas_or_program_code": "RIO 56802",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FGw — numerus fixus DEĞİL; 2027-2028 AB-dışı harç: €17,600/yıl; son tarih AB-dışı 1 Nisan 2027"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/literary-and-cultural-analysis"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Linguistics",
+      "ucas_or_program_code": "RIO 56803",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FGw — numerus fixus DEĞİL; 2027-2028 AB-dışı harç: €17,600/yıl; son tarih AB-dışı 1 Nisan 2027"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/linguistics"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English Language and Culture",
+      "ucas_or_program_code": "RIO 56806",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FGw — numerus fixus DEĞİL; 2027-2028 AB-dışı harç: €17,600/yıl; son tarih AB-dışı 1 Nisan 2027"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/english-language-and-culture"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sociology",
+      "ucas_or_program_code": "RIO 56601",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FMG — QS Subject 2026: Sociology #16 dünya; numerus fixus DEĞİL; 2027-2028 AB-dışı harç: €16,670/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/sociology"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Human Geography and Planning",
+      "ucas_or_program_code": "RIO 56838",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "FMG — QS Subject 2026: Geography #8 dünya; numerus fixus DEĞİL; 2027-2028 AB-dışı harç: €16,670/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/human-geography-and-planning"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology (Biologie)",
+      "ucas_or_program_code": "RIO 56860",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science (FNWI) — eğitim dili HOLLANDACA; 2027-2028 AB-dışı harç: €21,900/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/biology"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemistry / Physics and Astronomy / Mathematics (Scheikunde / Natuur- en Sterrenkunde / Wiskunde)",
+      "ucas_or_program_code": "RIO 55012 / 55013 / 56980",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science (FNWI) — tamamı HOLLANDACA; Chemistry ve Physics & Astronomy VU Amsterdam ortak derecesidir; 2027-2028 AB-dışı harç: €21,900/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/chemistry"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Sciences (Biomedische wetenschappen)",
+      "ucas_or_program_code": "RIO 56990",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science (FNWI) — eğitim dili HOLLANDACA; biyomühendislik (Bioengineering) değil biyomedikal temel bilim programıdır; 2027-2028 AB-dışı harç: €21,900/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/biomedical-sciences"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine (Geneeskunde)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Medicine (Amsterdam UMC, AMC) — eğitim dili HOLLANDACA (NT2-II şart; UvA'da İngilizce Tıp lisansı yoktur)",
+        "2027-2028 AB-dışı harç: €34,500/yıl (2. Hollanda derecesi: €31,400/yıl)"
+      ],
+      "official_program_url": "https://www.uva.nl/bachelor/bacheloropleidingen/geneeskunde"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medical Informatics (Medische informatiekunde)",
+      "ucas_or_program_code": "RIO 56573",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Medicine (AMC) — sağlık bilişimi ve dijital sağlık IT; eğitim dili HOLLANDACA; 2027-2028 AB-dışı harç: €21,700/yıl"
+      ],
+      "official_program_url": "https://www.uva.nl/bachelor/bacheloropleidingen/medische-informatiekunde"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_4_AP_or_1yr_university",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_no_ap_or_no_1yr_university",
+    "minimum_gpa_percent": "PPLE resmî Türkiye tablosu: B / 77 (1 yıllık üniversite rotasında da B / 77 ve İngilizce A / 90). FEB AMS bursu: %90–100 (A/A+). Diğer UvA lisanslarında kesin sabit % eşiği Diploma Finder üzerinden JS ile yüklenmekte olup bu turda genel tablo ham olarak çekilememiştir (UNVERIFIED).",
+    "details": "Tek başına standart Türk MEB Lise Diploması Hollanda araştırma üniversitesi (WO) VWO denkliği sağlamaz. PPLE resmî Türkiye sayfasından (pple.uva.nl/how-to-apply/entry-requirements/your-entry-requirements) doğrudan doğrulanan 2027-2028 kabul yolları şunlardır: (1) Lise Diploması + en az 4 farklı College Board AP sınavı (her biri 3–5/5 puan; matematik için AP Calculus AB veya BC min 4/5; Art & Design 2D/3D/Drawing ve Music Theory hariç; Calc AB+BC tek ders sayılır) + GPA min B/77 + onaylı İngilizce sınavı; VEYA (2) Lise Diploması + tam zamanlı bir üniversitenin 1. yılının (tüm zorunlu krediler) başarıyla tamamlanması (üniversite düzeyinde GPA min B/77, İngilizce A/90). ABD Lise Diploması rotasında da benzer şekilde en az 4 farklı AP (3–5/5) veya 1 yıl üniversite (30 semester / 45 quarter kredi) aranır. YKS (TYT/AYT) merkezî UvA/PPLE sayfalarında VWO denkliği için zorunlu tutulmamaktadır."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "mandatory_for_direct_entry_without_university_year",
+    "min_ap_count": "4 farklı AP dersi (College Board)",
+    "min_ap_scores": "3-5 (PPLE Türkiye/ABD tablosu: genel 4 AP min 3/5; AP Calculus AB veya BC min 4/5)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Computational Social Science (EN): Wiskunde A/B dengi matematik; CS/AI/InfoStudies Hollandaca"
+      ],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [
+        "Biomedical Sciences Hollandaca (İngilizce biyomühendislik lisansı yok)"
+      ],
+      "molecular_compbio": [
+        "Biology, Chemistry, Physics & Astronomy, Mathematics Hollandaca; AUC Sciences major için seçilen alana uygun ileri matematik/OMPT gerekir"
+      ],
+      "medicine_health": [
+        "Medicine / Dentistry / Medical Informatics Hollandaca (İngilizce Tıp lisansı yok)"
+      ],
+      "econ_business_finance": [
+        "EBE / BA / Econometrics / Actuarial Science / Business Analytics: güçlü matematik şart (AP Calculus AB veya BC min 4/5 tavsiye edilir; program bazında Wiskunde A/B denkliği UvA Diploma Finder'dan teyit edilmelidir)"
+      ],
+      "law_ir_politics": [
+        "PPLE (resmî Türkiye tablosu): AP Calculus AB veya BC (min 4/5) + 3 farklı AP (min 3/5)",
+        "Political Science (EN): VWO Wiskunde A dengi matematik; Rechtsgeleerdheid Hollandaca"
+      ],
+      "psychology_cogsci": [
+        "Psychology (EN): son yıla kadar matematik (VWO Wiskunde A dengi) veya OMPT-A / KdVI / CCVX; Psychobiology Hollandaca"
+      ],
+      "humanities_arts_media": [
+        "AUC / Global CommSci / Media & Information / European Studies: en az 4 farklı AP (3–5/5) + AUC'de major'a göre matematik veya OMPT"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Art and Design: 2-D Art and Design (PPLE resmî tablosunda kabul edilmiyor)",
+      "AP Art and Design: 3-D Art and Design (PPLE resmî tablosunda kabul edilmiyor)",
+      "AP Art and Design: Drawing (PPLE resmî tablosunda kabul edilmiyor)",
+      "AP Music Theory (PPLE resmî tablosunda kabul edilmiyor)",
+      "AP Calculus AB ve AP Calculus BC birlikte alındığında 2 ayrı ders değil YALNIZ 1 ders olarak sayılır (PPLE resmî notu)"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "UvA ve PPLE'de AP sınavları 1. sınıf kredi/ders muafiyeti için değil, VWO diploma denkliği ve matematik giriş şartını sağlamak için kullanılır. (Üniversite düzeyinde kredi transferi yalnız tamamlanmamış önceki yükseköğrenim dersleri için Examination Board onayıyla mümkündür.)"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Genel UvA kabulünde SAT/ACT diploma denkliği yerine geçmez. İstisna olarak PPLE College matematik eksikliği giderme seçenekleri arasında SAT Math en az 600 (kurum kodu: 7932) kabul etmektedir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "EBE Numerus Fixus Online Selection Test",
+        "modules_or_topics": "Mathematics, Economics ve Principles of Economics & Business (2,5 saat çevrimiçi; Canvas materyalleri ~1 hafta önce açılır, ~20–25 saat çalışma önerilir)",
+        "test_dates": "20 Şubat 2027 Cumartesi veya 3 Mart 2027 Çarşamba (kayıt son tarihi 15 Ocak 2027)",
+        "applies_to_programs": "BSc Economics and Business Economics (EN — 550 kontenjan; ilk 300 puanla sıralanır)"
+      },
+      {
+        "exam_name": "BA Numerus Fixus Online Selection Test",
+        "modules_or_topics": "Mathematics, Economics ve Strategy & Organisation (2,5 saat çevrimiçi; ~20–25 saat çalışma önerilir)",
+        "test_dates": "17 Şubat 2027 Çarşamba veya 27 Şubat 2027 Cumartesi (kayıt son tarihi 15 Ocak 2027)",
+        "applies_to_programs": "BSc Business Administration (EN — 500 kontenjan; ilk 225 puanla sıralanır)"
+      },
+      {
+        "exam_name": "Psychology Numerus Fixus Online Proctored Selection",
+        "modules_or_topics": "2 kayıtlı psikoloji dersi + ~24 saat çalışma + 2 çevrimiçi gözetimli sınav (ön bilgi gerekmez)",
+        "test_dates": "Tur I: 29 Ocak dersler / 6 Şubat 2027 sınav | Tur II: 26 Şubat dersler / 6 Mart 2027 sınav",
+        "applies_to_programs": "BSc Psychology (EN — 270 kontenjan; ilk 90 aday doğrudan 1–90 sırası alır; ömür boyu 1 deneme)"
+      },
+      {
+        "exam_name": "PPLE Round 2 Entrance Exam",
+        "modules_or_topics": "Çevrimiçi giriş sınavı + çalışma planı + finansal plan",
+        "test_dates": "19–26 Mart 2027 (plan teslimi 26 Mart 17:00 CET) ve 27 Mart 2027 14:00–16:00 CET (kesinlikle esnetilemeyen tarih)",
+        "applies_to_programs": "BSc PPLE (Politics, Psychology, Law & Economics)"
+      },
+      {
+        "exam_name": "OMPT / KdVI Matematik Eksik Sınavları",
+        "modules_or_topics": "PPLE: OMPT-A min %70 veya KdVI Math A/B min 6 (sınavlar: 13 Kasım 2026 ve 15 Mart 2027) veya Boswell-Bèta/CCVX Wiskunde A min 6 veya SAT Math 600. Psychology: OMPT-A / KdVI / CCVX. AUC: major'a göre OMPT (1 Temmuz 2027'ye kadar).",
+        "test_dates": "PPLE AB-dışı için 1 Mayıs 2027 öncesi; AUC için 1 Temmuz 2027 öncesi (erken teslim avantaj sağlar)",
+        "applies_to_programs": "PPLE, Psychology, AUC ve matematik eksiği çıkan diğer programlar"
+      }
+    ],
+    "interview_required": "Yalnız PPLE College 3. turunda mülakat zorunludur (10–27 Nisan 2027). EBE, BA, Psychology, Political Science, Econometrics, Communication Science ve Media & Information lisanslarında mülakat yoktur."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Fakülte ve programa göre eşikler değişir (sınav en fazla 2 yıl eski olmalı; online/evden/One Skill Retake/MyBest KABUL EDİLMEZ): (1) Psychology (FMG — doğrudan doğrulandı): IELTS Academic 6.5 (her alt 6.0) | TOEFL iBT yeni 1–6 ölçeği 4.5 (R 4.5, L 5.0, W 4.5, S 4.0) veya eski 0–120 ölçeği 92 (her alt 22) | Cambridge C1 Advanced 175, C2 Proficiency 180. (2) EBE / BA / Global CommSci / Media & Information: IELTS 6.5 (alt 6.0) | TOEFL iBT eski 92 (alt 22) | Cambridge C1/C2 180. (3) FEB Amsterdam Merit Scholarship (AMS): IELTS 7.0 (alt 7.0; 6.5 ile başvurulabilir) | TOEFL iBT 100 (alt 22) | Cambridge C1/C2 190 | LanguageCert Academic 70 (alt 65) | Pearson PTE Academic 71 (alt 65). (4) PPLE (en yüksek eşiklerden biri): IELTS Academic 7.0 (en fazla bir alt skor 6.5, diğerleri min 7.0) | TOEFL iBT yeni 5 (her alt 5) veya eski 100 (R24, L22, W24, S25; kod 9011) | Cambridge C1/C2 185 (alt 180) | PTE 76 (alt 71) | LanguageCert 75 (alt 70). (5) AUC: IELTS Academic 7.0 (her alt 6.5) | TOEFL iBT eski 100 (R24, L22, S25; kod 9011) | Cambridge C1/C2 190.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "İngilizce lisans programları için Hollandaca şartı yoktur. Ancak tüm FNWI fen/bilişim lisansları (CS, AI, Biology, Biomedical Sciences, Chemistry, Physics, Mathematics, Psychobiology), Tıp (Geneeskunde), Diş Hekimliği (Tandheelkunde), Medical Informatics ve Hukuk (Rechtsgeleerdheid) Hollandaca öğretimlidir ve NT2-II düzeyinde Hollandaca yeterliği gerektirir.",
+    "notes": "Türk MEB lise diploması (İngilizce eğitim veren özel Türk liseleri dahil) PPLE ve UvA ana programlarında otomatik İngilizce muafiyeti SAĞLAMAZ; PPLE resmî tablosu Türkiye satırında açıkça 'supplementary English exam' şartı koyar ve ABD diploması muafiyeti için '*** If (and only if) you have obtained your English-taught secondary school diploma in the USA' ifadesini kullanır. AUC'de 'tamamen İngilizce eğitim veren lise' kategorisi yazılı olsa da alternatif kanıtlar Admissions Committee incelemesine tabidir; kesin güvenlik için sınav merkezinde alınmış IELTS/TOEFL önerilir."
+  },
+  "application_process": {
+    "portal": "Studielink (studielink.nl) + UvA SIS My Applications / Enrolment Checklist. Hollanda-dışı diploma sahipleri için €100 iade edilmeyen başvuru ücreti. Hollanda yasalarına göre yılda en fazla 2 numerus fixus programa başvurulabilir (PPLE ve AUC bu 2'lik kotadan ayrı özel seçmelidir).",
+    "deadlines": [
+      { "round": "AUC Early-bird (Eylül 2027)", "date": "1 Aralık 2026 23:59 CET", "note": "Karar 10 Şubat 2027 öncesi" },
+      { "round": "Numerus Fixus — EBE (550), BA (500), Psychology (270), Political Science (325)", "date": "15 Ocak 2027", "note": "Studielink + test/seçim kaydı; FEB EBE/BA AMS bursu son tarihi de 15 Ocak 2027" },
+      { "round": "PPLE College (Özel seçmeli)", "date": "1 Şubat 2027 23:59 CET", "note": "Studielink + SIS tam başvuru; 27 Mart giriş sınavı; 10-27 Nisan mülakat; sonuç <11 Mayıs 2027" },
+      { "round": "AUC Regular (Eylül 2027)", "date": "1 Şubat 2027 23:59 CET", "note": "Karar 10 Nisan 2027 öncesi; ASF Pathway Bursu 1 Şubat 2027'de açılır" },
+      { "round": "FEB AMS Bursu (Numerus fixus olmayan: Econometrics, Actuarial, Business Analytics)", "date": "1 Mart 2027", "note": "Sonuçlar Nisan sonunda açıklanır" },
+      { "round": "Standart Non-NF Uluslararası Başvuru (AB-dışı & konut/vize isteyen AB/EEA)", "date": "1 Nisan 2027", "note": "Econometrics, Business Analytics, Actuarial, Computational Social Science, Global CommSci, Media & Information vb. (konut/vize istemeyen AB/EEA: 1 Mayıs 2027)" },
+      { "round": "AUC Late Deadline (açılırsa)", "date": "1 Mayıs 2027 23:59 CET", "note": "Form 1 Mart 2027'de açılır; karar 10 Haziran 2027 öncesi" },
+      { "round": "PPLE AB-dışı Dil/Matematik Belge Son Tarihi", "date": "1 Mayıs 2027", "note": "Göçmenlik amaçlı zorunlu belge tarihi (AUC için 1 Temmuz 2027)" },
+      { "round": "Şubat Girişi (varsa) / MVV Göçmenlik Ücreti Hatırlatması", "date": "11 Kasım 2026 (Şubat 2027 girişi için)", "note": "MVV+VVR ve VVR göçmenlik başvuru ücreti: €254 (iade edilmez)" }
+    ],
+    "reference_letters_count": "Standart UvA lisanslarında istenmez. İstisna: FEB AMS bursu için dekan/öğretmen/akademik danışmandan tavsiye mektubu (tek PDF içinde motivasyon mektubuyla yüklenir).",
+    "essays_or_personal_statement": "FEB AMS bursu: max 300 kelimelik motivasyon mektubu + tek PDF şablonu. PPLE: çalışma planı ve finansal plan (2. tur, 26 Mart 2027 17:00 CET). AUC: motivasyon ve topluluk katkısı beyanı.",
+    "portfolio_or_maker_supplement": "Yok",
+    "required_documents_checklist": [
+      "Studielink kaydı + UvAnetID aktivasyonu + SIS My Applications / Enrolment Checklist yüklemesi",
+      "€100 iade edilmeyen başvuru ücreti (uluslararası diploma sahipleri)",
+      "Geçerli pasaport (tüm sayfaların renkli PDF taraması, en fazla 20 MB; program başlangıcından sonra en az 6 ay geçerli; reşit değilse imza gerekmez)",
+      "Türk MEB Lise Diploması (veya mezuniyet öncesi okul belgesi) + resmi İngilizce çeviri",
+      "Önceki yıl (L11) ve mevcut yıl final transkripti — orijinal Türkçe + resmi çeviri",
+      "Rehber öğretmen / okul danışmanı yazısı (mevcut yıl alınacak AP sınavlarını doğrulayan belge)",
+      "College Board resmi AP skor raporu (daha önce alınmış AP'ler için)",
+      "Sınav merkezinde alınmış İngilizce yeterlik testi skoru (IELTS Academic / TOEFL iBT / Cambridge / PTE / LanguageCert)",
+      "Gerekiyorsa matematik yeterlik / eksik giderme belgesi (OMPT / KdVI / CCVX / PPLE için SAT Math ≥600)",
+      "Göçmenlik aşaması: Antecedents certificate (imzalı 2 sayfa PDF) + IND finansal yeterlik kanıtı + €254 MVV/VVR ücreti"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027-2028 resmî UvA kurumsal ücret tablosu (uva.nl/en/education/fees-and-funding/tuition-fees): Faculty of Economics and Business (EB) €15,730/yıl; Faculty of Social and Behavioural Sciences (FMG standart) €16,670/yıl; Faculty of Humanities (FGw) €17,600/yıl; PPLE €19,200/yıl; AUC (ortak UvA/VU) €21,160/yıl (2026-2027: €20,430 + tek seferlik €675 residential campus fee); Computational Social Science €21,240/yıl; Medical Informatics (NL) €21,700/yıl; Faculty of Science (FNWI, NL) €21,900/yıl; Medicine (AMC, NL) €34,500/yıl. (Geçiş kuralı: 1 Eylül 2026 ve öncesinde kayıtlı kurumsal ücret ödeyen öğrencilerde 2027-2028 endekslemesi %2,85 ile sınırlıdır.)",
+    "annual_tuition_eu": "2027-2028 yasal ücret (Statutory — EU/EEA/İsviçre/Surinam): tam zamanlı €2,771/yıl (part-time €2,361, dual €2,771); AUC €5,780/yıl (2026-2027: €5,580); PPLE €5,819/yıl.",
+    "estimated_annual_living_cost": "KONUT KRİZİ UYARISI (uva.nl/en/education/housing): Amsterdam ciddi konut krizi yaşamaktadır ve UvA konut garantisi VEREMEZ. UvA Student Housing Office dış sağlayıcılarla (DUWO, De Key, Student Experience) 1. sınıf uluslararası öğrencilere sınırlı sayıda eşyalı oda için RASTGELE KURA (lottery) uygular; olumlu sonuç garantisi yoktur ve sözleşmeler en fazla 1 yıl (1–2 dönem) sürelidir. AUC'de ise 3 yıl kampüs içi DUWO konutu zorunludur (kira + su/atık vergisi dahil huurtoeslag sonrası yaklaşık €6,000/yıl; kira €305–465/ay). AUC günlük gider tahminleri: gıda/günlük €400–500/ay + sigorta €35–100/ay + kitap €50–100/ay + ulaşım €40–100/ay.",
+    "visa_blocked_account_or_proof": "IND 2027 resmî öğrenci geçim standardı (ind.nl): €1,167.64/ay (2026: €1,130.77/ay) — yani yıllık yaklaşık €14,012 (+ ilk yıl öğrenim ücreti) finansal kanıt gerekir. T.C. vatandaşları MVV giriş vizesi + VVR oturum iznine tabidir; UvA göçmenlik başvuru ücreti: €254 (iade edilmez). Oturum iznini korumak için her yıl en az %50 ECTS kredisi alınmalıdır (yılda 3 kez kontrol edilir).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Amsterdam Merit Scholarship (AMS) — FEB (Economics & Business Bachelor)",
+        "coverage": "Değişken; tutar her yıl sonbahar sonunda belirlenir (geçen yıl program başına 1 burs; harç muafiyeti DEĞİL, 12 eşit taksitle geri ödeme olarak yatırılır)",
+        "criteria": "Yalnız AB-dışı vatandaş; GPA %90–100 (A/A+); erken seçim/matching katılımı; TOEFL iBT 100 (alt 22) / IELTS 7.0 (alt 7.0, 6.5 kabul edilebilir) / Cambridge 190; max 300 kelimelik motivasyon + tavsiye mektubu (tek PDF)",
+        "deadline": "EBE ve BA: 15 Ocak 2027 | Econometrics, Actuarial Science, Business Analytics: 1 Mart 2027 (sonuç Nisan sonu)"
+      },
+      {
+        "name": "Amsterdam Merit Scholarship (AMS) — Psychology (FMG)",
+        "coverage": "Tutarı dönemlik olarak sonradan açıklanır; devam için yıllık ~%80 kredi şartı",
+        "criteria": "AB-dışı vatandaş; ayrı başvuru veya motivasyon mektubu YOK — seçim testinde en iyi %10'a giren adaylar otomatik aday gösterilir",
+        "deadline": "Lisans son tarihi 15 Ocak 2027"
+      },
+      {
+        "name": "ASF Pathway Scholarship (Amsterdam University College — AUC)",
+        "coverage": "Yıllık €3,000 × 3 yıl (6 dönem; 2027 için tam/full-ride ASF bursu beklenmemektedir; mezun olmadan ayrılınırsa geri ödeme şartı vardır)",
+        "criteria": "Liyakat + finansal ihtiyaç; Hollanda dışı adaylar için yıllık brüt aile geliri sınırı €77,000",
+        "deadline": "Başvurular 1 Şubat 2027'de açılır"
+      },
+      {
+        "name": "NL Scholarship (eski Holland Scholarship) notu",
+        "coverage": "UvA genel lisans bursları portalında gelen AB-dışı lisans öğrencileri için standart bir NL Scholarship programı öne çıkarılmamaktadır; ana kurumsal burs AMS ve fakülte burslarıdır.",
+        "criteria": "UNVERIFIED",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "UvA'da CS, AI, Biology, Biomedical Sciences, Chemistry, Physics, Mathematics ve Hukuk lisansları Hollandaca olduğu için İngilizce eğitim hedefleyen adaylar lisans için Ekonomi/İşletme/Veri Analitiği, Computational Social Science, Psikoloji, PPLE, Siyaset Bilimi, Medya/İletişim veya AUC'yi tercih edip sonrasında UvA'nın İngilizce yüksek lisanslarına (ör. MSc Computer Science, MSc AI, MSc Bioinformatics & Systems Biology — VU ortak —, MSc Data Science & Business Analytics, LLM) geçiş yapabilir.",
+  "fit_by_field": {
+    "cs_software": "Saf İngilizce BSc Computer Science veya AI UvA'da YOKTUR (Informatica ve Kunstmatige intelligentie HOLLANDACA!). En yakın İngilizce seçenekler: BSc Computational Social Science (kodlama + veri + sosyal bilim; 2027-28 €21,240) ve BSc Business Analytics (AI/ML + işletme; €15,730, non-NF).",
+    "core_engineering": null,
+    "design_3d_modeling": null,
+    "biomedical_bioeng": "Klasik Biyomühendislik lisansı yoktur; BSc Biomedical Sciences (Biomedische wetenschappen) mevcuttur ancak eğitim dili HOLLANDACA'dır.",
+    "molecular_compbio": "Biology, Chemistry, Physics & Astronomy ve Mathematics lisanslarının tamamı HOLLANDACA'dır. İngilizce disiplinlerarası bilim rotası olarak yalnız AUC (Liberal Arts & Sciences — Sciences major) öne çıkar.",
+    "medicine_health": "Medicine (Geneeskunde, €34,500), Dentistry (Tandheelkunde) ve Medical Informatics (€21,700) lisanslarının tamamı HOLLANDACA'dır; İngilizce Tıp yoktur.",
+    "econ_business_finance": "UvA'nın en güçlü İngilizce alanlarından biri (QS Subject 2026 Economics & Econometrics #61, Triple Crown ABS): EBE (NF 550, 15 Ocak), Business Administration (NF 500, 15 Ocak), ayrıca seçimsiz Econometrics & Data Science, Actuarial Science ve Business Analytics (hepsi €15,730/yıl!).",
+    "law_ir_politics": "Klasik LLB (Rechtsgeleerdheid) Hollandaca'dır. İngilizce hukuk-siyaset-ekonomi-psikoloji sentezi için seçkin PPLE College (1 Şubat, mülakatlı, €19,200) ile Political Science (NF 325, ağırlıksız kura, 15 Ocak, €16,670) ve European Studies (€17,600) güçlüdür.",
+    "psychology_cogsci": "Dünya #9 Psychology (QS Subject 2026)! Ancak İngilizce track 270 kontenjanla son derece seçicidir (2026-27: 1.934 başvuru, son yerleşen #482), 15 Ocak son tarihli ve ömür boyu TEK seçim hakkı vardır. Psychobiology ise Hollandaca'dır.",
+    "humanities_arts_media": "Dünya #1 Communication & Media Studies (QS Subject 2026, art arda 9. yıl)! Global Communication Science (€16,670), Media & Information, Media & Culture, Literary & Cultural Analysis, Linguistics, Sociology (#16), Human Geography (#8) ve konutlu AUC Honors College (Liberal Arts & Sciences, €21,160) son derece güçlüdür."
+  },
+  "general_notes": {
+    "advantages": [
+      "Dünya zirvesinde alan sıralamaları: QS Subject 2026 Communication & Media Studies #1, Dentistry #3, Geography #8, Psychology #9, Anthropology #15, Sociology #16; QS 2026 genel #53 (QS 2027 #60)",
+      "Çok geniş İngilizce lisans yelpazesi: Ekonomi/İşletme/Ekonometri/Business Analytics, Computational Social Science, Psikoloji, PPLE, Siyaset Bilimi, Medya/İletişim, Sosyoloji, Beşeri Bilimler ve AUC",
+      "Türk MEB Lise Diploması + 4 farklı AP (3–5/5) ile YKS gerekmeksizin doğrudan kabul yolu PPLE resmî tablosunda açıkça tanımlanmıştır",
+      "PPLE ve AUC, Hollanda'nın yıllık 2 numerus fixus sınırından ayrı özel seçmeli başvuru olarak ek şans sunar",
+      "2027-2028 AB-dışı harçları UK/ABD'ye göre oldukça makul (EB €15,730, FMG €16,670, FGw €17,600, PPLE €19,200); FEB ve Psychology'de sınırlı AMS burs imkânı var",
+      "Econometrics & Data Science, Actuarial Science, Business Analytics, Global Communication Science, Media & Information ve Computational Social Science numerus fixus'suz (1 Nisan) güçlü alternatiflerdir"
+    ],
+    "risks_and_traps": [
+      "KONUT KRİZİ (KRİTİK): UvA konut garantisi vermiyor; 1. sınıf uluslararası öğrenciler sınırlı odalar için rastgele kuraya giriyor ve sözleşmeler en fazla 1 yıllık (AUC hariç)",
+      "İNGİLİZCE BİLİM/MÜHENDİSLİK TUZAĞI: Computer Science, AI, Information Studies, Mathematics, Physics, Chemistry, Biology, Biomedical Sciences, Psychobiology, Medicine, Dentistry ve Law lisanslarının TAMAMI HOLLANDACA'dır! UvA'da çekirdek mühendislik ve mimarlık/3B tasarım lisansı da yoktur",
+      "NUMERUS FIXUS & 15 OCAK: EBE (550), BA (500), Psychology (270) ve Political Science (325) aynı anda 15 Ocak 2027 son tarihli; Hollanda'da yılda max 2 NF sınırı vardır",
+      "PSİKOLOJİ TEK DENEME RİSKİ: Psychology seçiminde ömür boyu YALNIZCA 1 DENEME hakkı tanınır (16 Ocak öncesi geri çekilmezse hak yanar!)",
+      "PPLE ESNEMEZ SINAV VE YÜKSEK İNGİLİZCE: 27 Mart 2027 giriş sınavının tarihi kesinlikle esnetilmez; IELTS 7.0 (en fazla tek 6.5) / TOEFL 100 gerekir; AB-dışı için tüm dil/mat belgeleri 1 Mayıs'a kadar hazır olmalıdır",
+      "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liseleri UvA/PPLE'de muafiyet sağlamaz; Online/Home/One Skill Retake/MyBest testleri kabul edilmez",
+      "BURS SAYISI ÇOK SINIRLI: FEB AMS bursu geçen yıl program başına 1 öğrenciye verildi ve geri ödeme (reimbursement) esaslıdır; AUC 2027'de full-ride burs beklemiyor (yalnız €3,000/yıl Pathway)",
+      "COMPUTATIONAL SOCIAL SCIENCE HARÇ FARKI: FMG altında olmasına rağmen €21,240/yıl (diğer FMG €16,670'den €4,570 daha pahalı)"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre UvA hedefleyen adaylar için L11–L12 stratejisi: (1) Türk MEB lise diplomasının tek başına VWO denkliği sağlamadığını bilerek en az 4 farklı akademik AP dersi (hedef 4–5/5) planlayın; AP Calculus AB veya BC (min 4/5) hem PPLE hem de Ekonomi/İşletme/Ekonometri/Veri/Psikoloji hazırlığı için temel omurgadır (AB+BC birlikte yalnız 1 AP sayılır!). (2) PPLE listesinde AP Art & Design (2D/3D/Drawing) ve Music Theory kabul edilmediğinden bu derslere güvenmeyin. (3) CS/AI, Biyomedikal, Moleküler Biyoloji, Çekirdek Mühendislik, Mimarlık veya İngilizce Tıp/Hukuk hedefliyorsanız UvA'da bu alanların İngilizce lisansı olmadığını (FNWI/Tıp/Hukuk Hollandaca) unutmayın; UvA'yı yalnız Ekonomi/Veri/Business Analytics, Psikoloji, PPLE, Siyaset, Medya/İletişim, Computational Social Science veya AUC için listeleyin. (4) İngilizce eğitim veren özel Türk liselerinde muafiyet olmadığından L11 sonu/L12 başında sınav merkezinde IELTS Academic (hedef 7.0 / alt 7.0 — tüm PPLE, AUC ve AMS eşiklerini karşılar!) veya TOEFL iBT (hedef 100+) tamamlayın. (5) Hollanda 2 numerus fixus limitini stratejik kullanın: EBE (550), BA (500), Psychology (270 — tek hak!) ve Political Science (325) içinden max 2 seçin; yanına NF-dışı PPLE (1 Şub), AUC (1 Ara/1 Şub) ve Econometrics/Business Analytics/CommSci/Media (1 Nis) ekleyin. (6) Amsterdam konut krizini ve 2027 IND geçim standardını (€1,167.64/ay + harç ≈ €30,000–€35,000/yıl ilk yıl nakit akışı) baştan bütçeleyin."
+  },
+  "verification_gaps": [
+    "UvA merkezi Diploma Finder (entry-requirements-for-international-qualifications) dinamik/istemci taraflı filtreyle yüklendiği için Türkiye ve ABD satırları ham HTML'den otomatik okunamadı; dosya içindeki ayrıntılı Türkiye+AP tablosu resmî PPLE College (pple.uva.nl) sayfasından doğrudan doğrulandı; diğer fakültelerin (FEB, FMG, FGw) bireysel AP istisna/alt skor ayrıntıları UvA Diploma Finder üzerinden manuel teyit edilmelidir.",
+    "AP Seminar ve AP Research'ün (AP Capstone) UvA/PPLE 4 AP kotasına sayılıp sayılmadığı incelenen resmî PPLE Türkiye/ABD satırlarında açıkça belirtilmemiştir (yalnız Art & Design 2D/3D/Drawing ve Music Theory hariç tutulmuştur); kesin karar için UvA Central Admissions Office teyidi gerekir.",
+    "Faculty of Law (FdR standart Hollandaca LLB) ve Faculty of Dentistry (ACTA) için 2027-2028 kurumsal AB-dışı lisans harç rakamları tuition-fees sayfasındaki Nuxt JSON ayrıştırmasından eksiksiz çekilemedi (yalnız PPLE €19,200 ve diğer 6 fakülte doğrulandı); Enrolment Provisions 2027-2028 PDF belgesinden teyit edilmelidir.",
+    "Global Communication Science (FMG) ve Faculty of Humanities (FGw) için 2027-2028 güncel TOEFL 1–6 yeni ölçek alt skor tabloları doğrudan Nuxt HTML'den çekilemedi (yalnız eski 0–120 ölçeğinde 92/alt 22 ve Psychology için yeni 1–6 ölçeği 4.5 doğrudan doğrulandı).",
+    "FEB ve Psychology AMS burslarının 2027-2028 kesin Avro tutarları resmî sayfalarda 'will be announced later / late autumn' olarak yayımlandığı için bu turda sayısal olarak doğrulanamadı.",
+    "QS World University Rankings 2026 genel sırası (#53) ve QS Subject 2026 rakamları arama sonuçlarındaki resmî UvA haber özetlerinden alındı; UvA'nın güncel rankings sayfası artık doğrudan QS 2027 (#60) sırasını göstermektedir.",
+    "AUC'de Türkiye Lise Diploması + AP için özel matematik/OMPT eşlemesi foldout yapısında olduğundan, seçilecek major'a (Sciences/Social Sciences/Humanities) göre AUC Admissions Office'ten teyit edilmelidir.",
+    "2026-2027 ve 2027-2028 verileri esas alınmıştır; sonraki başvuru döngülerinde harç, IND geçim standardı, konut kurası ve numerus fixus kontenjanları yeniden kontrol edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.uva.nl/en/about-the-university/rankings",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes",
+    "https://www.uva.nl/en/education/admissions",
+    "https://www.uva.nl/en/education/admissions/applying-for-a-bachelors-programme",
+    "https://www.uva.nl/en/education/admissions/entry-requirements-for-international-qualifications",
+    "https://www.uva.nl/en/education/admissions/applying-for-a-bachelors-programme/uva-matching",
+    "https://www.uva.nl/en/education/admissions/applying-for-a-bachelors-programme/dutch-taught-programmes/prior-education-non-dutch",
+    "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+    "https://www.uva.nl/en/education/fees-and-funding/bachelors-scholarships",
+    "https://www.uva.nl/en/education/fees-and-funding/bachelors-scholarships/amsterdam-merit-scholarship",
+    "https://www.uva.nl/en/education/fees-and-funding/bachelors-scholarships/faculty-scholarships/economics-and-business",
+    "https://www.uva.nl/en/education/fees-and-funding/bachelors-scholarships/faculty-scholarships/scholarships",
+    "https://www.uva.nl/en/education/fees-and-funding/bachelors-scholarships/other-financial-aid",
+    "https://www.uva.nl/en/education/housing",
+    "https://www.uva.nl/en/education/visas-and-permits",
+    "https://www.uva.nl/en/education/visas-and-permits/deadlines-and-procedures",
+    "https://www.uva.nl/en/education/visas-and-permits/documents-and-financial-proof",
+    "https://www.uva.nl/en/education/visas-and-permits/mvv",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/economics--business-economics",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/economics--business-economics/application-and-admission",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/economics--business-economics/application-and-admission/selection-procedure",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/econometrics-and-data-science/application-and-admission",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-analytics/application-and-admission",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/computational-social-science/application-and-admission",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/computer-science",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/artificial-intelligence",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/psychology/application-and-admission/application-and-admission",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/psychology/application-and-admission/selection-procedure",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/psychology/tuition-fee",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+    "https://www.uva.nl/en/bachelors/bachelorsprogrammes/media-and-information/application-and-admission",
+    "https://www.uva.nl/bachelor/bacheloropleidingen/geneeskunde",
+    "https://www.uva.nl/bachelor/bacheloropleidingen/rechtsgeleerdheid",
+    "https://www.uva.nl/bachelor/bacheloropleidingen/medische-informatiekunde",
+    "https://pple.uva.nl/how-to-apply/entry-requirements",
+    "https://pple.uva.nl/how-to-apply/entry-requirements/your-entry-requirements",
+    "https://pple.uva.nl/how-to-apply/entry-requirements/english-language-requirements",
+    "https://pple.uva.nl/how-to-apply/entry-requirements/mathematics-requirements",
+    "https://pple.uva.nl/how-to-apply/entry-requirements/mathematics-requirement-for-economics-major",
+    "https://pple.uva.nl/how-to-apply/planning",
+    "https://pple.uva.nl/how-to-apply/tuition-fees-and-costs",
+    "https://www.auc.nl/admissions",
+    "https://www.auc.nl/admissions/admission-requirements",
+    "https://www.auc.nl/admissions/admission-requirements/secondary-school-diploma",
+    "https://www.auc.nl/admissions/admission-requirements/english-proficiency",
+    "https://www.auc.nl/admissions/admission-requirements/mathematics-requirement",
+    "https://www.auc.nl/admissions/application-deadlines",
+    "https://www.auc.nl/admissions/fees-costs",
+    "https://www.auc.nl/auc-scholarship-fund/asf-scholarships"
+  ],
+  "verified_date": "2026-12-21"
+}

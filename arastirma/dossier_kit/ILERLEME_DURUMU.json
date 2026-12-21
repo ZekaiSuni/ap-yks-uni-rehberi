@@ -752,7 +752,7 @@
       "country": "Hollanda",
       "region": "EU",
       "official_domain": "uva.nl",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "psychology_cogsci",
@@ -760,8 +760,8 @@
         "law_ir_politics",
         "cs_software"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Ekonomi, Psikoloji NF, Medya & TR+4 AP"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #53 (QS 2027 #60; Comm & Media #1, Psychology #9). 30 program, 53 canlı URL. YKS yok; Türk diploması + 4 bağımsız AP (Calc AB/BC >=4; PPLE tablosu; GPA >=B/77). 15 Oca 2027 NF: EBE EN (550), BA EN (500), Psychology EN (270, tek deneme!), PolSci EN (325). PPLE 1 Şub, AUC 1 Ara/1 Şub/1 May. Tüm FNWI (CS, AI, Bio, Biomed), Medicine ve klasik Law Hollandaca. 2027-28 AB-dışı harç: EB 15.730, FMG 16.670, FGw 17.600, PPLE 19.200, AUC 21.160, CompSocSci 21.240, FNWI 21.900, Medicine 34.500 EUR (AB 2.771). IELTS 6.5–7.0 şart."
     },
     {
       "order": 47,
@@ -770,15 +770,15 @@
       "country": "Hollanda",
       "region": "EU",
       "official_domain": "universiteitleiden.nl",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "law_ir_politics",
         "psychology_cogsci",
         "humanities_arts_media",
         "molecular_compbio"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: IRO Lahey, Psikoloji, Uluslararası Hukuk & TR+4 AP"
+      "verified_date": "2026-12-21",
+      "notes": "22 program, 24 kaynak (QS 2026 UNVERIFIED — More Than Our Rank ilkesi). Genel Türk lise diploması min %80 (sosyal bilimlerde mat >%80; YKS zorunlu değil) veya ABD diploması + 3 AP (4–5) / 4 AP (3–5); AP Seminar/Research hariç. 15 Oca 2027 NF: IRO (400 EN), Psychology (600 birleşik). LUC The Hague (1 Ara/15 Mar; garantili konut). DSAI, Int. Studies, Security Studies, Urban Studies, Arts Media & Society EN; Tıp, Hukuk, CS, Biyomedikal Hollandaca. 2027-28 AB-dışı harç: 14.700–19.200 EUR (LUC 21.120, Tıp NL 31.400; AB 2.771). LExS yalnız Master; NL Scholarship 2026-28 yok. IELTS 6.0–7.0 şart."
     },
     {
       "order": 48,
@@ -787,13 +787,13 @@
       "country": "İsviçre",
       "region": "EU",
       "official_domain": "unisg.ch",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "law_ir_politics"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: İşletme, Ekonomi, Uluslararası İlişkiler & giriş sınavı"
+      "verified_date": "2026-12-21",
+      "notes": "6 lisans programı (BBWL, BVWL, BIA, BLaw, BLE, BCS), 42 canlı URL. Genel QS 2026 UNVERIFIED (uzman üniversite; FT 2026 EBS #7, MiM #1). %25 yabancı kotası. swissuniversities 2026/27: Türk lise diploması + YKS 4 yıllık yerleştirme + 70 dk çevrimiçi HSG Selection Procedure (SAT/ACT/TestAS kabul edilmez; mülakat yok). Economic Assessment Year, BBWL/BVWL/BIA EN veya DE; BLaw/BLE/BCS Almanca (girişte dil sertifikası zorunlu değil, C1 önerili). Harç yabancı 3.343,50 CHF/dönem (6.687 CHF/yıl); vize kanıtı 24.000 CHF. CW7 10 Oca/16 Şub 2027, CW23 30 Nis/8 Haz 2027."
     },
     {
       "order": 49,
