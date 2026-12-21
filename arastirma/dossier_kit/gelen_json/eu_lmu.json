@@ -1,0 +1,626 @@
+{
+  "id": "eu_lmu",
+  "university_name": "LMU Munich (Ludwig-Maximilians-Universität München)",
+  "country": "Almanya",
+  "region": "EU",
+  "official_domain": "lmu.de",
+  "academic_year_checked": "2026/2027 ve Yaz Dönemi 2027 (SoSe 2027) — 2027/28 Kış Dönemi geçiş kurallarıyla",
+  "qs_2026_overall": "#61 dünya, #17 Avrupa, #2 Almanya (lmu.de resmî rankings sayfası — QS World University Rankings 2026)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (lmu.de resmî sayfası): Arts & Humanities #35 dünya, Natural Sciences #43 dünya, Life Sciences & Medicine #46 dünya, Social Sciences #89 dünya, Engineering & Technology #228 dünya. (Diğer resmî 2026–2027 sıralamaları — lmu.de: THE World University Rankings 2027 #41 dünya / #2 DE; ARWU 2026 #49 dünya / #2 DE; U.S. News 2026 #50 dünya / #1 DE; THE Subject 2026: Arts & Humanities #15 [#1 DE], Law #21 [#1 DE], Psychology #25 [#1 DE], Physical Sciences #30 [#2 DE], Business & Economics #39 [#3 DE], Life Sciences #44 [#3 DE], Medical & Health #44 [#2 DE], Computer Science #50 [#2 DE], Social Sciences #60 [#4 DE]; ARWU/GRAS 2026: Communication #9 [#1 DE], Medical Technology #15 [#1 DE], Political Sciences #41 [#1 DE], Physics #49 [#1 DE].)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Informatik (Computer Science — Hauptfach, mit integriertem Anwendungsfach / Nebenfach 30 veya 60 ECTS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota (AB/Alman) sınırları — 180 ECTS (entegre uygulama alanı) KP 3,8 / KNR 4,0; 150 ECTS (30 ECTS yandal) KP 4,0 / KNR 4,0; 120 ECTS (60 ECTS yandal) KP 2,6 / KNR 4,0. (AB-dışı %5 Vorabquote için bu sınırlar doğrudan geçerli değildir.)",
+        "C1 Almanca yeterliği (DSH-2 / TestDaF 4×4 / telc C1 Hochschule / DSD II / Goethe C2) başvuru son tarihine kadar zorunludur.",
+        "Başvuru: uni-assist VPD (SoSe 2027'den itibaren zorunlu) + campusLMU (Referat Internationale Angelegenheiten)."
+      ],
+      "official_program_url": "https://www.ifi.lmu.de/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Medieninformatik (Media Informatics — Hauptfach, 180 ECTS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 3,5 / KNR 3,5 (~%80 bilgisayar bilimi/matematik + multimedya/grafik/HCI ve uygulama alanı).",
+        "C1 Almanca yeterliği başvuru son tarihine kadar zorunludur.",
+        "Başvuru: uni-assist VPD + campusLMU."
+      ],
+      "official_program_url": "https://www.ifi.lmu.de/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Statistik und Data Science (Statistics and Data Science — Hauptfach)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz; güncel kabul modu her dönem Program Finder'dan teyit edilmelidir).",
+        "Kayıt öncesi C1 Almanca (AB-dışı NC'siz programlarda başvuruda en az B2 yoğun kurs/sertifika, kayıtta C1/DSH-2).",
+        "Başvuru: uni-assist VPD + campusLMU."
+      ],
+      "official_program_url": "https://www.stat.lmu.de/en/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Bioinformatik (LMU & TUM Ortak Lisansı — Gemeinsamer Studiengang Bioinformatik in München, 180 ECTS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc. (Joint LMU & TUM)",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "LMU ve TUM ortak programı (algoritmik biyoinformatik, genom/protein verisi, matematik ve biyoloji).",
+        "Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 2,7 / KNR 3,6; ayrıca bölümün Eignungsfeststellungsverfahren (EFV) uygunluk süreci geçerlidir.",
+        "KRİTİK HARÇ UYARISI: TUM BayHIG kapsamında AB-dışı harç aldığı için ortak programda kayıtlı/yürütücü üniversitenin (LMU vs TUM) statüsüne göre AB-dışı harç yükümlülüğü başvurudan önce teyit edilmelidir.",
+        "C1 Almanca yeterliği + uni-assist VPD + campusLMU (AB-dışı için 15 Temmuz WiSe / 15 Ocak SoSe)."
+      ],
+      "official_program_url": "https://www.bio.ifi.lmu.de/bim/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biologie (Biology — Hauptfach)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "WiSe 2026/27 yerel NC tablosunda yer almamaktadır (zulassungsfrei / NC'siz); genelde yalnızca kış döneminde başlar.",
+        "AB-dışı NC'siz program başvurusu: en az B2 Almanca sertifikası/yoğun kurs (12 aydan eski olmamalı), kayıt (Immatrikulation) öncesi C1/DSH-2 zorunlu.",
+        "Başvuru: uni-assist VPD + campusLMU."
+      ],
+      "official_program_url": "https://www.bio.lmu.de/de/studium/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemie und Biochemie (Chemistry and Biochemistry — Hauptfach, Y-Model)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "İlk dönemlerde ortak Y-Model (Kimya + Biyokimya + Fizik/Matematik/Biyoloji temelleri), WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz).",
+        "Kampüs Großhadern/Martinsried (LMU Genzentrum, Max Planck enstitüleri ve LMU Klinikum yakınında).",
+        "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+      ],
+      "official_program_url": "https://www.cup.lmu.de/de/studium/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physik (Physics — Hauptfach)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ARWU/GRAS 2026 Physics #1 Almanya (#49 dünya)! WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz).",
+        "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+      ],
+      "official_program_url": "https://www.physik.lmu.de/de/studium/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Mathematik (Mathematics — Hauptfach)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "NC'siz (WiSe 2026/27 yerel NC tablosunda yok); Voranmeldeverfahren (ön kayıt) uygulanabilir.",
+        "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+      ],
+      "official_program_url": "https://www.math.lmu.de/de/studium/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Pharmaceutical Sciences (Pharmazeutische Wissenschaften — Hauptfach, 180 ECTS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (akademik literatürde İngilizce yoğunluklu)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Araştırma odaklı ilaç/biyobilim lisansı (Devlet Sınavı/Staatsexamen Pharmazie'den ayrıdır; eczacı ruhsatı yerine Ar-Ge ve yüksek lisansa hazırlar).",
+        "Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 1,8 / KNR 2,5 (AB-dışı %5 Vorabquote ayrıdır).",
+        "C1 Almanca yeterliği başvuru son tarihine kadar zorunludur + uni-assist VPD + campusLMU."
+      ],
+      "official_program_url": "https://www.cup.lmu.de/de/studium/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Humanmedizin (Medicine — Staatsexamen)",
+      "ucas_or_program_code": null,
+      "degree_type": "Staatsexamen",
+      "duration_years": 6.25,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Bundesweite Zulassungsbeschränkung (ulusal NC)! Standart süre 12 dönem + Praktisches Jahr (PJ ≈ 6 yıl 3 ay).",
+        "AB-dışı (ve Alman Abitur'u olmayan) T.C. vatandaşları hochschulstart.de'ye BAŞVURMAZ; sınırlı yabancı kontenjanı (ulusal çerçevede tipik ~%5 Vorabquote) için uni-assist VPD + campusLMU üzerinden doğrudan LMU International Office'e başvurur (son tarih: 15 Temmuz WiSe / 15 Ocak SoSe).",
+        "Alman/AB/Bildungsinländer adaylar hochschulstart.de üzerinden başvurur ve TMS (Test für Medizinische Studiengänge) puanı AdH/ZEQ'de kullanılır; AB-dışı doğrudan başvuruda LMU iç değerlendirmesi esas alınır (resmî taban kesme notu ve TMS şartı yayımlanmamıştır — UNVERIFIED).",
+        "C1 Almanca (DSH-2 / TestDaF 4×4 / Goethe C2 / telc C1 Hochschule / DSD II) başvuru son tarihine kadar eksiksiz teslim edilmelidir!"
+      ],
+      "official_program_url": "https://www.med.lmu.de/de/studium/humanmedizin/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Zahnmedizin (Dentistry — Staatsexamen)",
+      "ucas_or_program_code": null,
+      "degree_type": "Staatsexamen",
+      "duration_years": 5.5,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Bundesweite Zulassungsbeschränkung (ulusal NC)! AB-dışı adaylar hochschulstart.de'ye değil, uni-assist VPD + campusLMU üzerinden doğrudan LMU International Office'e başvurur (son tarih 15 Temmuz / 15 Ocak).",
+        "C1 Almanca yeterliği başvuru son tarihine kadar zorunludur."
+      ],
+      "official_program_url": "https://www.med.lmu.de/de/studium/zahnmedizin/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Pharmazie (Pharmacy — Staatsexamen)",
+      "ucas_or_program_code": null,
+      "degree_type": "Staatsexamen",
+      "duration_years": 5,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Bundesweite Zulassungsbeschränkung (ulusal NC)! Klasik 4 yıl üniversite + 1 yıl uygulamalı staj (Praktisches Jahr) = ~5 yıl (ruhsal/mesleki eczacılık Approbation rotası).",
+        "AB-dışı adaylar uni-assist VPD + campusLMU üzerinden LMU International Office'e başvurur; C1 Almanca başvuru son tarihinde zorunludur."
+      ],
+      "official_program_url": "https://www.cup.lmu.de/de/studium/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Tiermedizin (Veterinary Medicine — Staatsexamen)",
+      "ucas_or_program_code": null,
+      "degree_type": "Staatsexamen",
+      "duration_years": 5.5,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Bundesweite Zulassungsbeschränkung (ulusal NC)! 11 dönem (~5,5 yıl).",
+        "AB-dışı adaylar uni-assist VPD + campusLMU üzerinden LMU International Office'e başvurur; C1 Almanca başvuru son tarihinde zorunludur."
+      ],
+      "official_program_url": "https://www.vetmed.lmu.de/en/study-programme/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Volkswirtschaftslehre / Economics (Hauptfach, 180 ECTS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce ve Almanca (ağırlıklı İngilizce + seçili Almanca modüller)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LMU resmî econ.lmu.de sayfası (PStO 2025): 'Unterrichtssprachen: Englisch und Deutsch' — lisans düzeyinde İngilizce içeriğin en yoğun olduğu programdır, ancak tamamen İngilizce DEĞİLDİR (seçili modüller Almanca verilir).",
+        "Zulassung: Voranmeldeverfahren (ön kayıt; WiSe 2026/27 yerel NC tablosunda yer almamaktadır — eski lisans EFV kaldırılmıştır).",
+        "Almanca: LMU genel lisans kayıt şartı (C1 / DSH-2 / TestDaF 4×4); İngilizce: PStO kapsamında Gymnasium/B2 düzeyi İngilizce yeterliği beklenir (ayrı IELTS/TOEFL zorunluluğu merkezî lisans sayfasında belirtilmemiştir).",
+        "Başvuru: uni-assist VPD + campusLMU (15 Temmuz WiSe)."
+      ],
+      "official_program_url": "https://www.econ.lmu.de/de/studium/bachelor-volkswirtschaftslehre/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Betriebswirtschaftslehre / Business Administration (Hauptfach, 180 ECTS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "LMU Munich School of Management — örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 1,7 / KNR 2,0 (yandal 30 ECTS: KP 3,6 / KNR 3,8). AB-dışı %5 Vorabquote ayrıdır.",
+        "Lisans düzeyinde klasik EFV yoktur (EFV yüksek lisans BWL programında uygulanır).",
+        "C1 Almanca yeterliği başvuru son tarihine kadar zorunludur + uni-assist VPD + campusLMU."
+      ],
+      "official_program_url": "https://www.som.lmu.de/de/studium/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Rechtswissenschaft / Law (Erste Juristische Prüfung)",
+      "ucas_or_program_code": null,
+      "degree_type": "Staatsexamen (Erste Juristische Prüfung)",
+      "duration_years": 4.5,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "THE Subject 2026 Law #1 Almanya (#21 dünya)! Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 2,2 / KNR 2,3 (yandal 60 ECTS: KP 3,1 / KNR 3,1).",
+        "EFV uygulanmaz. C1 Almanca yeterliği başvuru son tarihine kadar zorunludur (hukuk metinleri nedeniyle çok güçlü akademik Almanca gerektirir).",
+        "Başvuru: uni-assist VPD + campusLMU (AB-dışı adaylar için 15 Temmuz WiSe / 15 Ocak SoSe)."
+      ],
+      "official_program_url": "https://www.jura.lmu.de/de/studium/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Politikwissenschaft (Political Science — Hauptfach)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Geschwister-Scholl-Institut für Politikwissenschaft — ARWU/GRAS 2026 Political Sciences #1 Almanya (#41 dünya)! WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz; Studienorientierungsverfahren zorunludur!).",
+        "Çok branşlı (Hauptfach + Nebenfach) lisans yapısında yandalın kabul şartı ve son tarihi daha erkense o geçerlidir.",
+        "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+      ],
+      "official_program_url": "https://www.gsi.lmu.de/de/studium/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychologie (Psychology — Hauptfach, 180 ECTS)",
+      "ucas_or_program_code": "2991",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "THE Subject 2026 Psychology #1 Almanya (#25 dünya)! ÇOK SIKI Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kotada %30 saf Abitur kotası 1,0! %70 AdH kotası (6/10 Abitur notu + 4/10 BaPsy-DGPs sınavı): KP 1,66 / KNR 1,66.",
+        "AB-dışı %5 Vorabquote için bu ana kota sınırları doğrudan uygulanmaz; ancak yoğun talep nedeniyle çok yüksek HZB not ortalaması beklenir.",
+        "Yalnızca kış döneminde başlar. C1 Almanca yeterliği başvuru son tarihine kadar (15 Temmuz) zorunludur + uni-assist VPD + campusLMU."
+      ],
+      "official_program_url": "https://www.lmu.de/de/studium/studienangebot/alle-studienfaecher-und-studiengaenge/psychologie-bachelor-hauptfach-2991.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Kommunikationswissenschaft (Communication Science — Hauptfach, 120 ECTS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "IfKW — ARWU/GRAS 2026 Communication #1 Almanya (#9 dünya)! Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 2,1 / KNR 3,1 (yandal 60 ECTS: KP 2,2 / KNR 2,7).",
+        "Hauptfach + Nebenfach (120+60 ECTS) kombinasyonu; C1 Almanca başvuru son tarihinde zorunludur."
+      ],
+      "official_program_url": "https://www.sw.lmu.de/ifkw/de/studium/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Medienkulturwissenschaft (Media and Cultural Studies — Hauptfach, 120 ECTS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 2,5 / KNR 3,7.",
+        "Hauptfach + Nebenfach kombinasyonu; C1 Almanca başvuru son tarihinde zorunludur + uni-assist VPD + campusLMU."
+      ],
+      "official_program_url": "https://www.lmu.de/de/studium/studienangebot/alle-studienfaecher-und-studiengaenge/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Kunstgeschichte (Art History — Hauptfach)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz; Studienorientierungsverfahren zorunludur!).",
+        "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+      ],
+      "official_program_url": "https://www.lmu.de/kunstwissenschaften/de/faecher/kunstgeschichte/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Philosophie (Philosophy — Hauptfach)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz; çevrimiçi Voranmeldeverfahren / ön kayıt uygulanır).",
+        "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+      ],
+      "official_program_url": "https://www.philosophie.lmu.de/de/studium/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Geschichte (History — Hauptfach)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "WiSe 2026/27 yerel NC tablosunda yer almamaktadır (zulassungsfrei / NC'siz).",
+        "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+      ],
+      "official_program_url": "https://www.geschichte.uni-muenchen.de/studium/index.html"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_YKS_4yr_placement_same_field",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "if_no_yks_4yr_placement_or_unrelated_field",
+    "minimum_gpa_percent": null,
+    "details": "KMK/anabin ve DAAD genel kurallarına göre 12 yıllık Türk MEB lise diploması (Anadolu Lisesi / Fen Lisesi / genel özel liseler) tek başına Almanya'da doğrudan lisans giriş yetkisi (HZB) SAĞLAMAZ. Doğrudan alanla sınırlı kabul (direkter fachgebundener Hochschulzugang) için: lise diploması + ÖSYM/YKS sonucunda Türkiye'de örgün 4 yıllık bir lisans programına (başvurulacak LMU bölümüyle aynı veya yakından ilişkili alanda) YERLEŞME belgesi (ÖSYM Yerleştirme Sonuç Belgesi) gerekir. YKS yerleştirmesi yoksa veya yalnızca 2 yıllık ön lisans kazanıldıysa doğrudan lisans başvurusu yapılamaz; 1 yıllık Studienkolleg (T/M/W/G kursları) + Feststellungsprüfung (FSP) zorunludur. (Dikkat: LMU resmî Studienkolleg kılavuzuna göre Studienkolleg'e doğrudan değil, LMU campusLMU üzerinden başvurulur ve Münih Studienkolleg'de giriş sınavı vardır; ayrıca LMU'nun SoSe 2027'den itibaren tüm yabancı lise/lisans başvurularında uni-assist VPD zorunluluğu getirdiği unutulmamalıdır!)"
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "only_with_accredited_US_high_school_diploma",
+    "min_ap_count": "Türk MEB diplomasında AP YKS'nin yerine geçmez. Akredite ABD Lise Diploması (9–12. sınıflar, 16 akademik ünite) rotasında KMK/anabin kurallarına göre doğrudan HZB için 4 (veya alana göre 3–5) çekirdek AP sınavı (min 3/5) aranır.",
+    "min_ap_scores": "3/5 (yalnız akredite ABD Lise Diploması + KMK/anabin rotasında; Türk MEB diplomasında geçerli değil)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Türk MEB diplomasında: YKS SAY 4 yıllık ilgili lisans yerleştirme belgesi (AP yerine geçmez)"
+      ],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [
+        "Türk MEB diplomasında: YKS SAY 4 yıllık ilgili lisans yerleştirme belgesi"
+      ],
+      "medicine_health": [
+        "Türk MEB diplomasında: YKS SAY 4 yıllık Tıp/Diş/Eczacılık/Veteriner yerleştirme belgesi (yerleştirilen alanla birebir uyum anabin/uni-assist ile kontrol edilir)"
+      ],
+      "econ_business_finance": [
+        "Türk MEB diplomasında: YKS EA/SAY 4 yıllık Ekonomi/İşletme veya ilgili alan yerleştirme belgesi"
+      ],
+      "law_ir_politics": [
+        "Türk MEB diplomasında: YKS EA 4 yıllık Hukuk / Siyaset Bilimi veya ilgili alan yerleştirme belgesi"
+      ],
+      "psychology_cogsci": [
+        "Türk MEB diplomasında: YKS EA 4 yıllık Psikoloji veya ilgili alan yerleştirme belgesi"
+      ],
+      "humanities_arts_media": [
+        "Türk MEB diplomasında: YKS SÖZ/EA/DİL 4 yıllık ilgili lisans yerleştirme belgesi"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (çekirdek KMK/anabin akademik AP kategorilerinde sayılmaz)",
+      "AP Research (çekirdek KMK/anabin akademik AP kategorilerinde sayılmaz)",
+      "Türk MEB diplomasında tek başına alınan hiçbir AP sınavı YKS yerleştirme belgesinin yerine geçmez"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Almanya'daki KMK/anabin sisteminde ve LMU'da AP sınavları 1. sınıf ders/kredi muafiyeti için KULLANILMAZ. AP sınavları yalnızca akredite bir ABD Lise Diploması ile birlikte Studienkolleg'siz doğrudan HZB (üniversiteye giriş hakkı) elde etmek amacıyla değerlendirilir (AP Calculus AB veya BC min 3/5 yalnız bu ABD diploması rotasında matematik birimini karşılar; Türk MEB diplomasında YKS zorunludur)."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "LMU kabulünde ve Türk MEB diploması + YKS rotasında SAT/ACT diploma denkliği sağlamaz ve istenmez. (Not: KMK/anabin kuralları altında ABD Lise Diploması sahipleri için de güncel doğrudan HZB yolu SAT/ACT'den ziyade belirli çekirdek AP sınav kombinasyonlarına dayanır.)",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "BaPsy-DGPs (Psychologie Bachelor Studieneignungstest)",
+        "modules_or_topics": "Psikoloji lisans için alana özgü yetenek testi (Almanca). %70 AdH kotasında 6/10 Abitur notu + 4/10 BaPsy-DGPs puanı ağırlıklandırılır.",
+        "test_dates": "Yıllık merkezî takvim (başvuru öncesi tamamlanmalıdır)",
+        "applies_to_programs": "B.Sc. Psychologie (180 ECTS) — özellikle AB/Alman/Bildungsinländer ana kotalar; AB-dışı %5 Vorabquote değerlendirmesindeki etkisi teyit edilmelidir (UNVERIFIED)."
+      },
+      {
+        "exam_name": "TMS (Test für Medizinische Studiengänge)",
+        "modules_or_topics": "Tıp/Diş/Eczacılık/Veteriner için ulusal yetenek testi (Almanca).",
+        "test_dates": "Yılda 2 dönem (ilkbahar ve sonbahar); hochschulstart.de takvimi",
+        "applies_to_programs": "Esasen hochschulstart.de üzerinden başvuran Alman/AB/Bildungsinländer adaylar için geçerlidir; LMU International Office'e doğrudan başvuran AB-dışı adaylar için zorunlu olup olmadığı yayımlanmamıştır (UNVERIFIED)."
+      },
+      {
+        "exam_name": "EFV / Eignungsprüfung / Studienorientierungsverfahren / Voranmeldeverfahren",
+        "modules_or_topics": "Bölüm bazlı uygunluk veya ön kayıt/oryantasyon süreçleri (ör. Bioinformatik EFV; English Studies Eignungsverfahren; Politikwissenschaft ve Kunstgeschichte Studienorientierungsverfahren; VWL ve Philosophie Voranmeldeverfahren).",
+        "test_dates": "Bölüme göre campusLMU son tarihinden (15 Temmuz / 15 Ocak) önce tamamlanmalıdır.",
+        "applies_to_programs": "İlgili lisans programları (LMU Program Finder'da kontrol edilmeli)"
+      },
+      {
+        "exam_name": "Studienkolleg Aufnahmeprüfung (Giriş Sınavı)",
+        "modules_or_topics": "Almanca ve Matematik (G kursunda yalnız Almanca). YKS yerleştirme belgesi eksikse zorunludur.",
+        "test_dates": "SoSe 2027 için 8 Şubat 2027 (başvuru 15 Ocak 2027); WiSe için tipik Eylül",
+        "applies_to_programs": "Doğrudan HZB alamayıp Münih Studienkolleg'e yönlendirilen adaylar"
+      }
+    ],
+    "interview_required": "Standart lisans programlarında mülakat yoktur. (Bioinformatik gibi EFV uygulayan veya özel yüksek lisans programlarında bölüme özgü aşamalar bulunabilir.)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "LMU'da tamamen İngilizce öğretilen standart bir lisans (Bachelor) programı bulunmamaktadır; bu nedenle lisans kabulünde genel bir IELTS/TOEFL eşiği yoktur. İstisna olarak B.Sc. Volkswirtschaftslehre (Economics) 'Englisch und Deutsch' (ağırlıklı İngilizce + seçili Almanca modüller) olarak verilir ve yönetmelikte Gymnasium/B2 düzeyi İngilizce bilgisi aranır (İngilizce yüksek lisans/doktora programları ise ayrıca IELTS/TOEFL ister).",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "KRİTİK ŞART — C1 ALMANCA: Tüm lisans (Bachelor) ve Devlet Sınavı (Staatsexamen) programları için kayıt (Immatrikulation) aşamasında süresiz geçerli C1/C2 Almanca belgesi zorunludur. LMU resmî kabul listesi: (1) DSH-2 veya DSH-3 (LMU veya diğer Alman üniversitelerinin mevzuata uygun DSH-2'si); (2) TestDaF TDN 4 (4 bölümün TAMAMINDA en az 4 — tek bir 3 dahi kabul edilmez!); (3) telc Deutsch C1 Hochschule; (4) DSD II (Kultusministerkonferenz Deutsches Sprachdiplom II); (5) Goethe-Zertifikat C2: GDS (dikkat: Goethe C1 kabul listesinde YOKTUR!); (6) ÖSD Zertifikat C2; (7) Münih Yabancı Diller Enstitüsü (SDI) II; (8) Almanca eğitim veren Abitur / Avusturya / Lüksemburg / İsviçre / Güney Tirol diploması veya belirli şartlarda GIB. ZAMANLAMA FARKI: AB-dışı adaylar NC'li (kısıtlı) bölümlere başvururken (Tıp, Diş, Eczacılık, Veteriner, Hukuk, Psikoloji, BWL, Informatik, Medieninformatik, Bioinformatik, Pharmaceutical Sciences, Kommunikationswissenschaft) C1 belgesini BAŞVURU SON TARİHİNE (15 Temmuz / 15 Ocak) kadar yüklemek ZORUNDADIR (geç teslim kabul edilmez!). AB-dışı adaylar NC'siz bölümler ve Studienkolleg için başvuruda en az B2 düzeyinde yoğun kurs tamamlama/sertifika (en fazla 12 ay eski; yurt dışı kurslar Goethe-Institut onaylı olmalı!) sunup C1/DSH-2'yi kayıt (Immatrikulation) öncesi tamamlayabilir.",
+    "notes": "İngilizce eğitim veren özel Türk liseleri LMU'nun lisans programlarında herhangi bir dil muafiyeti sağlamaz (lisansların tamamı Almanca veya VWL gibi Almanca+İngilizce karmadır). Yurt dışında üniversitede Almanca okumak da resmî dil belgesi yerine geçmez."
+  },
+  "application_process": {
+    "portal": "İKİ AŞAMALI YENİ SÜREÇ (SoSe 2027'den itibaren!): (1) uni-assist üzerinden Vorprüfungsdokumentation (VPD) alınır (işlem süresi 6–8 hafta sürdüğü için son tarihten en az 6–8 hafta önce başvurulmalıdır; VPD 1 yıl geçerlidir ve tek başına LMU başvurusu sayılmaz!). (2) Alınan VPD ile doğrudan LMU'nun yeni başvuru portalı campusLMU (Referat Internationale Angelegenheiten / International Office) üzerinden başvuru yapılır. ÖNEMLİ: AB-dışı (ve Alman Abitur'u olmayan) T.C. vatandaşları Humanmedizin, Zahnmedizin, Pharmazie ve Tiermedizin için de hochschulstart.de'ye DEĞİL, campusLMU üzerinden doğrudan LMU International Office'e başvurur! (Alman/AB/Bildungsinländer adaylar bu 4 bölümde hochschulstart.de kullanır.) uni-assist VPD ücreti: ilk program €75, aynı dönem her ek program €30 (uni-assist.de resmî tablosu).",
+    "deadlines": [
+      {
+        "round": "Yaz Dönemi 2027 (SoSe 2027) — AB-dışı TÜM Lisans / Staatsexamen / Studienkolleg",
+        "date": "15 Ocak 2027",
+        "note": "Resmî LMU SoSe 2027 takviminden doğrulandı: NC'siz, yerel NC'li, ulusal NC'li (Tıp/Diş/Eczacılık/Veteriner — campusLMU!), yetenek sınavlı ve Studienkolleg başvurularının tamamında AB-dışı son tarih 15 Ocak 2027! (AB/EEA açık bölümler: 31 Mart 2027; Doktora: 20 Nisan 2027.)"
+      },
+      {
+        "round": "Studienkolleg Münih Giriş Sınavı (SoSe 2027)",
+        "date": "8 Şubat 2027",
+        "note": "Kayıt dönemi (campusLMU): 15–18 Şubat 2027"
+      },
+      {
+        "round": "Kış Dönemi 2027/28 (WiSe 2027/28) — Standart Başvuru (AB-dışı)",
+        "date": "15 Temmuz 2027 (standart WiSe kuralı — kesin yeni portal tarihi teyit edilmelidir)",
+        "note": "LMU ana lisans bölümlerinin çoğu (Psikoloji, Biyoloji, Kimya, Fizik, Matematik vb.) yalnızca WiSe'de açılır; uni-assist VPD için Mayıs ortasından itibaren başvuru önerilir (6–8 hafta bekleme!)."
+      },
+      {
+        "round": "Bölüm İçi Ek Süreçler (EFV / Studienorientierungsverfahren / Apt. Test)",
+        "date": "15 Temmuz / 15 Ocak öncesi (bölüme göre daha erken olabilir)",
+        "note": "Çift branşlı (Hauptfach + Nebenfach) programlarda DAİMA daha erken olan son tarih geçerlidir."
+      },
+      {
+        "round": "SIST LMU Study Completion Scholarship",
+        "date": "15 Ocak – 8 Mart 2027",
+        "note": "Mezuniyetine 1 yıldan az kalan mevcut LMU öğrencileri için"
+      },
+      {
+        "round": "SIST LMU Equality Scholarship",
+        "date": "1 Mart 2027 – 22 Ekim 2027",
+        "note": "Engel/kronik hastalık/mülteci statüsü + ihtiyaç sahibi mevcut LMU öğrencileri için"
+      }
+    ],
+    "reference_letters_count": "International Office lisans başvurularında tavsiye mektubu İSTENMEZ ('Expert reports, letters of recommendation or internship certificates are not required'). Yalnız SIST LMU burs başvurularında akademik referans istenir.",
+    "essays_or_personal_statement": "Standart lisans kabulünde motivasyon mektubu/essay istenmez (bölüme özgü EFV veya Voranmeldeverfahren olan bazı bölümlerde kısa metin/beyan gerekebilir).",
+    "portfolio_or_maker_supplement": "Yok (LMU'da mimarlık veya endüstriyel/3B tasarım lisansı bulunmamaktadır).",
+    "required_documents_checklist": [
+      "uni-assist Vorprüfungsdokumentation (VPD) — SoSe 2027'den itibaren tüm yabancı diploma sahibi lisans/Staatsexamen adayları için ZORUNLU (€75 ilk / €30 ek; 6–8 hafta işlem süresi, 1 yıl geçerli)",
+      "campusLMU çevrimiçi başvuru kaydı (AB-dışı adaylar Tıp/Diş/Eczacılık/Veteriner dahil campusLMU kullanır)",
+      "Türk MEB Lise Diploması (orijinal dil + resmî yeminli Almanca veya İngilizce çeviri; İngilizce/Almanca belgelerde çeviri gerekmez)",
+      "ÖSYM / YKS 4 yıllık lisans yerleştirme sonuç belgesi + orijinal/çeviri (doğrudan fachgebunden HZB için; yoksa Studienkolleg rotası)",
+      "Geçerli pasaport",
+      "Resmî Almanca dil yeterlik belgesi: NC'li bölümlerde başvuru anında C1 (DSH-2 / TestDaF 4×4 / telc C1 Hochschule / DSD II / Goethe C2 / ÖSD C2); NC'siz bölümler ve Studienkolleg'de başvuruda min B2 yoğun kurs tamamlama/sertifika (≤12 ay eski), kayıtta C1",
+      "Güncel özgeçmiş (CV — LMU resmî muster-cv.pdf şablonuna uygun)",
+      "Varsa daha önceki üniversite transkriptleri ve diplomaları (orijinal + resmî çeviri) ve önceki Alman üniversite kayıt/kredi belgeleri",
+      "Varsa bölüm içi Studienorientierungsverfahren / Eignungsfeststellungsverfahren (EFV) veya yetenek testi geçti belgesi (15 Temmuz / 15 Ocak öncesi)",
+      "18 yaşından küçük Studienkolleg adayları için yasal vasi muvafakatnamesi; evlilik/isim değişikliği varsa resmî belge",
+      "Vize ve kayıt (Immatrikulation) aşaması: Alman sağlık sigortası belgesi + Sperrkonto (€992/ay, yıllık €11,904) veya finansal kanıt + Kategori D öğrenci vizesi + 9 haneli LMU öğrenci numarası ile €97 dönemlik katkı ödemesi"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "€0 / dönem (YILLIK €0 ÖĞRENİM ÜCRETİ!) — TUM'un Bavyera Yenilik Yasası (BayHIG) kapsamında AB-dışı harç uygulamaya başlamasının AKSİNE, LMU Munich 2013/14 Kış Dönemi'nden bu yana standart lisans/Staatsexamen programlarında AB-dışı öğrencilere de öğrenim ücreti ALMAMAKTADIR (lmu.de resmî fee sayfası). Sadece zorunlu dönem katkısı (Studierendenwerksbeitrag / Grundbeitrag) ödenir: €97.00 / dönem (= €194 / yıl; Yaz Dönemi 2026'dan itibaren €85'ten €97'ye yükseldi!). ÖNEMLİ İSTİSNALAR: (1) Bazı özel yüksek lisans/sertifika programlarında ayrı ücret alınabilir. (2) Ortak LMU–TUM Bioinformatik lisansında TUM kaynaklı AB-dışı harç durumu kayıtlı üniversiteye göre mutlaka kontrol edilmelidir. (3) BayHIG yasal olarak Bavyera üniversitelerine AB-dışı harç koyma opsiyonu tanıdığından gelecek yıllardaki LMU kararları takip edilmelidir.",
+    "annual_tuition_eu": "€0 / dönem öğrenim ücreti + €97.00 / dönem zorunlu Studierendenwerksbeitrag (= €194 / yıl). NOT: Münih dönemlik toplu taşıma bileti (Semesterticket) 2023/24 Kış Dönemi'nden beri askıdadır; LMUcard toplu taşımada GEÇERLİ DEĞİLDİR. Öğrenciler isteğe bağlı olarak indirimli Deutschlandticket für Studierende (Bayerisches Ermäßigungsticket) aboneliğini €43 / ay fiyatla alabilir.",
+    "estimated_annual_living_cost": "YÜKSEK YAŞAM VE KİRA MALİYETİ (lmu.de resmî Living Costs ve Housing sayfaları): Münih, Almanya'nın en pahalı öğrenci şehirlerinden biridir ve LMU aylık yaklaşık €1,500 bütçe öngörmektedir (~€18,000 / yıl!). Kalemler: Özel oda/WG/stüdyo (faturalar dahil) €700–1,000/ay (ortalama ~€750/ay, aralığı €600–1,100); Studierendenwerk yurtları €400–600/ay (ortalama ~€400.60/ay — ancak 9.000+ oda için bekleme süresi 1 ile 7 dönem arasındadır ve Münih'teki öğrencilerin yalnız ~%13'ü yurtta kalabilmektedir!); gıda, sağlık sigortası ve sosyal yaşam ~€500/ay; isteğe bağlı Deutschlandticket für Studierende €43/ay; LMU dönem katkısı €97/dönem.",
+    "visa_blocked_account_or_proof": "Alman öğrenci vizesi (§ 16b AufenthG — Kategori D ulusal vize, genelde ilk etapta 6 ay verilir ve varışta Münih KVR Ausländerbehörde'den oturum iznine çevrilir) için Bloke Hesap (Sperrkonto) standart tutarı: €992 / ay = €11,904 / yıl (BAföG referansına bağlı; banka/aracı kesintileri için €100–200 tampon önerilir). NOT: Münih'teki fiili yaşam maliyeti (€1,500/ay ≈ €18,000/yıl) vize alt sınırının (€992/ay) oldukça üzerindedir! Kesin tutar başvuru öncesi Alman Büyükelçiliği/Konsolosluğu sayfasından yeniden teyit edilmelidir.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Deutschlandstipendium (Germany Scholarship — LMU)",
+        "coverage": "€300 / ay × 12 ay (= €3,600 / yıl)",
+        "criteria": "Alman ve uluslararası (T.C. dahil) kayıtlı lisans/yüksek lisans öğrencileri; üstün akademik başarı ve toplumsal/sosyal katılım (%50 federal, %50 özel bağışçı fonu)",
+        "deadline": "Yıllık LMU çağrı takvimine göre (genelde yaz döneminde başvuru)"
+      },
+      {
+        "name": "SIST LMU Study Scholarship (Bavyera Eyaleti Fonu)",
+        "coverage": "Değişken aylık burs (resmî PDF'de kesin tutar/dönem şartları yayımlanır; web özetinde 'tba')",
+        "criteria": "LMU'da tam zamanlı kayıtlı uluslararası lisans/yüksek lisans/doktora öğrencileri (1. sınıf öncesi değil, mevcut kayıtlı öğrenciler); akademik mükemmellik + alan bilgisi + finansal ihtiyaç beyanı (Declaration of financial need) + referans",
+        "deadline": "tba (lmu.de uluslararası burslar sayfası)"
+      },
+      {
+        "name": "SIST LMU Study Completion Scholarship (DAAD Fonu)",
+        "coverage": "Mezuniyet öncesi dönemlik burs (kesin tutar PDF'de yer alır — UNVERIFIED)",
+        "criteria": "İlk üniversite derecesini (ör. Lisans) 1 yıl içinde tamamlayacak, akademik olarak başarılı ve finansal ihtiyacı bulunan uluslararası LMU öğrencileri",
+        "deadline": "15 Ocak – 8 Mart 2027"
+      },
+      {
+        "name": "LMU Nothilfe (Acil Mali Destek) & Oskar Karl Forster Scholarship",
+        "coverage": "Nothilfe: tek seferlik €650 (Bavyera fonu). Oskar Karl Forster: tek seferlik €500'e kadar kitap/öğrenim materyali desteği.",
+        "criteria": "Kayıtlı uluslararası LMU öğrencileri; beklenmedik acil mali güçlük (Nothilfe — ön görüşme şart) veya en az 2. dönem + ihtiyaç + ortalama/üstü başarı (Oskar Karl Forster)",
+        "deadline": "Nothilfe: SoSe 2027 / WiSe 2027/28 tba; Oskar Karl Forster: 2027 tarihi henüz ilan edilmedi"
+      },
+      {
+        "name": "DAAD Bursları & Alman Vakıfları (Begabtenförderungswerke)",
+        "coverage": "Programa göre aylık geçim + sigorta desteği (lisans 1. sınıf girişi için DAAD bursları çok sınırlıdır; çoğunluk yüksek lisans/doktora ve ileri sınıflar içindir)",
+        "criteria": "DAAD burs veritabanı üzerinden T.C. vatandaşlığına açık aktif çağrılar kontrol edilmelidir",
+        "deadline": "Programa göre değişir"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "LMU'nun lisans (Bachelor/Staatsexamen) programları neredeyse tamamen Almanca (VWL kısmen İngilizce+Almanca) olduğu için Almanca C1'i olmayan adaylar açısından LMU asıl olarak GÜÇLÜ BİR YÜKSEK LİSANS/DOKTORA KÖPRÜSÜDÜR: Data Science, Quantitative Economics, Theoretical & Mathematical Physics, Neuro-Cognitive Psychology, Human Biology (Principles of Health and Disease), Honors Degree Technology Management (CDTM) ve benzeri prestijli İngilizce yüksek lisans / Elitenetzwerk Bayern programları mevcuttur (üstelik standart yüksek lisanslarda da ücret €0 + €97/dönem!).",
+  "fit_by_field": {
+    "cs_software": "Güçlü (THE Subject 2026 Computer Science #2 DE / #50 dünya): B.Sc. Informatik (NC 2,6–4,0), B.Sc. Medieninformatik (NC 3,5) ve B.Sc. Statistik und Data Science (NC'siz) mevcut — ancak tamamı ALMANCA (C1 şart) ve daha teorik/araştırma odaklıdır.",
+    "core_engineering": "LMU'da klasik çekirdek mühendislik (Makine, Elektrik-Elektronik, İnşaat, Mekatronik, Havacılık, Malzeme Mühendisliği) lisansı YOKTUR. (Münih'te bu alanlar TUM'dadır — ancak TUM AB-dışı harç uygular; LMU'da €0 harç avantajı sadece temel bilimler/yazılım/sosyal/beşeri/tıp alanları içindir.)",
+    "design_3d_modeling": "LMU'da Mimarlık, Endüstriyel/Ürün Tasarımı veya 3B Modelleme lisansı YOKTUR.",
+    "biomedical_bioeng": "LMU'da doğrudan Biyomedikal Mühendislik / Biyomühendislik (Bioengineering) lisansı YOKTUR. (En yakın seçenekler: yaşam bilimleri tarafında LMU–TUM ortak Bioinformatik, Biologie, Chemie und Biochemie, Pharmaceutical Sciences ve Humanmedizin — ARWU GRAS 2026 Medical Technology #1 DE / #15 dünya.)",
+    "molecular_compbio": "Mükemmel! QS Subject 2026 Natural Sciences #43, ARWU Physics #1 DE (#49 dünya): Biologie (NC'siz), Chemie und Biochemie (Y-Model, NC'siz), Physik (NC'siz), Mathematik (NC'siz), Pharmaceutical Sciences (NC 1,8–2,5) ve ortak LMU–TUM Bioinformatik (NC 2,7–3,6 + EFV; harç statüsü kontrol edilmeli!). Tamamı Almanca C1 gerektirir.",
+    "medicine_health": "Almanya'nın en prestijli tıp/sağlık merkezlerinden biri (QS Life Sciences & Medicine #46; THE Medical & Health #2 DE / #44): Humanmedizin, Zahnmedizin, Pharmazie ve Tiermedizin (tamamı Staatsexamen, ulusal NC, Almanca C1 başvuru anında zorunlu). AB-dışı adaylar hochschulstart.de değil campusLMU üzerinden International Office'e başvurur.",
+    "econ_business_finance": "Çok güçlü! WiWo #1 DE (BWL & VWL), THE Business & Economics #39 (#3 DE): B.Sc. Volkswirtschaftslehre (İngilizce+Almanca karma! Voranmeldeverfahren, NC'siz) ve B.Sc. Betriebswirtschaftslehre (LMU School of Management, NC 1,7–2,0, Almanca). Yine de C1 Almanca genel kayıt şartı olarak planlanmalıdır.",
+    "law_ir_politics": "Almanya zirvesi! THE Law #1 DE (#21 dünya), ARWU Political Sciences #1 DE (#41 dünya): Rechtswissenschaft / Jura (Erste Juristische Prüfung, NC 2,2–2,3, çok ileri Almanca gerektirir) ve Politikwissenschaft (NC'siz, Studienorientierungsverfahren, Almanca).",
+    "psychology_cogsci": "Almanya #1 (THE Psychology #25 dünya)! B.Sc. Psychologie (180 ECTS, Almanca) çok seçicidir (WiSe 2026/27 ana kota %30 Abitur 1,0; BaPsy-DGPs'li %70 kota 1,66). AB-dışı %5 Vorabquote ayrı olsa da çok yüksek not ortalaması ve başvuru anında C1 Almanca şarttır.",
+    "humanities_arts_media": "Dünya elitinde (QS Arts & Humanities #35, THE #1 DE / #15 dünya, ARWU Communication #1 DE / #9 dünya)! Kommunikationswissenschaft (NC 2,1–3,1), Medienkulturwissenschaft (NC 2,5–3,7), Kunstgeschichte, Philosophie ve Geschichte (son üçü NC'siz; oryantasyon/ön kayıt süreçleri var). Tamamı Almanca C1 gerektirir."
+  },
+  "general_notes": {
+    "advantages": [
+      "€0 ÖĞRENİM ÜCRETİ (TUM'DAN KRİTİK FARK!): Bavyera'da TUM AB-dışı harç getirmişken LMU Munich standart lisans ve Devlet Sınavı programlarında hâlen €0 öğrenim ücreti almaktadır — yıllık zorunlu maliyet yalnızca €194 (€97/dönem Studierendenwerksbeitrag).",
+      "Dünya çapında ve Almanya zirvesinde sıralamalar: QS 2026 #61 (#2 DE), THE 2027 #41 (#2 DE), ARWU 2026 #49 (#2 DE), U.S. News 2026 #50 (#1 DE); Hukuk, Psikoloji, Beşeri Bilimler, İletişim, Siyaset Bilimi ve Fizik'te Almanya #1.",
+      "Tıp, Diş Hekimliği, Eczacılık, Veterinerlik, Hukuk, Psikoloji, Ekonomi/İşletme, Temel Bilimler, Bilgisayar Bilimi ve İletişim'de çok geniş ve köklü araştırma ekosistemi (Max Planck Enstitüleri, Genzentrum, LMU Klinikum).",
+      "Biologie, Chemie/Biochemie, Physik, Mathematik, Politikwissenschaft, Kunstgeschichte, Philosophie, Geschichte ve Volkswirtschaftslehre gibi birçok güçlü bölümde yerel NC sınırlaması yoktur.",
+      "AB-dışı adaylar için Tıp/Diş/Eczacılık/Veteriner dahil tüm başvurular tek çatı altında campusLMU (International Office) üzerinden yürütülür (hochschulstart.de karmaşası yoktur).",
+      "İngilizce yüksek lisans ve Elitenetzwerk Bayern programlarıyla mükemmel lisansüstü köprü imkânı."
+    ],
+    "risks_and_traps": [
+      "ALMANCA C1 BARİYERİ (EN BÜYÜK TUZAK): LMU'da tamamen İngilizce öğretilen standart bir lisans programı YOKTUR! B.Sc. Volkswirtschaftslehre bile karma (İngilizce+Almanca) verilir. NC'li bölümlerde C1 belgesi (DSH-2 / TestDaF 4×4 / telc C1 Hochschule / DSD II / Goethe C2 — dikkat: Goethe C1 YOK!) başvuru son tarihinde (15 Temmuz / 15 Ocak) hazır olmalıdır.",
+      "YKS 4 YILLIK YERLEŞTİRME ZORUNLULUĞU: Türk MEB lise diploması + AP sınavları Almanya'da doğrudan HZB sağlamaz! İlgili 4 yıllık örgün lisans bölümüne YKS yerleşmesi yoksa 1 yıllık Studienkolleg + giriş sınavı + FSP zorunludur.",
+      "YENİ 2027 UNI-ASSIST VPD KURALI: SoSe 2027'den itibaren tüm yabancı diploma sahibi lisans/Staatsexamen adayları için uni-assist VPD zorunludur (€75 ilk / €30 ek). 6–8 hafta sürdüğü için 15 Temmuz / 15 Ocak'ı kaçırmamak adına en az 2 ay önce başvurulmalıdır!",
+      "MÜNİH KİRA VE KONUT KRİZİ: Öğrenim ücreti €0 olsa da LMU aylık ~€1,500 (~€18,000/yıl) bütçe önermektedir. Özel oda €700–1,000/ay; Studierendenwerk yurtları €400–600/ay ancak bekleme süresi 1–7 dönemdir ve öğrencilerin yalnız ~%13'ü yurda yerleşebilir.",
+      "SEMESTERTICKET YOK: 2023/24 WiSe'den beri LMUcard toplu taşımada geçerli değildir; ulaşım için ayrıca €43/ay Deutschlandticket für Studierende aboneliği bütçelenmelidir.",
+      "YOK ALANLAR: Klasik çekirdek mühendislik (Makine/EE/İnşaat/Mekatronik/Havacılık), Mimarlık, Endüstriyel/3B Tasarım ve Biyomedikal Mühendislik lisansları LMU'da yoktur.",
+      "ORTAK LMU–TUM BIOINFORMATIK HARÇ RİSKİ: TUM BayHIG kapsamında AB-dışı harç uyguladığından ortak programda hangi üniversite üzerinden kayıt yapıldığı ve harç doğup doğmadığı mutlaka doğrulanmalıdır.",
+      "BAYHIG GELECEK RİSKİ: Bavyera Yenilik Yasası AB-dışı harca yasal zemin tanıdığından gelecek başvuru yıllarında LMU'nun harç politikası yeniden kontrol edilmelidir.",
+      "BURS BEKLENTİSİ: 1. sınıf AB-dışı lisans girişinde tam kapsamlı burs yoktur; Deutschlandstipendium €300/ay, SIST LMU bursları ise genelde halihazırda kayıtlı öğrencilere yöneliktir."
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre LMU hedefleyen Türk MEB diploması adayları için L11–L12 stratejisi: (1) EN KRİTİK EKSEN: Türk MEB lise diploması rotasında AP sınavları YKS'nin yerini TUTMAZ (AP yalnız akredite ABD Lise Diploması + KMK/anabin yolunda kullanılır). Dolayısıyla LMU hedefinde birincil akademik öncelik, hedef bölümle aynı/yakından ilişkili 4 yıllık bir Türkiye lisans programına YKS yerleşmesidir (Tıp/Diş/Eczacılık/Veteriner/CS/Temel Bilim → SAY; Ekonomi/İşletme/Hukuk/Psikoloji → EA; İletişim/Beşeri → SÖZ/EA). (2) DİL STRATEJİSİ: L11'de en az B2, L12 baharına kadar mutlaka C1 sertifikası (TestDaF 4×4, DSH-2, telc C1 Hochschule, DSD II veya Goethe C2 — Goethe C1 kabul edilmediğine dikkat!) alın; NC'li bölümlerde bu belge 15 Temmuz son tarihine kadar hazır olmak zorundadır. (3) TAKVİM: SoSe 2027'den itibaren uni-assist VPD zorunlu olduğu için Mayıs ayında (6–8 hafta önceden!) VPD başvurusu başlatın; Tıp/Diş/Eczacılık/Veteriner dahil AB-dışı tüm başvuruları campusLMU üzerinden yapın. (4) ALAN UYUMU: Çekirdek mühendislik, mimarlık veya 3B tasarım hedefliyorsanız LMU yerine başka teknik/sanat üniversitelerini (ve Münih'te TUM harç farkını!) değerlendirin. (5) FİNANS: Öğrenim ücreti €0 olsa da Sperrkonto (€11,904/yıl) ile Münih gerçek yaşam maliyeti (~€18,000/yıl) arasındaki farkı ve yurt bekleme süresini (1–7 dönem) aile bütçesinde baştan planlayın. (6) İleride Almanca yerine İngilizce düşünüyorsanız LMU'yu lisans yerine yüksek lisans (M.Sc.) hedefi olarak konumlandırın."
+  },
+  "verification_gaps": [
+    "anabin.kmk.org ve daad.de (Zulassungsdatenbank) otomatik istemci sorgularında JS/503 döndürdüğü için Türk MEB lise türlerine göre (Anadolu/Fen/özel lise) güncel 'direkter fachgebundener Hochschulzugang' satırları ham metinden okunamamıştır; adaylar kendi lise türü ve YKS yerleştirme alanı uyumunu anabin/uni-assist üzerinden birebir doğrulamalıdır.",
+    "Kış Dönemi 2027/28 (WiSe 2027/28) kesin portal tarihleri LMU application-dates-and-deadlines sayfasında henüz ilan edilmemiş olup sayfa SoSe 2027 takvimini göstermektedir; 15 Temmuz tarihi standart WiSe AB-dışı kuralı olarak girilmiştir (yeni campusLMU takvimi takip edilmelidir).",
+    "AB-dışı %5 Vorabquote (ve Tıp/Diş/Eczacılık/Veteriner ulusal yabancı kontenjanı) için son yerleşen not ortalamaları (NC kesme değerleri) LMU tarafından kamuya açık yayımlanmamaktadır; tabloda paylaşılan WiSe 2026/27 kesme notları ana kota (AB/Alman/Bildungsinländer) değerleridir.",
+    "TMS (Tıp/Diş/Eczacılık/Veteriner) ve BaPsy-DGPs (Psikoloji) sınavlarının LMU International Office üzerinden başvuran AB-dışı adayların sıralamasında ne ölçüde dikkate alındığı incelenen kamuya açık sayfalarda netleştirilmemiştir.",
+    "Ortak LMU–TUM B.Sc. Bioinformatik lisansında TUM'un BayHIG kapsamında uyguladığı AB-dışı öğrenim ücretinin bu programa kayıtlı öğrencilere yansıyıp yansımadığı (kayıtlı/yürütücü üniversite kuralı) başvurudan önce doğrudan fakültelerden teyit edilmelidir.",
+    "B.Sc. Volkswirtschaftslehre (Economics) 'Englisch und Deutsch' karma programı için AB-dışı başvurularda kesin İngilizce belge zorunluluğu ve Almanca C1 istisnası olup olmadığı PStO 2025 tam metninden ayrıca teyit edilmelidir.",
+    "SIST LMU Study Scholarship ve SIST LMU Study Completion Scholarship'in güncel aylık Avro tutarları ile 2027 kesin son tarihleri (bir kısmı 'tba' ve PDF ekinde) bu turda tam metin PDF olarak ayrıştırılamamıştır.",
+    "Bloke hesap (Sperrkonto) €992/ay (€11,904/yıl) tutarı güncel web arama özetlerinden doğrulanmıştır; auswaertiges-amt.de ve daad.de canlı sayfaları otomatik erişime kapalı/503 döndüğünden transfer öncesi Alman Büyükelçiliği/Konsolosluğu sayfasından teyit edilmelidir.",
+    "LMU Studiengangsfinder (alle-studienfaecher-und-studiengaenge) istemci taraflı JS ile çalıştığından tüm lisans/yandal kombinasyonlarının tam veritabanı ham HTML'den dökülememiştir; program ekleri ve güncel NC/NC'siz statüleri her dönem Program Finder üzerinden kontrol edilmelidir.",
+    "Bavyera Yenilik Yasası (BayHIG) üniversitelere AB-dışı harç koyma yetkisi tanıdığından LMU'nun gelecek dönemlerdeki (€0) harç politikası düzenli izlenmelidir."
+  ],
+  "source_urls": [
+    "https://www.lmu.de/en/study/degree-students/applications-for-admission/index.html",
+    "https://www.lmu.de/en/study/admissions/university-entrance-qualification/",
+    "https://www.lmu.de/en/study/admissions/university-entrance-qualification/uni-assist/",
+    "https://www.lmu.de/en/study/degree-students/prerequisites/german-proficiency/",
+    "https://www.lmu.de/en/study/degree-students/applications-for-admission/guidelines-and-faqs/guide-to-applying-to-study-medical-subjects/",
+    "https://www.lmu.de/en/study/degree-students/applications-for-admission/guidelines-and-faqs/guide-to-applying-for-studienkolleg/",
+    "https://www.lmu.de/en/study/important-contacts/office-of-the-university-registrar/application-dates-and-deadlines/",
+    "https://www.lmu.de/en/study/abc-guide-for-prospective-students/admission-requirements-for-lmu-degree-programs/",
+    "https://www.lmu.de/de/studium/1x1-fuer-studieninteressierte/studiengaenge-nach-zulassungsbedingungen/",
+    "https://www.lmu.de/de/studium/1x1-fuer-studieninteressierte/studiengaenge-nach-zulassungsbedingungen/auswahlkriterien-und-grenzwerte-bei-oertlicher-zulassungsbeschraenkung/",
+    "https://www.lmu.de/en/study/all-degrees-and-programs/index.html",
+    "https://www.lmu.de/de/studium/studienangebot/alle-studienfaecher-und-studiengaenge/",
+    "https://www.lmu.de/en/about-lmu/lmu-at-a-glance/facts-and-figures/lmu-in-rankings/",
+    "https://www.lmu.de/en/workspace-for-students/abc-study-guide/fees-and-tuition-fees/",
+    "https://www.lmu.de/en/workspace-for-students/abc-study-guide/semester-fees-for-the-munich-student-union/",
+    "https://www.lmu.de/en/workspace-for-students/abc-study-guide/semester-ticket/",
+    "https://www.lmu.de/en/workspace-for-students/international-student-guide/living-costs/",
+    "https://www.lmu.de/en/workspace-for-students/international-student-guide/visa/",
+    "https://www.lmu.de/en/workspace-for-students/international-student-guide/residence-permit/",
+    "https://www.lmu.de/en/workspace-for-students/international-student-guide/health-and-safety/",
+    "https://www.lmu.de/en/workspace-for-students/student-life/housing/",
+    "https://www.lmu.de/en/workspace-for-students/student-life/getting-around/",
+    "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/",
+    "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/",
+    "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/scholarships-for-international-students/",
+    "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/deutschlandstipendium/",
+    "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/oskar-karl-forster-scholarship/",
+    "https://www.econ.lmu.de/de/studium/bachelor-volkswirtschaftslehre/",
+    "https://www.som.lmu.de/de/studium/",
+    "https://www.jura.lmu.de/de/studium/",
+    "https://www.med.lmu.de/de/studium/humanmedizin/",
+    "https://www.med.lmu.de/de/studium/zahnmedizin/",
+    "https://www.vetmed.lmu.de/en/study-programme/",
+    "https://www.cup.lmu.de/de/studium/",
+    "https://www.bio.lmu.de/de/studium/",
+    "https://www.physik.lmu.de/de/studium/",
+    "https://www.math.lmu.de/de/studium/",
+    "https://www.stat.lmu.de/en/",
+    "https://www.ifi.lmu.de/",
+    "https://www.bio.ifi.lmu.de/bim/",
+    "https://www.lmu.de/de/studium/studienangebot/alle-studienfaecher-und-studiengaenge/psychologie-bachelor-hauptfach-2991.html",
+    "https://www.sw.lmu.de/ifkw/de/studium/",
+    "https://www.gsi.lmu.de/de/studium/",
+    "https://www.lmu.de/kunstwissenschaften/de/faecher/kunstgeschichte/",
+    "https://www.philosophie.lmu.de/de/studium/",
+    "https://www.geschichte.uni-muenchen.de/studium/index.html",
+    "https://www.studierendenwerk-muenchen-oberbayern.de/en/about-us/studierendenwerk-fee/",
+    "https://www.studierendenwerk-muenchen-oberbayern.de/en/about-us/studierendenwerk-fee/faqs-regarding-the-studierendenwerk-fee/",
+    "https://www.studierendenwerk-muenchen-oberbayern.de/en/accommodation/",
+    "https://www.uni-assist.de/en/",
+    "https://www.uni-assist.de/en/how-to-apply/apply-online/pay-submit/",
+    "https://www.hochschulstart.de",
+    "https://www.hochschulstart.de/informieren-planen/verfahrensdetails",
+    "https://anabin.kmk.org/anabin.html"
+  ],
+  "verified_date": "2026-12-21"
+}

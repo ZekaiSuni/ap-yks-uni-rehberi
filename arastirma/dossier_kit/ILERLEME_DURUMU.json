@@ -853,7 +853,7 @@
       "country": "Almanya",
       "region": "EU",
       "official_domain": "lmu.de",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "econ_business_finance",
@@ -862,8 +862,8 @@
         "molecular_compbio",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: €0 harç, Almanya kapsamlı zirve & EN M.Sc. köprüleri"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #61 (#17 Avrupa, #2 DE). 23 program, 54 resmî URL, 10 doğrulama boşluğu. Standart lisans/Staatsexamen harcı €0/dönem (TUM'dan farklı!); dönem katkısı €97 (SoSe 2026+; Semesterticket askıda). Türk MEB diploması + 4 yıllık YKS yerleşimi + SoSe 2027'den itibaren uni-assist VPD (€75/€30) ve doğrudan campusLMU başvurusu (AP YKS yerine geçmez). Tamamen İngilizce standart lisans yok (VWL EN/DE karma); kayıt için süresiz C1/C2 Almanca (DSH-2/TestDaF 4x4/telc C1 Hochschule/DSD II/Goethe C2; Goethe C1 yok). Tıp/Diş/Ecz./Vet. (%5 AB-dışı Vorabquote) campusLMU üzerinden. Ortak LMU-TUM Bioinformatik. SoSe 2027: 15 Oca, WiSe: 15 Tem. Sperrkonto €992/ay, Münih bütçe ~€1.500/ay."
     },
     {
       "order": 53,
@@ -991,7 +991,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "cmu.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "design_3d_modeling",
@@ -1000,8 +1000,8 @@
         "econ_business_finance",
         "psychology_cogsci"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: SCS, School of Design/Arch, Drama, Tepper & portfolyo"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #52 (dizin; CS #3). 29 program, 47 canlı cmu.edu URL'si, 6 doğrulama boşluğu. Katı fakülte bazlı kabul: SCS (CS, AI, CompBio, HCI, Robotics — test-required), CIT (BME additional major — test-flexible), CFA (B.Arch, B.Des, Art, Drama, Music — test-optional), BXA Intercollege (BCSA/BESA/BHA/BSA), Tepper, Dietrich, MCS. Pittsburgh kampüsü uluslararası lisanslara NE ihtiyaç NE merit bursu verir ($0). 2026-27 COA $93.614 (+ sigorta $3.093). ED II yok; ED 2 Kas, Drama/Music 1 Ara, RD 4 Oca, CFA SlideRoom 11 Oca. IELTS 7.5 / TOEFL 102 (yeni 5.0); İngilizce eğitim veren özel Türk liseleri muaf değil. AP 4/5 kredi (AP Seminar+Research birlikte kredi verir!). CDS 2026-27: %12,3 kabul, SAT 1500–1560."
     },
     {
       "order": 60,
@@ -1010,13 +1010,13 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "risd.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "design_3d_modeling",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Endüstriyel tasarım, mimarlık, güzel sanatlar & portfolyo"
+      "verified_date": "2026-12-21",
+      "notes": "Uzman kurum (QS Subject 2026 Art & Design #4 / ABD #2; genel QS yok). 18 program (17 BFA + NAAB B.Arch 5 yıl; Art & Computation BFA dahil), 55 canlı URL, 8 doğrulama boşluğu. Zorunlu EFS 1. yıl + 1/3 Liberal Arts; Brown|RISD Dual Degree (BRDD, 5 yıl; B.Arch birleştirilemez!). SlideRoom portfolyo: 12–20 çalışma (etik AI beyanlı). RISD Assignment (Home Test) kaldırıldı. Test-optional; IELTS 7.0 / TOEFL yeni 5 (eski 93) / DET 120 (3+ yıl ESL'siz EN lise muafiyet talebi). ED 1 Kas (aid 15 Kas), RD 20 Oca (aid 25 Oca). 2026-27 COA $93.776 (+ sigorta $2.657). CSS Profile yok; RISD Institutional Aid Form (RISD Promise; kabul sonrası başvuru yok). AP 4/5 yalnız Liberal Arts (stüdyo ve Seminar/Research yok)."
     },
     {
       "order": 61,

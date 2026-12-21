@@ -1432,5 +1432,135 @@
       "L12 Haziran'da YKS'ye girin; Collegi di Merito (Borromeo/Ghislieri) sınavlarını ve EDiSU Pavia (Ağu/Eyl) takvimini izleyin.",
       "Tıp için IMAT, ortak AI için SAT ≥979 hazırlığını L11–L12'de tamamlayın."
     ]
+  },
+  {
+    "id": "comm_eu_lmu_munich",
+    "dossierId": "eu_lmu",
+    "region": "EU",
+    "country": "Almanya",
+    "university": "LMU Munich (Ludwig-Maximilians-Universität)",
+    "program": "Medizin / Hukuk / BWL-VWL / Informatik / Ortak Bioinformatik / Psychologie",
+    "qsRankLabel": "QS 2026 #61 • €0 Harç",
+    "qsRankNumeric": 61,
+    "title": "LMU Münih — €0 Devlet Harcı (TUM'dan Farklı!), Tıp (%5 Kota) & C1 Almanca",
+    "degreeDuration": "3–6 Yıl • Almanca (VWL EN/DE Karma)",
+    "tuitionBand": "free",
+    "tuitionLabel": "€0/dönem öğrenim harcı + €97/dönem katkı payı (Sperrkonto €992/ay, Münih ~€1.500/ay)",
+    "instructionLanguage": "DE_FR_NL",
+    "relevantTrackIds": ["medicine_health", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "molbio_compbio", "cs_software_modeling", "humanities_arts_media"],
+    "examplePrograms": [
+      "Humanmedizin, Zahnmedizin, Pharmazie, Tiermedizin (Staatsexamen, %5 AB-dışı Vorabquote)",
+      "Rechtswissenschaft (Staatsexamen) • BWL & VWL (EN/DE karma) • Psychologie (NC)",
+      "Informatik, Medieninformatik & ortak LMU–TUM Bioinformatik • Temel Bilimler & Beşeri"
+    ],
+    "requiredExams": [
+      "Türk MEB diploması + ilgili alanda 4 yıllık YKS yerleşimi + uni-assist VPD (SoSe 2027+) → campusLMU",
+      "Kayıt için süresiz Almanca C1/C2 (DSH-2 / TestDaF 4×4 / telc C1 Hochschule / DSD II / Goethe C2)",
+      "AP sınavları Türk MEB diplomasında YKS yerine geçmez (yalnız ABD lise diplomasında geçerli)"
+    ],
+    "deadlineNote": "SoSe 2027: 15 Ocak 2027 • WiSe: 15 Temmuz (VPD için 6–8 hafta önceden başvurun)",
+    "sourceNote": "Resmî lmu.de / studierendenwerk-muenchen-oberbayern.de / uni-assist.de (54 URL, QS 2026 #61) doğrulandı.",
+    "rules": {
+      "requiresYks": true
+    },
+    "advantages": [
+      "Bavyera'da TUM'dan farklı olarak €0/dönem öğrenim harcı ve QS 2026 #61 (#2 Almanya) akademik gücü.",
+      "Tıp, Diş, Eczacılık, Hukuk, Ekonomi, Psikoloji, Bilişim ve LMU–TUM ortak Biyoinformatik tek çatıda."
+    ],
+    "risks": [
+      "Tamamen İngilizce öğretilen standart lisans yoktur; NC'li bölümlerde C1 Almanca başvuru anında istenir (Goethe C1 kabul edilmez).",
+      "Münih'te konut kiraları yüksektir (~€1.500/ay bütçe); çekirdek mühendislik, mimarlık ve biyomedikal mühendisliği yoktur."
+    ],
+    "bridgeActions": [
+      "Almanca C1 belgesini (TestDaF 4×4 / telc C1 Hochschule / DSH-2) L12 ilkbaharına kadar tamamlayın.",
+      "YKS 4 yıllık yerleşiminizi hedef alana hizalayın ve uni-assist VPD başvurusunu en az 6–8 hafta erken yapın."
+    ]
+  },
+  {
+    "id": "comm_us_cmu_all",
+    "dossierId": "us_cmu",
+    "region": "US",
+    "country": "ABD",
+    "university": "Carnegie Mellon University (CMU)",
+    "program": "SCS (CS/AI/Robotics) / CIT Eng. / CFA (B.Arch/B.Des/Drama) / BXA / Tepper",
+    "qsRankLabel": "QS 2026 #52 • CS #3",
+    "qsRankNumeric": 52,
+    "title": "CMU — SCS (Test-Required), CIT, CFA Tasarım/Mimarlık & BXA ($0 Ulus. Burs)",
+    "degreeDuration": "4–5 Yıl • İngilizce (Pittsburgh)",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 COA $93.614 (+ sigorta $3.093) • Uluslararası lisans bursu: $0",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "design_3d_industrial", "biomed_medtech", "molbio_compbio", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "SCS: CS, Artificial Intelligence, Computational Biology, HCI, Robotics B.S. (test-required!)",
+      "CIT: MechE, ECE, Civil, ChemE, MSE (+ Biomedical Engineering additional major)",
+      "CFA: 5 yıl NAAB B.Arch, B.Des, BFA Art/Drama/Music • BXA (BCSA/BESA/BHA/BSA) • Tepper / Dietrich / MCS"
+    ],
+    "requiredExams": [
+      "Fakülte bazlı test: SCS → SAT/ACT zorunlu • CIT/Tepper/Dietrich/MCS → test-flexible • CFA → test-optional",
+      "IELTS 7.5 (alt 7.5+) / TOEFL 102 (yeni 5.0) / DET 135 — İngilizce özel Türk liseleri muaf DEĞİL",
+      "AP 4/5 kredi (AP Seminar + AP Research çift olarak kredi verir; Physics 1/2 vermez)"
+    ],
+    "deadlineNote": "ED (II yok): 2 Kas • Drama/Music: 1 Ara • RD: 4 Oca • CFA SlideRoom: 11 Oca",
+    "sourceNote": "Resmî cmu.edu (47 canlı URL, CDS 2026-27 %12,3 kabul, SAT 1500–1560) doğrulandı.",
+    "rules": {
+      "minGpa": 90,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "CS, AI, Robotik, İnsan-Bilgisayar Etkileşimi, Tasarım ve Drama alanlarında dünyanın zirvesinde; BXA ile CS+Sanat köprüsü.",
+      "CMU AP Seminar + AP Research çiftine (4+5 / 5+5) doğrudan üniversite kredisi veriyor."
+    ],
+    "risks": [
+      "Pittsburgh ana kampüsü uluslararası lisans öğrencilerine NE ihtiyaç NE merit bursu veriyor ($0).",
+      "İngilizce eğitim veren özel Türk liseleri muafiyet sağlamaz; SCS'ye sonradan iç transfer oldukça zordur."
+    ],
+    "bridgeActions": [
+      "SCS hedefinde yüksek SAT/ACT (Math 770–800 bandı) + AP Calc BC/CS A/Physics C planlayın.",
+      "Tam bütçe planlaması yapın; B.Des/B.Arch için 10–19 slaytlık SlideRoom portfolyosu hazırlayın."
+    ]
+  },
+  {
+    "id": "comm_us_risd_design",
+    "dossierId": "us_risd",
+    "region": "US",
+    "country": "ABD",
+    "university": "Rhode Island School of Design (RISD)",
+    "program": "B.Arch (5 Yıl) / Industrial Design / Graphic / FAV / Art & Computation / BRDD",
+    "qsRankLabel": "QS Art & Design #4",
+    "qsRankNumeric": 60,
+    "title": "RISD — Sanat & Tasarım (#4 Dünya), B.Arch, EFS & Brown|RISD Dual Degree",
+    "degreeDuration": "4–5 Yıl • İngilizce (Providence)",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 COA $93.776 (+ sigorta $2.657) • RISD Aid Form (CSS yok; BRDD: Brown)",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["design_3d_industrial", "humanities_arts_media", "cs_software_modeling"],
+    "examplePrograms": [
+      "5 yıl NAAB B.Arch Architecture (BRDD ile birleştirilemez!) • Industrial Design • Interior Architecture • Furniture",
+      "Graphic Design • Film/Animation/Video • Illustration • Painting • Photography • Apparel • Ceramics • Glass",
+      "Art and Computation (BFA) & Sound (BFA) • Brown|RISD Dual Degree (5 yıl, ayrı kabul)"
+    ],
+    "requiredExams": [
+      "SlideRoom portfolyosu: 12–20 güncel çalışma (etik AI beyanlı; RISD Assignment kaldırıldı!)",
+      "SAT/ACT test-optional • 1–3 tavsiye mektubu • Common App ($60) + SlideRoom ($10)",
+      "IELTS 7.0 / TOEFL yeni 5 (eski 93) / DET 120 (3+ yıl ESL'siz EN lise muafiyet talebi mümkün)"
+    ],
+    "deadlineNote": "ED: 1 Kas (aid 15 Kas) • BRDD Brown RD: 5 Oca • RD & BRDD RISD: 20 Oca (aid 25 Oca)",
+    "sourceNote": "Resmî risd.edu & risd.brown.edu (55 canlı URL, 2026/27 COA) doğrulandı. Genel QS yok.",
+    "rules": {
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "QS Subject 2026 Art & Design #4 (ABD #2); zorunlu EFS ortak yılı ve Brown'da çapraz ders hakkı.",
+      "RISD Assignment (Home Test) kaldırıldı; CSS Profile yerine kendi ücretsiz formu kullanılıyor."
+    ],
+    "risks": [
+      "Uluslararası bursta %100 ihtiyaç garantisi yok ve kabul sonrası yeniden başvuru kapalı; B.Arch, BRDD ile birleşmiyor.",
+      "AP 4/5 yalnız Liberal Arts seçmelilerinde geçerli (stüdyo ve AP Seminar/Research kredi vermez)."
+    ],
+    "bridgeActions": [
+      "L10–L12 boyunca gözleme dayalı çizim, 3B çalışma ve süreç eskizlerini içeren 12–20 parçalık portfolyo oluşturun.",
+      "BRDD hedefinde hem Brown hem RISD başvurularını (aynı ortak makaleyle) ayrı ayrı takip edin."
+    ]
   }
 ]

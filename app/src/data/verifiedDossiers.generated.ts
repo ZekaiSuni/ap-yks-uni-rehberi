@@ -19928,6 +19928,632 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
     "verified_date": "2026-12-21"
   },
   {
+    "id": "eu_lmu",
+    "university_name": "LMU Munich (Ludwig-Maximilians-Universität München)",
+    "country": "Almanya",
+    "region": "EU",
+    "official_domain": "lmu.de",
+    "academic_year_checked": "2026/2027 ve Yaz Dönemi 2027 (SoSe 2027) — 2027/28 Kış Dönemi geçiş kurallarıyla",
+    "qs_2026_overall": "#61 dünya, #17 Avrupa, #2 Almanya (lmu.de resmî rankings sayfası — QS World University Rankings 2026)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (lmu.de resmî sayfası): Arts & Humanities #35 dünya, Natural Sciences #43 dünya, Life Sciences & Medicine #46 dünya, Social Sciences #89 dünya, Engineering & Technology #228 dünya. (Diğer resmî 2026–2027 sıralamaları — lmu.de: THE World University Rankings 2027 #41 dünya / #2 DE; ARWU 2026 #49 dünya / #2 DE; U.S. News 2026 #50 dünya / #1 DE; THE Subject 2026: Arts & Humanities #15 [#1 DE], Law #21 [#1 DE], Psychology #25 [#1 DE], Physical Sciences #30 [#2 DE], Business & Economics #39 [#3 DE], Life Sciences #44 [#3 DE], Medical & Health #44 [#2 DE], Computer Science #50 [#2 DE], Social Sciences #60 [#4 DE]; ARWU/GRAS 2026: Communication #9 [#1 DE], Medical Technology #15 [#1 DE], Political Sciences #41 [#1 DE], Physics #49 [#1 DE].)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Informatik (Computer Science — Hauptfach, mit integriertem Anwendungsfach / Nebenfach 30 veya 60 ECTS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota (AB/Alman) sınırları — 180 ECTS (entegre uygulama alanı) KP 3,8 / KNR 4,0; 150 ECTS (30 ECTS yandal) KP 4,0 / KNR 4,0; 120 ECTS (60 ECTS yandal) KP 2,6 / KNR 4,0. (AB-dışı %5 Vorabquote için bu sınırlar doğrudan geçerli değildir.)",
+          "C1 Almanca yeterliği (DSH-2 / TestDaF 4×4 / telc C1 Hochschule / DSD II / Goethe C2) başvuru son tarihine kadar zorunludur.",
+          "Başvuru: uni-assist VPD (SoSe 2027'den itibaren zorunlu) + campusLMU (Referat Internationale Angelegenheiten)."
+        ],
+        "official_program_url": "https://www.ifi.lmu.de/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Medieninformatik (Media Informatics — Hauptfach, 180 ECTS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 3,5 / KNR 3,5 (~%80 bilgisayar bilimi/matematik + multimedya/grafik/HCI ve uygulama alanı).",
+          "C1 Almanca yeterliği başvuru son tarihine kadar zorunludur.",
+          "Başvuru: uni-assist VPD + campusLMU."
+        ],
+        "official_program_url": "https://www.ifi.lmu.de/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Statistik und Data Science (Statistics and Data Science — Hauptfach)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz; güncel kabul modu her dönem Program Finder'dan teyit edilmelidir).",
+          "Kayıt öncesi C1 Almanca (AB-dışı NC'siz programlarda başvuruda en az B2 yoğun kurs/sertifika, kayıtta C1/DSH-2).",
+          "Başvuru: uni-assist VPD + campusLMU."
+        ],
+        "official_program_url": "https://www.stat.lmu.de/en/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Bioinformatik (LMU & TUM Ortak Lisansı — Gemeinsamer Studiengang Bioinformatik in München, 180 ECTS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc. (Joint LMU & TUM)",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "LMU ve TUM ortak programı (algoritmik biyoinformatik, genom/protein verisi, matematik ve biyoloji).",
+          "Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 2,7 / KNR 3,6; ayrıca bölümün Eignungsfeststellungsverfahren (EFV) uygunluk süreci geçerlidir.",
+          "KRİTİK HARÇ UYARISI: TUM BayHIG kapsamında AB-dışı harç aldığı için ortak programda kayıtlı/yürütücü üniversitenin (LMU vs TUM) statüsüne göre AB-dışı harç yükümlülüğü başvurudan önce teyit edilmelidir.",
+          "C1 Almanca yeterliği + uni-assist VPD + campusLMU (AB-dışı için 15 Temmuz WiSe / 15 Ocak SoSe)."
+        ],
+        "official_program_url": "https://www.bio.ifi.lmu.de/bim/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biologie (Biology — Hauptfach)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "WiSe 2026/27 yerel NC tablosunda yer almamaktadır (zulassungsfrei / NC'siz); genelde yalnızca kış döneminde başlar.",
+          "AB-dışı NC'siz program başvurusu: en az B2 Almanca sertifikası/yoğun kurs (12 aydan eski olmamalı), kayıt (Immatrikulation) öncesi C1/DSH-2 zorunlu.",
+          "Başvuru: uni-assist VPD + campusLMU."
+        ],
+        "official_program_url": "https://www.bio.lmu.de/de/studium/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Chemie und Biochemie (Chemistry and Biochemistry — Hauptfach, Y-Model)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "İlk dönemlerde ortak Y-Model (Kimya + Biyokimya + Fizik/Matematik/Biyoloji temelleri), WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz).",
+          "Kampüs Großhadern/Martinsried (LMU Genzentrum, Max Planck enstitüleri ve LMU Klinikum yakınında).",
+          "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+        ],
+        "official_program_url": "https://www.cup.lmu.de/de/studium/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Physik (Physics — Hauptfach)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "ARWU/GRAS 2026 Physics #1 Almanya (#49 dünya)! WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz).",
+          "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+        ],
+        "official_program_url": "https://www.physik.lmu.de/de/studium/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Mathematik (Mathematics — Hauptfach)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "NC'siz (WiSe 2026/27 yerel NC tablosunda yok); Voranmeldeverfahren (ön kayıt) uygulanabilir.",
+          "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+        ],
+        "official_program_url": "https://www.math.lmu.de/de/studium/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Pharmaceutical Sciences (Pharmazeutische Wissenschaften — Hauptfach, 180 ECTS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca (akademik literatürde İngilizce yoğunluklu)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Araştırma odaklı ilaç/biyobilim lisansı (Devlet Sınavı/Staatsexamen Pharmazie'den ayrıdır; eczacı ruhsatı yerine Ar-Ge ve yüksek lisansa hazırlar).",
+          "Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 1,8 / KNR 2,5 (AB-dışı %5 Vorabquote ayrıdır).",
+          "C1 Almanca yeterliği başvuru son tarihine kadar zorunludur + uni-assist VPD + campusLMU."
+        ],
+        "official_program_url": "https://www.cup.lmu.de/de/studium/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Humanmedizin (Medicine — Staatsexamen)",
+        "ucas_or_program_code": null,
+        "degree_type": "Staatsexamen",
+        "duration_years": 6.25,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Bundesweite Zulassungsbeschränkung (ulusal NC)! Standart süre 12 dönem + Praktisches Jahr (PJ ≈ 6 yıl 3 ay).",
+          "AB-dışı (ve Alman Abitur'u olmayan) T.C. vatandaşları hochschulstart.de'ye BAŞVURMAZ; sınırlı yabancı kontenjanı (ulusal çerçevede tipik ~%5 Vorabquote) için uni-assist VPD + campusLMU üzerinden doğrudan LMU International Office'e başvurur (son tarih: 15 Temmuz WiSe / 15 Ocak SoSe).",
+          "Alman/AB/Bildungsinländer adaylar hochschulstart.de üzerinden başvurur ve TMS (Test für Medizinische Studiengänge) puanı AdH/ZEQ'de kullanılır; AB-dışı doğrudan başvuruda LMU iç değerlendirmesi esas alınır (resmî taban kesme notu ve TMS şartı yayımlanmamıştır — UNVERIFIED).",
+          "C1 Almanca (DSH-2 / TestDaF 4×4 / Goethe C2 / telc C1 Hochschule / DSD II) başvuru son tarihine kadar eksiksiz teslim edilmelidir!"
+        ],
+        "official_program_url": "https://www.med.lmu.de/de/studium/humanmedizin/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Zahnmedizin (Dentistry — Staatsexamen)",
+        "ucas_or_program_code": null,
+        "degree_type": "Staatsexamen",
+        "duration_years": 5.5,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Bundesweite Zulassungsbeschränkung (ulusal NC)! AB-dışı adaylar hochschulstart.de'ye değil, uni-assist VPD + campusLMU üzerinden doğrudan LMU International Office'e başvurur (son tarih 15 Temmuz / 15 Ocak).",
+          "C1 Almanca yeterliği başvuru son tarihine kadar zorunludur."
+        ],
+        "official_program_url": "https://www.med.lmu.de/de/studium/zahnmedizin/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Pharmazie (Pharmacy — Staatsexamen)",
+        "ucas_or_program_code": null,
+        "degree_type": "Staatsexamen",
+        "duration_years": 5,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Bundesweite Zulassungsbeschränkung (ulusal NC)! Klasik 4 yıl üniversite + 1 yıl uygulamalı staj (Praktisches Jahr) = ~5 yıl (ruhsal/mesleki eczacılık Approbation rotası).",
+          "AB-dışı adaylar uni-assist VPD + campusLMU üzerinden LMU International Office'e başvurur; C1 Almanca başvuru son tarihinde zorunludur."
+        ],
+        "official_program_url": "https://www.cup.lmu.de/de/studium/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Tiermedizin (Veterinary Medicine — Staatsexamen)",
+        "ucas_or_program_code": null,
+        "degree_type": "Staatsexamen",
+        "duration_years": 5.5,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Bundesweite Zulassungsbeschränkung (ulusal NC)! 11 dönem (~5,5 yıl).",
+          "AB-dışı adaylar uni-assist VPD + campusLMU üzerinden LMU International Office'e başvurur; C1 Almanca başvuru son tarihinde zorunludur."
+        ],
+        "official_program_url": "https://www.vetmed.lmu.de/en/study-programme/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Volkswirtschaftslehre / Economics (Hauptfach, 180 ECTS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "İngilizce ve Almanca (ağırlıklı İngilizce + seçili Almanca modüller)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "LMU resmî econ.lmu.de sayfası (PStO 2025): 'Unterrichtssprachen: Englisch und Deutsch' — lisans düzeyinde İngilizce içeriğin en yoğun olduğu programdır, ancak tamamen İngilizce DEĞİLDİR (seçili modüller Almanca verilir).",
+          "Zulassung: Voranmeldeverfahren (ön kayıt; WiSe 2026/27 yerel NC tablosunda yer almamaktadır — eski lisans EFV kaldırılmıştır).",
+          "Almanca: LMU genel lisans kayıt şartı (C1 / DSH-2 / TestDaF 4×4); İngilizce: PStO kapsamında Gymnasium/B2 düzeyi İngilizce yeterliği beklenir (ayrı IELTS/TOEFL zorunluluğu merkezî lisans sayfasında belirtilmemiştir).",
+          "Başvuru: uni-assist VPD + campusLMU (15 Temmuz WiSe)."
+        ],
+        "official_program_url": "https://www.econ.lmu.de/de/studium/bachelor-volkswirtschaftslehre/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Betriebswirtschaftslehre / Business Administration (Hauptfach, 180 ECTS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "LMU Munich School of Management — örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 1,7 / KNR 2,0 (yandal 30 ECTS: KP 3,6 / KNR 3,8). AB-dışı %5 Vorabquote ayrıdır.",
+          "Lisans düzeyinde klasik EFV yoktur (EFV yüksek lisans BWL programında uygulanır).",
+          "C1 Almanca yeterliği başvuru son tarihine kadar zorunludur + uni-assist VPD + campusLMU."
+        ],
+        "official_program_url": "https://www.som.lmu.de/de/studium/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Rechtswissenschaft / Law (Erste Juristische Prüfung)",
+        "ucas_or_program_code": null,
+        "degree_type": "Staatsexamen (Erste Juristische Prüfung)",
+        "duration_years": 4.5,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "THE Subject 2026 Law #1 Almanya (#21 dünya)! Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 2,2 / KNR 2,3 (yandal 60 ECTS: KP 3,1 / KNR 3,1).",
+          "EFV uygulanmaz. C1 Almanca yeterliği başvuru son tarihine kadar zorunludur (hukuk metinleri nedeniyle çok güçlü akademik Almanca gerektirir).",
+          "Başvuru: uni-assist VPD + campusLMU (AB-dışı adaylar için 15 Temmuz WiSe / 15 Ocak SoSe)."
+        ],
+        "official_program_url": "https://www.jura.lmu.de/de/studium/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Politikwissenschaft (Political Science — Hauptfach)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Geschwister-Scholl-Institut für Politikwissenschaft — ARWU/GRAS 2026 Political Sciences #1 Almanya (#41 dünya)! WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz; Studienorientierungsverfahren zorunludur!).",
+          "Çok branşlı (Hauptfach + Nebenfach) lisans yapısında yandalın kabul şartı ve son tarihi daha erkense o geçerlidir.",
+          "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+        ],
+        "official_program_url": "https://www.gsi.lmu.de/de/studium/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychologie (Psychology — Hauptfach, 180 ECTS)",
+        "ucas_or_program_code": "2991",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "THE Subject 2026 Psychology #1 Almanya (#25 dünya)! ÇOK SIKI Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kotada %30 saf Abitur kotası 1,0! %70 AdH kotası (6/10 Abitur notu + 4/10 BaPsy-DGPs sınavı): KP 1,66 / KNR 1,66.",
+          "AB-dışı %5 Vorabquote için bu ana kota sınırları doğrudan uygulanmaz; ancak yoğun talep nedeniyle çok yüksek HZB not ortalaması beklenir.",
+          "Yalnızca kış döneminde başlar. C1 Almanca yeterliği başvuru son tarihine kadar (15 Temmuz) zorunludur + uni-assist VPD + campusLMU."
+        ],
+        "official_program_url": "https://www.lmu.de/de/studium/studienangebot/alle-studienfaecher-und-studiengaenge/psychologie-bachelor-hauptfach-2991.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Kommunikationswissenschaft (Communication Science — Hauptfach, 120 ECTS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "IfKW — ARWU/GRAS 2026 Communication #1 Almanya (#9 dünya)! Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 2,1 / KNR 3,1 (yandal 60 ECTS: KP 2,2 / KNR 2,7).",
+          "Hauptfach + Nebenfach (120+60 ECTS) kombinasyonu; C1 Almanca başvuru son tarihinde zorunludur."
+        ],
+        "official_program_url": "https://www.sw.lmu.de/ifkw/de/studium/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Medienkulturwissenschaft (Media and Cultural Studies — Hauptfach, 120 ECTS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Örtliche Zulassungsbeschränkung (yerel NC): WiSe 2026/27 ana kota KP 2,5 / KNR 3,7.",
+          "Hauptfach + Nebenfach kombinasyonu; C1 Almanca başvuru son tarihinde zorunludur + uni-assist VPD + campusLMU."
+        ],
+        "official_program_url": "https://www.lmu.de/de/studium/studienangebot/alle-studienfaecher-und-studiengaenge/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Kunstgeschichte (Art History — Hauptfach)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz; Studienorientierungsverfahren zorunludur!).",
+          "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+        ],
+        "official_program_url": "https://www.lmu.de/kunstwissenschaften/de/faecher/kunstgeschichte/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Philosophie (Philosophy — Hauptfach)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "WiSe 2026/27 yerel NC tablosunda yer almamaktadır (NC'siz; çevrimiçi Voranmeldeverfahren / ön kayıt uygulanır).",
+          "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+        ],
+        "official_program_url": "https://www.philosophie.lmu.de/de/studium/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Geschichte (History — Hauptfach)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "WiSe 2026/27 yerel NC tablosunda yer almamaktadır (zulassungsfrei / NC'siz).",
+          "Başvuru: uni-assist VPD + campusLMU; kayıt öncesi C1 Almanca."
+        ],
+        "official_program_url": "https://www.geschichte.uni-muenchen.de/studium/index.html"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "conditional_with_YKS_4yr_placement_same_field",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "if_no_yks_4yr_placement_or_unrelated_field",
+      "minimum_gpa_percent": null,
+      "details": "KMK/anabin ve DAAD genel kurallarına göre 12 yıllık Türk MEB lise diploması (Anadolu Lisesi / Fen Lisesi / genel özel liseler) tek başına Almanya'da doğrudan lisans giriş yetkisi (HZB) SAĞLAMAZ. Doğrudan alanla sınırlı kabul (direkter fachgebundener Hochschulzugang) için: lise diploması + ÖSYM/YKS sonucunda Türkiye'de örgün 4 yıllık bir lisans programına (başvurulacak LMU bölümüyle aynı veya yakından ilişkili alanda) YERLEŞME belgesi (ÖSYM Yerleştirme Sonuç Belgesi) gerekir. YKS yerleştirmesi yoksa veya yalnızca 2 yıllık ön lisans kazanıldıysa doğrudan lisans başvurusu yapılamaz; 1 yıllık Studienkolleg (T/M/W/G kursları) + Feststellungsprüfung (FSP) zorunludur. (Dikkat: LMU resmî Studienkolleg kılavuzuna göre Studienkolleg'e doğrudan değil, LMU campusLMU üzerinden başvurulur ve Münih Studienkolleg'de giriş sınavı vardır; ayrıca LMU'nun SoSe 2027'den itibaren tüm yabancı lise/lisans başvurularında uni-assist VPD zorunluluğu getirdiği unutulmamalıdır!)"
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "only_with_accredited_US_high_school_diploma",
+      "min_ap_count": "Türk MEB diplomasında AP YKS'nin yerine geçmez. Akredite ABD Lise Diploması (9–12. sınıflar, 16 akademik ünite) rotasında KMK/anabin kurallarına göre doğrudan HZB için 4 (veya alana göre 3–5) çekirdek AP sınavı (min 3/5) aranır.",
+      "min_ap_scores": "3/5 (yalnız akredite ABD Lise Diploması + KMK/anabin rotasında; Türk MEB diplomasında geçerli değil)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Türk MEB diplomasında: YKS SAY 4 yıllık ilgili lisans yerleştirme belgesi (AP yerine geçmez)"
+        ],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [
+          "Türk MEB diplomasında: YKS SAY 4 yıllık ilgili lisans yerleştirme belgesi"
+        ],
+        "medicine_health": [
+          "Türk MEB diplomasında: YKS SAY 4 yıllık Tıp/Diş/Eczacılık/Veteriner yerleştirme belgesi (yerleştirilen alanla birebir uyum anabin/uni-assist ile kontrol edilir)"
+        ],
+        "econ_business_finance": [
+          "Türk MEB diplomasında: YKS EA/SAY 4 yıllık Ekonomi/İşletme veya ilgili alan yerleştirme belgesi"
+        ],
+        "law_ir_politics": [
+          "Türk MEB diplomasında: YKS EA 4 yıllık Hukuk / Siyaset Bilimi veya ilgili alan yerleştirme belgesi"
+        ],
+        "psychology_cogsci": [
+          "Türk MEB diplomasında: YKS EA 4 yıllık Psikoloji veya ilgili alan yerleştirme belgesi"
+        ],
+        "humanities_arts_media": [
+          "Türk MEB diplomasında: YKS SÖZ/EA/DİL 4 yıllık ilgili lisans yerleştirme belgesi"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar (çekirdek KMK/anabin akademik AP kategorilerinde sayılmaz)",
+        "AP Research (çekirdek KMK/anabin akademik AP kategorilerinde sayılmaz)",
+        "Türk MEB diplomasında tek başına alınan hiçbir AP sınavı YKS yerleştirme belgesinin yerine geçmez"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "Almanya'daki KMK/anabin sisteminde ve LMU'da AP sınavları 1. sınıf ders/kredi muafiyeti için KULLANILMAZ. AP sınavları yalnızca akredite bir ABD Lise Diploması ile birlikte Studienkolleg'siz doğrudan HZB (üniversiteye giriş hakkı) elde etmek amacıyla değerlendirilir (AP Calculus AB veya BC min 3/5 yalnız bu ABD diploması rotasında matematik birimini karşılar; Türk MEB diplomasında YKS zorunludur)."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "LMU kabulünde ve Türk MEB diploması + YKS rotasında SAT/ACT diploma denkliği sağlamaz ve istenmez. (Not: KMK/anabin kuralları altında ABD Lise Diploması sahipleri için de güncel doğrudan HZB yolu SAT/ACT'den ziyade belirli çekirdek AP sınav kombinasyonlarına dayanır.)",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "BaPsy-DGPs (Psychologie Bachelor Studieneignungstest)",
+          "modules_or_topics": "Psikoloji lisans için alana özgü yetenek testi (Almanca). %70 AdH kotasında 6/10 Abitur notu + 4/10 BaPsy-DGPs puanı ağırlıklandırılır.",
+          "test_dates": "Yıllık merkezî takvim (başvuru öncesi tamamlanmalıdır)",
+          "applies_to_programs": "B.Sc. Psychologie (180 ECTS) — özellikle AB/Alman/Bildungsinländer ana kotalar; AB-dışı %5 Vorabquote değerlendirmesindeki etkisi teyit edilmelidir (UNVERIFIED)."
+        },
+        {
+          "exam_name": "TMS (Test für Medizinische Studiengänge)",
+          "modules_or_topics": "Tıp/Diş/Eczacılık/Veteriner için ulusal yetenek testi (Almanca).",
+          "test_dates": "Yılda 2 dönem (ilkbahar ve sonbahar); hochschulstart.de takvimi",
+          "applies_to_programs": "Esasen hochschulstart.de üzerinden başvuran Alman/AB/Bildungsinländer adaylar için geçerlidir; LMU International Office'e doğrudan başvuran AB-dışı adaylar için zorunlu olup olmadığı yayımlanmamıştır (UNVERIFIED)."
+        },
+        {
+          "exam_name": "EFV / Eignungsprüfung / Studienorientierungsverfahren / Voranmeldeverfahren",
+          "modules_or_topics": "Bölüm bazlı uygunluk veya ön kayıt/oryantasyon süreçleri (ör. Bioinformatik EFV; English Studies Eignungsverfahren; Politikwissenschaft ve Kunstgeschichte Studienorientierungsverfahren; VWL ve Philosophie Voranmeldeverfahren).",
+          "test_dates": "Bölüme göre campusLMU son tarihinden (15 Temmuz / 15 Ocak) önce tamamlanmalıdır.",
+          "applies_to_programs": "İlgili lisans programları (LMU Program Finder'da kontrol edilmeli)"
+        },
+        {
+          "exam_name": "Studienkolleg Aufnahmeprüfung (Giriş Sınavı)",
+          "modules_or_topics": "Almanca ve Matematik (G kursunda yalnız Almanca). YKS yerleştirme belgesi eksikse zorunludur.",
+          "test_dates": "SoSe 2027 için 8 Şubat 2027 (başvuru 15 Ocak 2027); WiSe için tipik Eylül",
+          "applies_to_programs": "Doğrudan HZB alamayıp Münih Studienkolleg'e yönlendirilen adaylar"
+        }
+      ],
+      "interview_required": "Standart lisans programlarında mülakat yoktur. (Bioinformatik gibi EFV uygulayan veya özel yüksek lisans programlarında bölüme özgü aşamalar bulunabilir.)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "LMU'da tamamen İngilizce öğretilen standart bir lisans (Bachelor) programı bulunmamaktadır; bu nedenle lisans kabulünde genel bir IELTS/TOEFL eşiği yoktur. İstisna olarak B.Sc. Volkswirtschaftslehre (Economics) 'Englisch und Deutsch' (ağırlıklı İngilizce + seçili Almanca modüller) olarak verilir ve yönetmelikte Gymnasium/B2 düzeyi İngilizce bilgisi aranır (İngilizce yüksek lisans/doktora programları ise ayrıca IELTS/TOEFL ister).",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "KRİTİK ŞART — C1 ALMANCA: Tüm lisans (Bachelor) ve Devlet Sınavı (Staatsexamen) programları için kayıt (Immatrikulation) aşamasında süresiz geçerli C1/C2 Almanca belgesi zorunludur. LMU resmî kabul listesi: (1) DSH-2 veya DSH-3 (LMU veya diğer Alman üniversitelerinin mevzuata uygun DSH-2'si); (2) TestDaF TDN 4 (4 bölümün TAMAMINDA en az 4 — tek bir 3 dahi kabul edilmez!); (3) telc Deutsch C1 Hochschule; (4) DSD II (Kultusministerkonferenz Deutsches Sprachdiplom II); (5) Goethe-Zertifikat C2: GDS (dikkat: Goethe C1 kabul listesinde YOKTUR!); (6) ÖSD Zertifikat C2; (7) Münih Yabancı Diller Enstitüsü (SDI) II; (8) Almanca eğitim veren Abitur / Avusturya / Lüksemburg / İsviçre / Güney Tirol diploması veya belirli şartlarda GIB. ZAMANLAMA FARKI: AB-dışı adaylar NC'li (kısıtlı) bölümlere başvururken (Tıp, Diş, Eczacılık, Veteriner, Hukuk, Psikoloji, BWL, Informatik, Medieninformatik, Bioinformatik, Pharmaceutical Sciences, Kommunikationswissenschaft) C1 belgesini BAŞVURU SON TARİHİNE (15 Temmuz / 15 Ocak) kadar yüklemek ZORUNDADIR (geç teslim kabul edilmez!). AB-dışı adaylar NC'siz bölümler ve Studienkolleg için başvuruda en az B2 düzeyinde yoğun kurs tamamlama/sertifika (en fazla 12 ay eski; yurt dışı kurslar Goethe-Institut onaylı olmalı!) sunup C1/DSH-2'yi kayıt (Immatrikulation) öncesi tamamlayabilir.",
+      "notes": "İngilizce eğitim veren özel Türk liseleri LMU'nun lisans programlarında herhangi bir dil muafiyeti sağlamaz (lisansların tamamı Almanca veya VWL gibi Almanca+İngilizce karmadır). Yurt dışında üniversitede Almanca okumak da resmî dil belgesi yerine geçmez."
+    },
+    "application_process": {
+      "portal": "İKİ AŞAMALI YENİ SÜREÇ (SoSe 2027'den itibaren!): (1) uni-assist üzerinden Vorprüfungsdokumentation (VPD) alınır (işlem süresi 6–8 hafta sürdüğü için son tarihten en az 6–8 hafta önce başvurulmalıdır; VPD 1 yıl geçerlidir ve tek başına LMU başvurusu sayılmaz!). (2) Alınan VPD ile doğrudan LMU'nun yeni başvuru portalı campusLMU (Referat Internationale Angelegenheiten / International Office) üzerinden başvuru yapılır. ÖNEMLİ: AB-dışı (ve Alman Abitur'u olmayan) T.C. vatandaşları Humanmedizin, Zahnmedizin, Pharmazie ve Tiermedizin için de hochschulstart.de'ye DEĞİL, campusLMU üzerinden doğrudan LMU International Office'e başvurur! (Alman/AB/Bildungsinländer adaylar bu 4 bölümde hochschulstart.de kullanır.) uni-assist VPD ücreti: ilk program €75, aynı dönem her ek program €30 (uni-assist.de resmî tablosu).",
+      "deadlines": [
+        {
+          "round": "Yaz Dönemi 2027 (SoSe 2027) — AB-dışı TÜM Lisans / Staatsexamen / Studienkolleg",
+          "date": "15 Ocak 2027",
+          "note": "Resmî LMU SoSe 2027 takviminden doğrulandı: NC'siz, yerel NC'li, ulusal NC'li (Tıp/Diş/Eczacılık/Veteriner — campusLMU!), yetenek sınavlı ve Studienkolleg başvurularının tamamında AB-dışı son tarih 15 Ocak 2027! (AB/EEA açık bölümler: 31 Mart 2027; Doktora: 20 Nisan 2027.)"
+        },
+        {
+          "round": "Studienkolleg Münih Giriş Sınavı (SoSe 2027)",
+          "date": "8 Şubat 2027",
+          "note": "Kayıt dönemi (campusLMU): 15–18 Şubat 2027"
+        },
+        {
+          "round": "Kış Dönemi 2027/28 (WiSe 2027/28) — Standart Başvuru (AB-dışı)",
+          "date": "15 Temmuz 2027 (standart WiSe kuralı — kesin yeni portal tarihi teyit edilmelidir)",
+          "note": "LMU ana lisans bölümlerinin çoğu (Psikoloji, Biyoloji, Kimya, Fizik, Matematik vb.) yalnızca WiSe'de açılır; uni-assist VPD için Mayıs ortasından itibaren başvuru önerilir (6–8 hafta bekleme!)."
+        },
+        {
+          "round": "Bölüm İçi Ek Süreçler (EFV / Studienorientierungsverfahren / Apt. Test)",
+          "date": "15 Temmuz / 15 Ocak öncesi (bölüme göre daha erken olabilir)",
+          "note": "Çift branşlı (Hauptfach + Nebenfach) programlarda DAİMA daha erken olan son tarih geçerlidir."
+        },
+        {
+          "round": "SIST LMU Study Completion Scholarship",
+          "date": "15 Ocak – 8 Mart 2027",
+          "note": "Mezuniyetine 1 yıldan az kalan mevcut LMU öğrencileri için"
+        },
+        {
+          "round": "SIST LMU Equality Scholarship",
+          "date": "1 Mart 2027 – 22 Ekim 2027",
+          "note": "Engel/kronik hastalık/mülteci statüsü + ihtiyaç sahibi mevcut LMU öğrencileri için"
+        }
+      ],
+      "reference_letters_count": "International Office lisans başvurularında tavsiye mektubu İSTENMEZ ('Expert reports, letters of recommendation or internship certificates are not required'). Yalnız SIST LMU burs başvurularında akademik referans istenir.",
+      "essays_or_personal_statement": "Standart lisans kabulünde motivasyon mektubu/essay istenmez (bölüme özgü EFV veya Voranmeldeverfahren olan bazı bölümlerde kısa metin/beyan gerekebilir).",
+      "portfolio_or_maker_supplement": "Yok (LMU'da mimarlık veya endüstriyel/3B tasarım lisansı bulunmamaktadır).",
+      "required_documents_checklist": [
+        "uni-assist Vorprüfungsdokumentation (VPD) — SoSe 2027'den itibaren tüm yabancı diploma sahibi lisans/Staatsexamen adayları için ZORUNLU (€75 ilk / €30 ek; 6–8 hafta işlem süresi, 1 yıl geçerli)",
+        "campusLMU çevrimiçi başvuru kaydı (AB-dışı adaylar Tıp/Diş/Eczacılık/Veteriner dahil campusLMU kullanır)",
+        "Türk MEB Lise Diploması (orijinal dil + resmî yeminli Almanca veya İngilizce çeviri; İngilizce/Almanca belgelerde çeviri gerekmez)",
+        "ÖSYM / YKS 4 yıllık lisans yerleştirme sonuç belgesi + orijinal/çeviri (doğrudan fachgebunden HZB için; yoksa Studienkolleg rotası)",
+        "Geçerli pasaport",
+        "Resmî Almanca dil yeterlik belgesi: NC'li bölümlerde başvuru anında C1 (DSH-2 / TestDaF 4×4 / telc C1 Hochschule / DSD II / Goethe C2 / ÖSD C2); NC'siz bölümler ve Studienkolleg'de başvuruda min B2 yoğun kurs tamamlama/sertifika (≤12 ay eski), kayıtta C1",
+        "Güncel özgeçmiş (CV — LMU resmî muster-cv.pdf şablonuna uygun)",
+        "Varsa daha önceki üniversite transkriptleri ve diplomaları (orijinal + resmî çeviri) ve önceki Alman üniversite kayıt/kredi belgeleri",
+        "Varsa bölüm içi Studienorientierungsverfahren / Eignungsfeststellungsverfahren (EFV) veya yetenek testi geçti belgesi (15 Temmuz / 15 Ocak öncesi)",
+        "18 yaşından küçük Studienkolleg adayları için yasal vasi muvafakatnamesi; evlilik/isim değişikliği varsa resmî belge",
+        "Vize ve kayıt (Immatrikulation) aşaması: Alman sağlık sigortası belgesi + Sperrkonto (€992/ay, yıllık €11,904) veya finansal kanıt + Kategori D öğrenci vizesi + 9 haneli LMU öğrenci numarası ile €97 dönemlik katkı ödemesi"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "€0 / dönem (YILLIK €0 ÖĞRENİM ÜCRETİ!) — TUM'un Bavyera Yenilik Yasası (BayHIG) kapsamında AB-dışı harç uygulamaya başlamasının AKSİNE, LMU Munich 2013/14 Kış Dönemi'nden bu yana standart lisans/Staatsexamen programlarında AB-dışı öğrencilere de öğrenim ücreti ALMAMAKTADIR (lmu.de resmî fee sayfası). Sadece zorunlu dönem katkısı (Studierendenwerksbeitrag / Grundbeitrag) ödenir: €97.00 / dönem (= €194 / yıl; Yaz Dönemi 2026'dan itibaren €85'ten €97'ye yükseldi!). ÖNEMLİ İSTİSNALAR: (1) Bazı özel yüksek lisans/sertifika programlarında ayrı ücret alınabilir. (2) Ortak LMU–TUM Bioinformatik lisansında TUM kaynaklı AB-dışı harç durumu kayıtlı üniversiteye göre mutlaka kontrol edilmelidir. (3) BayHIG yasal olarak Bavyera üniversitelerine AB-dışı harç koyma opsiyonu tanıdığından gelecek yıllardaki LMU kararları takip edilmelidir.",
+      "annual_tuition_eu": "€0 / dönem öğrenim ücreti + €97.00 / dönem zorunlu Studierendenwerksbeitrag (= €194 / yıl). NOT: Münih dönemlik toplu taşıma bileti (Semesterticket) 2023/24 Kış Dönemi'nden beri askıdadır; LMUcard toplu taşımada GEÇERLİ DEĞİLDİR. Öğrenciler isteğe bağlı olarak indirimli Deutschlandticket für Studierende (Bayerisches Ermäßigungsticket) aboneliğini €43 / ay fiyatla alabilir.",
+      "estimated_annual_living_cost": "YÜKSEK YAŞAM VE KİRA MALİYETİ (lmu.de resmî Living Costs ve Housing sayfaları): Münih, Almanya'nın en pahalı öğrenci şehirlerinden biridir ve LMU aylık yaklaşık €1,500 bütçe öngörmektedir (~€18,000 / yıl!). Kalemler: Özel oda/WG/stüdyo (faturalar dahil) €700–1,000/ay (ortalama ~€750/ay, aralığı €600–1,100); Studierendenwerk yurtları €400–600/ay (ortalama ~€400.60/ay — ancak 9.000+ oda için bekleme süresi 1 ile 7 dönem arasındadır ve Münih'teki öğrencilerin yalnız ~%13'ü yurtta kalabilmektedir!); gıda, sağlık sigortası ve sosyal yaşam ~€500/ay; isteğe bağlı Deutschlandticket für Studierende €43/ay; LMU dönem katkısı €97/dönem.",
+      "visa_blocked_account_or_proof": "Alman öğrenci vizesi (§ 16b AufenthG — Kategori D ulusal vize, genelde ilk etapta 6 ay verilir ve varışta Münih KVR Ausländerbehörde'den oturum iznine çevrilir) için Bloke Hesap (Sperrkonto) standart tutarı: €992 / ay = €11,904 / yıl (BAföG referansına bağlı; banka/aracı kesintileri için €100–200 tampon önerilir). NOT: Münih'teki fiili yaşam maliyeti (€1,500/ay ≈ €18,000/yıl) vize alt sınırının (€992/ay) oldukça üzerindedir! Kesin tutar başvuru öncesi Alman Büyükelçiliği/Konsolosluğu sayfasından yeniden teyit edilmelidir.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Deutschlandstipendium (Germany Scholarship — LMU)",
+          "coverage": "€300 / ay × 12 ay (= €3,600 / yıl)",
+          "criteria": "Alman ve uluslararası (T.C. dahil) kayıtlı lisans/yüksek lisans öğrencileri; üstün akademik başarı ve toplumsal/sosyal katılım (%50 federal, %50 özel bağışçı fonu)",
+          "deadline": "Yıllık LMU çağrı takvimine göre (genelde yaz döneminde başvuru)"
+        },
+        {
+          "name": "SIST LMU Study Scholarship (Bavyera Eyaleti Fonu)",
+          "coverage": "Değişken aylık burs (resmî PDF'de kesin tutar/dönem şartları yayımlanır; web özetinde 'tba')",
+          "criteria": "LMU'da tam zamanlı kayıtlı uluslararası lisans/yüksek lisans/doktora öğrencileri (1. sınıf öncesi değil, mevcut kayıtlı öğrenciler); akademik mükemmellik + alan bilgisi + finansal ihtiyaç beyanı (Declaration of financial need) + referans",
+          "deadline": "tba (lmu.de uluslararası burslar sayfası)"
+        },
+        {
+          "name": "SIST LMU Study Completion Scholarship (DAAD Fonu)",
+          "coverage": "Mezuniyet öncesi dönemlik burs (kesin tutar PDF'de yer alır — UNVERIFIED)",
+          "criteria": "İlk üniversite derecesini (ör. Lisans) 1 yıl içinde tamamlayacak, akademik olarak başarılı ve finansal ihtiyacı bulunan uluslararası LMU öğrencileri",
+          "deadline": "15 Ocak – 8 Mart 2027"
+        },
+        {
+          "name": "LMU Nothilfe (Acil Mali Destek) & Oskar Karl Forster Scholarship",
+          "coverage": "Nothilfe: tek seferlik €650 (Bavyera fonu). Oskar Karl Forster: tek seferlik €500'e kadar kitap/öğrenim materyali desteği.",
+          "criteria": "Kayıtlı uluslararası LMU öğrencileri; beklenmedik acil mali güçlük (Nothilfe — ön görüşme şart) veya en az 2. dönem + ihtiyaç + ortalama/üstü başarı (Oskar Karl Forster)",
+          "deadline": "Nothilfe: SoSe 2027 / WiSe 2027/28 tba; Oskar Karl Forster: 2027 tarihi henüz ilan edilmedi"
+        },
+        {
+          "name": "DAAD Bursları & Alman Vakıfları (Begabtenförderungswerke)",
+          "coverage": "Programa göre aylık geçim + sigorta desteği (lisans 1. sınıf girişi için DAAD bursları çok sınırlıdır; çoğunluk yüksek lisans/doktora ve ileri sınıflar içindir)",
+          "criteria": "DAAD burs veritabanı üzerinden T.C. vatandaşlığına açık aktif çağrılar kontrol edilmelidir",
+          "deadline": "Programa göre değişir"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "LMU'nun lisans (Bachelor/Staatsexamen) programları neredeyse tamamen Almanca (VWL kısmen İngilizce+Almanca) olduğu için Almanca C1'i olmayan adaylar açısından LMU asıl olarak GÜÇLÜ BİR YÜKSEK LİSANS/DOKTORA KÖPRÜSÜDÜR: Data Science, Quantitative Economics, Theoretical & Mathematical Physics, Neuro-Cognitive Psychology, Human Biology (Principles of Health and Disease), Honors Degree Technology Management (CDTM) ve benzeri prestijli İngilizce yüksek lisans / Elitenetzwerk Bayern programları mevcuttur (üstelik standart yüksek lisanslarda da ücret €0 + €97/dönem!).",
+    "fit_by_field": {
+      "cs_software": "Güçlü (THE Subject 2026 Computer Science #2 DE / #50 dünya): B.Sc. Informatik (NC 2,6–4,0), B.Sc. Medieninformatik (NC 3,5) ve B.Sc. Statistik und Data Science (NC'siz) mevcut — ancak tamamı ALMANCA (C1 şart) ve daha teorik/araştırma odaklıdır.",
+      "core_engineering": "LMU'da klasik çekirdek mühendislik (Makine, Elektrik-Elektronik, İnşaat, Mekatronik, Havacılık, Malzeme Mühendisliği) lisansı YOKTUR. (Münih'te bu alanlar TUM'dadır — ancak TUM AB-dışı harç uygular; LMU'da €0 harç avantajı sadece temel bilimler/yazılım/sosyal/beşeri/tıp alanları içindir.)",
+      "design_3d_modeling": "LMU'da Mimarlık, Endüstriyel/Ürün Tasarımı veya 3B Modelleme lisansı YOKTUR.",
+      "biomedical_bioeng": "LMU'da doğrudan Biyomedikal Mühendislik / Biyomühendislik (Bioengineering) lisansı YOKTUR. (En yakın seçenekler: yaşam bilimleri tarafında LMU–TUM ortak Bioinformatik, Biologie, Chemie und Biochemie, Pharmaceutical Sciences ve Humanmedizin — ARWU GRAS 2026 Medical Technology #1 DE / #15 dünya.)",
+      "molecular_compbio": "Mükemmel! QS Subject 2026 Natural Sciences #43, ARWU Physics #1 DE (#49 dünya): Biologie (NC'siz), Chemie und Biochemie (Y-Model, NC'siz), Physik (NC'siz), Mathematik (NC'siz), Pharmaceutical Sciences (NC 1,8–2,5) ve ortak LMU–TUM Bioinformatik (NC 2,7–3,6 + EFV; harç statüsü kontrol edilmeli!). Tamamı Almanca C1 gerektirir.",
+      "medicine_health": "Almanya'nın en prestijli tıp/sağlık merkezlerinden biri (QS Life Sciences & Medicine #46; THE Medical & Health #2 DE / #44): Humanmedizin, Zahnmedizin, Pharmazie ve Tiermedizin (tamamı Staatsexamen, ulusal NC, Almanca C1 başvuru anında zorunlu). AB-dışı adaylar hochschulstart.de değil campusLMU üzerinden International Office'e başvurur.",
+      "econ_business_finance": "Çok güçlü! WiWo #1 DE (BWL & VWL), THE Business & Economics #39 (#3 DE): B.Sc. Volkswirtschaftslehre (İngilizce+Almanca karma! Voranmeldeverfahren, NC'siz) ve B.Sc. Betriebswirtschaftslehre (LMU School of Management, NC 1,7–2,0, Almanca). Yine de C1 Almanca genel kayıt şartı olarak planlanmalıdır.",
+      "law_ir_politics": "Almanya zirvesi! THE Law #1 DE (#21 dünya), ARWU Political Sciences #1 DE (#41 dünya): Rechtswissenschaft / Jura (Erste Juristische Prüfung, NC 2,2–2,3, çok ileri Almanca gerektirir) ve Politikwissenschaft (NC'siz, Studienorientierungsverfahren, Almanca).",
+      "psychology_cogsci": "Almanya #1 (THE Psychology #25 dünya)! B.Sc. Psychologie (180 ECTS, Almanca) çok seçicidir (WiSe 2026/27 ana kota %30 Abitur 1,0; BaPsy-DGPs'li %70 kota 1,66). AB-dışı %5 Vorabquote ayrı olsa da çok yüksek not ortalaması ve başvuru anında C1 Almanca şarttır.",
+      "humanities_arts_media": "Dünya elitinde (QS Arts & Humanities #35, THE #1 DE / #15 dünya, ARWU Communication #1 DE / #9 dünya)! Kommunikationswissenschaft (NC 2,1–3,1), Medienkulturwissenschaft (NC 2,5–3,7), Kunstgeschichte, Philosophie ve Geschichte (son üçü NC'siz; oryantasyon/ön kayıt süreçleri var). Tamamı Almanca C1 gerektirir."
+    },
+    "general_notes": {
+      "advantages": [
+        "€0 ÖĞRENİM ÜCRETİ (TUM'DAN KRİTİK FARK!): Bavyera'da TUM AB-dışı harç getirmişken LMU Munich standart lisans ve Devlet Sınavı programlarında hâlen €0 öğrenim ücreti almaktadır — yıllık zorunlu maliyet yalnızca €194 (€97/dönem Studierendenwerksbeitrag).",
+        "Dünya çapında ve Almanya zirvesinde sıralamalar: QS 2026 #61 (#2 DE), THE 2027 #41 (#2 DE), ARWU 2026 #49 (#2 DE), U.S. News 2026 #50 (#1 DE); Hukuk, Psikoloji, Beşeri Bilimler, İletişim, Siyaset Bilimi ve Fizik'te Almanya #1.",
+        "Tıp, Diş Hekimliği, Eczacılık, Veterinerlik, Hukuk, Psikoloji, Ekonomi/İşletme, Temel Bilimler, Bilgisayar Bilimi ve İletişim'de çok geniş ve köklü araştırma ekosistemi (Max Planck Enstitüleri, Genzentrum, LMU Klinikum).",
+        "Biologie, Chemie/Biochemie, Physik, Mathematik, Politikwissenschaft, Kunstgeschichte, Philosophie, Geschichte ve Volkswirtschaftslehre gibi birçok güçlü bölümde yerel NC sınırlaması yoktur.",
+        "AB-dışı adaylar için Tıp/Diş/Eczacılık/Veteriner dahil tüm başvurular tek çatı altında campusLMU (International Office) üzerinden yürütülür (hochschulstart.de karmaşası yoktur).",
+        "İngilizce yüksek lisans ve Elitenetzwerk Bayern programlarıyla mükemmel lisansüstü köprü imkânı."
+      ],
+      "risks_and_traps": [
+        "ALMANCA C1 BARİYERİ (EN BÜYÜK TUZAK): LMU'da tamamen İngilizce öğretilen standart bir lisans programı YOKTUR! B.Sc. Volkswirtschaftslehre bile karma (İngilizce+Almanca) verilir. NC'li bölümlerde C1 belgesi (DSH-2 / TestDaF 4×4 / telc C1 Hochschule / DSD II / Goethe C2 — dikkat: Goethe C1 YOK!) başvuru son tarihinde (15 Temmuz / 15 Ocak) hazır olmalıdır.",
+        "YKS 4 YILLIK YERLEŞTİRME ZORUNLULUĞU: Türk MEB lise diploması + AP sınavları Almanya'da doğrudan HZB sağlamaz! İlgili 4 yıllık örgün lisans bölümüne YKS yerleşmesi yoksa 1 yıllık Studienkolleg + giriş sınavı + FSP zorunludur.",
+        "YENİ 2027 UNI-ASSIST VPD KURALI: SoSe 2027'den itibaren tüm yabancı diploma sahibi lisans/Staatsexamen adayları için uni-assist VPD zorunludur (€75 ilk / €30 ek). 6–8 hafta sürdüğü için 15 Temmuz / 15 Ocak'ı kaçırmamak adına en az 2 ay önce başvurulmalıdır!",
+        "MÜNİH KİRA VE KONUT KRİZİ: Öğrenim ücreti €0 olsa da LMU aylık ~€1,500 (~€18,000/yıl) bütçe önermektedir. Özel oda €700–1,000/ay; Studierendenwerk yurtları €400–600/ay ancak bekleme süresi 1–7 dönemdir ve öğrencilerin yalnız ~%13'ü yurda yerleşebilir.",
+        "SEMESTERTICKET YOK: 2023/24 WiSe'den beri LMUcard toplu taşımada geçerli değildir; ulaşım için ayrıca €43/ay Deutschlandticket für Studierende aboneliği bütçelenmelidir.",
+        "YOK ALANLAR: Klasik çekirdek mühendislik (Makine/EE/İnşaat/Mekatronik/Havacılık), Mimarlık, Endüstriyel/3B Tasarım ve Biyomedikal Mühendislik lisansları LMU'da yoktur.",
+        "ORTAK LMU–TUM BIOINFORMATIK HARÇ RİSKİ: TUM BayHIG kapsamında AB-dışı harç uyguladığından ortak programda hangi üniversite üzerinden kayıt yapıldığı ve harç doğup doğmadığı mutlaka doğrulanmalıdır.",
+        "BAYHIG GELECEK RİSKİ: Bavyera Yenilik Yasası AB-dışı harca yasal zemin tanıdığından gelecek başvuru yıllarında LMU'nun harç politikası yeniden kontrol edilmelidir.",
+        "BURS BEKLENTİSİ: 1. sınıf AB-dışı lisans girişinde tam kapsamlı burs yoktur; Deutschlandstipendium €300/ay, SIST LMU bursları ise genelde halihazırda kayıtlı öğrencilere yöneliktir."
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre LMU hedefleyen Türk MEB diploması adayları için L11–L12 stratejisi: (1) EN KRİTİK EKSEN: Türk MEB lise diploması rotasında AP sınavları YKS'nin yerini TUTMAZ (AP yalnız akredite ABD Lise Diploması + KMK/anabin yolunda kullanılır). Dolayısıyla LMU hedefinde birincil akademik öncelik, hedef bölümle aynı/yakından ilişkili 4 yıllık bir Türkiye lisans programına YKS yerleşmesidir (Tıp/Diş/Eczacılık/Veteriner/CS/Temel Bilim → SAY; Ekonomi/İşletme/Hukuk/Psikoloji → EA; İletişim/Beşeri → SÖZ/EA). (2) DİL STRATEJİSİ: L11'de en az B2, L12 baharına kadar mutlaka C1 sertifikası (TestDaF 4×4, DSH-2, telc C1 Hochschule, DSD II veya Goethe C2 — Goethe C1 kabul edilmediğine dikkat!) alın; NC'li bölümlerde bu belge 15 Temmuz son tarihine kadar hazır olmak zorundadır. (3) TAKVİM: SoSe 2027'den itibaren uni-assist VPD zorunlu olduğu için Mayıs ayında (6–8 hafta önceden!) VPD başvurusu başlatın; Tıp/Diş/Eczacılık/Veteriner dahil AB-dışı tüm başvuruları campusLMU üzerinden yapın. (4) ALAN UYUMU: Çekirdek mühendislik, mimarlık veya 3B tasarım hedefliyorsanız LMU yerine başka teknik/sanat üniversitelerini (ve Münih'te TUM harç farkını!) değerlendirin. (5) FİNANS: Öğrenim ücreti €0 olsa da Sperrkonto (€11,904/yıl) ile Münih gerçek yaşam maliyeti (~€18,000/yıl) arasındaki farkı ve yurt bekleme süresini (1–7 dönem) aile bütçesinde baştan planlayın. (6) İleride Almanca yerine İngilizce düşünüyorsanız LMU'yu lisans yerine yüksek lisans (M.Sc.) hedefi olarak konumlandırın."
+    },
+    "verification_gaps": [
+      "anabin.kmk.org ve daad.de (Zulassungsdatenbank) otomatik istemci sorgularında JS/503 döndürdüğü için Türk MEB lise türlerine göre (Anadolu/Fen/özel lise) güncel 'direkter fachgebundener Hochschulzugang' satırları ham metinden okunamamıştır; adaylar kendi lise türü ve YKS yerleştirme alanı uyumunu anabin/uni-assist üzerinden birebir doğrulamalıdır.",
+      "Kış Dönemi 2027/28 (WiSe 2027/28) kesin portal tarihleri LMU application-dates-and-deadlines sayfasında henüz ilan edilmemiş olup sayfa SoSe 2027 takvimini göstermektedir; 15 Temmuz tarihi standart WiSe AB-dışı kuralı olarak girilmiştir (yeni campusLMU takvimi takip edilmelidir).",
+      "AB-dışı %5 Vorabquote (ve Tıp/Diş/Eczacılık/Veteriner ulusal yabancı kontenjanı) için son yerleşen not ortalamaları (NC kesme değerleri) LMU tarafından kamuya açık yayımlanmamaktadır; tabloda paylaşılan WiSe 2026/27 kesme notları ana kota (AB/Alman/Bildungsinländer) değerleridir.",
+      "TMS (Tıp/Diş/Eczacılık/Veteriner) ve BaPsy-DGPs (Psikoloji) sınavlarının LMU International Office üzerinden başvuran AB-dışı adayların sıralamasında ne ölçüde dikkate alındığı incelenen kamuya açık sayfalarda netleştirilmemiştir.",
+      "Ortak LMU–TUM B.Sc. Bioinformatik lisansında TUM'un BayHIG kapsamında uyguladığı AB-dışı öğrenim ücretinin bu programa kayıtlı öğrencilere yansıyıp yansımadığı (kayıtlı/yürütücü üniversite kuralı) başvurudan önce doğrudan fakültelerden teyit edilmelidir.",
+      "B.Sc. Volkswirtschaftslehre (Economics) 'Englisch und Deutsch' karma programı için AB-dışı başvurularda kesin İngilizce belge zorunluluğu ve Almanca C1 istisnası olup olmadığı PStO 2025 tam metninden ayrıca teyit edilmelidir.",
+      "SIST LMU Study Scholarship ve SIST LMU Study Completion Scholarship'in güncel aylık Avro tutarları ile 2027 kesin son tarihleri (bir kısmı 'tba' ve PDF ekinde) bu turda tam metin PDF olarak ayrıştırılamamıştır.",
+      "Bloke hesap (Sperrkonto) €992/ay (€11,904/yıl) tutarı güncel web arama özetlerinden doğrulanmıştır; auswaertiges-amt.de ve daad.de canlı sayfaları otomatik erişime kapalı/503 döndüğünden transfer öncesi Alman Büyükelçiliği/Konsolosluğu sayfasından teyit edilmelidir.",
+      "LMU Studiengangsfinder (alle-studienfaecher-und-studiengaenge) istemci taraflı JS ile çalıştığından tüm lisans/yandal kombinasyonlarının tam veritabanı ham HTML'den dökülememiştir; program ekleri ve güncel NC/NC'siz statüleri her dönem Program Finder üzerinden kontrol edilmelidir.",
+      "Bavyera Yenilik Yasası (BayHIG) üniversitelere AB-dışı harç koyma yetkisi tanıdığından LMU'nun gelecek dönemlerdeki (€0) harç politikası düzenli izlenmelidir."
+    ],
+    "source_urls": [
+      "https://www.lmu.de/en/study/degree-students/applications-for-admission/index.html",
+      "https://www.lmu.de/en/study/admissions/university-entrance-qualification/",
+      "https://www.lmu.de/en/study/admissions/university-entrance-qualification/uni-assist/",
+      "https://www.lmu.de/en/study/degree-students/prerequisites/german-proficiency/",
+      "https://www.lmu.de/en/study/degree-students/applications-for-admission/guidelines-and-faqs/guide-to-applying-to-study-medical-subjects/",
+      "https://www.lmu.de/en/study/degree-students/applications-for-admission/guidelines-and-faqs/guide-to-applying-for-studienkolleg/",
+      "https://www.lmu.de/en/study/important-contacts/office-of-the-university-registrar/application-dates-and-deadlines/",
+      "https://www.lmu.de/en/study/abc-guide-for-prospective-students/admission-requirements-for-lmu-degree-programs/",
+      "https://www.lmu.de/de/studium/1x1-fuer-studieninteressierte/studiengaenge-nach-zulassungsbedingungen/",
+      "https://www.lmu.de/de/studium/1x1-fuer-studieninteressierte/studiengaenge-nach-zulassungsbedingungen/auswahlkriterien-und-grenzwerte-bei-oertlicher-zulassungsbeschraenkung/",
+      "https://www.lmu.de/en/study/all-degrees-and-programs/index.html",
+      "https://www.lmu.de/de/studium/studienangebot/alle-studienfaecher-und-studiengaenge/",
+      "https://www.lmu.de/en/about-lmu/lmu-at-a-glance/facts-and-figures/lmu-in-rankings/",
+      "https://www.lmu.de/en/workspace-for-students/abc-study-guide/fees-and-tuition-fees/",
+      "https://www.lmu.de/en/workspace-for-students/abc-study-guide/semester-fees-for-the-munich-student-union/",
+      "https://www.lmu.de/en/workspace-for-students/abc-study-guide/semester-ticket/",
+      "https://www.lmu.de/en/workspace-for-students/international-student-guide/living-costs/",
+      "https://www.lmu.de/en/workspace-for-students/international-student-guide/visa/",
+      "https://www.lmu.de/en/workspace-for-students/international-student-guide/residence-permit/",
+      "https://www.lmu.de/en/workspace-for-students/international-student-guide/health-and-safety/",
+      "https://www.lmu.de/en/workspace-for-students/student-life/housing/",
+      "https://www.lmu.de/en/workspace-for-students/student-life/getting-around/",
+      "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/",
+      "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/",
+      "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/scholarships-for-international-students/",
+      "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/deutschlandstipendium/",
+      "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/oskar-karl-forster-scholarship/",
+      "https://www.econ.lmu.de/de/studium/bachelor-volkswirtschaftslehre/",
+      "https://www.som.lmu.de/de/studium/",
+      "https://www.jura.lmu.de/de/studium/",
+      "https://www.med.lmu.de/de/studium/humanmedizin/",
+      "https://www.med.lmu.de/de/studium/zahnmedizin/",
+      "https://www.vetmed.lmu.de/en/study-programme/",
+      "https://www.cup.lmu.de/de/studium/",
+      "https://www.bio.lmu.de/de/studium/",
+      "https://www.physik.lmu.de/de/studium/",
+      "https://www.math.lmu.de/de/studium/",
+      "https://www.stat.lmu.de/en/",
+      "https://www.ifi.lmu.de/",
+      "https://www.bio.ifi.lmu.de/bim/",
+      "https://www.lmu.de/de/studium/studienangebot/alle-studienfaecher-und-studiengaenge/psychologie-bachelor-hauptfach-2991.html",
+      "https://www.sw.lmu.de/ifkw/de/studium/",
+      "https://www.gsi.lmu.de/de/studium/",
+      "https://www.lmu.de/kunstwissenschaften/de/faecher/kunstgeschichte/",
+      "https://www.philosophie.lmu.de/de/studium/",
+      "https://www.geschichte.uni-muenchen.de/studium/index.html",
+      "https://www.studierendenwerk-muenchen-oberbayern.de/en/about-us/studierendenwerk-fee/",
+      "https://www.studierendenwerk-muenchen-oberbayern.de/en/about-us/studierendenwerk-fee/faqs-regarding-the-studierendenwerk-fee/",
+      "https://www.studierendenwerk-muenchen-oberbayern.de/en/accommodation/",
+      "https://www.uni-assist.de/en/",
+      "https://www.uni-assist.de/en/how-to-apply/apply-online/pay-submit/",
+      "https://www.hochschulstart.de",
+      "https://www.hochschulstart.de/informieren-planen/verfahrensdetails",
+      "https://anabin.kmk.org/anabin.html"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
     "id": "us_stanford",
     "university_name": "Stanford University",
     "country": "ABD",
@@ -21863,6 +22489,1214 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://admission.universityofcalifornia.edu/admission-requirements/ap-exam-credits/",
       "https://admission.universityofcalifornia.edu/admission-requirements/ap-exam-credits/ap-credits/index.html",
       "https://www.topuniversities.com/world-university-rankings/2026"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_cmu",
+    "university_name": "Carnegie Mellon University (CMU)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "cmu.edu",
+    "academic_year_checked": "2026-2027 (Fall 2026 CDS & COA) ve 2027 girişi (güncel yayımlı başvuru planı/tarihler ve test politikası)",
+    "qs_2026_overall": "#52 dünya (QS World University Rankings 2026 — ikincil kaynak özetleri üzerinden doğrulandı; cmu.edu üzerinde doğrudan QS 2026 sıralama sayfası yayımlanmadığından verification_gaps'e işlendi)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (ikincil kaynak özetleri): Computer Science & Information Systems #3 dünya, Data Science & Artificial Intelligence #5 dünya, Statistics & Operational Research #12 dünya, Art & Design =#19 dünya (Engineering & Technology ile alt mühendislik dallarının kesin 2026 QS sıra sayıları topuniversities.com / cmu.edu doğrudan doğrulanamadı; bkz. verification_gaps).",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Griffin School of Computer Science (SCS) — doğrudan fakülteye başvuru; 1. sınıf öğrencileri SCS'ye bölümsüz (undeclared) girer ve bahar döneminde ana dalını beyan eder",
+          "TEST-REQUIRED: SCS için SAT veya ACT puanı ZORUNLUDUR (test-flexible veya test-optional değildir!)",
+          "Lise ders şartları: 4 yıl İngilizce, 4 yıl Matematik (cebir, geometri, trigonometri, analitik geometri, precalculus; Calculus güçlü şekilde önerilir), 1 yıl Fizik, 2 yıl Kimya/Biyoloji/CS, 2 yıl Yabancı Dil, 3 seçmeli",
+          "İç transfer kısıtı: Başka fakülteden CS'ye geçiş için 6 çekirdek ders (15-122, 15-150, 15-210, 15-213, 15-251, 21-127) min 3.6 QPA + genel min 3.0 QPA + komite değerlendirmesi ve kontenjan gerekir (garanti değildir); SCS içi geçişte katı QPA sınırı yoktur",
+          "Opsiyonel materyal: VIVA Video Assessment (yalnız Engineering ve SCS adayları için)"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/school-of-computer-science/computer-science"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Artificial Intelligence (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Griffin School of Computer Science (SCS) — TEST-REQUIRED (SAT veya ACT zorunlu)",
+          "ABD'nin ilk lisans yapay zekâ programı; bilgisayar bilimi, makine öğrenmesi, robotik, dil teknolojileri, bilişsel simülasyon ve AI etiği odaklıdır",
+          "1. sınıf bahar döneminde SCS içinden beyan edilir; lise şartları CS ile aynıdır (4 yıl Matematik — Calculus önerilir, 1 yıl Fizik, 2 yıl Kimya/Biyoloji/CS)"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/school-of-computer-science/artificial-intelligence"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Human-Computer Interaction (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Griffin School of Computer Science (SCS) — Human-Computer Interaction Institute (HCII); TEST-REQUIRED (SAT veya ACT zorunlu)",
+          "Kullanıcı odaklı dijital sistem tasarımı, etkileşimli teknolojiler, insan davranışı ve yazılım geliştirmeyi birleştirir",
+          "SCS lise şartları geçerlidir (4 yıl Matematik, 1 yıl Fizik, 2 yıl Kimya/Biyoloji/CS)"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/school-of-computer-science/human-computer-interaction"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Robotics (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Griffin School of Computer Science (SCS) — Robotics Institute! Mühendislik fakültesinden değil CS perspektifinden öğretilen bağımsız B.S. derecesidir",
+          "TEST-REQUIRED: SCS kapsamında SAT veya ACT puanı ZORUNLUDUR",
+          "Lise ders şartları: 4 yıl İngilizce, 4 yıl Matematik (Calculus önerilir), 1 yıl Fizik, 2 yıl Kimya/Biyoloji/CS, 2 yıl Yabancı Dil, 3 seçmeli",
+          "Ayrıca tüm CMU fakültelerine açık Additional Major, Minor ve 4. sınıf öğrencileri için hızlandırılmış MS in Robotics (MSR) yolu bulunur",
+          "Resmî mezuniyet verisi (2024–2025, ikincil major verisi notuyla): %95 istihdam/lisansüstü, $108,744 ortalama maaş"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/school-of-computer-science/robotics"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Computational Biology (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Griffin School of Computer Science (SCS) — TEST-REQUIRED (SAT veya ACT zorunlu)",
+          "Bilgisayar bilimi, algoritmalar, makine öğrenmesi ve büyük ölçekli biyolojik/biyomedikal veriyi (genomik, proteomik) birleştirir",
+          "SCS lise şartları geçerlidir (4 yıl Matematik, 1 yıl Fizik, 2 yıl Kimya/Biyoloji/CS)"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/school-of-computer-science/computational-biology"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Information Systems (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Dietrich College + Heinz College ortak programı (doğrudan ayrı program seçimi olarak başvurulur)",
+          "TEST-FLEXIBLE: SAT, ACT, AP, IB (tahmini/gerçek), Cambridge A-Level (tahmini/gerçek) veya French Bac seçeneklerinden en az biri zorunludur",
+          "Lise ders şartları: 4 yıl İngilizce, 4 yıl Matematik (precalculus ve tercihen Calculus), 1 yıl Fen (2+ tercih), 2 yıl Yabancı Dil, 6 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/information-systems"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Statistics & Data Science (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Dietrich College of Humanities & Social Sciences — TEST-FLEXIBLE",
+          "QS Subject 2026 Statistics & Operational Research #12 dünya (ikincil kaynak özeti)",
+          "Dietrich lise şartları: 4 yıl İngilizce, 3 yıl Matematik (B.S. programları için ileri matematik güçlü şekilde önerilir), 1 yıl Fen (2+ tercih), 2 yıl Yabancı Dil, 6 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/statistics-data-science"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering (CIT) — adaylar doğrudan bölüme veya 'Undecided Engineering' olarak kabul edilir (yalnız Undecided kabul edilenler 1. yıl baharında bölüm seçer; bölüm değişimi garanti değildir)",
+          "TEST-FLEXIBLE: SAT, ACT, AP, IB, Cambridge A-Level veya French Bac zorunludur",
+          "Lise şartları: 4 yıl İngilizce, 4 yıl Matematik (Calculus güçlü önerilir), 1 yıl Kimya, 1 yıl Fizik, 1 yıl Biyoloji, 2 yıl Yabancı Dil, 3 seçmeli",
+          "Opsiyonel materyal: VIVA Video Assessment (proje/araştırma videosu)"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-engineering/mechanical-engineering"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Electrical and Computer Engineering (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering (CIT) — doğrudan bölüme kabul veya Undecided Engineering; TEST-FLEXIBLE",
+          "Lise şartları: 4 yıl İngilizce, 4 yıl Matematik (Calculus önerilir), 1 yıl Kimya, 1 yıl Fizik, 1 yıl Biyoloji, 2 yıl Yabancı Dil, 3 seçmeli",
+          "Opsiyonel materyal: VIVA Video Assessment"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-engineering/electrical-and-computer-engineering"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Civil & Environmental Engineering (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering (CIT) — 1. sınıf güz sonunda Civil Engineering veya Environmental Engineering seçilir; TEST-FLEXIBLE",
+          "Lise şartları: 4 yıl İngilizce, 4 yıl Matematik, 1 yıl Kimya, 1 yıl Fizik, 1 yıl Biyoloji, 2 yıl Yabancı Dil, 3 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-engineering/civil-environmental-engineering"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Chemical Engineering (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering (CIT) — doğrudan bölüme kabul veya Undecided Engineering; TEST-FLEXIBLE",
+          "Lise şartları: 4 yıl İngilizce, 4 yıl Matematik, 1 yıl Kimya, 1 yıl Fizik, 1 yıl Biyoloji, 2 yıl Yabancı Dil, 3 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-engineering/chemical-engineering"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Materials Science & Engineering (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering (CIT) — doğrudan bölüme kabul veya Undecided Engineering; TEST-FLEXIBLE",
+          "Lise şartları: 4 yıl İngilizce, 4 yıl Matematik, 1 yıl Kimya, 1 yıl Fizik, 1 yıl Biyoloji, 2 yıl Yabancı Dil, 3 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-engineering/materials-science-engineering"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Engineering and Public Policy (Additional Major / Integrated B.S.-M.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "Additional Major (paired with primary CIT B.S.)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Tek başına birincil lisans değildir! College of Engineering'deki 5 temel mühendislik ana dalından biriyle (ChemE, CEE, ECE, MechE, MSE) birlikte ADDITIONAL MAJOR olarak 1. yıl baharında beyan edilir",
+          "İklim, yapay zekâ politikası, siber güvenlik, altyapı, enerji ve risk analizi alanlarını mühendislikle birleştirir; Integrated Master's/Bachelor's seçeneği mevcuttur"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-engineering/engineering-and-public-policy"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedical Engineering (Additional Major) / Biomedical Technology (Non-Engineering Additional Major)",
+        "ucas_or_program_code": null,
+        "degree_type": "Additional Major (4 yılda birincil ana dalla birlikte)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "KRİTİK YAPI: CMU'da Biyomedikal Mühendisliği TEK BAŞINA (standalone) ilk ana dal olarak SUNULMAZ! Birincil geleneksel mühendislik dalıyla (ChemE, CEE, ECE, MSE veya MechE) birlikte 4 yılda tamamlanan Additional Major olarak sunulur",
+          "Mühendislik dışı öğrenciler için 'Biomedical Technology' additional major (veya BME minor) yolu 1. yıl ikinci dönemine kadar beyan edilebilir",
+          "Uzmanlık alanları: biyomalzeme & doku mühendisliği, biyomekanik, tıbbi cihazlar, sinyal/görüntü işleme, hücresel/moleküler biyoteknoloji, nöromühendislik",
+          "Resmî mezuniyet verisi (2025, ikincil major verisi): %94 istihdam/lisansüstü, $79,047 ortalama maaş"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-engineering/biomedical-engineering"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architecture (B.Arch — 5 yıl NAAB / B.A. — 4 yıl)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Arch (5 yıl, profesyonel NAAB akredite) / B.A. (4 yıl)",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Fine Arts (CFA) — School of Architecture; TEST-OPTIONAL (SAT/ACT isteğe bağlı, portfolyo zorunlu)",
+          "PORTFOLYO (SlideRoom): 10 yaratıcı çalışma (eleştirel düşünme, uzamsal/görsel akıl yürütme, problem çözme ve üretim isteği)",
+          "Son tarihler: ED için başvuru + portfolyo 2 Kasım; RD için Common App 4 Ocak, portfolyo 11 Ocak (bazı SlideRoom duyurularında 8 Ocak tarihi geçtiğinden erken teslim önerilir)",
+          "Lise şartları: 4 yıl Matematik (precalculus dahil), 1 yıl Fizik, 2 yıl Yabancı Dil, 5 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-architecture"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Design (B.Des — Communications / Products / Environments)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Des",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Fine Arts (CFA) — School of Design; TEST-OPTIONAL (portfolyo zorunlu)",
+          "3 uzmanlık kulvarı: Communications (iletişim), Products (ürün/endüstriyel), Environments (mekân/etkileşim)",
+          "PORTFOLYO (SlideRoom): 10–19 slayt + 90 saniyelik 'About Me' videosu (en güçlü 2D/3D çalışmalar ve yaratıcı süreç)",
+          "Son tarihler: ED başvuru + portfolyo 2 Kasım (NOT: BXA Design için ED YOKTUR!); RD Common App 4 Ocak, portfolyo 11 Ocak",
+          "Lise şartları: 4 yıl İngilizce, 2 yıl Matematik, 2 yıl Fen, 2 yıl Yabancı Dil, 6 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-design"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Art (BFA)",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Fine Arts (CFA) — School of Art; TEST-OPTIONAL (portfolyo zorunlu)",
+          "PORTFOLYO (SlideRoom): 10–20 güncel yaratıcı çalışma (bağımsız/okul dışı çalışmalar önerilir); odak alanları: Drawing/Painting/Printmaking/Photo, Sculpture/Installation, Electronic & Time-Based Media, Social Practice",
+          "Son tarihler: ED başvuru + portfolyo 2 Kasım; RD Common App 4 Ocak, portfolyo 11 Ocak; lise şartları: 4 yıl İngilizce, 10 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-art"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Drama (BFA — Acting/Music Theater, Design/Production, Dramaturgy)",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Fine Arts (CFA) — School of Drama; TEST-OPTIONAL",
+          "EARLY DECISION YOKTUR! Common App + ayrı Acceptd başvurusu/pre-screen/portfolyo son tarihi: 1 ARALIK",
+          "Acting/Music Theater: Acceptd pre-screen → seçilenlere canlı audition; Design/Production: portfolyo → mülakat; Dramaturgy: özgeçmiş, <750 kelime niyet yazısı, 2 referans, 2×~1.000 kelime argümantatif yazı",
+          "Lise şartları: 4 yıl İngilizce, 10 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-drama"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Music (BFA — Performance, Composition, Music & Technology, Electronic Music)",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Fine Arts (CFA) — School of Music; TEST-OPTIONAL",
+          "EARLY DECISION YOKTUR! Common App + Acceptd / portfolyo / pre-screen son tarihi: 1 ARALIK (canlı auditionlar Şubat'ta)",
+          "Performance: pre-screen + audition; Composition: 3 orijinal eser notası + ses kaydı; Music & Technology / Electronic Music: portfolyo (Electronic Music için Ocak'ta mülakat)",
+          "Lise şartları: 4 yıl İngilizce, 2 yıl Yabancı Dil, 10 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-music"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BXA Intercollege Degree Programs (BCSA, BESA, BHA, BSA)",
+        "ucas_or_program_code": null,
+        "degree_type": "BCSA / BESA / BHA / BSA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Disiplinlerarası ortak dereceler: BCSA (CS + Arts), BESA (Engineering Studies + Arts), BHA (Humanities + Arts), BSA (Science + Arts); ayrıca Engineering öğrencileri için Engineering & Arts (EA) additional major",
+          "KRİTİK BAŞVURU KURALI: Aday önce bir CFA okuluna başvurur ve BXA ilgisini işaretler; YALNIZ CFA için değerlendirilir (ikinci bir fakülteye yedek olarak değerlendirilmez!). Hem CFA sanatsal şartını hem de eşleşen akademik fakültenin kabul standardını karşılamalıdır",
+          "NOT: BXA Design programında Early Decision YOKTUR. BXA kabulü başlangıç CFA teklifinden sonra ayrıca bildirilir",
+          "Resmî mezuniyet verisi (2025): %95 istihdam/lisansüstü, $134,875 ortalama maaş"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/interdisciplinary-studies/bxa-intercollege-degree-programs"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business Administration (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Tepper School of Business — yüksek nicel/veri odaklı işletme programı",
+          "TEST-FLEXIBLE: SAT, ACT, AP, IB, Cambridge A-Level veya French Bac zorunludur",
+          "Lise şartları: 4 yıl İngilizce, 4 yıl Matematik (cebir, geometri, trigonometri, analitik geometri, precalculus; Calculus güçlü önerilir), 1 yıl Kimya, 1 yıl Fizik, 1 yıl Biyoloji, 2 yıl Yabancı Dil, 3 seçmeli",
+          "AP Statistics 5/5 doğrudan 70-207 Probability & Statistics for Business Applications zorunlu dersini karşılar"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/tepper-school-of-business"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (B.A. / B.S.) & Economics and Mathematical Sciences (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "KRİTİK YAPI: Ekonomi bölümü Tepper School of Business bünyesindedir ancak lisans adayları Dietrich College of Humanities & Social Sciences üzerinden başvurup kabul alır!",
+          "TEST-FLEXIBLE: SAT, ACT, AP, IB, Cambridge A-Level veya French Bac zorunludur",
+          "B.A. sosyal bilim/tarih/felsefe perspektifli; B.S. analitik modelleme/veri odaklı; B.S. Economics & Mathematical Sciences ileri matematik + ekonomi ortak derecesidir",
+          "Dietrich lise şartları: 4 yıl İngilizce, 3 yıl Matematik (B.S. için ileri matematik/Calculus güçlü önerilir), 1 yıl Fen (2+ tercih), 2 yıl Yabancı Dil, 6 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/economics"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "International Relations and Political Science (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Dietrich College — Carnegie Mellon Institute for Strategy and Technology (CMIST); TEST-FLEXIBLE",
+          "Ulusal/uluslararası politika, büyük strateji ve kurumları matematik, istatistik ve analitik araçlarla birleştiren B.S. derecesidir (CMU'da doğrudan lisans hukuk/LLB yoktur)",
+          "Dietrich lise şartları: 4 yıl İngilizce, 3 yıl Matematik (B.S. için ileri matematik önerilir), 1 yıl Fen (2+ tercih), 2 yıl Yabancı Dil, 6 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/carnegie-mellon-institute-for-strategy-and-technology"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (B.A. / B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Dietrich College of Humanities & Social Sciences — TEST-FLEXIBLE",
+          "Deneysel tasarım, istatistiksel analiz, biyolojik & sosyal bilimler; Carnegie Mellon Children's School gözlem imkânları",
+          "Dietrich lise şartları: 4 yıl İngilizce, 3 yıl Matematik (B.S. için ileri matematik önerilir), 1 yıl Fen (2+ tercih), 2 yıl Yabancı Dil, 6 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/psychology"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Cognitive Science (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Dietrich College (Department of Psychology) — TEST-FLEXIBLE",
+          "Psikoloji, dilbilim, yapay zekâ, felsefe ve sinirbilimi matematik ve hesaplamalı yöntemlerle birleştirir"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/psychology"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Neuroscience (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Dietrich College + Mellon College of Science ortak programı (Carnegie Mellon Neuroscience Institute; Psychology, Biology ve CS dersleriyle); TEST-FLEXIBLE",
+          "3 uzmanlık kulvarı: Cognitive Neuroscience, Neurobiology, Computational Neuroscience"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/psychology"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biological Sciences (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Mellon College of Science (MCS) — TEST-FLEXIBLE",
+          "Lise şartları: 4 yıl İngilizce, 4 yıl Matematik (Calculus önerilir), 1 yıl Kimya, 1 yıl Fizik, 1 yıl Biyoloji, 2 yıl Yabancı Dil, 3 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/mellon-college-of-science/biological-sciences"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Chemistry / Physics / Mathematical Sciences (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Mellon College of Science (MCS) — TEST-FLEXIBLE",
+          "Lise şartları: 4 yıl İngilizce, 4 yıl Matematik (Calculus güçlü önerilir), 1 yıl Kimya, 1 yıl Fizik, 1 yıl Biyoloji, 2 yıl Yabancı Dil, 3 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/mellon-college-of-science/chemistry"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "English (B.A.) / History (B.A.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Dietrich College of Humanities & Social Sciences — TEST-FLEXIBLE",
+          "Dietrich lise şartları: 4 yıl İngilizce, 3 yıl Matematik (precalculus dahil), 1 yıl Fen (2+ tercih), 2 yıl Yabancı Dil, 6 seçmeli"
+        ],
+        "official_program_url": "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/english"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes_holistic_review",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": "Resmî minimum yüzde/not eşiği yoktur (holistik değerlendirme); ancak CDS 2026-2027'ye göre Fall 2026 kayıtlı öğrencilerin ortalama lise GPA'sı 3.97/4.00 (%46,4'ü tam 4.00; %43,0'ı 3.75–3.99) ve %81,4'ü sınıfının ilk %10'undadır.",
+      "details": "Türkiye'den 12 yıllık Türk MEB Lise Diploması ile doğrudan 1. sınıfa (First-Year) başvuru yapılır; YKS şartı ve foundation yılı yoktur. Bütüncül (holistik) değerlendirmede lise müfredatının zorluk derecesi (AP/IB vb.), akademik GPA, sınıf sırası, ders dışı faaliyetler ve karakter/kişisel nitelikler 'Very Important' kategorisindedir (CDS 2026-2027 C7). İngilizce dışındaki tüm transkript/belgelerin okul danışmanı veya yetkilisi tarafından doğrulanmış resmî İngilizce çevirisiyle sunulması ve tüm başvuru/sınav belgelerinde pasaporttaki adın birebir aynı kullanılması gerekir. Kabul edilenler mezuniyet yılı Mayıs sonuna kadar lise diploması şartlarını sağladığını kanıtlamalı, Temmuz sonuna kadar resmî final transkript göndermelidir."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_for_credit_and_test_flexible_option",
+      "min_ap_count": "Sabit zorunlu AP sayısı yoktur; ancak CIT, Dietrich, Information Systems, MCS ve Tepper 'test-flexible' politikasında SAT/ACT/IB/A-Level/French Bac yoksa AP puanları başvuru tamamlama sınavı olarak kullanılabilir. Müfredat zorluğu (rigor) CDS C7'de 'Very Important' olduğundan güçlü AP yoğunluğu rekabet için kritiktir.",
+      "min_ap_scores": "AP kredi/muafiyet eşiği 4 veya 5 (Calculus BC, Chemistry, Physics C Mech/E&M, Statistics, English Literature, Art History, European/US/World History ve African American Studies için YALNIZ 5/5; Calculus AB, Biology, CS A, CS Principles, Macro/Micro, Psychology, English Language, Env Sci, Human Geo, Gov US/Comp, Music Theory, 2D/3D/Drawing vb. için 4 veya 5)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu tekil AP yok; ancak SCS'de 4 yıl Matematik (tercihen Calculus), 1 yıl Fizik ve 2 yıl Kimya/Biyoloji/CS aranır. AP Calc BC (5 → 21-120 & 21-122, 20 unit), AP CS A (5 → 15-112, 12 unit) ve AP Physics C Mech/E&M (5 → 33-141/142, 12'şer unit) ciddi avantaj sağlar."
+        ],
+        "core_engineering": [
+          "Zorunlu tekil AP yok; CIT 4 yıl Matematik (Calculus güçlü önerilir) + Kimya + Fizik + Biyoloji ister. AP Calc BC (5), AP Physics C Mech & E&M (5), AP Chemistry (5) kredi verir; AP Physics 1 ve 2 kredi VERMEZ."
+        ],
+        "design_3d_modeling": [
+          "Zorunlu AP yok; AP 2-D/3-D Art & Design ve Drawing (4–5 → 9 unit) ile AP Art History (5 → 9 unit) kredi verir ANCAK College of Fine Arts (CFA) ana dal/yan dal müfredat şartlarını ikame EDEMEZ!"
+        ],
+        "biomedical_bioeng": [
+          "Zorunlu tekil AP yok; birincil CIT mühendisliği üzerinden girildiğinden Calculus (tercihen Calc BC 5), Physics C (5), Chemistry (5) ve Biology (4–5) önerilir."
+        ],
+        "molecular_compbio": [
+          "Zorunlu tekil AP yok; SCS Computational Biology ve MCS için Calculus (tercihen BC 5), Chemistry (5), Physics C (5) ve Biology (4 → 03-011 / 5 → 03-110, oryantasyon sınavıyla 03-121) güçlü hazırlık sağlar."
+        ],
+        "medicine_health": [],
+        "econ_business_finance": [
+          "Zorunlu tekil AP yok; Tepper ve Dietrich B.S. Economics için 4 yıl Matematik (tercihen Calculus) güçlü önerilir. AP Statistics (5 → 36-200; Tepper'da 70-207'yi karşılar), AP Macro (4–5 → 73-012), AP Micro (4–5 → 73-011; 73-104 alınması önerilir) ve AP Calc AB (4 yalnız Dietrich/CFA/IS/BHA için 21-111; 5 → 21-120) / BC (5 → 21-120 & 21-122)."
+        ],
+        "law_ir_politics": [
+          "Zorunlu tekil AP yok; CMIST B.S. International Relations & Political Science için AP Comparative Gov / US Gov (4–5 → 9 unit), AP Statistics (5) ve Calculus önerilir."
+        ],
+        "psychology_cogsci": [
+          "Zorunlu tekil AP yok; AP Psychology (4–5 → 85-011, 9 unit), AP Statistics (5), AP Biology (4–5) ve Calculus önerilir."
+        ],
+        "humanities_arts_media": [
+          "Zorunlu tekil AP yok; AP English Lang (4–5) ve Lit (5) 9 unit verir ancak 76-101 veya iki mini ders (76-106/107/108) alma şartını kaldırmaz; AP Art/Design/Music Theory CFA ana dal şartlarını yerine geçmez."
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Physics 1 ve AP Physics 2 (Mart 2026 resmî AP tablosunda yer almıyor — kredi YOK)",
+        "AP Precalculus (tabloda yer almıyor — kredi YOK)",
+        "AP Seminar ve AP Research TEK BAŞINA kredi almaz (yalnız ikisi birlikte AP Capstone çifti olarak 4+5 veya 5+5 ile kredi alır)",
+        "AP 2-D Art & Design, 3-D Art & Design, Drawing, Art History ve Music Theory: genel 9 unit kredi alır ancak CFA ana dal/yan dal zorunlu derslerinin yerine KULLANILAMAZ",
+        "AP Calculus AB (4): yalnız Dietrich, CFA, Information Systems ve BHA öğrencileri için 21-111 verir (CIT/SCS/MCS/Tepper için 5 gerekir)",
+        "AP CS Principles: AP CS A'dan kredi alınmadıysa 15-110 (10 unit) verir; CS A varsa ek kredi vermez",
+        "Resmî tabloda listelenmeyen tüm sınav ve puanlar kredi almaz (*Exams and scores not listed do not receive credit*)"
+      ],
+      "ap_seminar_research_counted": true,
+      "ap_credit_exemption_note": "Resmî CMU University AP Policy PDF (Güncelleme: 16 Mart 2026, cmu.edu/hub/registrar/docs/ap-credit.pdf) öne çıkanlar: Calculus AB/subscore 4→21-111 (10 unit, Dietrich/CFA/IS/BHA), 5→21-120 (10 unit); Calculus BC 5→21-120 & 21-122 (10+10 unit); AP Capstone Seminar+Research: 4+5→99-005 (9 unit), 5+5→99-004 & 99-005 (9+9 unit); Chemistry 5→09-105 (10 unit); Biology 4→03-011 / 5→03-110 (9 unit; oryantasyon attainment sınavıyla 03-121); Physics C Mech 5→33-141 (12 unit) & E&M 5→33-142 (12 unit); CS A 4→15-110 (10 unit), 5→15-112 (12 unit); CS Principles 4/5→15-110 (CS A yoksa); Economics Micro 4/5→73-011 (9 unit; 73-104 alınması önerilir) & Macro 4/5→73-012 (9 unit); Statistics 5→36-200 (9 unit; Tepper 70-207'yi karşılar); Psychology 4/5→85-011 (9 unit); English Lang 4/5→76-011 & English Lit 5→76-012 (9 unit; ancak 76-101 veya 76-106/107/108'den iki mini ders zorunludur); Env Sci, Gov US/Comp, Human Geo, Social & Cultural Anthropology, Music Theory, 2D/3D/Drawing 4/5→9 unit; US/Euro/World History, Art History, African American Studies 5→9 unit. Yabancı diller (Chinese/Japanese 12 unit; French/German/Italian/Spanish 9 unit; Latin 4→9, 5→9+9 unit)."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "FAKÜLTEYE GÖRE ÜÇ FARKLI POLİTİKA (cmu.edu/admission/admission/standardized-testing): (1) TEST-REQUIRED — Griffin School of Computer Science (SCS): SAT veya ACT ZORUNLUDUR. (2) TEST-FLEXIBLE — College of Engineering (CIT), Dietrich College, Heinz Information Systems, Mellon College of Science (MCS) ve Tepper School of Business: Başvuruyu tamamlamak için sınav puanı zorunludur ancak aday SAT, ACT, AP, IB (tahmini/gerçek), Cambridge A-Level (tahmini/gerçek) veya French Baccalaureate (tahmini/gerçek) seçeneklerinden istediğini sunabilir. (3) TEST-OPTIONAL — College of Fine Arts (CFA): Standart test isteğe bağlıdır; portfolyo/audition zorunludur. SAT superscore kabul edilir; ACT superscore kabul EDİLMEZ. Başvuruda SAT/ACT self-report (veya resmî rapor) kabul edilir; yalnız kayıt olunca resmî rapor istenir (SAT kodu: 2074, ACT kodu: 3534). 11./12. sınıf puanları teşvik edilir; SAT Subject Tests dikkate alınmaz. CDS 2026-2027 (Fall 2026 kayıtlıları): SAT %76,6 gönderdi — Composite 1500–1560 (medyan 1540), ERW 730–770 (medyan 750), Math 770–800 (medyan 790); ACT %19,0 gönderdi — Composite 34–36 (medyan 35), Math 34–36, English 34–36.",
+      "subject_entrance_tests": [],
+      "interview_required": "Genel lisans kabulünde mülakat YOKTUR ve CDS 2026-2027 C7'ye göre değerlendirilmez ('Not considered'). İstisnalar: (1) Ana dili İngilizce olmayanlar için InitialView veya Vericant İngilizce mülakatı önerilir ancak zorunlu değildir. (2) CIT ve SCS adayları isteğe bağlı VIVA Video Assessment (proje/araştırma videosu) sunabilir. (3) CFA'de Drama Design/Production ve Music Electronic Music için fakülte mülakatı; Acting/Music Theater ve Music Performance için pre-screen sonrası audition uygulanır."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Ana dili İngilizce olmayan TÜM adaylardan zorunludur (puanlar başvuru anında en fazla 2 yıllık; son 2 yıldaki tüm sonuçların gönderilmesi tercih edilir; MyBest superscore kabul EDİLMEZ): (1) IELTS Academic veya IELTS Online: min 7.5 genel (her alt skor ≥7.5 dikkate alınır). (2) TOEFL iBT veya iBT Home Edition (kod: 2074): 21 Ocak 2026 ÖNCESİ sınavlar için min 102 genel (her alt ≥25); 21 Ocak 2026 VE SONRASI sınavlar için yeni 1–6 ölçeğinde min 5 genel (her alt ≥5). (3) TOEFL Essentials (kod: 2074): min 11 genel (her alt ≥11). (4) Duolingo English Test (DET): min 135 genel (Literacy/Conversation/Comprehension/Production her biri ≥135). (5) Cambridge English Assessment: min 191 genel (her alt ≥191).",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "CMU resmî International Applicants ve Standardized Testing sayfaları 'If English isn't one of your first languages, you must submit official results' ifadesiyle hiçbir lise/eğitim dili muafiyeti tanımlamamaktadır. İngilizce eğitim veren özel Türk liselerinden mezun olsalar dahi ana dili İngilizce olmayan adaylar geçerli IELTS/TOEFL/DET/Cambridge sonucunu sunmalıdır. Sınavların en geç 12. sınıf Aralık ayında alınması önerilir. InitialView veya Vericant mülakatı önerilir (zorunlu değil)."
+    },
+    "application_process": {
+      "portal": "Common Application (yalnız Common App kabul edilir; çevrimiçi) + CMU 'Where Am I in the Process?' başvuru takip portalı. CFA için ayrıca SlideRoom (Architecture, Art, Design) veya Acceptd (Drama, Music) portfolyo/audition başvurusu. Başvuru ücreti: $75 (ihtiyaç temelli fee waiver kabul edilir). Aday aynı anda üniversite içinde yalnızca TEK bir fakülteye başvurabilir.",
+      "deadlines": [
+        {
+          "round": "Early Decision (ED — bağlayıcı; Drama, Music ve BXA Design HARİÇ; ED II YOKTUR)",
+          "date": "2 Kasım (2027 girişi; CDS 2026-27'de 1 Kas, FAQ'da 3 Kas)",
+          "note": "Standart testlerin 1 Kasım öncesi tamamlanması tercih edilir (Aralık testi ED için geçtir). Karar: 15 Aralık; Kayıt onayı: 1 Şubat. Fall 2026: 2.422 başvuru → 559 kabul (%23,1). BXA Design, Drama ve Music'te ED yoktur!"
+        },
+        {
+          "round": "CFA Early Decision Portfolyo (Architecture, Art, B.Des Design)",
+          "date": "2 Kasım",
+          "note": "Common App ve SlideRoom portfolyo son tarihi aynı gündür (2 Kasım)"
+        },
+        {
+          "round": "Regular Decision — School of Drama & School of Music (RD + Acceptd)",
+          "date": "1 Aralık",
+          "note": "Hem Common App hem Acceptd pre-screen/portfolyo son tarihi 1 Aralık'tır; canlı audition/mülakatlar kış döneminde (Şubat) yapılır. Karar: en geç 1 Nisan; Kayıt: 1 Mayıs"
+        },
+        {
+          "round": "Regular Decision (Genel — SCS, CIT, Dietrich, IS, MCS, Tepper, Arch, Art, Design)",
+          "date": "4 Ocak (2027 girişi; CDS 2026-27'de 1 Oca, FAQ'da 5 Oca)",
+          "note": "Standart testlerin 3 Ocak öncesi tamamlanması tercih edilir. Başvuran güncellemeleri 15 Ocak sonrası kabul edilmez (okul danışmanı güncellemeleri hariç). Karar: en geç 1 Nisan; Kayıt: 1 Mayıs; Yurt depozitosu: 31 Mayıs ($800, iade edilmez)"
+        },
+        {
+          "round": "CFA Regular Decision Portfolyo (Architecture, Art, Design — SlideRoom)",
+          "date": "11 Ocak (Architecture bazı SlideRoom duyurularında 8 Ocak)",
+          "note": "Common App 4 Ocak'ta gönderilir; SlideRoom portfolyosu 11 Ocak'a kadar yüklenir (erken teslim önerilir)"
+        },
+        {
+          "round": "Fall Transfer (CFA dışı / CFA)",
+          "date": "16 Şubat (CFA dışı; belgeler 1 Mar) | 1 Aralık (Drama/Music) / 5 Ocak (Arch/Art/Design)",
+          "note": "CMU her yıl kontenjan dahilinde az sayıda yatay geçiş kabul eder"
+        }
+      ],
+      "reference_letters_count": "2 zorunlu değerlendirme: 1 Secondary School Counselor Evaluation + 1 Teacher Recommendation (CMU ek olarak 3. mektubu kabul etse de komitenin yalnızca 2 tavsiye mektubunu incelemesini şart koşar). Not: School of Drama Dramaturgy kulvarı ek 2 araştırma/yazım referansı ister.",
+      "essays_or_personal_statement": "1 Common App ana makalesi + CMU Common App Writing Supplement: her biri en fazla 300 kelimelik 3 kısa yanıt sorusu: (1) Seçilen bölüm/alan tutku ve ilhamı, (2) Başarılı bir üniversite öğrenme deneyimini nasıl tanımlarsınız, (3) Başvurunuzda komitenin özellikle vurgulamasını istediğiniz yön (web sitesi linki istenmez). Ayrıca üretken AI kullanımı konusunda 'yalnız dil/yapı destek aracı olarak dikkatli kullanım' uyarısı yayımlanmıştır.",
+      "portfolio_or_maker_supplement": "CFA dışı programlarda özgeçmiş, sanat eseri, portfolyo, kayıt veya kişisel web sitesi KABUL EDİLMEZ! İstisnalar: (1) CFA okulları — Arch (SlideRoom 10 eser), Art (SlideRoom 10–20 eser), Design (SlideRoom 10–19 slayt + 90 sn video), Drama/Music (Acceptd pre-screen/audition/portfolyo). (2) Opsiyonel Schoolhouse.world Mastery Certifications (tüm adaylar, URL ile). (3) Opsiyonel VIVA Video Assessment (yalnız CIT ve SCS adayları).",
+      "required_documents_checklist": [
+        "Common Application (çevrimiçi) + $75 başvuru ücreti (veya fee waiver)",
+        "CMU Writing Supplement (3 × max 300 kelime kısa yanıt)",
+        "Lise ders ve notları / resmî transkript (İngilizce dışı belgelerde danışman onaylı resmî çeviri; pasaporttaki adla birebir aynı)",
+        "Secondary School Counselor Evaluation (1)",
+        "Teacher Recommendation (1 — adayı en iyi tanıyan öğretmen)",
+        "Fakülteye göre standart test puanları: SCS için SAT/ACT zorunlu; CIT/Dietrich/IS/MCS/Tepper için SAT, ACT, AP, IB, A-Level veya French Bac zorunlu (test-flexible); CFA için isteğe bağlı",
+        "Ana dili İngilizce olmayanlar için geçerli İngilizce yeterlik testi (IELTS 7.5 / TOEFL iBT eski 102 veya yeni 5 / TOEFL Essentials 11 / DET 135 / Cambridge 191 — en fazla 2 yıllık)",
+        "CFA adayları için SlideRoom (Arch/Art/Design) veya Acceptd (Drama/Music) sanatsal portfolyo / pre-screen / audition başvurusu",
+        "ED adayları için imzalı Early Decision Agreement (PDF)",
+        "Kayıt sonrası: Final lise diploması/mezuniyet kanıtı (Mayıs sonu/Temmuz sonu), resmî SAT/ACT/AP/IB skor raporları, OIE I-20 / F-1 vize belgeleri ve 31 Mayıs'a kadar $800 yurt depozitosu"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 (Fall 2026 yeni girişli lisans — sfs/tuition/undergraduate): Öğrenim ücreti $69,702/yıl (kredi/unit başına $969) + zorunlu harçlar $1,862 (First-Year Experience Fee $748 + Technology $490 + Student Activities $322 + Transportation $302) = $71,564/yıl. (2027-2028 ücreti henüz SFS tarafından yayımlanmamıştır — UNVERIFIED.)",
+      "annual_tuition_eu": "ABD dışı ve AB/EEA vatandaşları arasında harç farkı yoktur (özel üniversite — aynı ücret: 2026-2027 $69,702 öğrenim + $1,862 zorunlu harç).",
+      "estimated_annual_living_cost": "2026-2027 (Fall 2026 1. sınıf kampüs içi zorunlu yurt — Resident): Konaklama (Housing) $11,700 + Yemek (Food) $7,950 → Doğrudan toplam (tuition+fees+room+board) $91,214/yıl. Dolaylı giderler: Kitap/malzeme $1,000 + Kişisel $1,300 + Tahmini kredi ücreti $100 = $2,400 → TOPLAM COA $93,614/yıl. ZORUNLU SAĞLIK SİGORTASI: $3,093/yıl (onaylı aile planıyla feragat edilebilir) → sigorta dahil yaklaşık $96,707/yıl! (2. sınıf ve üzeri için 2026-27 resident toplam COA $95,796 + $3,093 sigorta = $98,889; off-campus $91,056 + $3,093.)",
+      "visa_blocked_account_or_proof": "F-1 öğrenci vizesi için I-20 belgesini CMU Office of International Education (OIE) düzenler; burs verilmediğinden adayın ve ailesinin 2026-2027 için yaklaşık $93,614–$96,707/yıl düzeyindeki tüm yıllık maliyetin finansmanını kanıtlaması gerekir (uluslararası adaylara Net Price Calculator uygulanmaz).",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "CMU Kurumsal Burs / Financial Aid (Pittsburgh Kampüsü — YOK)",
+          "coverage": "$0 — Pittsburgh ana kampüsü uluslararası (geçici vizeli) lisans öğrencilerine NE ihtiyaç temelli NE başarı (merit) temelli kurumsal finansal yardım VERMEZ.",
+          "criteria": "CMU resmî International Applicants sayfası: 'Carnegie Mellon doesn't offer financial aid to international students.' (CMU Pathway Program <$75k tuition-free / <$100k kredisiz yardım ve %100 ihtiyaç karşılama YALNIZ ABD vatandaşı, daimî oturum sahibi ve belirli DACA öğrencileri içindir.)",
+          "deadline": "Uygulanamaz"
+        },
+        {
+          "name": "CMU-Qatar (Doha Kampüsü — İstisna Notu)",
+          "coverage": "Bu dosya Pittsburgh ana kampüsüne aittir; ancak CMU-Qatar'da (Doha) tüm uyruklardan öğrencilere yönelik ihtiyaç ve başarı temelli burs imkânlarının bulunduğu kaynaklarda belirtilmiştir (doğrudan qatar.cmu.edu 403 engeli nedeniyle kapsam/rakamlar UNVERIFIED).",
+          "criteria": "UNVERIFIED",
+          "deadline": "UNVERIFIED"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "CMU'da çeşitli alanlarda hızlandırılmış/bütünleşik lisans-yüksek lisans (Integrated Master's/Bachelor's) yolları bulunur; örneğin Robotics için 4. sınıfta başvurulan Accelerated MS in Robotics (MSR) ve Engineering & Public Policy (EPP) için Integrated MS/BS. Ayrıca Pittsburgh'te doğrudan lisans Tıp veya Hukuk (LLB) olmadığından ABD lisansüstü MD/JD geçişi Pre-Med/Pre-Law danışmanlığıyla yürütülür.",
+    "fit_by_field": {
+      "cs_software": "Dünyanın mutlak zirve merkezlerinden biri (QS Subject 2026 CS #3, Data Science & AI #5, Statistics & OR #12 — ikincil kaynak özetleri). SCS (CS, AI, HCI) ile Dietrich/Heinz (Information Systems, Statistics & Data Science) çok güçlüdür. ANCAK SCS için SAT/ACT ZORUNLUDUR ve dış fakülteden CS'ye iç transfer çok zordur (6 ders min 3.6 QPA + kontenjan)!",
+      "core_engineering": "CIT (MechE, ECE, CEE, ChemE, MSE) ve SCS bünyesindeki bağımsız B.S. in Robotics olağanüstü güçlüdür. CIT test-flexible'dır; ECE/MechE/vb. bölümlere doğrudan başvuru yapılır. Robotics ise SCS içinde olduğundan SAT/ACT zorunludur.",
+      "design_3d_modeling": "QS Subject 2026 Art & Design =#19 dünya (ikincil kaynak özeti)! 5 yıllık NAAB akrediteli B.Arch (ve 4 yıllık B.A. Arch) ile Communications/Products/Environments kulvarlı B.Des Design ve BXA (BCSA/BESA/BHA/BSA) teknoloji-tasarım kesişiminde çok seçkindir. Test-optional; ancak güçlü SlideRoom portfolyosu ve (B.Des'te) 90 sn video şarttır.",
+      "biomedical_bioeng": "ÖNEMLİ FARK: Biomedical Engineering TEK BAŞINA ilk ana dal olarak alınamaz! Birincil CIT mühendisliği (MechE/ECE/ChemE/MSE/CEE) üzerine 4 yılda tamamlanan Additional Major olarak (veya mühendislik dışı öğrenciler için Biomedical Technology additional major) sunulur.",
+      "molecular_compbio": "SCS bünyesindeki B.S. in Computational Biology (SAT/ACT zorunlu!) ile MCS altındaki Biological Sciences, Chemistry, Physics ve Mathematical Sciences güçlü araştırma odaklı seçeneklerdir.",
+      "medicine_health": "Doğrudan lisans Tıp (MD), Diş Hekimliği veya Eczacılık programı YOKTUR (ABD sisteminde Tıp lisansüstü MD düzeyindedir). Pre-med hedefleyen adaylar Biological Sciences, Neuroscience veya BME Additional Major rotalarını kullanabilir.",
+      "econ_business_finance": "Yüksek nicel/analitik odaklı Tepper School of Business (B.S. Business Administration) ile Tepper bölümü olup Dietrich üzerinden kabul alan Economics (B.A./B.S.) ve Economics & Mathematical Sciences (B.S.) çok güçlüdür. İkisi de test-flexible'dır; güçlü matematik/Calculus beklenir.",
+      "law_ir_politics": "Doğrudan lisans hukuk (LLB) YOKTUR (ABD'de hukuk JD lisansüstüdür). Ancak Dietrich/CMIST bünyesindeki B.S. International Relations and Political Science strateji, politika ve nicel analizi birleştiren güçlü bir B.S. programıdır (test-flexible).",
+      "psychology_cogsci": "Dietrich altında Psychology (B.A./B.S.), Cognitive Science (B.S.) ve Dietrich+MCS ortak Neuroscience (B.S. — Cognitive/Neurobiology/Computational kulvarlı) programları hesaplamalı ve disiplinlerarası gücüyle öne çıkar (test-flexible).",
+      "humanities_arts_media": "BFA Art, konservatuvar düzeyinde BFA Drama ve BFA Music (1 Aralık Acceptd/RD, ED YOK!) ile disiplinlerarası BXA (BCSA, BESA, BHA, BSA) çok güçlüdür. Ayrıca Dietrich'te English ve History (B.A.) sunulur."
+    },
+    "general_notes": {
+      "advantages": [
+        "Teknoloji-bilim-sanat kesişiminde benzersiz küresel itibar: SCS (CS, AI, HCI, CompBio, Robotics), CIT, Tepper, CFA ve disiplinlerarası BXA programları",
+        "Üniversite içi üçlü test esnekliği: CFA test-optional; CIT/Dietrich/IS/MCS/Tepper test-flexible (AP, IB, A-Level veya French Bac ile başvuru tamamlanabilir)",
+        "2025 mezunları %91 oranında 6 ay içinde istihdam veya lisansüstünde; ortalama başlangıç maaşı $116,882 (BXA $134,875; Robotics $108,744)",
+        "Kapsamlı ve şeffaf AP kredi politikası (Mart 2026 PDF): Calculus BC 5→20 unit, CS A 5→12 unit, Physics C 5→12'şer unit, AP Capstone 4+5/5+5→9/18 unit, Stats 5→Tepper 70-207 muafiyeti",
+        "Erken karar avantajı: Fall 2026 CDS verisine göre ED kabul oranı %23,1 (559/2.422), genel kabul oranı %12,3 (4.071/33.083); demonstrated interest ve legacy dikkate alınmaz",
+        "VIVA Video Assessment (CIT/SCS) ve Schoolhouse.world sertifikaları proje/araştırma odaklı adaylara ek görünürlük sağlar"
+      ],
+      "risks_and_traps": [
+        "ULUSLARARASI FİNANSAL YARDIM YOK (KRİTİK): Pittsburgh ana kampüsü geçici vizeli uluslararası lisans öğrencilerine NE ihtiyaç NE merit bursu verir! 2026-2027 yıllık toplam maliyet sigorta dahil ~$96,707/yıl (~4 yılda ~$387K+) tamamen aile/dış kaynakla karşılanmalıdır!",
+        "SCS TEST-REQUIRED TUZAĞI: CIT, Dietrich, MCS ve Tepper test-flexible iken, SCS (CS, AI, CompBio, HCI ve B.S. Robotics!) için SAT veya ACT ZORUNLUDUR!",
+        "FAKÜLTE BAZLI KABUL & ZOR İÇ TRANSFER: Aday yalnız TEK fakülteye başvurabilir; BXA işaretlenirse ikinci fakülteye bakılmaz. Dışarıdan SCS/CS'ye geçmek için 6 zorlu çekirdek derste min 3.6 QPA + komite onayı/kontenjan şarttır (garanti değildir).",
+        "ÇOK ERKEN SON TARİHLER VE ED İSTİSNALARI: Drama ve Music için ED yoktur ve RD+Acceptd 1 ARALIK'ta kapanır! BXA Design için de ED yoktur. ED II hiç sunulmaz.",
+        "BME & EPP TEK BAŞINA DEĞİL: Biomedical Engineering ve Engineering & Public Policy tek başına ilk ana dal değildir; birincil geleneksel mühendislik dalıyla birlikte Additional Major olarak okunur.",
+        "YÜKSEK İNGİLİZCE EŞİĞİ & MUAFİYET YOK: İngilizce eğitim veren özel Türk liseleri muafiyet sağlamaz! IELTS 7.5 (alt 7.5), TOEFL eski 102 (alt 25) / yeni 5 (alt 5), DET 135 (alt 135), Cambridge 191 gerekir.",
+        "AP TUZAKLARI: AP Physics 1/2 ve Precalculus kredi VERMEZ; Chemistry, Calc BC, Physics C, Stats ve tarih sınavları yalnız 5/5 alır; AP Art/Design/Music Theory CFA ana dal şartını karşılamaz; AP English 76-101/mini ders zorunluluğunu kaldırmaz.",
+        "EKSTREM REKABET: Fall 2026 ortalama GPA 3.97/4.00, SAT middle 50% 1500–1560 (Math 770–800!), ACT 34–36, bekleme listesinden kabul oranı yalnız %1,7 (73/4.316)."
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre CMU hedefleyen adaylar için L11–L12 stratejisi: (1) ÖNCE BÜTÇE GERÇEĞİNİ TEYİT EDİN: CMU Pittsburgh uluslararası öğrencilere $0 kurumsal burs verir (~$96,707/yıl sigorta dahil, 2026-27); tam maliyet karşılanamıyorsa CMU'yu burslu ABD okullarının yanına yazmayın (alternatif olarak CMU-Qatar ayrıca incelenebilir). (2) HEDEF FAKÜLTEYİ ERKEN SEÇİN: Tek fakülteye başvurulur; CS/AI/HCI/CompBio/Robotics (SCS) istiyorsanız L11'de mutlaka yüksek SAT/ACT (hedef Math 780–800, toplam 1520+) planlayın; CIT, Tepper, Dietrich, IS veya MCS test-flexible olsa da uluslararası rekabette güçlü SAT/ACT veya yüksek AP puanları kritik kalır. (3) L11–L12 AP DENGESİ: STEM/SCS/CIT/Ekonomi için AP Calculus BC (hedef 5 → 20 unit!), AP Physics C Mech & E&M (5; Physics 1/2 kredi vermez!), Chemistry (5), CS A (5) ve Statistics (5 → Tepper 70-207 muafiyeti) temel omurgadır; AP Capstone (Seminar+Research) çift olarak 4+5 veya 5+5 ile 9–18 unit kazandırır. Sanat/Tasarım/Mimarlık (CFA) için AP Art/Music Theory kredi verse de CFA ana dal şartını kaldırmaz; esas odak güçlü SlideRoom portfolyosu (ve Design'da 90 sn video) veya Drama/Music için 1 ARALIK Acceptd hazırlığı olmalıdır. (4) İNGİLİZCE TESTİ: İngilizce eğitim veren özel Türk liselerinde muafiyet olmadığından en geç L12 Aralık öncesinde IELTS 7.5+ (alt 7.5+), TOEFL iBT yeni 5+ (alt 5+; eski 102+/25+) veya DET 135+ (her alt 135+) alın. (5) OPSİYONEL FARK YARATMA: CIT/SCS için proje temelli VIVA Video Assessment ve Schoolhouse.world sertifikalarını değerlendirin; Drama/Music'te 1 Aralık, ED'de 2 Kasım son tarihlerini kaçırmayın."
+    },
+    "verification_gaps": [
+      "2027-2028 lisans öğrenim ücreti ve Cost of Attendance (COA) tutarları CMU Student Financial Services (sfs) tarafından henüz yayımlanmamıştır; dosyada en güncel resmî 2026-2027 rakamları kullanılmıştır.",
+      "QS World University Rankings 2026 genel (#52) ve QS Subject 2026 (CS #3, DS&AI #5, Stats #12, Art & Design =#19) sıra sayıları cmu.edu üzerinde doğrudan yayımlanmadığından ve topuniversities.com doğrulaması doğrudan çekilemediğinden arama özetlerine dayanmaktadır; Engineering & Technology ile alt mühendislik dallarının kesin 2026 QS sıra numaraları doğrulanamadı (UNVERIFIED).",
+      "CMU'nun kendi resmî sayfaları arasında başvuru son tarihlerinde 1–2 günlük takvim farkları mevcuttur (ör. application-plans-deadlines sayfasında ED 2 Kas / RD 4 Oca / Transfer 16 Şub; Admission FAQ'da ED 3 Kas / RD 5 Oca / Transfer 15 Şub; CDS 2026-27 PDF'inde ED 1 Kas / RD 1 Oca). Ayrıca School of Architecture SlideRoom duyurularında RD portfolyo için 8 Ocak, ana CFA sayfasında ise 11 Ocak yazmaktadır.",
+      "CMU'nun CDS 2026-2027 portalında G (Annual Expenses), H (Financial Aid) ve I (Faculty & Class Size) bölümleri henüz 'pending' durumundadır; bu nedenle uluslararası öğrenci sayısı/yüzdesi için International Applicants sayfasındaki 2024-2025 verisi (%19) ve maliyetler için SFS 2026-2027 sayfası kullanılmıştır.",
+      "CMU-Qatar (Doha) kampüsünün güncel 2026-2027/2027-2028 burs kapsamı, ihtiyaç/merit oranları ve başvuru tarihleri qatar.cmu.edu HTTP 403 engeli nedeniyle doğrudan doğrulanamadı (UNVERIFIED).",
+      "Fakülte/bölüm bazlı (ör. SCS vs CIT vs CFA vs Tepper) ayrı kabul oranları ve ayrı SAT/ACT aralıkları CMU CDS 2026-2027 PDF'inde yayımlanmamaktadır (yalnız üniversite geneli %12,3 kabul / ED %23,1 verilmiştir)."
+    ],
+    "source_urls": [
+      "https://www.cmu.edu/admission/admission/standardized-testing",
+      "https://www.cmu.edu/admission/admission/international-applicants",
+      "https://www.cmu.edu/admission/admission/application-plans-deadlines",
+      "https://www.cmu.edu/admission/admission/apply",
+      "https://www.cmu.edu/admission/admission/undergraduate-admission-requirements",
+      "https://www.cmu.edu/admission/admission/college-of-fine-arts-applicants",
+      "https://www.cmu.edu/admission/admission/admission-consideration",
+      "https://www.cmu.edu/admission/admission/admission-faq",
+      "https://www.cmu.edu/admission/admission/academic-requirements-college-level-work",
+      "https://www.cmu.edu/admission/admission/preparing-for-college",
+      "https://www.cmu.edu/admission/costs-aid",
+      "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+      "https://www.cmu.edu/sfs/cost-and-affordability/index.html",
+      "https://www.cmu.edu/ira/CDS/index.html",
+      "https://www.cmu.edu/ira/CDS/pdf/cds_2026-27/cds_2026_c-first-year-first-time-admission.pdf",
+      "https://www.cmu.edu/ira/CDS/pdf/cds_2026-27/cds_2026_a-general-information-30sept2026.pdf",
+      "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+      "https://www.cmu.edu/admission/majors-programs",
+      "https://www.cmu.edu/admission/majors-programs/school-of-computer-science",
+      "https://www.cmu.edu/admission/majors-programs/school-of-computer-science/computer-science",
+      "https://www.cmu.edu/admission/majors-programs/school-of-computer-science/artificial-intelligence",
+      "https://www.cmu.edu/admission/majors-programs/school-of-computer-science/computational-biology",
+      "https://www.cmu.edu/admission/majors-programs/school-of-computer-science/human-computer-interaction",
+      "https://www.cmu.edu/admission/majors-programs/school-of-computer-science/robotics",
+      "https://www.cmu.edu/admission/majors-programs/college-of-engineering",
+      "https://www.cmu.edu/admission/majors-programs/college-of-engineering/mechanical-engineering",
+      "https://www.cmu.edu/admission/majors-programs/college-of-engineering/electrical-and-computer-engineering",
+      "https://www.cmu.edu/admission/majors-programs/college-of-engineering/civil-environmental-engineering",
+      "https://www.cmu.edu/admission/majors-programs/college-of-engineering/chemical-engineering",
+      "https://www.cmu.edu/admission/majors-programs/college-of-engineering/materials-science-engineering",
+      "https://www.cmu.edu/admission/majors-programs/college-of-engineering/engineering-and-public-policy",
+      "https://www.cmu.edu/admission/majors-programs/college-of-engineering/biomedical-engineering",
+      "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-architecture",
+      "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-design",
+      "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-art",
+      "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-drama",
+      "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-music",
+      "https://www.cmu.edu/admission/majors-programs/interdisciplinary-studies/bxa-intercollege-degree-programs",
+      "https://www.cmu.edu/admission/majors-programs/tepper-school-of-business",
+      "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/economics",
+      "https://www.cmu.edu/admission/majors-programs/information-systems",
+      "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/statistics-data-science",
+      "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/carnegie-mellon-institute-for-strategy-and-technology",
+      "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/psychology",
+      "https://www.cmu.edu/admission/majors-programs/dietrich-college-of-humanities-social-sciences/english",
+      "https://www.cmu.edu/admission/majors-programs/mellon-college-of-science/biological-sciences",
+      "https://www.cmu.edu/admission/majors-programs/mellon-college-of-science/chemistry"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_risd",
+    "university_name": "Rhode Island School of Design (RISD)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "risd.edu",
+    "academic_year_checked": "2026-2027 (resmî COA/ücret) ve 2027 girişi (Güz 2027 ilk yıl başvuru takvimi)",
+    "qs_2026_overall": "UNVERIFIED (uzmanlaşmış sanat ve tasarım kurumu olduğu için genel QS World University Rankings sıralamasında yer almaz)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 — Art & Design: #4 dünya (ABD'de #2; kaynak: arama sonuçlarında listelenen QS özet verileri, doğrudan topuniversities.com tam tablo sayfası dinamik olduğundan bu turda ham HTML'den yeniden çekilememiştir — ayrıntı verification_gaps içinde).",
+    "programs": [
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architecture",
+        "ucas_or_program_code": null,
+        "degree_type": "BArch",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "5 yıllık mesleki lisans derecesi — NAAB (National Architectural Accrediting Board) akreditasyonlu (2025 ve sonrası girişliler için 150 kredi; 2024 ve öncesi için 156 kredi; bir sonraki akreditasyon ziyareti 2031)",
+          "1. sınıf zorunlu Experimental and Foundation Studies (EFS) ortak temel stüdyosu (Drawing, Design, Spatial Dynamics) sonrası 2. sınıfta bölüme geçiş yapılır",
+          "KRİTİK: Brown|RISD Dual Degree (BRDD) öğrencileri RISD Architecture (BArch) bölümünü SEÇEMEZ (resmî BRDD kuralı)",
+          "Bölümün zorunlu Academic Laptop Program kapsamındadır (2. sınıftan itibaren yüksek performanslı donanım/yazılım; toplam ~$2,000–$4,500 tahminî ek maliyet)",
+          "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir (doğrudan gözleme dayalı çizim/resim güçlü şekilde önerilir; eski RISD Assignment/Home Test kaldırılmıştır)"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/architecture/bachelors-program"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Industrial Design",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu Experimental and Foundation Studies (EFS) sonrası 2. sınıfta başlar; ~300 lisans öğrencisi; MIT Sloan, Brown, NASA ve sektör sponsorlu stüdyo iş birlikleri mevcuttur",
+          "Zorunlu Academic Laptop Program kapsamındadır (2. sınıftan itibaren 3B CAD/render uyumlu donanım/yazılım gerekir)",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur (ör. ID + Computer Science, Mechanical Engineering, Materials Engineering, Cognitive Science)",
+          "2027 girişi için transfer başvurusu KABUL ETMEMEKTEDİR (yalnız ilk yıl/freshman girişi açıktır)",
+          "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/industrial-design/bachelors-program"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Interior Architecture (Interior Studies: Adaptive Reuse)",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Toplam 126 kredi (Interior Architecture stüdyoları, seçmeliler ve HPSS/LAS/THAD Liberal Arts dersleri); mevcut yapıların uyarlanabilir yeniden kullanımı (Adaptive Reuse) odağı",
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar; zorunlu Academic Laptop Program kapsamındadır",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur (BArch'tan farklı olarak BRDD ile alınabilir; ör. Urban Studies veya Environmental Sciences ile birlikte)",
+          "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/interior-architecture/bachelors-program"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Furniture Design",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur (ör. Architecture AB, Urban Studies, Modern Culture and Media, Biology ile birlikte)",
+          "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/furniture-design/bachelors-program"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Art and Computation",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Computation, Technology and Culture (CTC) bölümü altında disiplinlerarası hesaplamalı sanat ve tasarım lisansıdır — klasik Bilgisayar Bilimi (BSc CS) veya Yazılım Mühendisliği DEĞİLDİR",
+          "1. sınıf zorunlu EFS sonrası 2–4. sınıflarda Sound BFA öğrencileriyle ortak çekirdek stüdyolar: programlama/kaynak kod yazımı, yazılım/donanım üretimi, etkileşim (HCI), ağlar, simülasyon, algoritmik estetik ve dijital üretim",
+          "İleri düzey saf Bilgisayar Bilimi / Mühendislik eğitimi isteyen adayların Brown|RISD Dual Degree (BRDD) veya Brown çapraz ders kaydına (cross-registration) yönelmesi gerekir",
+          "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/art-computation/curriculum"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Graphic Design",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar; ~150 lisans öğrencisi; tipografi, iletişim kuramı, görsel sistemler, UX/web, basılı ve 3B ortamlar",
+          "Zorunlu Academic Laptop Program kapsamındadır",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/graphic-design/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Film / Animation / Video",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar; ~150 lisans öğrencisi; 3. sınıftan itibaren live action, animation veya open media uzmanlaşması",
+          "16mm/35mm film, stop-motion/kukla animasyon, kurgu, ses miksajı ve CGI olanakları; son yıl kamuya açık Mayıs film festivalinde bitirme projesi",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir (mp4/mov desteklenir)"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/film-animation-video/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Illustration",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur (ör. Computer Science, Anthropology, Comparative Literature, Environmental Sciences ile)",
+          "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/illustration/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Painting",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "2027 girişi için transfer başvurusu KABUL ETMEMEKTEDİR (yalnız ilk yıl/freshman girişi açıktır)",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/painting/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Photography",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/photography/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Printmaking",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/printmaking/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sculpture",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/sculpture/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Apparel Design",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur (ör. Materials Engineering veya Environmental Studies ile)",
+          "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/apparel-design/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Ceramics",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/ceramics/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Glass",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/glass/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Jewelry + Metalsmithing",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/jewelry-metalsmithing/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Textiles",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/textiles/bachelors-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sound",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Computation, Technology and Culture (CTC) bölümü altında; 2–4. sınıflarda Art and Computation BFA ile ortak çekirdek stüdyolar alır",
+          "3B ses tasarımı, ses sentezi/sinyal işleme programlaması, modüler sentezleyiciler, gömülü platformlar, HCI işitsel arayüzleri ve ses sanatı odağı",
+          "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+        ],
+        "official_program_url": "https://www.risd.edu/academics/sound/curriculum"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": true,
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "not_required",
+      "minimum_gpa_percent": "UNVERIFIED (resmî kabul sayfasında sabit asgari lise not ortalaması yüzdesi yayımlanmamaktadır; bütüncül/holistic değerlendirme uygulanır)",
+      "details": "Türk MEB lise diploması (onaylı İngilizce çevirisi ve mümkünse okul profili/school profile ile) doğrudan ilk yıl (freshman) başvurusu için geçerlidir; YKS (TYT/AYT) zorunlu değildir. Uluslararası ve ABD içi tüm adaylar aynı başvuru şartlarına tabidir. 1. sınıfın tamamı RISD bünyesindeki zorunlu Experimental and Foundation Studies (EFS) ortak temel yılı olarak okutulur (isteğe bağlı bir dönemlik RISD First Year in Florence programı da mevcuttur; 18 yaş koşulu vardır ve BRDD öğrencilerine açık değildir). Başvuru öncesinde üniversite düzeyinde 21'den fazla kredi tamamlamış adaylar ilk yıl adayı olarak başvuramaz (transfer statüsündedir); daha önce lisans diploması almış adaylar lisans programına başvuramaz."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_for_admission_credit_liberal_arts_only",
+      "min_ap_count": "Kabul için zorunlu asgari AP sayısı yoktur",
+      "min_ap_scores": "4 veya 5 (kredi muafiyeti için; 3 kabul edilmez)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "AP Art and Design: 2-D Art and Design (STÜDYO kredisi verilmez)",
+        "AP Art and Design: 3-D Art and Design (STÜDYO kredisi verilmez)",
+        "AP Art and Design: Drawing (STÜDYO kredisi verilmez)",
+        "AP English Language and Composition (Registrar resmî tablosunda YOK; yalnız AP English Literature and Composition LAS 8600 olarak kabul edilir)",
+        "AP Seminar (Registrar resmî tablosunda YOK — kredi verilmez)",
+        "AP Research (Registrar resmî tablosunda YOK — kredi verilmez)"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "RISD Registrar (registrar.risd.edu/enrollment/transfer-credits) resmî politikasına göre lisans öğrencileri kayıt sonrası toplam en fazla 12 kredi transfer edebilir; bunun en fazla 9 kredisi sınav kredilerinden (AP 4–5, A-Level C+, IB HL 5–7) ve en fazla 6 kredisi Liberal Arts dağılım şartına yönelik olabilir. Kabul edilen her AP sınavı 3 kredi verir ve YALNIZCA Liberal Arts seçmeli eşdeğerine sayılır: HPSS 8600 (African American Studies, Macroeconomics, Microeconomics, European History, US Gov, Comparative Gov, Human Geography, Psychology, US History, World History), THAD 8600 (Art History), LAS 8600 (English Literature & Composition, Latin, Spanish Literature), LAEL 8600 (Biology, Calculus AB, Calculus BC, Chemistry, Chinese, Computer Science A, Computer Science Principles, Environmental Science, French, German, Italian, Japanese, Music Theory, Precalculus, Physics 1, Physics 2, Physics B, Physics C: E&M, Physics C: Mechanics, Spanish Language, Statistics). Hiçbir AP veya IB sınavı stüdyo/bölüm (Studio) kredisi sağlamaz. BRDD öğrencileri AP/IB kredileriyle mezuniyet süresini (10 dönem) kısaltamaz."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-OPTIONAL (tüm ABD içi ve uluslararası adaylar için isteğe bağlıdır). Göndermek isteyenler için superscore uygulanır (SAT kurum kodu: 3726; ACT kurum kodu: 003812). Resmî ortak veri seti (Common Data Set) RISD sitesinde kamuya açık yayımlanmadığından güncel orta %50 SAT/ACT aralığı UNVERIFIED olarak işaretlenmiştir. İstisna: SAT Reading & Writing ≥600 veya ACT English ≥25 VE Reading ≥25 skoru İngilizce yeterlik şartını karşılamak için kullanılabilir.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "RISD Assignment (eski Home Test)",
+          "modules_or_topics": "Kaldırılmıştır (DISCONTINUED) — tarihî 'bisiklet çizimi' vb. özel sınav sorusu artık istenmemektedir (2022-23 döngüsünden itibaren yürürlükten kalkmıştır; 2027 başvuru gereksinimleri sayfasında ve RISD_app_tips_2026.pdf rehberinde yer almamaktadır).",
+          "test_dates": "Uygulanmaz",
+          "applies_to_programs": "Hiçbiri"
+        },
+        {
+          "exam_name": "SlideRoom Portfolyo Değerlendirmesi",
+          "modules_or_topics": "12–20 güncel çalışma örneği (en fazla 3 slayt süreç/araştırma/eskiz çalışması olabilir); doğrudan gözleme dayalı çizim/resim güçlü önerilir; yapay zekâ (AI) araçları kullanıldıysa süreç ve araçların açıkça beyanı zorunludur.",
+          "test_dates": "ED: 1 Kasım | RD: 20 Ocak",
+          "applies_to_programs": "Tüm 18 lisans programı (BFA ve BArch)"
+        }
+      ],
+      "interview_required": "Gerekmez (lisans kabulünde zorunlu mülakat yoktur)."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "İngilizceyi ikinci dil olarak konuşan tüm adaylar (ABD vatandaşları dahil) şu sınavlardan birini sunmalıdır: TOEFL iBT yeni 1–6 ölçeği en az 5 (önceki 0–120 ölçeğinde 93; TOEFL MyBest ve TOEFL Home Edition kabul edilir) | IELTS Academic en az 7.0 (IELTS UKVI kabul edilir; IELTS UKVI General KABUL EDİLMEZ) | Duolingo English Test (DET) en az 120. Alternatif olarak test-optional olmasına rağmen SAT Reading & Writing ≥600 veya ACT English ≥25 ve Reading ≥25 skoru da İngilizce yeterlik şartını sağlar. Skor iletim süresi: TOEFL/IELTS ~3 hafta, Duolingo ~4 gün.",
+      "rc_english_medium_waiver_accepted": true,
+      "local_language_requirement": null,
+      "notes": "Resmî muafiyet kuralı (risd.edu/admissions/first-year/international-applicants): Eğitim dili İngilizce olan bir ortaöğretim kurumundan mezun olan VE ESL/ELL/ENL dersi almaksızın kesintisiz en az 3 tam zamanlı yıl İngilizce eğitim almış adaylar için dil sınavı muafiyet talebinde bulunulabilir ('may be waived'). Bu muafiyet otomatik değildir; başvuru gönderildikten sonra aday portalındaki (applicant portal) muafiyet formu doldurularak Admissions Office onayına sunulmalıdır. İngilizce eğitim veren özel Türk liselerinden mezun adaylar bu şartları belgelendirdikleri takdirde muafiyet başvurusu yapabilir."
+    },
+    "application_process": {
+      "portal": "Common Application ($60 iade edilmeyen başvuru ücreti) + SlideRoom (risdadmissions.slideroom.com; $10 iade edilmeyen portfolyo yükleme ücreti — Common App başlatılmadan SlideRoom hesabı açılamaz). Ücret muafiyeti (fee waiver) Common App üzerinden veya admissions@risd.edu e-postasıyla talep edilebilir. Brown|RISD Dual Degree (BRDD) adayları hem Brown hem RISD'ye ayrı ayrı Common App başvurusu yapmalı ve aynı BRDD ek makalesini her iki başvuruya da eklemelidir.",
+      "deadlines": [
+        {
+          "round": "Early Decision (ED — bağlayıcı)",
+          "date": "1 Kasım (2026)",
+          "note": "Kararlar Aralık ortasında açıklanır. Bağlayıcıdır; başka bir okulda ED/SCEA/REA başvurusu yapılamaz. ED reddi sonrası aynı yıl RD'ye yeniden başvurulamaz. BRDD adayları aynı anda hem Brown hem RISD'ye ED başvurusu YAPAMAZ (yalnızca birine ED, diğerine RD)."
+        },
+        {
+          "round": "Early Decision (ED) Finansal Yardım Formu",
+          "date": "15 Kasım 2026",
+          "note": "Uluslararası öğrenciler dahil RISD Institutional Financial Aid Form son tarihi (Ekim 2026'da portalda açılır)."
+        },
+        {
+          "round": "Brown|RISD Dual Degree (BRDD) — Brown RD",
+          "date": "5 Ocak 2027",
+          "note": "BRDD için Brown başvurusu ve ortak BRDD ek makalesi son tarihi."
+        },
+        {
+          "round": "Regular Decision (RD) ve BRDD — RISD RD",
+          "date": "20 Ocak 2027",
+          "note": "RISD lisans başvurusu ve SlideRoom portfolyosu son tarihi. RISD kararları Mart ortasında; BRDD ortak kararları Mart sonu / Nisan başında (Brown karar mektubuyla birlikte) açıklanır."
+        },
+        {
+          "round": "Regular Decision (RD) Finansal Yardım Formu",
+          "date": "25 Ocak 2027",
+          "note": "Uluslararası öğrenciler dahil RISD Institutional Financial Aid Form son tarihi."
+        },
+        {
+          "round": "Transfer Başvurusu / Finansal Yardım (bilgi notu)",
+          "date": "1 Mart 2027 / 15 Mart 2027",
+          "note": "2027 girişinde Painting ve Industrial Design transfer başvurusu kabul edilmemektedir; BRDD'ye transfer kabulü yoktur."
+        },
+        {
+          "round": "BRDD Kayıt Onayı (Commitment)",
+          "date": "1 Mayıs 2027",
+          "note": "BRDD öğrencileri için depozito gerekmez."
+        }
+      ],
+      "reference_letters_count": "1 adet zorunlu, en fazla 3 adet gönderilebilir (Common Application üzerinden davet edilir; sanat veya akademik başarıyı ilk elden bilen öğretmen/danışman/profesyonel).",
+      "essays_or_personal_statement": "Common Application kişisel makalesi (en fazla 650 kelime). BRDD adayları buna EK olarak aynı ortak BRDD ek makalesini (Brown + RISD disiplinlerarası bütünleşme ve topluluğa katkı sorusu) hem Brown hem RISD başvurularına yüklemelidir (kişisel makalenin yerine geçmez).",
+      "portfolio_or_maker_supplement": "ZORUNLU SlideRoom portfolyosu (12–20 güncel çalışma). Herhangi bir medya kullanılabilir; çoğunluğu bitmiş iş olmalıdır (bir miktar devam eden iş kabul edilir). Doğrudan gözleme dayalı çizim/resim güçlü biçimde önerilir. Araştırma/eskiz/hazırlık çalışması en fazla 3 slaytla sınırlıdır. Önerilen formatlar: jpeg, png, gif, mp4, mov (72–150 dpi, uzun kenar ≤2000 px; Google Drive ve zip önerilmez). Yapay zekâ (AI) politikası: RISD etik AI kullanımını benimser; AI ile oluşturulan veya AI destekli her çalışmada kullanılan süreç ve araçların açıkça anlatılması ve SlideRoom içinde beyan edilmesi zorunludur. Ortak (collaborative) çalışmalarda adayın kendi katkısı ve diğer sanatçılar belirtilmelidir. Tarihi 'RISD Assignment' (Home Test) kaldırılmıştır.",
+      "required_documents_checklist": [
+        "Common Application başvurusu ($60 iade edilmeyen ücret veya onaylı fee waiver)",
+        "Common Application kişisel makalesi (en fazla 650 kelime)",
+        "SlideRoom çevrimiçi portfolyo — 12–20 güncel çalışma + AI/ortak çalışma beyanı ($10 iade edilmeyen ücret; Common App başlatıldıktan sonra erişilir)",
+        "Resmî lise transkripti (tüm lise dönemi, son not dönemine kadar; İngilizce değilse onaylı İngilizce çeviri + mümkünse school profile)",
+        "1–3 adet tavsiye mektubu (Common App üzerinden; en az 1 zorunlu)",
+        "İngilizce yeterlik skoru: TOEFL iBT ≥5 (eski ≥93) / IELTS Academic ≥7.0 / Duolingo ≥120 / SAT R&W ≥600 / ACT E≥25 & R≥25 — VEYA aday portalı üzerinden muafiyet formu (3+ ardışık yıl ESL/ELL/ENL'siz İngilizce eğitim)",
+        "İsteğe bağlı (test-optional): SAT (kod 3726) veya ACT (kod 003812) skorları",
+        "Uluslararası finansal yardım isteniyorsa: RISD Institutional Financial Aid Form (Ekim 2026'da portalda açılır; ED: 15 Kasım 2026, RD: 25 Ocak 2027 — CSS Profile KULLANILMAZ)",
+        "Yalnız BRDD adayları için: Brown Common App başvurusu + Brown ekleri + aynı ortak BRDD ek makalesi (Brown RD: 5 Ocak 2027; Brown Visual Art Supplement isteğe bağlı önerilir)",
+        "Yalnız kabul sonrası kayıt aşamasında: F-1 vize için I-20 başvurusu ve finansal yeterlik belgesi (başvuru sırasında GÖNDERİLMEZ)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 resmî öğrenim ücreti (yurt içi ve uluslararası aynıdır): $66,460/yıl ($33,230/dönem) + Activity Fee $308/yıl + Academic & Technology Fee $908/yıl (toplam zorunlu öğrenim ve harç: $67,676/yıl). [2025-2026 karşılaştırma: öğrenim $63,966, toplam COA $90,436]. 2027-2028 kesin rakamları henüz yayımlanmamıştır (UNVERIFIED). Not: Brown|RISD Dual Degree (BRDD) öğrencileri en az 10 dönem boyunca Brown ücretlerini öder (Brown 2026-27 tahmini COA: ~$99,994/yıl; öğrenim $74,568 + ücret $3,084 + yurt $10,710 + yemek $8,754 + kişisel $2,878).",
+      "annual_tuition_eu": "Yurt içi ve uluslararası ayrımı yoktur (tüm öğrenciler $66,460/yıl öğrenim ücreti öder).",
+      "estimated_annual_living_cost": "2026-2027 resmî tahmini yıllık giderler (sfs.risd.edu/financial-aid/undergraduate/cost-of-attendance): Barınma/Housing $10,750 + Yemek/Food $7,450 + Kitap ve atölye/sanat malzemeleri $3,400 + Kişisel giderler $2,800 + Ulaşım/Travel $1,700 = $26,100 ek kalemler. TOPLAM 2026-2027 tahmini Cost of Attendance (COA): $93,776/yıl ($46,888/dönem). ZORUNLU EK KALEMLER: (1) Öğrenci sağlık sigortası (2026-27 UnitedHealthcare / University Health Plans): $2,657/yıl (ABD tabanlı eşdeğer sigorta yoksa zorunlu — muafiyet son tarihi 8 Ağustos; sigorta eklendiğinde toplam ~ $96,433/yıl). (2) Academic Laptop Program (Architecture, Industrial Design, Interior Architecture, Graphic Design vb. bölümlerde 2. sınıftan itibaren zorunlu): donanım+yazılım ~$2,000–$4,500 (tek seferlik/bölüme göre). (3) İlk yıl yurt ve yemek zorunlu paketi (2025-26 örnek: ortak oda $8,638/dönem, tek oda $9,834/dönem).",
+      "visa_blocked_account_or_proof": "F-1 öğrenci vizesi için I-20 belgesi yalnızca kabul edilip kayıt kararı verildikten sonra aday portalı üzerinden istenir (başvuru sırasında gönderilmez). Ardından SEVIS I-901 ücreti ödenir ve ABD konsolosluk mülakatına girilir. (BRDD öğrencilerinin vize/I-20 süreçleri Brown ISSS tarafından yürütülür.) Not: Bir dönemlik First Year in Florence seçeneği için ayrıca İtalya öğrenci vizesi gerekir.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "RISD Institutional Need-Based Scholarship (The RISD Promise)",
+          "coverage": "İhtiyaca dayalı (need-based) kurumsal burs — tüm ihtiyacın %100 karşılanacağı garanti edilmez ('should not be assumed that financial aid offers will meet full financial need'). 4 yıllık BFA için en fazla 8 dönem, 5 yıllık BArch için en fazla 10 dönem boyunca yenilenir ve öğrenim ücreti artışlarına orantılı yükselir.",
+          "criteria": "Uluslararası öğrenciler (T.C. vatandaşları dahil) başvurabilir. CSS Profile KULLANILMAZ; RISD'nin kendi Institutional Financial Aid Form'u (aday portalı) doldurulmalıdır. KRİTİK KİLİT: Burs başvurusu YALNIZCA ilk kabul aşamasında yapılır; kabul sonrası sonraki yıllarda RISD bursu için yeniden başvuru hakkı YOKTUR ('There is not an opportunity to reapply for a RISD scholarship/fellowship').",
+          "deadline": "ED: 15 Kasım 2026 | RD: 25 Ocak 2027"
+        },
+        {
+          "name": "Brown|RISD Dual Degree (BRDD) — Brown Financial Aid & The Brown Promise",
+          "coverage": "Yalnız BRDD'ye kabul edilen öğrenciler (~15 öğrenci/yıl) için: Brown oranları ve Brown burs politikası geçerlidir; kanıtlanmış ihtiyacın %100'ü karşılanır, kredisi olmayan hibe (The Brown Promise) ve 5 yıl (10 dönem) boyunca yenilenebilirlik sağlanır (her yıl yenileme başvurusu gerekir).",
+          "criteria": "Yalnızca BRDD kabulü (hem Brown hem RISD'den ayrı ayrı kabul + BRDD ortak komitesi onayı; BArch hariç). Brown ilk yıl kabulü uluslararası öğrenciler dahil NEED-BLIND'dır. Yalnız RISD'ye kabul edilirse RISD burs kuralları geçerlidir. Liyakat (merit) bursu yoktur.",
+          "deadline": "Brown ve RISD finansal yardım son tarihleri (her iki kuruma ayrı başvuru)"
+        },
+        {
+          "name": "Özel / Uluslararası Öğrenci Kredileri (ABD Kefil Şartı)",
+          "coverage": "Eğitim maliyetini tamamlama amaçlı özel eğitim kredileri.",
+          "criteria": "RISD Eylül 2026 Hak ve Sorumluluklar PDF belgesine göre uluslararası öğrenciler özel kredi alabilmek için ABD vatandaşı veya daimi oturum sahibi (permanent resident) kefil (cosigner) göstermek zorundadır.",
+          "deadline": "Dönem başı öncesi"
+        },
+        {
+          "name": "Standalone Liyakat (Merit) Bursu Notu",
+          "coverage": "RISD'nin kendi sayfalarında uluslararası ilk yıl öğrencilerine yönelik ayrı bir tam/rekabetçi merit bursu programı bulunmamaktadır (National YoungArts $10,000+ ödülü yalnız 2 ABD içi öğrenciye verilir).",
+          "criteria": "Uluslararası adaylara uygulanmaz.",
+          "deadline": "Uygulanmaz"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "RISD ve Brown Üniversitesi ortaklığıyla sunulan Master of Arts in Design Engineering (MADE) yüksek lisans programı, tasarım ile mühendisliği birleştiren ortak bir köprü niteliğindedir. Ayrıca RISD öğrencileri 2. sınıftan itibaren Brown derslerine ücretsiz çapraz kayıt (cross-registration) yaparak fen, mühendislik, ekonomi, bilgisayar bilimi veya beşeri bilim dersleri alabilir.",
+    "fit_by_field": {
+      "cs_software": "Klasik BSc Computer Science veya Software Engineering lisansı RISD'de YOKTUR. Ancak yeni CTC bölümü altındaki Art and Computation (BFA) yaratıcı kodlama, yazılım/donanım üretimi, etkileşim (HCI) ve simülasyon sunar. Saf CS için Brown|RISD Dual Degree (BRDD — CS ScB/AB + RISD BFA) veya Brown çapraz ders kaydı gerekir.",
+      "core_engineering": "Bağımsız mühendislik (Makine, Elektrik-Elektronik, Havacılık, Malzeme, Mekatronik) lisansı YOKTUR. Yalnız Brown|RISD Dual Degree (BRDD) üzerinden Brown School of Engineering (ör. Mechanical/Computer/Materials Engineering ScB) ile çift derece olarak birleştirilebilir.",
+      "design_3d_modeling": "DÜNYA ZİRVESİ (QS Subject 2026 Art & Design #4): 5 yıllık NAAB akreditasyonlu BArch Architecture (150 kredi; BRDD'ye KAPALI!), BFA Industrial Design (~300 öğrenci, 2027 transfer kapalı), BFA Interior Architecture (Adaptive Reuse, 126 kredi) ve BFA Furniture Design. 1. sınıf zorunlu EFS stüdyo temeli ve zorunlu laptop programıyla olağanüstü güçlüdür.",
+      "biomedical_bioeng": "Bağımsız Biyomedikal/Biyomühendislik lisansı yoktur (Nature Lab ve biyotasarıma yönelik seçmeliler mevcuttur). Biyomühendislik ancak BRDD ile Brown üzerinden mümkündür.",
+      "molecular_compbio": "Bağımsız Moleküler Biyoloji, Genetik, Kimya, Fizik veya Biyoinformatik lisansı yoktur (yalnız Liberal Arts seçmelileri ve Nature–Culture–Sustainability Studies konsantrasyonu; temel bilim için BRDD/Brown).",
+      "medicine_health": "Tıp, Diş Hekimliği, Eczacılık veya Sağlık Bilimleri lisansı yoktur (BRDD öğrencileri Brown'ın 8 yıllık PLME programına da başvuramaz).",
+      "econ_business_finance": "Ekonomi, İşletme veya Finans lisansı yoktur (Industrial Design son sınıfta mesleki/ticari uygulama dersleri bulunur; tam derece için BRDD/Brown).",
+      "law_ir_politics": "Hukuk, Siyaset Bilimi veya Uluslararası İlişkiler lisansı yoktur (Liberal Arts altında HPSS 'Politics and Policy' konsantrasyonu/minor seçeneği vardır; tam derece için BRDD/Brown).",
+      "psychology_cogsci": "Psikoloji, Sinirbilim veya Bilişsel Bilimler lisansı yoktur (HPSS 'Mind, Self and Behavior' konsantrasyonu ve BRDD kapsamında Industrial Design + Brown Cognitive Science/Neuroscience kombinasyonları popülerdir).",
+      "humanities_arts_media": "DÜNYA ZİRVESİ (QS Subject 2026 Art & Design #4): Graphic Design, Film/Animation/Video, Illustration, Painting (2027 transfer kapalı), Photography, Printmaking, Sculpture, Apparel Design, Ceramics, Glass, Jewelry + Metalsmithing, Textiles ve Sound BFA olmak üzere 13 seçkin program; ayrıca lisans eğitiminin 1/3'ü Liberal Arts derslerinden (HPSS, LAS, THAD, NCSS) oluşur."
+    },
+    "general_notes": {
+      "advantages": [
+        "Sanat ve tasarım alanında dünya zirvesi: QS World University Rankings by Subject 2026 Art & Design #4 (ABD #2); 18 ayrı lisans programı (17 BFA + 1 NAAB 5 yıllık BArch)",
+        "Zorunlu 1. sınıf Experimental and Foundation Studies (EFS) ortak stüdyosu (Drawing, Design, Spatial Dynamics) güçlü görsel-mekânsal temel kazandırır; 1/3 Liberal Arts zorunluluğu entelektüel derinlik sağlar",
+        "Brown Üniversitesi komşuluğu: 2. sınıftan itibaren ücretsiz çapraz ders kaydı (cross-registration), Brown kütüphaneleri ve tesisleri; seçkin Brown|RISD Dual Degree (BRDD — ~15 öğrenci/yıl, 5 yıl, Brown NEED-BLIND ve %100 ihtiyaç karşılama)",
+        "Eski tarihî 'RISD Assignment' (Home Test) kaldırılmıştır; test-optional (SAT/ACT isteğe bağlı) uygulanır; İngilizce eğitim veren özel Türk liseleri için 3+ yıl ESL'siz eğitim şartıyla portal üzerinden dil muafiyeti talep edilebilir",
+        "SlideRoom AI politikası şeffaf ve çağdaştır (etik AI kullanımı kabul edilir, süreç ve araçların beyanı şarttır); RISD Promise ile kabul anında verilen burs her yıl öğrenim artışına orantılı yenilenir",
+        "Art and Computation BFA ve Sound BFA (CTC bölümü) ile hesaplamalı sanat/kodlama/HCI alanında güçlü çağdaş seçenekler sunar"
+      ],
+      "risks_and_traps": [
+        "ÇOK YÜKSEK MALİYET ($93,776/yıl + sigorta!): 2026-27 tahmini COA $93,776; sağlık sigortası ($2,657) eklendiğinde ~$96,433/yıl (2. sınıftan itibaren zorunlu laptop/yazılım ~$2,000–$4,500 hariç!). 5 yıllık BArch için toplam brüt maliyet $480,000+ düzeyindedir",
+        "ULUSLARARASI FİNANSAL YARDIM KİLİDİ VE GARANTİSİZLİĞİ: RISD bursu yalnızca kabul anında istenir (sonraki yıllarda yeniden başvuru HAKKI YOKTUR); tüm ihtiyacın %100 karşılanacağı garanti edilmez; uluslararası özel kredi için ABD kefili (cosigner) şarttır; CSS Profile KULLANILMAZ (kendi portal formu doldurulur!)",
+        "BRDD + ARCHITECTURE (BArch) YASAĞI: RISD'nin 5 yıllık BArch Mimarlık programı Brown|RISD Dual Degree (BRDD) ile BİRLEŞTİRİLEMEZ! Ayrıca BRDD'de iki okula birden Early Decision (ED) başvurusu yasaktır",
+        "AP STÜDYO KREDİSİ YOK: AP Art & Design (2D/3D/Drawing) stüdyo kredisi VERMEZ; AP Seminar, AP Research ve AP English Language kabul edilmez; tüm sınav kredileri toplamda max 9 kredi (yalnız Liberal Arts seçmelisi) ile sınırlıdır",
+        "UZMANLAŞMIŞ KURUM SINIRI: CS/Mühendislik, Biyomedikal, Moleküler Biyoloji, Tıp, Ekonomi/İşletme, Hukuk/Siyaset ve Psikoloji alanlarında bağımsız lisans yoktur; bu alanlar yalnız BRDD veya Brown çapraz dersleriyle desteklenebilir",
+        "ED BAĞLAYICILIĞI VE TRANSFER KISITI: ED reddi sonrası aynı yıl RD'ye başvurulamaz; 2027 girişinde Industrial Design ve Painting transfer kabul etmemektedir"
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre RISD hedefleyen adaylar için L11–L12 stratejisi: (1) Kabulün belirleyici unsuru 12–20 güncel çalışmalık SlideRoom portfolyosudur — özellikle doğrudan gözleme dayalı çizim/resim, kavramsal araştırma ve en fazla 3 süreç/eskiz slaydına L10–L12 boyunca sistemli zaman ayırın (AI kullandıysanız süreci belgeleyin). (2) AP derslerini stüdyo muafiyeti beklentisiyle DEĞİL, Liberal Arts seçmeli kredisi (en fazla 9 sınav kredisi; 4–5/5 puan) ve özellikle BRDD/Brown hedefliyorsanız akademik rekabetçilik için seçin: AP Art History (THAD 8600), AP English Literature (LAS 8600 — English Language sayılmaz!), AP Calculus AB/BC, AP Physics/CS/Bio/Chem veya HPSS dersleri (Micro/Macro Econ, Euro/World/US History, Psychology) en verimli seçimlerdir; AP Art & Design dersleri portfolyo üretimi için faydalıdır ancak RISD'de KREDİ VERMEZ; AP Seminar ve Research kabul edilmez. (3) İngilizce yeterlik için L11 sonu / L12 başında TOEFL iBT (yeni ≥5 / eski ≥93), IELTS Academic (≥7.0) veya Duolingo (≥120) hazırlığı yapın (ya da 3+ ardışık yıl ESL/ELL/ENL'siz İngilizce eğitim kanıtıyla portal muafiyetini teyit edin). (4) Yalnız mimarlık/3B tasarım/sanat/medya değil, aynı zamanda CS, mühendislik, ekonomi, hukuk, tıp veya psikoloji gibi alanları da açık tutan adaylar tek başına RISD yerine BRDD (Brown RD 5 Ocak + RISD RD 20 Ocak; BArch HARİÇ!) stratejisini veya diğer çok-fakülteli ABD/Avrupa okullarını birlikte planlamalıdır. (5) Bütçe ve burs takvimini (ED: 15 Kas, RD: 25 Oca — tek seferlik RISD Institutional Financial Aid Form!) asla kaçırmayın; kabul sonrası burs başvurusu yapılamaz."
+    },
+    "verification_gaps": [
+      "QS World University Rankings by Subject 2026 Art & Design #4 sırası arama sonuçlarındaki QS özet verilerinden doğrulanmıştır; topuniversities.com tam tablo sayfası dinamik/JS korumalı olduğundan bu turda ham HTML üzerinden doğrudan kontrol edilememiştir. Genel QS sıralaması uzmanlaşmış sanat/tasarım kurumu nedeniyle mevcut değildir.",
+      "2027-2028 kesin Cost of Attendance (COA) ve öğrenim ücreti henüz RISD Student Financial Services tarafından yayımlanmamıştır; dosyada güncel resmî 2026-2027 COA ($93,776/yıl + $2,657 sağlık sigortası) ve 2025-2026 karşılaştırma verisi ($90,436) kullanılmıştır.",
+      "RISD resmî web sitesinde geleneksel Common Data Set (CDS) PDF belgesi kamuya açık listelenmediğinden kesin kabul oranı (acceptance rate), uluslararası öğrenci kabul/burs oranları, ortalama uluslararası hibe tutarı ve test gönderenlerin orta %50 SAT/ACT aralıkları resmî birincil sayfadan doğrulanamamıştır (UNVERIFIED).",
+      "Resmî risd.edu finansal yardım metinleri 'financial aid offers should not be assumed to meet full financial need' ve 'awarded based on financial need at the time of admission' ifadelerini kullanmakta, ancak uluslararası kabullerde 'need-aware' kelimesini bu sayfalarda birebir geçirmemektedir (Brown BRDD için need-blind + %100 ihtiyaç karşılama doğrudan doğrulanmıştır).",
+      "Tarihî RISD Assignment (Home Test) uygulamasının 2027 gereksinimlerinde ve RISD_app_tips_2026.pdf rehberinde tamamen kaldırıldığı doğrulanmıştır; kesin kaldırılış yılı (2022/23) arama sonuçlarında ikincil kaynaklarda geçtiği için birincil risd.edu basın duyurusuyla ayrıca teyit edilmelidir.",
+      "Academic Laptop Program donanım/yazılım maliyet aralığı ($2,000–$4,500) ve bölüm bazlı güncel model şartnameleri Freshservice portalında (risd.freshservice.com/support/solutions/articles/18000020560) JS/giriş korumalı olduğundan doğrudan okunamamış, arama özeti (risd.coursedog.com) üzerinden aktarılmıştır.",
+      "On-campus housing rates sayfasında (students.risd.edu/living-risd/residence-life/housing-rates) en güncel listelenen ayrıntılı oda fiyatları 2025-2026 dönemine aittir (2026-27 SFS COA toplam barınma tahmini $10,750 ve yemek $7,450 olarak doğrulanmıştır).",
+      "Türk MEB lise diploması için kesin asgari not ortalaması yüzdesi yayımlanmamaktadır (bütüncül değerlendirme). 2027 sonrası başvuru döngülerinde ücret, AI politikası, TOEFL 1–6 ölçeği ve BRDD kuralları yeniden kontrol edilmelidir."
+    ],
+    "source_urls": [
+      "https://www.risd.edu/admissions/first-year",
+      "https://www.risd.edu/admissions/first-year/apply-risd",
+      "https://www.risd.edu/admissions/first-year/portfolio-preparation",
+      "https://www.risd.edu/admissions/first-year/international-applicants",
+      "https://www.risd.edu/admissions/first-year/financing-your-education",
+      "https://www.risd.edu/admissions/first-year/eligibility",
+      "https://www.risd.edu/admissions/first-year/risd-first-year-in-florence",
+      "https://admissions.risd.edu/RISD_app_tips_2026.pdf",
+      "https://risdadmissions.slideroom.com/",
+      "https://sfs.risd.edu/financial-aid/undergraduate-financial-aid",
+      "https://sfs.risd.edu/financial-aid/international",
+      "https://sfs.risd.edu/financial-aid/undergraduate/cost-of-attendance",
+      "https://sfs.risd.edu/financial-aid/undergraduate/apply-for-aid",
+      "https://sfs.risd.edu/financial-aid/undergraduate/aid-resources",
+      "https://sfs.risd.edu/student-accounts/insurance",
+      "https://sfs.risd.edu/disclosures",
+      "https://sfs.risd.edu/right-to-know",
+      "https://sfs.risd.edu/sites/default/files/2026-09/Rights%20and%20Responsibilities%20of%20Financial%20Aid%20September%202026.pdf",
+      "https://students.risd.edu/living-risd/residence-life/housing-rates",
+      "https://students.risd.edu/living-risd/international-student-scholar-affairs/f1-newly-admitted-students",
+      "https://registrar.risd.edu/enrollment/transfer-credits",
+      "https://registrar.risd.edu/registration/cross-registration/risd",
+      "https://risd.coursedog.com/academic-policies/transfer-credits",
+      "https://www.risd.edu/academics/undergraduate-study",
+      "https://www.risd.edu/academics/experimental-and-foundation-studies",
+      "https://www.risd.edu/academics/liberal-arts",
+      "https://www.risd.edu/academics/computation-technology-culture",
+      "https://www.risd.edu/academics/risd-brown-programs-and-opportunities",
+      "https://www.risd.edu/academics/design-engineering",
+      "https://www.risd.edu/academics/architecture/bachelors-program",
+      "https://www.risd.edu/academics/architecture/accreditation",
+      "https://www.risd.edu/academics/industrial-design/bachelors-program",
+      "https://www.risd.edu/academics/interior-architecture/bachelors-program",
+      "https://www.risd.edu/academics/furniture-design/bachelors-program",
+      "https://www.risd.edu/academics/art-computation/curriculum",
+      "https://www.risd.edu/academics/sound/curriculum",
+      "https://www.risd.edu/academics/graphic-design/bachelors-program",
+      "https://www.risd.edu/academics/film-animation-video/bachelors-program",
+      "https://www.risd.edu/academics/illustration/bachelors-program",
+      "https://www.risd.edu/academics/painting/bachelors-program",
+      "https://www.risd.edu/academics/photography/bachelors-program",
+      "https://www.risd.edu/academics/printmaking/bachelors-program",
+      "https://www.risd.edu/academics/sculpture/bachelors-program",
+      "https://www.risd.edu/academics/apparel-design/bachelors-program",
+      "https://www.risd.edu/academics/ceramics/bachelors-program",
+      "https://www.risd.edu/academics/glass/bachelors-program",
+      "https://www.risd.edu/academics/jewelry-metalsmithing/bachelors-program",
+      "https://www.risd.edu/academics/textiles/bachelors-program",
+      "https://risd.brown.edu/",
+      "https://risd.brown.edu/admissions/apply",
+      "https://risd.brown.edu/admissions/frequently-asked-questions",
+      "https://risd.brown.edu/admissions/tuition-and-aid",
+      "https://risd.brown.edu/admissions/international-students",
+      "https://risd.brown.edu/academics/degree-combinations",
+      "https://admission.brown.edu/international"
     ],
     "verified_date": "2026-12-21"
   },
@@ -27008,11 +28842,11 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 67,
+  "verifiedCount": 70,
   "byRegion": {
     "EU": {
       "total": 39,
-      "done": 29
+      "done": 30
     },
     "UK": {
       "total": 18,
@@ -27020,7 +28854,7 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
     },
     "US": {
       "total": 28,
-      "done": 16
+      "done": 18
     },
     "TR": {
       "total": 10,
@@ -27545,8 +29379,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Almanya",
       "region": "EU",
       "official_domain": "lmu.de",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 53,
@@ -27615,8 +29449,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "cmu.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 60,
@@ -27625,8 +29459,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "risd.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 61,

@@ -1,6 +1,6 @@
 # AP–YKS Üniversite Rehberi — Faz 2 Çok-Alanlı LLM Araştırma Talimatı
 
-> **Amaç:** `ILERLEME_DURUMU.json` kuyruğundaki **#38–95 arası 58 yeni üniversiteyi** (Tam QS 2026 İlk 100 UK/Avrupa/ABD + Türkiye İlk 10; toplam 95 üniversite — 67 tamamlandı, 28 bekliyor) **yalnızca resmî web sitelerinden**, sıfır halüsinasyonla, **10 eşit alana tarafsız yaklaşarak** ve standart JSON formatında araştırmak için bağlayıcı yönergedir.
+> **Amaç:** `ILERLEME_DURUMU.json` kuyruğundaki **#38–95 arası 58 yeni üniversiteyi** (Tam QS 2026 İlk 100 UK/Avrupa/ABD + Türkiye İlk 10; toplam 95 üniversite — 70 tamamlandı, 25 bekliyor) **yalnızca resmî web sitelerinden**, sıfır halüsinasyonla, **10 eşit alana tarafsız yaklaşarak** ve standart JSON formatında araştırmak için bağlayıcı yönergedir.
 
 ---
 
@@ -196,8 +196,8 @@ Hata alınırsa **yalnızca kendi yazdığı JSON dosyasını** düzeltip yenide
 > `C:\Users\hukuk\.gemini\antigravity\scratch\ap-yks-uni-rehberi\arastirma\dossier_kit\FAZ2_LLM_TALIMATI.md` dosyasını oku. Tüm sınırlı iş, 10 alana eşit tarafsızlık, sıfır kişisel veri ve sıfır halüsinasyon kurallarına uyarak `ILERLEME_DURUMU.json` dosyasındaki sıradaki 3 `pending` üniversiteyi tek tek araştır, her birini `gelen_json/<id>.json` olarak kaydet, JSON doğrulaması yap ve 3. üniversiteden sonra durup bana rapor ver.
 
 ### 3 farklı LLM'i çakışmadan paralel çalıştırmak için (önerilen hızlı yöntem):
-- **LLM-1 (Avrupa & ABD sıradaki):** `... yalnızca #52 eu_lmu, #59 us_cmu, #60 us_risd üniversitelerini araştır...`
+- **LLM-1 (İngiltere İlk 100):** `... yalnızca #71 uk_birmingham, #72 uk_glasgow, #73 uk_leeds üniversitelerini araştır...`
 - **LLM-2 (ABD İlk 100):** `... yalnızca #86 us_caltech, #87 us_umich, #88 us_ucla üniversitelerini araştır...`
-- **LLM-3 (İngiltere İlk 100):** `... yalnızca #71 uk_birmingham, #72 uk_glasgow, #73 uk_leeds üniversitelerini araştır...`
+- **LLM-3 (İngiltere İlk 100 devam):** `... yalnızca #74 uk_southampton, #75 uk_sheffield, #76 uk_nottingham üniversitelerini araştır...`
 - **LLM-4 (Avrupa İlk 100):** `... yalnızca #77 eu_psl, #80 eu_lund, #81 eu_tcd üniversitelerini araştır...`
 *(Not: Paralel çalıştırırsanız her LLM'in yalnızca kendi ID'lerinin `gelen_json/<id>.json` dosyasını yazmasını isteyin; `ILERLEME_DURUMU.json` dosyasını en son tek seferde ben birleştirip güncellerim — böylece çakışma olmaz!)*

@@ -1,0 +1,528 @@
+{
+  "id": "us_risd",
+  "university_name": "Rhode Island School of Design (RISD)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "risd.edu",
+  "academic_year_checked": "2026-2027 (resmî COA/ücret) ve 2027 girişi (Güz 2027 ilk yıl başvuru takvimi)",
+  "qs_2026_overall": "UNVERIFIED (uzmanlaşmış sanat ve tasarım kurumu olduğu için genel QS World University Rankings sıralamasında yer almaz)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 — Art & Design: #4 dünya (ABD'de #2; kaynak: arama sonuçlarında listelenen QS özet verileri, doğrudan topuniversities.com tam tablo sayfası dinamik olduğundan bu turda ham HTML'den yeniden çekilememiştir — ayrıntı verification_gaps içinde).",
+  "programs": [
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture",
+      "ucas_or_program_code": null,
+      "degree_type": "BArch",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "5 yıllık mesleki lisans derecesi — NAAB (National Architectural Accrediting Board) akreditasyonlu (2025 ve sonrası girişliler için 150 kredi; 2024 ve öncesi için 156 kredi; bir sonraki akreditasyon ziyareti 2031)",
+        "1. sınıf zorunlu Experimental and Foundation Studies (EFS) ortak temel stüdyosu (Drawing, Design, Spatial Dynamics) sonrası 2. sınıfta bölüme geçiş yapılır",
+        "KRİTİK: Brown|RISD Dual Degree (BRDD) öğrencileri RISD Architecture (BArch) bölümünü SEÇEMEZ (resmî BRDD kuralı)",
+        "Bölümün zorunlu Academic Laptop Program kapsamındadır (2. sınıftan itibaren yüksek performanslı donanım/yazılım; toplam ~$2,000–$4,500 tahminî ek maliyet)",
+        "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir (doğrudan gözleme dayalı çizim/resim güçlü şekilde önerilir; eski RISD Assignment/Home Test kaldırılmıştır)"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/architecture/bachelors-program"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Industrial Design",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu Experimental and Foundation Studies (EFS) sonrası 2. sınıfta başlar; ~300 lisans öğrencisi; MIT Sloan, Brown, NASA ve sektör sponsorlu stüdyo iş birlikleri mevcuttur",
+        "Zorunlu Academic Laptop Program kapsamındadır (2. sınıftan itibaren 3B CAD/render uyumlu donanım/yazılım gerekir)",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur (ör. ID + Computer Science, Mechanical Engineering, Materials Engineering, Cognitive Science)",
+        "2027 girişi için transfer başvurusu KABUL ETMEMEKTEDİR (yalnız ilk yıl/freshman girişi açıktır)",
+        "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/industrial-design/bachelors-program"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Interior Architecture (Interior Studies: Adaptive Reuse)",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Toplam 126 kredi (Interior Architecture stüdyoları, seçmeliler ve HPSS/LAS/THAD Liberal Arts dersleri); mevcut yapıların uyarlanabilir yeniden kullanımı (Adaptive Reuse) odağı",
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar; zorunlu Academic Laptop Program kapsamındadır",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur (BArch'tan farklı olarak BRDD ile alınabilir; ör. Urban Studies veya Environmental Sciences ile birlikte)",
+        "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/interior-architecture/bachelors-program"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Furniture Design",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur (ör. Architecture AB, Urban Studies, Modern Culture and Media, Biology ile birlikte)",
+        "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/furniture-design/bachelors-program"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Art and Computation",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Computation, Technology and Culture (CTC) bölümü altında disiplinlerarası hesaplamalı sanat ve tasarım lisansıdır — klasik Bilgisayar Bilimi (BSc CS) veya Yazılım Mühendisliği DEĞİLDİR",
+        "1. sınıf zorunlu EFS sonrası 2–4. sınıflarda Sound BFA öğrencileriyle ortak çekirdek stüdyolar: programlama/kaynak kod yazımı, yazılım/donanım üretimi, etkileşim (HCI), ağlar, simülasyon, algoritmik estetik ve dijital üretim",
+        "İleri düzey saf Bilgisayar Bilimi / Mühendislik eğitimi isteyen adayların Brown|RISD Dual Degree (BRDD) veya Brown çapraz ders kaydına (cross-registration) yönelmesi gerekir",
+        "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/art-computation/curriculum"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Graphic Design",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar; ~150 lisans öğrencisi; tipografi, iletişim kuramı, görsel sistemler, UX/web, basılı ve 3B ortamlar",
+        "Zorunlu Academic Laptop Program kapsamındadır",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/graphic-design/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film / Animation / Video",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar; ~150 lisans öğrencisi; 3. sınıftan itibaren live action, animation veya open media uzmanlaşması",
+        "16mm/35mm film, stop-motion/kukla animasyon, kurgu, ses miksajı ve CGI olanakları; son yıl kamuya açık Mayıs film festivalinde bitirme projesi",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir (mp4/mov desteklenir)"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/film-animation-video/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Illustration",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur (ör. Computer Science, Anthropology, Comparative Literature, Environmental Sciences ile)",
+        "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/illustration/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Painting",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "2027 girişi için transfer başvurusu KABUL ETMEMEKTEDİR (yalnız ilk yıl/freshman girişi açıktır)",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/painting/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Photography",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/photography/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Printmaking",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/printmaking/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sculpture",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/sculpture/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Apparel Design",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur (ör. Materials Engineering veya Environmental Studies ile)",
+        "Başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/apparel-design/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Ceramics",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/ceramics/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Glass",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/glass/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Jewelry + Metalsmithing",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/jewelry-metalsmithing/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Textiles",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "1. sınıf zorunlu EFS sonrası 2. sınıfta başlar",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/textiles/bachelors-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sound",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Computation, Technology and Culture (CTC) bölümü altında; 2–4. sınıflarda Art and Computation BFA ile ortak çekirdek stüdyolar alır",
+        "3B ses tasarımı, ses sentezi/sinyal işleme programlaması, modüler sentezleyiciler, gömülü platformlar, HCI işitsel arayüzleri ve ses sanatı odağı",
+        "Brown|RISD Dual Degree (BRDD) kapsamında uygundur; başvuruda 12–20 güncel çalışmalık SlideRoom portfolyosu gerekir"
+      ],
+      "official_program_url": "https://www.risd.edu/academics/sound/curriculum"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": true,
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "not_required",
+    "minimum_gpa_percent": "UNVERIFIED (resmî kabul sayfasında sabit asgari lise not ortalaması yüzdesi yayımlanmamaktadır; bütüncül/holistic değerlendirme uygulanır)",
+    "details": "Türk MEB lise diploması (onaylı İngilizce çevirisi ve mümkünse okul profili/school profile ile) doğrudan ilk yıl (freshman) başvurusu için geçerlidir; YKS (TYT/AYT) zorunlu değildir. Uluslararası ve ABD içi tüm adaylar aynı başvuru şartlarına tabidir. 1. sınıfın tamamı RISD bünyesindeki zorunlu Experimental and Foundation Studies (EFS) ortak temel yılı olarak okutulur (isteğe bağlı bir dönemlik RISD First Year in Florence programı da mevcuttur; 18 yaş koşulu vardır ve BRDD öğrencilerine açık değildir). Başvuru öncesinde üniversite düzeyinde 21'den fazla kredi tamamlamış adaylar ilk yıl adayı olarak başvuramaz (transfer statüsündedir); daha önce lisans diploması almış adaylar lisans programına başvuramaz."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_for_admission_credit_liberal_arts_only",
+    "min_ap_count": "Kabul için zorunlu asgari AP sayısı yoktur",
+    "min_ap_scores": "4 veya 5 (kredi muafiyeti için; 3 kabul edilmez)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "AP Art and Design: 2-D Art and Design (STÜDYO kredisi verilmez)",
+      "AP Art and Design: 3-D Art and Design (STÜDYO kredisi verilmez)",
+      "AP Art and Design: Drawing (STÜDYO kredisi verilmez)",
+      "AP English Language and Composition (Registrar resmî tablosunda YOK; yalnız AP English Literature and Composition LAS 8600 olarak kabul edilir)",
+      "AP Seminar (Registrar resmî tablosunda YOK — kredi verilmez)",
+      "AP Research (Registrar resmî tablosunda YOK — kredi verilmez)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "RISD Registrar (registrar.risd.edu/enrollment/transfer-credits) resmî politikasına göre lisans öğrencileri kayıt sonrası toplam en fazla 12 kredi transfer edebilir; bunun en fazla 9 kredisi sınav kredilerinden (AP 4–5, A-Level C+, IB HL 5–7) ve en fazla 6 kredisi Liberal Arts dağılım şartına yönelik olabilir. Kabul edilen her AP sınavı 3 kredi verir ve YALNIZCA Liberal Arts seçmeli eşdeğerine sayılır: HPSS 8600 (African American Studies, Macroeconomics, Microeconomics, European History, US Gov, Comparative Gov, Human Geography, Psychology, US History, World History), THAD 8600 (Art History), LAS 8600 (English Literature & Composition, Latin, Spanish Literature), LAEL 8600 (Biology, Calculus AB, Calculus BC, Chemistry, Chinese, Computer Science A, Computer Science Principles, Environmental Science, French, German, Italian, Japanese, Music Theory, Precalculus, Physics 1, Physics 2, Physics B, Physics C: E&M, Physics C: Mechanics, Spanish Language, Statistics). Hiçbir AP veya IB sınavı stüdyo/bölüm (Studio) kredisi sağlamaz. BRDD öğrencileri AP/IB kredileriyle mezuniyet süresini (10 dönem) kısaltamaz."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-OPTIONAL (tüm ABD içi ve uluslararası adaylar için isteğe bağlıdır). Göndermek isteyenler için superscore uygulanır (SAT kurum kodu: 3726; ACT kurum kodu: 003812). Resmî ortak veri seti (Common Data Set) RISD sitesinde kamuya açık yayımlanmadığından güncel orta %50 SAT/ACT aralığı UNVERIFIED olarak işaretlenmiştir. İstisna: SAT Reading & Writing ≥600 veya ACT English ≥25 VE Reading ≥25 skoru İngilizce yeterlik şartını karşılamak için kullanılabilir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "RISD Assignment (eski Home Test)",
+        "modules_or_topics": "Kaldırılmıştır (DISCONTINUED) — tarihî 'bisiklet çizimi' vb. özel sınav sorusu artık istenmemektedir (2022-23 döngüsünden itibaren yürürlükten kalkmıştır; 2027 başvuru gereksinimleri sayfasında ve RISD_app_tips_2026.pdf rehberinde yer almamaktadır).",
+        "test_dates": "Uygulanmaz",
+        "applies_to_programs": "Hiçbiri"
+      },
+      {
+        "exam_name": "SlideRoom Portfolyo Değerlendirmesi",
+        "modules_or_topics": "12–20 güncel çalışma örneği (en fazla 3 slayt süreç/araştırma/eskiz çalışması olabilir); doğrudan gözleme dayalı çizim/resim güçlü önerilir; yapay zekâ (AI) araçları kullanıldıysa süreç ve araçların açıkça beyanı zorunludur.",
+        "test_dates": "ED: 1 Kasım | RD: 20 Ocak",
+        "applies_to_programs": "Tüm 18 lisans programı (BFA ve BArch)"
+      }
+    ],
+    "interview_required": "Gerekmez (lisans kabulünde zorunlu mülakat yoktur)."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizceyi ikinci dil olarak konuşan tüm adaylar (ABD vatandaşları dahil) şu sınavlardan birini sunmalıdır: TOEFL iBT yeni 1–6 ölçeği en az 5 (önceki 0–120 ölçeğinde 93; TOEFL MyBest ve TOEFL Home Edition kabul edilir) | IELTS Academic en az 7.0 (IELTS UKVI kabul edilir; IELTS UKVI General KABUL EDİLMEZ) | Duolingo English Test (DET) en az 120. Alternatif olarak test-optional olmasına rağmen SAT Reading & Writing ≥600 veya ACT English ≥25 ve Reading ≥25 skoru da İngilizce yeterlik şartını sağlar. Skor iletim süresi: TOEFL/IELTS ~3 hafta, Duolingo ~4 gün.",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": null,
+    "notes": "Resmî muafiyet kuralı (risd.edu/admissions/first-year/international-applicants): Eğitim dili İngilizce olan bir ortaöğretim kurumundan mezun olan VE ESL/ELL/ENL dersi almaksızın kesintisiz en az 3 tam zamanlı yıl İngilizce eğitim almış adaylar için dil sınavı muafiyet talebinde bulunulabilir ('may be waived'). Bu muafiyet otomatik değildir; başvuru gönderildikten sonra aday portalındaki (applicant portal) muafiyet formu doldurularak Admissions Office onayına sunulmalıdır. İngilizce eğitim veren özel Türk liselerinden mezun adaylar bu şartları belgelendirdikleri takdirde muafiyet başvurusu yapabilir."
+  },
+  "application_process": {
+    "portal": "Common Application ($60 iade edilmeyen başvuru ücreti) + SlideRoom (risdadmissions.slideroom.com; $10 iade edilmeyen portfolyo yükleme ücreti — Common App başlatılmadan SlideRoom hesabı açılamaz). Ücret muafiyeti (fee waiver) Common App üzerinden veya admissions@risd.edu e-postasıyla talep edilebilir. Brown|RISD Dual Degree (BRDD) adayları hem Brown hem RISD'ye ayrı ayrı Common App başvurusu yapmalı ve aynı BRDD ek makalesini her iki başvuruya da eklemelidir.",
+    "deadlines": [
+      {
+        "round": "Early Decision (ED — bağlayıcı)",
+        "date": "1 Kasım (2026)",
+        "note": "Kararlar Aralık ortasında açıklanır. Bağlayıcıdır; başka bir okulda ED/SCEA/REA başvurusu yapılamaz. ED reddi sonrası aynı yıl RD'ye yeniden başvurulamaz. BRDD adayları aynı anda hem Brown hem RISD'ye ED başvurusu YAPAMAZ (yalnızca birine ED, diğerine RD)."
+      },
+      {
+        "round": "Early Decision (ED) Finansal Yardım Formu",
+        "date": "15 Kasım 2026",
+        "note": "Uluslararası öğrenciler dahil RISD Institutional Financial Aid Form son tarihi (Ekim 2026'da portalda açılır)."
+      },
+      {
+        "round": "Brown|RISD Dual Degree (BRDD) — Brown RD",
+        "date": "5 Ocak 2027",
+        "note": "BRDD için Brown başvurusu ve ortak BRDD ek makalesi son tarihi."
+      },
+      {
+        "round": "Regular Decision (RD) ve BRDD — RISD RD",
+        "date": "20 Ocak 2027",
+        "note": "RISD lisans başvurusu ve SlideRoom portfolyosu son tarihi. RISD kararları Mart ortasında; BRDD ortak kararları Mart sonu / Nisan başında (Brown karar mektubuyla birlikte) açıklanır."
+      },
+      {
+        "round": "Regular Decision (RD) Finansal Yardım Formu",
+        "date": "25 Ocak 2027",
+        "note": "Uluslararası öğrenciler dahil RISD Institutional Financial Aid Form son tarihi."
+      },
+      {
+        "round": "Transfer Başvurusu / Finansal Yardım (bilgi notu)",
+        "date": "1 Mart 2027 / 15 Mart 2027",
+        "note": "2027 girişinde Painting ve Industrial Design transfer başvurusu kabul edilmemektedir; BRDD'ye transfer kabulü yoktur."
+      },
+      {
+        "round": "BRDD Kayıt Onayı (Commitment)",
+        "date": "1 Mayıs 2027",
+        "note": "BRDD öğrencileri için depozito gerekmez."
+      }
+    ],
+    "reference_letters_count": "1 adet zorunlu, en fazla 3 adet gönderilebilir (Common Application üzerinden davet edilir; sanat veya akademik başarıyı ilk elden bilen öğretmen/danışman/profesyonel).",
+    "essays_or_personal_statement": "Common Application kişisel makalesi (en fazla 650 kelime). BRDD adayları buna EK olarak aynı ortak BRDD ek makalesini (Brown + RISD disiplinlerarası bütünleşme ve topluluğa katkı sorusu) hem Brown hem RISD başvurularına yüklemelidir (kişisel makalenin yerine geçmez).",
+    "portfolio_or_maker_supplement": "ZORUNLU SlideRoom portfolyosu (12–20 güncel çalışma). Herhangi bir medya kullanılabilir; çoğunluğu bitmiş iş olmalıdır (bir miktar devam eden iş kabul edilir). Doğrudan gözleme dayalı çizim/resim güçlü biçimde önerilir. Araştırma/eskiz/hazırlık çalışması en fazla 3 slaytla sınırlıdır. Önerilen formatlar: jpeg, png, gif, mp4, mov (72–150 dpi, uzun kenar ≤2000 px; Google Drive ve zip önerilmez). Yapay zekâ (AI) politikası: RISD etik AI kullanımını benimser; AI ile oluşturulan veya AI destekli her çalışmada kullanılan süreç ve araçların açıkça anlatılması ve SlideRoom içinde beyan edilmesi zorunludur. Ortak (collaborative) çalışmalarda adayın kendi katkısı ve diğer sanatçılar belirtilmelidir. Tarihi 'RISD Assignment' (Home Test) kaldırılmıştır.",
+    "required_documents_checklist": [
+      "Common Application başvurusu ($60 iade edilmeyen ücret veya onaylı fee waiver)",
+      "Common Application kişisel makalesi (en fazla 650 kelime)",
+      "SlideRoom çevrimiçi portfolyo — 12–20 güncel çalışma + AI/ortak çalışma beyanı ($10 iade edilmeyen ücret; Common App başlatıldıktan sonra erişilir)",
+      "Resmî lise transkripti (tüm lise dönemi, son not dönemine kadar; İngilizce değilse onaylı İngilizce çeviri + mümkünse school profile)",
+      "1–3 adet tavsiye mektubu (Common App üzerinden; en az 1 zorunlu)",
+      "İngilizce yeterlik skoru: TOEFL iBT ≥5 (eski ≥93) / IELTS Academic ≥7.0 / Duolingo ≥120 / SAT R&W ≥600 / ACT E≥25 & R≥25 — VEYA aday portalı üzerinden muafiyet formu (3+ ardışık yıl ESL/ELL/ENL'siz İngilizce eğitim)",
+      "İsteğe bağlı (test-optional): SAT (kod 3726) veya ACT (kod 003812) skorları",
+      "Uluslararası finansal yardım isteniyorsa: RISD Institutional Financial Aid Form (Ekim 2026'da portalda açılır; ED: 15 Kasım 2026, RD: 25 Ocak 2027 — CSS Profile KULLANILMAZ)",
+      "Yalnız BRDD adayları için: Brown Common App başvurusu + Brown ekleri + aynı ortak BRDD ek makalesi (Brown RD: 5 Ocak 2027; Brown Visual Art Supplement isteğe bağlı önerilir)",
+      "Yalnız kabul sonrası kayıt aşamasında: F-1 vize için I-20 başvurusu ve finansal yeterlik belgesi (başvuru sırasında GÖNDERİLMEZ)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 resmî öğrenim ücreti (yurt içi ve uluslararası aynıdır): $66,460/yıl ($33,230/dönem) + Activity Fee $308/yıl + Academic & Technology Fee $908/yıl (toplam zorunlu öğrenim ve harç: $67,676/yıl). [2025-2026 karşılaştırma: öğrenim $63,966, toplam COA $90,436]. 2027-2028 kesin rakamları henüz yayımlanmamıştır (UNVERIFIED). Not: Brown|RISD Dual Degree (BRDD) öğrencileri en az 10 dönem boyunca Brown ücretlerini öder (Brown 2026-27 tahmini COA: ~$99,994/yıl; öğrenim $74,568 + ücret $3,084 + yurt $10,710 + yemek $8,754 + kişisel $2,878).",
+    "annual_tuition_eu": "Yurt içi ve uluslararası ayrımı yoktur (tüm öğrenciler $66,460/yıl öğrenim ücreti öder).",
+    "estimated_annual_living_cost": "2026-2027 resmî tahmini yıllık giderler (sfs.risd.edu/financial-aid/undergraduate/cost-of-attendance): Barınma/Housing $10,750 + Yemek/Food $7,450 + Kitap ve atölye/sanat malzemeleri $3,400 + Kişisel giderler $2,800 + Ulaşım/Travel $1,700 = $26,100 ek kalemler. TOPLAM 2026-2027 tahmini Cost of Attendance (COA): $93,776/yıl ($46,888/dönem). ZORUNLU EK KALEMLER: (1) Öğrenci sağlık sigortası (2026-27 UnitedHealthcare / University Health Plans): $2,657/yıl (ABD tabanlı eşdeğer sigorta yoksa zorunlu — muafiyet son tarihi 8 Ağustos; sigorta eklendiğinde toplam ~ $96,433/yıl). (2) Academic Laptop Program (Architecture, Industrial Design, Interior Architecture, Graphic Design vb. bölümlerde 2. sınıftan itibaren zorunlu): donanım+yazılım ~$2,000–$4,500 (tek seferlik/bölüme göre). (3) İlk yıl yurt ve yemek zorunlu paketi (2025-26 örnek: ortak oda $8,638/dönem, tek oda $9,834/dönem).",
+    "visa_blocked_account_or_proof": "F-1 öğrenci vizesi için I-20 belgesi yalnızca kabul edilip kayıt kararı verildikten sonra aday portalı üzerinden istenir (başvuru sırasında gönderilmez). Ardından SEVIS I-901 ücreti ödenir ve ABD konsolosluk mülakatına girilir. (BRDD öğrencilerinin vize/I-20 süreçleri Brown ISSS tarafından yürütülür.) Not: Bir dönemlik First Year in Florence seçeneği için ayrıca İtalya öğrenci vizesi gerekir.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "RISD Institutional Need-Based Scholarship (The RISD Promise)",
+        "coverage": "İhtiyaca dayalı (need-based) kurumsal burs — tüm ihtiyacın %100 karşılanacağı garanti edilmez ('should not be assumed that financial aid offers will meet full financial need'). 4 yıllık BFA için en fazla 8 dönem, 5 yıllık BArch için en fazla 10 dönem boyunca yenilenir ve öğrenim ücreti artışlarına orantılı yükselir.",
+        "criteria": "Uluslararası öğrenciler (T.C. vatandaşları dahil) başvurabilir. CSS Profile KULLANILMAZ; RISD'nin kendi Institutional Financial Aid Form'u (aday portalı) doldurulmalıdır. KRİTİK KİLİT: Burs başvurusu YALNIZCA ilk kabul aşamasında yapılır; kabul sonrası sonraki yıllarda RISD bursu için yeniden başvuru hakkı YOKTUR ('There is not an opportunity to reapply for a RISD scholarship/fellowship').",
+        "deadline": "ED: 15 Kasım 2026 | RD: 25 Ocak 2027"
+      },
+      {
+        "name": "Brown|RISD Dual Degree (BRDD) — Brown Financial Aid & The Brown Promise",
+        "coverage": "Yalnız BRDD'ye kabul edilen öğrenciler (~15 öğrenci/yıl) için: Brown oranları ve Brown burs politikası geçerlidir; kanıtlanmış ihtiyacın %100'ü karşılanır, kredisi olmayan hibe (The Brown Promise) ve 5 yıl (10 dönem) boyunca yenilenebilirlik sağlanır (her yıl yenileme başvurusu gerekir).",
+        "criteria": "Yalnızca BRDD kabulü (hem Brown hem RISD'den ayrı ayrı kabul + BRDD ortak komitesi onayı; BArch hariç). Brown ilk yıl kabulü uluslararası öğrenciler dahil NEED-BLIND'dır. Yalnız RISD'ye kabul edilirse RISD burs kuralları geçerlidir. Liyakat (merit) bursu yoktur.",
+        "deadline": "Brown ve RISD finansal yardım son tarihleri (her iki kuruma ayrı başvuru)"
+      },
+      {
+        "name": "Özel / Uluslararası Öğrenci Kredileri (ABD Kefil Şartı)",
+        "coverage": "Eğitim maliyetini tamamlama amaçlı özel eğitim kredileri.",
+        "criteria": "RISD Eylül 2026 Hak ve Sorumluluklar PDF belgesine göre uluslararası öğrenciler özel kredi alabilmek için ABD vatandaşı veya daimi oturum sahibi (permanent resident) kefil (cosigner) göstermek zorundadır.",
+        "deadline": "Dönem başı öncesi"
+      },
+      {
+        "name": "Standalone Liyakat (Merit) Bursu Notu",
+        "coverage": "RISD'nin kendi sayfalarında uluslararası ilk yıl öğrencilerine yönelik ayrı bir tam/rekabetçi merit bursu programı bulunmamaktadır (National YoungArts $10,000+ ödülü yalnız 2 ABD içi öğrenciye verilir).",
+        "criteria": "Uluslararası adaylara uygulanmaz.",
+        "deadline": "Uygulanmaz"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "RISD ve Brown Üniversitesi ortaklığıyla sunulan Master of Arts in Design Engineering (MADE) yüksek lisans programı, tasarım ile mühendisliği birleştiren ortak bir köprü niteliğindedir. Ayrıca RISD öğrencileri 2. sınıftan itibaren Brown derslerine ücretsiz çapraz kayıt (cross-registration) yaparak fen, mühendislik, ekonomi, bilgisayar bilimi veya beşeri bilim dersleri alabilir.",
+  "fit_by_field": {
+    "cs_software": "Klasik BSc Computer Science veya Software Engineering lisansı RISD'de YOKTUR. Ancak yeni CTC bölümü altındaki Art and Computation (BFA) yaratıcı kodlama, yazılım/donanım üretimi, etkileşim (HCI) ve simülasyon sunar. Saf CS için Brown|RISD Dual Degree (BRDD — CS ScB/AB + RISD BFA) veya Brown çapraz ders kaydı gerekir.",
+    "core_engineering": "Bağımsız mühendislik (Makine, Elektrik-Elektronik, Havacılık, Malzeme, Mekatronik) lisansı YOKTUR. Yalnız Brown|RISD Dual Degree (BRDD) üzerinden Brown School of Engineering (ör. Mechanical/Computer/Materials Engineering ScB) ile çift derece olarak birleştirilebilir.",
+    "design_3d_modeling": "DÜNYA ZİRVESİ (QS Subject 2026 Art & Design #4): 5 yıllık NAAB akreditasyonlu BArch Architecture (150 kredi; BRDD'ye KAPALI!), BFA Industrial Design (~300 öğrenci, 2027 transfer kapalı), BFA Interior Architecture (Adaptive Reuse, 126 kredi) ve BFA Furniture Design. 1. sınıf zorunlu EFS stüdyo temeli ve zorunlu laptop programıyla olağanüstü güçlüdür.",
+    "biomedical_bioeng": "Bağımsız Biyomedikal/Biyomühendislik lisansı yoktur (Nature Lab ve biyotasarıma yönelik seçmeliler mevcuttur). Biyomühendislik ancak BRDD ile Brown üzerinden mümkündür.",
+    "molecular_compbio": "Bağımsız Moleküler Biyoloji, Genetik, Kimya, Fizik veya Biyoinformatik lisansı yoktur (yalnız Liberal Arts seçmelileri ve Nature–Culture–Sustainability Studies konsantrasyonu; temel bilim için BRDD/Brown).",
+    "medicine_health": "Tıp, Diş Hekimliği, Eczacılık veya Sağlık Bilimleri lisansı yoktur (BRDD öğrencileri Brown'ın 8 yıllık PLME programına da başvuramaz).",
+    "econ_business_finance": "Ekonomi, İşletme veya Finans lisansı yoktur (Industrial Design son sınıfta mesleki/ticari uygulama dersleri bulunur; tam derece için BRDD/Brown).",
+    "law_ir_politics": "Hukuk, Siyaset Bilimi veya Uluslararası İlişkiler lisansı yoktur (Liberal Arts altında HPSS 'Politics and Policy' konsantrasyonu/minor seçeneği vardır; tam derece için BRDD/Brown).",
+    "psychology_cogsci": "Psikoloji, Sinirbilim veya Bilişsel Bilimler lisansı yoktur (HPSS 'Mind, Self and Behavior' konsantrasyonu ve BRDD kapsamında Industrial Design + Brown Cognitive Science/Neuroscience kombinasyonları popülerdir).",
+    "humanities_arts_media": "DÜNYA ZİRVESİ (QS Subject 2026 Art & Design #4): Graphic Design, Film/Animation/Video, Illustration, Painting (2027 transfer kapalı), Photography, Printmaking, Sculpture, Apparel Design, Ceramics, Glass, Jewelry + Metalsmithing, Textiles ve Sound BFA olmak üzere 13 seçkin program; ayrıca lisans eğitiminin 1/3'ü Liberal Arts derslerinden (HPSS, LAS, THAD, NCSS) oluşur."
+  },
+  "general_notes": {
+    "advantages": [
+      "Sanat ve tasarım alanında dünya zirvesi: QS World University Rankings by Subject 2026 Art & Design #4 (ABD #2); 18 ayrı lisans programı (17 BFA + 1 NAAB 5 yıllık BArch)",
+      "Zorunlu 1. sınıf Experimental and Foundation Studies (EFS) ortak stüdyosu (Drawing, Design, Spatial Dynamics) güçlü görsel-mekânsal temel kazandırır; 1/3 Liberal Arts zorunluluğu entelektüel derinlik sağlar",
+      "Brown Üniversitesi komşuluğu: 2. sınıftan itibaren ücretsiz çapraz ders kaydı (cross-registration), Brown kütüphaneleri ve tesisleri; seçkin Brown|RISD Dual Degree (BRDD — ~15 öğrenci/yıl, 5 yıl, Brown NEED-BLIND ve %100 ihtiyaç karşılama)",
+      "Eski tarihî 'RISD Assignment' (Home Test) kaldırılmıştır; test-optional (SAT/ACT isteğe bağlı) uygulanır; İngilizce eğitim veren özel Türk liseleri için 3+ yıl ESL'siz eğitim şartıyla portal üzerinden dil muafiyeti talep edilebilir",
+      "SlideRoom AI politikası şeffaf ve çağdaştır (etik AI kullanımı kabul edilir, süreç ve araçların beyanı şarttır); RISD Promise ile kabul anında verilen burs her yıl öğrenim artışına orantılı yenilenir",
+      "Art and Computation BFA ve Sound BFA (CTC bölümü) ile hesaplamalı sanat/kodlama/HCI alanında güçlü çağdaş seçenekler sunar"
+    ],
+    "risks_and_traps": [
+      "ÇOK YÜKSEK MALİYET ($93,776/yıl + sigorta!): 2026-27 tahmini COA $93,776; sağlık sigortası ($2,657) eklendiğinde ~$96,433/yıl (2. sınıftan itibaren zorunlu laptop/yazılım ~$2,000–$4,500 hariç!). 5 yıllık BArch için toplam brüt maliyet $480,000+ düzeyindedir",
+      "ULUSLARARASI FİNANSAL YARDIM KİLİDİ VE GARANTİSİZLİĞİ: RISD bursu yalnızca kabul anında istenir (sonraki yıllarda yeniden başvuru HAKKI YOKTUR); tüm ihtiyacın %100 karşılanacağı garanti edilmez; uluslararası özel kredi için ABD kefili (cosigner) şarttır; CSS Profile KULLANILMAZ (kendi portal formu doldurulur!)",
+      "BRDD + ARCHITECTURE (BArch) YASAĞI: RISD'nin 5 yıllık BArch Mimarlık programı Brown|RISD Dual Degree (BRDD) ile BİRLEŞTİRİLEMEZ! Ayrıca BRDD'de iki okula birden Early Decision (ED) başvurusu yasaktır",
+      "AP STÜDYO KREDİSİ YOK: AP Art & Design (2D/3D/Drawing) stüdyo kredisi VERMEZ; AP Seminar, AP Research ve AP English Language kabul edilmez; tüm sınav kredileri toplamda max 9 kredi (yalnız Liberal Arts seçmelisi) ile sınırlıdır",
+      "UZMANLAŞMIŞ KURUM SINIRI: CS/Mühendislik, Biyomedikal, Moleküler Biyoloji, Tıp, Ekonomi/İşletme, Hukuk/Siyaset ve Psikoloji alanlarında bağımsız lisans yoktur; bu alanlar yalnız BRDD veya Brown çapraz dersleriyle desteklenebilir",
+      "ED BAĞLAYICILIĞI VE TRANSFER KISITI: ED reddi sonrası aynı yıl RD'ye başvurulamaz; 2027 girişinde Industrial Design ve Painting transfer kabul etmemektedir"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre RISD hedefleyen adaylar için L11–L12 stratejisi: (1) Kabulün belirleyici unsuru 12–20 güncel çalışmalık SlideRoom portfolyosudur — özellikle doğrudan gözleme dayalı çizim/resim, kavramsal araştırma ve en fazla 3 süreç/eskiz slaydına L10–L12 boyunca sistemli zaman ayırın (AI kullandıysanız süreci belgeleyin). (2) AP derslerini stüdyo muafiyeti beklentisiyle DEĞİL, Liberal Arts seçmeli kredisi (en fazla 9 sınav kredisi; 4–5/5 puan) ve özellikle BRDD/Brown hedefliyorsanız akademik rekabetçilik için seçin: AP Art History (THAD 8600), AP English Literature (LAS 8600 — English Language sayılmaz!), AP Calculus AB/BC, AP Physics/CS/Bio/Chem veya HPSS dersleri (Micro/Macro Econ, Euro/World/US History, Psychology) en verimli seçimlerdir; AP Art & Design dersleri portfolyo üretimi için faydalıdır ancak RISD'de KREDİ VERMEZ; AP Seminar ve Research kabul edilmez. (3) İngilizce yeterlik için L11 sonu / L12 başında TOEFL iBT (yeni ≥5 / eski ≥93), IELTS Academic (≥7.0) veya Duolingo (≥120) hazırlığı yapın (ya da 3+ ardışık yıl ESL/ELL/ENL'siz İngilizce eğitim kanıtıyla portal muafiyetini teyit edin). (4) Yalnız mimarlık/3B tasarım/sanat/medya değil, aynı zamanda CS, mühendislik, ekonomi, hukuk, tıp veya psikoloji gibi alanları da açık tutan adaylar tek başına RISD yerine BRDD (Brown RD 5 Ocak + RISD RD 20 Ocak; BArch HARİÇ!) stratejisini veya diğer çok-fakülteli ABD/Avrupa okullarını birlikte planlamalıdır. (5) Bütçe ve burs takvimini (ED: 15 Kas, RD: 25 Oca — tek seferlik RISD Institutional Financial Aid Form!) asla kaçırmayın; kabul sonrası burs başvurusu yapılamaz."
+  },
+  "verification_gaps": [
+    "QS World University Rankings by Subject 2026 Art & Design #4 sırası arama sonuçlarındaki QS özet verilerinden doğrulanmıştır; topuniversities.com tam tablo sayfası dinamik/JS korumalı olduğundan bu turda ham HTML üzerinden doğrudan kontrol edilememiştir. Genel QS sıralaması uzmanlaşmış sanat/tasarım kurumu nedeniyle mevcut değildir.",
+    "2027-2028 kesin Cost of Attendance (COA) ve öğrenim ücreti henüz RISD Student Financial Services tarafından yayımlanmamıştır; dosyada güncel resmî 2026-2027 COA ($93,776/yıl + $2,657 sağlık sigortası) ve 2025-2026 karşılaştırma verisi ($90,436) kullanılmıştır.",
+    "RISD resmî web sitesinde geleneksel Common Data Set (CDS) PDF belgesi kamuya açık listelenmediğinden kesin kabul oranı (acceptance rate), uluslararası öğrenci kabul/burs oranları, ortalama uluslararası hibe tutarı ve test gönderenlerin orta %50 SAT/ACT aralıkları resmî birincil sayfadan doğrulanamamıştır (UNVERIFIED).",
+    "Resmî risd.edu finansal yardım metinleri 'financial aid offers should not be assumed to meet full financial need' ve 'awarded based on financial need at the time of admission' ifadelerini kullanmakta, ancak uluslararası kabullerde 'need-aware' kelimesini bu sayfalarda birebir geçirmemektedir (Brown BRDD için need-blind + %100 ihtiyaç karşılama doğrudan doğrulanmıştır).",
+    "Tarihî RISD Assignment (Home Test) uygulamasının 2027 gereksinimlerinde ve RISD_app_tips_2026.pdf rehberinde tamamen kaldırıldığı doğrulanmıştır; kesin kaldırılış yılı (2022/23) arama sonuçlarında ikincil kaynaklarda geçtiği için birincil risd.edu basın duyurusuyla ayrıca teyit edilmelidir.",
+    "Academic Laptop Program donanım/yazılım maliyet aralığı ($2,000–$4,500) ve bölüm bazlı güncel model şartnameleri Freshservice portalında (risd.freshservice.com/support/solutions/articles/18000020560) JS/giriş korumalı olduğundan doğrudan okunamamış, arama özeti (risd.coursedog.com) üzerinden aktarılmıştır.",
+    "On-campus housing rates sayfasında (students.risd.edu/living-risd/residence-life/housing-rates) en güncel listelenen ayrıntılı oda fiyatları 2025-2026 dönemine aittir (2026-27 SFS COA toplam barınma tahmini $10,750 ve yemek $7,450 olarak doğrulanmıştır).",
+    "Türk MEB lise diploması için kesin asgari not ortalaması yüzdesi yayımlanmamaktadır (bütüncül değerlendirme). 2027 sonrası başvuru döngülerinde ücret, AI politikası, TOEFL 1–6 ölçeği ve BRDD kuralları yeniden kontrol edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.risd.edu/admissions/first-year",
+    "https://www.risd.edu/admissions/first-year/apply-risd",
+    "https://www.risd.edu/admissions/first-year/portfolio-preparation",
+    "https://www.risd.edu/admissions/first-year/international-applicants",
+    "https://www.risd.edu/admissions/first-year/financing-your-education",
+    "https://www.risd.edu/admissions/first-year/eligibility",
+    "https://www.risd.edu/admissions/first-year/risd-first-year-in-florence",
+    "https://admissions.risd.edu/RISD_app_tips_2026.pdf",
+    "https://risdadmissions.slideroom.com/",
+    "https://sfs.risd.edu/financial-aid/undergraduate-financial-aid",
+    "https://sfs.risd.edu/financial-aid/international",
+    "https://sfs.risd.edu/financial-aid/undergraduate/cost-of-attendance",
+    "https://sfs.risd.edu/financial-aid/undergraduate/apply-for-aid",
+    "https://sfs.risd.edu/financial-aid/undergraduate/aid-resources",
+    "https://sfs.risd.edu/student-accounts/insurance",
+    "https://sfs.risd.edu/disclosures",
+    "https://sfs.risd.edu/right-to-know",
+    "https://sfs.risd.edu/sites/default/files/2026-09/Rights%20and%20Responsibilities%20of%20Financial%20Aid%20September%202026.pdf",
+    "https://students.risd.edu/living-risd/residence-life/housing-rates",
+    "https://students.risd.edu/living-risd/international-student-scholar-affairs/f1-newly-admitted-students",
+    "https://registrar.risd.edu/enrollment/transfer-credits",
+    "https://registrar.risd.edu/registration/cross-registration/risd",
+    "https://risd.coursedog.com/academic-policies/transfer-credits",
+    "https://www.risd.edu/academics/undergraduate-study",
+    "https://www.risd.edu/academics/experimental-and-foundation-studies",
+    "https://www.risd.edu/academics/liberal-arts",
+    "https://www.risd.edu/academics/computation-technology-culture",
+    "https://www.risd.edu/academics/risd-brown-programs-and-opportunities",
+    "https://www.risd.edu/academics/design-engineering",
+    "https://www.risd.edu/academics/architecture/bachelors-program",
+    "https://www.risd.edu/academics/architecture/accreditation",
+    "https://www.risd.edu/academics/industrial-design/bachelors-program",
+    "https://www.risd.edu/academics/interior-architecture/bachelors-program",
+    "https://www.risd.edu/academics/furniture-design/bachelors-program",
+    "https://www.risd.edu/academics/art-computation/curriculum",
+    "https://www.risd.edu/academics/sound/curriculum",
+    "https://www.risd.edu/academics/graphic-design/bachelors-program",
+    "https://www.risd.edu/academics/film-animation-video/bachelors-program",
+    "https://www.risd.edu/academics/illustration/bachelors-program",
+    "https://www.risd.edu/academics/painting/bachelors-program",
+    "https://www.risd.edu/academics/photography/bachelors-program",
+    "https://www.risd.edu/academics/printmaking/bachelors-program",
+    "https://www.risd.edu/academics/sculpture/bachelors-program",
+    "https://www.risd.edu/academics/apparel-design/bachelors-program",
+    "https://www.risd.edu/academics/ceramics/bachelors-program",
+    "https://www.risd.edu/academics/glass/bachelors-program",
+    "https://www.risd.edu/academics/jewelry-metalsmithing/bachelors-program",
+    "https://www.risd.edu/academics/textiles/bachelors-program",
+    "https://risd.brown.edu/",
+    "https://risd.brown.edu/admissions/apply",
+    "https://risd.brown.edu/admissions/frequently-asked-questions",
+    "https://risd.brown.edu/admissions/tuition-and-aid",
+    "https://risd.brown.edu/admissions/international-students",
+    "https://risd.brown.edu/academics/degree-combinations",
+    "https://admission.brown.edu/international"
+  ],
+  "verified_date": "2026-12-21"
+}
