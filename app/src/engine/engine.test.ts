@@ -12,6 +12,7 @@ import { validateCoursePlan } from './ruleValidator';
 import { ALL_PATHWAYS, evaluateAllPathways } from './pathwayEvaluator';
 import { analyzeYksGaps, buildTwoYearTimeline } from './riskAndYksAnalyzer';
 import { buildPlanSensitivityReport } from './sensitivityAnalyzer';
+import { getFieldQuickGuide, lookupUniversityField } from './reverseLookup';
 import { COMMUNITY_PATHWAYS } from '../data/communityPathways.generated';
 import { DOSSIER_PROGRESS, VERIFIED_DOSSIERS, VERIFIED_DOSSIERS_BY_ID } from '../data/verifiedDossiers.generated';
 
@@ -142,5 +143,19 @@ describe('AP–YKS Üniversite Rehberi — Genel Kural & Topluluk Motoru', () =>
     const calcBc = sens.find((r) => r.grade === 'L11' && r.courseId === 'math_ap_calc_bc_l11');
     expect(calcBc?.degraded.some((d) => d.pathwayId === 'eu_twente_eng_design')).toBe(true);
     expect(calcBc?.newRuleErrors.some((e) => e.includes('LAMC'))).toBe(true);
+  });
+
+  it('Tersine arama motoru (Alan & Üniversite+Alan) doğru sonuç üretir', () => {
+    const medGuide = getFieldQuickGuide('medicine_health', 'ALL');
+    expect(medGuide.totalMatchingUniversities).toBeGreaterThan(10);
+    expect(medGuide.totalPrograms).toBeGreaterThan(50);
+
+    const imperial = VERIFIED_DOSSIERS_BY_ID['uk_imperial'];
+    const impCs = lookupUniversityField(imperial, 'cs_software');
+    expect(impCs.matchingPrograms.length).toBeGreaterThan(0);
+
+    const yale = VERIFIED_DOSSIERS_BY_ID['us_yale'];
+    const yaleLaw = lookupUniversityField(yale, 'law_ir_politics');
+    expect(yaleLaw.isFaz1UnverifiedField).toBe(true);
   });
 });

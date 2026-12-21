@@ -21,9 +21,11 @@ import { Step3CourseStudio } from './components/Step3CourseStudio';
 import { Step4Universities } from './components/Step4Universities';
 import { Step4RisksTimeline } from './components/Step4RisksTimeline';
 import { Step5CompareReport } from './components/Step5CompareReport';
+import { QuickStartPanel } from './components/QuickStartPanel';
 
 const STORAGE_KEY = 'ap_yks_uni_rehberi_v1';
 const THEME_STORAGE_KEY = 'ap_yks_uni_theme_v1';
+const QUICK_START_KEY = 'ap_yks_quick_start_open_v1';
 export type UiTheme = 'swiss' | 'classic';
 
 function loadInitialTheme(): UiTheme {
@@ -107,7 +109,24 @@ export const App: React.FC = () => {
   const [activePresetId, setActivePresetId] = useState<string | null>(initial.activePresetId);
   const [shortlistIds, setShortlistIds] = useState<string[]>(initial.shortlistIds);
   const [uiTheme, setUiTheme] = useState<UiTheme>(() => loadInitialTheme());
+  const [quickStartOpen, setQuickStartOpen] = useState<boolean>(() => {
+    try {
+      const saved = window.localStorage.getItem(QUICK_START_KEY);
+      if (saved === 'false') return false;
+    } catch {
+      // ignore storage errors
+    }
+    return true;
+  });
   const [toast, setToast] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(QUICK_START_KEY, String(quickStartOpen));
+    } catch {
+      // ignore storage errors
+    }
+  }, [quickStartOpen]);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', uiTheme);
@@ -272,12 +291,26 @@ export const App: React.FC = () => {
 
       <main className="main-wrap">
         {activeStep === 1 && (
-          <Step1Profile
-            profile={profile}
-            onChange={setProfile}
-            onApplyTemplate={handleApplyTemplate}
-            onNext={() => setActiveStep(2)}
-          />
+          <>
+            <QuickStartPanel
+              isOpen={quickStartOpen}
+              onToggleOpen={setQuickStartOpen}
+              onStartExplore={() => {
+                setQuickStartOpen(false);
+                showToast('ok', 'Keşfet Modu seçildi — Adım 1’den başlayıp tüm seçenekleri inceleyebilirsiniz.');
+              }}
+              onApplyFieldPlan={(tplProfile, presetId, goToStep) => {
+                handleApplyTemplate(tplProfile, presetId);
+                setActiveStep(goToStep);
+              }}
+            />
+            <Step1Profile
+              profile={profile}
+              onChange={setProfile}
+              onApplyTemplate={handleApplyTemplate}
+              onNext={() => setActiveStep(2)}
+            />
+          </>
         )}
         {activeStep === 2 && (
           <Step2Targets
