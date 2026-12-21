@@ -1,0 +1,638 @@
+{
+  "id": "eu_parissaclay",
+  "university_name": "Université Paris-Saclay",
+  "country": "Fransa",
+  "region": "EU",
+  "official_domain": "universite-paris-saclay.fr",
+  "academic_year_checked": "2027-2028 başvuru döngüsü (2026-2027 resmî harç, CVEC, exonération ve vize düzenlemeleriyle)",
+  "qs_2026_overall": "#70 dünya (Université Paris-Saclay resmî duyurusu, 19 Haziran 2025; önceki yıl #73'ten +3 sıra yükselerek Fransa'da PSL #28 ve IPP #41'in ardından 3., Sorbonne Université #72'nin önünde)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED — QS World University Rankings by Subject 2026 kesin alan sıralamaları universite-paris-saclay.fr resmî sayfalarında doğrulanamamıştır (arşiv referansı: QS Subject 2024'te Mathematics #13, Physics & Astronomy #14 olarak yayımlanmıştı). Resmî QS 2026 haberinde paylaşılan diğer genel sıralamalar: Shanghai ARWU 2024 #12 dünya; THE World University Rankings 2025 #64 dünya.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Licence Informatique",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "1. yıl Mathématiques–Informatique ortak portali üzerinden başlar; algoritma, programlama, yazılım mühendisliği, mimari ve ağlar odağı",
+        "Türk MEB lise diploması + en az B2 Fransızca (DELF B2 / DALF C1–C2 / TCF DAP veya TCF TP yazılı dahil / TEF); İngilizce eğitimli tam lisans yoktur",
+        "AB-dışı başvuru yolu: Études en France / Campus France Türkiye DAP Blanche (maks. 3 L1 tercihi; 2027-28 uzatılmış son tarih: 15 Ocak 2027)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/informatique"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Licence Double-Diplôme (LDD) Informatique, Mathématiques",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence Double-Diplôme (Licence + DU)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ çift ana dal (3 yılda ulusal Licence + Diplôme Universitaire verir); Grandes Écoles ve seçkin yüksek lisans geçişine yönelik yoğun matematik + bilgisayar bilimi müfredatı",
+        "Güçlü lise matematik ve fen/bilişim geçmişi ile en az B2 Fransızca (C1 önerilir); AP zorunlu değildir",
+        "AB-dışı başvuru yolu: Études en France / Campus France Türkiye üzerinden başvuru (2027-28 son tarih: 15 Ocak 2027); AB/EEA/Fransız Bakaloryası Parcoursup kullanır"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/informatique-mathematiques"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BUT Informatique",
+      "ucas_or_program_code": null,
+      "degree_type": "BUT (Bachelor Universitaire de Technologie)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Uygulamalı 3 yıllık IUT programı (180 ECTS): yazılım geliştirme, bilgi sistemleri ve siber güvenlik",
+        "SEÇİCİ program; AB-dışı başvuru yolu Campus France Türkiye Études en France BUT prosedürüdür (2027-28 son tarih: 15 Ocak 2027); en az B2 Fransızca gerekir"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/but/informatique"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Licence Double-Diplôme (LDD) Mathématiques, Physique et Sciences pour l'Ingénieur",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence Double-Diplôme (Licence + DU)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ çift ana dal (3 yılda Licence + DU): matematik, fizik ve mühendislik bilimleri temeli (CentraleSupélec/Polytech/ENSTA vb. Grandes Écoles veya yüksek lisans geçişi için güçlü basamak)",
+        "Not: 5 yıllık klasik mühendis diplomaları (CentraleSupélec, Polytech Paris-Saclay, Institut d'Optique, AgroParisTech) ayrı bileşen-okul kabulüne (CPGE/concours/PeiP) tabidir",
+        "En az B2 Fransızca (C1 önerilir); güçlü lise matematik ve fizik notları gerekir"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/mathematiques-physique-et-sciences-pour-lingenieur"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Licence Double-Diplôme (LDD) STAPS, Sciences pour l'ingénieur",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence Double-Diplôme (Licence + DU)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ disiplinlerarası çift ana dal: insan hareketi bilimleri (STAPS) ile mühendislik/biyomekanik/enstrümantasyon/fizik/matematik kesişimi",
+        "En az B2 Fransızca ve güçlü matematik/fen arka planı gerekir"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/staps-sciences-pour-lingenieur"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BUT Génie électrique et informatique industrielle (GEii)",
+      "ucas_or_program_code": null,
+      "degree_type": "BUT (Bachelor Universitaire de Technologie)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ 3 yıllık IUT programı: elektronik, gömülü sistemler, endüstriyel otomasyon, elektrikli mobilite ve yenilenebilir enerji",
+        "Campus France Türkiye Études en France (15 Ocak 2027); en az B2 Fransızca gerekir"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/but/genie-electrique-et-informatique-industrielle"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BUT Génie mécanique et productique (GMP)",
+      "ucas_or_program_code": null,
+      "degree_type": "BUT (Bachelor Universitaire de Technologie)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ 3 yıllık IUT programı (180 ECTS): mekanik ve çok-teknikli sistem tasarımı, imalat ve endüstriyel optimizasyon; mühendislik okullarına geçiş imkânı sunar",
+        "Campus France Türkiye Études en France (15 Ocak 2027); en az B2 Fransızca gerekir"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/but/genie-mecanique-et-productique"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BUT Mesures Physiques",
+      "ucas_or_program_code": null,
+      "degree_type": "BUT (Bachelor Universitaire de Technologie)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ 3 yıllık IUT programı (Orsay): uygulamalı fizik, enstrümantasyon, sensörler, malzeme, metroloji ve endüstriyel kontrol",
+        "Campus France Türkiye Études en France (15 Ocak 2027); en az B2 Fransızca gerekir"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/but/mesures-physiques"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Mathématiques",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Orsay kampüsü; uygulamalı/araştırma matematiği veya öğretmenlik (M2E) yönelimi",
+        "Güçlü lise matematik notları ve en az B2 Fransızca; DAP Blanche (15 Ocak 2027)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/mathematiques"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Physique",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Modelleme için güçlü matematik bileşeniyle desteklenmiş temel fizik eğitimi",
+        "En az B2 Fransızca; DAP Blanche (15 Ocak 2027)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/physique"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Chimie",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "1. yılda çok disiplinli BCST (Biologie Chimie Sciences de la Terre) vb. portallerden sonra fizik-kimya veya biyoloji-kimya arayüz parkurları",
+        "En az B2 Fransızca; DAP Blanche (15 Ocak 2027)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/chimie"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Sciences de la Vie",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca (seçili modüllerde İngilizce seçenekler bulunabilir)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Moleküler/hücresel biyoloji, genetik, fizyoloji ve ekoloji temeli (Orsay/Évry kampüsleri); biyoinformatik uzmanlaşması ağırlıkla yüksek lisans düzeyindedir",
+        "En az B2 Fransızca; DAP Blanche (15 Ocak 2027)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/sciences-de-la-vie"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Double-Diplôme (LDD) Mathématiques, Sciences de la vie",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence Double-Diplôme (Licence + DU)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ çift ana dal: biyoloji ile matematiğin birleşimi (biyoinformatik/hesaplamalı biyoloji ve biyomedikal araştırma yüksek lisansları için en uygun lisans köprülerinden biri)",
+        "En az B2 Fransızca ve güçlü matematik + biyoloji geçmişi"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/mathematiques-sciences-de-la-vie"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Double-Diplôme (LDD) Chimie, Sciences de la vie",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence Double-Diplôme (Licence + DU)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ çift ana dal: biyoloji ve kimyada tam yoğun eğitim (biyokimya, moleküler yaşam bilimleri ve ilaç araştırmaları için güçlü temel)",
+        "En az B2 Fransızca ve güçlü fen notları"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/chimie-sciences-de-la-vie"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Double-Diplôme (LDD) Physique, Chimie",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence Double-Diplôme (Licence + DU)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ çift ana dal: fizik ve kimya çift ana dalı (3 yılda Licence + DU)",
+        "En az B2 Fransızca ve güçlü matematik/fizik/kimya geçmişi"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/physique-chimie"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Double-Diplôme (LDD) Sciences de la terre et Sciences Physique",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence Double-Diplôme (Licence + DU)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ çift ana dal: yer bilimleri (jeoloji/jeofizik) ve fizik temeli",
+        "En az B2 Fransızca ve güçlü fen geçmişi"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/sciences-de-la-terre-et-sciences-physique"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Sciences de la Terre",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Yer bilimleri (Géosciences) temel eğitimi",
+        "En az B2 Fransızca; DAP Blanche (15 Ocak 2027)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/sciences-de-la-terre"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Sciences et technologies",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Institut Villebon – Georges Charpak tarafından yürütülen deneysel ve proje temelli aktif pedagoji lisans programı",
+        "En az B2 Fransızca; seçici kabul"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/sciences-et-technologies"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BUT Chimie",
+      "ucas_or_program_code": null,
+      "degree_type": "BUT (Bachelor Universitaire de Technologie)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ 3 yıllık uygulamalı IUT kimya programı; Campus France Türkiye Études en France (15 Ocak 2027); en az B2 Fransızca gerekir"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/but/chimie"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Licence Portail Santé (LPS) — Médecine, Maïeutique, Odontologie, Pharmacie (MMOP) & Soins infirmiers",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence (Portail Santé — eski PASS/L.AS yerine)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ÖNEMLİ REFORM: Université Paris-Saclay, PASS ve L.AS sistemlerini tek bir 'Licence Portail Santé (LPS)' yoluyla değiştirmiştir!",
+        "1. yıl (60 ECTS) üç bloktan oluşur: Bloc santé (30 ECTS) + Bloc disciplinaire (24 ECTS) + Bloc transversal (6 ECTS). Bloklar arası telafi (compensation) YOKTUR; her blok en az 10/20 ile geçilmelidir",
+        "Toplam 545 L1 kontenjanı (9 seçenek): Sciences de la vie Orsay (150), Sciences de la vie Évry (30), Chimie/iBC (150), Physique/iPC (40), Informatique (30), Sciences de la Terre (20), Économie-gestion (40), STAPS (35), Soins infirmiers (50)",
+        "Sağlık fakültelerine (MMOP) geçiş için en fazla 2 hak (1. yıl sonu ve 2. yıl sonu). Geçiş dönemi (Rentrée 2028) kontenjanları: Médecine 220 (128 LPS1 + 92 eski PASS/LAS), Maïeutique 11 (7+4), Odontologie 15 (10+5), Pharmacie 80 (47+33)",
+        "AB-dışı uluslararası adaylar için DAP Blanche / Études en France zorunludur; en az B2 (pratikte yoğun tıp dili nedeniyle C1 önerilir) Fransızca şarttır. LPS özel DAP kontenjan kuralları Campus France üzerinden teyit edilmelidir"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/etudes-de-sante"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Licence STAPS – Activité Physique Adaptée et Santé (APAS)",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Özel gereksinimli bireyler için uyarlanmış fiziksel aktivite ve sağlık lisans programı; en az B2 Fransızca gerekir"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/staps-activite-physique-adaptee-sante"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Licence Économie et Gestion",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca (Langues et civilisations parkurları: İngilizce-Almanca, İngilizce-İspanyolca, Çince-İngilizce)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Temel ekonomi ve işletme/yönetim dersleri; hukuk, nicel yöntemler, bilişim ve dil dersleriyle desteklenir",
+        "En az B2 Fransızca (tam İngilizce değildir); DAP Blanche (15 Ocak 2027)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/economie-et-gestion"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Licence Double-Diplôme (LDD) Économie, Mathématiques",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence Double-Diplôme (Licence + DU)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ çift ana dal (LDD EM): nicel ekonomi, ekonometri ve ileri matematik odağı (3 yılda ulusal Licence + DU)",
+        "Güçlü lise matematik profili ve en az B2 Fransızca (C1 önerilir)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/economie-mathematiques"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BUT Gestion des entreprises et des administrations (GEA) & Techniques de commercialisation (TC)",
+      "ucas_or_program_code": null,
+      "degree_type": "BUT (Bachelor Universitaire de Technologie)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ 3 yıllık uygulamalı IUT işletme, finans/muhasebe ve pazarlama programları",
+        "Campus France Türkiye Études en France BUT prosedürü (15 Ocak 2027); en az B2 Fransızca gerekir"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/but/gestion-des-entreprises-et-des-administrations"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Licence Droit",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca (Langues et civilisations parkurları mevcuttur: EN-DE, EN-ES, ZH-EN)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculté Jean Monnet (Droit, Économie, Management): temel Fransız/Avrupa hukuku metodolojisi ve hukuki akıl yürütme",
+        "En az B2 Fransızca (Hukukta akademik yazım nedeniyle C1/DALF C1 şiddetle önerilir); DAP Blanche (15 Ocak 2027)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/droit"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Licence Double-Diplôme (LDD) Droit, Sciences et Innovation",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence Double-Diplôme (Licence + DU)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ çift ana dal (DSI): hukuk ile temel bilim/teknoloji/inovasyon disiplinlerini birleştirir",
+        "Güçlü akademik dosya ve yüksek Fransızca yeterliği (en az B2, pratikte C1 önerilir)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/droit-sciences-et-innovation"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Licence Double-Diplôme (LDD) Sociologie, Science politique",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence Double-Diplôme (Licence + DU)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SEÇİCİ çift ana dal: sosyoloji ve siyaset bilimi sentezi",
+        "En az B2 Fransızca (C1 önerilir); güçlü sosyal bilim/yazım geçmişi"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/sociologie-science-politique"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Licence STAPS – Management du Sport / Éducation et Motricité / Entraînement sportif",
+      "ucas_or_program_code": null,
+      "degree_type": "Licence",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Üniversitede klasik Tarih, Edebiyat, Felsefe, Güzel Sanatlar veya Medya/Sinema lisansı YOKTUR; eğitim/spor yönetimi alanında STAPS parkurları (Management du Sport, Éducation et Motricité, Entraînement sportif) sunulur",
+        "En az B2 Fransızca gerekir; DAP Blanche (15 Ocak 2027)"
+      ],
+      "official_program_url": "https://www.universite-paris-saclay.fr/formation/licence/staps-management-du-sport"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes_via_campus_france_dap_with_french_b2_or_c1",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no_if_french_b2_met_otherwise_du_fle",
+    "minimum_gpa_percent": null,
+    "details": "Türkiye'de ikamet eden, Fransız/Avrupa Bakaloryasına sahip olmayan T.C. vatandaşları (AB-dışı) için 1. sınıf Licence (L1) başvurusu Études en France / Campus France Türkiye üzerinden DAP Blanche (Dossier Blanc) prosedürüyle yapılır. Resmî Campus France Türkiye 'Procédure DAP 2027' PDF belgesine göre YKS yerleştirme belgesi zorunlu belgeler listesinde YER ALMAMAKTADIR; değerlendirme 10., 11. ve 12. sınıf transkriptleri, lise diploması (mezun değilse öğrenci belgesi), yeminli Fransızca tercümeler (noter/apostil gerekmez!), Fransızca dil belgesi (en az B2) ve Campus France çevrimiçi Zoom mülakatı üzerinden yapılır. Standart sabit bir minimum GPA yüzdesi yayımlanmamıştır; özellikle seçici LDD ve BUT programlarında güçlü akademik notlar belirleyicidir. Fransızca B2 düzeyine henüz ulaşmamış adaylar için hazırlık (Studienkolleg benzeri) yerine Paris-Saclay'de yoğun 1 yıllık DU de FLE (Diplôme Universitaire de Français Langue Étrangère) opsiyonu değerlendirilebilir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_required_or_formally_mapped",
+    "min_ap_count": "AP zorunlu değildir",
+    "min_ap_scores": "AP skor şartı yok",
+    "ap_calc_ab_accepted": "UNVERIFIED (DAP/Études en France kapsamında AP zorunluluğu ve AB/BC ayrımı tanımlanmamıştır)",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Université Paris-Saclay'in resmî web sitesinde College Board AP sınavları için standart bir kabul tablosu veya 1. sınıf (L1) kredi/ders muafiyet cetveli yayımlanmamaktadır. AP dersleri (özellikle Calculus, Physics, CS, Biology/Chemistry, Economics) Fransız komisyonları tarafından akademik titizliği destekleyici ek belge olarak dosya içinde olumlu algılanabilir; ancak temel değerlendirme MEB transkripti ve Fransızca dil belgesi üzerindendir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT/ACT istenmez ve değerlendirme merkezinde yer almaz.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Campus France Türkiye Bireysel Mülakatı (Zoom)",
+        "modules_or_topics": "Yaklaşık 20 dakikalık çevrimiçi mülakat: akademik geçmiş, Fransa ve seçilen program tercihlerinin tutarlılığı, kariyer/eğitim projesi",
+        "test_dates": "15 Şubat 2027'ye kadar çağrı yapılır (bireysel adaylar için zorunlu)",
+        "applies_to_programs": "Études en France / DAP Blanche kapsamında başvuran tüm L1, BUT ve L2/L3 adayları"
+      },
+      {
+        "exam_name": "TCF DAP / TCF Tout Public (yazılı dahil) / DELF / DALF / TEF",
+        "modules_or_topics": "Fransızca dil yeterliği (TCF'te B2 eşiği: QCM 400–499/699 ve yazılı anlatım 10–13/20; France Éducation international resmî ölçeği)",
+        "test_dates": "Başvuru dosyası kapanmadan önce (Institut Français de Turquie: Ankara, İstanbul, İzmir sınav takvimi)",
+        "applies_to_programs": "Tüm Licence, LDD, BUT ve Licence Portail Santé (LPS) programları"
+      }
+    ],
+    "interview_required": "Üniversitenin kendisi ayrı bir giriş mülakatı duyurmaz; ancak Campus France Türkiye Études en France sürecinde bireysel adaylar için yaklaşık 20 dakikalık çevrimiçi Zoom mülakatı ZORUNLUDUR."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce öğretimli tam bir Licence (lisans) programı BULUNMADIĞI için L1 kabulünde IELTS/TOEFL şartı aranmaz (İngilizce öğretimli programlar yüksek lisans / Master düzeyindedir).",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "TÜM Licence, LDD, BUT ve Licence Portail Santé (LPS) programları FRANSIZCA öğretimlidir! Resmî Campus France Türkiye 'Procédure DAP 2027' belgesine göre kabul edilen belgeler: DELF B2, DALF C1 veya C2, TCF (TCF-DAP veya yazılı anlatımlı TCF Tout Public) ya da TEF. Minimum düzey B2'dir (TCF QCM 400–499/699); ancak Hukuk, Ekonomi/Siyaset, LDD ve Tıp/Sağlık (LPS) gibi ağır yazılı/terminolojik programlarda pratikte C1 (DALF C1) düzeyi güçlü avantaj sağlar ve bazı programlar daha yüksek eşik talep edebilir. Fransızca sınav muafiyeti YALNIZ Fransız Bakaloryası (Baccalauréat français) sahiplerine veya listedeki Frankofon ülke vatandaşlarına tanınır.",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden (veya diğer standart Türk MEB liselerinden) mezuniyet Fransızca yeterlik muafiyeti SAĞLAMAZ. Fransızca B2 düzeyi yoksa adaylar 1 yıllık yoğun DU de FLE hazırlık opsiyonunu araştırabilir."
+  },
+  "application_process": {
+    "portal": "AB-dışı Türkiye'de ikamet eden adaylar (Türk MEB diploması): Études en France (https://etudesenfrance.diplomatie.gouv.fr/) — Campus France Türkiye (DAP Blanche). L1 için toplam en fazla 7 tercih (maks. 3 farklı üniversitede maks. 3 L1 ve/veya maks. 2 mimarlık okulu). L2/L3 için 2 adımlı süreç: eCandidat başvurusu + kabul sonrası Études en France ('Je suis accepté'). AB/EEA/İsviçre/Monako/Andorra vatandaşları veya Fransız/Avrupa Bakaloryası sahipleri: Parcoursup.",
+    "deadlines": [
+      {
+        "round": "DAP Blanche (L1) & BUT — Resmî PDF ilk son tarih",
+        "date": "15 Aralık 2026",
+        "note": "Procédure DAP 2027 PDF'teki ilk ilan tarihi (€220 TEB ödemesi + belge teslimi dahil)"
+      },
+      {
+        "round": "DAP Blanche (L1), BUT, L2/L3 & Master — UZATILMIŞ SON TARİH",
+        "date": "15 Ocak 2027",
+        "note": "Campus France Türkiye 18 Aralık 2026 resmî duyurusuyla TÜM prosedürler 15 Ocak 2027'ye uzatılmıştır!"
+      },
+      {
+        "round": "Campus France Türkiye Bireysel Zoom Mülakatı",
+        "date": "15 Şubat 2027'ye kadar",
+        "note": "Çağrı gelmezse bağlı olunan Campus France ofisine (Ankara/İstanbul/İzmir) ulaşılmalıdır"
+      },
+      {
+        "round": "DAP Dosya İnceleme Bitişi (ECF — uzatılmış takvim)",
+        "date": "5 Nisan 2027",
+        "note": "Campus France Türkiye 18 Aralık 2026 güncel takvimi"
+      },
+      {
+        "round": "Üniversite Komisyon Kararları (uzatılmış takvim)",
+        "date": "14 Mayıs 2027",
+        "note": "Uzatma öncesi PDF tarihi 30 Nisan 2027 idi"
+      },
+      {
+        "round": "Öğrenci Kesin Tercih Onayı (uzatılmış takvim)",
+        "date": "7 Haziran 2027",
+        "note": "Uzatma öncesi PDF tarihi 31 Mayıs 2027 idi; onay sonrası VLS-TS vize süreci başlar"
+      }
+    ],
+    "reference_letters_count": "Standart DAP Blanche L1 başvurusunda zorunlu referans mektubu listelenmemiştir (yalnız seçici LDD/eCandidat ek dosya isterse yüklenir).",
+    "essays_or_personal_statement": "Études en France portalında her tercih için Fransızca motivasyon metni (projet d'études / projet professionnel) ve ~20 dakikalık sözlü Zoom mülakat savunması esastır.",
+    "portfolio_or_maker_supplement": "Yok (Mimarlık ENSA başvuruları ayrı DAP Dossier Jaune kapsamında portfolyo/dosya ister; Paris-Saclay'de mimarlık lisansı yoktur).",
+    "required_documents_checklist": [
+      "Études en France çevrimiçi hesabı ve eksiksiz doldurulmuş başvuru formu (https://etudesenfrance.diplomatie.gouv.fr/)",
+      "€220 Campus France Türkiye başvuru ücreti — TEB Bankası EUR hesabına ('Fransa Büyükelçiliği', IBAN: TR55 0003 2000 0000 0048 7585 03) açıklama kısmında ad-soyad ve TR ile başlayan Campus France numarasıyla ödeme + ORİJİNAL dekont (tercüme gerekmez)",
+      "Doğum kayıt örneği — e-Devlet'ten alınan Formül A (T.C. vatandaşları için)",
+      "10., 11. ve 12. sınıf transkriptleri (son sınıfta okuyanlar için 12. sınıf 1. dönem dahil) — yeminli Fransızca tercümeleriyle (noter/apostil GEREKMEZ; fotokopi teslim edilir)",
+      "Lise Diploması (mezunsa) veya öğrenci belgesi / certificat de scolarité (devam ediyorsa) — yeminli Fransızca tercümesiyle (noter/apostil GEREKMEZ)",
+      "Üniversite öğrencisi ise güncel öğrenci belgesi ve üniversite transkriptleri — yeminli Fransızca tercümeleriyle",
+      "Geçerli Fransızca yeterlik belgesi: DELF B2, DALF C1/C2, TCF (DAP veya yazılı dahil TP) veya TEF",
+      "Vize aşaması (kabul sonrası): geçerli pasaport, kabul belgesi (attestation d'admission), VLS-TS için aylık en az €877.50 (yıllık €10,530) finansal kaynak kanıtı (Décret n° 2026-526) ve kayıt öncesi €105 CVEC dekontu"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 resmî Université Paris-Saclay & Campus France tarifesi: 1. döngü (Licence / BUT / LDD) AB-dışı farklılaştırılmış ücret = €2,902/yıl | 2. döngü (Master) = €3,950/yıl | Doktora = ulusal tarife (€398 Paris-Saclay FR sayfası; Campus France EN sayfası EU €397 / non-EU €398) + zorunlu yıllık CVEC €105 (2026-2027, cvec.etudiant.gouv.fr). Ücretler 3 taksitte vade farksız ödenebilir. MUAFİYET (EXONÉRATION) POLİTİKASI: Décret n° 2026-385 (19 Mayıs 2026) uyarınca otomatik muafiyetler (BGF/BCS/ASA bursiyerleri, karşılıklı anlaşmalar, mülteciler, uzun süreli oturum, ≥2 yıl Fransız vergi hanesi, doktora/3. döngü sağlık) devam eder; bireysel tam/kısmi muafiyet talepleri her fakültenin Commission Locale d'Exonération (CLE) komisyonuna (ağır mali zorluk, sağlık, engellilik, mültecilik, kendi devletinin bursu/BGE vb.) yapılır. 2027-2028 farklılaştırılmış harç ve bireysel muafiyet usulleri henüz ilan edilmemiştir.",
+    "annual_tuition_eu": "2026-2027 ulusal tarife (UE/EEE/İsviçre/Monako/Andorra/Quebec): Licence €178/yıl | Master €255/yıl | Doctorat €398/yıl (Paris-Saclay FR sayfası; Campus France EN €397) + €105/yıl CVEC.",
+    "estimated_annual_living_cost": "YÜKSEK KONUT TALEBİ (Paris-Saclay / Île-de-France): Üniversite CASA platformu (doğrulanmış ilanlar) ve CROUS de Versailles / CROUS de Créteil yurtları mevcuttur ancak yer garantisi yoktur; burslu olmayan uluslararası öğrenciler CROUS'un 7 Temmuz sonrası tamamlayıcı aşamasına başvurabilir. Resmî verilere göre ortalama stüdyo/T1 (~20 m²) kiraları kampüse göre değişir: Orsay/Bures/Gif €500–600/ay (paylaşımlı oda ~€510), Sceaux/Châtenay-Malabry €580–600/ay, Kremlin-Bicêtre/Cachan €640–710/ay, Évry/Saint-Quentin €440–575/ay, Paris 13e/14e €950+/ay. Gıda/ulaşım/sigorta ile yıllık tahmini yaşam maliyeti €10,500–€14,500+ (CAF konut desteği ve ücretsiz Visale kefil sistemi maliyeti azaltabilir).",
+    "visa_blocked_account_or_proof": "KRİTİK 2026 GÜNCELLEMESİ: Décret n° 2026-526 (22 Haziran 2026) ile 1 Ağustos 2026'dan itibaren uzun süreli öğrenci vizesi (VLS-TS) için 2002'den beri €615/ay olan sabit tutar kaldırılmış ve brüt asgari ücretin (SMIC) %47'sine endekslenmiştir → başlangıç eşiği €877.50/ay (yıllık €10,530; SMIC arttıkça otomatik güncellenir)! Banka blokeli hesap zorunluluğu yoktur; banka hesap özeti, kefil taahhütnamesi veya burs belgesiyle kanıtlanabilir. İlk kayıt ve yenileme işlemleri ANEF-séjour üzerinden çevrimiçi yürütülür.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Université Paris-Saclay International Master's Scholarships (IDEX)",
+        "coverage": "€10,000/yıl (Eylül–Haziran aylık ödeme) + €900'a kadar seyahat/vize desteği",
+        "criteria": "YALNIZCA MASTER (M1/M2) İÇİNDİR — LİSANS (L1) ÖĞRENCİLERİ BAŞVURAMAZ! <30 yaş, Fransa'da ilk kayıt, >€600/ay başka burs/Eiffel/Erasmus Mundus ile birleştirilemez.",
+        "deadline": "Master kabul süreciyle bağlantılı (2027-28 lisans öğrencileri için uygulanmaz)"
+      },
+      {
+        "name": "France Excellence Eiffel Scholarship (MEAE / Campus France)",
+        "coverage": "Yüksek yaşam bursu + seyahat/sigorta/barınma desteği",
+        "criteria": "YALNIZCA MASTER ve DOKTORA (PhD) İÇİNDİR — LİSANS (L1) ÖĞRENCİLERİ BAŞVURAMAZ!",
+        "deadline": "2027-28 çağrısı Université Paris-Saclay sayfasında kapanmış olarak ilan edilmiştir"
+      },
+      {
+        "name": "Commission Locale d'Exonération (CLE) — Bireysel Harç Muafiyeti",
+        "coverage": "Kısmi veya tam öğrenim ücreti muafiyeti (€2,902 → €178 veya €0)",
+        "criteria": "AB-dışı L1 öğrencileri için otomatik liyakat bursu yoktur; ancak ağır mali zorluk, sağlık sorunu, engellilik, mültecilik veya BGE bursu hâlinde kayıt sonrası fakülte CLE komisyonuna bireysel dosya sunulabilir (2027-28 usulleri henüz ilan edilmedi).",
+        "deadline": "Kayıt dönemi içinde ilgili fakülte scolarité takvimi"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Université Paris-Saclay'de tüm lisanslar (Licence / LDD / BUT / LPS) Fransızcadır; buna karşılık İngilizce öğretimli çok sayıda seçkin Master (M1/M2) programı ve uluslararası öğrenciler için €10,000/yıl IDEX International Master's Scholarship ile France Excellence Eiffel bursu mevcuttur. Fransızcası yeterli olmayan adaylar lisansını Türkiye'de/Avrupa'da İngilizce bitirip M1 aşamasında Paris-Saclay'e İngilizce yüksek lisans ve IDEX/Eiffel bursuyla başvurmayı güçlü bir alternatif olarak planlayabilir.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü (Fransızca!): Licence Informatique, seçici LDD Informatique–Mathématiques ve uygulamalı BUT Informatique. Tam İngilizce CS lisansı yoktur.",
+    "core_engineering": "Orta-güçlü (Fransızca!): Doğrudan klasik 5 yıllık mühendislik derecesi (CentraleSupélec/Polytech/Institut d'Optique) ayrı girişe tabidir; L1'de LDD Mathématiques–Physique–SPI, LDD STAPS–SPI ve BUT GEii/GMP/Mesures Physiques güçlü köprülerdir.",
+    "design_3d_modeling": null,
+    "biomedical_bioeng": "Özel bir lisans 'Biyomühendislik' programı yoktur; en yakın seçenekler LDD Mathématiques–Sciences de la vie, LDD STAPS–Sciences pour l'ingénieur (biyomekanik/enstrümantasyon), Sciences de la Vie ve Licence Portail Santé (LPS) rotalarıdır.",
+    "molecular_compbio": "Üniversitenin dünya zirvesi omurgası (Fransızca!): Mathématiques, Physique, Chimie, Sciences de la Vie, Sciences de la Terre, LDD Math–SDV, LDD Chimie–SDV, LDD Physique–Chimie, LDD ST–Physique ve BUT Chimie. (ARWU 2024 genel #12, QS 2026 #70; biyoinformatik uzmanlaşması ağırlıkla yüksek lisans düzeyindedir.)",
+    "medicine_health": "ÖNEMLİ GÜNCELLEME: PASS/L.AS kaldırılmış ve yerine tekil Licence Portail Santé (LPS — 545 L1 kontenjanı, bloklar arası telafisiz 30+24+6 ECTS, max 2 şans) getirilmiştir. Tamamı Fransızca ve aşırı seçicidir (Rentrée 2028 geçişinde Médecine 128 LPS1, Pharmacie 47 LPS1, Odontologie 10 LPS1, Maïeutique 7 LPS1). Ayrıca STAPS–APAS mevcuttur.",
+    "econ_business_finance": "Güçlü (Fransızca!): Licence Économie et Gestion (dil-medeniyet parkurlarıyla), seçici LDD Économie–Mathématiques ve BUT GEA/TC.",
+    "law_ir_politics": "Güçlü ama tamamen Fransızca (C1 önerilir!): Licence Droit (Faculté Jean Monnet), seçici LDD Droit–Sciences et Innovation ve LDD Sociologie–Science politique. (Merkez katalog dışı fakülte sitelerinde Droit–Informatique ve Droit–Économie referansları görülmektedir; güncel DAP erişimi fakülteden teyit edilmelidir.)",
+    "psychology_cogsci": "Merkez katalogda müstakil Licence Psychologie veya Cognitive Science YOKTUR; insan hareketi/spor psikolojisi yalnız STAPS içinde, sağlık/beşeri modüller ise LPS içinde sınırlı yer alır.",
+    "humanities_arts_media": "Üniversite STEM/Sağlık/Hukuk/Ekonomi/STAPS odaklıdır; klasik Tarih, Edebiyat, Felsefe, Güzel Sanatlar veya Medya/Sinema lisansı YOKTUR. Yalnız STAPS (Management du Sport, Éducation et Motricité, Entraînement sportif) ve öğretmenlik (Professorat des écoles) seçenekleri mevcuttur."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS 2026 genel #70 dünya (Fransa'da ilk 3), ARWU 2024 #12 ve THE 2025 #64 ile özellikle Matematik, Fizik, Doğa Bilimleri ve nicel disiplinlerde olağanüstü araştırma ekosistemi",
+      "İngiltere/ABD/Hollanda'ya kıyasla çok düşük AB-dışı lisans harcı: 2026-2027'de €2,902/yıl (+ €105 CVEC) ve 3 taksitte vade farksız ödeme imkânı",
+      "Türk MEB Lise Diploması için YKS yerleştirme belgesi ve AP sınavları zorunlu değil; noter/apostil gerektirmeyen yeminli Fransızca tercümeli lise transkriptleriyle başvuru",
+      "Seçici Licences Double-Diplôme (LDD: Math–Info, Éco–Math, Math–Physique–SPI, Droit–Sciences et Innovation, Math–SDV, Chimie–SDV) 3 yılda çift diploma (Licence + DU) verir ve Grandes Écoles geçişini kolaylaştırır",
+      "1. sınıf Sağlık (MMOP) girişinde PASS/L.AS karmaşası yerine tekil Licence Portail Santé (LPS) yapısı ile tıp kazanılamazsa doğrudan ana lisansa devam güvencesi",
+      "İleri aşamada (Master M1/M2) çok sayıda İngilizce program ve €10,000/yıl IDEX / Eiffel bursu köprüsü"
+    ],
+    "risks_and_traps": [
+      "TAM İNGİLİZCE LİSANS YOK: Tüm Licence, LDD, BUT ve LPS programları Fransızcadır! İngilizce eğitim veren özel Türk liseleri dâhil Fransızca muafiyeti verilmez (en az B2, hukuk/tıp/LDD için fiilen C1 gerekir)",
+      "BURS TUZAĞI: IDEX (€10,000/yıl) ve France Excellence Eiffel bursları YALNIZCA Master (ve Eiffel için Doktora) içindir; AB-dışı lisans (L1) öğrencilerine yönelik merkezî liyakat bursu yoktur",
+      "YÜKSELTİLMİŞ VİZE GEÇİM EŞİĞİ (2026): Décret n° 2026-526 ile 1 Ağustos 2026'dan itibaren aylık geçim kanıtı €615'tan €877.50/ay'a (yıllık €10,530) yükselmiştir (brüt SMIC'in %47'sine endeksli)",
+      "HARÇ MUAFİYETİ BELİRSİZLİĞİ: 2026-2027'de otomatik olmayan bireysel CLE muafiyetleri zorluk/sağlık/BGE kriterlerine bağlıdır; 2027-2028 farklılaştırılmış harç ve muafiyet kuralları henüz yayımlanmamıştır",
+      "DAP TERCİH SINIRI VE ERKEN TAKVİM: Campus France Türkiye üzerinden toplam 7 tercih içinde maks. 3 L1 hakkı vardır; normal 15 Aralık tarihi bu yıl 18 Aralık 2026 duyurusuyla 15 Ocak 2027'ye uzatılmıştır",
+      "LPS / SAĞLIK REKABETİ: Yeni Licence Portail Santé'de 30 ECTS Santé + 24 ECTS Disiplin blokları arasında telafi yoktur; AB-dışı adaylar için 128 Médecine (LPS1) kontenjanına ulaşmak yüksek C1 Fransızca ve üstün fen performansı gerektirir",
+      "KONUT BASKISI: Île-de-France/Paris-Saclay bölgesinde öğrenci konutları sınırlıdır; CROUS burslu önceliklidir ve Orsay/Sceaux/Cachan özel stüdyoları €500–710+/ay bandındadır",
+      "EKSİK ALANLAR: Psikoloji, Mimarlık/3B Tasarım, Klasik Beşeri Bilimler/Sanat/Medya ve doğrudan klasik 5 yıllık mühendislik dereceleri merkez Licence kataloğunda yer almaz"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Université Paris-Saclay hedefleyen adaylar için L11–L12 stratejisi: (1) AP ve YKS zorunlu değildir; en kritik ön koşul L12 sonbaharına kadar (başvuru kapanmadan önce) DELF B2 — özellikle LDD, Hukuk, Ekonomi/Siyaset veya Tıp/LPS için DALF C1 — belgesini almaktır. İngilizce eğitim veren özel Türk liselerinden mezuniyet Fransızca muafiyeti SAĞLAMAZ. (2) Güçlü Matematik, Fizik, Kimya, Biyoloji, CS veya Ekonomi AP dersleri almak (zorunlu olmasa da) özellikle seçici LDD (Math–Info, Éco–Math, Math–Physique–SPI, Math–SDV, Chimie–SDV, Droit–SI) başvurularında dosya kalitesini belirgin biçimde güçlendirir. (3) Kampüs içi 15 Aralık / 15 Ocak DAP takvimini kaçırmamak için TCF-DAP/DELF sınav randevularını ve yeminli tercümeleri (noter/apostil gerekmez) L12 Ekim–Kasım'da tamamlayın; 3 L1 tercih hakkını 1 seçici LDD + 1 düz Licence + güvenlik seçeneğiyle dengeleyin. (4) Psikoloji, Mimarlık (ayrı ENSA Dossier Jaune), Beşeri/Medya veya İngilizce lisans arıyorsanız Paris-Saclay'i lisans listesi yerine İngilizce Master (+ €10,000 IDEX / Eiffel) hedefi olarak konumlandırın. (5) Bütçede yıllık €2,902 harç (+ €105 CVEC) yanında yeni €877.50/ay (€10,530/yıl) vize geçim kanıtını hesaba katın."
+  },
+  "verification_gaps": [
+    "QS World University Rankings by Subject 2026 kesin alan sıralamaları (Mathematics, Physics & Astronomy, CS, Engineering vb.) universite-paris-saclay.fr resmî sayfalarında veya doğrudan canlı topuniversities.com HTTP kontrolünde doğrulanamadığından UNVERIFIED bırakılmıştır (yalnız arşiv referansı QS Subject 2024 ve resmî QS 2026 genel #70 sırası doğrulanmıştır).",
+    "2027-2028 akademik yılı kesin farklılaştırılmış AB-dışı harç tutarı ve Décret n° 2026-385 kapsamındaki bireysel CLE exonération uygulama detayları Paris-Saclay sayfasında 'les modalités 2027/2028 seront communiquées ultérieurement' notuyla henüz yayımlanmamıştır (2026-2027 rakamı: Licence €2,902, Master €3,950, CVEC €105).",
+    "Yeni Licence Portail Santé (LPS) sisteminin 2027-2028'de AB-dışı DAP Blanche (Études en France) adaylarına yönelik tam kontenjan ve seçim ayrıntıları Paris-Saclay'in Parcoursup odaklı sayfasında ayrıca belirtilmemiştir; Campus France üzerinden teyit edilmelidir.",
+    "Merkez LDD kataloğunda yer almayan ancak fakülte alt sayfalarında arama sonuçlarıyla görülen 'LDD Droit, Informatique' ve 'LDD Droit, Économie' sayfaları HTTP 403 döndürdüğü için programs[] listesine eklenmemiş ve güncel DAP erişimi doğrulanamamıştır.",
+    "AP derslerinin (Calculus AB/BC, Seminar/Research vb.) bireysel fakültelerde (özellikle seçici LDD'lerde) gayriresmî bonus veya yerleştirme etkisi resmî olarak belgelenmemiştir.",
+    "Paris-Saclay'in resmî Fransızca sayfasında 2026-2027 Doktora ulusal harcı €398 olarak yazarken, Campus France EN sayfası EU Doktora için €397, non-EU Doktora için €398 vermektedir (bu dosya lisans odaklı olup küçük fark not edilmiştir).",
+    "Décret n° 2026-526 (22 Haziran 2026) brüt SMIC'in %47'sine endeksli olduğundan başlangıç €877.50/ay eşiği SMIC artışlarıyla otomatik güncellenmektedir; vize başvuru tarihinde güncel Campus France/France-Visas tutarı kontrol edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.universite-paris-saclay.fr/en/news/universite-paris-saclay-ranked-global-top-80-qs-world-university-rankings-2026",
+    "https://www.universite-paris-saclay.fr/en/education/licence-undergraduate-programme",
+    "https://www.universite-paris-saclay.fr/formation/licence",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome",
+    "https://www.universite-paris-saclay.fr/formation/etudes-de-sante",
+    "https://www.universite-paris-saclay.fr/formation/but",
+    "https://www.universite-paris-saclay.fr/lecole-universitaire-de-premier-cycle-paris-saclay",
+    "https://www.universite-paris-saclay.fr/formation/licence/informatique",
+    "https://www.universite-paris-saclay.fr/formation/licence/mathematiques",
+    "https://www.universite-paris-saclay.fr/formation/licence/physique",
+    "https://www.universite-paris-saclay.fr/formation/licence/chimie",
+    "https://www.universite-paris-saclay.fr/formation/licence/sciences-de-la-vie",
+    "https://www.universite-paris-saclay.fr/formation/licence/sciences-de-la-terre",
+    "https://www.universite-paris-saclay.fr/formation/licence/sciences-et-technologies",
+    "https://www.universite-paris-saclay.fr/formation/licence/droit",
+    "https://www.universite-paris-saclay.fr/formation/licence/economie-et-gestion",
+    "https://www.universite-paris-saclay.fr/formation/licence/staps-activite-physique-adaptee-sante",
+    "https://www.universite-paris-saclay.fr/formation/licence/staps-education-et-motricite",
+    "https://www.universite-paris-saclay.fr/formation/licence/staps-entrainement-sportif",
+    "https://www.universite-paris-saclay.fr/formation/licence/staps-management-du-sport",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/informatique-mathematiques",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/economie-mathematiques",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/droit-sciences-et-innovation",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/mathematiques-physique-et-sciences-pour-lingenieur",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/mathematiques-sciences-de-la-vie",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/chimie-sciences-de-la-vie",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/staps-sciences-pour-lingenieur",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/sociologie-science-politique",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/physique-chimie",
+    "https://www.universite-paris-saclay.fr/formation/licence-double-diplome/sciences-de-la-terre-et-sciences-physique",
+    "https://www.universite-paris-saclay.fr/formation/but/informatique",
+    "https://www.universite-paris-saclay.fr/formation/but/genie-electrique-et-informatique-industrielle",
+    "https://www.universite-paris-saclay.fr/formation/but/genie-mecanique-et-productique",
+    "https://www.universite-paris-saclay.fr/formation/but/mesures-physiques",
+    "https://www.universite-paris-saclay.fr/formation/but/chimie",
+    "https://www.universite-paris-saclay.fr/formation/but/gestion-des-entreprises-et-des-administrations",
+    "https://www.universite-paris-saclay.fr/formation/but/techniques-de-commercialisation",
+    "https://www.universite-paris-saclay.fr/en/admission/international-students",
+    "https://www.universite-paris-saclay.fr/en/admissions/applying-undergraduate-programmes",
+    "https://www.universite-paris-saclay.fr/en/admission/tuition-fees",
+    "https://www.universite-paris-saclay.fr/admission/droits-dinscription-de-luniversite-paris-saclay",
+    "https://www.universite-paris-saclay.fr/sites/default/files/2026-11/notice1_dossier_exoneration_cle_ok_0.pdf",
+    "https://www.universite-paris-saclay.fr/en/admission/scholarships-and-financial-support",
+    "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/scholarships-and-training-grants",
+    "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/france-excellence-eiffel-scholarship",
+    "https://www.universite-paris-saclay.fr/vie-de-campus/logement",
+    "https://www.turquie.campusfrance.org/fr",
+    "https://www.turquie.campusfrance.org/fr/candidatures-2027-pour-la-licence-1ere-annee-en-universite-et-pour-les-niveaux-licencemaster-en",
+    "https://www.turquie.campusfrance.org/fr/candidatures-2027-en-licence-2eme-et-3eme-annees-but-et-master",
+    "https://www.turquie.campusfrance.org/system/files/medias/documents/2026-10/Proc%C3%A9dure%20DAP%202027.pdf",
+    "https://www.campusfrance.org/en/tuition-fees-France",
+    "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+    "https://cvec.etudiant.gouv.fr/",
+    "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489",
+    "https://www.france-education-international.fr/test/tcf-dap",
+    "https://mx.diplomatie.gouv.fr/fr/renouvellement-des-visas-long-sejour-valant-titre-de-sejour-vls-ts-etudiant-augmentation-des"
+  ],
+  "verified_date": "2026-12-21"
+}

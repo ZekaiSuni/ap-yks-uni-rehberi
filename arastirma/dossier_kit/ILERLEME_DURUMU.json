@@ -1331,7 +1331,7 @@
       "country": "Fransa",
       "region": "EU",
       "official_domain": "psl.eu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "cs_software",
@@ -1339,8 +1339,8 @@
         "law_ir_politics",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #28): Dauphine/ENS/CPES lisansları, Fransızca vs İngilizce track & harç"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #28 (Fransa #1; QS 2027 #34). 14 program, 54 canlı URL, 7 doğrulama boşluğu. 3 tam İngilizce lisans: IBSAI (€19.500/yıl), I-BE³ (€20.000/yıl), Dauphine–PSL London (£11.800/yıl, UCAS). FR/karma: CPES (%4 kabul, ~€178), SMD (~€178), Dauphine Paris (MIDO €582, AI&OrgSci €846, LSO €2.349/yıl AB-dışı sabit), ENSA Malaquais/EnsAD/Beaux-Arts/CNSAD/CNSMDP. YKS ve sabit AP şartı yok. Ulusal AB-dışı 2026/27: €2.902 (+€105 CVEC). Vize reformu (Décret 2026-526): €891,80/ay (1 Ara 2026). Tıp/Diş/Ecz./Psikoloji/Biyomüh. yok."
     },
     {
       "order": 78,
@@ -1349,7 +1349,7 @@
       "country": "Fransa",
       "region": "EU",
       "official_domain": "universite-paris-saclay.fr",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1358,8 +1358,8 @@
         "econ_business_finance",
         "law_ir_politics"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #70): Matematik/Fizik/CS, Hukuk/Ekonomi, Fransızca lisanslar & Campus France"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #70. 28 program, 57 canlı URL, 7 doğrulama boşluğu. Tam İngilizce lisans YOK (tamamı Fransızca min B2; Hukuk/LDD/LPS için C1 önerili). PASS/L.AS kaldırılıp tekil Licence Portail Santé (LPS, 545 yer) kuruldu. Campus France TR DAP Blanche (€220 TEB, uzatma 15 Oca 2027; YKS/AP zorunlu değil). 2026/27 AB-dışı Licence €2.902 (+€105 CVEC; AB €178); Décret 2026-385 ile fakülte bazlı CLE exonération mümkün. Vize geçim (Décret 2026-526): €877,50/ay. IDEX/Eiffel yalnız Master/PhD."
     },
     {
       "order": 79,
@@ -1368,7 +1368,7 @@
       "country": "Fransa",
       "region": "EU",
       "official_domain": "sorbonne-universite.fr",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "humanities_arts_media",
         "molecular_compbio",
@@ -1376,8 +1376,8 @@
         "core_engineering",
         "medicine_health"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #72): Fen, Mühendislik, Tıp & Beşeri Bilimler — Fransızca B2/C1 & Campus France"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 genel #=72 (arşiv/dizin; COARA gereği gönüllü veri çekildi). 25 program, 68 canlı URL, 8 doğrulama boşluğu. Tam İngilizce Licence YOK (Fransızca min B2; Sağlık C1 zorunlu). 2027/28 Sağlık: LPS reformu (Décret 2026-988). Campus France TR DAP 2027: 15 Oca 2027'ye uzatıldı (€220 TEB; YKS/AP barajı yok). 2026/27 Yönetim Kurulu kararıyla uygun AB-dışı öğrencilere %30 tavanla €178 ulusal harç eşitlemesi (ulusal tarife €2.902; +€105 CVEC; tavan 2027/28'de %25!). Vize: €877,50/ay. Tekil Hukuk/Ekonomi/Psikoloji/Sinema yok (Paris 1/2/3)."
     },
     {
       "order": 80,

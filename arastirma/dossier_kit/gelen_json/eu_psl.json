@@ -1,0 +1,466 @@
+{
+  "id": "eu_psl",
+  "university_name": "Université PSL (Paris Sciences & Lettres)",
+  "country": "Fransa",
+  "region": "EU",
+  "official_domain": "psl.eu",
+  "academic_year_checked": "2026-2027 ve 2027-2028 akademik yılları (Eylül 2027 giriş döngüsü dahil)",
+  "qs_2026_overall": "#28 dünya (Fransa #1; üst üste 4. yıl ilk 30); güncel QS World University Rankings 2027: #34 dünya (Fransa #1, psl.eu/en/the-universite-psl/international-rankings/)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026: PSL toplam 47 konu girişiyle Fransa'nın en çok temsil edilen üniversitesidir (bireysel konu sıra sayıları bu turda resmî PSL haber sayfasından doğrudan doğrulanamadığından UNVERIFIED). Diğer güncel genel sıralamalar (psl.eu resmî sayfası): CWUR 2026 #20 dünya (Fransa #1), ARWU (Shanghai) 2026 #33 dünya, THE World University Rankings 2026 Top 50 dünya.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "International Bachelor of Science in Artificial Intelligence (IBSAI)",
+      "ucas_or_program_code": "Paris School of AI — Université PSL (Parcoursup & Études en France)",
+      "degree_type": "Bachelor of Science / Diplôme d'établissement conférant grade de licence",
+      "duration_years": 3,
+      "language": "İngilizce (%100 İngilizce; C1 seviyesi beklenir, Fransızca şartı YOK)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Paris School of AI bünyesinde 2025'te açılan seçkin program; 180 ECTS, Paris 5. bölge (rue de l'Estrapade / rue Amyot)",
+        "Kontenjan ve seçicilik: 2026 girişinde ~500 başvuru (~400 Parcoursup, >100 Études en France) → 55 kontenjan (35 Parcoursup + 20 Études en France); Eylül 2027 hedef kontenjanı ≈ 90 öğrenci",
+        "Matematik önkoşulu (uluslararası diploma): limit ve süreklilik, türev ve integral, ayrık olasılık temelleri, karmaşık sayılar, polinom denklemleri ve temel aritmetik (Fransız Bac için Spécialité Mathématiques + Mathématiques expertes)",
+        "Başvuru kanalı (Türkiye ikametli T.C. vatandaşı, yabancı lise diploması): Études en France (1 Ekim – 15 Aralık 2026; Campus France Turquie genel uzatma duyurusu 15 Ocak 2027 olsa da program sayfası 15 Aralık'ı esas alır — erken teslim zorunlu!)",
+        "Değerlendirme ağırlıkları (Parcoursup 2026): akademik notlar %75, motivasyon %10, çalışma yöntemleri %5, kişisel nitelikler %5, etkinlik ve AI ilgisi %5",
+        "2026-2027 harç: AB-dışı vergi ikametli sabit €19,500/yıl (+ €105 CVEC); AB içi gelire göre €0–€14,900/yıl"
+      ],
+      "official_program_url": "https://ibsai.psl.eu/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Licence Mathématiques et Informatique (MIDO — L1/L2) → L3 Informatique des Organisations / Mathématiques Appliquées",
+      "ucas_or_program_code": "Université Paris Dauphine–PSL (MIDO)",
+      "degree_type": "Diplôme de grand établissement conférant grade de licence",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Dauphine–PSL Paris kampüsü; 1. yıl kapasitesi 160 öğrenci (L1'de Python, algoritma, analiz, lineer cebir, ekonomi; L3'te Informatique des Organisations veya Mathématiques Appliquées uzmanlaşması)",
+        "İleri düzey matematik zorunludur (lise 11–12. sınıfta güçlü matematik; Fransızca eğitim dili)",
+        "Türkiye ikametli yabancı diploma sahibi adaylar: Études en France + MyCandidature çift başvuru (Fransız/AB diploması veya AB vatandaşlığı varsa Parcoursup)",
+        "2026-2027 harç (resmî Dauphine tablosu): AB-dışı vergi ikametli €582/yıl (+ €105 CVEC)! AB içi gelire göre €0–€2,424/yıl"
+      ],
+      "official_program_url": "https://dauphine.psl.eu/en/training/bachelors-degrees/mathematics-and-computer-science-bachelors-year-1"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Double Licence Intelligence Artificielle et Sciences des Organisations (Double Bachelor in AI and Organizational Sciences)",
+      "ucas_or_program_code": "Université Paris Dauphine–PSL (MIDO + LSO çift diploma)",
+      "degree_type": "Double Diplôme conférant grade de licence (Applied Economics & Organizational Computer Science)",
+      "duration_years": 3,
+      "language": "Fransızca (İngilizce ders modülleri içerir; resmî başvuru dili Fransızca)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Yalnızca 1. sınıfa (L1) giriş mümkündür (L2/L3 yatay geçiş yok); çok yüksek akademik başarı ve L11–L12 Matematik zorunludur",
+        "Matematik, bilgisayar bilimi, veri bilimi, AI etiği, ekonomi ve yönetimi tek programda birleştirir; mezuniyetle çift lisans diploması verilir",
+        "Parcoursup takvimi (AB/Fransız Bac): 18 Ocak – 1 Nisan 2027; Türkiye ikametli yabancı diploma: Études en France + MyCandidature teyidi gerekir",
+        "2026-2027 harç: MIDO tarifesi + €264/yıl ek ücret → AB-dışı vergi ikametli toplam €846/yıl (+ €105 CVEC)"
+      ],
+      "official_program_url": "https://dauphine.psl.eu/en/training/bachelors-degrees/double-bachelors-degree-in-artificial-intelligence-and-organizational-sciences"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "International Bachelor of Environmentally Engaged Engineering (I-BE³)",
+      "ucas_or_program_code": "Paris School of Engineering — Mines Paris–PSL & Chimie ParisTech–PSL (CTI akredite)",
+      "degree_type": "Bachelor en Sciences et Ingénierie (Grade de Licence, CTI)",
+      "duration_years": 3,
+      "language": "İngilizce (%100 İngilizce; B2 İngilizce + Fransızca bilmeyenler için girişte A2 Fransızca belirtilir)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "180 ECTS, 60 öğrenci/yıl kontenjan; L1–L2 Mines Paris–PSL Sophia Antipolis (Pierre Laffitte kampüsü), dönem 5 zorunlu uluslararası staj, dönem 6 Sophia Antipolis veya Paris/Île-de-France PSL mühendislik okulları veya çift diploma",
+        "CTI (Commission des Titres d'Ingénieur) akreditasyonlu genel/çevre odaklı mühendislik lisansı (enerji, su, iklim, sağlık, sürdürülebilir şehirler, veri/AI ve endüstri projeleri)",
+        "Seçim: dosya (notlar, CV, niyet mektubu, referanslar) + çevrimiçi İngilizce mülakat; Parcoursup veya I-BE³ kendi uluslararası platformu (2027 giriş turları: 1 Eki–11 Kas 2026, 16 Kas 2026–10 Oca 2027, 16 Oca–15 Mar 2027)",
+        "2026-2027 harç: AB-dışı vergi ikametli €20,000/yıl sabit (+ €105 CVEC); AB içi gelire göre kademeli max €15,000/yıl (CROUS bursiyerlerine muaf)"
+      ],
+      "official_program_url": "https://www.psl.eu/en/training/choose-your-training/bachelors-degree/international-bachelor-of-environmentally-engaged-engineering-i-be%c2%b3/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Diplôme d'études en architecture (DEEA — 1er cycle Architecture)",
+      "ucas_or_program_code": "ENSA Paris-Malaquais – PSL (Parcoursup Réseau ENSA ortak başvuru)",
+      "degree_type": "DEEA (Diplôme d'études en architecture, grade de licence)",
+      "duration_years": 3,
+      "language": "Fransızca (B2/C1 Fransızca gerekir)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Ministère de la Culture bağlısı, Université PSL bileşen okulu (14 rue Bonaparte, Paris 6e); 2027 Parcoursup'ta ortak 'Réseau des ENSA – Admission commune' tercihi",
+        "AB-dışı Türkiye ikametli adaylar: Études en France / DAP (mimarlık okulları için özel DAP prosedürü) ve güçlü Fransızca yeterliği",
+        "2026-2027 ulusal ENSA DEEA harcı: €391/yıl (+ €105 CVEC; Kültür Bakanlığı okulları farklılaştırılmış üniversite harcından ayrı tutulabilir — kesin AB-dışı teyit edilmelidir)"
+      ],
+      "official_program_url": "https://paris-malaquais.archi.fr/etudes/p/admissions/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Diplôme de premier cycle de l'EnsAD (Arts Décoratifs / Design — iç mimarlık, ürün, animasyon, moda, görsel tasarım)",
+      "ucas_or_program_code": "École nationale supérieure des Arts Décoratifs (EnsAD – PSL)",
+      "degree_type": "Diplôme de 1er cycle (grade de licence)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "İki aşamalı giriş yarışması (concours): Parcoursup (18 Ocak – 11 Mart 2027; onay 1 Nisan 2027) → (1) Ön eleme: dijital dosya + portfolyo + ev ödevi; (2) Kesin kabul: okulda yerinde sanatsal üretim + jüri mülakatı",
+        "2026-2027 harç (Ministère de la Culture): €459/yıl (+ €105 CVEC; bursiyerlere muaf); AB-dışı uluslararası adaylar için özel portfolyo/dil şartı kontrol edilmelidir"
+      ],
+      "official_program_url": "https://www.ensad.fr/fr/en-premiere-annee"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "CPES — Parcours Sciences (Cycle Pluridisciplinaire d'Études Supérieures)",
+      "ucas_or_program_code": "Collège Sciences, Humanités & Société — PSL & Lycée Henri-IV",
+      "degree_type": "Diplôme d'établissement conférant grade de licence (SHS)",
+      "duration_years": 3,
+      "language": "Fransızca (artan İngilizce ders/seçenek desteğiyle)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Çok seçici (%4 genel kabul oranı; %85 3 yıllık mezuniyet, %100 üst öğretime devam); L1 Lycée Henri-IV ortaklığında matematik, bilgisayar bilimi, fizik, kimya, biyoloji temelleri → L2 çift anadal → L3 uzmanlaşma",
+        "ÖNEMLİ İSTİSNA: Türkiye'de ikamet eden AB-dışı ve yabancı diplomalı adaylar bile CPES'e Études en France üzerinden DEĞİL, doğrudan PARCOURSUP üzerinden başvurur (psl.eu resmî kuralı!)",
+        "2026-2027 harç: ulusal licence harcı ~€178/yıl + €105 CVEC (Crous bursiyerlerine muaf; ~%40 burslu kontenjan hedefi)"
+      ],
+      "official_program_url": "https://www.psl.eu/formation/cycle-pluridisciplinaire-detudes-superieures-cpes/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence Sciences pour un Monde Durable (SMD — Sustainability Sciences)",
+      "ucas_or_program_code": "Collège Sciences, Humanités & Société — Université PSL",
+      "degree_type": "Diplôme d'établissement conférant grade de licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Çift Dilli (Fransızca / İngilizce — 3 yıl boyunca İngilizce payı artar; NYU Paris ortak ders opsiyonları)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Küçük sınıf: yılda ~30 öğrenci! 3 bilimsel sütun: (1) Matematik & Veri Bilimi, (2) Doğa, Madde ve Yaşam Bilimleri (iklim fiziği, elektrokimya, biyoloji), (3) Ekonomi & Sosyal Bilimler; Académie du climat projeleri",
+        "Başvuru kanalı (Türkiye ikametli yabancı diploma): Études en France! (Fransız/AB diploması veya AB vatandaşlığı varsa Parcoursup)",
+        "2026-2027 harç: ulusal licence harcı ~€178/yıl + €105 CVEC (Crous bursiyerlerine muaf)"
+      ],
+      "official_program_url": "https://www.psl.eu/formation/choisir-une-formation/licence/sciences-pour-un-monde-durable/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Bachelor's in Organizational Sciences (LSO — Paris Classique) → L3 Applied Economics / Management",
+      "ucas_or_program_code": "Université Paris Dauphine–PSL (Paris Campus)",
+      "degree_type": "Diplôme de grand établissement conférant grade de licence",
+      "duration_years": 3,
+      "language": "Fransızca (Paris genel/hukuk programı; L3 Applied Economics uluslararası/İngilizce opsiyonlar içerir)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Yönetim, uygulamalı ekonomi, hukuk, sosyal bilimler, matematik, istatistik ve bilgisayar bilimi temelli çok disiplinli lisans; L3'te Applied Economics, Management, Social Sciences veya Law uzmanlaşması",
+        "Başvuru kanalı: AB/Fransız Bac → Parcoursup (18 Ocak – 1 Nisan 2027); Türkiye ikametli yabancı diploma → Études en France + MyCandidature",
+        "2026-2027 harç (resmî Dauphine tablosu): AB-dışı vergi ikametli €2,349/yıl (indirim uygulanmaz; + €105 CVEC); AB içi gelire göre €0–€4,848/yıl; L3 Économie Appliquée Parcours Grandes Écoles €1,111/yıl"
+      ],
+      "official_program_url": "https://dauphine.psl.eu/en/training/bachelors-degrees/bachelors-year-1-organizational-sciences"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Bachelor's in Economics and Management (BEM — Dauphine–PSL London Campus)",
+      "ucas_or_program_code": "Université Paris Dauphine–PSL London Campus (UCAS / Parcoursup)",
+      "degree_type": "Bachelor's / Licence grade (Dauphine–PSL diploması, UK OfS/QAA uyumlu)",
+      "duration_years": 3,
+      "language": "İngilizce (%100 İngilizce)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Londra Merkez kampüsü (46–52 Pentonville Road, Islington), yılda ~90 kontenjan; L1–L2 Londra'da, L3 esnek uluslararası mobilite veya Paris/Londra karma",
+        "Başvuru kanalı: Uluslararası diploma / IB / A-Level → UCAS (Eylül–Temmuz); Fransız Bac → Parcoursup",
+        "Akademik şartlar: A-Level AAA (Matematik A) veya IB 35+ (HL ≥5; Math AA HL 5 / SL 6 / AI HL 7; AI SL kabul edilmez) veya diğer lise diplomalarında son 2 yılda A-level 'A' dengi matematik + transkript + referans mektubu + personal statement",
+        "Dil & UK vizesi: minimum B2 UKVI onaylı SELT (IELTS for UKVI Academic, PTE Academic UKVI, Skills for English veya LanguageCert Academic SELT B2 — yüz yüze; UK vizesi gereken adaylarda İngilizce eğitim veren liseden mezun olunsa dahi test zorunludur!)",
+        "2027-2028 harç: £11,800/yıl (tam yıl); L3 1 dönem Londra + 1 dönem Paris için £5,900; Crous bursiyerlerine muafiyet + ihtiyaca dayalı £250–£5,000 burs"
+      ],
+      "official_program_url": "https://london.dauphine.psl.eu/programmes/bachelors-in-economics-and-management/admissions-bachelors-degree-in-economics-and-management"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Bachelor's in Organizational Sciences — Madrid International Track (UC3M ortaklığı) & Frankfurt Double Degree (Goethe) & Tunis Campus",
+      "ucas_or_program_code": "Université Paris Dauphine–PSL Uluslararası Kampüsler",
+      "degree_type": "Diplôme de grand établissement conférant grade de licence (Tunus'ta Fransız–Tunus, Frankfurt'ta Fransız–Alman çift diploma)",
+      "duration_years": 3,
+      "language": "Madrid: ~%50 İngilizce / ~%50 İspanyolca | Frankfurt: Fransızca–Almanca | Tunus: Fransızca (ve İngilizce modüller)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kapasiteler: Madrid (UC3M) ≈ 35 öğrenci, Frankfurt (Goethe Universität) ≈ 30 öğrenci, Tunus ≈ 50 öğrenci (Tunus'ta LSO Management/Gestion + MIA Mathématiques & IA lisansları)",
+        "Harçlar (2026-2027): Madrid L1 €9,787/yıl, L2 €9,075/yıl; Frankfurt LSO kademeli tarife (AB-dışı €2,349/yıl + €105 CVEC); Tunus yerel kurum tarifesi (UNVERIFIED)",
+        "Madrid/Frankfurt başvurusu L1 için Parcoursup üzerinden; Tunus başvurusu tunis.dauphine.psl.eu kendi portalı üzerinden yürütülür"
+      ],
+      "official_program_url": "https://dauphine.psl.eu/en/training/bachelors-degrees/organizational-sciences-madrid-bachelors-degree-year-1"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "CPES — Parcours Économie, Société & Droit (ve L3 Law / L3 Social Sciences — Dauphine–PSL)",
+      "ucas_or_program_code": "PSL & Lycée Henri-IV (CPES) / Dauphine–PSL (Legal curriculum & L3 Law / Social Sciences)",
+      "degree_type": "Diplôme d'établissement / Diplôme de grand établissement conférant grade de licence",
+      "duration_years": 3,
+      "language": "Fransızca (L3 Hukuk'ta İngilizce Common Law dersleri mevcut)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "CPES Économie, Société & Droit: Henri-IV ortaklığı, %4 genel kabul, Parcoursup zorunlu (Türkiye ikametli yabancı diploma sahipleri dahil!); ~€178/yıl + €105 CVEC",
+        "Dauphine–PSL Hukuk rotası: L1–L2 Legal curriculum → L3 Law (Law & Management çift diploma veya Law & Public Governance); L3 Social Sciences (Siyaset Bilimi, Kamu Politikaları, Sosyoloji, Ekonomi)",
+        "2026-2027 Dauphine L3 harç (AB-dışı): Law & Public Governance / Social Sciences €2,349/yıl; Law & Management çift diploma €2,643/yıl (+ €105 CVEC)"
+      ],
+      "official_program_url": "https://dauphine.psl.eu/en/training/bachelors-degrees/bachelors-degree-in-law"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "CPES — Parcours Humanités & Société (Henri-IV) & Parcours Sciences des Données, Arts et Cultures (Louis-le-Grand)",
+      "ucas_or_program_code": "Collège Sciences, Humanités & Société — PSL",
+      "degree_type": "Diplôme d'établissement conférant grade de licence (SHS)",
+      "duration_years": 3,
+      "language": "Fransızca (çift dilli/İngilizce destekli içerikler mevcut)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Humanités & Société (Henri-IV): tarih, felsefe, edebiyat, antropoloji ve çağdaş toplum sorunları",
+        "Sciences des Données, Arts et Cultures (Louis-le-Grand): matematik/programlama/veri bilimi ile sanat tarihi, edebiyat, kültür analizini %50–%50 birleştirir",
+        "İkisi de Türkiye ikametli yabancı diploma sahipleri dahil PARCOURSUP üzerinden başvuru alır; ulusal licence harcı ~€178/yıl + €105 CVEC"
+      ],
+      "official_program_url": "https://www.psl.eu/?formation=cpes-sciences-des-donnees-arts-et-cultures"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Diplôme des Beaux-Arts de Paris (1er cycle) / CNSAD 1er cycle (Art Dramatique) / CNSMDP 1er cycle supérieur (Müzik & Dans — DNSPM)",
+      "ucas_or_program_code": "Beaux-Arts de Paris / CNSAD–PSL / CNSMDP (ortak/bileşen sanat okulları)",
+      "degree_type": "1er cycle sanat/performans diploması (DNSPM grade de licence / Arts & Dramatique)",
+      "duration_years": 3,
+      "language": "Fransızca (Beaux-Arts B2 önerilir; CNSMDP 1er cycle B1–B2 zorunlu)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Beaux-Arts de Paris (akademik ortak): 2027/28 girişi Parcoursup (67 kontenjan + diplomasız 3 kontenjan); sınav ücreti ~€56, yıllık harç ~€451–€458 + CVEC",
+        "CNSAD–PSL (bileşen okul — oyunculuk/tiyatro): Parcoursup DIŞI, doğrudan CNSAD portalı üzerinden yarışma sınavı (concours); sınav ücreti ~€79, yıllık harç ~€486 + €105 CVEC",
+        "CNSMDP (akademik ortak — müzik ve dans): doğrudan konservatuvar giriş sınavı (concours); Fransızca B1 (müzikoloji/ses/2. cycle B2), yıllık harç ~€533 + CVEC + €15 kütüphane ücreti"
+      ],
+      "official_program_url": "https://beauxartsparis.fr/en/admission/entree-premiere-annee"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_by_program_channel",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "none_if_equivalent_diploma_and_language",
+    "minimum_gpa_percent": "UNVERIFIED (PSL merkezi veya fakülte sayfalarında Türkiye MEB diploması için tek bir sabit % eşiği yayımlanmamaktadır; IBSAI ve Dauphine'de 'strong academic results across all subjects' ve özellikle matematikte üstün başarı esas alınır)",
+    "details": "Türkiye, Campus France'ın 'Études en France' kapsamındaki 75 ülke arasındadır (ibsai.psl.eu resmî listesi, Kasım 2026). Fransız Bakaloryası veya AB diploması dışındaki 12 yıllık Türk MEB Lise Diploması sahibi, Türkiye'de ikamet eden T.C. vatandaşı adaylar için başvuru rotası programa göre KESKİN BİÇİMDE ayrılır (psl.eu resmî kuralı): (1) CPES (4 parcours: Henri-IV & Louis-le-Grand), EnsAD, ENSA Paris-Malaquais (AB/Fransız Bac için) ve Beaux-Arts de Paris → PARCOURSUP; (2) IBSAI (Yapay Zekâ), Sciences pour un monde durable (SMD) ve Dauphine–PSL lisansları (Paris) → ÉTUDES EN FRANCE (Dauphine–PSL'de ayrıca MyCandidature çift başvurusu!); (3) I-BE³ (Mühendislik) → I-BE³ kendi uluslararası platformu; (4) Dauphine–PSL London (BEM) → UCAS; (5) CNSAD–PSL ve CNSMDP → doğrudan okul yarışma sınavı (concours). YKS yerleştirme belgesi PSL lisans kabul şartı olarak resmî sayfalarda belirtilmemektedir. ENS–PSL ise doğrudan lise mezunlarını ALMAZ; yalnız yabancı üniversitede en az 1 yıl okumuş (L3/M1) veya CPGE/Fransa üniversitesi sonrası adayları kabul eder."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_supporting_credential",
+    "min_ap_count": "Sabit AP sayısı şartı yok (Fransız sisteminde zorunlu AP kotası uygulanmaz)",
+    "min_ap_scores": "UNVERIFIED (PSL/Dauphine/IBSAI resmî sayfalarında AP minimum puan eşiği tanımlanmamıştır; IBSAI matematik içeriği olarak limit/süreklilik, türev/integral, ayrık olasılık, karmaşık sayılar ve polinom denklemlerini arar)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu AP yok; ancak IBSAI, MIDO ve Double Licence AI için limit/türev/integral/olasılık/karmaşık sayılar kapsayan ileri matematik müfredatı (AP Calculus BC + tercihen AP Computer Science A / Statistics) kuvvetli destek sağlar"
+      ],
+      "core_engineering": [
+        "I-BE³: güçlü matematik ve fen geçmişi (AP Calculus BC, AP Physics C, AP Chemistry güçlü kanıt oluşturur)"
+      ],
+      "design_3d_modeling": [
+        "Portfolyo ve yaratıcı çalışma dosyası esastır (EnsAD/ENSA)"
+      ],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [
+        "CPES Sciences ve SMD için ileri matematik + fizik/kimya/biyoloji (AP Calculus BC, Physics, Chemistry/Biology destekleyici)"
+      ],
+      "medicine_health": [],
+      "econ_business_finance": [
+        "Dauphine–PSL London: A-level 'A' dengi matematik zorunlu; IB Math AI SL reddedilir (AP Calculus BC 4–5 / AB+güçlü lise matematiği önerilir). Paris LSO için güçlü lise matematiği beklenir"
+      ],
+      "law_ir_politics": [
+        "CPES Économie-Société-Droit ve Dauphine LSO/Law için güçlü analitik/yazılı yeterlik ve matematik desteği"
+      ],
+      "psychology_cogsci": [],
+      "humanities_arts_media": [
+        "CPES Humanités & Société / Sciences des données, arts & cultures (Louis-le-Grand için ayrıca matematik/programlama altyapısı avantajlı)"
+      ]
+    },
+    "excluded_ap_subjects": [],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "Fransız yükseköğretim sisteminde (Licence / CPES / Dauphine / IBSAI / I-BE³) College Board AP sınavları 1. sınıf kredi veya ders muafiyeti (advanced standing) sağlamaz; L1 girişi tüm öğrenciler için zorunludur."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "PSL lisans başvurularında SAT/ACT zorunlu değildir ve resmî kabul tablosunda bir eşik yer almaz.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "EnsAD – PSL Concours d'entrée (1re année)",
+        "modules_or_topics": "Admissibilité (dijital dosya + portfolyo + ev ödevi) → Admission (yerinde sanatsal üretim + jüri mülakatı)",
+        "test_dates": "Parcoursup 18 Ocak – 11 Mart 2027 (onay 1 Nisan 2027); Oa/portal erişimi 8 Nisan 2027",
+        "applies_to_programs": "EnsAD 1er cycle (Arts Décoratifs / Design)"
+      },
+      {
+        "exam_name": "CNSAD – PSL & CNSMDP & Beaux-Arts de Paris Concours",
+        "modules_or_topics": "Uygulamalı performans / sanatsal portfolyo / seçme sınavları ve jüri mülakatı",
+        "test_dates": "Okula göre ayrı yıllık takvim (Beaux-Arts 2027/28 Parcoursup; CNSAD ve CNSMDP doğrudan kendi portalları)",
+        "applies_to_programs": "CNSAD (Tiyatro/Oyunculuk), CNSMDP (Müzik/Dans), Beaux-Arts de Paris (Güzel Sanatlar)"
+      },
+      {
+        "exam_name": "ENS–PSL International Selection (L3/M1 — lise mezunları için DEĞİL)",
+        "modules_or_topics": "2 aşama: dosya ön elemesi → uzaktan yazılı ve sözlü sınavlar (Arts & Humanities veya Sciences)",
+        "test_dates": "2027 oturumu: 16 Ekim – 15 Aralık 2026 (14:00 Paris saati); sınavlar Şubat–Mart 2027",
+        "applies_to_programs": "ENS–PSL normalien L3/M1 (yabancı üniversitede en az 1 yıl lisans tamamlamış adaylar)"
+      }
+    ],
+    "interview_required": "I-BE³ (kısa listeye kalan adaylarla çevrimiçi İngilizce mülakat), EnsAD/CNSAD/CNSMDP/Beaux-Arts (jüri mülakatı/seçme). IBSAI ve standart Dauphine Paris L1 başvuruları esasen dosya üzerinden değerlendirilir (bazı L2/L3 Dauphine programlarında sınav/mülakat olabilir)."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce programlarda eşik programa göre değişir: (1) IBSAI (Paris School of AI): C1 İngilizce (yazılı ve sözlü; spesifik IELTS/TOEFL alt skor eşiği ibsai.psl.eu sayfasında yayımlanmamış — UNVERIFIED, güvenli hedef IELTS 7.0+ / TOEFL 95–100+); Fransızca GEREKMEZ. (2) I-BE³ (Mines Paris–PSL): B2 İngilizce (+ Fransızca bilmeyenler için girişte A2 Fransızca belirtilir). (3) Dauphine–PSL London (BEM): UKVI onaylı SELT üzerinden minimum B2 (IELTS for UKVI Academic, PTE Academic UKVI, Skills for English veya LanguageCert Academic SELT B2 — yüz yüze sınav; evden/online kabul edilmez). (4) SMD (Sciences pour un monde durable): çift dilli FR/EN (İngilizce B2 önerilir).",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "CPES (4 parcours), Dauphine–PSL Paris (LSO, MIDO, Double Licence AI, Law, Social Sciences), ENSA Paris-Malaquais, EnsAD, Beaux-Arts de Paris ve CNSAD için yüksek düzey Fransızca yeterliği (genellikle B2–C1; TCF-DAP / DELF B2 / DALF C1) gerekir. CNSMDP 1er cycle için minimum B1 Fransızca (müzikoloji/ses ve 2. cycle için B2) zorunludur. İngilizce IBSAI için Fransızca şartı yoktur.",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden alınan diploma PSL veya Birleşik Krallık vize makamları nezdinde otomatik İngilizce sınav muafiyeti SAĞLAMAZ; özellikle Dauphine–PSL London kampüsü, İngilizce eğitim veren bir liseden mezun olunsa dahi UK vizesi gereken tüm adaylardan yüz yüze UKVI onaylı SELT B2 belgesi talep ettiğini açıkça belirtir."
+  },
+  "application_process": {
+    "portal": "Çok kanallı sistem (programa göre!): (1) Parcoursup (parcoursup.fr) — CPES (Türkiye ikametli AB-dışı dahil!), EnsAD, Beaux-Arts de Paris, ENSA Paris-Malaquais (AB/FR Bac), ayrıca AB/FR Bac sahipleri için tüm lisanslar; (2) Études en France (Campus France Turquie, €220 dosya ücreti) — IBSAI, SMD ve Dauphine–PSL Paris (AB-dışı Türkiye ikametli); (3) MyCandidature (Dauphine–PSL iç portalı) — Dauphine'e Études en France ile birlikte/ardından ikinci yükleme; (4) I-BE³ kendi uluslararası platformu; (5) UCAS — Dauphine–PSL London (uluslararası diploma); (6) Doğrudan okul portalı — CNSAD & CNSMDP; (7) OnePSL30 — ENS–PSL International Selection (L3/M1).",
+    "deadlines": [
+      { "round": "I-BE³ Session 1 (Eylül 2027)", "date": "1 Ekim – 11 Kasım 2026", "note": "Kendi uluslararası platformu" },
+      { "round": "IBSAI Études en France (Eylül 2027)", "date": "1 Ekim – 15 Aralık 2026", "note": "ibsai.psl.eu resmî son tarihi (üniversite yanıtı 30 Nisan 2027, aday onayı 31 Mayıs 2027)" },
+      { "round": "ENS–PSL International Selection 2027 (L3/M1)", "date": "16 Ekim – 15 Aralık 2026 (14:00 Paris)", "note": "OnePSL30; lise mezunları için değil, en az 1 yıl üniversite öğrencilerine" },
+      { "round": "I-BE³ Session 2 (Eylül 2027)", "date": "16 Kasım 2026 – 10 Ocak 2027", "note": "Kendi uluslararası platformu" },
+      { "round": "Campus France Turquie (Études en France uzatma duyurusu)", "date": "15 Ocak 2027", "note": "Genel L1/DAP uzatılmış tarih (ancak IBSAI gibi programların kendi 15 Aralık tarihine öncelik verin!)" },
+      { "round": "I-BE³ Session 3 (Eylül 2027)", "date": "16 Ocak – 15 Mart 2027", "note": "Kendi uluslararası platformu" },
+      { "round": "Parcoursup 2027 (CPES, EnsAD, Beaux-Arts, Dauphine/IBSAI AB)", "date": "18 Ocak – 11 Mart 2027 (tercih onayı 1 Nisan 2027)", "note": "Sonuçlar Haziran 2027 başından itibaren (Dauphine ve IBSAI sayfalarında belirtilen 2027 takvimi)" },
+      { "round": "Dauphine–PSL London (UCAS)", "date": "Eylül 2026 – Temmuz 2027", "note": "Uluslararası diploma sahipleri için UCAS; kontenjana bağlı geç başvuru" }
+    ],
+    "reference_letters_count": "I-BE³, Dauphine–PSL London (UCAS) ve ENS–PSL (L3/M1) için tavsiye mektubu istenir; Parcoursup / IBSAI dosya seçiminde standart zorunlu tavsiye mektubu belirtilmez.",
+    "essays_or_personal_statement": "Parcoursup 'Projet de formation motivé' (motivasyon mektubu) / IBSAI niyet mektubu (%10 ağırlık) / I-BE³ cover letter + İngilizce mülakat / UCAS Personal Statement (Dauphine London).",
+    "portfolio_or_maker_supplement": "EnsAD (dijital portfolyo + ev ödevi + yerinde sanatsal üretim), Beaux-Arts de Paris ve CNSAD/CNSMDP (uygulamalı performans/sanat yarışması) için ZORUNLU. IBSAI, I-BE³, CPES, SMD ve Dauphine–PSL için portfolyo yok.",
+    "required_documents_checklist": [
+      "Geçerli pasaport taraması",
+      "Türk MEB Lise Diploması (veya mezuniyet öncesi öğrenci belgesi) + resmî Fransızca/İngilizce çeviri",
+      "Son 2–3 yıl lise transkriptleri (L10/L11 ve mevcut L12 dönem notları; özellikle matematik/İngilizce/fen notları) + resmî çeviri",
+      "Programa özel portal kaydı: Parcoursup / Études en France (Türkiye €220 TEB ödemesi dekontu) / MyCandidature / I-BE³ portalı / UCAS",
+      "Motivasyon mektubu ('Projet de formation motivé' veya Personal Statement) ve CV",
+      "Dil yeterlik belgesi: İngilizce programlar (IBSAI C1, I-BE³ B2, Dauphine London UKVI SELT B2) veya Fransızca programlar (TCF-DAP / DELF B2 / DALF C1; CNSMDP B1–B2)",
+      "Tavsiye mektupları (I-BE³, Dauphine London / UCAS ve ENS–PSL için)",
+      "Sanat/tasarım/performans okulları için portfolyo / ev ödevi / seçme materyali (EnsAD, Beaux-Arts, CNSAD, CNSMDP)",
+      "Kayıt aşamasında: CVEC ödeme/muafiyet belgesi (€105, 2026-2027) ve gerekiyorsa gelir beyanı (vergi ikameti AB içi olanlar için)",
+      "Vize aşamasında (Fransa VLS-TS): kabul mektubu, konaklama kanıtı, finansal yeterlik kanıtı (1 Aralık 2026 itibarıyla güncel €891.80/ay; brüt SMIC %47)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027/2027-2028 kuruma ve programa göre BÜYÜK FARKLILIK gösterir (+ tüm Fransa lisanslarında €105/yıl CVEC): (1) Fransa ulusal AB-dışı farklılaştırılmış licence harcı (Campus France 25 Haz 2026): €2,902/yıl (2025-26'daki €2,895'ten güncellendi; Master €3,950/yıl, PhD €398/yıl). (2) CPES (Henri-IV & Louis-le-Grand) & SMD: ~€178/yıl ulusal licence oranı (psl.eu resmî sayfaları). (3) Dauphine–PSL Paris (resmî 2026-27 tablosu, 'résidence fiscale hors UE'): LSO (Yönetim/Ekonomi/Hukuk/Sosyal Bilimler) €2,349/yıl (Droit+Management çift diploma €2,643/yıl; L3 Grandes Écoles €1,111/yıl) | MIDO (Matematik & Bilgisayar) €582/yıl | Double Licence AI & Organizational Sciences €846/yıl! (4) IBSAI (Paris School of AI): AB-dışı sabit €19,500/yıl. (5) I-BE³ (Mines Paris–PSL): AB-dışı sabit €20,000/yıl. (6) Dauphine–PSL London (2027-28): £11,800/yıl (L3 karma dönem £5,900). (7) Dauphine–PSL Madrid: L1 €9,787/yıl, L2 €9,075/yıl. (8) Kültür Bakanlığı sanat/mimarlık okulları (ulusal baz): ENSA Paris-Malaquais €391/yıl, EnsAD €459/yıl, Beaux-Arts ~€451–€458/yıl, CNSAD €486/yıl, CNSMDP €533/yıl (+€15 kütüphane).",
+    "annual_tuition_eu": "2026-2027 EU/EEA/İsviçre: ulusal Licence €178/yıl, Master €255/yıl, Mühendislik €630/yıl, PhD €397/yıl (+ €105 CVEC). Gelire göre kademeli skalalar: Dauphine LSO €0–€4,848/yıl; Dauphine MIDO €0–€2,424/yıl; IBSAI €0–€14,900/yıl; I-BE³ €0–€15,000/yıl; Dauphine London £11,800/yıl (Crous bursiyerlerine muaf).",
+    "estimated_annual_living_cost": "UNVERIFIED (kesin resmî PSL yıllık Paris bütçe tablosu bu turda doğrudan çekilemedi). Paris merkezî konaklama (Crous yurtları sınırlı; özel piyasa yüksek) ve yaşam giderleri için Campus France/resmî vize alt sınırının (€891.80/ay = €10,702/yıl) üzerinde, özellikle Paris 5e/6e/16e çevresinde daha yüksek gerçekçi bütçe planlanmalıdır.",
+    "visa_blocked_account_or_proof": "KRİTİK 2026 REFORMU (Décret n° 2026-526 du 22 juin 2026, Légifrance — CESEDA R. 422-2): Yıllardır €615/ay olan sabit öğrenci vizesi finansal yeterlik şartı 1 Ağustos 2026'da KALDIRILMIŞ ve brüt SMIC'in %47'sine endekslenmiştir! 1 Ağustos 2026'da €877.50/ay olarak başlamış, 1 Aralık 2026 SMIC güncellemesiyle €891.80/ay (yıllık 12 ay için €10,701.60) olmuştur. (Fransa'da bloke hesap zorunlu değildir; garantör/AVI/düzenli transfer veya burs belgesi kabul edilir; ayrıca Campus France Turquie dosya ücreti €220'dir.)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "France Excellence Eiffel Scholarship (Campus France)",
+        "coverage": "Tam burs (aylık ödenek + seyahat/sigorta vb.)",
+        "criteria": "DİKKAT: LİSANS (Bachelor/Licence) DÜZEYİNDE YOKTUR! Yalnızca Master (29 yaşa kadar) ve PhD (35 yaşa kadar) içindir; adaylar bireysel değil Fransız yükseköğretim kurumu tarafından aday gösterilir.",
+        "deadline": "2027 kampanyası: Ekim 2026 – 6 Ocak 2027 (sonuç 12 Nisan 2027'den itibaren)"
+      },
+      {
+        "name": "Dauphine–PSL London Campus Bursaries & Tuition Fee Waivers",
+        "coverage": "2016'dan beri öğrencilerin %7–10'una tam harç muafiyeti; ek olarak £250–£5,000 geri ödemesiz burs (Crous bursiyerlerine tam muafiyet)",
+        "criteria": "London Campus BEM kabulü almış ve teklifi kabul etmiş öğrenciler; sosyal ihtiyaç değerlendirmesi (Bursary Committee)",
+        "deadline": "Teklif kabulü sonrası dönemlik başvuru"
+      },
+      {
+        "name": "CROUS Bourse sur critères sociaux & Bourse au mérite (€900)",
+        "coverage": "Gelire göre burs + öğrenim ücreti ve €105 CVEC muafiyeti (+ Fransız Bakaloryası A+/mention Très Bien için €900/yıl liyakat eki)",
+        "criteria": "Genel kural olarak Fransa vergi ikametli aile/öğrenci (yeni gelen AB-dışı öğrenciler doğrudan uygun değildir)",
+        "deadline": "Ocak – Mayıs (Dossier Social Étudiant — DSE)"
+      },
+      {
+        "name": "PSL Graduate Program Excellence Scholarships & ENS–PSL International Selection (L3/M1)",
+        "coverage": "PSL Excellence bursları M1/M2 içindir; ENS–PSL International Selection (L3/M1, normalien): 3 yıl boyunca €1,000/ay + kampüs odası",
+        "criteria": "Doğrudan lise mezunları için DEĞİL; lisans sonrası Master veya en az 1 yıl üniversite sonrası ENS L3/M1 yarışması",
+        "deadline": "ENS–PSL 2027: 16 Ekim – 15 Aralık 2026 (14:00 Paris saati)"
+      },
+      {
+        "name": "Dauphine–PSL Merit-Based Scholarships for Non-EU Students (ve Hardship Assistance)",
+        "coverage": "Tutar/kapsam resmî sayfada lisans düzeyi için ayrıntılı doğrulanamadı (UNVERIFIED)",
+        "criteria": "AB-dışı öğrenciler için liyakat/zorluk desteği kategorisi dauphine.psl.eu sayfasında listelenmektedir; lisans uygunluğu doğrudan Dauphine burs ofisinden teyit edilmelidir",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "PSL asıl olarak dünyanın en seçkin araştırma/lisansüstü ekosistemidir (13 bileşen okul + 140 laboratuvar, 28 Nobel, 10 Fields, 3 Abel). Lisans sonrasında — ya da Türkiye'de 1–2 yıl üniversite okuduktan sonra — ENS–PSL International Selection (L3/M1, €1,000/ay + oda) ve PSL'nin 43 İngilizce Master/PhD Track programı (Artificial Intelligence, Computer Science, Applied Maths, Quantitative Economics, Finance, Cognitive Science, Chemistry, Physics ICFP, Materials, Energy, Health Engineering, Mode & Matière ENAMOMA, Eiffel bursu uygun!) güçlü köprü oluşturur.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü! İngilizce %100 seçenek: IBSAI (Paris School of AI, C1 İngilizce, €19,500/yıl AB-dışı, ~90 kontenjan). Fransızca ultra-ekonomik seçenekler: Dauphine MIDO L1–L3 Informatique des Organisations (€582/yıl AB-dışı!) ve Double Licence AI & Organizational Sciences (€846/yıl AB-dışı!).",
+    "core_engineering": "Yeni ve güçlü İngilizce seçenek: I-BE³ (International Bachelor of Environmentally Engaged Engineering — Mines Paris–PSL & Chimie ParisTech–PSL, CTI akredite, Sophia Antipolis/Paris, €20,000/yıl AB-dışı, 60 kontenjan). Klasik Mines/ESPCI/Chimie ParisTech mühendislik diplomaları ise Fransa'da CPGE sonrası yüksek lisans (Cycle Ingénieur) düzeyindedir.",
+    "design_3d_modeling": "Çok prestijli ama FRANSIZCA ve sınavlı/portfolyolu: Mimarlık için ENSA Paris-Malaquais – PSL (DEEA, €391/yıl ulusal taban); İç mimarlık/ürün/moda/animasyon/tasarım için EnsAD – PSL (€459/yıl ulusal taban, 2 aşamalı yarışma).",
+    "biomedical_bioeng": "PSL'de bağımsız bir Biyomedikal Mühendisliği (Bioengineering) lisansı YOKTUR. Yakın geçişler: CPES Sciences (FR), I-BE³ (çevre/sağlık odaklı genel mühendislik, EN) ve lisansüstü Master Ingénierie de la santé (ESPCI Paris–PSL, EN).",
+    "molecular_compbio": "Temel bilimler ve doğa/yaşam bilimleri için bağımsız klasik BSc Biology/Genetics yerine çok seçici disiplinlerarası CPES Sciences (Henri-IV, FR, ~€178/yıl) ve çift dilli SMD (Sciences pour un monde durable, FR/EN, 30 öğrenci, ~€178/yıl) sunulur. ENS–PSL doğa bilimleri ağırlıklı olarak L3/M1 sonrasıdır.",
+    "medicine_health": "Bağımsız Tıp, Diş Hekimliği veya Eczacılık lisansı PSL'de YOKTUR (Fransa'da geleneksel tıp fakültelerince — ör. Université Paris Cité / Sorbonne Université — yürütülür). ENS–PSL yalnız hâlihazırda tıp fakültesinde okuyan öğrencilere çift program (Médecine-Sciences / Médecine-Humanités) sunar.",
+    "econ_business_finance": "PSL'nin amiral gemisi! Dauphine–PSL (EQUIS akredite): %100 İngilizce Londra kampüsü BEM (£11,800/yıl, UCAS, ~90 kontenjan, %7–10 tam muafiyet!); Paris LSO (FR, AB-dışı €2,349/yıl!); Madrid (UC3M, %50 EN/%50 ES, €9,787 L1); Frankfurt (FR/DE çift diploma); Tunus (FR).",
+    "law_ir_politics": "İngilizce klasik LLB yoktur; Fransızca olarak CPES Économie, Société & Droit (Henri-IV, ~€178/yıl, Parcoursup) ve Dauphine–PSL L1–L2 Legal curriculum → L3 Law (Law & Management çift diploma €2,643/yıl veya Law & Public Governance €2,349/yıl) + L3 Social Sciences (Siyaset Bilimi/Kamu Politikaları, €2,349/yıl) güçlüdür.",
+    "psychology_cogsci": "Bağımsız bir Psikoloji (Psychology) lisansı PSL'de YOKTUR. Bilişsel bilimler ve sinirbilim IBSAI'de yan ders olarak ve asıl olarak lisansüstü düzeyde ENS–PSL / EHESS ortak İngilizce Master in Cognitive Science programında sunulur.",
+    "humanities_arts_media": "Olağanüstü çeşitlilik (FRANSIZCA): CPES Humanités & Société (Henri-IV), CPES Sciences des données, arts & cultures (Louis-le-Grand — veri bilimi + kültür/sanat!), Beaux-Arts de Paris (güzel sanatlar), CNSAD–PSL (tiyatro/oyunculuk) ve CNSMDP (müzik/dans, DNSPM)!"
+  },
+  "general_notes": {
+    "advantages": [
+      "Fransa'nın #1 araştırma üniversitesi: QS 2026 #28 dünya (QS 2027 #34), CWUR 2026 #20, ARWU 2026 #33; 13 bileşen okul, 140 laboratuvar, 28 Nobel, 10 Fields, 3 Abel ödülü",
+      "Dauphine–PSL Paris lisanslarında AB-dışı öğrencilere olağanüstü düşük harç: MIDO (Matematik & Bilgisayar) €582/yıl, Double Licence AI & OrgSci €846/yıl, LSO (Ekonomi/İşletme/Hukuk/Sosyal Bilimler) €2,349/yıl (+ €105 CVEC)",
+      "CPES (Henri-IV & Louis-le-Grand) ve SMD programlarında ulusal harç (~€178/yıl) ve %100 üst öğretime devam oranı",
+      "Fransızca bilmeyenler için 3 güçlü %100 İngilizce lisans: IBSAI (Yapay Zekâ, €19,500), I-BE³ (Mühendislik, €20,000, CTI akredite) ve Dauphine–PSL London BEM (Ekonomi/Yönetim, £11,800, burs imkânlı)",
+      "YKS yerleştirme şartı yok; AP zorunluluğu yok (ancak ileri matematikte çok güçlü destek)"
+    ],
+    "risks_and_traps": [
+      "PARÇALI BAŞVURU PORTALI TUZAĞI: Aynı üniversite çatısında CPES Türkiye ikametli AB-dışı için bile Parcoursup isterken, IBSAI/SMD/Dauphine Paris Études en France (+ Dauphine MyCandidature!) ister; I-BE³ kendi portalını, Dauphine London UCAS'ı, CNSAD/CNSMDP kendi yarışma portalını kullanır!",
+      "AŞIRI ERKEN SON TARİHLER: IBSAI (Études en France) 15 Aralık 2026, I-BE³ Tur 1 11 Kasım 2026, ENS–PSL (L3/M1) 15 Aralık 2026!",
+      "VİZE FİNANSAL YETERLİK ZAMMI (2026): Eski €615/ay kaldırıldı! 1 Ağustos 2026'dan beri brüt SMIC %47'sine endeksli (1 Aralık 2026 itibarıyla €891.80/ay = €10,702/yıl)",
+      "İNGİLİZCE PROGRAMLARDA YÜKSEK HARÇ FARKI: Fransızca Dauphine MIDO €582 iken İngilizce IBSAI €19,500 ve I-BE³ €20,000/yıl!",
+      "EIFFEL BURSU TUZAĞI: France Excellence Eiffel bursu LİSANS için YOKTUR (yalnız Master/PhD)",
+      "İNGİLİZCE MUAFİYETİ YOK (Londra): Dauphine London, İngilizce eğitim veren liseden mezun olunsa dahi UK vizesi gerekenlerden yüz yüze UKVI SELT B2 ister",
+      "TIP/DİŞ/ECZACILIK/PSİKOLOJİ LİSANS YOK: Bu alanlarda bağımsız lisans arayan adaylar PSL'yi yanlış listelememelidir"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre PSL hedefleyen L11–L12 adayları için strateji: (1) Fransızca vs İngilizce ayrımını erken yapın: Fransızca B2–C1 (DELF/TCF) varsa Paris'te €178–€2,349/yıl maliyetle CPES, Dauphine MIDO/AI/LSO, ENSA Malaquais (Mimarlık), EnsAD (Tasarım), Beaux-Arts, CNSAD veya CNSMDP kapıları açılır; Fransızca yoksa yalnız %100 İngilizce IBSAI (C1 İngilizce), I-BE³ (B2 EN + A2 FR önerisi) veya Dauphine London (UKVI SELT B2) hedeflenmelidir. (2) Matematik omurgası kritiktir: IBSAI, I-BE³, Dauphine MIDO/AI/London ve CPES Sciences için AP Calculus BC (ve imkan varsa AP Physics C / CS A / Statistics) müfredattaki limit/türev/integral/olasılık/karmaşık sayı beklentisini en iyi karşılar (Dauphine London IB Math AI SL'i açıkça reddeder!). (3) Tıp, Diş Hekimliği, Eczacılık, Psikoloji veya Biyomedikal Mühendisliği lisansı PSL'de yoktur; bu alanlar için başka Fransız/Avrupa okullarına yönelin (veya lisans sonrası ENS–PSL / ESPCI Health Engineering yüksek lisansına köprü kurun). (4) Türkiye'den başvuru takvimini sonbaharda başlatın: IBSAI (1 Ekim–15 Aralık 2026) ve Campus France Turquie (€220 TEB) adımlarını Parcoursup (18 Ocak–11 Mart 2027) takvimiyle karıştırmayın. (5) İngilizce eğitim veren özel Türk liseleri Londra UKVI SELT muafiyeti sağlamadığından L12 başında yüz yüze IELTS for UKVI / TOEFL planlayın."
+  },
+  "verification_gaps": [
+    "QS World University Rankings by Subject 2026 kapsamındaki bireysel konu sıra sayıları (Mathematics, Physics, Engineering, Economics, Art & Design vb.) resmî PSL haber sayfasının canlı URL'si bulunamadığından sayısal olarak doğrulanamadı (yalnız 47 konu girişiyle Fransa #1 olduğu teyit edildi).",
+    "Türkiye MEB Lise Diploması için PSL/Dauphine/IBSAI/I-BE³ genel minimum not ortalaması yüzdesi ve AP Calculus AB vs BC ile AP Seminar/Research kuralları resmî sayfalarda açıkça tanımlanmamıştır (UNVERIFIED).",
+    "IBSAI (Paris School of AI) C1 İngilizce şartı için kesin IELTS/TOEFL/Cambridge alt skor tablosu ibsai.psl.eu sayfasında yayımlanmamıştır.",
+    "Dauphine–PSL Paris'teki 'Merit-Based Scholarships for Non-EU Students' programının lisans düzeyi kapsamı, kesin Avro tutarı ve son tarihi resmî özet sayfasından doğrulanamadı.",
+    "Dauphine–PSL Tunis kampüsünün 2026-2027 kesin öğrenim ücretleri ile Madrid kampüsünün 2026-2027 sonrası (2027-2028) güncellemeleri doğrulanamadı.",
+    "ENSA Paris-Malaquais, EnsAD, Beaux-Arts de Paris, CNSAD ve CNSMDP için AB-dışı öğrencilere farklılaştırılmış üniversite harcının (€2,902) uygulanıp uygulanmadığı veya Kültür Bakanlığı ulusal tarifesinin (€391–€533) doğrudan geçerli olup olmadığı okul bazında yazılı teyit edilmelidir.",
+    "Campus France Turquie'nin 15 Ocak 2027 genel uzatma duyurusunun IBSAI ve Dauphine–PSL L1 için istisnasız geçerli olup olmadığı (IBSAI sayfası 15 Aralık 2026 tarihini gösterdiğinden) Campus France Turquie ofisinden teyit edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.psl.eu/",
+    "https://www.psl.eu/en/home/",
+    "https://www.psl.eu/en/the-universite-psl/international-rankings/",
+    "https://www.psl.eu/luniversite-psl/classements-internationaux/",
+    "https://www.psl.eu/admission/candidater/admissions-en-licence/",
+    "https://www.psl.eu/admission/candidater/admissions-en-licence/faq-admission-licence/",
+    "https://www.psl.eu/admission/etudiants-internationaux/procedure-dadmission-internationale/",
+    "https://www.psl.eu/admission/etudiants-internationaux/formations-et-parcours-dispenses-en-anglais/",
+    "https://www.psl.eu/admission/bourses-et-aides/",
+    "https://ibsai.psl.eu/",
+    "https://ibsai.psl.eu/admission",
+    "https://ibsai.psl.eu/calendar",
+    "https://ibsai.psl.eu/practical",
+    "https://www.psl.eu/en/training/choose-your-training/license/international-bachelor-of-science-in-ai/",
+    "https://www.psl.eu/en/training/choose-your-training/bachelors-degree/international-bachelor-of-environmentally-engaged-engineering-i-be%c2%b3/",
+    "https://www.psl.eu/formation/choisir-une-formation/licence/international-bachelor-of-environmentally-engaged-engineering-i-be%c2%b3/",
+    "https://www.minesparis.psl.eu/en/education/i-be3/",
+    "https://www.minesparis.psl.eu/formations/i-be3/",
+    "https://www.psl.eu/formations/choisir-une-formation/licence-sciences-humanites-et-societe-de-luniversite-psl/",
+    "https://www.psl.eu/formation/cycle-pluridisciplinaire-detudes-superieures-cpes/",
+    "https://www.psl.eu/?formation=cpes-sciences-des-donnees-arts-et-cultures",
+    "https://www.psl.eu/formation/choisir-une-formation/licence/sciences-pour-un-monde-durable/",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees",
+    "https://dauphine.psl.eu/en/training/applications-and-admissions",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/bachelors-year-1-organizational-sciences",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/bachelors-year-1-organizational-sciences/admissions",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/bachelors-year-1-organizational-sciences/international",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/applications-and-admissions/bachelors-degrees-in-organizational-sciences",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/mathematics-and-computer-science-bachelors-year-1",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/applications-and-admissions/bachelors-mathematics-and-computer-science",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/double-bachelors-degree-in-artificial-intelligence-and-organizational-sciences",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/double-bachelors-degree-in-artificial-intelligence-and-organizational-sciences/admissions",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/bachelors-degree-in-applied-economics",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/bachelors-degree-in-law",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/bachelors-degree-in-social-sciences",
+    "https://dauphine.psl.eu/en/training/bachelors-degrees/organizational-sciences-madrid-bachelors-degree-year-1",
+    "https://dauphine.psl.eu/formations/scolarite/droits-et-tarifs",
+    "https://dauphine.psl.eu/en/training/scholarships-and-social-assistance",
+    "https://london.dauphine.psl.eu/",
+    "https://london.dauphine.psl.eu/programmes/bachelors-in-economics-and-management/admissions-bachelors-degree-in-economics-and-management",
+    "https://london.dauphine.psl.eu/programmes/bachelors-in-economics-and-management/fees-and-funding",
+    "https://tunis.dauphine.psl.eu/",
+    "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection",
+    "https://paris-malaquais.archi.fr/",
+    "https://paris-malaquais.archi.fr/etudes/p/admissions/",
+    "https://www.ensad.fr/fr/admissions",
+    "https://www.ensad.fr/fr/en-premiere-annee",
+    "https://beauxartsparis.fr/en",
+    "https://beauxartsparis.fr/en/admission/entree-premiere-annee",
+    "https://www.conservatoiredeparis.fr/en",
+    "https://www.conservatoiredeparis.fr/en/formations/le-cycles-detudes-superieures",
+    "https://www.campusfrance.org/en/tuition-fees-France",
+    "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+    "https://www.turquie.campusfrance.org/fr"
+  ],
+  "verified_date": "2026-12-21"
+}

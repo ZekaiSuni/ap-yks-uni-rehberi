@@ -1,0 +1,611 @@
+{
+  "id": "eu_sorbonne",
+  "university_name": "Sorbonne University (Sorbonne Université)",
+  "country": "Fransa",
+  "region": "EU",
+  "official_domain": "sorbonne-universite.fr",
+  "academic_year_checked": "2026-2027 akademik yılı (2027-2028 DAP/Parcoursup başvuru takvimi ve Licence Portail Santé geçiş düzenlemeleriyle)",
+  "qs_2026_overall": "#=72 dünya (QS World University Rankings 2026 — ikincil/arşiv referans; NOT: Sorbonne Université, COARA ve Barcelona Declaration imzacısı olarak QS ve THE sıralamalarına veri göndermeyi gönüllü olarak durdurmuştur; doğrulama notu verification_gaps içindedir)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026: Mathematics #11 dünya, Classics & Ancient History #=29 dünya (ikincil kaynak referansı; Sorbonne Université açık bilim ilkeleri gereği ticari sıralamalara aktif veri paylaşımını sonlandırmıştır, bu nedenle tüm alan sıralamaları üniversitenin kendi alan adında yayımlanmamaktadır — bkz. verification_gaps).",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Licence d'Informatique (L1 Portail MI veya EI → L2-L3 Informatique)",
+      "ucas_or_program_code": "Parcoursup / DAP (Portail MI / EI)",
+      "degree_type": "Licence (BSc dengi, 180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca (seçili tekil UE dersleri İngilizce sunulabilse de tam lisans Fransızcadır)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculty of Science and Engineering (Campus Pierre et Marie Curie — Jussieu): 1. sınıf (L1) çok disiplinli 7 portail üzerinden başlar; Bilgisayar Bilimi için Portail Mathématiques - Informatique (MI) veya Portail Électronique - Informatique (EI) seçilir, L2-L3'te Informatique ana dalına geçilir",
+        "Türk MEB lise diploması + AB-dışı vatandaşlık için başvuru kanalı: Campus France Türkiye (Études en France — DAP Blanche); son tarih 15 Ocak 2027 (2027-2028 girişi)",
+        "Dil şartı: Minimum Fransızca B2 (DELF B2 / DALF C1-C2 / TCF / TEF)",
+        "Tamamen İngilizce öğretilen bir Licence Informatique programı YOKTUR; ancak bazı L2-L3/seçmeli ders birimleri (UE) İngilizce alınabilir"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Double licence Lettres et Informatique",
+      "ucas_or_program_code": "Parcoursup seçmeli çift lisans",
+      "degree_type": "Double Licence (2 ayrı Licence diploması, 3 yıl)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Seçici çift lisans (Sciences et Ingénierie + Faculté des Lettres ortak programı); 3 yılda hem Informatique hem Lettres diploması verir",
+        "Parcoursup başvuru penceresi (AB/EEA veya Fransız Bakaloryası sahipleri): 18 Ocak – 11 Mart 2027; AB-dışı Türk MEB diplomalı adaylar için çift lisansların DAP üzerinden doğrudan erişilebilirliği Campus France ve fakülte ile ayrıca teyit edilmelidir",
+        "Dil şartı: En az Fransızca B2 (yoğun edebiyat ve yazılı anlatım nedeniyle C1 önerilir)"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/infolettres"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Licence d'Électronique, énergie électrique, automatique (EEA)",
+      "ucas_or_program_code": "Parcoursup / DAP (Portail EI veya SIEM)",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "L1 girişi Portail Sciences de l'ingénieur : Électronique - Mécanique (SIEM) veya Portail Électronique - Informatique (EI) üzerinden yapılır",
+        "Güçlü matematik ve fizik temeli beklenir; 2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2",
+        "İsteğe bağlı yoğun Cursus Master en Ingénierie (CMI) veya çift lisans kombinasyonları (EEA + Informatique / Mécanique / Physique / Mathématiques) mevcuttur"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/electronique-energie-electrique-automatique"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Licence de Mécanique",
+      "ucas_or_program_code": "Parcoursup / DAP (Portail SIEM, MPM veya CSTM)",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "L1 girişi Portail SIEM (Électronique-Mécanique), Portail Mathématiques-Physique-Mécanique (MPM) veya Portail Chimie-Sciences de la Terre-Mécanique (CSTM) üzerinden yapılır",
+        "Fransa'daki 5 yıllık CTI mühendislik diplomasından (Polytech Sorbonne PeiP A — Geipi Polytech yarışmalı giriş, Parcoursup 18 Ocak – 11 Mart 2027) farklı olarak 3 yıllık üniversite lisansıdır",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/mecanique"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Double cursus Sciences et Design (ENSCI – Les Ateliers ortak)",
+      "ucas_or_program_code": "Hors Parcoursup (özel seçmeli başvuru)",
+      "degree_type": "Licence Sciences et Technologies + Certificat d'études supérieures en design",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "DİKKAT: Sorbonne Université'de tek başına Mimarlık (ENSA'lara bağlıdır) veya tekil Görsel Sanatlar/Tasarım lisansı YOKTUR; bu program ENSCI – Les Ateliers ile yürütülen seçici çift programdır",
+        "Başvuru Parcoursup DIŞINDAN (hors Parcoursup) yürütülür (2026 döngüsü: 16 Ocak – 8 Şubat 2026; 2027-2028 kesin tarihleri scdesign sayfasından yeniden teyit edilmelidir)",
+        "Çok güçlü fen/matematik temeli + tasarım yeteneği/portfolyo değerlendirmesi ve yüksek düzey Fransızca (min B2) gerekir"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/scdesign"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence de Sciences de la vie",
+      "ucas_or_program_code": "Parcoursup / DAP (Portail SVCST)",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca (seçili UE dersleri İngilizce mevcut)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "L1 girişi Portail Sciences de la vie - Chimie - Sciences de la Terre (SVCST) üzerinden yapılır; L2-L3'te moleküler biyoloji, genetik, hücre biyolojisi, fizyoloji ve sinirbilim odaklı dersler alınabilir",
+        "İlgili alternatif çift lisanslar: Sciences de la vie - Chimie, Sciences de la vie - Informatique (biyoinformatik köprüsü)",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/sciences-de-la-vie"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence de Mathématiques",
+      "ucas_or_program_code": "Parcoursup / DAP (Portail MI veya MPM)",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Sorbonne Université'nin dünya çapında en güçlü olduğu alanlardan biri (QS Subject 2026: Mathematics #11 dünya — ikincil referans); L1 girişi Portail MI veya MPM",
+        "Double licence seçenekleri: Mathématiques-Informatique, Mathématiques-Physique, Mathématiques-Mécanique",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/mathematiques"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence de Physique",
+      "ucas_or_program_code": "Parcoursup / DAP (Portail MPM veya PC)",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "L1 girişi Portail Mathématiques-Physique-Mécanique (MPM) veya Portail Physique-Chimie (PC); yoğun SPRINT fizik yolu Parcoursup üzerinden seçilebilir",
+        "Double licence seçenekleri: Physique-Mathématiques, Physique-Chimie, Physique-Informatique, Physique-Mécanique",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/physique"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence de Chimie",
+      "ucas_or_program_code": "Parcoursup / DAP (Portail PC, CSTM veya SVCST)",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "L1 girişi Portail Physique-Chimie (PC), CSTM veya SVCST üzerinden yapılır",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/chimie"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Licence de Sciences de la Terre",
+      "ucas_or_program_code": "Parcoursup / DAP (Portail CSTM veya SVCST)",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "L1 girişi Portail CSTM veya SVCST üzerinden yapılır; yerbilimleri, jeofizik ve çevre bilimleri odağı",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/sciences-de-la-terre"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Licence Portail Santé (LPS) — 2027'den itibaren PASS / L.AS yerine geçen sağlık giriş yılı (Tıp / Maïeutique / Odontologie / Pharmacie)",
+      "ucas_or_program_code": "Parcoursup / DAP (Dossier blanc / Études en France)",
+      "degree_type": "1. yıl Sağlık Portalı (60 ECTS) → MMOP/MMOPK geçişli",
+      "duration_years": "1 yıl giriş + Tıp/Sağlık uzun döngü (Tıp toplam ~9–11 yıl)",
+      "language": "Fransızca (ZORUNLU C1!)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "KRİTİK 2026 REFORMU (Décret n° 2026-988 du 23 octobre 2026): 2026-2027 döneminde PASS (1.368 öğrenci, 2024-25 Faculté de Santé verisi) ve L.AS uygulanırken, 2027-2028 girişinden itibaren tek ana yol olarak Licence Portail Santé (LPS) devreye girer (sante.sorbonne-universite.fr, 18 Aralık 2026 güncellemesi)",
+        "LPS yapısı (60 ECTS): Bloc Santé (24–30 ECTS: anatomi, fizyoloji, biyokimya, biyoistatistik, halk sağlığı, etik) + Bloc Disciplinaire (24–30 ECTS: seçilen ana lisans veya hemşirelik) + Bloc Transversal (6–12 ECTS); en fazla 2 başvuru hakkı",
+        "AB-dışı dil şartı (resmî Inscriptions PASS sayfası): FRANSIZCA C1 SEVİYESİ ZORUNLUDUR (diğer fakültelerdeki B2 burada YETERSİZDİR!)",
+        "İngilizce Tıp lisansı YOKTUR; 2027-2028 DAP (Campus France Türkiye) son tarihi: 15 Ocak 2027; Parcoursup (AB/Fransız Bac): 18 Ocak – 11 Mart 2027"
+      ],
+      "official_program_url": "https://sante.sorbonne-universite.fr/formations/etudes-medicales/licence-portail-sante-lps"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Maïeutique (Ebelik / Sage-femme — Département Universitaire de Maïeutique)",
+      "ucas_or_program_code": "PASS / L.AS → LPS (2027) üzerinden MMOPK",
+      "degree_type": "Diplôme d'État de sage-femme",
+      "duration_years": 5,
+      "language": "Fransızca (C1)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Doğrudan L1 girişi yoktur; PASS / L.AS (2027'den itibaren LPS) üzerinden kontenjanlı sıralama ile geçilir (2024-25 Fakültesinde 155 Maïeutique öğrencisi)",
+        "Staj için hastane sorumluluk sigortası ve zorunlu aşı sertifikası aranır"
+      ],
+      "official_program_url": "https://sante.sorbonne-universite.fr/formations/inscription-et-acces-aux-ressources/inscriptions-maieutique"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Études paramédicales & Soins infirmiers (Psychomotricité, Orthophonie, Orthoptie, IFSI ortaklığı)",
+      "ucas_or_program_code": "Parcoursup / ortak enstitüler (IFSI)",
+      "degree_type": "Diplôme d'État (Grade Licence / 180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculté de Santé bünyesinde paramedikal programlar (Psychomotricité, Orthophonie, Orthoptie) ile üniversiteye bağlanan IFSI (Soins infirmiers — 2024-25'te 4.683 öğrenci) ortak eğitimleri yürütülür",
+        "Dil şartı yüksek düzey Fransızca; AB-dışı başvuru yolu seçilen enstitüye/Parcoursup veya Campus France kurallarına göre ayrıca teyit edilmelidir"
+      ],
+      "official_program_url": "https://sante.sorbonne-universite.fr/formations/inscription-et-acces-aux-ressources/inscriptions-aux-etudes-paramedicales"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Double licence Sciences et Droit (Université Panthéon-Assas ortak)",
+      "ucas_or_program_code": "Parcoursup seçmeli çift lisans",
+      "degree_type": "Double Licence (Sorbonne Université Sciences + Panthéon-Assas Droit)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ÖNEMLİ KURUMSAL AYRIM: Sorbonne Université'nin KENDİ tekil Hukuk (Licence de Droit) veya Ekonomi (Licence d'Économie) fakültesi YOKTUR — klasik Hukuk/Ekonomi dereceleri ayrı devlet üniversiteleri olan Paris 1 Panthéon-Sorbonne ve Panthéon-Assas (Paris 2)'dadır!",
+        "Bu çift lisans Université Panthéon-Assas (Paris 2) ortaklığıyla yürütülen tekil ve çok seçici istisnadır; bir fen disiplini ile hukuk birlikte okutulur",
+        "Parcoursup penceresi: 18 Ocak – 11 Mart 2027; Fransızca ileri düzey (B2/C1)"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/scdroit"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Licence Histoire (UFR d'Histoire)",
+      "ucas_or_program_code": "Parcoursup / DAP",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculté des Lettres bünyesinde Antik, Ortaçağ, Yeniçağ ve Çağdaş Tarih; çift lisans seçenekleri: Sciences et Histoire ve Sciences Po Paris ile çift diploma (Histoire + Sciences sociales, Parcoursup, 3. yıl yurtdışı)",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-histoire"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Licence Philosophie (UFR de Philosophie)",
+      "ucas_or_program_code": "Parcoursup / DAP",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculté des Lettres; çift lisans seçenekleri: Sciences et Philosophie, Sociologie et Philosophie ve Sciences Po Paris çift diploması",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-philosophie"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Licence Lettres (Lettres modernes / Lettres classiques — LEMA dahil)",
+      "ucas_or_program_code": "Parcoursup / DAP",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "UFR de Littérature française et comparée, Langue française, Grec ve Latin; Classics & Ancient History QS Subject 2026: #=29 dünya (ikincil referans)",
+        "Medya/yayıncılık ilgisi için Lettres, édition, médias, audiovisuel (LEMA) yönelimi mevcuttur (NOT: saf Sinema/Études cinématographiques lisansı Sorbonne Université'de YOKTUR; Paris 1 Panthéon-Sorbonne ve Paris 3 Sorbonne Nouvelle'dedir!)",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-litterature-francaise-et-comparee"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Licence LLCER (Anglais dahil) & LEA (Langues étrangères appliquées)",
+      "ucas_or_program_code": "Parcoursup / DAP",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca + hedef yabancı dil (LLCER Anglais'te derslerin çoğu İngilizce işlense de program tamamen İngilizce uluslararası lisans değildir ve Fransızca B2 şartı sürer)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculté des Lettres: LLCER (İngilizce, Almanca, Arapça, İbranice, İspanyolca, İtalyanca, Slav dilleri vb.) ve LEA (iki yabancı dil + hukuk/ekonomi/işletme temelleri, Malesherbes kampüsü)",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-langues-etrangeres-appliquees-lea"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Licence Histoire de l'art et archéologie",
+      "ucas_or_program_code": "Parcoursup / DAP",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculté des Lettres (UFR Histoire de l'art et archéologie); sanat tarihi ve arkeoloji odaklı (pratik güzel sanatlar/arts plastiques lisansı değildir — o Paris 1'dedir)",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-histoire-de-l-art-et-archeologie"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Licence Musique et musicologie",
+      "ucas_or_program_code": "Parcoursup / DAP + zorunlu giriş testi",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculté des Lettres resmî başvuru sayfasına göre Musique et musicologie lisansları ZORUNLU giriş/yeterlik sınavına (épreuve d'admission obligatoire) tabidir",
+        "Double licence Sciences et Musicologie seçeneği de mevcuttur; Fransızca min B2"
+      ],
+      "official_program_url": "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-musique-et-musicologie"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Licence 3 Information et communication (CELSA — SADECE 3. SINIFTAN / BAC+2 GİRİŞ!)",
+      "ucas_or_program_code": "CELSA yarışmalı sınav (concours)",
+      "degree_type": "Licence 3 (60 ECTS — yalnız son yıl)",
+      "duration_years": 1,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "KRİTİK GİRİŞ KURALI: CELSA'da L1/L2 YOKTUR — giriş YALNIZCA en az Bac+2 (120 ECTS veya dengi) sonrası 3. sınıfa (L3) yarışmalı sınavla (concours; CELSA yüz yüze yazılı sınavı yeniden getirmiştir) yapılır!",
+        "5 yönelim: Culture et communication, Entreprises et institutions, Marque, Médias, Ressources humaines et conseil (500 saat ders + min 3 ay zorunlu staj)",
+        "Dil şartı: Fransızca resmi dil olmayan ülkelerden adaylar için DELF B2 / DALF C1-C2 / TEF 4 / TCF"
+      ],
+      "official_program_url": "https://www.celsa.fr/nos-formations/licence-information-et-communication/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Licence Géographie et aménagement",
+      "ucas_or_program_code": "Parcoursup / DAP",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Faculté des Lettres (Institut de géographie); mekânsal analiz, çevre, şehircilik ve CBS/haritacılık; 2027-2028 DAP son tarihi: 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-geographie-et-amenagement"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Licence Sociologie / Sciences du langage",
+      "ucas_or_program_code": "Parcoursup / DAP",
+      "degree_type": "Licence (180 ECTS)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "UFR de Sociologie et informatique pour les sciences humaines; nicel/nitel sosyoloji araştırmaları ve bilgisayarlı dilbilim/dil bilimleri seçenekleri",
+        "2027-2028 DAP son tarihi (Türkiye): 15 Ocak 2027; Fransızca min B2"
+      ],
+      "official_program_url": "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-sociologie-et-informatique-pour-les-sciences-humaines"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Double cursus Sciences, Communication, Journalisme (École W ortak)",
+      "ucas_or_program_code": "Parcoursup seçmeli çift program",
+      "degree_type": "Licence Sciences + Bachelor École W",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculté des Sciences et Ingénierie + École W ortaklığıyla seçmeli çift program; Parcoursup penceresi 18 Ocak – 11 Mart 2027; Fransızca ileri düzey"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/scjournalisme"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Double licence Sciences et Histoire / Sciences et Philosophie / Sciences et Musicologie",
+      "ucas_or_program_code": "Parcoursup seçmeli çift lisans",
+      "degree_type": "Double Licence (2 ayrı Licence diploması)",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculté des Sciences et Ingénierie + Faculté des Lettres ortak seçmeli çift lisansları; 3 yılda bir fen ve bir beşeri bilimler diploması verir",
+        "Parcoursup penceresi: 18 Ocak – 11 Mart 2027 (AB-dışı Türk MEB diplomalı adaylar için kabul prosedürü fakülteyle ayrıca teyit edilmelidir)"
+      ],
+      "official_program_url": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes_via_DAP_Etudes_en_France_with_B2_or_C1_French",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no_if_french_proficiency_met",
+    "minimum_gpa_percent": null,
+    "details": "Türkiye'de 12 yıllık Türk MEB Lise Diploması (Fransız Bakaloryası veya AB diploması dışındaki yabancı lise diploması) sahibi ve yalnız T.C. vatandaşlığı bulunan adaylar, Sorbonne Université 1. sınıf (Licence 1) başvurularını Parcoursup yerine zorunlu olarak Campus France Türkiye'nin Études en France platformu üzerinden DAP (Demande d'Admission Préalable — Dossier blanc) prosedürüyle yapar. AB/EEA/İsviçre/Andorra/Monako vatandaşları veya Türkiye'de Fransız Bakaloryası / AB diploması alanlar ise Parcoursup kullanır (2027-2028 penceresi: 18 Ocak – 11 Mart 2027). Campus France Türkiye'nin resmî 2027 DAP PDF kılavuzlarında (Procédure DAP 2027.pdf ve GUIDE DAP 2027.pdf) sabit bir asgari not yüzdesi veya zorunlu YKS taban puanı/AP sayısı şartı yer almamaktadır; ancak kesin kayıt veya konsolosluk vize değerlendirmesi için YKS'ye girip sonuç/yerleşme belgesi bulundurmak pratikte kritik bir güvenlik adımıdır (resmî kesin zorunluluk durumu verification_gaps içinde not edilmiştir)."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_supporting_credential",
+    "min_ap_count": "Zorunlu AP şartı yok (DAP/Études en France kapsamında)",
+    "min_ap_scores": "UNVERIFIED — Sorbonne Université ve Campus France Türkiye resmî sayfalarında College Board AP için zorunlu asgari puan tablosu yayımlanmamaktadır",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "Sorbonne Université, ABD/UK sistemlerindeki gibi AP puanlarına dayalı otomatik 1. sınıf ders muafiyeti veya standart kabul dönüşüm tablosu yayımlamamaktadır. Fen/Mühendislik portallarında (MI, EI, SIEM, MPM, PC, CSTM, SVCST) değerlendirme lise transkripti, matematik-fen ders ağırlıkları ve motivasyon dosyası üzerinden yapılır; AP Calculus BC, AP Physics C, AP Chemistry veya AP Computer Science A gibi dersler akademik hazırlığı destekleyici ek kanıt olarak sunulabilir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT/ACT istenmemekte veya Fransız lise/yabancı diploma denkliği yerine kullanılmamaktadır.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "TCF / TEF / DELF B2 / DALF C1-C2",
+        "modules_or_topics": "Fransızca dil yeterlik sınavı (DAP için yazılı anlatım bölümü dahil TCF Tout Public/DAP, TEF veya DELF/DALF diplomalı yeterlik)",
+        "test_dates": "Institut Français Türkiye (Ankara, İstanbul, İzmir) takvimine göre Campus France başvuru kapanışından önce tamamlanmalıdır",
+        "applies_to_programs": "Tüm Fransızca Licence 1 programları (Standart: min B2; PASS / Licence Portail Santé: ZORUNLU C1!)"
+      },
+      {
+        "exam_name": "Musique et musicologie giriş/yeterlik sınavı",
+        "modules_or_topics": "Müzik teorisi ve uygulama yeterlik değerlendirmesi (épreuve d'admission obligatoire)",
+        "test_dates": "Başvuru döngüsüne göre Faculté des Lettres tarafından duyurulur",
+        "applies_to_programs": "Licence Musique et musicologie"
+      },
+      {
+        "exam_name": "CELSA L3 Concours (yazılı + değerlendirme)",
+        "modules_or_topics": "Bilgi ve İletişim yarışmalı giriş sınavı (yüz yüze yazılı sınav yeniden devreye alınmıştır)",
+        "test_dates": "Yalnız Bac+2 (120 ECTS) sonrası L3 girişi için yıllık yarışma takvimi",
+        "applies_to_programs": "Licence 3 Information et communication (CELSA)"
+      },
+      {
+        "exam_name": "Concours Geipi Polytech (Parcoursup)",
+        "modules_or_topics": "5 yıllık CTI mühendislik okuluna hazırlık (PeiP A) için ulusal mühendislik giriş yarışması",
+        "test_dates": "Parcoursup takvimine bağlı (18 Ocak – 11 Mart 2027 kayıt)",
+        "applies_to_programs": "Polytech Sorbonne PeiP A"
+      }
+    ],
+    "interview_required": "Campus France Türkiye'de dosya incelemesi kapsamında pedagojik mülakat (entretien) zorunludur. Standart monolicence programlarda fakülte düzeyinde mülakat yoktur; ancak seçmeli çift diplomalarda (özellikle Sciences Po Paris ortak çift diplomaları ve ENSCI Sciences & Design) ortak jüri mülakatı yapılır."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Sorbonne Université lisans (Licence) düzeyinde TAMAMEN İngilizce öğretilen bir derece programı SUNMAMAKTADIR (yalnız seçili tekil Fen/Mühendislik UE dersleri ve Master düzeyinde İngilizce programlar mevcuttur). Dolayısıyla standart L1 kabulünde IELTS/TOEFL değil Fransızca yeterliği esastır. (Yalnız LLCER Anglais veya çift dilli/İngilizce ders içeren özel modüllerde güçlü İngilizce beklenir.)",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "Standart Licence 1 (Sciences et Ingénierie ve Lettres): ZORUNLU Fransızca B2 (DELF B2, DALF C1/C2, TCF veya TEF). Faculté de Santé (PASS / 2027'den itibaren LPS / Tıp): ZORUNLU Fransızca C1! Fransızca muafiyeti yalnız Fransız Bakaloryası (Baccalauréat français) sahiplerine ve resmi dili Fransızca olan belirli ülkelerin vatandaşlarına/Fransızca eğitimli mezunlarına tanınır; Lettres resmî sayfasına göre yabancı dil/edebiyat diploması veya yabancı diploma sahibi Fransız vatandaşları dahi testten muaf tutulmamaktadır.",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezuniyet, Sorbonne Université'de Fransızca dil şartını kaldırmadığı gibi lisans düzeyinde İngilizce eğitim veren tam program da bulunmadığından doğrudan bir dil muafiyeti sağlamaz. B2/C1 Fransızca belgesi Campus France Türkiye kapanışından önce hazır olmalıdır."
+  },
+  "application_process": {
+    "portal": "Türk MEB Lise Diplomalı ve AB-dışı T.C. vatandaşları için: Campus France Türkiye — Études en France (https://etudesenfrance.diplomatie.gouv.fr/) üzerinden DAP Blanche prosedürü. (AB/EEA vatandaşları veya Fransız Bakaloryası sahipleri: Parcoursup.) Double cursus Sciences et Design (ENSCI): hors Parcoursup ayrı başvuru.",
+    "deadlines": [
+      { "round": "Campus France Türkiye — DAP L1 (ilk yayımlanan PDF tarihi)", "date": "15 Aralık 2026", "note": "Procédure DAP 2027.pdf belgesinde ilk tarih 15 Aralık 2026 olarak ilan edilmiştir" },
+      { "round": "Campus France Türkiye — DAP L1 GÜNCEL UZATILMIŞ SON TARİH (tüm prosedürler)", "date": "15 Ocak 2027", "note": "9/18 Aralık 2026 resmî duyurusu: Çevrimiçi dosya onayı, €220 TEB ödemesi ve fiziki evrak teslimi dahil" },
+      { "round": "DAP dosya incelemesi (Blanche & Jaune)", "date": "5 Nisan 2027", "note": "Üniversitelerce idari inceleme bitişi" },
+      { "round": "Pedagojik komisyon kararları", "date": "En geç 14 Mayıs 2027", "note": "Kabul/ret bildirim son tarihi" },
+      { "round": "Öğrenci nihai kabul onayı", "date": "En geç 7 Haziran 2027", "note": "Öğrencinin seçtiği kabulü kesinleştirme son tarihi" },
+      { "round": "Parcoursup (yalnız AB/EEA veya Fransız Bakaloryası sahipleri)", "date": "18 Ocak – 11 Mart 2027", "note": "L1, PASS/LPS, CMI, Polytech Sorbonne ve Parcoursup kapsamındaki çift lisanslar" },
+      { "round": "Double cursus Sciences et Design (ENSCI — hors Parcoursup)", "date": "16 Ocak – 8 Şubat 2026 (önceki döngü)", "note": "2027-2028 kesin tarihleri scdesign sayfasından yeniden teyit edilmelidir" }
+    ],
+    "reference_letters_count": "Standart DAP/Études en France L1 başvurularında zorunlu tavsiye mektubu listelenmemektedir (ek destek belgesi olarak yüklenebilir).",
+    "essays_or_personal_statement": "Études en France platformunda her tercih için Fransızca eğitim motivasyon projesi (projet motivé) ve Campus France mülakat hazırlığı gerekir.",
+    "portfolio_or_maker_supplement": "Standart fen/beşeri bilim lisanslarında yok. İstisna: Double cursus Sciences et Design (ENSCI) için tasarım portfolyosu/yaratıcı değerlendirme; Musicologie için zorunlu giriş sınavı.",
+    "required_documents_checklist": [
+      "Études en France (https://etudesenfrance.diplomatie.gouv.fr/) çevrimiçi hesap ve tamamlanmış DAP 2027 dosyası (max 7 tercih; max 3 farklı üniversitede L1 ve/veya 2 mimarlık okulu)",
+      "Campus France Türkiye başvuru ücreti: 220 EUR — TEB bankası (Fransa Büyükelçiliği EUR hesabı, açıklamada ad-soyad + TR ile başlayan Campus France numarası) + ORİJİNAL ödeme dekontu (çeviri gerekmez; iade edilmez)",
+      "Formül A doğum belgesi (e-Devlet'ten alınmış)",
+      "Lise son sınıf öğrencileri için 10., 11. ve 12. sınıf 1. dönem transkriptleri (mezunlar için 10., 11. ve 12. sınıf tamamı) + yeminli Fransızca çeviri (noter/apostil GEREKMEZ)",
+      "Öğrenci belgesi (mezunsa lise diploması) + yeminli Fransızca çeviri (noter/apostil GEREKMEZ)",
+      "Üniversiteye kayıtlıysa öğrenci belgesi ve transkriptler + yeminli Fransızca çeviri",
+      "Fransızca yeterlik belgesi: DELF B2, DALF C1/C2, TCF veya TEF (Sağlık/PASS/LPS için C1!)",
+      "Campus France dosya fotokopilerinin bağlı bulunulan merkeze (Ankara / İstanbul / İzmir) elden veya posta ile teslimi (orijinal banka dekontu hariç tüm belgeler fotokopi — orijinaller iade edilmez)",
+      "Varsa destekleyici belgeler: YKS sonuç/yerleşme belgesi (kayıt/vize güvenliği için önerilir), AP skor raporları, ödüller",
+      "Kabul sonrası kayıt & vize aşaması: CVEC 105 EUR ödeme belgesi (cvec.etudiant.gouv.fr), zorunlu sağlık kaydı (Ameli), VLS-TS öğrenci vizesi için aylık 877,50 EUR geçim kanıtı ve muafiyet başvurusu (Sorbonne Université Vie étudiante platformu)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 DÖNEMİ İÇİN KRİTİK İKİ KATMANLI TABLO: (1) Ulusal farklılaştırılmış ücret (Campus France 2026-2027 resmî tablosu, Décret n° 2026-385 du 19 mai 2026): Licence €2,902/yıl (2025-26 referansı €2,895 idi), Master €3,950/yıl, Doctorat €398/yıl. (2) SORBONNE UNIVERSITÉ ÖZEL MUAFİYET KARARI (7 Temmuz 2026 Yönetim Kurulu OY BİRLİĞİ oylaması!): Sorbonne Université'de yeni gelen ve kademe değiştiren AB-dışı öğrenciler toplam AB-dışı kontenjanın %30'unun altında kaldığı için, Décret n° 2026-385'in 2026-2027 için izin verdiği %30 muafiyet tavanını tam kullanarak BAŞVURAN VE KRİTERLERİ KARŞILAYAN TÜM AB-DIŞI ÖĞRENCİLERİ ulusal ücrete eşitlemiştir → Licence €178/yıl, Master €255/yıl, Mühendislik €630/yıl, Doctorat €398/yıl (+ €105/yıl zorunlu CVEC)! DİKKAT: Décret n° 2026-385 muafiyet tavanı 2027-2028'de %25'e, sonrasında %20'ye DÜŞECEKTİR — bu nedenle 2027-2028 girişliler için tam muafiyet garantisi her yıl yeniden teyit edilmelidir!",
+    "annual_tuition_eu": "2026-2027 ulusal tarife (EU/EEA/İsviçre/Monako/Andorra/Québec): Licence €178/yıl | Master €255/yıl | Doctorat €398/yıl | CTI Mühendislik €630/yıl (+ €105/yıl zorunlu CVEC).",
+    "estimated_annual_living_cost": "Paris ve Île-de-France konut piyasası çok yüksek baskı altındadır. Sorbonne Université verilerine göre: CROUS yurtları yaklaşık €310–650/ay (sınırlı kontenjan), CIUP (Cité internationale universitaire de Paris) YALNIZ Master ve Doktora öğrencilerini kabul eder (€465–575/ay — L1'e açık değildir!). Özel stüdyo/daire kiraları yaklaşık €600–1,200/ay + depozito; gıda/market ~€200–250/ay (CROUS yemekhanesi sosyal tarife ~€3,30/öğün); ev sigortası €80–100/yıl; yıllık Imagine R ulaşım kartı. ÖNEMLİ 2026 UYARISI (Sorbonne Université 8 Temmuz 2026 resmî açıklaması): Burslu olmayan AB-dışı öğrenciler için APL konut yardımının kaldırılması ve oturum izni vergi pulunun (timbre fiscal) iki katına çıkarılması yaşam maliyetini artırmıştır!",
+    "visa_blocked_account_or_proof": "YENİ 2026 YASAL EŞİĞİ (Décret n° 2026-526 du 22 juin 2026, yürürlük: 1 Ağustos 2026): Uzun süredir €615/ay olan VLS-TS öğrenci vizesi asgari geçim kanıtı artık tam zamanlı brüt SMIC'in %47'sine endekslenmiş ve €877,50/ay (~€10,530/yıl) olmuştur! İlk vize başvurusu ve oturum izni yenilemelerinde bu güncel tutar kanıtlanmalıdır (gerçek Paris yaşam gideri bunun üzerindedir).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Sorbonne Université AB-Dışı Farklılaştırılmış Harç Muafiyeti (Exonération des droits différenciés)",
+        "coverage": "2026-2027'de farklılaştırılmış ücretten (€2,902) ulusal ücrete (€178) tam eşitleme (€2,724/yıl tasarruf)",
+        "criteria": "Başvuru zorunludur (Vie étudiante et Vie associative platformu); öz kaynak, sağlık, aile uzaklığı, engellilik vb. kriterlere göre komisyon değerlendirmesi (7 Temmuz 2026 kararında <%30 tavan nedeniyle kriterleri sağlayan tüm başvuranlar kapsanmıştır; 2027-2028'de tavan %25!)",
+        "deadline": "Kayıt dönemi ve güz yarıyılı komisyon takvimine göre"
+      },
+      {
+        "name": "Bourses sur critères sociaux (CROUS) / Acil Durum CVEC Fonu",
+        "coverage": "CROUS bursu (uygunluk şartları sağlanırsa) harç ve CVEC muafiyeti sağlar; acil mali destek fonu geçici zorluklarda tek seferlik yardım sunar",
+        "criteria": "35 yaş altı; genellikle 2 yıl Fransa'da mali ikamet/vergisel bağ aranan CROUS sosyal bursu yeni gelen çoğu L1 AB-dışı adaya kapalıdır (CVEC acil yardım fonu tüm kayıtlılara açıktır)",
+        "deadline": "CROUS DSE kampanya takvimi; CVEC fonu aylık komisyon"
+      },
+      {
+        "name": "France Excellence Eiffel Bursu (YALNIZ MASTER & DOKTORA!)",
+        "coverage": "Yüksek aylık burs + ulaşım/destek (Fransa Dışişleri Bakanlığı)",
+        "criteria": "LİSANS (Licence) DÜZEYİNDE VERİLMEZ — yalnız Sorbonne Université Master/Doktora adayları içindir",
+        "deadline": "Master/Doktora fakülte iç ön seçim takvimi (genellikle sonbahar)"
+      },
+      {
+        "name": "Fondation Sorbonne Université Bursları (Passeport pour les sciences Pluri'Elles / Passeport pour le master)",
+        "coverage": "Kısmi yaşam/mentorluk desteği",
+        "criteria": "Belirli hedefli gruplar (ör. fen bilimlerindeki kadın öğrenciler veya lisans sonrası Master'a geçiş)",
+        "deadline": "Program bazlı yıllık çağrı"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Sorbonne Université'nin lisans düzeyi tamamen Fransızca olsa da, Fransızca B2 ile L1–L3'te €178/yıl maliyetle tamamlanan güçlü bir Licence (özellikle Mathematics, Computer Science, Physics, Life Sciences, History, Philosophy veya Classics) sonrasında Sorbonne Université'nin çok sayıdaki İngilizce Master programlarına, France Excellence Eiffel bursuna ve CIUP öğrenci yurduna geçiş mümkündür. Ayrıca Bilgi ve İletişim alanında CELSA yalnız Bac+2 (120 ECTS) sonrası L3 girişine açıktır.",
+  "fit_by_field": {
+    "cs_software": "Güçlü devlet üniversitesi seçeneği: L1 Portail MI veya EI → Licence d'Informatique (veya Double licence Lettres et Informatique); 2026-27 muafiyetle €178/yıl! Ancak TAMAMEN Fransızca (B2 şart) — İngilizce CS lisansı yoktur.",
+    "core_engineering": "Licence Électronique, énergie électrique, automatique (EEA) ve Licence Mécanique (Portail SIEM/EI/MPM/CSTM) + 5 yıllık CTI mühendislik yolu Polytech Sorbonne (PeiP A, Geipi Polytech). Tamamı Fransızca (B2).",
+    "design_3d_modeling": "Tekil Mimarlık (ENSA'lara bağlıdır) veya tekil Görsel Sanatlar/Tasarım lisansı YOKTUR. İstisna: ENSCI – Les Ateliers ortak seçici Double cursus Sciences et Design (hors Parcoursup, portfolyo/fen yoğun). Klasik Arts plastiques ve Design için ayrı üniversite olan Paris 1 Panthéon-Sorbonne'a bakılmalıdır.",
+    "biomedical_bioeng": "Doğrudan 'Biyomühendislik' veya 'Biyomedikal Mühendisliği' adlı tekil bir lisans YOKTUR; en yakın temel bilim rotası Licence Sciences de la vie (veya Sciences de la vie – Chimie / Informatique çift lisansı) ve sonrasında Master geçişidir.",
+    "molecular_compbio": "Sorbonne Université'nin en güçlü olduğu alanlardan biri! Sciences de la vie, Chimie, Physique, Sciences de la Terre ve özellikle dünya #11 Mathematics (QS Subject 2026 ikincil referans) + zengin çift lisanslar (ör. SV-Informatique, Physique-Chimie). Tamamı Fransızca (B2).",
+    "medicine_health": "Çok güçlü fakat C1 Fransızca gerektiren zorlu rota! 2026-2027'de PASS/L.AS sürerken 2027-2028'den itibaren Décret n° 2026-988 ile Licence Portail Santé (LPS) tek ana yol olur (Tıp, Maïeutique, Odontologie, Pharmacie). İngilizce Tıp YOKTUR.",
+    "econ_business_finance": null,
+    "law_ir_politics": "DİKKAT (SIK YAPILAN KARIŞIKLIK): Sorbonne Université'de tekil Hukuk (Droit), Siyaset Bilimi veya Uluslararası İlişkiler fakültesi YOKTUR — klasik Hukuk/Ekonomi/Siyaset dereceleri Paris 1 Panthéon-Sorbonne ve Panthéon-Assas (Paris 2)'dadır! Sorbonne Université'deki tek hukuk-temelli lisans Panthéon-Assas ortak seçici Double licence Sciences et Droit'dır; siyaset ilgisi için Sciences Po Paris ortak çift diplomaları (Histoire/Philosophie/Lettres) vardır (Parcoursup).",
+    "psychology_cogsci": null,
+    "humanities_arts_media": "Tarihsel olarak dünyanın en köklü beşeri bilimler merkezlerinden biri (Classics & Ancient History QS 2026 #=29 ikincil referans): Histoire, Philosophie, Lettres (LEMA dahil), LLCER/LEA, Histoire de l'art et archéologie, Musique et musicologie (giriş sınavlı), Géographie, Sociologie, Sciences du langage. ÖNEMLİ: Saf Sinema (Études cinématographiques) lisansı Paris 1/Paris 3'tedir; CELSA (Information-Communication) yalnız Bac+2 sonrası L3 girişlidir!"
+  },
+  "general_notes": {
+    "advantages": [
+      "Eşsiz fiyat/kalite oranı: 2026-2027'de Yönetim Kurulu'nun 7 Temmuz 2026 oybirliği kararıyla kriterleri sağlayan tüm AB-dışı öğrenciler ulusal ücrete (Licence €178/yıl + €105 CVEC) eşitlenmiştir",
+      "Üç güçlü fakültede (Sciences & Ingénierie, Santé, Lettres) çok geniş temel bilim, matematik, yaşam bilimleri, sağlık ve beşeri bilimler portföyü ile zengin çift lisans seçenekleri",
+      "Türk MEB Lise Diploması için standart AP puan kotası aranmamakta; Campus France Türkiye (DAP) doğrudan ve şeffaf bir yol sunmaktadır (noter/apostil gerektirmez)",
+      "2027-2028 DAP son tarihi Campus France Türkiye tarafından 15 Aralık 2026'dan 15 Ocak 2027'ye uzatılmıştır",
+      "Paris merkezinde (Jussieu, Sorbonne, Malesherbes, Pitié-Salpêtrière / Saint-Antoine) köklü araştırma altyapısı ve Master düzeyinde çok sayıda İngilizce programa doğal geçiş imkânı"
+    ],
+    "risks_and_traps": [
+      "İNGİLİZCE LİSANS YOK: Tüm lisans dereceleri (L1–L3) FRANSIZCA öğretilir; İngilizce eğitim veren özel Türk liseleri dil muafiyeti sağlamaz! Standart L1 için min B2, Sağlık (PASS/LPS) için ZORUNLU C1 Fransızca gerekir",
+      "ÜNİVERSİTE İSİM KARIŞIKLIĞI TUZAĞI: Tekil Hukuk (Droit), Ekonomi (Économie), İşletme, Psikoloji (Psychologie), Güzel Sanatlar (Arts plastiques) ve Sinema (Cinéma) lisansları Sorbonne Université'de DEĞİL, ayrı kurumlar olan Paris 1 Panthéon-Sorbonne, Panthéon-Assas (Paris 2), Paris 3 Sorbonne Nouvelle veya Université Paris Cité'dedir!",
+      "2027-2028 HARÇ MUAFİYETİ TAVANI DARALIYOR: Décret n° 2026-385 uyarınca AB-dışı muafiyet üst sınırı 2026-2027'de %30 iken 2027-2028'de %25'e ve sonrasında %20'ye düşecek; muafiyet alamayan aday €2,902+/yıl öder",
+      "VİZE GEÇİM EŞİĞİ & KONUT ŞOKU: Décret n° 2026-526 (1 Ağustos 2026 yürürlük) ile VLS-TS geçim eşiği €615/ay'dan €877,50/ay'a (~€10,530/yıl) yükseldi; burslu olmayan AB-dışı öğrencilere APL konut yardımının kaldırılması ve oturum pulunun iki katına çıkması bütçeyi zorlamaktadır; CIUP yurdu L1 öğrencilerine kapalıdır",
+      "SAĞLIK REFORMU (2027): Décret n° 2026-988 ile PASS ve L.AS kalkıp Licence Portail Santé (LPS) geliyor — başvuru öncesi güncel MCC ve kontenjan kuralları mutlaka kontrol edilmelidir",
+      "CELSA TUZAĞI: CELSA İletişim lisansı (Information et communication) L1'den değil, yalnız Bac+2 (120 ECTS) sonrası L3'ten yarışmalı sınavla öğrenci alır",
+      "ÇİFT LİSANSLARIN BAŞVURU KANALI: Çift lisansların çoğu Parcoursup (18 Ocak – 11 Mart 2027) veya hors Parcoursup (Sciences & Design) üzerinden listelendiği için AB-dışı Türk MEB diplomalı adayların uygunluğu erken aşamada teyit edilmelidir"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Sorbonne Université hedefleyen adaylar için L11–L12 stratejisi: (1) EN KRİTİK KOŞUL FRANSIZCA: İngilizce eğitim veren özel Türk liselerinde okuyorsanız bile L11–L12 boyunca Fransızca DELF B2 (Tıp/LPS hedefliyorsanız DALF C1!) sertifikasını Campus France kapanışından (15 Ocak) önce mutlaka alın; yalnız İngilizce sınavlarla (IELTS/TOEFL) L1'e girilemez. (2) ALAN KONTROLÜ: Hukuk, Ekonomi/İşletme, Psikoloji, Mimarlık veya Sinema hedefliyorsanız Sorbonne Université yerine doğru kurumları (Paris 1, Paris 2 Assas, Paris 3, Paris Cité, ENSA) araştırın; Sorbonne Université'yi Fen/CS/Matematik/Mühendislik, Tıp/Sağlık (C1) ve Tarih/Felsefe/Edebiyat/Sanat Tarihi/Dilbilim/Müzikoloji için seçin. (3) AP DERS DENGESİ: Zorunlu AP kotası yoktur; ancak Fen/CS/Mühendislik portallarına (MI, EI, SIEM, MPM, PC, SVCST) dosya gücü katmak için AP Calculus BC + AP Physics/Chemistry/Biology/CS A, Beşeri Bilimler için AP European/World History, AP French Language & Culture (güçlü destek!) dengesi idealdir. (4) YKS & EVRAK: Campus France DAP kılavuzunda sabit YKS barajı yazmasa da Türkiye'den vize/kesin kayıt güvenliği için YKS'ye girin; Formül A ve 10–11–12 transkript çevirilerini (yeminli, noter/apostilsiz) son haftaya bırakmayın (DAP limiti 7 tercih / max 3 L1 üniversite!). (5) BÜTÇE: Öğrenim ücreti muafiyetle €178/yıl olsa bile 1 Ağustos 2026 itibarıyla €877,50/ay vize kanıtını, Paris özel konut fiyatlarını ve 2027-2028'de %25'e düşen muafiyet tavanını (€2,902/yıl ihtimali) bütçeye ekleyin."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel (#=72) ve alan sıralamaları (Mathematics #11, Classics & Ancient History #=29) ikincil/arşiv kaynak referanslarıdır; Sorbonne Université, COARA ve Barcelona Declaration kapsamında QS/THE ticari sıralamalarına veri göndermeyi gönüllü olarak durdurduğu için üniversitenin kendi alan adında güncel QS 2026 sıralama sayfası yayımlanmamaktadır.",
+    "Sorbonne Université'nin 2026-2027 resmî harç ve muafiyet kararnameleri (arrete_droits_2026_2027.pdf ve arrete_exonerations_2026_2027.pdf) taranmış görsel (scanned) PDF formatında olduğundan metin katmanı doğrudan okunamamıştır; farklılaştırılmış ücret (€2,902 Licence / €3,950 Master) ve ulusal ücret (€178 / €255 / €630 / €398) Campus France resmî 2026-2027 tablosu ile Sorbonne Université'nin ana web sayfasından ve 7 Temmuz 2026 tarihli yönetim kurulu duyurusundan doğrulanmıştır.",
+    "2027-2028 akademik yılı için Sorbonne Université Yönetim Kurulu'nun muafiyet kararı henüz oylanmamıştır; Décret n° 2026-385 uyarınca tavan %30'dan %25'e ineceğinden tüm yeni gelen AB-dışı öğrencilerin otomatik olarak €178 ödemeye devam edip etmeyeceği sonraki döngüde yeniden kontrol edilmelidir.",
+    "Sorbonne Université ve Campus France Türkiye resmî belgelerinde College Board AP dersleri/puanları (min_ap_scores, AP Calc AB vs BC, AP Seminar/Research) için herhangi bir dönüşüm veya eşik tablosu yayımlanmamaktadır (bu nedenle ilgili alanlar 'UNVERIFIED' olarak işaretlenmiştir).",
+    "Campus France Türkiye GUIDE DAP 2027.pdf ve Procédure DAP 2027.pdf belgelerinde YKS'ye ilişkin zorunlu asgari puan/yerleşme eşiği yazmamaktadır; ancak konsolosluk vize süreci ve kesin kayıt aşamaları için YKS belgesi uygulamada istenebileceğinden başvuru öncesi Campus France danışmanıyla teyit edilmelidir.",
+    "Double cursus Sciences et Design (ENSCI — hors Parcoursup) için 2027-2028 başvuru tarihleri henüz güncellenmemiştir (yalnız 2026 döngüsü olan 16 Ocak – 8 Şubat 2026 sayfası aktiftir).",
+    "Seçmeli çift lisansların (Sciences & Droit, Sciences & Histoire, Sciences & Philosophie, Lettres & Informatique, Sciences Po ortak çift diplomaları) AB-dışı Türk MEB diplomalı adaylara DAP/Études en France üzerinden mi yoksa istisnai Parcoursup yoluyla mı açık olduğu fakültelerden bireysel olarak teyit edilmelidir.",
+    "2027-2028 Licence Portail Santé (LPS) reformu (Décret n° 2026-988 du 23 octobre 2026) geçiş aşamasındadır; uluslararası kontenjan ve Fransızca C1 belgesi geçerlilik ayrıntıları Faculté de Santé tarafından güncellendikçe takip edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.sorbonne-universite.fr/",
+    "https://www.sorbonne-universite.fr/en",
+    "https://www.sorbonne-universite.fr/formation-et-vie-etudiante/candidater-et-sinscrire/modalites-dinscription-et-couts-des-etudes",
+    "https://www.sorbonne-universite.fr/actualites/le-conseil-dadministration-de-sorbonne-universite-vote-lunanimite-le-7-juillet-2026-sa",
+    "https://www.sorbonne-universite.fr/sites/default/files/media/2026-07/arrete_droits_2026_2027.pdf",
+    "https://www.sorbonne-universite.fr/sites/default/files/media/2026-07/arrete_exonerations_2026_2027.pdf",
+    "https://www.sorbonne-universite.fr/sites/default/files/media/2026-11/Arrete_candidatures_inscriptions2026_2027.pdf",
+    "https://www.sorbonne-universite.fr/formation-et-vie-etudiante/candidater-et-sinscrire/candidature-en-licence-1",
+    "https://www.sorbonne-universite.fr/formation-et-vie-etudiante/reussir-ses-etudes/bourses-aides-et-dispositifs",
+    "https://www.sorbonne-universite.fr/formation-et-vie-etudiante/vie-etudiante/logement",
+    "https://www.sorbonne-universite.fr/profil/etudiant-international",
+    "https://sciences.sorbonne-universite.fr/en/apply",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l1",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l1/mathematiques-informatique-mi",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l1/electronique-informatique-ei",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l1/sciences-ingenieur-electronique-mecanique-siem",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l1/mathematiques-physique-mecanique-mpm",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l1/physique-chimie-pc",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l1/chimie-sciences-terre-mecanique-cstm",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l1/sciences-vie-chimie-sciences-terre-svcst",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/mathematiques",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/physique",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/chimie",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/sciences-de-la-vie",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/sciences-de-la-terre",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/mecanique",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/electronique-energie-electrique-automatique",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/scdesign",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/scdroit",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/infolettres",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/schistoire",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/scphilo",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/scmusicologie",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/licence-carte/double-cursus-licences-schumaines/scjournalisme",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/candidatures-et-inscriptions/licences/premiere-annee-de-licence-l1",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/candidatures-et-inscriptions/licences/doubles-licences-et-doubles-cursus",
+    "https://sciences.sorbonne-universite.fr/formation-sciences/candidatures-et-inscriptions/droits-dinscription",
+    "https://sciences.sorbonne-universite.fr/vie-de-campus-sciences/aides-sociales-financieres-0/dispositifs-daides-specifiques-aux-etudiantes",
+    "https://lettres.sorbonne-universite.fr/formation/inscription/etudiants-non-europeens",
+    "https://lettres.sorbonne-universite.fr/formation/inscription/candidature-et-admission-en-lettres-langues-sciences-humaines-et-arts",
+    "https://lettres.sorbonne-universite.fr/formation/offre-de-formation/doubles-diplomes-et-doubles-licences",
+    "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-histoire",
+    "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-philosophie",
+    "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-litterature-francaise-et-comparee",
+    "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-langues-etrangeres-appliquees-lea",
+    "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-etudes-anglophones",
+    "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-histoire-de-l-art-et-archeologie",
+    "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-musique-et-musicologie",
+    "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-geographie-et-amenagement",
+    "https://lettres.sorbonne-universite.fr/faculte-des-lettres/ufr/ufr-de-sociologie-et-informatique-pour-les-sciences-humaines",
+    "https://lettres.sorbonne-universite.fr/faculte-des-lettres/celsa",
+    "https://www.celsa.fr/nos-formations/licence-information-et-communication/",
+    "https://sante.sorbonne-universite.fr/formations",
+    "https://sante.sorbonne-universite.fr/formations/etudes-medicales",
+    "https://sante.sorbonne-universite.fr/formations/etudes-medicales/licence-portail-sante-lps",
+    "https://sante.sorbonne-universite.fr/formations/inscription-et-acces-aux-ressources/inscriptions-pass",
+    "https://sante.sorbonne-universite.fr/formations/inscription-et-acces-aux-ressources/inscriptions-maieutique",
+    "https://sante.sorbonne-universite.fr/formations/inscription-et-acces-aux-ressources/inscriptions-aux-etudes-paramedicales",
+    "https://www.turquie.campusfrance.org/fr/annonce-importante-1",
+    "https://www.turquie.campusfrance.org/fr/candidatures-2027-pour-la-licence-1ere-annee-en-universite-et-pour-les-niveaux-licencemaster-en",
+    "https://www.turquie.campusfrance.org/system/files/medias/documents/2026-10/Proc%C3%A9dure%20DAP%202027.pdf",
+    "https://www.turquie.campusfrance.org/system/files/medias/documents/2026-10/GUIDE%20DAP%202027.pdf",
+    "https://www.campusfrance.org/fr/cout-etudes-superieures-france-frais-inscription",
+    "https://cvec.etudiant.gouv.fr/"
+  ],
+  "verified_date": "2026-12-21"
+}

@@ -1826,5 +1826,130 @@
       "Doğrudan giriş için 3 AP veya %80+ ortalama hedefleyin; Mimarlık için el çizimi/maket ağırlıklı 16 görsel hazırlayın.",
       "Tıp BMBS için UCAT Verbal Reasoning (2× ağırlık) ve SJT Band 1–3 performansına odaklanın."
     ]
+  },
+  {
+    "id": "comm_eu_psl_paris",
+    "dossierId": "eu_psl",
+    "region": "EU",
+    "country": "Fransa",
+    "university": "Université PSL (Paris Sciences & Lettres)",
+    "program": "IBSAI (EN) / I-BE³ (EN) / Dauphine London (EN) / CPES / Dauphine Paris / Sanat",
+    "qsRankLabel": "QS 2026 #28 • FR #1",
+    "qsRankNumeric": 28,
+    "title": "PSL Paris (#1 Fransa) — 3 İngilizce Lisans, CPES & Dauphine–PSL (€582–€20k)",
+    "degreeDuration": "3 Yıl • EN & FR",
+    "tuitionBand": "moderate",
+    "tuitionLabel": "Dauphine Paris €582–€2.349/yıl • IBSAI €19.5k • I-BE³ €20k • London £11.8k (+€105 CVEC)",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "econ_business_finance", "law_ir_politics", "design_3d_industrial", "molbio_compbio", "humanities_arts_media"],
+    "examplePrograms": [
+      "%100 EN: IBSAI (Paris School of AI, €19.500), I-BE³ (Mines/Chimie, €20.000), Dauphine London (BEM, £11.800)",
+      "FR/karma: CPES (%4 kabul, ~€178), SMD (~€178), Dauphine Paris (MIDO €582, AI&OrgSci €846, LSO €2.349)",
+      "Sanat/Mim.: ENSA Paris-Malaquais, EnsAD, Beaux-Arts, CNSAD, CNSMDP"
+    ],
+    "requiredExams": [
+      "YKS ve sabit AP şartı yok — parçalı kanal: CPES (Parcoursup), IBSAI/SMD/Dauphine (Études en France), London (UCAS)",
+      "EN programlar: C1/B2 İngilizce (London UKVI SELT zorunlu); FR programlar: Fransızca B2–C1",
+      "Fransa vize geçim kanıtı (Décret 2026-526): €891,80/ay (~€10.702/yıl)"
+    ],
+    "deadlineNote": "IBSAI: 15 Ara 2026 • Campus France TR DAP: 15 Oca 2027 (uzatıldı) • Dauphine London: UCAS",
+    "sourceNote": "Resmî psl.eu / dauphine.psl.eu / campusfrance.org (54 canlı URL, QS 2026 #28) doğrulandı.",
+    "rules": {
+      "budgetGate": "moderate"
+    },
+    "advantages": [
+      "QS 2026 #28 (Fransa #1); 3 tam İngilizce lisans ve Dauphine Paris'te AB-dışı düşük sabit harçlar (€582–€2.349/yıl).",
+      "YKS şartı olmadan dünya çapında sanat/tasarım (EnsAD, Beaux-Arts, ENSA) ve seçkin CPES/SMD programları."
+    ],
+    "risks": [
+      "Her bileşen okul farklı başvuru kanalına (Parcoursup / Études en France / UCAS / kendi portalı) sahiptir.",
+      "Bağımsız Tıp, Diş, Eczacılık, Psikoloji ve Biyomedikal Mühendisliği lisansı PSL'de yoktur; Eiffel yalnız Master/PhD."
+    ],
+    "bridgeActions": [
+      "İngilizce AI/Mühendislik/İşletme hedefinde IBSAI/I-BE³/Dauphine London takvimlerini ayrı ayrı takip edin.",
+      "Dauphine Paris ve CPES için Fransızca B2–C1 belgesiyle Campus France TR / Parcoursup hazırlığını sonbaharda tamamlayın."
+    ]
+  },
+  {
+    "id": "comm_eu_parissaclay_fr",
+    "dossierId": "eu_parissaclay",
+    "region": "EU",
+    "country": "Fransa",
+    "university": "Université Paris-Saclay",
+    "program": "Informatique / Math-Physique-SPI / LPS Sağlık / Éco-Gestion / Droit (FR)",
+    "qsRankLabel": "QS 2026 #70 • Düşük Harç",
+    "qsRankNumeric": 70,
+    "title": "Paris-Saclay — Matematik/Fizik/CS, LPS Sağlık & Droit (€2.902 AB-dışı, FR B2+)",
+    "degreeDuration": "3 Yıl • Fransızca (B2/C1)",
+    "tuitionBand": "low_scholarship",
+    "tuitionLabel": "2026/27 AB-dışı Licence €2.902/yıl + €105 CVEC (AB €178; CLE muafiyet başvurusu)",
+    "instructionLanguage": "DE_FR_NL",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "molbio_compbio", "medicine_health", "econ_business_finance", "law_ir_politics"],
+    "examplePrograms": [
+      "Licence Informatique, LDD Info–Math, LDD Math–Physique–SPI, BUT GEii/GMP",
+      "Licence Portail Santé (LPS, 545 yer — eski PASS/L.AS yerine tekil sağlık kapısı!)",
+      "Économie et Gestion, LDD Éco–Math, Droit, LDD Droit–SI, LDD Socio–Science politique"
+    ],
+    "requiredExams": [
+      "Campus France Türkiye DAP Blanche (€220 TEB, ~20 dk Zoom mülakat) — YKS ve AP zorunlu değil",
+      "Fransızca min B2 (DELF B2 / DALF C1–C2 / TCF DAP; Hukuk/LDD/LPS için C1 önerili)",
+      "Vize geçim kanıtı (Décret 2026-526): €877,50/ay (~€10.530/yıl)"
+    ],
+    "deadlineNote": "Campus France TR DAP 2027: 15 Oca 2027 (15 Ara'dan uzatıldı) • Karar: 14 May",
+    "sourceNote": "Resmî universite-paris-saclay.fr & turquie.campusfrance.org (57 canlı URL, QS 2026 #70) doğrulandı.",
+    "rules": {},
+    "advantages": [
+      "QS 2026 #70 (ARWU #12); YKS şartı olmadan €2.902/yıl gibi düşük harç ve CLE muafiyet olanağı.",
+      "Matematik, fizik, bilgisayar bilimleri ve çift lisans (LDD) alanlarında çok güçlü araştırma ekosistemi."
+    ],
+    "risks": [
+      "Tamamen İngilizce öğretilen lisans programı yoktur (tamamı Fransızca B2/C1); İngilizce özel Türk lisesi muafiyet vermez.",
+      "Psikoloji, mimarlık/3B tasarım, biyomedikal müh. ve klasik güzel sanatlar/medya lisansı yoktur; IDEX/Eiffel yalnız Master."
+    ],
+    "bridgeActions": [
+      "Fransızca DELF B2 / DALF C1 belgesini L12 güz dönemine kadar alıp Campus France TR dosyasını 15 Oca öncesi gönderin.",
+      "Vize bütçesinde yeni €877,50/ay (10.530 €/yıl) eşiğini esas alın."
+    ]
+  },
+  {
+    "id": "comm_eu_sorbonne_fr",
+    "dossierId": "eu_sorbonne",
+    "region": "EU",
+    "country": "Fransa",
+    "university": "Sorbonne University (Sorbonne Université)",
+    "program": "Fen & Mühendislik / LPS Sağlık / Edebiyat-Tarih-Felsefe-Müzik (FR)",
+    "qsRankLabel": "QS 2026 #=72 • €178 Muaf.",
+    "qsRankNumeric": 72,
+    "title": "Sorbonne Université — Fen/Müh./Beşeri/Sağlık (€178 Ulusal Eşitleme, FR B2/C1)",
+    "degreeDuration": "3 Yıl • Fransızca (B2/C1)",
+    "tuitionBand": "free",
+    "tuitionLabel": "2026/27 %30 tavan muafiyetiyle €178/yıl + €105 CVEC (ulusal AB-dışı tarife €2.902)",
+    "instructionLanguage": "DE_FR_NL",
+    "relevantTrackIds": ["humanities_arts_media", "molbio_compbio", "cs_software_modeling", "core_engineering_cad", "medicine_health", "design_3d_industrial"],
+    "examplePrograms": [
+      "Sciences et Ingénierie: Informatique, Électronique/Mécanique, Physique, Chimie, Sciences de la Vie, Math",
+      "Sağlık: 2027/28 Licence Portail Santé (LPS; C1 Fransızca zorunlu) • ENSCI ortak Sciences & Design",
+      "Lettres: Histoire, Philosophie, Lettres, Langues, Musicologie, Histoire de l'art, LEMA (CELSA yalnız L3)"
+    ],
+    "requiredExams": [
+      "Campus France Türkiye DAP (€220 TEB; YKS barajı ve AP kotası tanımlı değil)",
+      "Fransızca min B2 (DELF B2 / DALF C1–C2 / TCF) — Sağlık (PASS/LPS) için C1 zorunlu",
+      "Vize geçim kanıtı (Décret 2026-526): €877,50/ay (~€10.530/yıl)"
+    ],
+    "deadlineNote": "Campus France TR DAP 2027: 15 Oca 2027 (uzatıldı) • Karar: 14 May • Onay: 7 Haz",
+    "sourceNote": "Resmî sorbonne-universite.fr & turquie.campusfrance.org (68 canlı URL, 2026/27 kararları) doğrulandı.",
+    "rules": {},
+    "advantages": [
+      "2026/27 Yönetim Kurulu kararıyla uygun AB-dışı öğrencilere €178/yıl ulusal harç eşitlemesi (+€105 CVEC).",
+      "Beşeri bilimler, matematik, fen/mühendislik ve seçmeli çift lisanslarda köklü Paris ekolü."
+    ],
+    "risks": [
+      "Tamamen İngilizce Licence yoktur; muafiyet tavanı 2027/28'de %25'e düşüyor ve burslu olmayanlara APL konut yardımı kaldırıldı.",
+      "Tekil Hukuk, Ekonomi/İşletme, Psikoloji, Güzel Sanatlar ve Sinema lisansı yoktur (Paris 1/2/3'tedir)."
+    ],
+    "bridgeActions": [
+      "DELF B2 / DALF C1 (Sağlık için C1) sınavını L12 sonbaharında tamamlayıp 15 Oca öncesi DAP başvurusu yapın.",
+      "Hukuk/Ekonomi hedefliyorsanız Paris 1/2 veya Sciences Po; çift lisans istiyorsanız ortak Sciences & Droit / Design yolunu inceleyin."
+    ]
   }
 ]
