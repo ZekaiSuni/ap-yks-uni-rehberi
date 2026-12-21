@@ -1,0 +1,578 @@
+{
+  "id": "uk_kcl",
+  "university_name": "King's College London (KCL)",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "kcl.ac.uk",
+  "academic_year_checked": "2027 girişi, Eylül 2027 (2026-12-21 tarihinde resmi kurs sayfaları ve Contensis içerik kayıtları yayımlı döngü; UCAS eşit değerlendirme son tarihi 13 Ocak 2027 18:00)",
+  "qs_2026_overall": "#31 dünya / #5 İngiltere (KCL resmi haber sayfası, 19 Haziran 2025: 'King's has been named the 31st best university in the world and 5th best in the UK in the QS World University rankings 2026')",
+  "qs_2026_engineering_or_subject": "Alan sıraları: KCL kurs sayfalarında Nursing için 'world's #2 nursing school (QS 2026)' ibaresi var; CS/mühendislik/ekonomi alan sıraları bu turda ayrıca teyit edilmedi (UNVERIFIED)",
+  "programs": [
+    {
+      "field_category": "medicine_health",
+      "name": "MBBS Medicine",
+      "ucas_or_program_code": "A100",
+      "degree_type": "MBBS",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Chemistry ve Biology'den A; IB 38 puan veya HL üçlü toplamı 19",
+        "GCSE/IGCSE: English Language ve Mathematics 6/B (yurt dışı adaylardan eğitimdeki eşdeğerlik kanıtı bekleniyor)",
+        "UCAT ZORUNLU: başvurudan ÖNCE ve başvuru yılı içinde alınmış olmalı; kısa listeleme UCAT toplam skoru (SJT hariç) + GCSE + bağlamsal göstergelerle sıralama yapıyor, minimum eşik yayımlanmıyor; mülakatlara Aralık'tan itibaren rolling davet",
+        "Yaş şartı: 2. sınıfın başlamasından önce 18 yaşını doldurmak; Occupational Health temizliği ve adli kayıt kontrolü zorunlu",
+        "İngilizce yeterliliği: Band B (IELTS 7.0 genel, 6.5 alt skorlar)",
+        "Overseas ücret £60,200/yıl (resmi ugFees kaydı)",
+        "Mülakat var (rolling)"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/medicine-mbbs"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "BDS Dentistry",
+      "ucas_or_program_code": "A205",
+      "degree_type": "BDS",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Biology veya Chemistry'den A + Biology/Chemistry/Physics/Mathematics/Psychology'den birinden A (Mathematics kullanılıyorsa Further Mathematics üçüncü ders olamıyor); IB 38 puan veya HL toplamı 19",
+        "GCSE/IGCSE: English Language ve Mathematics 6/B",
+        "UCAT ZORUNLU (başvuru yılı içinde geçerli); kısa listede dört alt test ortalaması daha ağırlıklı ve SJT de dikkate alınıyor; eşik kura göre değişiyor",
+        "Koşulları Ağustos başına kadar belgeleyemeyecek adaylar sonraki döngüye yönlendiriliyor",
+        "İngilizce yeterliliği: Band B; Overseas ücret £66,800/yıl (resmi ugFees kaydı)",
+        "Mülakat var"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/dentistry-bds"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "MPharm Pharmacy",
+      "ucas_or_program_code": "B230",
+      "degree_type": "MPharm",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Chemistry A + Biology/Mathematics/Physics'ten birinden A; IB 36 puan veya HL toplamı 18",
+        "GCSE şartı: English Language ve Mathematics 6/B",
+        "UCAT yok; İngilizce yeterliliği Band B",
+        "Overseas ücret £40,600/yıl (resmi ugFees kaydı)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/pharmacy-mpharm"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "LLB Law (The Dickson Poon School of Law)",
+      "ucas_or_program_code": "M100",
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA; bağlamsal teklif AAB; IB 38 puan veya HL üçlü toplamı 19",
+        "A-level kuralı: General Studies, Critical Thinking, Thinking Skills ve Global Perspectives kabul edilmiyor; EPQ değerlendirmenin hiçbir aşamasında dikkate alınmıyor; fen derslerinde pratik onay şartı",
+        "LNAT ZORUNLU: tüm adaylar (Home ve Overseas) LNAT'ı 31 Aralık'a kadar yapmış olmalı; LNAT'sız başvuru daha fazla değerlendirilmiyor; yalnız adayın ülkesinde LNAT merkezi yoksa bireysel muafiyet olası; LNAT hesabında King's seçilmeli",
+        "Yol yapısı: Year Abroad / Transnational Legal Studies / English Law & American Law (JD) / Hong Kong Law / Singapore Exchange yollarına 2. sınıfta transfer başvurusu (garantili değil); English Law & French/German/Spanish Law (M121/M122/M123) ve Politics Philosophy & Law (LM21) ayrı UCAS girişi istiyor",
+        "İngilizce yeterliliği: Band B (IELTS 7.0/6.5); Overseas ücret £35,900/yıl + £2,000 depozito (resmi ugFees kaydı)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BA Politics",
+      "ucas_or_program_code": "L240",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA; bağlamsal teklif ABB; IB 36 puan veya HL toplamı 18",
+        "Ders şartı yok (no required subjects)",
+        "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl (resmi ugFees kaydı)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/politics-ba-bsc"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BA International Relations",
+      "ucas_or_program_code": "L250",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA; bağlamsal teklif ABB; IB 36 puan veya HL toplamı 18",
+        "Ders şartı yok",
+        "İngilizce yeterliliği: Band B; Overseas ücret £35,900/yıl (resmi ugFees kaydı)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/international-relations-ba"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BA/BSc Philosophy, Politics and Economics (PPE)",
+      "ucas_or_program_code": "L0V0",
+      "degree_type": "BA/BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA; bağlamsal teklif AAB; IB 38 puan veya HL toplamı 19",
+        "Ders şartı yok (no required subjects)",
+        "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl (resmi ugFees kaydı)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-ba-bsc"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "BSc Psychology",
+      "ucas_or_program_code": "C800",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Biology/Chemistry/Mathematics/Physics/Psychology'den birinden A; bağlamsal teklif AAB",
+        "IB 38 puan veya HL toplamı 19",
+        "GCSE şartı: Mathematics 6/B (yurt dışı adaylardan eğitimdeki eşdeğerlik kanıtı)",
+        "İngilizce yeterliliği: Band B; Overseas ücret £45,400/yıl (resmi ugFees kaydı)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "BSc Neuroscience",
+      "ucas_or_program_code": "B140",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Biology ve Chemistry'den A; bağlamsal teklif AAC; IB 36 puan veya HL toplamı 18",
+        "İngilizce yeterliliği: Band D (IELTS 6.5/6.0); Overseas ücret £42,900/yıl (resmi ugFees kaydı)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics",
+      "ucas_or_program_code": "L100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A; bağlamsal teklif AAB; IB 38 puan veya HL toplamı 19",
+        "TMUA yok (KCL ekonomide konu sınavı istemiyor)",
+        "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl (resmi ugFees kaydı)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/economics-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics and Management",
+      "ucas_or_program_code": "LN12",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics A + Humanities/Social Science dersinden A (Modern Languages hariç); bağlamsal teklif AAB; IB 38/19",
+        "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/economics-and-management-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Business Management",
+      "ucas_or_program_code": "N200",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Humanities/Social Science dersinden A (Modern Languages hariç); bağlamsal teklif AAB; IB 38/19",
+        "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/business-management-bsc"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc Computer Science",
+      "ucas_or_program_code": "G400",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*A*A, Mathematics veya Further Mathematics'ten A; bağlamsal teklif AAA; IB 39 puan veya HL toplamı 20",
+        "Tercih edilen dersler: Computing/Computer Science",
+        "İngilizce yeterliliği: Band D (IELTS 6.5/6.0 - fen/matematik fakültesi bandı)",
+        "Giriş sınavı (TMUA vb.) yok; mülakat yok",
+        "Overseas ücret £42,900/yıl (resmi ugFees kaydı)"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "MSci Computer Science",
+      "ucas_or_program_code": "G404",
+      "degree_type": "MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*A*A, Mathematics veya Further Mathematics A; bağlamsal teklif AAA; IB 39/20",
+        "İngilizce yeterliliği: Band D; Overseas ücret £42,900/yıl",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-msci"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc Artificial Intelligence",
+      "ucas_or_program_code": "G700",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*A*A, Mathematics veya Further Mathematics A; bağlamsal teklif AAA; IB 39/20",
+        "İngilizce yeterliliği: Band D; Overseas ücret £42,900/yıl",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-bsc"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng General Engineering",
+      "ucas_or_program_code": "H100",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Mathematics'ten A; bağlamsal teklif ABB; IB 36 puan veya HL toplamı 18",
+        "İngilizce yeterliliği: Band B (KCL'in mühendislik istisnası - Electronic ve General Engineering Band B'dir); fen derslerinde pratik onay şartı",
+        "KCL'de Mechanical/Aerospace/Civil lisansı yok; mühendislik yelpazesi General + Electronic + Biomedical + Robotics",
+        "Mülakat ve giriş sınavı yok",
+        "Overseas ücret £40,600/yıl (resmi ugFees kaydı)"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/general-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Electronic Engineering",
+      "ucas_or_program_code": "H610",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Mathematics'ten A; bağlamsal teklif ABB; IB 36/18",
+        "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/electronic-engineering-beng"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "BEng Biomedical Engineering",
+      "ucas_or_program_code": "H160",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Mathematics A + Biology/Chemistry/Computer Science/Further Mathematics/Physics'ten birinden A; bağlamsal teklif AAC; IB 36/18",
+        "İngilizce yeterliliği: Band D; Overseas ücret bu turda ugFees kaydında boş geldi (UNVERIFIED)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-engineering-beng"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Biochemistry",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Biology ve Chemistry'den A; bağlamsal teklif AAC; IB 36/18",
+        "İngilizce yeterliliği: Band D; Overseas ücret £42,900/yıl",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/biochemistry-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Biomedical Science",
+      "ucas_or_program_code": "BC99",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Biology ve Chemistry'den A; bağlamsal teklif AAC; IB 36/18",
+        "İngilizce yeterliliği: Band D; Overseas ücret £42,900/yıl",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-science-bsc"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA English",
+      "ucas_or_program_code": "Q300",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, English Literature veya English Language and Literature'dan A; bağlamsal teklif ABB; IB 36/18",
+        "İngilizce yeterliliği: Band B; Overseas ücret £30,750/yıl",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/english-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA History",
+      "ucas_or_program_code": "V100",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA (ders şartı listelenmedi); bağlamsal teklif ABB; IB 36/18",
+        "İngilizce yeterliliği: Band B; Overseas ücret £30,750/yıl",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/history-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Culture, Media & Creative Industries",
+      "ucas_or_program_code": null,
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA; bağlamsal teklif ABB; IB 36/18",
+        "A-level'da essay temelli veya yaratıcı temelli bir ders alınıyor olmalı (resmi şart metni)",
+        "İngilizce yeterliliği: Band B; Overseas ücret £30,750/yıl",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/culture-media-creative-industries-ba"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "UNVERIFIED - KCL'in Türkiye için yayımlanmış lisans eşdeğerlik tablosu bu turda resmi kaynaklardan okunamadı; uluslararası nitelik şartları online prospectus'un JS ile yüklenen ülke dropdown'ında yer alıyor. Açıkça doğrulanabilen giriş yolları: GCE A-Levels, IB, ve AP/College Board rotası (giriş şartları sayfası). Türk Lise Diploması ile AP kombinasyonu için ayrı bir tanım yayımlanmamış; başvuru öncesi King's Advisors'a yazılı sorulmalı",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "not_accepted_for_tr - KCL giriş şartları sayfası hazırlık yollarını şöyle sınırlıyor: UK tabanlı foundation programları vaka bazında değerlendiriliyor; entegre Year 0 kursları, UK DIŞINDAKİ foundation programları ve Kaplan programları KABUL EDİLMİYOR. Yani Türkiye'deki hazırlık yılları ile KCL'ye giriş yolu kapalı görünüyor (resmi metin)",
+    "minimum_gpa_percent": null,
+    "details": "Doğrulanabilen kurallar: (1) A-level olmayan adaylar için AP rotası (aşağıda ap_requirements); (2) GCSE eşdeğerliği: yurt dışında okuyan adaylardan GCSE/IGCSE beklenmiyor ancak 'international equivalents can also be considered and we will look for evidence of equivalency in your studies' - Türk lise notlarının bu eşdeğerlik değerlendirmesine gireceği yazılıyor ama tablo yok; (3) A-level kabul kuralları: General Studies/Critical Thinking/Thinking Skills/Global Perspectives yok, EPQ yok, fen pratik onayı şart; (4) erken sınav (normal dönem dışı) alınan notlar tercih edilmeyebiliyor; (5) tekrar sınav (resit) politikası kurs bazında. İngilizce eğitim veren özel Türk liselerinden mezun olan adaylar için dil muafiyeti yoktur (KCL muafiyeti yalnız majority English-speaking ülke vatandaşlığı + o ülkede lise niteliği kombinasyonuna tanır) - test şartı kuralı tüm Türk adayları için geçerli."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_as_international_qualification - KCL giriş şartları sayfası AP/ACT/SAT rotasını resmi olarak iki yolda tanımlıyor: Route 1 (AP + Honors/Dual Enrolment + ACT/SAT kombinasyonu; AP sunmayan ABD okulları için Honors/Dual Enrolment sütunu var) ve Route 2 (yalnız AP). Türk lise diploması + AP kombinasyonu için ayrı tablo yok (UNVERIFIED)",
+    "min_ap_count": "Doğrulanmış referans satırlar: en üst bant (A*A*A*) için 5 AP (tümü 5) Route 2 kuralı; Route 1 örneğinde A*A*A* için 3 AP 5 + ACT 31 veya SAT 1440 (Maths 620 / R&W 650). Tam band tablosunun tüm satırları resmi giriş şartları sayfasındaki ABD bölümünde yer alıyor (bu turda satır satır çıkarılmadı - UNVERIFIED)",
+    "min_ap_scores": "Route 2 üst bant: 5,5,5,5,5; Route 1 örneği: 3 AP 5. Alt bantların skorları tam tablodan teyit edilmedi (UNVERIFIED)",
+    "ap_calc_ab_accepted": false,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Matematik şartı olan programlarda (CS dahil) 'Calculus BC needed for maths requirements' - AP Calculus BC şart; AB yeterli değil"
+      ],
+      "core_engineering": [
+        "Matematik şartı için AP Calculus BC; fizik şartı için 'Physics C required for physics' (giriş şartları sayfası)"
+      ],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [
+        "Biomedical Engineering Mathematics + ikinci fen şartı: Calculus BC + (fen AP'si; Physics C fizik için gerekli)"
+      ],
+      "molecular_compbio": [
+        "Biochemistry/Biomedical Science Biology+Chemistry A şartı: AP Biology ve AP Chemistry beklenen karşılıklar (resmi AP eşdeğerlik listesi yayımlanmamış - UNVERIFIED)"
+      ],
+      "medicine_health": [
+        "MBBS Chemistry+Biology A şartı: AP karşılığı resmi olarak listelenmemiş (UNVERIFIED); UCAT AP'den bağımsız zorunlu"
+      ],
+      "econ_business_finance": [
+        "Economics Mathematics A şartı: AP Calculus BC"
+      ],
+      "law_ir_politics": [
+        "LLB, Politics, IR ve PPE'de ders şartı yok; LNAT AP'den bağımsız LLB için zorunlu"
+      ],
+      "psychology_cogsci": [
+        "Psychology'de fen şartı (Bio/Chem/Maths/Phys/Psych'ten A): AP Biology/Chemistry/Calculus/Physics beklenen karşılıklar (UNVERIFIED)"
+      ],
+      "humanities_arts_media": [
+        "English'te English Literature A şartı: AP English Literature/Language karşılığı resmi olarak yazılmamış (UNVERIFIED)"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Research ve AP Seminar KABUL EDİLMİYOR (giriş şartları sayfası: 'AP Research/Seminar not accepted')",
+      "A-level tarafında: General Studies, Critical Thinking, Thinking Skills, Global Perspectives ve EPQ kabul edilmiyor (AP'ye dolaylı kıyas için not)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UNVERIFIED - AP ile 1. sınıf ders muafiyeti/kredisine dair KCL tablosu bu turda bulunamadı"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "AP/College Board rotasında SAT/ACT, AP'lerin yerine geçen veya tamamlayan bileşen olarak Route 1'de tanımlı: doğrulanmış örnek A*A*A* için ACT 31 veya SAT 1440 (Maths 620 / Reading & Writing 650). Tam bant tablosu resmi giriş şartları sayfasında (bu turda satır satır çıkarılmadı - UNVERIFIED). Türk diploması rotası için SAT/ACT tanımı yok. İngilizce yeterliliği için SAT/ACT alternatifi KCL'in kabul edilen nitelikler listesinde görünmedi (UNVERIFIED)",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "UCAT (University Clinical Aptitude Test)",
+        "modules_or_topics": "Dört alt test + Situational Judgement; MBBS kısa listelemesinde yalnız toplam skor (alt testler ayrı değerlendirilmiyor, SJT hariç); BDS'de dört alt test ortalaması daha ağırlıklı ve SJT de dikkate alınıyor; her iki programda minimum eşik yayımlanmıyor, kura göre değişiyor",
+        "test_dates": "2026 döngüsü (ucat.ac.uk): kayıt 20 Mayıs 2026 14:00; rezervasyon 23 Haziran 2026 14:00; testler 13 Temmuz - 24 Eylül 2026; rezervasyon/kayıt kapanışı 16 Eylül 2026 15:00; sonuçlar Kasım başında üniversitelere iletiliyor; UCAT başvuru yılı içinde alınmış olmalı",
+        "applies_to_programs": "Zorunlu: MBBS Medicine (A100) ve BDS Dentistry (A205) - tüm adaylar"
+      },
+      {
+        "exam_name": "LNAT (Law National Admissions Test)",
+        "modules_or_topics": "Çoktan seçmeli + essay; KCL değerlendirme ağırlığı ayrıca yayımlanmıyor",
+        "test_dates": "Kayıtlar 1 Ağustos 2026'da açılıyor (lnat.ac.uk); KCL kuralı: LNAT 31 Aralık 2026'ya kadar YAPILMIŞ olmalı (UCAS 13 Ocak 2027'den önce); LNAT merkezinin olmadığı ülke adaylarına bireysel muafiyet olası; döngüde tek deneme; ücretler UK/EU £75, EU dışı £120 (lnat.ac.uk 2025-26 etiketi)",
+        "applies_to_programs": "Zorunlu: Law LLB (M100) - Home ve Overseas tüm adaylar"
+      }
+    ],
+    "interview_required": "Yalnız Tıp ve Diş: MBBS mülakatları Aralık'tan itibaren rolling davetle; BDS mülakatı benzer şekilde seçim sürecinde. Diğer tüm programlarda mülakat yok (resmi kurs kayıtları)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "KCL band sistemi (resmi İngilizce şartları sayfası): Band A: IELTS 7.5 genel/7.0 her beceri (yalnız Diş Hekimliği giriş programı); Band B: IELTS 7.0 genel/6.5 her beceri - bu dosyadaki çoğu program (Tıp, Diş, Hukuk, İşletme, Ekonomi, Psikoloji, Edebiyat, Tarih, CMCI, Social Science, Pharmacy, General/Electronic Engineering); Band D: IELTS 6.5 genel/6.0 her beceri - Natural, Mathematical & Engineering Sciences fakültesi (CS, MSci CS, AI, Biomedical Engineering, Neuroscience, Biochemistry, Biomedical Science, Mathematics). TOEFL iBT: 21 Ocak 2026 öncesi ölçek Band B 100 (W25, diğer 23), Band D 92 (W23, diğer 20); 21 Ocak 2026 sonrası yeni ölçek Band B 5.0 genel/4.5 her beceri, Band D 4.5 genel/4.0 her beceri. PTE: Band B 69/62, Band D 62/59. Cambridge: Band B 185/176, Band D 176/169. Duolingo KABUL EDİLMİYOR. Testler kurs başlangıcından itibaren 2 yıl geçerli; tek oturum kuralı; skorlar King's Apply portalına yüklenecek",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Muafiyet yalnız majority English-speaking ülke vatandaşlarına ve o ülkede alınmış lise düzeyi 3. kademe niteleme kombinasyonuna tanınıyor (resmi sayfa); İngilizce eğitim dili tek başına muafiyet sağlamıyor - İngilizce eğitim veren özel Türk liselerinden gelen adaylar dahil test vermek zorunda. Okul niteliklerine dayalı alternatifler: GCSE English Language B/6, IB English A HL 4 / SL 5 (English B HL 5 / SL 7), IGCSE varyantları (6-7/A-B) 5 yıl geçerlilikle kabul ediliyor."
+  },
+  "application_process": {
+    "portal": "UCAS (KCL kurum kodu K60) + teklif sonrası belgeler için King's Apply portalı (İngilizce sonuçları King's Apply'a yükleme kuralı)",
+    "deadlines": [
+      { "round": "UCAS eşit değerlendirme son tarihi", "date": "13 Ocak 2027, 18:00 (UK)", "note": "Çoğu kurs (ucas.com resmi)" },
+      { "round": "Tıp/Diş UCAS son tarihi", "date": "15 Ekim 2026, 18:00", "note": "MBBS A100 ve BDS A205 - UCAS kuralı (Oxford/Cambridge + çoğu tıp/diş); 5 tercihten en fazla 4 tıp/diş" },
+      { "round": "UCAT", "date": "Kayıt 20 Mayıs 2026; testler 13 Temmuz - 24 Eylül 2026", "note": "Başvurudan önce ve başvuru yılı içinde" },
+      { "round": "LNAT", "date": "Kayıt 1 Ağustos 2026'dan itibaren; SINAV 31 ARALIK 2026'ya kadar", "note": "Yalnız LLB; LNAT'ı 31 Aralık'tan sonra yapanın başvurusu değerlendirilmiyor" },
+      { "round": "İngilizce sonuç yükleme", "date": "Teklifte belirtilen son tarihe kadar King's Apply'a", "note": "Kargo/posta kabul edilmiyor" },
+      { "round": "Tıp/Diş koşul belgeleri", "date": "Giriş yılı Ağustos başı", "note": "BDS resmi metni: Ağustos başına kadar kanıtlanamayan aday sonraki döngüye yönlendiriliyor" }
+    ],
+    "reference_letters_count": "1 akademik referans (UCAS standardı)",
+    "essays_or_personal_statement": "UCAS kişisel ifadesi; kurs kayıtlarında ek essay/form yok",
+    "portfolio_or_maker_supplement": "Yok - incelenen programlarda portfolyo/maker supplement şartı görünmüyor",
+    "required_documents_checklist": [
+      "UCAS başvurusu (K60) - tıp/diş 15 Ekim 2026, diğerleri 13 Ocak 2027",
+      "AP/College Board sonuç raporları (AP rotası) veya A-level/IB kanıtı; Türk Lise Diploması + AP kombinasyonu önceden King's Advisors'a yazılı sorulmalı",
+      "MBBS/BDS için UCAT sonucu (başvuru yılı)",
+      "LLB için LNAT sonucu (31 Aralık 2026'ya kadar sınav)",
+      "İngilizce yeterlilik (kursun bandına göre IELTS/TOEFL/PTE/Cambridge; Duolingo geçersiz)",
+      "GCSE eşdeğerlik kanıtı (Tıp/Diş/Psikoloji/Pharmacy'de Maths 6/B eşdeğeri)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027 girişi overseas ücretleri (KCL resmi ugFees kayıtları; yıl etiketi API'de açık yazılmadığı için kayıt yılı teyidi gaps'te): £30,750 - BA English, BA History, BA Culture Media & Creative Industries; £35,900 - LLB Law, BA International Relations; £38,100 - BSc Mathematics; £40,600 - BSc Economics, Economics and Management, Business Management, General/Electronic Engineering, MPharm Pharmacy, BA Politics, PPE; £42,900 - BSc/MSci Computer Science, BSc AI, BSc Neuroscience, Biochemistry, Biomedical Science; £45,400 - BSc Psychology; £60,200 - MBBS Medicine; £66,800 - BDS Dentistry. Hepsi için £2,000 uluslararası depozito kuralı (Law kaydında görüldü)",
+    "annual_tuition_eu": "AB vatandaşları Brexit sonrası overseas ücret statüsünde; Home (£9,535 tavan bandı) yalnız UK nitelemeli öğrencilere",
+    "estimated_annual_living_cost": "UNVERIFIED - KCL'in resmi yaşam gideri tahmini sayfası bu turda okunamadı; UKVI vize kanıtı (Londra): £1,570/ay × 9 ay = £14,130 (gov.uk)",
+    "visa_blocked_account_or_proof": "£1,570/ay × 9 ay £14,130 + CAS'ta yazan 1 yıl harç; para 28 gün üst üste hesapta, dönem başvurudan sonraki 31 gün içinde bitmeli (gov.uk)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "KCL lisans bursları (genel durum)",
+        "coverage": "UNVERIFIED - KCL'in resmi fees-and-funding içerik listesinde (Contensis kayıtları) lisans düzeyinde uluslararası öğrencilere açık yayımlı büyük bir burs şeması görünmüyor; hardship fonları İngiltere'de ikamet eden öğrencilere yönelik. T.C. vatandaşlarına özel lisans bursu bulunamadı; King's Advisors / Student Funding'den yazılı teyit önerilir",
+        "criteria": "Overseas ücret statüsü (genel); burs yoksa tam kendi finansman",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "BSc Computer Science (G400), MSci Computer Science (G404), BSc Artificial Intelligence (G700) - üçü de A*A*A (Maths/FM A) ve Band D (en düşük dil şartı); giriş sınavı yok. KCL CS'nin ücreti £42,900. Ayrıca Robotics BEng programları resmi kurs listelerinde yer alıyor (bu turda sayfası açılmadı).",
+    "core_engineering": "BEng General Engineering (H100) ve BEng Electronic Engineering (H610) - AAA (Maths A), Band B istisnası. KCL'de Mechanical/Aerospace/Civil YOK; mühendislik kartı sınırlı. Biomedical Engineering (H160) mühendislik + tıp kesişimi.",
+    "design_3d_modeling": null,
+    "biomedical_bioeng": "BEng Biomedical Engineering (H160; AAA: Maths + Bio/Chem/CS/FM/Physics A; Band D). KCL'in biyomedikal mühendisliği imaging/teknoloji ağırlıklı; lisans üstü araştırma altyapısı geniş (resmi PGR kayıtları).",
+    "molecular_compbio": "BSc Biochemistry (C700) ve BSc Biomedical Science (BC99) - ikisi de AAA (Biology + Chemistry A), Band D, £42,900. Moleküler/genetik odaklı diğer kurslar (ör. Molecular Genetics) resmi band listesinde görünüyor (bu turda sayfası açılmadı).",
+    "medicine_health": "MBBS Medicine (A100; A*AA Chem+Bio; UCAT; £60,200; 18 yaş şartı 2. sınıf başı), BDS Dentistry (A205; A*AA; UCAT; £66,800; en yüksek ücret), MPharm Pharmacy (B230; AAA Chem + Bio/Maths/Phys; UCAT yok; 4 yıl). KCL tıp/diş uluslararası adaylar için de açık ancak kontenjan rekabeti yüksek.",
+    "econ_business_finance": "BSc Economics (L100; A*AA Maths A), Economics and Management (LN12; A*AA Maths + Sosyal/Humanities A), Business Management (N200; A*AA Humanities/Social Science A) - üçü Band B, £40,600. KCL Business School'da TMUA/ek sınav yok. Accounting and Finance lisansı ayrı kurs olarak bu turda açılamadı (404).",
+    "law_ir_politics": "LLB Law (M100; A*AA; LNAT 31 Aralık'a kadar zorunlu; £35,900; yurt dışı/çift derece yolları 2. sınıf transferiyle), BA Politics (L240; A*AA, ders şartsız), BA International Relations (L250; AAA, ders şartsız, £35,900), PPE (L0V0; A*AA, ders şartsız). Dickson Poon School of Law London mahkeme ekosisteminin yanında.",
+    "psychology_cogsci": "BSc Psychology (C800; A*AA + bir fen A; GCSE Maths 6/B; £45,400) ve BSc Neuroscience (B140; AAA Bio+Chem A; Band D). KCL IoPPN (psikiyatri/nörobilim) dünya çapında güçlü - lisans kartları bu iki program.",
+    "humanities_arts_media": "BA English (Q300; AAA English Lit A), BA History (V100; AAA), BA Culture, Media & Creative Industries (AAA + essay/yaratıcı ders; £30,750). Medya/kültür alanının lisans kartı CMCI; sanat/müzik lisansı yok."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS 2026'da #31 (İngiltere #5) - Londra'nın merkezi kampüsleri ve tıp/hukuk/nörobilim markası",
+      "CS/AI hem A*A*A şartlı hem Band D (IELTS 6.5/6.0) - dil eşiği diğer üst kalibre okullardan düşük",
+      "Hukuk: Dickson Poon School of Law; LNAT kuralı net (31 Aralık) ve yurt dışı yollar 2. sınıf transferiyle açılıyor (ayrı UCAS girişi gerektiren çift dereceler hariç)",
+      "Politics, IR ve PPE ders şartsız - AP/fen konfigürasyonu esnek",
+      "UCAT tıp/dişte zorunlu ama minimum eşik yayımlamıyor; SJT MBBS'de sayılmıyor",
+      "Tıp/diş dışındaki programlarda mülakat yok; giriş sınavı yalnız LNAT/UCAT",
+      "Band sistemi şeffaf: her programın bant kaydı ve skor tablosu resmi sayfada yayımlı"
+    ],
+    "risks_and_traps": [
+      "Türkiye için yayımlanmış lisans eşdeğerlik tablosu yok (JS dropdown arkasında); Türk Lise Diploması + AP kombinasyonunun değerlendirme şekli yazılı teyit gerektiriyor",
+      "UK dışı foundation programları ve Kaplan programları KABUL EDİLMİYOR - Türkiye'de hazırlık yılı ile KCL yolu kapalı görünüyor",
+      "LLB'de LNAT'ı 31 Aralık'tan sonra yapan başvuruyu kaybediyor - LSE ile aynı sıkı kural",
+      "MBBS'te 2. sınıf başında 18 yaş şartı; UCAT sonuçları aynı yıl geçerli (önceki yıl alınan geçersiz)",
+      "İngilizce muafiyet yalnız majority English-speaking vatandaşlığına; İngilizce eğitim veren özel Türk liseleri muaf değil - IELTS 7.0/6.5 (Band B) yüksek",
+      "Overseas ücretler yüksek: tıp £60,200, diş £66,800; lisans düzeyinde uluslararası burs şeması resmi kaynaklarda görünmüyor",
+      "Ücret kayıtlarının giriş yılı etiketi API'de açık yazmıyor (2026/27 mi 2027/28 mi) - kabul öncesi teyit gerekiyor",
+      "Mechanical/Aerospace/Civil mühendislik, mimarlık/tasarım ve sanat/müzik lisansları yok - bu alanlar KCL'de kapalı",
+      "GCSE şartı (Tıp/Diş/Psikoloji/Pharmacy'de Maths 6/B) için uluslararası eşdeğerlik vaka bazında; Türk lise notlarıyla karşılama garantisi yok",
+      "KCL web sitesi hız sınırlaması uyguluyor: veri toplama 15-20 saniyelik aralıklarla yapıldı; alan sıraları (CS/müh/ekonomi QS Subject) bu turda teyit edilmedi"
+    ],
+    "rk_l11_l12_course_advice": "KCL hedefi için: (1) İngilizce bandını erken kapat - CS/AI/fen için Band D (6.5/6.0) ulaşılabilir, hukuk/tıp/ekonomi/psikoloji için Band B (7.0/6.5) planlı çalışılmalı; İngilizce eğitim veren özel Türk liselerinden mezuniyet tek başına muafiyet sağlamıyor; (2) hukuk hedefinde LNAT'ı L12'nin Ekim-Aralık penceresinde (mümkünse Kasım öncesi) tek denemede bitir; (3) tıp/diş hedefinde UCAT'ı başvuru yılı yazında (Temmuz-Eylül 2026 penceresi) al, 15 Ekim 2026 UCAS son tarihine 4 tıp/diş tercihiyle gir; (4) CS/AI için A*A*A hedefi lise ortalamasını çok yüksek tutmayı gerektirir - Matematik 12. sınıf notu kritik; AP rotasında Calculus BC şart; (5) Ekonomi (Maths A şartlı) vs Business Management (Humanities/Social Science A şartlı) ikili kartını AP dağılımına göre seç; (6) Politics/IR/PPE ders şartsız olduğundan essay temelli AP'ler (English, History, Government) kombinasyona güç katar; (7) biyofen rotasında Biochemistry/Biomedical Science için Biology+Chemistry ikilisini koru (neuroscience ve tıp da aynı ikiliyi istiyor); (8) mühendislik hedefin KCL'de yalnız General/Electronic/Biomedical ile sınırlı - Mechanical/Aero/Civil istiyorsan bu okul tek başına yeterli değil, kombinasyon planı yap."
+  },
+  "verification_gaps": [
+    "KCL'in Türkiye için lisans eşdeğerlik tablosu: online prospectus ülke dropdown'ı JS ile yüklendiğinden bu turda okunamadı; Türk Lise Diploması (tek başına veya AP ile) değerlendirme kuralları King's Advisors'tan yazılı teyit gerektiriyor",
+    "AP Route 1/Route 2 band tablosunun tam satırları (her A-level bant karşılığı) resmi sayfada var ama bu turda satır satır çıkarılmadı; yalnız üst bant ve örnek satırlar doğrulandı",
+    "AP ile ders muafiyeti/kredisi tablosu bulunamadı (UNVERIFIED)",
+    "Medicine (MBBS) ve Biochemistry/Biomedical Science gibi programlarda Chemistry/Biology şartının AP karşılıkları listelenmemiş",
+    "ugFees kayıtlarındaki ücretlerin giriş yılı etiketi (2026/27 vs 2027/28) API verisinde açık değil; kayıt yılı sabitleme kuralı teyit gerektiriyor",
+    "BEng Biomedical Engineering overseas ücreti API kaydında boş geldi (UNVERIFIED)",
+    "KCL'in resmi yıllık yaşam gideri tahmini bu turda okunamadı (UKVI £1,570/ay Londra kuralı doğrulandı)",
+    "Lisans düzeyinde uluslararası öğrenciye açık burs şeması resmi fees-and-funding içerik listesinde görünmedi (hardship fonları UK ikametli öğrencilere yönelik)",
+    "CS/mühendislik/ekonomi alanları için QS Subject 2026 sıraları teyit edilmedi (yalnız Nursing #2 ibaresi kurs sayfasında)",
+    "Accounting and Finance lisansı kurs sayfası 404 döndü; programın güncel adı/kodu teyit gerektiriyor",
+    "Robotics BEng gibi ek mühendislik programlarının sayfaları açılmadı (yalnız adları resmi listelerde görüldü)",
+    "UCAT kısa listeleme ağırlıkları ve mülakat oranı her döngüde değişebilir (resmi uyarı)",
+    "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/entry-requirements",
+    "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+    "https://www.kcl.ac.uk/news/qs-kings-college-london-31st-world-rankings",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/medicine-mbbs",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/dentistry-bds",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/pharmacy-mpharm",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/economics-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/economics-and-management-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/business-management-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-msci",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/general-engineering-beng",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/electronic-engineering-beng",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-engineering-beng",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/biochemistry-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-science-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/english-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/history-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/international-relations-ba",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/politics-ba-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-ba-bsc",
+    "https://www.kcl.ac.uk/study/undergraduate/courses/culture-media-creative-industries-ba",
+    "https://www.kcl.ac.uk/political-economy/undergraduate/courses",
+    "https://www.ucat.ac.uk/about-ucat/ucat-test-dates/",
+    "https://www.lnat.ac.uk/",
+    "https://www.lnat.ac.uk/registration/dates-and-deadlines/",
+    "https://www.lnat.ac.uk/registration/paying-for-your-test/",
+    "https://www.ucas.com/undergraduate/applying-university/ucas-undergraduate-when-apply",
+    "https://www.gov.uk/student-visa/money"
+  ],
+  "verified_date": "2026-12-21"
+}

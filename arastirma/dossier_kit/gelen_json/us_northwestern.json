@@ -1,0 +1,341 @@
+{
+  "id": "us_northwestern",
+  "university_name": "Northwestern University (Weinberg, McCormick, Medill, Communication, SESP, Bienen okulları)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "northwestern.edu",
+  "academic_year_checked": "2026-2027 başvuru döngüsü (admissions.northwestern.edu deadlines tablosu: ED 1 Kasım 2026, RD 4 Ocak 2027; undergradaid sayfaları; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#=42 dünya (QS World University Rankings 2026; QS resmi profili topuniversities.com'da 2026 için #=42, 2027 için #=45)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (bu turda QS by Subject mühendislik/CS sıralaması ayrıca doğrulanmadı)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (B.S. ve B.A.-CS) ve Artificial Intelligence — McCormick; Data Science — Weinberg",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S./B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Altı lisans okulu (WCAS, Communication, SESP, Engineering, Journalism & Marketing, Music) ve 100'den fazla major/minor; başvuruda okul seçimi yapılıyor (resmi Majors and Minors sayfası)",
+        "Computer Science (BS) ve Computer Science BA-CS major'ları McCormick listesinde; Artificial Intelligence major'ı da McCormick'te, Data Science major'ı Weinberg'de (resmi liste satırları)",
+        "Integrated Science Program (ISP) ve Mathematical Methods in the Social Sciences (MMSS) genel başvurunun ötesinde ayrı başvuru/kabul süreçlerine tabi seçici major'lar (resmi Testing Policy FAQ)"
+      ],
+      "official_program_url": "https://www.mccormick.northwestern.edu/computer-science/academics/undergraduate/cs-major/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical, Electrical, Computer, Chemical, Civil, Environmental, Materials Science, Industrial Engineering ve Manufacturing & Design Engineering (MaDE) — McCormick School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "McCormick başvurusu; resmi major listesi Mechanical, Electrical, Computer, Chemical, Civil ve Environmental Engineering ile Materials Science, Industrial Engineering ve MaDE programlarını satır satır doğruluyor",
+        "Bölüm bazlı ayrı lise ders şartı bu turda tekil sayfalardan doğrulanamadı (UNVERIFIED); genel olarak calculus/fizik hazırlığı mühendislik için beklenir ancak resmi zorunluluk olarak bu turda alınmadı"
+      ],
+      "official_program_url": "https://www.mccormick.northwestern.edu/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Manufacturing & Design Engineering (BS-MaDE) ve Segal Design Certificate — McCormick; Architectural Engineering and Design Minor",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "MaDE, McCormick'te hem major (BS) hem Segal Design Certificate ile sunuluyor (resmi liste); Architectural Engineering and Design bir minor olarak listeleniyor",
+        "Game Design, Media Arts and Animation minor'ı Communication'da mevcut (3B/animasyon kesişimi); portfolyo şartı varsa UNVERIFIED",
+        "Bağımsız mimarlık lisansı yok; mimarlık ayağı Architectural Engineering and Design minor'ı üzerinden"
+      ],
+      "official_program_url": "https://www.mccormick.northwestern.edu/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (Major) — McCormick; Biotechnology and Biochemical Engineering Minor",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "McCormick başvurusu; Biomedical Engineering resmi major listesinde, Biotechnology and Biochemical Engineering minor olarak geçiyor",
+        "Bölüm bazlı ayrı lise şartı UNVERIFIED (tekil sayfada ayrıca doğrulanmadı)"
+      ],
+      "official_program_url": "https://www.mccormick.northwestern.edu/biomedical/academics/undergraduate/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences (Major) ve Chemistry (Major) — Weinberg College of Arts and Sciences",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Weinberg başvurusu; Biological Sciences ve Chemistry resmi major listesinde satır olarak var",
+        "Bölüm bazlı ayrı kabul şartı yayımlanmıyor"
+      ],
+      "official_program_url": "https://weinberg.northwestern.edu/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Global Health Studies — Weinberg adjunct major (ek major niteliğinde)",
+      "ucas_or_program_code": null,
+      "degree_type": "Adjunct Major (ek lisans)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Global Health Studies resmi listede Adjunct Major olarak geçiyor (birincil major ile birlikte alınan sağlık bilimleri kesişimi); tek başına birincil lisans programı değildir",
+        "Doğrudan lisans tıp (MD) veya diş hekimliği yok; Feinberg School of Medicine lisansüstü düzeydedir. Pre-med hazırlığı Biological Sciences gibi Weinberg major'larıyla yürütülebilir; bu lisans tıp kabulü değildir"
+      ],
+      "official_program_url": "https://weinberg.northwestern.edu/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics (Major) ve Mathematical Methods in the Social Sciences (MMSS) — Weinberg; Kellogg Certificate ve IMC Certificate (Medill)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. (çoğunlukla)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Economics resmi major listesinde (WCAS); MMSS ayrı başvuru/kabul sürecine tabi seçici major (Testing FAQ'da açıkça belirtiliyor)",
+        "Doğrudan lisans işletme major'ı yok: Kellogg Program for Undergraduates bir certificate programı, Integrated Marketing Communications da Medill sertifikasıdır; Kellogg School of Management lisansüstü MBA düzeyindedir",
+        "Bölüm bazlı lise şartı yayımlanmıyor (UNVERIFIED detay)"
+      ],
+      "official_program_url": "https://economics.northwestern.edu/undergraduate/major/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science (Major), Legal Studies (Major) ve International Studies (Adjunct Major) — Weinberg",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Resmi listede Political Science ve Legal Studies major, International Studies adjunct major olarak geçiyor",
+        "Lisans hukuku yok (Pritzker School of Law lisansüstü JD düzeyindedir); hukuk kesişimi Legal Studies major'ı üzerinden"
+      ],
+      "official_program_url": "https://weinberg.northwestern.edu/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology (Major), Cognitive Science (Major) ve Neuroscience (Major) — Weinberg",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Üçü de resmi Majors and Minors listesinde satır olarak doğrulanıyor (WCAS)",
+        "Bölüm bazlı ayrı şart yayımlanmıyor"
+      ],
+      "official_program_url": "https://weinberg.northwestern.edu/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Journalism (Major) — Medill; Radio/Television/Film (Major) ve Theatre (Major) — Communication; English: Literature / Creative Writing (Major) ve History (Major) — Weinberg; Music Performance/Studies — Bienen",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Journalism) / B.A./B.Mus.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Medill Journalism resmi listede major olarak geçiyor (QS profili de B.S. in Journalism programını listeliyor); Communication içinde Radio/Television/Film, Theatre ve Performance Studies major'ları var",
+        "Bienen School of Music adayları ve Communication Music Theater Certificate adayları ek başvuru/audition şartlarına tabi olabilir (resmi Deadlines sayfası 'additional materials' uyarısı veriyor; program bazında detay UNVERIFIED)",
+        "Integrated Marketing Communications Medill'de lisans sertifikası olarak mevcut",
+        "Bienen School of Music başvuruları için admission sayfası (music.northwestern.edu/admission) audition/ön eleme şartlarını duyuruyor; Medill Journalism lisans sayfası medill.northwestern.edu/journalism/undergraduate-journalism adresinde"
+      ],
+      "official_program_url": "https://www.medill.northwestern.edu/journalism/undergraduate-journalism/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (uluslararası adaylar için ayrı başvuru süreci yok; aynı prosedürler geçerli — resmi International Applicants FAQ)",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "hayır (uluslararası FAQ'da foundation şartı belirtilmiyor; tam akademik programı bitirmiş olmak bekleniyor — kısmen tamamlanmış programla başvuru dezavantaj olarak değerlendiriliyor)",
+    "minimum_gpa_percent": null,
+    "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamında) ile doğrudan başvuru: tüm adaylar Eylül çeyreği (fall quarter) başlangıcı için başvuruyor. Yabancı akademik belgelerde transkriptlerin onaylı İngilizce çevirisi zorunlu (çeviri hizmeti, ülkedeki hizmet veya EducationUSA/NACES kaynaklı kuruluşlar kullanılabilir). Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional — AP/IB skorları isteğe bağlı 'useful but optional' bilgi olarak değerlendiriliyor; SAT/ACT göndermeyen adaydan ek materyal istenmiyor ve AP/IB'ye özel bir mecburiyet getirilmiyor (resmi Testing FAQ). Yalnızca okul bitirmesi dış sınav skoruna bağlıysa bu skorlar istenmeye devam ediyor",
+    "min_ap_count": "AP kotası yok",
+    "min_ap_scores": "Kredi tablosuna göre değişiyor (aşağıdaki not); çoğu derste 5 şartı var, CS A/Principles ile Statistics'te 4 de kredi veriyor",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu AP yok; AP CS A 4/5 → COMP_SCI 1CA, CS Principles 4/5 → COMP_SCI 1CP kredisi (Registrar 2026-27 tablosu)"
+      ],
+      "core_engineering": [
+        "Zorunlu AP yok (kredi ayrı); AP Calculus AB 4→MATH 220-1 / 5→2 ünite, BC 4→2 ünite / 5→3 ünite; AP Physics C yalnızca 5 ile kredi, AP Physics 1/2 de yalnızca 5"
+      ],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [
+        "Zorunlu AP yok; AP Chemistry yalnızca 5→CHEM 1XX, AP Biology yalnızca 5→BIOL_SCI 1XX kredisi"
+      ],
+      "molecular_compbio": [
+        "Zorunlu AP yok; AP Biology yalnızca 5, AP Chemistry yalnızca 5 (1'er ünite)"
+      ],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research, Registrar'ın entering 2026-27 AP tablosunda YER ALMIYOR — kredi verilmiyor",
+      "Aynı alanda AP+IB (veya transfer) çift kredisi yok: yalnızca bir küme sonuç sayılıyor (örn. calculus AP+IB)",
+      "AP/IB kredisi alınan ders Northwestern'da tekrar alınırsa kredi 0 üniteye düşüyor (transkriptte AP notasyonu kalıyor)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Northwestern Registrar, entering 2026-27 tablosu (registrar.northwestern.edu AP/IB credits sayfası; kredi lisans okullarında standart, derece şartına kullanımı okul bazlı): AP Calculus AB (veya BC'nin AB alt skoru) 4→MATH 220-1 (1 ünite), 5→MATH 220-1,2 (2 ünite); AP Calculus BC 4→MATH 220-1,2 (2 ünite), 5→MATH 220-1,2 + Math 226-0 (3 ünite), BC 4 altı AB satırına bakıyor; AP Physics 1 yalnızca 5→PHYSICS 130-1+lab (1,34 ünite), Physics 2 yalnızca 5, Physics C Mechanics yalnızca 5→PHYSICS 135-1+136-1, Physics C Electricity & Magnetism yalnızca 5→PHYSICS 135-2+136-2; AP Chemistry yalnızca 5→CHEM 1XX (1 ünite), AP Biology yalnızca 5→BIOL_SCI 1XX (1 ünite); AP Computer Science A 4 veya 5→COMP_SCI 1CA (1 ünite), AP CS Principles 4 veya 5→COMP_SCI 1CP (1 ünite); AP Statistics 4 veya 5→STAT 210-0; AP Psychology yalnızca 5→PSYCH 110-0; AP Statistics/CS Principles dışında çoğu derste 5 şart (örn. English Language/Literature 5→2 ünite, Econ Macro 5→ECON 201-0, Micro 5→ECON 202-0). AP Seminar/AP Research tabloda yok. Tekrarlanan derste kredi düşüyor, aynı alanda çift kredi yok."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-OPTIONAL: SAT/ACT ne birinci sınıf ne transfer adaylarında zorunlu değil; gönderilirse holistik incelemede değerlendiriliyor, gönderilmezse review etkilenmiyor (resmi FAQ). Self-reported kabul (İngilizce yeterlilik hariç — o resmî gönderimle); kayıt yaptıranlar en yüksek self-reported skorları doğrulayan resmi skor gönderiyor. Score Choice serbest; SAT superscore ediliyor; ACT'te en yüksek bölüm skorları + resmi superscore (kendi ACT superscore'unu hesaplamayın uyarısı var). Kodlar: SAT 1565, ACT 1106. Geç skorlar: ED'de Ekim/Kasım testleri 30 Kasım 2026'ya kadar self-report edilebiliyor; RD'de Aralık testleri 15 Şubat 2027'ye kadar. ACT science zorunlu değil",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Özel giriş sınavı yok (test-optional); ancak ISP ve MMSS seçici major'larında ayrı süreç",
+        "modules_or_topics": "SAT/ACT isteğe bağlı; AP/IB isteğe bağlı ek bilgi. Integrated Science Program ve MMSS program sitelerine göre ayrıca değerlendirilebiliyor",
+        "test_dates": "ED: 30 Kasım 2026'ya kadar self-report (Ekim/Kasım testleri); RD: 15 Şubat 2027'ye kadar (Aralık testleri)",
+        "applies_to_programs": "Tüm lisans başvuruları (ISP/MMSS ayrı süreç; Bienen audition şartları ayrıca geçerli olabilir)"
+      }
+    ],
+    "interview_required": "hayır — mülakatlar InitialView üzerinden isteğe bağlı; yapmayan dezavantajda değil, yapanın dosyası holistik incelemede ek bakış açısı olarak değerlendiriliyor (resmi FAQ)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Zorunlu resmi minimum skor YOK ancak skor şart koşuluyor: ana dili İngilizce olmayan VEYA lise eğitimi İngilizce olmayan adaylar İngilizce yeterlilik sınavı göndermek zorunda (resmi FAQ). Kabul edilenler: TOEFL iBT (kod 1565; ITP Plus for China kabul edilmiyor), IELTS (+ Indicator), Duolingo English Test. Skorlar resmî olarak sınav kuruluşundan gönderilmeli, self-report kabul edilmiyor; superscore/MyBest kullanılmıyor. Resmi minimum yok — rekabetçi adayların tüm bölümlerde yüksek aralıkta skor aldığı belirtiliyor (QS profilindeki IELTS 6.5+/TOEFL 83+/DET 115+ bilgileri resmi eşik değildir)",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": null,
+    "notes": "Kural 'first language not English OR secondary schooling not in English' şeklinde: İngilizce eğitim veren özel Türk liseleri diploması bağlamında ikinci koşul (İngilizce eğitim) sağlanıyor ancak ana dil koşulunun yorumu Northwestern'a ait — başvuruda İngilizce eğitim kanıtı transkriptle gösterilmeli ve gerekirse resmi skor hazır tutulmalıdır (resmi eşik yorumu UNVERIFIED). Dil muafiyeti varsayımıyla başvurmadan önce requirements sayfası kontrol edilmelidir."
+  },
+  "application_process": {
+    "portal": "Common Application veya Coalition powered by Scoir + Northwestern supplement soruları; başvuruda okul (Weinberg/McCormick/Medill/Communication/SESP/Bienen) seçiliyor",
+    "deadlines": [
+      {
+        "round": "QuestBridge National College Match",
+        "date": "1 Ekim 2026 (yardım son tarihi aynı)",
+        "note": "College Match ile eşleşen bağlayıcı taahhüt veriyor; uygunluk: ABD vatandaşı/daímî oturumcu veya ABD'de lise okuyan (vatandaşlıktan bağımsız) adaylar"
+      },
+      {
+        "round": "Early Decision (ED) — bağlayıcı",
+        "date": "1 Kasım 2026, 23:59 (başvuranın yerel saati); karar Aralık ortası; kayıt/depozito 1 Şubat",
+        "note": "Kabulde diğer başvurular geri çekiliyor ve kayıt zorunlu; yardım teklifi ED/RD ile aynı hesaplanıyor. Northwestern ED kabul oranının genelde RD'den yüksek olduğunu kendisi belirtiyor (havuz gücüne bağlı)"
+      },
+      {
+        "round": "Regular Decision (RD)",
+        "date": "4 Ocak 2027, 23:59 (yerel saat); karar Mart sonu; kayıt 1 Mayıs",
+        "note": "Standart testler için Aralık ayı öneriliyor (geç self-report 15 Şubat'a kadar)"
+      },
+      {
+        "round": "Mali yardım (uluslararası)",
+        "date": "ED: 1 Aralık 2026; RD: CSS Profile 2 Şubat 2027 (admissions tablosunda 1 Şubat) ve vergi belgeleri 5 Şubat",
+        "note": "Sayfalar arasında ED/RD yardım tarihinde küçük farklılık var (1 vs 2 Şubat); dosyada her iki değer not edildi. Kasım 2026 College Board kesintisi nedeniyle Northwestern öncelikli son tarihlerin kaçırılmasının uygunluğu etkilemeyeceğini, ancak ödül bildirimi zamanlamasını geciktirebileceğini duyurdu"
+      },
+      {
+        "round": "Transfer (ED/RD)",
+        "date": "ED Transfer 1 Mart 2027; RD Transfer 1 Nisan 2027 (yalnızca fall-quarter başlangıcı)",
+        "note": "Bienen transferlerinde öncelik/audition takvimi farklı (4 Ocak öncelik bildirimi sayfada)"
+      }
+    ],
+    "reference_letters_count": "1 danışman/okul yöneticisi + 1 akademik öğretmen tavsiyesi zorunlu (ikame edilemiyor); bunun üzerine ek tavsiye gönderilebilir, toplamda en fazla 3 mektup öneriliyor (resmi FAQ)",
+    "essays_or_personal_statement": "2026-27 yapısı (resmi Writing Supplements FAQ): Common/Coalition supplement'ında ZORUNLU bir kısa cevap var; kişisel essay artık İSTEĞE BAĞLI (yeniden kullanımı serbest, supplement cevaplarına kopyala-yapıştır yapılabiliyor). İsteğe bağlı kısa cevaplardan 0-2 tanesi yanıtlanabiliyor (en az birini yanıtlamak öneriliyor ancak daha fazla yanıtlamak ek ağırlık taşımıyor; 0, 1 veya 2 yanıt eşit değerlendiriliyor). QuestBridge başvurularında kısa cevaplar isteğe bağlı (QuestBridge zaten daha fazla zorunlu yazı örneği içeriyor). Kişisel essay gönderilirse yine de inceleniyor. Prompt metinleri requirements sayfasında (admissions.northwestern.edu/apply/requirements.html#supplements) yayımlanıyor; bu turda prompt metinlerinin kendisi akordiyon içinde açılamadığı için soru başlıkları dosyaya UNVERIFIED olarak değil, yapısal bilgi olarak işlendi",
+    "portfolio_or_maker_supplement": "'Maker Portfolio' ayrı kanalı yok. Bienen adayları ve Music Theater Certificate adayları gibi bazı başvurular ek materyal/audition gerektirebiliyor (resmi Deadlines sayfası uyarısı); program bazında portfolyo şartı UNVERIFIED. InitialView mülakatı isteğe bağlı ek kanıt olarak sunulabiliyor",
+    "required_documents_checklist": [
+      "Common Application veya Coalition powered by Scoir (+ QuestBridge uygun adaylar için) — başvuruda altı lisans okulundan biri seçiliyor (Weinberg, McCormick, Medill, Communication, SESP, Bienen); başvuru ücreti veya ücret muafiyeti (Fee Waiver sayfası)",
+      "Northwestern supplement: zorunlu 1 kısa cevap (2026-27) + isteğe bağlı 0-2 kısa cevap (en az 1 öneriliyor, ek ağırlık yok); kişisel essay isteğe bağlı (gönderilirse inceleniyor)",
+      "Lise transkripti — yabancı belgelerde ONAYLI İngilizce çeviri zorunlu (çeviri hizmeti/NACES listesindeki kuruluş/EducationUSA danışmanı kullanılabilir); belgeler okuldan doğrudan gönderiliyor",
+      "1 danışman/okul yöneticisi tavsiyesi + 1 akademik öğretmen tavsiyesi (zorunlu, ikame edilemiyor) — toplam önerilen en fazla 3 mektup",
+      "İsteğe bağlı: SAT/ACT skorları (test-optional; self-reported kabul, kayıtta resmi; kodlar SAT 1565, ACT 1106; geç self-report ED 30 Kasım / RD 15 Şubat), AP/IB skorları (isteğe bağlı kanıt; uygun sonuçlarda kredi — Registrar tablosu), Activity Chart",
+      "İngilizce yeterlilik (gerekirse ZORUNLU ve resmi gönderimle): ana dili İngilizce olmayan veya eğitimi İngilizce olmayan aday TOEFL (kod 1565)/IELTS/Duolingo göndermeli; self-report ve MyBest kabul edilmiyor, minimum skor yok ama yüksek aralık bekleniyor",
+      "İsteğe bağlı InitialView mülakatı (yapmayan dezavantajda değil); Bienen/Music Theater Certificate/ISP/MMSS gibi başvurularda ek materyal/audition şartları ayrıca geçerli olabilir",
+      "Mali yardım için (uluslararası): başvuruda aid-interest kutusu 'yes' (yanlışsa son tarihten önce nuinternational@northwestern.edu'ya e-posta); CSS Profile (kod 1565; kesintide ISAFA alternatifi secure upload ile) ED 1 Aralık / RD 2 Şubat + vergi/kazanç belgeleri 5 Şubat (İngilizce çeviri + USD dönüşümü, cover sheet, ad+doğum tarihi her belgede)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "Tam zamanlı harç 71.802 USD/yıl + ücretler 1.260 USD (resmi Cost of Attendance sayfası; eyalet içi/dışı ayrımı yok, standart yıl fall+winter+spring). On-campus toplam tahmini 99.375 USD (yurt+yemek 22.941 + kitap 1.239 + kişisel 2.079 + kredi ücretleri 54 dahil)",
+    "annual_tuition_eu": "Ayrım yok: aynı liste fiyatı (71.802 USD harç)",
+    "estimated_annual_living_cost": "Harç dışı: ücretler 1.260 + yurt/yemek 22.941 + kitap 1.239 + kişisel 2.079 + kredi ücretleri 54 = 27.573 USD/yıl (+ ulaşım değişken; uluslararası öğrencilerde vize giderleri ayrıca olabilir)",
+    "visa_blocked_account_or_proof": "UNVERIFIED sayısal tutar — COA sayfası uluslararası öğrenciler için vize başvuru giderlerinin ayrıca olabileceğini belirtiyor; bloke hesap/minimum kanıt tutarı bu turda sayısal olarak alınamadı",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Need-based financial aid (uluslararası — NEED-AWARE, dört yıllık ödül)",
+        "coverage": "Resmi sayfa açıkça belirtiyor: yardım isteyen uluslararası adaylar 'need-aware' değerlendiriliyor (istek kabul komitesinde dikkate alınıyor, süreç daha rekabetçi). Kabul edilen ve yardım başvurusunu zamanında yapan uluslararası öğrencilerde Northwestern gösterilen ihtiyacın %100'ünü dört yıl için karşılıyor ve uluslararası adaylara dört yıllık yardım ödülü veriyor. Öğrencilerin %55'inden fazlası yardım alıyor; geliri 70.000 USD altı ailelerin çoğu ücretsiz okuyor. Kritik kural: kurumsal ihtiyaç yardımına başvurma niyeti kabul başvurusuyla birlikte belirtilmeli; belirtmeyen uluslararası öğrenci lisans öğrenimi boyunca kurumsal ihtiyaç yardımına uygun değil (son sınıfta olağanüstü durum itirazı istisnası var — garanti yok, yardım yalnızca harçla sınırlı ve fonla sınırlı olabilir)",
+        "criteria": "Başvuruda aid-interest kutusu 'yes' işaretlenmeli (yanlış işaretlendiyse ilgili yardım son tarihinden önce nuinternational@northwestern.edu'ya e-posta); CSS Profile (kod 1565; RD'de 2 Şubat, erken 1 Ekim'den itibaren) veya kesinti döneminde ISAFA formu (secure upload); ebeveyn ulusal vergi formları veya işveren kazanç yazısı (İngilizce çeviri + USD dönüşümü ve kur oranı belirtilerek, cover sheet ile, her belgede ad+doğum tarihi); ayrı/boşanmış ebeveynlerde her biri ayrı profil. Uluslararası adaylar College Board profil ücret muafiyetine uygun değil; ISAFA alternatifi zorlukta kullanılabiliyor. FAFSA uluslararası adayda federal uygunluk dışındadır",
+        "deadline": "Yardım niyeti: başvuru anında; CSS/ISAFA: ED 1 Aralık 2026 / RD 2 Şubat 2027 (admissions tablosunda RD yardım 1 Şubat); vergi belgeleri RD'de 5 Şubat. Kasım 2026 kesintisi nedeniyle öncelikli tarihler kaçırılsa bile uygunluk korunuyor (ödül bildirimi gecikebilir) — resmi duyuru"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Profesyonel okullar (Pritzker Law JD, Kellogg MBA, Feinberg MD) lisansüstü düzeydedir; otomatik geçiş yok. Northwestern University in Qatar kampüsü ayrı başvuru düzenine tabidir ve bu dosya Evanston/Chicago lisans kapsamındadır.",
+  "fit_by_field": {
+    "cs_software": "McCormick Computer Science (B.S. ve B.A.-CS) ve Artificial Intelligence major'ları; Weinberg Data Science. Seçici ISP/MMSS major'ları kanıt/ayrı süreç gerektirebilir.",
+    "core_engineering": "McCormick major yelpazesi resmi listeyle tam doğrulandı: Mechanical, Electrical, Computer, Chemical, Civil, Environmental, Materials Science, Industrial ve MaDE. Tekil lise ders şartları UNVERIFIED.",
+    "design_3d_modeling": "MaDE (BS) + Segal Design Certificate ürün tasarımı ayağı; Architectural Engineering and Design Minor mimarlık ayağı; Game Design/Animation Communication minor'ı 3B kesişimi. Bağımsız mimarlık major'ı yok.",
+    "biomedical_bioeng": "McCormick Biomedical Engineering major'ı (resmi liste); Biotechnology and Biochemical Engineering minor'ı ek kesişim sunuyor.",
+    "molecular_compbio": "Weinberg Biological Sciences ve Chemistry major'ları; pre-med yolu bu major'larla yürütülebilir.",
+    "medicine_health": "Doğrudan lisans tıp/di... yok (Feinberg lisansüstü). Global Health Studies adjunct major'ı sağlık bilimleri kesişimi verir; nursing lisansı bu turda doğrulanmadı.",
+    "econ_business_finance": "Weinberg Economics major'ı ve ayrı süreçli MMSS; işletme lisansı yok — Kellogg sertifikası lisans öğrencilerine açık (certificate), MBA lisansüstü.",
+    "law_ir_politics": "Political Science ve Legal Studies major'ları; International Studies adjunct major'ı. Lisans hukuku yok (Pritzker JD lisansüstü).",
+    "psychology_cogsci": "Psychology, Cognitive Science ve Neuroscience major'larının üçü de resmi listede — bilişsel/sinirbilim üçgeni güçlü.",
+    "humanities_arts_media": "Medill Journalism (B.S.), Communication Radio/TV/Film ve Theatre, Weinberg English (Literature/Creative Writing) ve History, Bienen Music Performance/Studies — medya/sanat yelpazesi en geniş okullardan biri; audition şartları programa göre değişebilir (UNVERIFIED detay)."
+  },
+  "general_notes": {
+    "advantages": [
+      "Uluslararası yardım modeli şeffaf: need-aware kabul + kabul edilip zamanında başvuranlara dört yıllık %100 demonstrated need; <%70k gelirli ailelerin çoğu ücretsiz",
+      "Test-optional ve AP/IB esnekliği: SAT/ACT'siz başvuruda ek materyal istenmiyor; AP/IB hem kanıt hem kredi (uygun sonuçlarda) olabiliyor; geç test self-report pencereleri (ED 30 Kasım / RD 15 Şubat) var",
+      "Altı okul + 100'den fazla major: Medill gazetecilik, McCormick mühendislik, Bienen müzik, Weinberg fen/beşeri aynı üniversitede; ISP/MMSS gibi seçici kesişim major'ları da mevcut",
+      "İngilizce muafiyet koşulu iki kola bağlı (ana dil + eğitim dili): İngilizce eğitim veren özel Türk liseleri ikinci kolu sağlıyor; resmi minimum skor yok",
+      "Maliyet tablosu şeffaf: harç 71.802 USD, toplam ~99.375 USD on-campus; aid hesaplayıcıları (Net Price Calculator) açık",
+      "Uluslararası öğrenci sayısına ülke kotası yok (resmi FAQ)"
+    ],
+    "risks_and_traps": [
+      "Need-aware + niyet şartı: yardım başvurusu niyeti kabul başvurusunun anında belirtilmeli; belirtilmezse dört yıl boyunca kurumsal ihtiyaç yardımı yok (son sınıf itirazı yalnızca olağanüstü durumda, garanti yok ve harçla sınırlı olabilir)",
+      "İki sayfa arasında küçük tarih farkı: RD yardım son tarihi admissions tablosunda 1 Şubat, aid sayfasında 2 Şubat (CSS) — ihtiyatlı olan erken tarihle (1 Şubat) planlanmalı; ayrıca Kasım 2026 CSS/IDOC kesintisi nedeniyle ISAFA alternatifi ve esneklik duyurusu var — güncel duyurular takip edilmelidir",
+      "ED bağlayıcı ve Northwestern ED'nin daha yüksek kabul oranını kendisi vurguluyor — bu, ED'nin avantajlı olduğu anlamına gelmeyebilir; ED kararı mali incelemeyle verilmelidir (yardım teklifi ED/RD aynı hesaplanıyor ama kabul havuzu farklı olabilir)",
+      "İngilizce yeterlilik resmî gönderim ister: self-report kabul edilmiyor, superscore/MyBest yok; ana dil koşulu muafiyeti Northwestern yorumuna bağlı — 'İngilizce eğitim aldım, test gerekmez' varsayımı başvuru öncesi requirements sayfasından teyit edilmelidir",
+      "Başvuruda okul seçimi: Weinberg/McCormick/Medill/Bienen vb. farklı okullara farklı hazırlık gerekir (Bienen audition, ISP/MMSS ayrı süreç) — okul seçimi L11'de netleşmelidir",
+      "Transkript çevirisi zorunlu: yabancı belgelerde onaylı İngilizce çeviri şart; çeviri hizmeti/NACES/EducationUSA yolları belirtilmiş ancak çeviri maliyeti/zamanı planlanmalıdır",
+      "Toplam maliyet ~99k USD/yıllık on-campus; yardım olmadan dört yıl ~400k USD bandındadır (harç artışları hariç yuvarlak hesap)"
+    ],
+    "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: L11-L12'de matematik (calculus dahil), fizik, kimya, biyoloji ve bilgisayar bilimi dengesi McCormick (CS/mühendislik/BME) ve Weinberg fen major'larını açık tutar; Medill/Communication hedefleniyorsa yazma, medya ve portfolyo pratiği (gerekirse) erken başlamalıdır. AP'ler zorunlu değil ancak güçlü AP skorları hem kanıt hem uygun sonuçlarda kredi olabilir (tablo UNVERIFIED); AP Seminar/Research sayımı doğrulanmadı. (2) Testler: SAT/ACT test-optional; gönderilecekse self-reported yeterli (kayıtta resmi), geç self-report ED'de 30 Kasım, RD'de 15 Şubat'a kadar. AP tek başına test formu olarak da sunulabiliyor. (3) İngilizce: ana dili İngilizce olmayan adayda resmi skor gerekebilir — İngilizce eğitim veren özel Türk liseleri ikinci koşulu sağlıyor ancak muafiyet yorumu üniversiteye ait; risk almamak için IELTS/TOEFL/DET hazırlığı son yıla bırakılmamalıdır (resmi gönderim + kod 1565 unutulmamalıdır). (4) Finans: başvuruda aid-interest kutusu kritik — işaretlenmezse dört yıl yardım yok; CSS Profile (kod 1565) ED 1 Aralık / RD 1-2 Şubat, vergi belgeleri 5 Şubat (çeviri + USD dönüşümü, ISAFA alternatifi kesinti durumunda). Öncelikli tarih kaçırılsa bile uygunluk korunur duyurusu var ancak ödül bildirimi gecikebilir. (5) Okul seçimi: altı okuldan biri başvuru anında seçiliyor; Bienen/ISP/MMSS ek süreçleri L11'de araştırılmalıdır."
+  },
+  "verification_gaps": [
+    "AP/IB kredi tablosu (hangi skorun hangi dersi, AP Calculus AB/BC ayrımı, AP Seminar/Research sayımı) registrar sayfası bu turda açılamadığı için UNVERIFIED; yalnızca uygun AP/IB HL sonuçlarına kredi ilkesi doğrulandı",
+    "QS by Subject mühendislik/CS sıralaması bu turda doğrulanmadı; QS genel 2026 #=42 QS profilinden alındı",
+    "RD mali yardım son tarihinde sayfalar arası fark var: admissions deadlines tablosu 1 Şubat 2027, aid sayfası CSS için 2 Şubat 2027 diyor — ihtiyatlı erken tarih (1 Şubat) esas alındı",
+    "İngilizce muafiyetinin 'ana dil İngilizce değil ancak eğitim İngilizce' durumunda uygulanıp uygulanmayacağı resmi sayfada bu turda kesinleştirilemedi; kural iki kollu yazılıyor",
+    "Suppplement essay soruları, Bienen/ISP/MMSS ek başvuru detayları ve program bazlı portfolyo şartları bu turda tekil sayfalarından alınamadı (UNVERIFIED)",
+    "Mühendislik için calculus/fizik gibi lise ders ön koşulları resmi zorunluluk olarak bu turda doğrulanamadı",
+    "F-1 için sayısal mali kanıt/bloke hesap tutarı Northwestern sayfalarında bu turda belirtilmiyor",
+    "Supplement prompt metinlerinin başlıkları requirements sayfası akordiyonunda bu turda açılamadığı için yalnızca yapısal bilgi (1 zorunlu + 0-2 isteğe bağlı kısa cevap, kişisel essay isteğe bağlı) işlendi",
+    "AP tablosu Registrar entering 2026-27 tablosundan alındı; okul bazlı derece şartına kullanım kuralları (McCormick/Weinberg farkları) tekil katalog sayfalarından ayrıca doğrulanmadı"
+  ],
+  "source_urls": [
+    "https://admissions.northwestern.edu/",
+    "https://admissions.northwestern.edu/apply/application-deadlines.html",
+    "https://admissions.northwestern.edu/apply/requirements.html",
+    "https://admissions.northwestern.edu/faqs/standardized-testing-policy/index.html",
+    "https://admissions.northwestern.edu/faqs/international-applicants/index.html",
+    "https://admissions.northwestern.edu/academics/majors-minors/index.html",
+    "https://undergradaid.northwestern.edu/",
+    "https://undergradaid.northwestern.edu/how-aid-works/cost-of-attendance/index.html",
+    "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/index.html",
+    "https://www.topuniversities.com/universities/northwestern-university",
+    "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/advanced-placement-and-international-baccalaureate-credits.html",
+    "https://admissions.northwestern.edu/faqs/writing-supplements/index.html",
+    "https://admissions.northwestern.edu/apply/requirements.html#supplements",
+    "https://www.mccormick.northwestern.edu/",
+    "https://www.mccormick.northwestern.edu/computer-science/academics/undergraduate/cs-major/",
+    "https://www.mccormick.northwestern.edu/biomedical/academics/undergraduate/",
+    "https://weinberg.northwestern.edu/",
+    "https://www.medill.northwestern.edu/",
+    "https://www.medill.northwestern.edu/journalism/undergraduate-journalism/",
+    "https://www.music.northwestern.edu/admission",
+    "https://economics.northwestern.edu/undergraduate/major/"
+  ],
+  "verified_date": "2026-12-21"
+}

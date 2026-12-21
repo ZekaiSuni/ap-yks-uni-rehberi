@@ -1,0 +1,338 @@
+{
+  "id": "us_duke",
+  "university_name": "Duke University (Trinity College of Arts & Sciences & Pratt School of Engineering)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "duke.edu",
+  "academic_year_checked": "2026-2027 admission cycle (admissions.duke.edu Checklist ve First-Year sayfaları; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#62 dünya (QS World University Rankings 2026; QS resmi profili topuniversities.com'da 2026 için #62, 2027 için #70)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (bu turda QS by Subject mühendislik/CS sıralaması ayrıca doğrulanmadı)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (B.A. ve B.S.) — Trinity College",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Başvuruda iki okuldan biri seçiliyor: Trinity College of Arts & Sciences veya Pratt School of Engineering (resmi First-Year sayfası)",
+        "Genel ders önerisi: 4 yıl İngilizce ve en az 3'er yıl matematik, fen bilimleri, dünya dili ve sosyal bilimler; her yıl 5 akademik ders öneriliyor. AP/IB/onur dersleri uygun olduğunda teşvik ediliyor",
+        "Computer Science B.A. ve B.S. programları QS profilinde ayrı ayrı listeleniyor"
+      ],
+      "official_program_url": "https://www.cs.duke.edu/undergraduate/degrees"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering, Electrical and Computer Engineering, Civil Engineering ve Environmental Engineering (B.S.E.) — Pratt School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Pratt'a başvuracak adaylarda calculus zorunlu, fizik kuvvetle öneriliyor (resmi First-Year sayfası — homeschooled bölümünde de aynısı tekrarlanıyor)",
+        "En az bir tavsiye mektubu matematik veya fen öğretmeninden olmalı (Pratt başvurusu için)",
+        "QS profili B.S.E. Mechanical, ECE (birkaç track), Civil ve Environmental Engineering major'larını listeliyor"
+      ],
+      "official_program_url": "https://pratt.duke.edu/academics/undergrad/majors-minors/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Art History with a Concentration in Architecture (B.A.) ve Visual Arts (B.A.) — Trinity College",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Trinity başvurusu; mimarlık ayağı Art History içindeki Architecture konsantrasyonu, görsel üretim ayağı Visual Arts major'ı",
+        "Sanat pratiğini Duke'da sürdürmeyi planlayan aday isteğe bağlı tek Arts Supplement gönderebiliyor (SlideRoom; cinematic arts, dance, music, photography, theater veya visual arts alanlarından biri); supplement fakülte üyesi tarafından değerlendiriliyor, zorunlu değil",
+        "Endüstriyel/ürün tasarımı lisans major'ı yok; tasarım mühendisliği kesişimi Pratt içindeki mühendislik tasarımı dersleriyle sınırlı (detay UNVERIFIED)"
+      ],
+      "official_program_url": "https://admissions.duke.edu/academic-possibilities/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (B.S.E.) — Pratt School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Pratt başvurusu: calculus zorunlu, fizik kuvvetle öneriliyor; matematik/fen öğretmeni tavsiyesi gerekli",
+        "QS profili Biomedical Engineering içeren çift derece programlarını (Mechanical/Biomedical ve Civil & Environmental/Biomedical) listeliyor; bağımsız BME major'ının tekil sayfası bu turda ayrıca açılmadı"
+      ],
+      "official_program_url": "https://pratt.duke.edu/academics/departments/bme/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology (B.A./B.S.) — Cell and Molecular, Genetics, Genomics, Biochemistry konsantrasyonları dahil",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Trinity başvurusu; Biology B.A. ve B.S. programları çok sayıda konsantrasyonla QS profilinde listeleniyor (Cell and Molecular, Genetics, Genomics, Biochemistry, Ecology, Neurobiology vb.)",
+        "Bölüm bazlı ayrı kabul şartı yayımlanmıyor"
+      ],
+      "official_program_url": "https://biology.duke.edu/undergraduate/majors-minor"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Accelerated Bachelor of Science in Nursing (ABSN) — hızlandırılmış hemşirelik lisansı",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (hızlandırılmış)",
+      "duration_years": "UNVERIFIED",
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "QS profili Accelerated Bachelor of Science in Nursing programını listeliyor; hızlandırılmış programların hedef kitlesi ve ön şartları (önceki derece vb.) bu turda tekil sayfadan doğrulanamadı (UNVERIFIED)",
+        "Doğrudan lisans tıp (MD) programı yok: School of Medicine lisansüstü düzeydedir. Pre-med hazırlığı Biology vb. Trinity major'larıyla yürütülebilir; bu lisans tıp kabulü değildir"
+      ],
+      "official_program_url": "https://pratt.duke.edu/academics/undergrad/majors-minors/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics (B.A. ve B.S.) — Trinity College; Public Policy Studies — Sanford School of Public Policy",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Trinity/Sanford başvurusu bağlamında değerlendirme; lisans işletme major'ı yok (Fuqua School of Business lisansüstü MBA düzeyindedir) — ekonomi yolu Trinity Economics ve Sanford Public Policy üzerinden yürüyor",
+        "QS profili Economics B.A. ve B.S. ile Public Policy Studies (Economic Policy ve Health Policy track'leri) programlarını listeliyor",
+        "Bölüm bazlı lise şartı yayımlanmıyor; ekonomi için calculus hazırlığı Pratt'taki kadar zorunlu değil (Trinity'de calculus şartı resmi sayfada belirtilmiyor)"
+      ],
+      "official_program_url": "https://econ.duke.edu/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science ve International Comparative Studies (Trinity College); Public Policy Studies (Sanford)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Lisans hukuku yok (Duke Law School lisansüstü JD düzeyindedir); hukuk/siyaset yolu Political Science, International Comparative Studies ve Sanford Public Policy Studies üzerinden",
+        "QS profili International Comparative Studies B.A. programını doğruluyor; Political Science tekil sayfası bu turda ayrıca açılmadı (detay UNVERIFIED)"
+      ],
+      "official_program_url": "https://sanford.duke.edu/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology (B.A./B.S.) ve Neuroscience (B.A.) — Trinity College",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Trinity başvurusu; QS profili Psychology B.A. ve B.S. ile Neuroscience B.A. programlarını listeliyor",
+        "Bilişsel/sinirbilim kesişimi Neuroscience ve Biology konsantrasyonlarıyla (Neurobiology) desteklenebiliyor"
+      ],
+      "official_program_url": "https://trinity.duke.edu/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English (B.A.), History (B.A.) ve Theater Studies (B.A.) — Trinity College",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Trinity başvurusu; QS profili English, History ve Theater Studies (Acting, Critical Studies, Dramaturgy and Directing track'leri) programlarını listeliyor",
+        "Tiyatro/sinema alanında uygulama hedefleyen aday isteğe bağlı Arts Supplement (SlideRoom) gönderebiliyor",
+        "Bölüm bazlı ayrı şart yayımlanmıyor"
+      ],
+      "official_program_url": "https://trinity.duke.edu/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (uluslararası öğrenciler için ayrı başvuru yok; aynı Common Application/QuestBridge süreci ve aynı test politikası geçerli — resmi First-Year sayfası)",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "hayır (uluslararası adaylarda ek foundation şartı belirtilmiyor; resmi lise transkripti doğrudan okuldan gönderiliyor)",
+    "minimum_gpa_percent": null,
+    "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamında) ile doğrudan başvuru: belgeler okul tarafından doğrudan gönderilmeli; transkript İngilizce değilse resmi çeviri/hizmet, EducationUSA danışmanı veya okul yetkilisi çevirisi + orijinal belge birlikte sunuluyor. Öğrenciler 100'den fazla ülkeden geliyor ve uluslararası başvuru ayrı değil. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional — AP/IB skorları aday isterse değerlendiriliyor; test-optional politika kapsamında SAT/ACT göndermemek dezavantaj değil. AP Assignment: skorlar dosyada varsa opt-out edilse bile AP/IB skorları bastırılmıyor (resmi sayfa)",
+    "min_ap_count": "AP kotası yok",
+    "min_ap_scores": "Kredi için tabloya göre değişiyor (aşağıdaki not); genel kabul minimumu yok. Calculus AB yalnızca 5 ile kredi; BC 4→MATH 21, 5→MATH 21+22",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu AP yok; AP CS A 4-5 → COMPSCI 101L kredisi (Registrar tablosu)"
+      ],
+      "core_engineering": [
+        "Calculus (Pratt başvurusu için lise calculus zorunlu); kredide AP Calculus AB yalnızca 5 ile, BC 4 veya 5 ile MATH 21/22 kredisi veriyor; AP Physics C 4-5 → PHYSICS 25/26, algebra-based Phys1&2 kabul edilmiyor"
+      ],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [
+        "Calculus (Pratt için lise calculus zorunlu; fizik kuvvetle önerili); AP Chemistry 4→CHEM20/5→CHEM21, AP Biology 4→BIO20/5→BIO21"
+      ],
+      "molecular_compbio": [
+        "Zorunlu AP yok; AP Biology 4→BIOLOGY 20, 5→BIOLOGY 21; AP Chemistry 4→CHEM 20, 5→CHEM 21"
+      ],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research Registrar AP tablosunda YER ALMIYOR (2026-27 incoming tablosu) — kredi/placement verilmiyor; çekirdek AP sayısına girip girmediği bu tablodan pozitif kanıtlanamıyor",
+      "AP Economics: Macroeconomics ve Microeconomics 'Not accepted' olarak tabloda işaretli",
+      "AP Physics 1 & 2 (Algebra-Based) 'Not accepted'; Human Geography 'Not accepted'",
+      "Self-reported AP skorları kredi için uygun DEĞİL — puanlar College Board'dan doğrudan Registrar'a (Duke kodu 5156) gönderilmeli"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Duke Registrar 2026-2027 incoming tablosu (registrar.duke.edu/student-resources/advanced-placement-credit): AP Calculus AB 5→MATH 21 (sonraki MATH 122L/112L); AP Calculus BC 4→MATH 21, BC 5→MATH 21+22 (sonraki MATH 202/212/218/221); AP Physics C Mechanics 4 veya 5→PHYSICS 25, Electricity & Magnetism 4 veya 5→PHYSICS 26 (sonraki ders bölüm danışmanlığıyla); AP Chemistry 4→CHEM 20, 5→CHEM 21; AP Biology 4→BIOLOGY 20, 5→BIOLOGY 21 (ikisi de BIOLOGY 201L/202L'ye ilerletiyor); AP Computer Science A 4 veya 5→COMPSCI 101L (sonra COMPSCI 201); AP Computer Science Principles 5→COMPSCI 20 (herhangi CS dersi); AP Statistics 5→STA 20; AP Psychology 5→PSY 11; AP English Language 4/5 ve English Literature 4/5 kredi veriyor. AP Seminar/AP Research tabloda yok (kredi yok). Puanlar College Board'dan doğrudan Registrar'a gönderilmeli (kod 5156), self-reported skorlar kredi için kullanılmıyor; puanlar ilk kayıt öncesi gönderilmeli (son tarih mezuniyet öncesi)."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-OPTIONAL (2026-2027 döngüsü): Duke resmi sayfaya göre birinci sınıf ve transfer adaylarında test-optional; skorsuz başvurmak dezavantaj değil. Skor gönderenlerde self-reported kabul; kayıt yaptıranlardan resmi skor isteniyor. SAT'te her bölümden en yüksek skor, ACT'te en yüksek bölüm skorlarından (single date + superscore) composite oluşturuluyor; essay zorunlu değil. ACT science bölümü özellikle STEM için teşvik ediliyor ama zorunlu değil. Son test tarihleri: ED için SAT 7 Kasım, ACT 17 Ekim; RD için SAT 5 Aralık, ACT 12 Aralık. Duke CEEB kodu 5156. AP/IB skorları da raporlanırsa değerlendiriliyor",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Özel giriş sınavı yok (test-optional)",
+        "modules_or_topics": "Duke kendi giriş sınavını uygulamıyor; SAT/ACT/AP/IB skorları isteğe bağlı",
+        "test_dates": "ED: SAT 7 Kasım / ACT 17 Ekim son test; RD: SAT 5 Aralık / ACT 12 Aralık son test",
+        "applies_to_programs": "Tüm lisans başvuruları (Trinity ve Pratt; uluslararası dahil)"
+      }
+    ],
+    "interview_required": "hayır (zorunlu değil) — mezun gönüllü alumni mülakatları kapasiteye göre sunuluyor, herkese verilemiyor; verilmemesi olumsuz değil. Uluslararası adaylarda InitialView mülakatları da değerlendiriliyor. Ayrıca yalnızca ABD liselerinde okuyanlara açık isteğe bağlı Glimpse videosu (60-90 sn, 22 USD; muafiyet var) ED 9 Kasım / RD 11 Ocak'a kadar"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Zorunlu değil ama öneriliyor: ana dili İngilizce olmayan veya İngilizce eğitim veren müfredatta olmayan adayların İngilizce yeterlilik testi alması tavsiye ediliyor (zorunlu değil, en yüksek skor kullanılıyor, sınavlar arasında tercih yok). Beklenen minimumlar (resmi sayfa): Cambridge C1/C2 180; Duolingo 130; IELTS 7; PTE Academic 70; TOEFL 21 Ocak 2026 öncesi testte 100, 21 Ocak 2026 ve sonrası yeni ölçekte 5.0",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": null,
+    "notes": "İngilizce eğitim veren özel Türk liseleri diploması bağlamında aday İngilizce müfredatta olduğu için test 'recommend but do not require' kategorisinde; yine de güçlü bir skor dosyayı destekleyebilir. Lisansta yerel dil şartı yok."
+  },
+  "application_process": {
+    "portal": "Common Application (veya uygun öğrenciler için QuestBridge) + Duke'a özgü kısa essay soruları; başvuruda Trinity veya Pratt seçimi yapılıyor",
+    "deadlines": [
+      {
+        "round": "Early Decision (ED) — bağlayıcı",
+        "date": "2 Kasım (2026-2027 döngüsü; kararlar Aralık ortası)",
+        "note": "ED Agreement; First Quarter notları 20 Kasım'a kadar (danışman, Common App Optional Report ile); son testler SAT 7 Kasım / ACT 17 Ekim; Glimpse 9 Kasım'a kadar; ek mali yardım belgeleri 15 Kasım. ED'de ihtiyaç bursu hesabı RD ile aynı; bazı durumlarda mali nedenle ED taahhüdünden muafiyet mümkün"
+      },
+      {
+        "round": "Regular Decision (RD)",
+        "date": "4 Ocak (kararlar Mart sonu/Nisan başı)",
+        "note": "Son testler SAT 5 Aralık / ACT 12 Aralık; Glimpse 11 Ocak'a kadar; Midyear Grade Report 15 Şubat"
+      },
+      {
+        "round": "Mali yardım (CSS Profile)",
+        "date": "ED: 3 Kasım öncelikli (sayfada ayrıca 2 Kasım başvurusu ile birlikte belirtiliyor); RD: 1 Şubat",
+        "note": "FAFSA yalnızca ABD vatandaşı/daímî oturumculara (uluslararası aday atlar); uluslararası adayda yabancı vergi formu + İngilizce işveren yazısı, orijinal + çeviri + USD karşılığı (IDOC üzerinden istenirse)"
+      },
+      {
+        "round": "Transfer",
+        "date": "15 Mart (kararlar Mayıs ortası; reply 1 Haziran)",
+        "note": "Duke Transfer veya Coalition Application; test-optional"
+      }
+    ],
+    "reference_letters_count": "3 zorunlu mektup: 1 okul danışmanı (Secondary School Report) + 2 öğretmen (ana akademik derslerden, tercihen son iki yıl içinde). Pratt'ta en az biri matematik/fen öğretmeni. Ayrıca isteğe bağlı 1 kişisel tavsiye (işveren/mentor vb.)",
+    "essays_or_personal_statement": "Common App personal essay + Duke'a özgü zorunlu iki kısa essay (her biri 250 kelime): 'Why Duke?' ve 'Communities'; ayrıca üç seçenekten birine isteğe bağlı 250 kelimelik essay (Viewpoints and Experiences / Difference of Opinion / Something You Are Excited About)",
+    "portfolio_or_maker_supplement": "'Maker Portfolio' ayrı kanalı yok. Arts Supplement isteğe bağlı ve yalnızca Duke'da sanatsal faaliyeti sürdürmeyi planlayanlar için: SlideRoom üzerinden, yılda bir supplement (sinematik sanatlar, dans, müzik, fotoğraf, tiyatro veya görsel sanatlar); lise düzeyini aşan bağlılık kanıtı bekleniyor. Ayrı resume/research abstract kabul edilmiyor (ek bilgiler Additional Information'a)",
+    "required_documents_checklist": [
+      "Common Application (veya uygun öğrencilerde QuestBridge) — Trinity veya Pratt seçimiyle; $85 başvuru ücreti veya ücret muafiyeti",
+      "Duke'a özgü zorunlu iki kısa essay (Why Duke 250 kelime + Communities 250 kelime) + isteğe bağlı üçüncü 250 kelimelik essay (üç seçenekten biri); Glimpse videosu yalnızca ABD liseleri için (ED 9 Kasım / RD 11 Ocak, 22 USD)",
+      "Lise transkripti (resmi; okul/danışman tarafından doğrudan) — ED'de First Quarter notları 20 Kasım'a kadar; RD'de Midyear Grade Report 15 Şubat; kayıt sonrası Final Report",
+      "Secondary School Report + danışman tavsiyesi (1 mektup)",
+      "2 öğretmen tavsiyesi (ana akademik derslerden; Pratt'ta en az biri matematik/fen öğretmeni) — toplam 3 zorunlu mektup; isteğe bağlı 1 kişisel öneri (işveren/mentor)",
+      "İsteğe bağlı: SAT/ACT skorları (test-optional; self-reported kabul, kayıt sonrası resmi; son testler ED SAT 7 Kasım/ACT 17 Ekim, RD SAT 5 Aralık/ACT 12 Aralık), AP/IB skorları (raporlanırsa değerlendiriliyor; dosyada varsa bastırılamıyor), İngilizce yeterlilik (önerilir, zorunlu değil; IELTS 7/TOEFL 100 vb. beklenen minimumlar)",
+      "İsteğe bağlı Arts Supplement (yalnızca Duke'da sanata devam edecek adaylar; SlideRoom, yılda 1 supplement — cinematic arts/dance/music/photography/theater/visual arts)",
+      "Mali yardım için: CSS Profile (ED 3 Kasım / RD 1 Şubat; uluslararası aday FAFSA'yı atlar) + istenirse IDOC ile yabancı vergi formu ve İngilizce işveren yazısı (orijinal+çeviri+USD); uluslararası adayda başvuruda aid-interest kutusu işaretlenmeli",
+      "Kabul sonrası: AP/IB resmi puanları College Board'dan doğrudan Registrar'a (kod 5156) — self-reported puanlar kredi için kullanılmıyor"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "Sayfada yayımlı tahmini: harç 70.265 USD/yıl + tahmini ücretler 2.907 USD (toplam tahmini budżet 98.549 USD: yurt 10.910 + yemek 10.075 + kitap 536 + kişisel 3.274 + ulaşım (yurt içi) 582 dahil). Resmi 2026-27 COA baharda ilan edildikçe yardım tahminleri güncelleniyor (resmi sayfa notu)",
+    "annual_tuition_eu": "ABD/AB ayrımı yok: aynı liste fiyatı (yukarıdaki tahmini toplam 98.549 USD)",
+    "estimated_annual_living_cost": "Harç dışı kalemler: ücretler 2.907 + yurt 10.910 + yemek 10.075 + kitap 536 + kişisel 3.274 + ulaşım 582 (yurt içi adrese göre değişir) = 28.284 USD/yıl",
+    "visa_blocked_account_or_proof": "F-1 vizesi için eğitim giderlerini karşılama kanıtı + I-20 (Certificate of Eligibility) gerekli; I-20 yalnızca kabul teklifi kabul edildikten ve Certificate of Financial Responsibility tamamlandıktan sonra düzenleniyor (resmi sayfa). Sayısal bloke hesap tutarı bu turda yayımlanmamış (UNVERIFIED tutar)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Need-based financial aid (uluslararası adaylar — ayrı ve daha seçici havuz)",
+        "coverage": "Kritik kural (resmi sayfa): yabancı vatandaşlar ihtiyaç bursuna yalnızca ilk başvurusuyla birlikte başvurursa herhangi bir noktada uygun olabiliyor; 'no financial aid interest' ile kabul edilen uluslararası öğrenci lisans öğrenimi boyunca hiç yardım başvurusunda bulunamıyor. Yardım isteğiyle başvuran uluslararası adaylar ayrı kabul havuzunda değerlendiriliyor ve bu havuzda kabul oranı genellikle genel oranın yarısından az. ABD vatandaşları/uygun göçmen olmayanlarda ise yardım başvurusu kabulü olumsuz etkilemiyor (need-blind beyanı). Duke uluslararası adaylara dört yıllık yardım ödülü veriyor; tamamlanınca otomatik yenileniyor (öğrencinin varışta zorunlu mali yardım oturumuna katılması gerekiyor). Lisans öğrencilerinin %50'si yardım alıyor; öğrencilerin %75'i borçsuz mezun oluyor. Yabancı vatandaş için CSS Profile ED'de 3 Kasım, RD'de 1 Şubat; IDOC istenirse yabancı vergi formu + iki ebeveynin işvereninden İngilizce gelir yazısı (orijinal+çeviri+USD) veya self-employed/non-filer formu",
+        "criteria": "Başvuruda 'financial aid interest' kutusu işaretlenmeli (yanlış işaretlendiyse Admissions'a başvurup düzeltilebilir); CSS Profile (FAFSA uluslararası aday tarafından atlanır); ek belgeler College Board IDOC ile",
+        "deadline": "CSS Profile: ED 3 Kasım / RD 1 Şubat (2026-27); ek belgeler ED'de 15 Kasım'a kadar"
+      },
+      {
+        "name": "Merit scholarships (tüm adaylar otomatik değerlendirilir)",
+        "coverage": "Sınırlı sayıda merit bursu için tüm Duke adayları otomatik değerlendiriliyor; ihtiyaç bursu başvurusu merit seçimini olumsuz etkilemiyor (resmi sayfa). Tutar/kriter detayları bu turda UNVERIFIED (University Scholars and Fellows sayfası ayrıca açılmalıdır)",
+        "criteria": "Otomatik değerlendirme (ayrı başvuru yok)",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Profesyonel okullar (Law JD, Fuqua MBA, Medicine MD, Sanford MPP) lisansüstü düzeydedir; otomatik geçiş yok.",
+  "fit_by_field": {
+    "cs_software": "Computer Science B.A./B.S. (Trinity); Pratt ECE içindeki Computer Engineering track'leriyle kesişim mümkün. AP/IB skorları raporlanırsa değerlendiriliyor (kredi detayları UNVERIFIED).",
+    "core_engineering": "Pratt B.S.E.: Mechanical, ECE, Civil, Environmental Engineering. Pratt başvurusu için lise calculus zorunlu, fizik kuvvetle öneriliyor ve matematik/fen öğretmeni tavsiyesi gerekli — bu, dosyanın en somut alan şartıdır.",
+    "design_3d_modeling": "Art History with a Concentration in Architecture (mimarlık) ve Visual Arts (görsel üretim) Trinity çatısında; isteğe bağlı SlideRoom Arts Supplement yalnızca Duke'da sanata devam edecek adaylar için. Endüstriyel ürün tasarımı major'ı yok.",
+    "biomedical_bioeng": "Pratt Biomedical Engineering (B.S.E.); calculus zorunluluğu ve fizik önerisi geçerli. QS çift-derece listeleri BME varlığını doğruluyor.",
+    "molecular_compbio": "Biology B.A./B.S. konsantrasyonları (Cell and Molecular, Genetics, Genomics, Biochemistry, Neurobiology vb.) — Duke'un en geniş lisans konsantrasyon setlerinden biri.",
+    "medicine_health": "Doğrudan lisans tıp yok; Accelerated BSN (QS listesinde) sağlık bilimleri lisans kapısı olarak var ancak hedef kitlesi/ön şartları UNVERIFIED. Pre-med yolu Biology ve ilgili Trinity major'larıyla yürütülebilir.",
+    "econ_business_finance": "Economics B.A./B.S. (Trinity) ve Public Policy Studies (Sanford; Economic Policy track'i dahil). Fuqua lisans işletmesi sunmuyor; başvuru Trinity/Pratt düzeyinde yapılıyor, major sonra seçiliyor.",
+    "law_ir_politics": "Political Science, International Comparative Studies (B.A., QS doğrulandı) ve Sanford Public Policy Studies; lisans hukuku yok (JD lisansüstü).",
+    "psychology_cogsci": "Psychology B.A./B.S. ve Neuroscience B.A. (QS doğrulandı); Biology Neurobiology konsantrasyonuyla sinirbilim kesişimi geniş.",
+    "humanities_arts_media": "English, History, Theater Studies (Acting/Critical/Dramaturgy track'leri), Music, Visual Arts, Art History — Trinity beşeri/sanat yelpazesi geniş; isteğe bağlı Arts Supplement SlideRoom üzerinden."
+  },
+  "general_notes": {
+    "advantages": [
+      "Test-optional 2026-27: SAT/ACT göndermemek dezavantaj değil; self-reported kabul, AP/IB de raporlanırsa değerlendiriliyor",
+      "İngilizce yeterlilik 'recommend but do not require': İngilizce eğitim veren özel Türk liseleri diploması bağlamında aday muafiyet kategorisinde; istenirse minimumlar açık (IELTS 7, TOEFL 100/5.0 yeni ölçek, Duolingo 130, PTE 70, Cambridge 180)",
+      "Pratt şartı net: calculus zorunlu + fizik önerili + math/science tavsiyesi — mühendislik hedefi L11'de AP Calculus/fizik ile karşılanabilir",
+      "Uluslararası yardımı dört yıllık ve otomatik yenileniyor; merit bursları tüm başvuruculara otomatik değerlendiriliyor (yardım başvurusu merit'i etkilemiyor)",
+      "Maliyet şeffaf: tahmini toplam 98.549 USD yayımlanmış; lisans öğrencilerinin %50'si yardım alıyor, %75'i borçsuz mezun oluyor",
+      "Aday isterse Glimpse videosu/InitialView/alumni mülakatı gibi opsiyonel kanıt kanalları var (Glimpse yalnızca ABD liseleri için)"
+    ],
+    "risks_and_traps": [
+      "Uluslararası need-aware havuz: yardım isteyen yabancı vatandaşlar ayrı ve daha seçici havuzda (kabul oranı genelin yarısından azı); 'aid interest' işaretlenmeden kabul edilen uluslararası öğrenci dört yıl boyunca hiç yardım alamıyor — başvuru anındaki bu tek kutucuk kritik tuzaktır",
+      "ED bağlayıcı: ED'de kabul, diğer başvuruların geri çekilmesi anlamına gelir; ancak Duke ED'de mali yetersizlikte salıverme (release) imkânını belirtiyor — yine de ED kararı aile bütçe incelemesiyle verilmelidir",
+      "Test-optional ama boşluk değil: AP/IB skorları dosyada varsa opt-out ile bastırılamıyor; zayıf AP skorları dosyada kalır — hangi skorların raporlanacağı önceden düşünülmelidir",
+      "Pratt calculus şartı: sonradan eklenemez; L11-L12 ders planı Pratt hedefi için calculus (ve tercihen fizik) içermelidir",
+      "Toplam maliyet yüksek (tahmini ~98,5k USD/yıl); 2026-27 COA baharda güncellenir — yardım tahminleri bu güncellemeyle değişebilir",
+      "Arts Supplement yalnızca Duke'da sanata devam edecek adaylar için ve yalnızca SlideRoom üzerinden; posta/e-posta ile gönderilen materyal kabul edilmiyor, ayrı resume/research abstract ise hiç kabul edilmiyor",
+      "Glimpse yalnızca ABD liselerinde okuyanlara açık (uluslararası aday için uygun değil); InitialView/alumni mülakatı kapasiteye bağlı ve verilmemesi olumsuz değil"
+    ],
+    "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: Duke 4 yıl İngilizce + en az 3'er yıl matematik, fen, dünya dili, sosyal bilimler ve yılda 5 akademik ders öneriyor. L11-L12'de AP Calculus BC + AP Physics (Pratt için calculus zorunlu, fizik kuvvetle önerili) + AP Chemistry/Biology/CS dengesi mühendislik, CS, biyomedikal ve moleküler alanları açık tutar; Trinity hedefleniyorsa AP yükü beşeri/sosyal alanlarla dengelenebilir. AP'ler kredi açısından sınırlı (Registrar değerlendirmesi kabul-sonrası; tablo UNVERIFIED) — kredi varsayımı yapılmamalı, ancak AP/IB skorları dosyaya girerse opt-out ile bastırılamıyor. (2) Testler: SAT/ACT test-optional; gönderilecekse self-reported yeterli, ED için son testler SAT 7 Kasım/ACT 17 Ekim, RD için 5/12 Aralık. (3) İngilizce: test zorunlu değil; İngilizce eğitim veren özel Türk liseleri bağlamında aday 'English-medium curriculum' muafiyetinde — yine de IELTS 7/TOEFL 100 bandında bir skor dosyayı güçlendirebilir (en yüksek skor kullanılıyor). (4) Tasarım/Sanat: Arts Supplement hedefleniyorsa lise düzeyini aşan çalışma ve SlideRoom hazırlığı erken başlamalı; supplement major şartı değil. (5) Finans: uluslararası aday için başvuruda aid-interest kutusu hayatidir — işaretlenmezse dört yıl boyunca yardım yok; CSS Profile ED 3 Kasım / RD 1 Şubat, yabancı vergi + çeviri/USD belgeleri IDOC'a hazır olmalıdır. Erken tur: ED bağlayıcıdır; aile bütçe incelemesi yapılmadan ED seçilmemelidir."
+  },
+  "verification_gaps": [
+    "QS by Subject mühendislik/CS sıralaması bu turda doğrulanmadı; QS genel 2026 #62 QS profilinden alındı",
+    "Biomedical Engineering bağımsız major'ının tekil sayfası ve Accelerated BSN'in hedef kitlesi/ön şartları bu turda açılamadı (UNVERIFIED)",
+    "Political Science tekil sayfası bu turda ayrıca açılmadı; program adı Trinity College yapısından biliniyor ancak içerik detayı UNVERIFIED",
+    "Mali yardım sayfasında ED CSS son tarihi 3 Kasım, Checklist sayfasında ED başvurusu 2 Kasım olarak veriliyor; fark sayfa içi tutarsızlıktan kaynaklanıyor — 2 Kasım başvuru + 3 Kasım CSS olarak dosyaya yazıldı",
+    "Merit burslarının tutar/kriter detayları (University Scholars and Fellows) bu turda açılamadı",
+    "2026-27 resmi Cost of Attendance baharda ilan edilecek; sayfadaki 98.549 USD tahmini bu turda yayımlı değer olarak kullanıldı",
+    "F-1 için sayısal bloke hesap tutarı Duke tarafından bu sayfalarda belirtilmiyor",
+    "AP Seminar/AP Research Registrar 2026-27 tablosunda yer almıyor; kredi verilmediği tablo yokluğundan çıkarıldı (ayrıca 'not accepted' diye tek tek işaretli değil)"
+  ],
+  "source_urls": [
+    "https://admissions.duke.edu/",
+    "https://admissions.duke.edu/checklist/",
+    "https://admissions.duke.edu/first-year-applicants/",
+    "https://admissions.duke.edu/financial-support/",
+    "https://admissions.duke.edu/academic-possibilities/",
+    "https://www.topuniversities.com/universities/duke-university",
+    "https://registrar.duke.edu/student-resources/advanced-placement-credit/",
+    "https://pratt.duke.edu/academics/undergrad/majors-minors/",
+    "https://pratt.duke.edu/academics/departments/bme/",
+    "https://www.cs.duke.edu/undergraduate/degrees",
+    "https://econ.duke.edu/",
+    "https://sanford.duke.edu/",
+    "https://trinity.duke.edu/",
+    "https://biology.duke.edu/undergraduate/majors-minor",
+    "https://www.cs.duke.edu/",
+    "https://pratt.duke.edu/"
+  ],
+  "verified_date": "2026-12-21"
+}

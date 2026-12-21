@@ -12631,6 +12631,608 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
     "verified_date": "2026-12-21"
   },
   {
+    "id": "uk_kcl",
+    "university_name": "King's College London (KCL)",
+    "country": "İngiltere",
+    "region": "UK",
+    "official_domain": "kcl.ac.uk",
+    "academic_year_checked": "2027 girişi, Eylül 2027 (2026-12-21 tarihinde resmi kurs sayfaları ve Contensis içerik kayıtları yayımlı döngü; UCAS eşit değerlendirme son tarihi 13 Ocak 2027 18:00)",
+    "qs_2026_overall": "#31 dünya / #5 İngiltere (KCL resmi haber sayfası, 19 Haziran 2025: 'King's has been named the 31st best university in the world and 5th best in the UK in the QS World University rankings 2026')",
+    "qs_2026_engineering_or_subject": "Alan sıraları: KCL kurs sayfalarında Nursing için 'world's #2 nursing school (QS 2026)' ibaresi var; CS/mühendislik/ekonomi alan sıraları bu turda ayrıca teyit edilmedi (UNVERIFIED)",
+    "programs": [
+      {
+        "field_category": "medicine_health",
+        "name": "MBBS Medicine",
+        "ucas_or_program_code": "A100",
+        "degree_type": "MBBS",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Chemistry ve Biology'den A; IB 38 puan veya HL üçlü toplamı 19",
+          "GCSE/IGCSE: English Language ve Mathematics 6/B (yurt dışı adaylardan eğitimdeki eşdeğerlik kanıtı bekleniyor)",
+          "UCAT ZORUNLU: başvurudan ÖNCE ve başvuru yılı içinde alınmış olmalı; kısa listeleme UCAT toplam skoru (SJT hariç) + GCSE + bağlamsal göstergelerle sıralama yapıyor, minimum eşik yayımlanmıyor; mülakatlara Aralık'tan itibaren rolling davet",
+          "Yaş şartı: 2. sınıfın başlamasından önce 18 yaşını doldurmak; Occupational Health temizliği ve adli kayıt kontrolü zorunlu",
+          "İngilizce yeterliliği: Band B (IELTS 7.0 genel, 6.5 alt skorlar)",
+          "Overseas ücret £60,200/yıl (resmi ugFees kaydı)",
+          "Mülakat var (rolling)"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/medicine-mbbs"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "BDS Dentistry",
+        "ucas_or_program_code": "A205",
+        "degree_type": "BDS",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Biology veya Chemistry'den A + Biology/Chemistry/Physics/Mathematics/Psychology'den birinden A (Mathematics kullanılıyorsa Further Mathematics üçüncü ders olamıyor); IB 38 puan veya HL toplamı 19",
+          "GCSE/IGCSE: English Language ve Mathematics 6/B",
+          "UCAT ZORUNLU (başvuru yılı içinde geçerli); kısa listede dört alt test ortalaması daha ağırlıklı ve SJT de dikkate alınıyor; eşik kura göre değişiyor",
+          "Koşulları Ağustos başına kadar belgeleyemeyecek adaylar sonraki döngüye yönlendiriliyor",
+          "İngilizce yeterliliği: Band B; Overseas ücret £66,800/yıl (resmi ugFees kaydı)",
+          "Mülakat var"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/dentistry-bds"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "MPharm Pharmacy",
+        "ucas_or_program_code": "B230",
+        "degree_type": "MPharm",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Chemistry A + Biology/Mathematics/Physics'ten birinden A; IB 36 puan veya HL toplamı 18",
+          "GCSE şartı: English Language ve Mathematics 6/B",
+          "UCAT yok; İngilizce yeterliliği Band B",
+          "Overseas ücret £40,600/yıl (resmi ugFees kaydı)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/pharmacy-mpharm"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "LLB Law (The Dickson Poon School of Law)",
+        "ucas_or_program_code": "M100",
+        "degree_type": "LLB",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA; bağlamsal teklif AAB; IB 38 puan veya HL üçlü toplamı 19",
+          "A-level kuralı: General Studies, Critical Thinking, Thinking Skills ve Global Perspectives kabul edilmiyor; EPQ değerlendirmenin hiçbir aşamasında dikkate alınmıyor; fen derslerinde pratik onay şartı",
+          "LNAT ZORUNLU: tüm adaylar (Home ve Overseas) LNAT'ı 31 Aralık'a kadar yapmış olmalı; LNAT'sız başvuru daha fazla değerlendirilmiyor; yalnız adayın ülkesinde LNAT merkezi yoksa bireysel muafiyet olası; LNAT hesabında King's seçilmeli",
+          "Yol yapısı: Year Abroad / Transnational Legal Studies / English Law & American Law (JD) / Hong Kong Law / Singapore Exchange yollarına 2. sınıfta transfer başvurusu (garantili değil); English Law & French/German/Spanish Law (M121/M122/M123) ve Politics Philosophy & Law (LM21) ayrı UCAS girişi istiyor",
+          "İngilizce yeterliliği: Band B (IELTS 7.0/6.5); Overseas ücret £35,900/yıl + £2,000 depozito (resmi ugFees kaydı)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BA Politics",
+        "ucas_or_program_code": "L240",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA; bağlamsal teklif ABB; IB 36 puan veya HL toplamı 18",
+          "Ders şartı yok (no required subjects)",
+          "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl (resmi ugFees kaydı)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/politics-ba-bsc"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BA International Relations",
+        "ucas_or_program_code": "L250",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA; bağlamsal teklif ABB; IB 36 puan veya HL toplamı 18",
+          "Ders şartı yok",
+          "İngilizce yeterliliği: Band B; Overseas ücret £35,900/yıl (resmi ugFees kaydı)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/international-relations-ba"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BA/BSc Philosophy, Politics and Economics (PPE)",
+        "ucas_or_program_code": "L0V0",
+        "degree_type": "BA/BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA; bağlamsal teklif AAB; IB 38 puan veya HL toplamı 19",
+          "Ders şartı yok (no required subjects)",
+          "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl (resmi ugFees kaydı)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-ba-bsc"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "BSc Psychology",
+        "ucas_or_program_code": "C800",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Biology/Chemistry/Mathematics/Physics/Psychology'den birinden A; bağlamsal teklif AAB",
+          "IB 38 puan veya HL toplamı 19",
+          "GCSE şartı: Mathematics 6/B (yurt dışı adaylardan eğitimdeki eşdeğerlik kanıtı)",
+          "İngilizce yeterliliği: Band B; Overseas ücret £45,400/yıl (resmi ugFees kaydı)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "BSc Neuroscience",
+        "ucas_or_program_code": "B140",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Biology ve Chemistry'den A; bağlamsal teklif AAC; IB 36 puan veya HL toplamı 18",
+          "İngilizce yeterliliği: Band D (IELTS 6.5/6.0); Overseas ücret £42,900/yıl (resmi ugFees kaydı)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-bsc"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Economics",
+        "ucas_or_program_code": "L100",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A; bağlamsal teklif AAB; IB 38 puan veya HL toplamı 19",
+          "TMUA yok (KCL ekonomide konu sınavı istemiyor)",
+          "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl (resmi ugFees kaydı)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/economics-bsc"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Economics and Management",
+        "ucas_or_program_code": "LN12",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics A + Humanities/Social Science dersinden A (Modern Languages hariç); bağlamsal teklif AAB; IB 38/19",
+          "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/economics-and-management-bsc"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Business Management",
+        "ucas_or_program_code": "N200",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Humanities/Social Science dersinden A (Modern Languages hariç); bağlamsal teklif AAB; IB 38/19",
+          "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/business-management-bsc"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BSc Computer Science",
+        "ucas_or_program_code": "G400",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*A*A, Mathematics veya Further Mathematics'ten A; bağlamsal teklif AAA; IB 39 puan veya HL toplamı 20",
+          "Tercih edilen dersler: Computing/Computer Science",
+          "İngilizce yeterliliği: Band D (IELTS 6.5/6.0 - fen/matematik fakültesi bandı)",
+          "Giriş sınavı (TMUA vb.) yok; mülakat yok",
+          "Overseas ücret £42,900/yıl (resmi ugFees kaydı)"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "MSci Computer Science",
+        "ucas_or_program_code": "G404",
+        "degree_type": "MSci",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*A*A, Mathematics veya Further Mathematics A; bağlamsal teklif AAA; IB 39/20",
+          "İngilizce yeterliliği: Band D; Overseas ücret £42,900/yıl",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-msci"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BSc Artificial Intelligence",
+        "ucas_or_program_code": "G700",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*A*A, Mathematics veya Further Mathematics A; bağlamsal teklif AAA; IB 39/20",
+          "İngilizce yeterliliği: Band D; Overseas ücret £42,900/yıl",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-bsc"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "BEng General Engineering",
+        "ucas_or_program_code": "H100",
+        "degree_type": "BEng",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Mathematics'ten A; bağlamsal teklif ABB; IB 36 puan veya HL toplamı 18",
+          "İngilizce yeterliliği: Band B (KCL'in mühendislik istisnası - Electronic ve General Engineering Band B'dir); fen derslerinde pratik onay şartı",
+          "KCL'de Mechanical/Aerospace/Civil lisansı yok; mühendislik yelpazesi General + Electronic + Biomedical + Robotics",
+          "Mülakat ve giriş sınavı yok",
+          "Overseas ücret £40,600/yıl (resmi ugFees kaydı)"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/general-engineering-beng"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "BEng Electronic Engineering",
+        "ucas_or_program_code": "H610",
+        "degree_type": "BEng",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Mathematics'ten A; bağlamsal teklif ABB; IB 36/18",
+          "İngilizce yeterliliği: Band B; Overseas ücret £40,600/yıl",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/electronic-engineering-beng"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "BEng Biomedical Engineering",
+        "ucas_or_program_code": "H160",
+        "degree_type": "BEng",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Mathematics A + Biology/Chemistry/Computer Science/Further Mathematics/Physics'ten birinden A; bağlamsal teklif AAC; IB 36/18",
+          "İngilizce yeterliliği: Band D; Overseas ücret bu turda ugFees kaydında boş geldi (UNVERIFIED)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-engineering-beng"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "BSc Biochemistry",
+        "ucas_or_program_code": "C700",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Biology ve Chemistry'den A; bağlamsal teklif AAC; IB 36/18",
+          "İngilizce yeterliliği: Band D; Overseas ücret £42,900/yıl",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/biochemistry-bsc"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "BSc Biomedical Science",
+        "ucas_or_program_code": "BC99",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Biology ve Chemistry'den A; bağlamsal teklif AAC; IB 36/18",
+          "İngilizce yeterliliği: Band D; Overseas ücret £42,900/yıl",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-science-bsc"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA English",
+        "ucas_or_program_code": "Q300",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, English Literature veya English Language and Literature'dan A; bağlamsal teklif ABB; IB 36/18",
+          "İngilizce yeterliliği: Band B; Overseas ücret £30,750/yıl",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/english-ba"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA History",
+        "ucas_or_program_code": "V100",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA (ders şartı listelenmedi); bağlamsal teklif ABB; IB 36/18",
+          "İngilizce yeterliliği: Band B; Overseas ücret £30,750/yıl",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/history-ba"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA Culture, Media & Creative Industries",
+        "ucas_or_program_code": null,
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA; bağlamsal teklif ABB; IB 36/18",
+          "A-level'da essay temelli veya yaratıcı temelli bir ders alınıyor olmalı (resmi şart metni)",
+          "İngilizce yeterliliği: Band B; Overseas ücret £30,750/yıl",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.kcl.ac.uk/study/undergraduate/courses/culture-media-creative-industries-ba"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "UNVERIFIED - KCL'in Türkiye için yayımlanmış lisans eşdeğerlik tablosu bu turda resmi kaynaklardan okunamadı; uluslararası nitelik şartları online prospectus'un JS ile yüklenen ülke dropdown'ında yer alıyor. Açıkça doğrulanabilen giriş yolları: GCE A-Levels, IB, ve AP/College Board rotası (giriş şartları sayfası). Türk Lise Diploması ile AP kombinasyonu için ayrı bir tanım yayımlanmamış; başvuru öncesi King's Advisors'a yazılı sorulmalı",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "not_accepted_for_tr - KCL giriş şartları sayfası hazırlık yollarını şöyle sınırlıyor: UK tabanlı foundation programları vaka bazında değerlendiriliyor; entegre Year 0 kursları, UK DIŞINDAKİ foundation programları ve Kaplan programları KABUL EDİLMİYOR. Yani Türkiye'deki hazırlık yılları ile KCL'ye giriş yolu kapalı görünüyor (resmi metin)",
+      "minimum_gpa_percent": null,
+      "details": "Doğrulanabilen kurallar: (1) A-level olmayan adaylar için AP rotası (aşağıda ap_requirements); (2) GCSE eşdeğerliği: yurt dışında okuyan adaylardan GCSE/IGCSE beklenmiyor ancak 'international equivalents can also be considered and we will look for evidence of equivalency in your studies' - Türk lise notlarının bu eşdeğerlik değerlendirmesine gireceği yazılıyor ama tablo yok; (3) A-level kabul kuralları: General Studies/Critical Thinking/Thinking Skills/Global Perspectives yok, EPQ yok, fen pratik onayı şart; (4) erken sınav (normal dönem dışı) alınan notlar tercih edilmeyebiliyor; (5) tekrar sınav (resit) politikası kurs bazında. İngilizce eğitim veren özel Türk liselerinden mezun olan adaylar için dil muafiyeti yoktur (KCL muafiyeti yalnız majority English-speaking ülke vatandaşlığı + o ülkede lise niteliği kombinasyonuna tanır) - test şartı kuralı tüm Türk adayları için geçerli."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_as_international_qualification - KCL giriş şartları sayfası AP/ACT/SAT rotasını resmi olarak iki yolda tanımlıyor: Route 1 (AP + Honors/Dual Enrolment + ACT/SAT kombinasyonu; AP sunmayan ABD okulları için Honors/Dual Enrolment sütunu var) ve Route 2 (yalnız AP). Türk lise diploması + AP kombinasyonu için ayrı tablo yok (UNVERIFIED)",
+      "min_ap_count": "Doğrulanmış referans satırlar: en üst bant (A*A*A*) için 5 AP (tümü 5) Route 2 kuralı; Route 1 örneğinde A*A*A* için 3 AP 5 + ACT 31 veya SAT 1440 (Maths 620 / R&W 650). Tam band tablosunun tüm satırları resmi giriş şartları sayfasındaki ABD bölümünde yer alıyor (bu turda satır satır çıkarılmadı - UNVERIFIED)",
+      "min_ap_scores": "Route 2 üst bant: 5,5,5,5,5; Route 1 örneği: 3 AP 5. Alt bantların skorları tam tablodan teyit edilmedi (UNVERIFIED)",
+      "ap_calc_ab_accepted": false,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Matematik şartı olan programlarda (CS dahil) 'Calculus BC needed for maths requirements' - AP Calculus BC şart; AB yeterli değil"
+        ],
+        "core_engineering": [
+          "Matematik şartı için AP Calculus BC; fizik şartı için 'Physics C required for physics' (giriş şartları sayfası)"
+        ],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [
+          "Biomedical Engineering Mathematics + ikinci fen şartı: Calculus BC + (fen AP'si; Physics C fizik için gerekli)"
+        ],
+        "molecular_compbio": [
+          "Biochemistry/Biomedical Science Biology+Chemistry A şartı: AP Biology ve AP Chemistry beklenen karşılıklar (resmi AP eşdeğerlik listesi yayımlanmamış - UNVERIFIED)"
+        ],
+        "medicine_health": [
+          "MBBS Chemistry+Biology A şartı: AP karşılığı resmi olarak listelenmemiş (UNVERIFIED); UCAT AP'den bağımsız zorunlu"
+        ],
+        "econ_business_finance": [
+          "Economics Mathematics A şartı: AP Calculus BC"
+        ],
+        "law_ir_politics": [
+          "LLB, Politics, IR ve PPE'de ders şartı yok; LNAT AP'den bağımsız LLB için zorunlu"
+        ],
+        "psychology_cogsci": [
+          "Psychology'de fen şartı (Bio/Chem/Maths/Phys/Psych'ten A): AP Biology/Chemistry/Calculus/Physics beklenen karşılıklar (UNVERIFIED)"
+        ],
+        "humanities_arts_media": [
+          "English'te English Literature A şartı: AP English Literature/Language karşılığı resmi olarak yazılmamış (UNVERIFIED)"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Research ve AP Seminar KABUL EDİLMİYOR (giriş şartları sayfası: 'AP Research/Seminar not accepted')",
+        "A-level tarafında: General Studies, Critical Thinking, Thinking Skills, Global Perspectives ve EPQ kabul edilmiyor (AP'ye dolaylı kıyas için not)"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "UNVERIFIED - AP ile 1. sınıf ders muafiyeti/kredisine dair KCL tablosu bu turda bulunamadı"
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "AP/College Board rotasında SAT/ACT, AP'lerin yerine geçen veya tamamlayan bileşen olarak Route 1'de tanımlı: doğrulanmış örnek A*A*A* için ACT 31 veya SAT 1440 (Maths 620 / Reading & Writing 650). Tam bant tablosu resmi giriş şartları sayfasında (bu turda satır satır çıkarılmadı - UNVERIFIED). Türk diploması rotası için SAT/ACT tanımı yok. İngilizce yeterliliği için SAT/ACT alternatifi KCL'in kabul edilen nitelikler listesinde görünmedi (UNVERIFIED)",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "UCAT (University Clinical Aptitude Test)",
+          "modules_or_topics": "Dört alt test + Situational Judgement; MBBS kısa listelemesinde yalnız toplam skor (alt testler ayrı değerlendirilmiyor, SJT hariç); BDS'de dört alt test ortalaması daha ağırlıklı ve SJT de dikkate alınıyor; her iki programda minimum eşik yayımlanmıyor, kura göre değişiyor",
+          "test_dates": "2026 döngüsü (ucat.ac.uk): kayıt 20 Mayıs 2026 14:00; rezervasyon 23 Haziran 2026 14:00; testler 13 Temmuz - 24 Eylül 2026; rezervasyon/kayıt kapanışı 16 Eylül 2026 15:00; sonuçlar Kasım başında üniversitelere iletiliyor; UCAT başvuru yılı içinde alınmış olmalı",
+          "applies_to_programs": "Zorunlu: MBBS Medicine (A100) ve BDS Dentistry (A205) - tüm adaylar"
+        },
+        {
+          "exam_name": "LNAT (Law National Admissions Test)",
+          "modules_or_topics": "Çoktan seçmeli + essay; KCL değerlendirme ağırlığı ayrıca yayımlanmıyor",
+          "test_dates": "Kayıtlar 1 Ağustos 2026'da açılıyor (lnat.ac.uk); KCL kuralı: LNAT 31 Aralık 2026'ya kadar YAPILMIŞ olmalı (UCAS 13 Ocak 2027'den önce); LNAT merkezinin olmadığı ülke adaylarına bireysel muafiyet olası; döngüde tek deneme; ücretler UK/EU £75, EU dışı £120 (lnat.ac.uk 2025-26 etiketi)",
+          "applies_to_programs": "Zorunlu: Law LLB (M100) - Home ve Overseas tüm adaylar"
+        }
+      ],
+      "interview_required": "Yalnız Tıp ve Diş: MBBS mülakatları Aralık'tan itibaren rolling davetle; BDS mülakatı benzer şekilde seçim sürecinde. Diğer tüm programlarda mülakat yok (resmi kurs kayıtları)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "KCL band sistemi (resmi İngilizce şartları sayfası): Band A: IELTS 7.5 genel/7.0 her beceri (yalnız Diş Hekimliği giriş programı); Band B: IELTS 7.0 genel/6.5 her beceri - bu dosyadaki çoğu program (Tıp, Diş, Hukuk, İşletme, Ekonomi, Psikoloji, Edebiyat, Tarih, CMCI, Social Science, Pharmacy, General/Electronic Engineering); Band D: IELTS 6.5 genel/6.0 her beceri - Natural, Mathematical & Engineering Sciences fakültesi (CS, MSci CS, AI, Biomedical Engineering, Neuroscience, Biochemistry, Biomedical Science, Mathematics). TOEFL iBT: 21 Ocak 2026 öncesi ölçek Band B 100 (W25, diğer 23), Band D 92 (W23, diğer 20); 21 Ocak 2026 sonrası yeni ölçek Band B 5.0 genel/4.5 her beceri, Band D 4.5 genel/4.0 her beceri. PTE: Band B 69/62, Band D 62/59. Cambridge: Band B 185/176, Band D 176/169. Duolingo KABUL EDİLMİYOR. Testler kurs başlangıcından itibaren 2 yıl geçerli; tek oturum kuralı; skorlar King's Apply portalına yüklenecek",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "Muafiyet yalnız majority English-speaking ülke vatandaşlarına ve o ülkede alınmış lise düzeyi 3. kademe niteleme kombinasyonuna tanınıyor (resmi sayfa); İngilizce eğitim dili tek başına muafiyet sağlamıyor - İngilizce eğitim veren özel Türk liselerinden gelen adaylar dahil test vermek zorunda. Okul niteliklerine dayalı alternatifler: GCSE English Language B/6, IB English A HL 4 / SL 5 (English B HL 5 / SL 7), IGCSE varyantları (6-7/A-B) 5 yıl geçerlilikle kabul ediliyor."
+    },
+    "application_process": {
+      "portal": "UCAS (KCL kurum kodu K60) + teklif sonrası belgeler için King's Apply portalı (İngilizce sonuçları King's Apply'a yükleme kuralı)",
+      "deadlines": [
+        {
+          "round": "UCAS eşit değerlendirme son tarihi",
+          "date": "13 Ocak 2027, 18:00 (UK)",
+          "note": "Çoğu kurs (ucas.com resmi)"
+        },
+        {
+          "round": "Tıp/Diş UCAS son tarihi",
+          "date": "15 Ekim 2026, 18:00",
+          "note": "MBBS A100 ve BDS A205 - UCAS kuralı (Oxford/Cambridge + çoğu tıp/diş); 5 tercihten en fazla 4 tıp/diş"
+        },
+        {
+          "round": "UCAT",
+          "date": "Kayıt 20 Mayıs 2026; testler 13 Temmuz - 24 Eylül 2026",
+          "note": "Başvurudan önce ve başvuru yılı içinde"
+        },
+        {
+          "round": "LNAT",
+          "date": "Kayıt 1 Ağustos 2026'dan itibaren; SINAV 31 ARALIK 2026'ya kadar",
+          "note": "Yalnız LLB; LNAT'ı 31 Aralık'tan sonra yapanın başvurusu değerlendirilmiyor"
+        },
+        {
+          "round": "İngilizce sonuç yükleme",
+          "date": "Teklifte belirtilen son tarihe kadar King's Apply'a",
+          "note": "Kargo/posta kabul edilmiyor"
+        },
+        {
+          "round": "Tıp/Diş koşul belgeleri",
+          "date": "Giriş yılı Ağustos başı",
+          "note": "BDS resmi metni: Ağustos başına kadar kanıtlanamayan aday sonraki döngüye yönlendiriliyor"
+        }
+      ],
+      "reference_letters_count": "1 akademik referans (UCAS standardı)",
+      "essays_or_personal_statement": "UCAS kişisel ifadesi; kurs kayıtlarında ek essay/form yok",
+      "portfolio_or_maker_supplement": "Yok - incelenen programlarda portfolyo/maker supplement şartı görünmüyor",
+      "required_documents_checklist": [
+        "UCAS başvurusu (K60) - tıp/diş 15 Ekim 2026, diğerleri 13 Ocak 2027",
+        "AP/College Board sonuç raporları (AP rotası) veya A-level/IB kanıtı; Türk Lise Diploması + AP kombinasyonu önceden King's Advisors'a yazılı sorulmalı",
+        "MBBS/BDS için UCAT sonucu (başvuru yılı)",
+        "LLB için LNAT sonucu (31 Aralık 2026'ya kadar sınav)",
+        "İngilizce yeterlilik (kursun bandına göre IELTS/TOEFL/PTE/Cambridge; Duolingo geçersiz)",
+        "GCSE eşdeğerlik kanıtı (Tıp/Diş/Psikoloji/Pharmacy'de Maths 6/B eşdeğeri)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2027 girişi overseas ücretleri (KCL resmi ugFees kayıtları; yıl etiketi API'de açık yazılmadığı için kayıt yılı teyidi gaps'te): £30,750 - BA English, BA History, BA Culture Media & Creative Industries; £35,900 - LLB Law, BA International Relations; £38,100 - BSc Mathematics; £40,600 - BSc Economics, Economics and Management, Business Management, General/Electronic Engineering, MPharm Pharmacy, BA Politics, PPE; £42,900 - BSc/MSci Computer Science, BSc AI, BSc Neuroscience, Biochemistry, Biomedical Science; £45,400 - BSc Psychology; £60,200 - MBBS Medicine; £66,800 - BDS Dentistry. Hepsi için £2,000 uluslararası depozito kuralı (Law kaydında görüldü)",
+      "annual_tuition_eu": "AB vatandaşları Brexit sonrası overseas ücret statüsünde; Home (£9,535 tavan bandı) yalnız UK nitelemeli öğrencilere",
+      "estimated_annual_living_cost": "UNVERIFIED - KCL'in resmi yaşam gideri tahmini sayfası bu turda okunamadı; UKVI vize kanıtı (Londra): £1,570/ay × 9 ay = £14,130 (gov.uk)",
+      "visa_blocked_account_or_proof": "£1,570/ay × 9 ay £14,130 + CAS'ta yazan 1 yıl harç; para 28 gün üst üste hesapta, dönem başvurudan sonraki 31 gün içinde bitmeli (gov.uk)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "KCL lisans bursları (genel durum)",
+          "coverage": "UNVERIFIED - KCL'in resmi fees-and-funding içerik listesinde (Contensis kayıtları) lisans düzeyinde uluslararası öğrencilere açık yayımlı büyük bir burs şeması görünmüyor; hardship fonları İngiltere'de ikamet eden öğrencilere yönelik. T.C. vatandaşlarına özel lisans bursu bulunamadı; King's Advisors / Student Funding'den yazılı teyit önerilir",
+          "criteria": "Overseas ücret statüsü (genel); burs yoksa tam kendi finansman",
+          "deadline": "UNVERIFIED"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": null,
+    "fit_by_field": {
+      "cs_software": "BSc Computer Science (G400), MSci Computer Science (G404), BSc Artificial Intelligence (G700) - üçü de A*A*A (Maths/FM A) ve Band D (en düşük dil şartı); giriş sınavı yok. KCL CS'nin ücreti £42,900. Ayrıca Robotics BEng programları resmi kurs listelerinde yer alıyor (bu turda sayfası açılmadı).",
+      "core_engineering": "BEng General Engineering (H100) ve BEng Electronic Engineering (H610) - AAA (Maths A), Band B istisnası. KCL'de Mechanical/Aerospace/Civil YOK; mühendislik kartı sınırlı. Biomedical Engineering (H160) mühendislik + tıp kesişimi.",
+      "design_3d_modeling": null,
+      "biomedical_bioeng": "BEng Biomedical Engineering (H160; AAA: Maths + Bio/Chem/CS/FM/Physics A; Band D). KCL'in biyomedikal mühendisliği imaging/teknoloji ağırlıklı; lisans üstü araştırma altyapısı geniş (resmi PGR kayıtları).",
+      "molecular_compbio": "BSc Biochemistry (C700) ve BSc Biomedical Science (BC99) - ikisi de AAA (Biology + Chemistry A), Band D, £42,900. Moleküler/genetik odaklı diğer kurslar (ör. Molecular Genetics) resmi band listesinde görünüyor (bu turda sayfası açılmadı).",
+      "medicine_health": "MBBS Medicine (A100; A*AA Chem+Bio; UCAT; £60,200; 18 yaş şartı 2. sınıf başı), BDS Dentistry (A205; A*AA; UCAT; £66,800; en yüksek ücret), MPharm Pharmacy (B230; AAA Chem + Bio/Maths/Phys; UCAT yok; 4 yıl). KCL tıp/diş uluslararası adaylar için de açık ancak kontenjan rekabeti yüksek.",
+      "econ_business_finance": "BSc Economics (L100; A*AA Maths A), Economics and Management (LN12; A*AA Maths + Sosyal/Humanities A), Business Management (N200; A*AA Humanities/Social Science A) - üçü Band B, £40,600. KCL Business School'da TMUA/ek sınav yok. Accounting and Finance lisansı ayrı kurs olarak bu turda açılamadı (404).",
+      "law_ir_politics": "LLB Law (M100; A*AA; LNAT 31 Aralık'a kadar zorunlu; £35,900; yurt dışı/çift derece yolları 2. sınıf transferiyle), BA Politics (L240; A*AA, ders şartsız), BA International Relations (L250; AAA, ders şartsız, £35,900), PPE (L0V0; A*AA, ders şartsız). Dickson Poon School of Law London mahkeme ekosisteminin yanında.",
+      "psychology_cogsci": "BSc Psychology (C800; A*AA + bir fen A; GCSE Maths 6/B; £45,400) ve BSc Neuroscience (B140; AAA Bio+Chem A; Band D). KCL IoPPN (psikiyatri/nörobilim) dünya çapında güçlü - lisans kartları bu iki program.",
+      "humanities_arts_media": "BA English (Q300; AAA English Lit A), BA History (V100; AAA), BA Culture, Media & Creative Industries (AAA + essay/yaratıcı ders; £30,750). Medya/kültür alanının lisans kartı CMCI; sanat/müzik lisansı yok."
+    },
+    "general_notes": {
+      "advantages": [
+        "QS 2026'da #31 (İngiltere #5) - Londra'nın merkezi kampüsleri ve tıp/hukuk/nörobilim markası",
+        "CS/AI hem A*A*A şartlı hem Band D (IELTS 6.5/6.0) - dil eşiği diğer üst kalibre okullardan düşük",
+        "Hukuk: Dickson Poon School of Law; LNAT kuralı net (31 Aralık) ve yurt dışı yollar 2. sınıf transferiyle açılıyor (ayrı UCAS girişi gerektiren çift dereceler hariç)",
+        "Politics, IR ve PPE ders şartsız - AP/fen konfigürasyonu esnek",
+        "UCAT tıp/dişte zorunlu ama minimum eşik yayımlamıyor; SJT MBBS'de sayılmıyor",
+        "Tıp/diş dışındaki programlarda mülakat yok; giriş sınavı yalnız LNAT/UCAT",
+        "Band sistemi şeffaf: her programın bant kaydı ve skor tablosu resmi sayfada yayımlı"
+      ],
+      "risks_and_traps": [
+        "Türkiye için yayımlanmış lisans eşdeğerlik tablosu yok (JS dropdown arkasında); Türk Lise Diploması + AP kombinasyonunun değerlendirme şekli yazılı teyit gerektiriyor",
+        "UK dışı foundation programları ve Kaplan programları KABUL EDİLMİYOR - Türkiye'de hazırlık yılı ile KCL yolu kapalı görünüyor",
+        "LLB'de LNAT'ı 31 Aralık'tan sonra yapan başvuruyu kaybediyor - LSE ile aynı sıkı kural",
+        "MBBS'te 2. sınıf başında 18 yaş şartı; UCAT sonuçları aynı yıl geçerli (önceki yıl alınan geçersiz)",
+        "İngilizce muafiyet yalnız majority English-speaking vatandaşlığına; İngilizce eğitim veren özel Türk liseleri muaf değil - IELTS 7.0/6.5 (Band B) yüksek",
+        "Overseas ücretler yüksek: tıp £60,200, diş £66,800; lisans düzeyinde uluslararası burs şeması resmi kaynaklarda görünmüyor",
+        "Ücret kayıtlarının giriş yılı etiketi API'de açık yazmıyor (2026/27 mi 2027/28 mi) - kabul öncesi teyit gerekiyor",
+        "Mechanical/Aerospace/Civil mühendislik, mimarlık/tasarım ve sanat/müzik lisansları yok - bu alanlar KCL'de kapalı",
+        "GCSE şartı (Tıp/Diş/Psikoloji/Pharmacy'de Maths 6/B) için uluslararası eşdeğerlik vaka bazında; Türk lise notlarıyla karşılama garantisi yok",
+        "KCL web sitesi hız sınırlaması uyguluyor: veri toplama 15-20 saniyelik aralıklarla yapıldı; alan sıraları (CS/müh/ekonomi QS Subject) bu turda teyit edilmedi"
+      ],
+      "rk_l11_l12_course_advice": "KCL hedefi için: (1) İngilizce bandını erken kapat - CS/AI/fen için Band D (6.5/6.0) ulaşılabilir, hukuk/tıp/ekonomi/psikoloji için Band B (7.0/6.5) planlı çalışılmalı; İngilizce eğitim veren özel Türk liselerinden mezuniyet tek başına muafiyet sağlamıyor; (2) hukuk hedefinde LNAT'ı L12'nin Ekim-Aralık penceresinde (mümkünse Kasım öncesi) tek denemede bitir; (3) tıp/diş hedefinde UCAT'ı başvuru yılı yazında (Temmuz-Eylül 2026 penceresi) al, 15 Ekim 2026 UCAS son tarihine 4 tıp/diş tercihiyle gir; (4) CS/AI için A*A*A hedefi lise ortalamasını çok yüksek tutmayı gerektirir - Matematik 12. sınıf notu kritik; AP rotasında Calculus BC şart; (5) Ekonomi (Maths A şartlı) vs Business Management (Humanities/Social Science A şartlı) ikili kartını AP dağılımına göre seç; (6) Politics/IR/PPE ders şartsız olduğundan essay temelli AP'ler (English, History, Government) kombinasyona güç katar; (7) biyofen rotasında Biochemistry/Biomedical Science için Biology+Chemistry ikilisini koru (neuroscience ve tıp da aynı ikiliyi istiyor); (8) mühendislik hedefin KCL'de yalnız General/Electronic/Biomedical ile sınırlı - Mechanical/Aero/Civil istiyorsan bu okul tek başına yeterli değil, kombinasyon planı yap."
+    },
+    "verification_gaps": [
+      "KCL'in Türkiye için lisans eşdeğerlik tablosu: online prospectus ülke dropdown'ı JS ile yüklendiğinden bu turda okunamadı; Türk Lise Diploması (tek başına veya AP ile) değerlendirme kuralları King's Advisors'tan yazılı teyit gerektiriyor",
+      "AP Route 1/Route 2 band tablosunun tam satırları (her A-level bant karşılığı) resmi sayfada var ama bu turda satır satır çıkarılmadı; yalnız üst bant ve örnek satırlar doğrulandı",
+      "AP ile ders muafiyeti/kredisi tablosu bulunamadı (UNVERIFIED)",
+      "Medicine (MBBS) ve Biochemistry/Biomedical Science gibi programlarda Chemistry/Biology şartının AP karşılıkları listelenmemiş",
+      "ugFees kayıtlarındaki ücretlerin giriş yılı etiketi (2026/27 vs 2027/28) API verisinde açık değil; kayıt yılı sabitleme kuralı teyit gerektiriyor",
+      "BEng Biomedical Engineering overseas ücreti API kaydında boş geldi (UNVERIFIED)",
+      "KCL'in resmi yıllık yaşam gideri tahmini bu turda okunamadı (UKVI £1,570/ay Londra kuralı doğrulandı)",
+      "Lisans düzeyinde uluslararası öğrenciye açık burs şeması resmi fees-and-funding içerik listesinde görünmedi (hardship fonları UK ikametli öğrencilere yönelik)",
+      "CS/mühendislik/ekonomi alanları için QS Subject 2026 sıraları teyit edilmedi (yalnız Nursing #2 ibaresi kurs sayfasında)",
+      "Accounting and Finance lisansı kurs sayfası 404 döndü; programın güncel adı/kodu teyit gerektiriyor",
+      "Robotics BEng gibi ek mühendislik programlarının sayfaları açılmadı (yalnız adları resmi listelerde görüldü)",
+      "UCAT kısa listeleme ağırlıkları ve mülakat oranı her döngüde değişebilir (resmi uyarı)",
+      "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+    ],
+    "source_urls": [
+      "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/entry-requirements",
+      "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+      "https://www.kcl.ac.uk/news/qs-kings-college-london-31st-world-rankings",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/medicine-mbbs",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/dentistry-bds",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/pharmacy-mpharm",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/economics-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/economics-and-management-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/business-management-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-msci",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/artificial-intelligence-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/general-engineering-beng",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/electronic-engineering-beng",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-engineering-beng",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/biochemistry-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-science-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/english-ba",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/history-ba",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/international-relations-ba",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/politics-ba-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/philosophy-politics-and-economics-ba-bsc",
+      "https://www.kcl.ac.uk/study/undergraduate/courses/culture-media-creative-industries-ba",
+      "https://www.kcl.ac.uk/political-economy/undergraduate/courses",
+      "https://www.ucat.ac.uk/about-ucat/ucat-test-dates/",
+      "https://www.lnat.ac.uk/",
+      "https://www.lnat.ac.uk/registration/dates-and-deadlines/",
+      "https://www.lnat.ac.uk/registration/paying-for-your-test/",
+      "https://www.ucas.com/undergraduate/applying-university/ucas-undergraduate-when-apply",
+      "https://www.gov.uk/student-visa/money"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
     "id": "uk_bristol",
     "university_name": "University of Bristol",
     "country": "İngiltere",
@@ -13788,6 +14390,2624 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://www.gov.uk/student-visa/money"
     ],
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "uk_ual",
+    "university_name": "University of the Arts London (UAL)",
+    "country": "İngiltere",
+    "region": "UK",
+    "official_domain": "arts.ac.uk",
+    "academic_year_checked": "2027 girişi, Eylül 2027 (2026-12-21 tarihinde resmi kurs sayfaları 'September 2027 entry' etiketiyle yayımlı; UCAS eşit değerlendirme son tarihi 13 Ocak 2027 18:00 GMT)",
+    "qs_2026_overall": "UNVERIFIED - UAL'in resmi sayfalarında (ana sayfa ve lisans study sayfası) bu turda QS genel sıralama ibaresi bulunamadı; UAL'in alan sıralaması için de resmi sayfa açılamadı",
+    "qs_2026_engineering_or_subject": "UNVERIFIED - UAL'in Art & Design alan sıralaması bu turda resmi bir UAL sayfasından teyit edilmedi",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "BSc (Hons) Computer Science",
+        "ucas_or_program_code": "I10F / I100",
+        "degree_type": "BSc (Hons)",
+        "duration_years": "3 (veya 4, opsiyonel foundation yılı)",
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level: BCC ve üzeri; BTEC Extended Diploma MMM; Access to HE Diploma 104 UCAS puanı; IB Diploma dahil eşdeğer uluslararası nitelikler (Year 0 giriş için A-level CC/BTEC MPP/64 puan)",
+          "GCSE: 3 ders 4/C üzeri; fen/matematik A-level'i yoksa GCSE Mathematics en az B/6",
+          "PORTFOLYO YOK: seçim kişisel ifade (UCAS 4.000 karakter) ve kod deneyimi değerlendirmesiyle",
+          "İngilizce: IELTS 6.0 genel, her beceride 5.5",
+          "Ücret: £10,050 (Home) / £31,510 (International, 2027 girişi); son tarih 13 Ocak 2027 18:00 GMT",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-computer-science"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BSc (Hons) Data Science and AI",
+        "ucas_or_program_code": "I2IF / I214",
+        "degree_type": "BSc (Hons)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level: BCC ve üzeri; BTEC MMM (tercihen Computer Science/ICT veya Design and Technology); Access 104 puan; IB dahil eşdeğer nitelikler",
+          "2027 girişi için 4 yıllık foundation varyantı AÇILMAYACAK (resmi uyarı); kurs 2027'den itibaren London College of Communication kampüsüne taşınyor",
+          "GCSE: 3 ders 4/C; fen/matematik A-level yoksa GCSE Mathematics B/6",
+          "Portfolyo yok - kişisel ifade ve kod deneyimi üzerinden seçim; IELTS 6.0/5.5",
+          "Ücret: £10,050 (Home) / £31,510 (International); son tarih 13 Ocak 2027 18:00 GMT",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-data-science-and-ai"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BSc (Hons) Creative Computing",
+        "ucas_or_program_code": "W299 / W29F",
+        "degree_type": "BSc (Hons)",
+        "duration_years": "3 (veya 4, opsiyonel foundation yılı)",
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level: BCC ve üzeri; veya Foundation Diploma Pass + bir A-level C+; BTEC MMM; Access 104 puan (Year 0: CC/MPP/64 puan + 3 GCSE)",
+          "Fen/matematik A-level yoksa GCSE Mathematics B/6",
+          "Portfolyo şartı listelenmedi - kişisel ifade ağırlıklı seçim; IELTS 6.0/5.5",
+          "Ücret: £10,050 / £31,510 (International, 2027); son tarih 13 Ocak 2027 18:00 GMT"
+        ],
+        "official_program_url": "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-creative-computing"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "BA (Hons) Product and Industrial Design",
+        "ucas_or_program_code": "W246",
+        "degree_type": "BA (Hons)",
+        "duration_years": "3 (veya 4, Diploma in Professional Studies ile)",
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "120 UCAS puanı: 3 A-level ABC (tercihen Art, Art & Design, Design & Technology); Foundation Diploma Pass; BTEC DMM; IB Diploma 26 puan; APEL (mesleki deneyim) istisnai yolu var",
+          "GCSE: 5 ders 4/C ve İÇİNDE English Language ve Mathematics (bu kursun ek şartı)",
+          "Portfolyo: PebblePad ile dijital, en fazla 25 sayfa; iş süreci/çalışma defterleri ve 3B işlerin fotoğrafları (ürün tasarımı işi olmak zorunda değil)",
+          "Başvuru akışı: UCAS + kişisel ifade -> dijital portfolyo -> 15-20 dk çevrimiçi mülakat",
+          "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, Eylül 2027); son tarih 13 Ocak 2027 18:00 GMT"
+        ],
+        "official_program_url": "https://www.arts.ac.uk/subjects/3d-design-and-product-design/undergraduate/ba-hons-product-and-industrial-design-csm"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "BA (Hons) Interior Architecture",
+        "ucas_or_program_code": "W254",
+        "degree_type": "BA (Hons)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "112 UCAS puanı (2+ A-level ile karşılanabilir; BTEC DMM; UAL Extended Diploma Merit; Foundation Diploma Distinction; IB Diploma min 25 puan)",
+          "GCSE: 3 ders 4/C",
+          "Portfolyo: PebblePad, en fazla 30 sayfa; çizim, fotoğraf, maket, eskiz ve iş süreci dahil",
+          "Kısa listeye girenler 15-20 dk çevrimiçi mülakata çağrılabiliyor",
+          "Kurs adı 2027/28 girişiyle 'Interior and Spatial Design'dan 'Interior Architecture'a dönüştü (resmi not)",
+          "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, 2027 girişi); son tarih 13 Ocak 2027 18:00 GMT"
+        ],
+        "official_program_url": "https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/undergraduate/ba-hons-interior-architecture-camberwell"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "BA (Hons) Graphic Design",
+        "ucas_or_program_code": "W210",
+        "degree_type": "BA (Hons)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "112 UCAS puanı (2+ A-level; BTEC DMM; UAL Extended Diploma Merit; IB 25 puan); GCSE 3 ders 4/C",
+          "Portfolyo: PebblePad, en fazla 30 sayfa; araştırma, iş süreci ve açıklamalar dahil net sunum",
+          "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, 2027); son tarih 13 Ocak 2027 18:00 GMT"
+        ],
+        "official_program_url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-design-camberwell"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA (Hons) Film and Television",
+        "ucas_or_program_code": "W601",
+        "degree_type": "BA (Hons)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "104 UCAS puanı; A-level'lerde C ve üzeri (tercihen English, History, Media, Business, Art and Design, Social Sciences); BTEC (Art and Design/Media tercih); IB Diploma min 24 puan; GCSE 3 ders 4/C",
+          "Portfolyo: PebblePad, en fazla 10 sayfa + ZORUNLU sürelı iş: en fazla 3 dakikalık film/moving image + en fazla 2 adet 60 saniyelik ek iş; fikir gelişimi kanıtı ve net kredi listeleri",
+          "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, 2027); son tarih 13 Ocak 2027 18:00 GMT",
+          "Mülakat: kurs sayfasında zorunlu mülakat görünmüyor"
+        ],
+        "official_program_url": "https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/undergraduate/ba-hons-film-and-television-lcc"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA (Hons) Photography",
+        "ucas_or_program_code": "W640",
+        "degree_type": "BA (Hons)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "104 UCAS puanı; A-level C üzeri; Foundation Diploma Distinction; BTEC DMM; IB min 24 puan; GCSE 5 ders 4/C; APEL yolu mevcut",
+          "Portfolyo: PebblePad, en fazla 20 sayfa özgün fotoğraf işi (iş süreci, araştırma notları, temas kağıtları dahil)",
+          "İsteğe bağlı çevrimiçi mülakat (15-20 dk)",
+          "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, Eylül 2027); son tarih 13 Ocak 2027 18:00 GMT"
+        ],
+        "official_program_url": "https://www.arts.ac.uk/subjects/photography/undergraduate/ba-hons-photography-lcc"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA (Hons) Illustration",
+        "ucas_or_program_code": "W222",
+        "degree_type": "BA (Hons)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "112 UCAS puanı (2+ A-level; BTEC DMM; UAL Extended Diploma Merit; Foundation Distinction; IB 25 puan); GCSE 3 ders 4/C; APEL yolu",
+          "Portfolyo: PebblePad, en fazla 30 sayfa; çalışma defterlerinin ve 3B işlerin fotoğraf/videosu dahil geniş yelpaze",
+          "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, Eylül 2027); son tarih 13 Ocak 2027 18:00 GMT"
+        ],
+        "official_program_url": "https://www.arts.ac.uk/subjects/illustration/undergraduate/ba-hons-illustration-camberwell"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "UNVERIFIED - UAL'in kabul edilen nitelikler listesi UK temelli tanımlı (A-levels, T-Levels, BTEC Extended Diploma, UAL Extended Diploma, IB Diploma, Access to HE) ve 'equivalent international qualifications' ifadesi içeriyor; Türk Lise Diploması için yayımlanmış puan karşılığı (UCAS tariff eşdeğerliği) bu turda resmi kaynaklardan bulunamadı",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "recommended_if_no_uk_qualification - UAL'in kendi Pre-degree/Foundation yapısı güçlü: Integrated Foundation Year'lar ve Level 3 International: Introduction to the Study of Fashion (LCF) gibi uluslararası hazırlık kursları mevcut; lisans sayfalarında 'Foundation Diploma in Art and Design' kabul edilen nitelikler arasında ve birçok pratik kursda en yaygın giriş yolu olarak görünüyor",
+      "minimum_gpa_percent": null,
+      "details": "UAL lisans girişi UCAS tariff puanına dayalı (incelenen kurslarda 104-120 puan bandı): A-level (2+ ders), BTEC DMM/DMM, UAL Extended Diploma Merit, Foundation Diploma Distinction veya IB 24-26 puan ile karşılanabiliyor. Türk lise diplomasının bu puan tablosuna eşlenmesi resmi olarak yayımlanmamış (UNVERIFIED); İngilizce eğitim veren özel Türk liseleri dahil uluslararası okullardan gelen adayların 'equivalent international qualifications' kapsamında değerlendirilmesi için Başvuru danışmanlığına yazılı sorulması gerekli. Portfolyo ağır olmanın pratik sonucu: akademik puan eşiği görece erişilebilir (104-120 UCAS puanı) ama portfolyo/mülakat seçimde belirleyici. Başvuru UCAS (kod U65) üzerinden; portfolyo UCAS'tan DEĞİL, başvuru sonrası PebblePad bağlantısıyla yükleniyor; İran/Kırım/Küba/Kuzey Kore/Suriye uyruklular UCAS kullanamıyor. Transkriptler resmi ve İngilizce çevirili olmalı (ekran görüntüsü kabul edilmez); UK dışı uyruklular Immigration History Form'u UAL Portal'da dolduruyor."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_optional_unclear - UAL'in incelenen kurs sayfalarında AP (Advanced Placement) için açık bir eşdeğerlik satırı yok; kabul listeleri A-level/BTEC/UAL Extended Diploma/Foundation/IB/Access ve 'equivalent international qualifications' olarak yazıyor. AP skorlarının UCAS tariff puanına nasıl çevrildiği resmi olarak yayımlanmamış (UNVERIFIED)",
+      "min_ap_count": "UNVERIFIED - AP adedi/skoru için resmi tablo bulunamadı",
+      "min_ap_scores": "UNVERIFIED",
+      "ap_calc_ab_accepted": "UNVERIFIED - matematik şartı olan kurslar (ör. Product and Industrial Design: GCSE Maths B/6) için AP Calculus karşılığı tanımlanmamış",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "CCI kurslarında portfolyo YOK; seçim kişisel ifade + kod deneyimi; AP şartı tanımlı değil (UNVERIFIED); GCSE Maths B/6 eşdeğerine karşılık AP Calculus bekleniyor ancak resmi eşleme yok"
+        ],
+        "core_engineering": [],
+        "design_3d_modeling": [
+          "Portfolyo (25-30 sayfa PebblePad) ve mülakat seçimde belirleyici; akademik şart UCAS puanı (104-120) - AP ile puan karşılığı tanımlı değil (UNVERIFIED)"
+        ],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": [
+          "Film and Television: portfolyoda ZORUNLU sürelı iş (max 3 dk film + 2x60 sn); Photography: 20 sayfa fotoğraf portfolyosu - AP sanat/film dersleri yerine iş cüzdanı (portfolyo) ağırlıklı değerlendirme"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar/AP Research için UAL resmi sayfalarında açık kural yok (UNVERIFIED) - UAL zaten AP tabanlı bir giriş tanımlamıyor"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED - UAL AP kabul tablosu yayımlamıyor; plan AP'ye değil portfolyoya dayanmalı",
+      "ap_credit_exemption_note": "UNVERIFIED - AP ile ders muafiyeti/kredisi bilgisi bulunamadı; UAL'de Advanced Entry (2. yıla giriş) transfer/tamamlanmış 1. yıl/APEL/artikülasyon anlaşmaları ile mümkün (resmi başvuru sayfası); 3. yıla giriş nadiren kabul ediliyor (derecenin üçte ikisi UAL'de tamamlanmalı)"
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "SAT/ACT için resmi bir eşdeğerlik satırı bu turda bulunamadı (UNVERIFIED); UAL seçiminde akademik puan şartı görece düşük (104-120 UCAS puanı) olduğundan belirleyici bileşen portfolyo/kişisel ifade/mülakat",
+      "subject_entrance_tests": [],
+      "interview_required": "Kursa göre değişiyor: BA Product and Industrial Design'da 15-20 dk çevrimiçi mülakat başvuru akışının parçası; Interior Architecture'da kısa listeye girenler çağrılıyor; Photography'de isteğe bağlı çevrimiçi mülakat; CCI BSc kurslarında mülakat yok"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "İncelenen 9 lisans kursunun tamamında aynı şart: IELTS 6.0 genel, her beceride (reading, writing, listening, speaking) en az 5.5 ('or equivalent'). Eşdeğer testlerin tam skor tablosu ayrı bir resmi sayfada (bu turda açılamadı - UNVERIFIED). Pre-sessional English: teklif sahipleri için 7 hafta (0.5 IELTS bant iyileştirme, kampüs) veya 12 hafta (1.0 bant, çevrimiçi) kursları; BALEAP akreditasyonlu",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "Türkiye majority English-speaking ülke değil; İngilizce eğitim veren özel Türk liselerinden gelen adaylar dahil IELTS/eşdeğer sertifika bekleniyor. Transkript ve dil sertifikaları resmi ve İngilizce çevirili olmalı (ekran görüntüsü kabul edilmez)."
+    },
+    "application_process": {
+      "portal": "UCAS (UAL kurum kodu U65) + sonrasında UAL Portal (iletişim/belgeler) ve PebblePad (portfolyo); portfolyo UCAS üzerinden YÜKLENMİYOR, başvuru sonrası e-postayla gelen PebblePad bağlantısıyla",
+      "deadlines": [
+        {
+          "round": "UCAS eşit değerlendirme son tarihi",
+          "date": "13 Ocak 2027, 18:00 GMT",
+          "note": "Eylül 2027 girişi; sonrası sadece kontenjan kalan kurslar açık kalıyor"
+        },
+        {
+          "round": "Kararlar",
+          "date": "Zamanında başvuranlara en geç 12 Mayıs 2027",
+          "note": "Resmi başvuru kılavuzu"
+        },
+        {
+          "round": "UCAS Extra",
+          "date": "25 Şubat - 1 Temmuz 2027",
+          "note": "5 tercihi bitip teklif almayanlar"
+        },
+        {
+          "round": "UCAS son gönderim",
+          "date": "30 Haziran 2027, 18:00",
+          "note": "Açık kurslar için son tarih"
+        },
+        {
+          "round": "Portfolyo / yazılı-video görevi",
+          "date": "Başvuru sonrası e-posta ile davet edilince",
+          "note": "PebblePad; az sayıda kurs ek yazılı/video görevi istiyor"
+        }
+      ],
+      "reference_letters_count": "1 akademik referans (UCAS standardı)",
+      "essays_or_personal_statement": "UCAS kişisel ifadesi: 3 resmi soruya toplam 4.000 karakter (neden bu kurs; eğitimin sizi nasıl hazırladı; eğitim dışında ne yaptınız); benzerlik taramasından geçiyor",
+      "portfolio_or_maker_supplement": "PORTFOLYO MERKEZİ: pratik kurslarda PebblePad ile dijital portfolyo (kursa göre 10/20/25/30 sayfa limiti; Film and Television'da zorunlu 3 dakikalık sürelı iş; Photography'de 20 sayfa özgün fotoğraf işi; Product Design'da 3B işlerin fotoğrafları kabul); Creative Computing kurslarında portfolyo yok (kişisel ifade ağırlıklı)",
+      "required_documents_checklist": [
+        "UCAS başvurusu (U65) - 13 Ocak 2027 18:00 GMT",
+        "Resmi transkriptler (İngilizce çevirili; ekran görüntüsü kabul edilmez)",
+        "İngilizce yeterlilik: IELTS 6.0/5.5 (veya eşdeğeri; pre-sessional 7/12 hafta seçenekleri var)",
+        "PebblePad dijital portfolyosu (kursa göre 10-30 sayfa; Film and Television'da zorunlu 3 dk sürelı iş)",
+        "İmmigration History Form (UK dışı uyruklular, UAL Portal)",
+        "Kişisel ifade: 3 UCAS sorusuna toplam 4.000 karakter"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2027 girişi (Eylül 2027): £31,510/yıl - incelenen 9 lisans kursunun hepsinde aynı (Home £10,050; sonraki yıllarda yılda en fazla %5 artış uyarısı). 2026 girişliler için yayımlı oran £30,890 (yalnız 2026/27 akademik yılı). Sandwich (placement) yılı ücreti: International £5,725 veya standard ücretin %20'si (hangisi düşükse); Turing yurt dışı dönem ücreti £1,465",
+      "annual_tuition_eu": "AB vatandaşları Brexit sonrası genellikle international ücret statüsünde; Home £10,050 UK nitelemeli öğrenciler için",
+      "estimated_annual_living_cost": "UNVERIFIED - UAL'in resmi living-costs sayfası bu turda açılamadı; UKVI vize kanıtı (Londra): £1,570/ay × 9 ay = £14,130 (gov.uk)",
+      "visa_blocked_account_or_proof": "£1,570/ay × 9 ay £14,130 + CAS'ta yazan harç; para 28 gün üst üste hesapta olmalı (gov.uk)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "UAL burs sistemi (genel durum)",
+          "coverage": "UNVERIFIED - UAL'in burs arama aracı ve 'Foundation scholarships and funding' sayfası mevcut; lisans düzeyinde uluslararası öğrencilere açık bursların tutarları/kontenjanları bu turda ayrıca çekilemedi",
+          "criteria": "Overseas ücret statüsü; burs arama aracından kurs/kademe bazında filtreleme önerilir",
+          "deadline": "UNVERIFIED"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": null,
+    "fit_by_field": {
+      "cs_software": "UAL'in Creative Computing Institute (CCI) 4 BSc sunuyor: Computer Science (I10F/I100), Data Science and AI (I2IF/I214; 2027'de LCC'ye taşınıyor), Creative Computing (W299/W29F), Creative Robotics (sayfası açılmadı). Hepsi BCC A-level eşiği, PORTFOLYOSUZ, IELTS 6.0/5.5 - UAL'in kod+yaratıcılık kesişimi için en erişilebilir giriş kartlarından.",
+      "core_engineering": null,
+      "design_3d_modeling": "UAL'in amiral gemisi alanı: BA Product and Industrial Design (CSM, W246; 120 puan/ABC; 25 sayfalık portfolyo + mülakat; 5 GCSE incl English+Maths), BA Interior Architecture (Camberwell, W254; 112 puan; 30 sayfalık portfolyo), BA Graphic Design (Camberwell, W210; 112 puan). Ek kartlar: Jewellery Design, Textile Design, Performance: Design and Practice (CSM) ve BA/MArch Architecture (Integrated) resmi listede mevcut (giriş düzeyi detayı açılmadı - UNVERIFIED).",
+      "biomedical_bioeng": null,
+      "molecular_compbio": null,
+      "medicine_health": null,
+      "econ_business_finance": null,
+      "law_ir_politics": null,
+      "psychology_cogsci": null,
+      "humanities_arts_media": "BA Film and Television (LCC, W601; 104 puan; portfolyoda zorunlu max 3 dk film), BA Photography (LCC, W640; 104 puan; 20 sayfa portfolyo; isteğe bağlı mülakat), BA Illustration (Camberwell, W222; 112 puan; 30 sayfa). Ek seçenekler: BA Fine Art (CSM/Camberwell varyantları; Computational Arts dahil), Journalism and Publishing (LCC), Fashion Communication: Journalism (CSM), Culture, Criticism and Curation (CSM)."
+    },
+    "general_notes": {
+      "advantages": [
+        "Dünya çapında sanat-tasarım odaklı uzman üniversite; 6 kolejin (CSM, LCC, Camberwell, Chelsea, LCF, Wimbledon) kurs çeşitliliği",
+        "Akademik puan eşiği görece erişilebilir: 104-120 UCAS puanı (Film and Television 104; Product Design 120) - A-level BCC/CC bandları veya IB 24-26 puan",
+        "CS/Yapay zeka kartları portfolyosuz: BSc Computer Science, Data Science and AI ve Creative Computing yalnız kişisel ifade + kod deneyimiyle seçim (BCC)",
+        "Ücretler Oxford/KCL ücretlerinin altında: £31,510/yıl (2027) tüm incelenen lisanslarda; placement yılı £5,725",
+        "Bütün UG kurslarda tek dil şartı: IELTS 6.0/5.5 - İngiltere'nin en erişilebilir dil eşiklerinden",
+        "APEL (mesleki deneyimle giriş) yolu ve Integrated Foundation Year seçenekleri - standart niteliği olmayan adaylar için resmi yollar",
+        "Portfolyo PebblePad ile başvuru SONRASI yükleniyor - UCAS tercih listesi esnek kalıyor"
+      ],
+      "risks_and_traps": [
+        "Türk lise diplomasının UCAS tariff puan karşılığı resmi olarak yayımlanmamış (UNVERIFIED) - Lise Diplomasi ile doğrudan giriş garantisi yok; IB/A-level/Foundation rotası belgelenmiş yol",
+        "AP/SAT için UAL eşdeğerlik tablosu yok - AP'ye dayalı bir giriş stratejisi UAL için tanımlı değil",
+        "Portfolyo seçimde belirleyici: 10-30 sayfalık dengeli iş süreci sunumu haftalarca hazırlık ister; Film and Television'da zorunlu 3 dakikalık film üretimi ek maliyet/planlama demek",
+        "GCSE şartları çeşitli: 3/5 ders 4/C; Product and Industrial Design'da GCSE English Language VE Mathematics açıkça isteniyor - Türk lise notlarıyla eşdeğerlik kanıtı gerekebilir",
+        "İngilizce şartı düşük (6.0/5.5) AMA muafiyet yok: İngilizce eğitim veren özel Türk liselerinden gelenler dahil herkes sertifika vermeli",
+        "Data Science and AI'nin 4 yıllık foundation varyantı 2027 girişinde açılmıyor; kurs LCC kampüsüne taşınıyor (plan değişkenliği)",
+        "Mühendislik, biyobilim, tıp, hukuk, işletme, psikoloji lisansı YOK - UAL yalnız yaratıcı alanlara yönelik; 10 alanın 7'si boş",
+        "Burs detayları bu turda çekilemedi; £31,510 + Londra yaşam maliyeti tam finansman planı gerektiriyor",
+        "QS sıralama ibaresi UAL resmi sayfalarında bu turda bulunamadı - alan sıralaması UNVERIFIED kaldı",
+        "2027 ücretleri 'subject to change' etiketiyle yayımlı; %5/yıl artış tavanı sonraki yıllar için geçerli"
+      ],
+      "rk_l11_l12_course_advice": "UAL hedefi için AP'den çok portfolyo stratejisi: (1) L10-L11'den itibaren süreklilik gösteren bir iş süreci arşivi tut (eskiz defterleri, araştırma sayfaları, maket/foto/video kayıtları) - PebblePad portfolyosunun ham maddesi bu; (2) hedef kursun portfolyo limitine göre seçki kur (Film and Television 10 sayfa + zorunlu 3 dk film; Photography 20 sayfa; Illustration/Graphic/Interior 30 sayfa; Product Design 25 sayfa + 3B iş fotoğrafları); (3) CCI BSc'leri (Computer Science, Data Science and AI, Creative Computing) portfolyosuz ikinci kart olarak planla - Python/JavaScript deneme projeleri kişisel ifadenin kanıt katmanı; bu rota için GCSE Maths B/6 eşdeğerini belgelendir; (4) akademik şart 104-120 UCAS puanı: IB Diploma (24-26 puan) veya A-level 2-3 ders planla; Türk lise diploması puan karşılığını L11'de UAL başvuru danışmanlığına yazılı sor; (5) IELTS 6.0/5.5'i L11 yazında bitir (tek eşik tüm kurslarda; pre-sessional 7/12 hafta imkânı var ama önce sertifika güvenli); (6) Product and Industrial Design hedefinse GCSE English + Maths şartını ve 15-20 dk mülakat formatını önceden provasız bırak; (7) UCAS 13 Ocak 2027 18:00'i kaçırmama koşuluyla portfolyo davetini takip et - portfolyo UCAS ile birlikte değil, sonrasında geliyor; (8) finansmanda £31,510/yıl + Londra yaşam maliyeti (UKVI £1,570/ay kanıt eşiği) temel alın; bursları UAL burs arama aracından sonraki turda ayrıca tarat."
+    },
+    "verification_gaps": [
+      "Türk Lise Diploması'nın UAL UCAS tariff eşdeğerliği ve 'equivalent international qualifications' kapsamındaki yeri resmi olarak yayımlanmamış; başvuru danışmanlığından yazılı teyit gerekli",
+      "AP (Advanced Placement) ve SAT/ACT için UAL eşdeğerlik tablosu bulunamadı (UAL AP tabanlı giriş tanımlamıyor gibi görünüyor - UNVERIFIED)",
+      "İngilizce eşdeğer testlerin tam tablosu (TOEFL/PTE/Duolingo vb.) ayrı resmi sayfada; bu turda açılamadı",
+      "QS World University Rankings 2026 genel sırası ve Art & Design alan sırası UAL resmi sayfalarından teyit edilmedi",
+      "UAL'in resmi yaşam gideri tahmini (living-costs sayfası) açılamadı; yalnız UKVI £1,570/ay kanıt eşiği doğrulandı",
+      "Lisans düzeyi uluslararası bursların adları/tutarları/son tarihleri burs arama aracı sayfası açılmadan listelenemedi",
+      "BA/MArch Architecture (Integrated) kursunun giriş düzeyi (lisans girişli mi, üst kademe mi) ayrı sayfadan teyit edilmedi",
+      "BSc Creative Robotics, BA Fine Art, BA Jewellery Design, BA Textile Design, Journalism ve Fashion Communication kurs sayfaları açılmadı (yalnız adları resmi listelerden doğrulandı)",
+      "Ücret kayıtları 'subject to change' etiketiyle yayımlı; 2027/28 sonrası yıllarda en fazla %5 artış kuralı dışında garanti yok",
+      "GCSE şartlarının Türk lise notlarıyla eşdeğerlik değerlendirmesi açıklanmamış (UNVERIFIED)",
+      "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+    ],
+    "source_urls": [
+      "https://www.arts.ac.uk/study-at-ual/apply/undergraduate",
+      "https://www.arts.ac.uk/study-at-ual/international",
+      "https://www.arts.ac.uk/study-at-ual/fees-and-funding",
+      "https://www.arts.ac.uk/study-at-ual/fees-and-funding/tuition-fees",
+      "https://www.arts.ac.uk/study-at-ual/fees-and-funding/tuition-fees/undergraduate-tuition-fees",
+      "https://www.arts.ac.uk/study-at-ual/international/pre-sessional-english",
+      "https://www.arts.ac.uk/colleges/camberwell-college-of-arts/courses/undergraduate-courses",
+      "https://www.arts.ac.uk/colleges/london-college-of-communication/courses/undergraduate-courses/film-and-television",
+      "https://www.arts.ac.uk/creative-computing-institute/courses/undergraduate",
+      "https://www.arts.ac.uk/colleges/central-saint-martins/courses/undergraduate-courses",
+      "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-computer-science",
+      "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-data-science-and-ai",
+      "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-creative-computing",
+      "https://www.arts.ac.uk/subjects/3d-design-and-product-design/undergraduate/ba-hons-product-and-industrial-design-csm",
+      "https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/undergraduate/ba-hons-interior-architecture-camberwell",
+      "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-design-camberwell",
+      "https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/undergraduate/ba-hons-film-and-television-lcc",
+      "https://www.arts.ac.uk/subjects/photography/undergraduate/ba-hons-photography-lcc",
+      "https://www.arts.ac.uk/subjects/illustration/undergraduate/ba-hons-illustration-camberwell",
+      "https://www.gov.uk/student-visa/money"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "eu_bocconi",
+    "university_name": "Università Bocconi (Bocconi University)",
+    "country": "İtalya",
+    "region": "EU",
+    "official_domain": "unibocconi.it",
+    "academic_year_checked": "2027-28 akademik yılı (2026-12-21 tarihinde resmi sitede ücretler '2027-28 a.y.' etiketiyle yayımlı; giriş testi kayıtları 13 Temmuz 2026'da açılmış durumda; başvuru tur takviminin tam 2027-28 satırları sayfada henüz güncellenmemiş - gaps)",
+    "qs_2026_overall": "Resmî açıklama: Bocconi uzman kurum olduğu için genel ('overall') QS/THE/Shanghai sıralamalarında YER ALMIYOR - 'Bocconi doesn't appear in the rankings qualified as overall' (üniversitenin kendi rankings sayfası)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (Bocconi resmi rankings sayfası): Business and Management #10 dünya (Avrupa #5), Marketing #9 (Avrupa #4), Economics and Econometrics #18 (Avrupa #5), Accounting and Finance #20 (Avrupa #6), Social Sciences & Management (broad area) #12 dünya / Avrupa #4",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Management and Computer Science",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+          "Kabul: giriş testi (Bocconi Test / SAT / ACT) %55 + 3. ve sondan bir önceki yıl GPA'sı %45; ders bazlı ön şart yok",
+          "Yılda ~3.000 toplam kontenjan (tüm lisanslar), sınıf büyüklüğü ~115; tur bazında kontenjan ve başvuru hacmine göre sıralama",
+          "Mülakat yok, motivasyon mektubu/CV/referans değerlendirmeye alınmıyor"
+        ],
+        "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/management-and-computer-science"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Mathematical and Computing Sciences for Artificial Intelligence",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+          "Kabul: aynı lisans kabul formülü (test %55 + GPA %45); ders bazlı ön şart yok",
+          "Sayısal ağırlıklı program - güçlü matematik profili değerlendirmede GPA üzerinden etki eder (test+GPA kuralı)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/mathematical-and-computing-sciences-artificial-intelligence"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+          "Kabul: Bocconi Test/SAT/ACT %55 + GPA %45; ek essay/referans yok",
+          "QS Subject 2026 Economics and Econometrics #18 dünya (üniversite resmi sayfası)"
+        ],
+        "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/economics"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Finance",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+          "Kabul: aynı formül (test %55 + GPA %45)",
+          "QS Subject 2026 Accounting and Finance #20 dünya (üniversite resmi sayfası)"
+        ],
+        "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/finance"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Management",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / 180 CFU / İngilizce öğretim (resmi program listesi); program sayfası başlığından 3 yıl ve 180 CFU doğrulandı",
+          "Kabul: aynı formül (test %55 + GPA %45)",
+          "QS Subject 2026 Business and Management #10 dünya (üniversite resmi sayfası)"
+        ],
+        "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/management"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Management for the Arts and Cultures",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+          "Kabul: aynı formül (test %55 + GPA %45)",
+          "İşletme çekirdeği + kültür/sanat sektörü yönetimi odaklı ekonomi kartı (beşeri/sanat ders programı DEĞİL)"
+        ],
+        "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/management-arts-and-cultures"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "World Bachelor in Business (WBB)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "4 yıl - USC Marshall (Los Angeles) + Bocconi (Milano) + HKUST (Hong Kong) üç şehirde rotasyonlu ortak program (resmi program listesi)",
+          "Kabul: Bocconi'nin ortak kabul süreci (test/GPA); ücret ve kurallar ayrı WBB sayfasında (bu turda açılmadı - UNVERIFIED)",
+          "Farklı harç şeması: fees sayfası WBB ücretini ayrı sayfaya yönlendiriyor"
+        ],
+        "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/world-bachelor-business"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "International Politics and Government (IPG)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+          "HEC Paris ile çift diploma track'i (DD - HEC Paris, 'Data, Society and Organization') mevcut - çift diploma ücreti €24,000/yıl (2027-28 resmi ücret sayfası)",
+          "Kabul: standart formül (test %55 + GPA %45)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/international-politics-and-government"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor in Global Law",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc (Bachelor in Law)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+          "Hukuk programları için ÖZEL kabul track'i var: 'Legal-area programs require a dedicated admission track' - Bocconi Test'in yalnız hukuk için ayrı türü (Test-Law) kullanılıyor; akademik yılda her iki test türü için ayrı ayrı 4 deneme hakkı",
+          "Klasik İtalyan 5 yıllık Giurisprudenza'dan farklı: avukatlık ruhsatı değil, uluslararası danışmanlık odaklı hukuk lisansı; 'law in action' deneyimi (internship veya pro-bono legal clinic) curriculum parçası; 3. yılda esnek müfredat",
+          "Moot court, legal clinic ve grup çalışması temelli öğretim (resmi program açıklaması)",
+          "Mülakatın kabul sürecinde olup olmadığı ayrıca yayımlanmamış (UNVERIFIED)"
+        ],
+        "official_program_url": "https://www.unibocconi.it/en/programs/law/bachelor-global-law"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "true (koşullu) - Türk Lise Diplomasi kabul ediliyor AMA iki şartla: (1) diploma en az 12 yıl eğitimden sonra verilmiş olmalı ve son sisteme en az 2 tam yıl devam edilmiş olmalı; (2) 'If there is a national test for University entrance in the country of origin (such as ... YKS (TYT and AYT) in Turkey ...), this must be passed' - YKS (TYT+AYT) GEÇİLMİŞ olmalı (resmi secondary school diplomas sayfası)",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "if_below_requirements - 11 yıllık diploma için akredite üniversitede 1 tam yıl (tüm sınavları geçilmiş); 10 yıllık diploma için 2 tam yıl; veya Foundation programı (İtalya'da veya yurt dışında; uygunluk Kabul Komitesi tarafından belgelere göre değerlendiriliyor, otomatik kabul yok)",
+      "minimum_gpa_percent": "Sabit bir yüzde eşiği yok; GPA (sondan 2. ve 3. yıl) kabul skorunun %45'i olarak portala 10 üzerinden GPA hesaplayıcısıyla giriliyor (beden eğitimi/davranış/din dersleri hariç)",
+      "details": "Bocconi'nin kabul skoru = giriş testi %55 + (11+12. sınıf) GPA %45; motivasyon mektubu/CV/referans dikkate alınmıyor. Türk adayları için YKS belgesi şartı AB-dışı ülkeler listesinde açıkça Türkiye'yi işaret ediyor. Amerikan diploması olanlar için en az 3 AP (her biri min 3/5, Temmuz'a kadar College Board sonuçlu) şartı var - GED kabul edilmiyor; AP'siz Amerikan diploması ancak 1 yıl üniversite sonrası kabul ediliyor (Türk diploması + AP kombinasyonu için ayrı bir tanım yok: YKS geçilmişse AP gerekmiyor). 17 yaşını 1 Eylül 2027'ye kadar doldurmamış adaylar (1 Eylül 2010'dan sonra doğanlar) kabul edilmıyor; 17-18 yaş arası İtalya'da ikamet etmeyen adaylar için İtalya'da ikamet eden yasal vasi tayini zorunlu (vasi belgeleri Temmuz'a kadar). Diploma Temmuz'a kadar teslim edilmeli."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "not_required_for_tr_diploma - Türk Lise Diploması rotasında AP şartı yok (YKS geçme şartı var); AP yalnız Amerikan lise diploması rotasında zorunlu: en az 3 AP, her biri min 3/5, sonuçlar College Board'dan Temmuz'a kadar; okul AP dersi sunmuyorsa self-study adaylar da College Board sınavına girebiliyor; kabul edilen AP ders listesi program sayfasının Download alanında",
+      "min_ap_count": "Amerikan diploması için: en az 3 AP",
+      "min_ap_scores": "Her AP için min 3/5 (Temmuz'a kadar sonuçlanmış)",
+      "ap_calc_ab_accepted": "UNVERIFIED - AP ders bazlı şart yok; kabul edilen AP ders listesi Download dosyasında (bu turda indirilmedi)",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Türk diploması rotasında AP şartı yok; kabul tamamen test (Bocconi Test/SAT/ACT) + GPA üzerinden"
+        ],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [
+          "Ekonomi/İşletme için ders bazlı AP şartı tanımlı değil; matematik gücü GPA ve test üzerinden değerlendiriliyor"
+        ],
+        "law_ir_politics": [
+          "Global Law için ayrı Test-Law türü kullanılıyor; AP'nin bu track'teki rolü tanımlı değil (UNVERIFIED)"
+        ],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar ve AP Research için açık kural yayımlanmamış (UNVERIFIED); kabul edilen AP ders listesi Download dosyasında"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED - resmi sayfada açık kural yok",
+      "ap_credit_exemption_note": "UNVERIFIED - Bocconi'de AP ile ders muafiyeti/kredisine dair resmi bilgi bulunamadı"
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "Bocconi Test alternatifi olarak SAT (LSAT dahil) ve ACT kabul ediliyor; minimum skor yayımlanmamış; portal birden fazla sonuç varsa en yükseğini otomatik alıyor; test seçimi adayın serbestisi ve değerlendirme aynı formülle (test %55 + GPA %45)",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Bocconi Test (online) ve Test-Law (hukuk track)",
+          "modules_or_topics": "Bocconi'nin kendi çevrimiçi giriş testi; hukuk programları (Bachelor in Global Law) için ayrı 'Test-Law' türü; akademik yılda her test türü için en fazla 4 deneme; iki tür arasında ayrı deneme hakları var",
+          "test_dates": "2027-28 döngüsü (resmi admissions sayfası): test platformu/kayıt 13 Temmuz 2026'da açıldı; Early oturumu denemeleri 24 Eylül 2026'ya kadar; Winter oturumu son test tarihi 21 Ocak 2027; (2026-27 döngüsü referans takvimi: Early başvuru 3-26 Eyl 2025, Winter 28 Kas 2025-23 Oca 2026, Spring 27 Mar-13 Nis 2026, saat 15:00 İtalya; sonuçlar sırasıyla Kasım sonu / Mart ortası / Mayıs sonu)",
+          "applies_to_programs": "Tüm lisans programları (Bocconi Test); Bachelor in Global Law ve hukuk alanı programları (Test-Law, özel track)"
+        }
+      ],
+      "interview_required": "Hayır - resmi kabul süreci 'yalnızca bu iki unsura dayanıyor: test skoru ve GPA'; mülakat, motivasyon mektubu, referans değerlendirmeye alınmıyor (Global Law'da mülakat olup olmadığı ayrıca yayımlanmamış - UNVERIFIED)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "İngilizce programlara kayıt için (resmi accepted certificates sayfası, B2 hedefi): IELTS Academic/Online 6.5 genel + her bölümden 6.0 (IELTS UKVI ve One Skill Retake kabul); TOEFL iBT yeni ölçek 4.5 (eski karşılık 88 parantezli); Cambridge CAE/FCE/BEC Higher/Vantage 173; CPE 180; Duolingo 110; Trinity ISE II; IGCSE varyantları (First Language C/6, Second Language A/8 vb.). ALTERNATİF: Bocconi English Proficiency Test ile B2+ (üniversitenin kendi platform testi; sonuç belgesi 30 Haziran'a kadar - döngü 2026 etiketli); veya native speaker (majority English-speaking ülke vatandaşı: ABD, UK, Kanada, Avustralya, NZ); veya İngilizce verilen diploma (IB, Amerikan HS, İngiliz/İskoç/İrlanda, tamamen İngilizce Kanada lisesi, BFI, Avrupa Bakaloryası, Hindistan CISCE/CBSE). Türk lise diploması bu 'İngilizce diploma' listesinde YOK",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "İtalyanca öğretimli programlarda İngilizce şartı B1'e düşüyor (aynı sertifika tablosu alt eşiklerle). İngilizce eğitim veren özel Türk liseleri diploması muafiyet listesinde tanımlı olmadığından bu okullardan gelen adaylar da IELTS 6.5/6.0 veya Bocconi İngilizce testi (B2+) sunmalı. Sertifika kayıt son tarihine kadar teslim edilmeli."
+    },
+    "application_process": {
+      "portal": "Apply2B portalı (Bocconi kendi başvuru sistemi); başvuru ücreti €100 (iade edilmez)",
+      "deadlines": [
+        {
+          "round": "Early oturumu (önerilen: vize süreci için)",
+          "date": "2026-27 döngüsü örneği: 3 Eylül - 26 Eylül 2025 15:00 İtalya; test denemeleri 24 Eylül 2026'ya kadar (2027-28)",
+          "note": "Sonuçlar ~Kasım sonu; tam 2027-28 tur tarihleri sayfada henüz güncellenmemiş (UNVERIFIED)"
+        },
+        {
+          "round": "Winter oturumu",
+          "date": "2026-27 örneği: 28 Kasım 2025 - 23 Ocak 2026; 2027-28'de son test tarihi 21 Ocak 2027",
+          "note": "Sonuçlar ~Mart ortası"
+        },
+        {
+          "round": "Spring oturumu",
+          "date": "2026-27 örneği: 27 Mart - 13 Nisan 2026",
+          "note": "Sonuçlar ~Mayıs sonu; kalan kontenjana bağlı"
+        },
+        {
+          "round": "İngilizce şartı",
+          "date": "Kayıt son tarihine kadar (Bocconi İngilizce testi sonucu için döngü 2026 etiketiyle 30 Haziran)",
+          "note": "Harici sertifika elde edildikçe gönderilebilir"
+        },
+        {
+          "round": "Program değişikliği talebi",
+          "date": "2026-27 Early örneği: 20 Kasım 2025 23:59",
+          "note": "Tercihler kabul sonrası tek yön; talep geri alınamaz"
+        },
+        {
+          "round": "Kayıt (enrollment)",
+          "date": "Sonuçlardan sonra ~3 hafta",
+          "note": "1. taksit ön ödemesi + dil şartı + diploma Temmuz'a kadar"
+        }
+      ],
+      "reference_letters_count": "0 - referans mektubu değerlendirmeye alınmıyor (resmi admissions sayfası)",
+      "essays_or_personal_statement": "Yok - motivasyon mektubu ve CV değerlendirmeye alınmıyor; seçim yalnız test skoru (55%) + GPA (45%)",
+      "portfolio_or_maker_supplement": "Yok",
+      "required_documents_checklist": [
+        "Apply2B başvurusu + €100 başvuru ücreti",
+        "Kimlik/pasaport (AB-dışı aday); reşit adaylarda velilerin kimliği",
+        "3. ve sondan bir önceki yıl transkriptleri (portaldaki hesaplayıcıyla 10'luk ölçekte GPA; beden eğitimi/davranış/din hariç)",
+        "Giriş testi sonucu (Bocconi Test / Test-Law / SAT / ACT / LSAT - en az biri)",
+        "YKS (TYT+AYT) geçmiş olduğunu gösteren belge (Türkiye kuralı)",
+        "İngilizce şartı: IELTS 6.5/6.0 veya Bocconi İngilizce testi B2+ (kayıt aşamasında)",
+        "18 yaşından küçük İtalya-dışı adaylar: İtalya'da ikamet eden yasal vasi tayini (Temmuz'a kadar)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2027-28: BSc ve Law programlarında YILLIK €17,700 - ücret uluslararası/AB ayrımı yapılmadan tek oran olarak belirlendi (resmi fees sayfası); sonraki yıllar enflasyona göre ayarlanabilir; mezuniyet ücreti €215; taksitler: 1. taksit düzeltmesi 15/10/2027, 2. taksit 31/01/2028, 3. taksit 28/04/2028; gecikme cezası €100, 1. yıl düzeltme taksitinin gecikmesi kaydı iptal eder. HEC Paris çift diploma: €24,000/yıl (25/08/2027 + 01/12/2027). WBB ücreti ayrı sayfada (UNVERIFIED)",
+      "annual_tuition_eu": "AB öğrencileri için de aynı €17,700 oranı (EU/non-EU ayrımı fees sayfasında yok); İtalyan resmi yükseköğrenim aidatı (DSU) sistemi Bocconi özel ücretine paralel işleyebilir (bu turda incelenmedi)",
+      "estimated_annual_living_cost": "UNVERIFIED - Bocconi'nin resmi yaşam gideri tahmini bu turda ayrı sayfadan çekilemedi; Milano konut/diğer giderler için üniversitenin Housing ve maliyet sayfaları sonraki turda taranmalı",
+      "visa_blocked_account_or_proof": "UNVERIFIED - İtalya öğrenci vizesi geçim kaynağı kanıtının güncel national tutarı bu turda Universitaly/vize kaynaklarından teyit edilmedi; kayıt sonrası İtalya oturma izni (permesso di soggiorno) süreci için Üniversite Uluslararası Ofis rehberine bakılmalı",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Bocconi4Access to Education (a.y. 2027-28)",
+          "coverage": "İhtiyaç esaslı harç muafiyetleri: Access to Education Scholarships (100% tam muafiyet / 80% / 60%) ve Boost Your Future Scholarships (40% / 20%); tek ortak başvuru; fon tükenene kadar dağıtılıyor; uluslararası adaylar bu şemaya başvuruyor (İtalyan adaylar için ayrı sayfa yönlendirmesi var)",
+          "criteria": "Öğrencinin ve ailenin ekonomik/durum değerlendirmesi (need-based) + başarı; fırsatlar her yıl bağış fonlarına göre değişebiliyor; 2. yıldan itibaren ek avantajlar ayrı duyuruluyor",
+          "deadline": "2027-28 şeması sayfada yayımlı; tek tek son tarihler başvuru döngüsüyle teyit edilmeli (UNVERIFIED)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": null,
+    "fit_by_field": {
+      "cs_software": "Management and Computer Science (3y/EN) ve Mathematical and Computing Sciences for Artificial Intelligence (3y/EN) - ikisi de işletme/yönetim çekirdeğiyle birleşen hesaplamalı kartlar; kabul test+GPA, portfolyo/mülakat yok. Derin bilgisayar bilimi (algoritmalar mühendislik düzeyi) değil 'yönetim + veri/yapay zekâ' profili.",
+      "core_engineering": null,
+      "design_3d_modeling": null,
+      "biomedical_bioeng": null,
+      "molecular_compbio": null,
+      "medicine_health": null,
+      "econ_business_finance": "Bocconi'nin çekirdeği: Economics, Finance, Management, Management for the Arts and Cultures (hepsi 3y/EN) + World Bachelor in Business (4y, USC+HKUST rotasyonu). QS Subject 2026: Business & Management #10, Economics & Econometrics #18, Accounting & Finance #20. Ekonomi hedefi için Avrupa'nın en güçlü tek-alan kartlarından; €17,700/yıl ücreti Anglo-Amerikan eşdeğerlerine göre düşük.",
+      "law_ir_politics": "Bachelor in Global Law (3y/EN; hukuk alanına özel Test-Law track'i; uluslararası danışmanlık odaklı, avukatlık ruhsatı programı DEĞİL) ve International Politics and Government (3y/EN; HEC Paris çift diploma track'i). Uluslararası hukuk/siyaset hedefi için ikili kart; İtalyanca 5 yıllık Giurisprudenza ayrı (İtalyanca).",
+      "psychology_cogsci": null,
+      "humanities_arts_media": null
+    },
+    "general_notes": {
+      "advantages": [
+        "Kabul süreci şeffaf ve nesnel: yalnız test (55%) + GPA (45%); essay/referans/mülakat yok - güçlü sayısal profili olan aday için öngörülebilir",
+        "Türk diploması kabul ediliyor: YKS (TYT+AYT) geçme şartıyla direct entry yolu açık - İngiliz sistemleri gibi AP istemiyor",
+        "€17,700/yıl tek ücret (AB/AB-dışı ayrımı yok) - İngiltere/ABD lisans ücretlerinin yarısı altında; %20-80 arası ihtiyaç muafiyetleri (€3,540-€14,160 bandı) gerçekçi indirim kartları",
+        "QS Subject 2026'da Business & Management #10, Economics #18, Accounting & Finance #20 - alanın dünya zirvesi; işveren itibarı yüksek (Employer Reputation 77-81)",
+        "Bocconi Test'i yılda 4 deneme hakkı (her test türü için ayrı) ve portal en yüksek skoru otomatik alıyor - diğer UK testlerinden esnek",
+        "Tam İngilizce lisans ekosistemi + Global Law gibi nadir İngilizce hukuk lisansı; HEC Paris ve WBB (USC/HKUST) çift diploma kartları",
+        "Bocconi4Access ihtiyaç bursları uluslararası adaylara da açık (100/80/60/40/20% muafiyet)"
+      ],
+      "risks_and_traps": [
+        "YKS (TYT+AYT) ŞARTI: Türk adayı hem Bocconi testine hem YKS'ye hazırlanmalı - çift sınav yükü; YKS geçmek için yerleşme şartı değil 'geçme' şartı yazıyor ama belgeleyici süreç önceden planlanmalı",
+        "Kabul tamamen sayısal (test 55% + GPA 45%): 11-12. sınıf ortalaması ve test performansı her şey; kısa liste turları, kişisel ifade kanalı yok",
+        "Early/Winter/Spring turlarında kontenjan tur bazında: erken turun avantajı yüksek (vize + konut + burs zamanlaması); Spring'te kontenjan kalmama riski",
+        "İngilizce şartı beklenmedik kadar yüksek: IELTS 6.5/6.0 (UAL 6.0/5.5 ve KCL Band D 6.5/6.0'dan sert); İngilizce eğitim veren özel Türk liseleri diploması muafiyet listesinde yok - herkes sertifika veya Bocconi İngilizce testi (B2+) vermeli",
+        "Genel üniversite sıralamasında görünmüyor (uzman kurum) - 'üniversite markası' arayanlar için alan sıralamalarına bakılmalı (resmi açıklama)",
+        "Global Law avukatlık ruhsatı vermiyor: İtalya'da avukatlık için 5 yıllık İtalyanca Giurisprudenza gerekir - hedef kariyeri netleştirin",
+        "17 yaş altı kabul edilmiyor; 17-18 yaş arası için İtalya'da ikamet eden vasi şartı pratik maliyet çıkarır",
+        "€100 başvuru ücreti iade edilmez; 1. yıl düzeltme taksitini ödemeyen kaydı kaybediyor",
+        "Türkiye'de YKS + Bocconi test + IELTS üçlüsünün L12 sonbaharına sığdırılması yoğun bir takvim",
+        "Yaşam gideri ve vize tutarları bu turda resmi kaynaklardan teyit edilmedi (Milano yaşam maliyeti ve Universitaly vize kanıtı sonraki turda taranmalı)"
+      ],
+      "rk_l11_l12_course_advice": "Bocconi hedefi için: (1) 11-12. sınıf (sondan 2. ve 3. yıl) ortalaması kabul skorunun %45'i - L11 başından itibaren sayısal derslerde (Matematik, Fizik) istikrarlı yüksek notlar tut; beden eğitimi/davranış gibi dersler GPA hesabına girmediği için asıl ağırlık akademik derslerde; (2) Bocconi Test'e L12 sonbaharında (Early oturumu; test kayıtları Temmuz'da açılıyor, Early denemeleri Eylül sonuna kadar) gir - 4 deneme hakkı olduğu için Haziran-Temmuz'da ilk deneme provalı çalışılabilir; SAT/ACT de alternatif (en yüksek skor otomatik seçiliyor); (3) YKS'yi mutlaka planla ve geç - Türkiye kuralı açık; TYT+AYT hazırlığı Bocconi testinin nicel bölümünü de besler; (4) IELTS 6.5/6.0'ı L11 yazında bitir (Bocconi'nin eşiği UAL/KCL'den yüksek); alternatif olarak Bocconi'nin kendi İngilizce testi (B2+) kayıt aşamasında var ama sertifika garantili yol; (5) Global Law hedefinse hukuk track'i (Test-Law) için ayrı deneme planla; avukatlık yerine uluslararası danışmanlık kariyerini doğrula; (6) HEC Paris çift diploma veya WBB (USC/HKUST) hedefinse ilgili ücretleri (€24,000; WBB ayrı şema) önceden bütçele; (7) Bocconi4Access başvurusunu (ihtiyaç esaslı %20-100 muafiyet) kabul turuyla birlikte tek formda gönder; (8) finansman planı: €17,700/yıl + Milano yaşam giderleri; burs muafiyetleri ihtiyaç değerlendirmesine bağlı olduğundan aile gelir belgelerini (çevirili) önceden hazırla."
+    },
+    "verification_gaps": [
+      "2027-28 başvuru tur takviminin tam satırları (Early/Winter/Spring açılış-kapanış tarihleri) resmi timeline sayfasında henüz 2026-27 döngüsü değerleriyle yayımlı; 2027-28 güncellemesi bekleniyor",
+      "Türkiye'de YKS belgesinin hangi formatta (ÖSYM sonuç belgesi mi, baraj skoru mu) ve hangi skor eşiğiyle talep edileceği ayrıca açıklanmamış",
+      "AP Seminar/Research durumu ve kabul edilen AP ders listesi program sayfalarının Download dosyalarında (bu turda indirilmedi)",
+      "Bachelor in Global Law kabul track'inde mülakat olup olmadığı yayımlanmamış",
+      "WBB (World Bachelor in Business) ücreti ve kabul kuralları ayrı sayfada; bu turda açılamadı",
+      "Bocconi'nin resmi yaşam gideri tahmini ve konut (residence) ücretleri bu turda çekilemedi (6 residence listesi görüldü, fiyatlar alınmadı)",
+      "İtalya öğrenci vizesi geçim kaynağı kanıtının güncel tutarı Universitaly/VistoperItalia kaynaklarından teyit edilmedi",
+      "Bocconi4Access başvuru son tarihleri ve gelir belgesi formatları ayrı teyit gerektiriyor",
+      "İtalyan DSU (bölgesel aidat) sistemi ile Bocconi özel ücretinin etkileşimi (İtalya'da ikamet eden Türk aileler için) incelenmedi",
+      "HEC Paris çift diploma track'ine giriş şartları (ayrı seçim mi) açılamadı",
+      "2027-28 verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+    ],
+    "source_urls": [
+      "https://www.unibocconi.it/en",
+      "https://www.unibocconi.it/en/programs/bachelor-science-programs",
+      "https://www.unibocconi.it/en/programs/law-programs",
+      "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions",
+      "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/timeline",
+      "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+      "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/results-and-enrollment",
+      "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/secondary-school-diplomas",
+      "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/english-certificates-accepted-enrollment",
+      "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/fees",
+      "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding",
+      "https://www.unibocconi.it/en/about-us/education-quality-rankings-world",
+      "https://www.unibocconi.it/en/programs/law/bachelor-global-law",
+      "https://www.unibocconi.it/en/programs/bachelor-science/international-politics-and-government",
+      "https://www.unibocconi.it/en/programs/bachelor-science/economics",
+      "https://www.unibocconi.it/en/programs/bachelor-science/finance",
+      "https://www.unibocconi.it/en/programs/bachelor-science/management",
+      "https://www.unibocconi.it/en/programs/bachelor-science/management-and-computer-science",
+      "https://www.unibocconi.it/en/programs/bachelor-science/management-arts-and-cultures",
+      "https://www.unibocconi.it/en/programs/bachelor-science/mathematical-and-computing-sciences-artificial-intelligence",
+      "https://www.unibocconi.it/en/programs/bachelor-science/world-bachelor-business"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_stanford",
+    "university_name": "Stanford University",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "stanford.edu",
+    "academic_year_checked": "2026/2027 güncel yayımlı sayfalar (kontrol tarihi 2026-12-21); QS 2026, Stanford ana sitesi ve CS bölüm sayfaları",
+    "qs_2026_overall": "#3 dünya (QS World University Rankings 2026; QS resmi profili topuniversities.com'da 2026 için #3, 2027 için #=2; Stanford'un kendi alan adında QS sayfası açılamadı)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (bu turda QS by Subject mühendislik/CS sıralaması ayrıca doğrulanmadı)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (B.S.) — AI, Systems, Theory, HCI, Information, Visual Computing, Computer Engineering, Computational Biology, Unspecialized ve Individually Designed track'leri",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; Stanford 66 lisans alanı sunuyor ve öğrenciler sophomore yılının sonuna kadar major beyan edebiliyor (Stanford Academics sayfası). Bölüm bazlı ayrı kabul kuralı yayımlanmıyor",
+          "Bölüm sayfasına göre prospective CS öğrencilerinin önceden deneyimi olması gerekmiyor; birçok öğrenci CS106 gibi giriş derslerine sıfırdan başlıyor",
+          "Track sistemi: genellikle 1-2 gateway dersi + 2-3 ilgili ders + seçmeliler; her track en az 25 ünite ve 7 ders; Unspecialized track ve bireysel tasarlanmış track (en az 25 ünite/7 ders, en az 4'ü CS 100+; danışman ve associate chair onayı) mümkün; track mezuniyete kadar değiştirilebiliyor"
+        ],
+        "official_program_url": "https://cs.stanford.edu/academics-overview/academics-bachelors-program"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering / Electrical Engineering / Aeronautics and Astronautics / Materials Science and Engineering / Chemical Engineering (School of Engineering lisans major'ları)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; major beyanı sophomore sonuna kadar; bölüm bazlı ayrı lise ders ön koşulu bu turda resmi sayfadan doğrulanamadı (UNVERIFIED)",
+          "Mühendislik öğrencileri bireysel tasarlanmış major seçebiliyor (Stanford Academics sayfası)",
+          "Bu programların tekil resmi sayfaları bu turda açılamadığı için ders içerik detayları UNVERIFIED bırakılmıştır"
+        ],
+        "official_program_url": "https://engineering.stanford.edu/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Product Design (School of Engineering) ve CS Visual Computing track (3B geometri, grafik, animasyon/simulasyon)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; bölüm bazlı ayrı kabul şartı yayımlanmıyor",
+          "CS Visual Computing track: görsel bilginin oluşturulması/manipülasyonu, 3B geometri, oyun/CGI, AR/VR, görüntü işleme; örnek dersler CS248A Computer Graphics, CS248B Animation and Simulation, CS231N Deep Learning for Computer Vision (CS bölüm sayfası)",
+          "Product Design tekil sayfası bu turda açılamadı; program adı Stanford major listelerinden biliniyor ancak içerik detayı UNVERIFIED"
+        ],
+        "official_program_url": "https://cs.stanford.edu/academics-overview/academics-bachelors-program"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Bioengineering (B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; bölüm bazlı ayrı kabul kuralı yayımlanmıyor",
+          "Stanford Academics sayfası bioengineering major öğrencisi örneğini veriyor; tekil bölüm sayfası bu turda açılamadığı için müfredat detayı UNVERIFIED"
+        ],
+        "official_program_url": "https://bioengineering.stanford.edu/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology / Human Biology ve CS Computational Biology (Biocomputation) track",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S. / B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; bölüm bazlı ayrı kabul kuralı yayımlanmıyor",
+          "CS Computational Biology track: ileri algoritmalar, veri tabanları, modelleme/simulasyon; değiştirilmiş matematik/fen şartları ve pre-med şartlarını CS derecesiyle karşılama imkânı (CS bölüm sayfası)",
+          "Biology/Human Biology tekil sayfaları bu turda açılamadı (UNVERIFIED)"
+        ],
+        "official_program_url": "https://humsci.stanford.edu/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (B.A./B.S.) ve Public Policy; Management Science and Engineering (MS&E)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; lisans işletme major'ı yok — ekonomi/GSB'ye giden yollar lisans düzeyinde Economics ve mühendislik fakültesindeki MS&E üzerinden yürüyor (tekil sayfalar bu turda açılamadı, detay UNVERIFIED)",
+          "Bölüm bazlı ayrı lise ders şartı yayımlanmıyor"
+        ],
+        "official_program_url": "https://economics.stanford.edu/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science ve International Relations (Hukuk lisansı yok; JD lisansüstü)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; bölüm bazlı ayrı şart yayımlanmıyor",
+          "Tekil program sayfaları bu turda açılamadı (UNVERIFIED); Stanford yedi okulundan biri Law School olup lisans hukuku sunmuyor"
+        ],
+        "official_program_url": "https://politicalscience.stanford.edu/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology ve Symbolic Systems (bilişsel bilim yolu)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; bölüm bazlı ayrı şart yayımlanmıyor",
+          "Tekil program sayfaları bu turda açılamadı (UNVERIFIED)",
+          "Symbolic Systems program sayfası: https://symsys.stanford.edu/ (bilişsel bilim yolu; 2026 turunda açıldı)"
+        ],
+        "official_program_url": "https://psychology.stanford.edu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "English / History / Film and Media Studies / Art and Art History / Music ve Theatre and Performance Studies",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; bölüm bazlı ayrı şart veya portfolyo şartı yayımlanmıyor (bu turda tekil sayfalar açılamadı — varsa UNVERIFIED)",
+          "Stanford School of Humanities and Sciences 24 bölüm ve 25 disiplinlerarası program içeriyor (Stanford Admissions & Aid sayfası)"
+        ],
+        "official_program_url": "https://humsci.stanford.edu/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "true (holistik değerlendirme; T.C. vatandaşı aday uluslararası havuzda değerlendiriliyor; Türkiye'ye özgü ayrı şart bu turda doğrulanamadı)",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "hayır (UNVERIFIED — admission.stanford.edu bu turda açılamadığı için resmi teyit alınamadı)",
+      "minimum_gpa_percent": null,
+      "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamı) ile doğrudan başvuru modeli ABD üniversiteleri için standarttır; Stanford'a özgü diploma kabul tablosu bu turda admission alt alanına zaman aşımı nedeniyle açılamadığından UNVERIFIED bırakılmıştır. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_optional (kabulde AP zorunlu değil; AP/IB sonuçları değerlendiriliyor. Kredi için bkz. ap_credit_exemption_note)",
+      "min_ap_count": "UNVERIFIED",
+      "min_ap_scores": "Kredi tablosuna göre değişiyor; Calculus AB yalnızca 5, BC 4 veya 5; Chemistry yalnızca 5; CS A/Principles 4+; Physics C 4+ (aşağıda)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu AP yok; AP CS A 4+ → CS 105/106A (5 unit), CS Principles 4+ → CS 105 (tek AP CS kredisi)"
+        ],
+        "core_engineering": [
+          "Zorunlu AP yok; AP Calculus AB yalnızca 5 → MATH 19/20 (6 unit), BC 4 → aynı, BC 5 → MATH 19/20/21 (10 unit); AP Physics C 4-5 kredi, AP Phys1+2 birlikte 8+"
+        ],
+        "design_3d_modeling": [
+          "Zorunlu AP yok; AP Studio Art vb. tabloda kredi olarak yok (UNVERIFIED ayrıca)"
+        ],
+        "biomedical_bioeng": [
+          "Zorunlu AP yok; AP Chemistry yalnızca 5 → CHEM 31A/B (10 unit); AP Biology tabloda yok (kredi yok)"
+        ],
+        "molecular_compbio": [
+          "Zorunlu AP yok; AP Biology tabloda yok (kredi yok); AP Chemistry yalnızca 5 → CHEM 31 kredisi"
+        ],
+        "medicine_health": [],
+        "econ_business_finance": [
+          "Zorunlu AP yok; AP Micro+Macro ikisi de 5 → ECON 1 (0 unit)"
+        ],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "AP Biology tabloda YOK — kredi yok (Stanford AP tablosu yalnızca Chemistry, CS, Economics, Mathematics, Physics ve Language bölümlerini listeliyor)",
+        "AP Seminar ve AP Research tabloda YOK — kredi/placement yok; çekirdek AP sayımı bu tablodan kanıtlanamıyor",
+        "IB SL ve AS-Level/GCSE sonuçları kabul edilmiyor (resmi sayfa açıklaması)",
+        "Aynı konu tipinde birden fazla sınavdan yalnızca en yüksek karşılığı veren (dil ve fizik hariç); sonraki Stanford dersi krediyi düşürebiliyor; toplam test+transfer kredisi azami 45 quarter unit"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "Stanford Student Services External Test Credit Equivalency Charts, matriculating 2026-27 (studentservices.stanford.edu/.../external-test-0): AP Chemistry 5→10 units (CHEM 31A/31B or 31E); AP Computer Science A 4+→5 units (CS 105/106A), AP CS Principles 4+→5 units (CS 105) — iki AP CS sınavından yalnızca biri sayılıyor; AP Economics Micro+Macro HER İKİSİ de 5 ise→0 unit ama ECON 1 karşılanıyor (ikisi de şart); AP Calculus AB 5→6 units (MATH 19/20), BC AB alt skoru 5→6 units, AP Calculus BC 4→6 units (MATH 19/20), BC 5→10 units (MATH 19/20/21); AP Physics 1+2 birlikte 8→4 units (PHYSICS 21), 9-10→8 units (PHYSICS 21/23), AP Physics C Mechanics 4→4 (PHYSICS 21) / 5→4 (PHYSICS 21/41), AP Physics C E&M 4→4 (PHYSICS 23) / 5→4 (PHYSICS 23/43) — AP fizikte azami 8 unit; AP dil sınavları (Chinese/French/German/Italian/Japanese/Spanish/Latin) 5→10 units + yabancı dil şartını karşılıyor, 4→şartı karşılıyor ama 0 unit. AP Biology, AP English, AP Seminar/Research tabloda yok (kredi yok). Azami 45 quarter unit test+transfer kredisi; aynı derste tekrar kredi düşürülüyor."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "ZORUNLU (test-required): Stanford SAT veya ACT istiyor (2025-26 giriş döngüsünden itibaren yeniden zorunlu — denetim notu ile uyumlu bilgi). DÜRÜSTLÜK NOTU: admission.stanford.edu alt alanı bu turda tarayıcı ve webfetch ile üç kez zaman aşımına uğradığı için bu politika ve aşağıdaki son tarihler canlı sayfa metninden bu turda yeniden doğrulanamadı; dosyaya denetim notundaki bilgi olarak işlendi ve kaynak URL listesine eklenmedi. Başvuru öncesi admission sayfasından ayrıca teyit edilmelidir.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Özel giriş sınavı yok; SAT/ACT zorunlu",
+          "modules_or_topics": "UNVERIFIED canlı sayfa (admission subdomain timeout) — SAT (dijital) veya ACT",
+          "test_dates": "REA/RD son tarihlerine göre (aşağıda)",
+          "applies_to_programs": "Tüm lisans başvuruları"
+        }
+      ],
+      "interview_required": "UNVERIFIED — bu turda resmi sayfadan doğrulanamadı (bilinen uygulama: düzenli mülakat yok)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "UNVERIFIED — QS profili TOEFL 101+ bilgisini üniversite kutusunda veriyor; Stanford'ın resmi minimum skoru ve muafiyet koşulları bu turda admission sayfalarından teyit edilemedi",
+      "rc_english_medium_waiver_accepted": "UNVERIFIED",
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liseleri diplomasının dil muafiyeti sağlayıp sağlamadığı bu turda doğrulanamadı (UNVERIFIED); TOEFL gerekip gerekmediği başvuru öncesi admission sayfasından ayrıca kontrol edilmelidir"
+    },
+    "application_process": {
+      "portal": "Common Application (UNVERIFIED canlı sayfa — admission subdomain timeout)",
+      "deadlines": [
+        {
+          "round": "Restrictive Early Action (REA) — kısıtlayıcı, bağlayıcı değil",
+          "date": "1 Kasım (sanat portföyü: 15 Ekim)",
+          "note": "Canlı doğrulama UNVERIFIED (admission subdomain timeout); portfolyo tarihi ana başvurudan ÖNCE geliyor — sanat hedefleyen aday takvimi buna göre kurmalıdır"
+        },
+        {
+          "round": "Regular Decision (RD)",
+          "date": "5 Ocak (sanat portföyü: 5 Aralık)",
+          "note": "Canlı doğrulama UNVERIFIED (admission subdomain timeout)"
+        }
+      ],
+      "reference_letters_count": "UNVERIFIED",
+      "essays_or_personal_statement": "UNVERIFIED — Stanford'a özgü ek sorular bu turda doğrulanamadı",
+      "portfolio_or_maker_supplement": "UNVERIFIED — portfolyo şartı bu turda doğrulanamadı",
+      "required_documents_checklist": [
+        "Common Application + Stanford supplement soruları (bu turda UNVERIFIED — admission sayfası açılamadı)",
+        "SAT veya ACT skorları (ZORUNLU politika — canlı doğrulama UNVERIFIED, bkz. standardized_and_entrance_tests)",
+        "Resmi lise transkripti + okul raporu/danışman mektubu (detay UNVERIFIED)",
+        "2 öğretmen tavsiyesi (detay UNVERIFIED — bu turda admission sayfası açılamadığı için sayı ayrıca doğrulanmadı)",
+        "İsteğe bağlı sanat portföyü: REA'da 15 Ekim / RD'de 5 Aralık (ana başvurudan önce — takvim tuzağı)",
+        "İngilizce yeterlilik (UNVERIFIED eşikler; admission sayfasından kontrol edilmelidir)",
+        "Mali yardım için (uluslararası): yardıma kabul başvurusuyla birlikte başvurulmalı (CSS Profile yolu admission/financial aid sayfalarından teyit edilmelidir — bu turda UNVERIFIED); yardımsız kabul edilen uluslararası öğrenci sonradan yardım isteyemeyebilir (UNVERIFIED detay)",
+        "Kayıt sonrası: resmi AP skorları Stanford'a (kredi için) — AP tablosu Student Services sayfasında"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-27 Registrar/Student Services: tam zamanlı harç çeyreklik 22.577 USD (12-20 ünite); 3 çeyrek (Autumn/Winter/Spring) = 67.731 USD/yıl harç. Dönemlik diğer zorunlu kalemler: Campus Health Service 281 + Cardinal Care sigorta 2.936 + ASSU 247 + yurt (birinci sınıf tipik 4.934) + yemek planı (güz 2.944 / kış 2.633 / bahar 2.564) + mail 44 + teknoloji 95 + yurt aidatı 171 (frosh). Bu kalemlerin 3 çeyrek toplamı yaklaşık 101-102k USD'ye ulaşır (Cardinal Care dahil; sigorta muafiyetiyle düşer) — resmi tek COA toplamı admission/financialaid sayfalarından bu turda alınamadığı için toplam UNVERIFIED, bileşenler doğrulanmıştır. Denetim notundaki ~97,5k USD ölçeği yurt/sigorta varyantlarına göre makul aralıktadır",
+      "annual_tuition_eu": "ABD/AB ayrımı yok (özel üniversite, tek liste fiyatı): yukarıdaki bileşenler",
+      "estimated_annual_living_cost": "Harç dışı doğrulanmış kalemler (3 çeyrek): sağlık hizmeti 843 + Cardinal Care 8.808 (muafiyetle düşer) + ASSU 741 + yurt ~14.802 (frosh tipik; çeyreklik 4.298-5.518 bandı) + yemek ~8.141 + mail/teknoloji/aidat ~900 ≈ 33-34k USD/yıl (kitap/kişisel/ulaşım hariç eklenir)",
+      "visa_blocked_account_or_proof": "UNVERIFIED — sayısal mali kanıt tutarı bu turda doğrulanamadı",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Stanford need-based aid — uluslararası adaylarda NEED-AWARE (kısmi istisna)",
+          "coverage": "Doğrulanmış çerçeve (www.stanford.edu/admissions-aid): Stanford kabul edilen lisans öğrencilerinin tam ihtiyacını karşılıyor, %70'inden fazlası yardım alıyor; 150.000 USD altı gelirde harç ücretsiz, 100.000 USD altında harç+yurt+yemek ücretsiz; borç beklenmiyor. ANCAK aynı sayfa: 'Admission is also need-blind: for all but some international applicants' — bazı uluslararası adaylar için need-aware. Yardımın yalnızca kabul başvurusuyla birlikte istenebilmesi (sonradan başvuru yapılamaması) denetim notunda belirtilen kuraldır; financialaid.stanford.edu bu turda zaman aşımı verdiği için canlı metinle ayrıca doğrulanamadı (UNVERIFIED ayrıntı)",
+          "criteria": "Başvuruda yardım niyeti kabulle birlikte belirtilmeli (UNVERIFIED canlı detay — CSS Profile vb. admission/financial aid sayfalarından teyit edilmelidir)",
+          "deadline": "Kabul başvurusuyla aynı takvim (REA/RD) — UNVERIFIED canlı detay"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. CS'de coterminal (BS/MS birleşik) yolları CS bölüm sayfasında lisansüstü programlar altında anılıyor; otomatik geçiş yok, ayrı şartlar geçerli (UNVERIFIED detay).",
+    "fit_by_field": {
+      "cs_software": "Computer Science B.S. (10 track: AI, Systems, Theory, HCI, Information, Visual Computing, Computer Engineering, Computational Biology, Unspecialized, Individually Designed). Giriş dersleri CS106'dan sıfırdan başlanabiliyor; track mezuniyete kadar değiştirilebiliyor. 66 alan arasından sophomore sonuna kadar major seçimi esnekliği var.",
+      "core_engineering": "School of Engineering major'ları (makine, EE, havacılık-uzay, malzeme, kimya vb.) ve bireysel tasarlanmış mühendislik major'ı imkânı. Tekil bölüm sayfaları bu turda açılamadığı için müfredat detayları UNVERIFIED.",
+      "design_3d_modeling": "Ürün tasarımı ayağı Product Design major'ı ve CS Visual Computing track'i (3B geometri, grafik, animasyon). Bağımsız mimarlık lisansı bu turda doğrulanamadı (UNVERIFIED); bireysel tasarlanmış major esnekliği tasarım kesişimini destekleyebilir.",
+      "biomedical_bioeng": "Bioengineering B.S. major'ı Stanford Academics sayfasında geçiyor; CS Computational Biology track'i de biyomedikal kesişim sunuyor. Detaylar UNVERIFIED.",
+      "molecular_compbio": "Biology/Human Biology major'ları ve CS Computational Biology track'i (pre-med şartlarını CS derecesiyle karşılama imkânı dahil). Tekil sayfalar açılamadığı için detaylar UNVERIFIED.",
+      "medicine_health": "Doğrudan lisans tıp/di.../eczacılık programı yok (Stanford Medicine lisansüstü düzeydedir). Pre-med hazırlığı Biology/Human Biology veya Computational Biology üzerinden yürütülebilir; bu bir lisans tıp kabulü değildir.",
+      "econ_business_finance": "Economics ve Public Policy lisans yolları; MS&E mühendislik fakültesinde. Doğrudan lisans işletme major'ı yok. Tekil sayfalar açılamadığı için detaylar UNVERIFIED.",
+      "law_ir_politics": "Political Science ve International Relations lisans major'ları; lisans hukuku yok (JD lisansüstü). Tekil sayfalar açılamadığı için detaylar UNVERIFIED.",
+      "psychology_cogsci": "Psychology major'ı ve bilişsel bilim yolu olarak Symbolic Systems. Tekil sayfalar açılamadığı için detaylar UNVERIFIED.",
+      "humanities_arts_media": "School of Humanities and Sciences (24 bölüm, 25 disiplinlerarası program): English, History, Film and Media Studies, Art and Art History, Music, Theatre. Portfolyo şartı varsa UNVERIFIED."
+    },
+    "general_notes": {
+      "advantages": [
+        "Esnek major seçimi: 66 lisans alanı, sophomore sonuna kadar major beyanı; mühendislikte bireysel tasarlanmış major imkânı",
+        "CS'de 10 track ve sıfırdan giriş (CS106); track değiştirmede ceza yok",
+        "Mali yardım: Stanford ana sayfasına göre kabul edilen öğrencilerin %70'inden fazlası yardım alıyor; 150.000 USD altı aile gelirinde harç ücretsiz, 100.000 USD altında harç+yurt+yemek ücretsiz; borçlanma beklenmiyor",
+        "Yedi okul tek çatı altında: mühendislikten beşeri bilimlere, tıptan işletmeye (lisansüstü) geçiş/kesişim imkânları"
+      ],
+      "risks_and_traps": [
+        "Uluslararası adaylar için need-aware istisnası: Stanford Admissions & Aid sayfası need-blind ilkesinin 'bazı uluslararası adaylar hariç' geçerli olduğunu açıkça yazıyor; T.C. vatandaşı adayın yardım başvurusu kabul kararını etkileyebilir — bu, Harvard'daki tam need-blind politikadan farkıdır",
+        "Kabul oranları bu turda doğrulanamadı (UNVERIFIED) ancak Stanford son derece seçicidir; burs olmadan maliyet yüksektir ve harç tutarı bu turda UNVERIFIED bırakıldı",
+        "REA kısıtlayıcıdır: kesin tarih ve erken tur kısıtları bu turda resmi sayfadan doğrulanamadığı için başvuru öncesi admission.stanford.edu'dan kontrol edilmelidir",
+        "Bu dosyada admission.stanford.edu ve financialaid.stanford.edu alt alanlarına bu turda zaman aşımı nedeniyle ulaşılamadı; test politikası, AP tablosu, son tarihler ve harç tutarları UNVERIFIED olarak işaretlendi — başvuru kararı öncesi bu başlıklar resmi sayfalardan yeniden doğrulanmalıdır",
+        "Doğrudan lisans tıp ve lisans hukuk programı yok; bu alanlara giden yol pre-med/lisansüstü basamaklarından geçiyor"
+      ],
+      "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: L11-L12'de matematik (calculus dahil), fizik, kimya, biyoloji ve bilgisayar bilimi dengesi mühendislik/CS/biyomedikal/moleküler alanları açık tutar; beşeri/sosyal alanlar için İngilizce, tarih ve yazma ağırlıklı dersler dengelenmelidir. AP'ler Stanford'da alan bazlı zorunluluk olarak bu turda doğrulanamadı; AP yükü genel akademik güç kanıtı olarak planlanmalı, kredi tablosu UNVERIFIED olduğu için AP'lere kesin ders muafiyeti gözüyle bakılmamalıdır. (2) Testler: SAT/ACT politikası bu turda UNVERIFIED; güncel zorunluluk resmi admission sayfasından kontrol edilip test takvimi buna göre kurulmalıdır. (3) İngilizce: İngilizce eğitim veren özel Türk liseleri diplomasının TOEFL muafiyeti sağlayıp sağlamadığı UNVERIFIED; gerekirse TOEFL hazırlığı erken başlamalıdır. (4) Tasarım/Sanat: Ürün tasarımı veya görsel computing hedefleniyorsa çizim/3B çalışmaları korunmalıdır; portfolyo şartı varsa UNVERIFIED olduğu için resmi sayfadan kontrol edilmelidir. (5) Finans: Uluslararası need-aware istisnası nedeniyle mali yardım başvuru takvimi ve CSS Profile (varsa) erken turdan önce resmi sayfadan doğrulanmalıdır; need-blind varsayılmamalıdır."
+    },
+    "verification_gaps": [
+      "admission.stanford.edu ve financialaid.stanford.edu alt alanları bu turda da zaman aşımı verdi (tarayıcı+webfetch, çoklu deneme); SAT/ACT zorunluluğu, REA 1 Kasım/sanat 15 Ekim ve RD 5 Ocak/sanat 5 Aralık tarihleri ile uluslararası yardımın başvuru anında istenmesi kuralı canlı sayfa metniyle yeniden doğrulanamadı — denetim notundaki bilgiler dosyaya işlendi ancak kaynak URL'leri listeye eklenmedi. Başvuru öncesi bu başlıklar admission.stanford.edu'dan ayrıca teyit edilmelidir",
+      "financialaid.stanford.edu sayfaları bu turda açılamadı; 2026-27 harç ve toplam maliyet tutarları UNVERIFIED, yalnızca Stanford ana sitesindeki gelir eşikleri (150.000 USD harç muafiyeti; 100.000 USD altı tam ücret muafiyeti) doğrulandı",
+      "QS by Subject 2026 mühendislik/CS sıralaması bu turda doğrulanmadı (UNVERIFIED); QS genel sıralama 2026 #3 QS profilinden alındı",
+      "CS dışındaki major'ların tekil bölüm sayfaları bu turda açılamadı; program listesi Stanford Academics sayfasındaki 66 alan ve okul yapısına dayanıyor, müfredat detayları UNVERIFIED",
+      "need-blind istisnasının T.C. vatandaşı adayları (ve hangi uluslararası grupları) kapsadığı resmi admission sayfasından doğrulanamadı; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı",
+      "AP Calculus AB/BC kabulü ve AP Seminar/Research'ın sayımı bu turda doğrulanamadı (UNVERIFIED/null)",
+      "AP tablosu Student Services matriculating 2026-27 equivalency listesinden alındı; AP Biology/English/Seminar/Research tabloda olmadığı için kredi yok olarak işlendi"
+    ],
+    "source_urls": [
+      "https://www.stanford.edu/",
+      "https://www.stanford.edu/admissions-aid",
+      "https://www.stanford.edu/academics",
+      "https://cs.stanford.edu/",
+      "https://cs.stanford.edu/academics-overview/academics-bachelors-program",
+      "https://exploredegrees.stanford.edu/",
+      "https://www.topuniversities.com/universities/stanford-university",
+      "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/external-test-0",
+      "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit",
+      "https://studentservices.stanford.edu/tuition-rates/2026-2027-undergraduate-tuition-rates",
+      "https://studentservices.stanford.edu/my-finances/tuition-fees/estimate-your-undergraduate-charges-0",
+      "https://engineering.stanford.edu/",
+      "https://bioengineering.stanford.edu/",
+      "https://economics.stanford.edu/",
+      "https://psychology.stanford.edu/",
+      "https://symsys.stanford.edu/",
+      "https://humsci.stanford.edu/",
+      "https://politicalscience.stanford.edu/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_uchicago",
+    "university_name": "University of Chicago (The College)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "uchicago.edu",
+    "academic_year_checked": "2026/2027 (kabul sayfaları collegeadmissions.uchicago.edu; ED I/EA 2 Kasım 2026, ED II/RD 4 Ocak 2027 son tarihleri; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "#13 dünya (QS World University Rankings 2026; QS resmi profili topuniversities.com'da 2026 için #13 satırını gösteriyor, 2027 için #24)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (bu turda QS by Subject mühendislik/CS sıralaması ayrıca doğrulanmadı)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science ve Data Science (College major'ları)",
+        "ucas_or_program_code": null,
+        "degree_type": "Bachelor's (A.B./B.S.)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma (College) genel başvuru; UChicago nearly 70 major ve 60 minor sunuyor, Core Curriculum tüm major'ların temelini oluşturuyor (Kolej sayfaları)",
+          "Computer Science ve Data Science, resmi Areas of Study listesinde major olarak geçiyor; bölüm bazlı ayrı lise ders ön koşulu yayımlanmıyor",
+          "Kesin derece unvanı (A.B. mi B.S. mi) bu turda tekil katalog sayfasından doğrulanamadı (UNVERIFIED)"
+        ],
+        "official_program_url": "https://cs.uchicago.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Molecular Engineering (Pritzker School of Molecular Engineering lisans major'ı)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; College sayfası Molecular Engineering programını ayrıca listeliyor",
+          "UChicago'da geleneksel makine/elektrik/havacılık mühendisliği lisans major'ları yok; mühendislik lisans yolu Molecular Engineering üzerinden yürüyor. Areas of Study listesindeki genel 'Engineering' başlığının major/minor/specialization statüsü bu turda doğrulanamadı (UNVERIFIED)",
+          "Bölüm bazlı ayrı lise ders şartı yayımlanmıyor"
+        ],
+        "official_program_url": "https://pme.uchicago.edu/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architectural Studies ve Visual Arts",
+        "ucas_or_program_code": null,
+        "degree_type": "A.B.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; Architectural Studies resmi Areas of Study listesinde geçiyor, Visual Arts QS profilinde BA programı olarak listeleniyor",
+          "Endüstriyel/ürün tasarımı lisans major'ı yok; mimarlık ayağı Architectural Studies üzerinden, görsel üretim ayağı Visual Arts üzerinden veriliyor",
+          "Portfolyo şartı varsa UNVERIFIED (bu turda tekil sayfalardan doğrulanamadı); başvuru portalında isteğe bağlı sanat araştırma ek materyali gönderilebiliyor (Optional Materials sayfası)"
+        ],
+        "official_program_url": "https://college.uchicago.edu/academics/programs-study"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biological Sciences (A.B.) ve Biological Chemistry (B.S.); Cellular and Molecular Biology specialization'ı",
+        "ucas_or_program_code": null,
+        "degree_type": "A.B. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; Biological Sciences, Biological Chemistry ve Cellular and Molecular Biology resmi listede geçiyor (QS profili BA Biological Sciences ve BS Biological Chemistry programlarını ayrıca listeliyor)",
+          "Bölüm bazlı ayrı kabul kuralı yayımlanmıyor"
+        ],
+        "official_program_url": "https://college.uchicago.edu/academics/programs-study"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (A.B.)",
+        "ucas_or_program_code": null,
+        "degree_type": "A.B.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; Economics resmi Areas of Study ve QS profilinde BA programı olarak geçiyor",
+          "Doğrudan lisans işletme major'ı yok (Booth School of Business lisansüstü düzeydedir); lisans ekonomi yolu College üzerinden yürüyor. Areas of Study listesindeki 'Business' başlığının statüsü (major/minor/specialization) bu turda doğrulanamadı (UNVERIFIED)",
+          "Bölüm bazlı ayrı lise ders şartı yayımlanmıyor; ekonomi için AP Calculus hazırlığı faydalı olabilir ancak zorunluluk resmi sayfada belirtilmiyor (UNVERIFIED)"
+        ],
+        "official_program_url": "https://economics.uchicago.edu/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (A.B.), Public Policy Studies (A.B.) ve Law, Letters, and Society (A.B.)",
+        "ucas_or_program_code": null,
+        "degree_type": "A.B.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; Political Science, Public Policy Studies ve Law, Letters, and Society QS profilinde BA programları olarak listeleniyor",
+          "Lisans hukuku yok; JD ve ilgili profesyonel programlar lisansüstü düzeydedir",
+          "Bölüm bazlı ayrı şart yayımlanmıyor"
+        ],
+        "official_program_url": "https://college.uchicago.edu/academics/programs-study"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology ve Cognitive Science",
+        "ucas_or_program_code": null,
+        "degree_type": "A.B.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; Cognitive Science resmi Areas of Study listesinde geçiyor; Psychology major'ı tekil sayfada bu turda ayrıca görüntülenemedi ancak College program yapısının parçasıdır (detay UNVERIFIED)",
+          "Bölüm bazlı ayrı şart yayımlanmıyor"
+        ],
+        "official_program_url": "https://psychology.uchicago.edu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "English Language and Literature (A.B.), History (A.B.), Comparative Literature (A.B.), Cinema and Media Studies (A.B.) ve Theater and Performance Studies (A.B.)",
+        "ucas_or_program_code": null,
+        "degree_type": "A.B.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma genel başvuru; bu programlar QS profilinde BA programları olarak listeleniyor: English Language and Literature, History, Comparative Literature, Cinema and Media Studies, Theater and Performance Studies",
+          "Kolej, Core Curriculum ile beşeri bilimleri tüm öğrenciler için zorunlu çekirdek derslerin parçası yapıyor (Kolej sayfası)",
+          "Portfolyo şartı varsa UNVERIFIED"
+        ],
+        "official_program_url": "https://college.uchicago.edu/academics/programs-study"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "true (holistik değerlendirme; uluslararası adaylar için gerekli materyaller ve son tarihler ABD'li adaylarla aynı — resmi International Applicants sayfası)",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "hayır (UNVERIFIED — Türkiye'ye özgü diploma tablosu bu turda ayrıca doğrulanamadı; resmi sayfa uluslararası adaylarda foundation şartından söz etmiyor)",
+      "minimum_gpa_percent": null,
+      "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamı) ile doğrudan başvuru: resmi sayfaya göre uluslararası adaylar birinci sınıf adaylarıyla aynı materyalleri ve aynı son tarihleri izliyor. Transkript İngilizce değilse onaylı (certified) çeviri ve not ölçeği (grading scale) isteniyor. Resmi transkript veya self-submitted transkript kabul ediliyor. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_optional (UNVERIFIED kredi tablosu; AP zorunlu değil — SAT/ACT bile zorunlu olmadığından AP kotası yok)",
+      "min_ap_count": "AP kotası yok (UNVERIFIED resmi beyan, ancak test-optional politikası AP'nin zorunlu olmadığını gösteriyor)",
+      "min_ap_scores": "UNVERIFIED",
+      "ap_calc_ab_accepted": "UNVERIFIED",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "UNVERIFIED — AP Seminar/AP Research'ın çekirdek AP sayısına girip girmediği bu turda doğrulanamadı"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "UNVERIFIED: UChicago'ın AP kredi/muafiyet tablosu (hangi skorun hangi dersi) bu turda resmi sayfadan açılamadı; AP'ler genel akademik güç kanıtı olarak değerlendirilmeli, kesin lisans kredisi varsayılmamalıdır"
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-OPTIONAL ('No Harm' Testing Policy): resmi Required Materials sayfasına göre SAT veya ACT göndermek isteğe bağlı ve kabul için gerekli değil; UChicago 'No Harm' politikası uyguluyor — skor göndermek adaya zarar vermiyor. Skor gönderecekler resmi veya self-reported skor paylaşabiliyor; kayıt yaptıranlardan resmi rapor istenmiyor (self-reported yeterli). Score Choice/superscore hesaplama adaya ait değil, skorlar alındığı gibi gönderiliyor. Test son tarihleri: EA için Ekim ACT / Kasım SAT skorları kabul ediliyor (sayfadaki Testing Deadlines bölümü)",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Özel giriş sınavı yok",
+          "modules_or_topics": "UChicago kendi özel giriş sınavını uygulamıyor; SAT/ACT test-optional",
+          "test_dates": "EA: Ekim ACT / Kasım SAT kabul; genel son tarihler başvuru planına göre (ED I/EA 2 Kasım, ED II/RD 4 Ocak)",
+          "applies_to_programs": "Tüm College lisans başvuruları (uluslararası dahil)"
+        }
+      ],
+      "interview_required": "hayır — zorunlu mülakat yok (resmi sayfada mülakat şartı belirtilmiyor; isteğe bağlı video profili ayrıca mevcut)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Zorunlu resmi minimum skor yayımlanmıyor: resmi International Applicants sayfasına göre öğrencilerden üstün İngilizce yeterliliği bekleniyor; öğrenciler herhangi bir İngilizce yeterlilik sınavından skor göndermeye davet ediliyor ancak başvurusunun başka yerlerinde İngilizce hâkimiyeti gösteriliyorsa resmî sınav skoru göndermek zorunlu değil. Skor gönderenler resmi veya self-reported skor paylaşabiliyor. QS profili üniversite kutusunda IELTS 7+ / TOEFL 100+ bilgisi veriyor ancak bunlar resmi kabul eşiği olarak teyit edilemedi",
+      "rc_english_medium_waiver_accepted": true,
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liseleri diploması bağlamında resmî sınav zorunlu olmadığından muafiyet belgesi gerekmiyor; ancak başvuruda İngilizce hâkimiyetinin gösterilmesi bekleniyor. UChicago kabul edilen öğrenciler için ESL programı sunmuyor (resmi sayfa). Lisansta yerel dil şartı yok."
+    },
+    "application_process": {
+      "portal": "Common Application veya Apply Coalition powered by Scoir (ikisi de eşit değerlendiriliyor) + University of Chicago Supplement; ayrıca UChicago Account oluşturuluyor",
+      "deadlines": [
+        {
+          "round": "Early Decision I (ED I) — bağlayıcı",
+          "date": "2 Kasım 2026 (site: APPLICATION DEADLINE Nov 2, 2026; DECISION Mid-December)",
+          "note": "Bağlayıcı erken karar; kesin kısıtlar resmi Application Plans sayfasından ayrıca teyit edilmelidir"
+        },
+        {
+          "round": "Early Action (EA) — bağlayıcı olmayan",
+          "date": "2 Kasım 2026 (DECISION Mid-December)",
+          "note": "EA uygulamasında Ekim ACT / Kasım SAT skorları kabul ediliyor"
+        },
+        {
+          "round": "Early Decision II (ED II) — bağlayıcı",
+          "date": "4 Ocak 2027 (DECISION Mid-February)",
+          "note": "UNVERIFIED kısıt detayları resmi sayfadan kontrol edilmelidir"
+        },
+        {
+          "round": "Regular Decision (RD)",
+          "date": "4 Ocak 2027 (DECISION Late March)",
+          "note": "Uluslararası adaylar için son tarihler tüm birinci sınıf adaylarıyla aynı (resmi International Applicants sayfası)"
+        },
+        {
+          "round": "Midyear Report",
+          "date": "1 Şubat (birinci dönem notlarıyla)",
+          "note": "Danışman Midyear Report gönderir; öğrenciler kendi ara dönem transkriptlerini de self-submit edebilir"
+        }
+      ],
+      "reference_letters_count": "2 öğretmen değerlendirmesi (akademik derslerden, kendisini iyi tanıyan öğretmenler) + okul danışmanından Secondary School Report (transkript ve okul profiliyle). Gerekirse üçüncü bir tavsiye (başka öğretmen, işveren, rol model vb.) eklenebiliyor",
+      "essays_or_personal_statement": "Common/Coalition kişisel statement + UChicago Supplement: (1) listedeki promptlardan birini seçen bir extended essay ve (2) neden UChicago'ya gelmek istediğinize dair kısa bir essay. Opsiyonel video profili de mevcut",
+      "portfolio_or_maker_supplement": "Maker Portfolio adlı ayrı kanal yok. İsteğe bağlı ek materyaller (Optional Materials sayfası): sanat/yaratıcı çalışma, araştırma veya diğer supplement'lar UChicago Account üzerinden gönderilebiliyor; opsiyonel video profili de sunuluyor",
+      "required_documents_checklist": [
+        "Common Application veya Coalition/Scoir başvurusu + UChicago Supplement (extended essay + why UChicago kısa essay)",
+        "Başvuru ücreti (ihtiyaç temelli yardım başvurusu yapanlardan ücret alınmıyor; otomatik ücret muafiyeti) veya fee waiver",
+        "Secondary School Report (danışman mektubu) + resmi transkript (veya self-submitted transkript); İngilizce dışındaki transkript için onaylı çeviri + not ölçeği",
+        "2 öğretmen değerlendirmesi (akademik derslerden)",
+        "Midyear Report (1 Şubat'a kadar)",
+        "İsteğe bağlı: SAT/ACT skorları (test-optional/No Harm), İngilizce yeterlilik skorları (resmi veya self-reported), sanat/araştırma supplement'ları, video profili",
+        "Mali yardım için (uluslararası): Student Financial Aid Worksheet + 2025 vergi belgeleri (İngilizce çeviri ve USD karşılığı) + varlık belgeleri — CSS Profile/FAFSA GÖNDERİLMİYOR"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-27 Bursar (College, flat-rate): çeyreklik harç 25.320 USD → yıllık (3 çeyrek) 75.960 USD. Çeyreklik ek ücretler: College Student Services Fee 559 + U-Pass 106 + Class Fee 240 = 905 USD/çeyrek (2.715 USD/yıl) + USHIP sağlık sigortası (tutarı bu turda panelde görünmedi — UNVERIFIED). Bursar sayfası ayrıca konut/yemek oranlarına ve Financial Aid COA sayfasına bağlıyor ancak Financial Aid COA sayfası bu turda metin olarak açılamadığı için resmi toplam COA UNVERIFIED bırakıldı",
+      "annual_tuition_eu": "AB ayrımı yok: College flat-rate harç (2026-27'de çeyreklik 25.320 USD) tüm öğrenciler için aynı",
+      "estimated_annual_living_cost": "Harç dışı doğrulanmış kalemler: çeyreklik ücretler 905 USD (yıllık 2.715) + USHIP (UNVERIFIED tutar) + konut/yemek (Bursar Housing/Dining Rates sayfaları — tutarlar bu turda alınamadı, UNVERIFIED) + kitap/kişisel tahminleri. Toplam COA resmi sayfadan bu turda alınamadığı için UNVERIFIED; yalnızca harç+ücret bileşenleri doğrudur (75.960 + 2.715 = 78.675 USD/yıl, USHIP ve yaşam hariç)",
+      "visa_blocked_account_or_proof": "UNVERIFIED — sayısal mali kanıt tutarı bu turda doğrulanamadı",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "UChicago need-based financial aid (uluslararası birinci sınıf öğrenciler için — loan-free, %100 demonstrated need)",
+          "coverage": "Resmi International Financial Aid sayfasına göre: kabul edilip yardım başvurusunda bulunan öğrencilere gösterilen ihtiyacın %100'ü loan-free paketle karşılanıyor; paket harç, yurt, sağlık sigortası, yemek planı ve kitap/kişisel gider tahminlerini kapsayan tam maliyet üzerinden hesaplanıyor. Son dört yılda uluslararası öğrencilere yaklaşık 20 milyon USD ihtiyaç bursu teklif edilmiş; yakın tarihli 35 milyon USD'lik bağış uluslararası yardımı güçlendirmiş. Kritik kural: uluslararası öğrenciler yardıma yalnızca kabul başvurusuyla birlikte başvurursa uygun; kabul kararı sonrası veya dört yıl içinde yardım başvurusu yapılamıyor. Uluslararası transfer adaylarına mali yardım yok",
+          "criteria": "Student Financial Aid Worksheet (ABD vatandaşı/daímî oturumcu olmayanlar için tek form; UChicago Account üzerinden online) + 2025 vergi belgeleri (ABD dışıysa ülke eşdeğeri, İngilizce çeviri ve USD karşılığı; vergi beyanı yoksa işveren yazısı veya düzenli maaş yatışlı banka ekstresi) + Asset Verification Form (hesap bakiyeleri, birincil konut dışı gayrimenkul değeri vb.). CSS Profile ve FAFSA gönderilmiyor; Certification of Finances formu başvuruyla verilmiyor",
+          "deadline": "Yardım niyeti kabul başvurusuyla birlikte (denetim notundaki takvim: ED I/EA için 15 Kasım, ED II için 15 Ocak, RD için 15 Şubat — Worksheet son tarihleri). NOT: Bu tarihler uluslararası yardım sayfasının bu turda okunan metninde ayrıca görünmedi (sayfa tarihler içermiyordu); denetim notundaki tarihler olarak işlendi ve canlı sayfadan ayrıca teyit edilmelidir. Kabul son tarihleri: ED I/EA 2 Kasım 2026, ED II/RD 4 Ocak 2027"
+        },
+        {
+          "name": "Merit scholarships (uluslararası adaylar dahil)",
+          "coverage": "Akademik/ders dışı başarı, liderlik ve topluma bağlılığı tanımak için uluslararası adaylara kısmi harç bursu (tek seferlik veya yenilenebilir yıllık) sunuluyor (resmi International Financial Aid sayfası; tutar ve kriter detayları bu turda UNVERIFIED)",
+          "criteria": "UNVERIFIED detaylar (merit sayfası ayrıca açılmalıdır)",
+          "deadline": "UNVERIFIED"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Profesyonel okullar (Booth, Law, Pritzker Medicine, Harris Public Policy) lisansüstü düzeydedir; College'dan bu okullara otomatik geçiş yok (uluslararası FAQ'da bu soru özellikle ele alınıyor).",
+    "fit_by_field": {
+      "cs_software": "Computer Science ve Data Science major'ları resmi Areas of Study listesinde; neredeyse 70 major/60 minor ve Core Curriculum çerçevesinde. Kesin derece unvanı UNVERIFIED.",
+      "core_engineering": "Molecular Engineering (B.S.) lisans yolu; geleneksel makine/elektrik/havacılık major'ları yok. Genel 'Engineering' başlığının statüsü UNVERIFIED.",
+      "design_3d_modeling": "Architectural Studies major'ı ve Visual Arts programı; endüstriyel ürün tasarımı major'ı yok. İsteğe bağlı sanat supplement'ı portaldan gönderilebiliyor; portfolyo zorunluluğu VARSA UNVERIFIED.",
+      "biomedical_bioeng": "Bağımsız biyomedikal/biyomühendislik lisans major'ı bu turda doğrulanamadı (UNVERIFIED/yok olarak değerlendirildi); biyoloji ve moleküler mühendislik kesişimi ile pre-professional hazırlık yolları mevcut.",
+      "molecular_compbio": "Biological Sciences (A.B.), Biological Chemistry (B.S.) ve Cellular and Molecular Biology specialization'ı; Computational Neuroscience gibi kesişimler de resmi listede geçiyor.",
+      "medicine_health": "Doğrudan lisans tıp/di.../eczacılık yok; Pritzker School of Medicine lisansüstü düzeydedir. College, pre-professional hazırlık alanları sunuyor; Biological Sciences üzerinden pre-med yolu yürütülebilir ancak bu lisans tıp kabulü değildir.",
+      "econ_business_finance": "Economics (A.B.) güçlü lisans yolu; Booth lisansüstü. Doğrudan lisans işletme major'ı doğrulanamadı ('Business' başlığının statüsü UNVERIFIED).",
+      "law_ir_politics": "Political Science (A.B.), Public Policy Studies (A.B.) ve Law, Letters, and Society (A.B.) — hukukla kesişen disiplinlerarası lisans yolu; JD lisansüstü.",
+      "psychology_cogsci": "Psychology major'ı ve Cognitive Science (resmi listede); Comparative Human Development gibi komşu alanlar da mevcut. Psychology tekil detayları UNVERIFIED.",
+      "humanities_arts_media": "English Language and Literature, History, Comparative Literature, Cinema and Media Studies, Theater and Performance Studies (tümü QS profilinde BA programı); Core Curriculum beşeri bilimleri tüm öğrenciler için çekirdek yapıyor."
+    },
+    "general_notes": {
+      "advantages": [
+        "Test-optional + 'No Harm' politikası: SAT/ACT zorunlu değil; skor göndermek adaya zarar vermiyor, self-reported skor yeterli",
+        "İngilizce yeterlilik sınavı zorunlu değil: yeterlilik başvurunun başka yerinden gösterilebiliyorsa resmî skor gerekmiyor; self-reported skor kabul ediliyor",
+        "Uluslararası yardımı: kabul + başvuru anında yardım talebi varsa %100 demonstrated need, loan-free paket; merit bursları da uluslararası adaylara açık. Son dört yılda ~20M USD, 35M USD'lik yeni bağış",
+        "Başvuru ücreti, ihtiyaç temelli yardım başvurusu yapanlardan alınmıyor (otomatik muafiyet)",
+        "EA bağlayıcı değil; ED I/ED II seçenekleri de mevcut. Aynı son tarihler uluslararası adaylar için de geçerli",
+        "69 major + Core Curriculum: ekonomi, siyaset, psikoloji, beşeri bilimler ve moleküler bilimlerin tamamı aynı College çatısı altında"
+      ],
+      "risks_and_traps": [
+        "Yardım başvuru anına bağlı: uluslararası öğrenci kabulle birlikte yardım başvurusu yapmadıysa sonradan (kabul sonrası veya dört yıl içinde) yardım alamıyor — bu kritik takvim tuzağıdır; ayrıca uluslararası transfer adaylarına hiç yardım yok",
+        "CSS Profile/FAFSA gönderilmiyor: uluslararası adaylar yalnızca Student Financial Aid Worksheet + 2025 vergi belgeleri (çeviri + USD) + varlık formunu UChicago Account üzerinden veriyor; yanlış form göndermek süreci geciktirebilir",
+        "Need-blind durumu: resmi uluslararası yardım sayfası %100 need karşılama taahhüdü veriyor ancak kabulün mali durumdan bağımsız (need-blind) olduğunu bu turda açıkça doğrulamadık; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı ve bu başlık verification_gaps'e yazıldı — başvuru öncesi resmi Financial Overview sayfasından teyit edilmelidir",
+        "ED I ve ED II bağlayıcıdır: aynı dönemde başka okula ED yapılamaz; EA bağlayıcı değildir ancak EA stratejisi erken tur kısıtlarıyla birlikte planlanmalıdır",
+        "Harç/yurt tutarları bu turda resmi tablodan alınamadı (UNVERIFIED); burs olmadan maliyet yüksek varsayılmalıdır",
+        "Geleneksel mühendislik ve ürün tasarımı lisans major'ları yok: mühendislik Molecular Engineering, tasarım Architectural Studies/Visual Arts üzerinden dolaylı sağlanıyor",
+        "ESL/conditional acceptance programı yok: İngilizce yeterliliği kabul anında yeterli görülmelidir"
+      ],
+      "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: L11-L12'de matematik (calculus dahil), fizik, kimya, biyoloji ve bilgisayar bilimi dengesi CS/moleküler/mühendislik alanlarını açık tutar; ekonomi/siyaset/psikoloji için yazma, tarih ve sosyal bilimler ağırlığı dengelenmelidir. AP'ler UChicago'da zorunlu değil ve test-optional politika nedeniyle AP kotası yok; AP yükü genel akademik güç için planlanmalı, kredi tablosu UNVERIFIED olduğu için kesin muafiyet varsayılmamalıdır. AP Calculus BC ekonomi/nicel alanlar için faydalı hazırlıktır ancak resmi zorunluluk olarak bu turda doğrulanmadı. (2) Testler: SAT/ACT isteğe bağlı (No Harm); gönderilirse self-reported yeterli. İngilizce: resmî TOEFL/IELTS zorunlu değil — İngilizce eğitim veren özel Türk liseleri bağlamında yeterlilik başvurudan gösterilebilir; yine de güçlü bir skor adayı destekleyebilir. (3) Tasarım/Sanat: portfolyo zorunluluğu varsa UNVERIFIED; sanat supplement'ı isteğe bağlı olarak portaldan gönderilebiliyor. (4) Finans: yardım yalnızca başvuru anında talep edilebiliyor — Student Financial Aid Worksheet + 2025 vergi belgeleri (İngilizce çeviri/USD) kabul başvurusu son tarihiyle birlikte verilmelidir; CSS Profile GÖNDERİLMEZ. Erken tur: ED bağlayıcıdır, EA bağlayıcı değildir; EA 2 Kasım / RD 4 Ocak takvimiyle planlanmalıdır."
+    },
+    "verification_gaps": [
+      "2026-27 College harcı Bursar'dan doğrulandı (çeyreklik 25.320 USD flat-rate = yıllık 75.960 USD + çeyreklik ücretler 905 USD); ancak USHIP tutarı, konut/yemek oranları ve Financial Aid resmi COA toplamı bu turda metin olarak açılamadığı için toplam COA UNVERIFIED",
+      "Need-blind/need-aware ayrımı: resmi uluslararası yardım sayfası %100 demonstrated need (loan-free) taahhüdü veriyor ancak kabulün yardımdan bağımsız olduğunu açıkça belirtmiyor; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı",
+      "QS by Subject 2026 mühendislik/CS sıralaması bu turda doğrulanmadı (UNVERIFIED); QS genel sıralama 2026 #13 QS profilinden alındı",
+      "AP kredi/muafiyet tablosu, AP Calculus AB/BC kabulü ve AP Seminar/Research sayımı resmi sayfadan doğrulanamadı (UNVERIFIED)",
+      "Computer Science/Data Science'ın kesin derece unvanı (A.B./B.S.), 'Business' ve genel 'Engineering' başlıklarının statüsü ile Psychology tekil sayfası bu turda doğrulanamadı",
+      "ED I/ED II kısıt detayları ve merit burs tutar/kriter detayları resmi sayfalardan bu turda tam alınamadı",
+      "İngilizce yeterlilik için resmi minimum skor yayımlanmıyor; QS profilindeki IELTS 7+/TOEFL 100+ bilgileri resmi eşik olarak teyit edilmedi",
+      "Biyomedikal mühendisliği bağımsız lisans major'ı bulunamadı; bu alanda programs[]'a kayıt girilmedi, eksiklik fit_by_field içinde belirtildi",
+      "AP kredi tablosu: collegecatalog.uchicago.edu alt alanı bu turda bağlantı reddi verdi (tarayıcı+webfetch); tablo açılamadığı için AP kredi detayları UNVERIFIED bırakıldı — AP'ler yalnızca isteğe bağlı kanıt olarak işlendi",
+      "Uluslararası yardım Worksheet son tarihleri (ED I/EA 15 Kasım, ED II 15 Ocak, RD 15 Şubat) denetim notundan işlendi; okunan resmi sayfa metninde tarihler yer almadığı için canlı teyit UNVERIFIED"
+    ],
+    "source_urls": [
+      "https://college.uchicago.edu/",
+      "https://college.uchicago.edu/academics/programs-study",
+      "https://collegeadmissions.uchicago.edu/apply/",
+      "https://collegeadmissions.uchicago.edu/apply/application/",
+      "https://collegeadmissions.uchicago.edu/apply/application/required-materials/",
+      "https://collegeadmissions.uchicago.edu/apply/application/optional-materials/",
+      "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+      "https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/",
+      "https://collegeadmissions.uchicago.edu/apply/application/required-materials/#no-harm-testing",
+      "https://collegeadmissions.uchicago.edu/academics/areas-of-study/",
+      "https://www.topuniversities.com/universities/university-chicago",
+      "https://bursar.uchicago.edu/tuition-and-fees/tuition-and-fees-2026-27/tuition-and-fees-2026-27-college",
+      "https://bursar.uchicago.edu/tuition-and-fees/tuition-and-fees-2026-27",
+      "https://cs.uchicago.edu/",
+      "https://pme.uchicago.edu/",
+      "https://economics.uchicago.edu/",
+      "https://psychology.uchicago.edu/",
+      "https://collegeadmissions.uchicago.edu/financial-support/financial-overview/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_nyu",
+    "university_name": "New York University (NYU — New York campus; CAS, Stern, Tisch, Tandon başta olmak üzere okullar)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "nyu.edu",
+    "academic_year_checked": "2026/2027 (NYU Undergraduate Admissions ve Financial Aid sayfaları nyu.edu; ED I 1 Kasım, ED II 1 Ocak, RD 5 Ocak son tarihleri; test-optional politikası 2027-2028 başvuru döngüsü için geçerli; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "#55 dünya (QS World University Rankings 2026)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (College of Arts & Science) ve Computer Science/Data Science (Tandon School of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "NYU'da başvuruda okul/college ve program seçiliyor (Common App); okul bazlı değerlendirme var, tek bir 'genel üniversite' başvurusu değil",
+          "Bölüm bazlı ayrı lise ders ön koşulu bu turda tekil sayfalardan doğrulanamadı (UNVERIFIED)",
+          "NYU Cost of Attendance sayfası CAS ve Tandon School of Engineering'i lisans okulları arasında listeliyor"
+        ],
+        "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering, Electrical and Computer Engineering, Civil and Urban Engineering ve Chemical and Biomolecular Engineering (Tandon School of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Tandon'a başvuruda mühendislik okulu seçiliyor; bölüm bazlı ayrı şartlar bu turda tekil sayfalardan doğrulanamadı (UNVERIFIED)",
+          "Tandon School of Engineering, NYU'nun resmi lisans okulları listesinde (Cost of Attendance sayfası)"
+        ],
+        "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Integrated Design and Media (Tandon) ve Tisch oyun/fotoğraf programları (Photography and Imaging, Games)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S./B.F.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "NYU'da sanat programlarında audition/portfolyo gerekebilir: resmi sayfa 'Only submit artistic materials if your program requires an audition or portfolio' diyor; audition/portfolyo gerektiren programlarda Common App'ın bir ay önceden gönderilmesi öneriliyor",
+          "Integrated Design and Media ve Tisch programlarının tekil sayfaları bu turda açılamadı; kesin portfolyo/audition şartı program bazında UNVERIFIED",
+          "Bağımsız mimarlık lisansı bu turda doğrulanamadı"
+        ],
+        "official_program_url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedical Engineering (Tandon School of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Tandon'a mühendislik başvurusu; bölüm bazlı ayrı şartlar tekil sayfadan doğrulanamadı (UNVERIFIED)"
+        ],
+        "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology ve Biochemistry (College of Arts and Science) — pre-med hazırlık yolu dahil",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "CAS Biology/Biochemistry major'ları; bölüm bazlı ayrı kabul kuralı yayımlanmıyor (tekil sayfalar bu turda UNVERIFIED)",
+          "Tıp öncesi (pre-med) hazırlık CAS fen major'ları üzerinden yürütülebilir; bu lisans tıp kabulü değildir"
+        ],
+        "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Nursing (B.S.) — Rory Meyers College of Nursing",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "Rory Meyers College of Nursing, NYU Cost of Attendance sayfasında lisans okulu olarak listeleniyor",
+          "Doğrudan lisans tıp (MD) veya diş hekimliği programı yok; Grossman School of Medicine ve College of Dentistry lisansüstü düzeydedir. Tekil şartlar bu turda UNVERIFIED"
+        ],
+        "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business (B.S.) — Stern School of Business ve Economics (College of Arts and Science)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S. (Stern) / B.A. (CAS)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "NYU'da başvuruda okul seçiliyor: Stern'e Stern başvurusu, CAS Economics'e CAS başvurusu yapılıyor; okullar arası geçiş ayrıca düzenleniyor (bu turda detayı UNVERIFIED)",
+          "Bölüm bazlı ayrı lise ders şartı tekil sayfalardan doğrulanamadı (UNVERIFIED); ekonomi/nicel alanlar için calculus hazırlığı faydalı olabilir ancak zorunluluk resmi sayfada belirtilmiyor"
+        ],
+        "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (College of Arts and Science); Gallatin School of Individualized Study üzerinden bireysel hukuk/siyaset tasarımları",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kuruma okul bazlı başvuru; lisans hukuku (JD) yok — School of Law lisansüstü düzeydedir",
+          "Gallatin bireyselleştirilmiş çalışma okulu olarak resmi listede geçiyor; tekil major/konsantrasyon detayları bu turda UNVERIFIED"
+        ],
+        "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology ve Neural Science (College of Arts and Science)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "CAS başvurusu; bölüm bazlı ayrı şart yayımlanmıyor (tekil sayfalar UNVERIFIED)"
+        ],
+        "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Film and Television (B.F.A.) — Tisch School of the Arts; English ve History — College of Arts and Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.F.A. / B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Tisch programlarında audition/portfolyo gerekebilir (resmi sayfa kuralı: yalnızca program gerektiriyorsa sanatsal materyal gönderilir); program bazında kesin şart UNVERIFIED",
+          "Tisch School of the Arts ve CAS resmi lisans okulları listesinde geçiyor"
+        ],
+        "official_program_url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "true (resmi sayfa: tüm adaylar vatandaşlıktan bağımsız aynı kabul standartlarına tabi; uluslararası aday aynı genel süreci izliyor)",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "hayır (12 yıllık ön-üniversite eğitiminin tamamlanması yeterli; foundation yılı alternatif bir yeterlilik yolu olarak sayılıyor ancak Türk diploması için şart değil)",
+      "minimum_gpa_percent": null,
+      "details": "Resmi International Applicants sayfasına göre birinci sınıf uygunluğu: ABD 12. sınıfına eşdeğer ülkenin ön-üniversite eğitimini kayıt öncesi tamamlamak. 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamı) bu modele uygundur; Türkiye'ye özgü tablo International Qualifications Tool üzerinden ayrıca kontrol edilmelidir (bu turda araç açılamadı — UNVERIFIED detay). YKS yerleştirmesi şartı yok. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_optional — NYU test politikasına göre AP sınavları, test göndermeyi seçen adayın gönderebileceği tek test formu seçeneklerinden biri (SAT/ACT/AP/IB/A-Level/Uluslararası sınavlar arasından yalnızca biri seçilebiliyor); test göndermek zorunlu değil",
+      "min_ap_count": "AP kotası yok",
+      "min_ap_scores": "Kredi için genellikle 4 veya 5 (CAS/merkezi NYU tablosu; toplam test/transfer kredisi genelde en fazla 32 kredi)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "UNVERIFIED — AP Seminar/AP Research'ın çekirdek sayımı ve kredi durumu"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "NYU merkezi lisans AP tablosu (CAS referansı, College Board & nyu.edu): AP Calculus AB 4-5 -> 4 kredi (MATH-UA 121), AP Calculus BC 4 -> 4 kredi (MATH-UA 121) / 5 -> 8 kredi (MATH-UA 121+122); AP Biology 4-5 -> 8 kredi (BIOL-UA 11+12); AP Chemistry 4-5 -> 8 kredi (CHEM-UA 125+126); AP CS A 4-5 -> 4 kredi (CSCI-UA 101), AP CS Principles 4-5 -> 4 kredi (CSCI-UA 2/3). Maksimum test/transfer kredisi genelde 32 kredi (okula göre değişir); AP Seminar/Research durumu okul danışmanından teyit edilmelidir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-OPTIONAL: NYU resmi sayfaya göre test-optional politikası 2027-2028 başvuru döngüsüne kadar sürecek. Common App'te test gönderip göndermeme ve hangi formun değerlendirileceği seçiliyor; test gönderilecekse yalnızca BİR form seçilebiliyor (SAT, ACT, AP Exams, IB Diploma, GCE A-Level veya International Examinations). Self-reported/resmi olmayan skorlar Applicant Portal üzerinden başvuru incelemesinde kabul ediliyor; kayıt yaptıranlardan resmi skor isteniyor",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Özel giriş sınavı yok (test-optional)",
+          "modules_or_topics": "NYU kendi giriş sınavını uygulamıyor; yukarıdaki tek-form seçeneği geçerli",
+          "test_dates": "Son tarihler başvuru planına göre (ED I 1 Kasım, ED II 1 Ocak, RD 5 Ocak; 23:59 yerel saat)",
+          "applies_to_programs": "Tüm lisans başvuruları (New York campus; Abu Dhabi/Shanghai ayrı kılavuzlara tabi)"
+        }
+      ],
+      "interview_required": "hayır — zorunlu mülakat belirtilmiyor (UNVERIFIED; Tisch gibi programlarda audition/portfolyo ayrıca gerekebilir)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "İngilizce ana dil değilse ve başvurudan önceki son 3 tam ardışık akademik yıl tamamen İngilizce müfredatlı (ESL/karma olmayan) okulda okunmadıysa İngilizce yeterlilik testi zorunlu: TOEFL iBT (MyBest kabul edilmez), IELTS Academic (One Skill Retake kabul edilmez), PTE Academic, Cambridge C1/C2, Duolingo English Test (rekabetçi referans bandı: TOEFL ~100, IELTS ~7.5, DET ~130-135; kesin eşik okula göre değişebilir).",
+      "rc_english_medium_waiver_accepted": true,
+      "local_language_requirement": null,
+      "notes": "Son 3 tam ardışık akademik yıl tamamen İngilizce eğitim veren (ESL/karma müfredat olmayan) okul mezunları muafiyet kapsamındadır; İngilizce eğitim veren özel Türk liseleri bu koşulu belgelerle teyit ederek muafiyetten yararlanabilir. Lisansta yerel dil şartı yok (New York campus)."
+    },
+    "application_process": {
+      "portal": "Common Application (tüm kampüsler için) + NYU'ya özgü okul/program seçimi ve gerekirse audition/portfolyo; başvuru sonrası Applicant Portal",
+      "deadlines": [
+        {
+          "round": "Early Decision I (ED I) — bağlayıcı",
+          "date": "1 Kasım (karar 15 Aralık; 23:59 yerel saat)",
+          "note": "Bağlayıcı; kesin kısıtlar resmi sayfadan ayrıca teyit edilmelidir"
+        },
+        {
+          "round": "Early Decision II (ED II) — bağlayıcı",
+          "date": "1 Ocak (karar 15 Şubat)",
+          "note": "UNVERIFIED kısıt detayları"
+        },
+        {
+          "round": "Regular Decision (RD)",
+          "date": "5 Ocak (karar 1 Nisan)",
+          "note": "Audition/portfolyo gerektiren programlarda Common App'ın bir ay önceden gönderilmesi öneriliyor"
+        },
+        {
+          "round": "Mali yardım (CSS Profile) — birinci sınıf",
+          "date": "ED I: 10 Kasım; ED II: 10 Ocak; RD: 1 Şubat (CSS Profile, NYU kodu 2785)",
+          "note": "Yardım son tarihleri kabul son tarihlerinden ayrıdır; FAFSA kodu 002785 (ABD vatandaşları/daímî oturumculara yönelik federal form; uluslararası aday CSS Profile kullanır)"
+        }
+      ],
+      "reference_letters_count": "UNVERIFIED ( resmi öğretmen/danışman mektubu sayısı bu turda tekil sayfalardan alınamadı)",
+      "essays_or_personal_statement": "Common App personal statement + NYU'ya özgü sorular (bu turda tekil soru listesi UNVERIFIED)",
+      "portfolio_or_maker_supplement": "Maker Portfolio adlı ayrı kanal yok. Tisch gibi programlarda audition/portfolyo gerekebilir — resmi kurala göre sanatsal materyal yalnızca program gerektiriyorsa gönderilir (araştırma yazısı/fotoğraf gibi istenmeyen supplement'lar dikkate alınmıyor). Audition/portfolyo programlarında başvuru bir ay erken öneriliyor",
+      "required_documents_checklist": [
+        "Common Application (okul/program ve kampüs seçimiyle) + NYU supplement soruları",
+        "Başvuru ücreti veya Common App üzerinden ücret muafiyeti (mali zorlukta istenebiliyor)",
+        "Transkript (resmi veya gayriresmi kabul ediliyor; İngilizce dışı belgede resmi İngilizce çeviri — okul yetkilisi veya akredite çeviri kurumu)",
+        "İsteğe bağlı tek test formu: SAT, ACT, AP Exams, IB, A-Level veya International Examinations (self-reported kabul; kayıt sonrası resmi skor)",
+        "İngilizce yeterlilik kanıtı (gerekirse — eşikler UNVERIFIED, resmi sayfadan kontrol edilmelidir)",
+        "Program gerektiriyorsa audition/portfolyo",
+        "Mali yardım için: CSS Profile (kod 2785; ED I 10 Kasım / ED II 10 Ocak / RD 1 Şubat) — uluslararası adaylar için de geçerli yol bu sayfada belirtiliyor",
+        "Kabul sonrası: dört yıllık finansmanı gösteren Certification of Finances + AFCOE (kayıt depozitosu sonrası, I-20/DS-2019 öncesi)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-27 NYU Bursar tam zamanlı (12-18 kredi/dönem) okul bazlı harçlar: CAS ~68.574 USD/yıl (34.287/dönem), Stern ~70.464 USD/yıl (35.232/dönem), Tisch ~75.326 USD/yıl (37.663/dönem), Tandon ~67.976 USD/yıl (sabit plan bazlı 135.952/4 dönem). Yurt, yemek, kitap ve sigorta dahil tahmini toplam COA ~95.000-99.000+ USD/yıl; kesin zorunlu ücretler NYU Bursar look-up aracından teyit edilmelidir.",
+      "annual_tuition_eu": "ABD/AB ayrımı yok; okul bazlı aynı tam zamanlı liste harcı geçerlidir (yukarıdaki 2026-27 Bursar tutarları).",
+      "estimated_annual_living_cost": "UNVERIFIED (resmi yurt/yemek/kitap/ulaşım kalemleri sayfada okul bazlı tablolarda; bu turda sayısal değerler alınamadı)",
+      "visa_blocked_account_or_proof": "Kabul edilen öğrenciler dört yıllık öğrenimin finansmanını gösteren Certification of Finances sunmak zorunda; AFCOE formu kayıt depozitosu sonrası online dolduruluyor ve destek belgeleri (tasarruf, aile desteği, dış burs mektupları vb.) I-20/DS-2019 verilmeden önce iletiliyor. Sayısal bloke tutar resmi sayfada bu turda belirtilmedi (UNVERIFIED tutar)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "NYU Promise / need-based aid (birinci sınıf, New York campus)",
+          "coverage": "Resmi sayfalara göre: ilk kez tam zamanlı birinci sınıf olarak New York campus'e kabul edilen öğrencilerde NYU gösterilen ihtiyacın %100'ünü karşılıyor (NYU Promise); geliri 100.000 USD altında ve tipik varlıklardaki aileler harç ödemiyor; burslar harç artışlarına göre her yıl ayarlanıyor. Ayrıca resmi International Applicants sayfası: ABD vatandaşı/daímî oturumcu olmayan birinci sınıf adaylarına da ihtiyaç temelli burslar mevcut (CSS Profile ile başvuru). Kritik sınırlar: transfer ve ikinci lisans öğrencileri NYU kurumsal yardımına uygun değil; Promise yalnızca ilk kez tam zamanlı birinci sınıf öğrencilerine. İhtiyacın %100 karşılanmasının uluslararası adaylarda need-blind kabul anlamına gelip gelmediği resmi sayfalarda bu turda açıkça doğrulanmadı (UNVERIFIED) — NYU'nun uluslararası adayda yardımı sınırlı/need-aware uyguladığı genel olarak bilinse de bu dosyada resmi sayfa metni esas alındı ve belirsizlik verification_gaps'e yazıldı",
+          "criteria": "CSS Profile (NYU kodu 2785) son tarihleri: ED I 10 Kasım, ED II 10 Ocak, RD 1 Şubat; belgeler applicant type'a göre değişiyor (ABD içi/dışı ayrımı sayfada belirtiliyor ancak detaylar bu turda UNVERIFIED)",
+          "deadline": "CSS Profile: ED I 10 Kasım / ED II 10 Ocak / RD 1 Şubat (kabul son tarihlerinden ayrı)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Profesyonel okullar (Grossman Medicine, Law, Dentistry, Stern MBA vb.) lisansüstü düzeydedir; otomatik geçiş yok, ayrı başvuru gerekir. NYU'nun Abu Dhabi ve Shanghai kampüsleri ayrı başvuru kılavuzlarına tabidir ve bu dosya New York campus kapsamındadır.",
+    "fit_by_field": {
+      "cs_software": "CAS Computer Science ve Tandon Computer Science/Data Science yolları; başvuruda okul seçimi kritik (CAS mı Tandon mu). Tekil müfredat detayları UNVERIFIED.",
+      "core_engineering": "Tandon School of Engineering: makine, elektrik-bilgisayar, inşaat-şehir ve kimya-biyomoleküler mühendislikleri. Okul bazlı başvuru; tekil şartlar UNVERIFIED.",
+      "design_3d_modeling": "Tandon Integrated Design and Media ile Tisch Photography/Games programları; audition/portfolyo program bazında gerekebilir (resmi kural doğrulandı, program bazında şart UNVERIFIED). Bağımsız mimarlık major'ı doğrulanamadı.",
+      "biomedical_bioeng": "Tandon Biomedical Engineering (B.S.) lisans yolu. Tekil sayfa detayı UNVERIFIED.",
+      "molecular_compbio": "CAS Biology ve Biochemistry major'ları; pre-med hazırlığı bu yoldan yürütülebilir. Tekil detaylar UNVERIFIED.",
+      "medicine_health": "Rory Meyers College of Nursing (B.S.) sağlık bilimleri lisans yolu; doğrudan lisans tıp/di... yok (Grossman/Dentistry lisansüstü). Pre-med CAS fen major'larıyla mümkündür.",
+      "econ_business_finance": "Stern School of Business (B.S. Business) ve CAS Economics — NYU başvurusu okul bazlıdır, Stern ile CAS ayrı başvurulardır.",
+      "law_ir_politics": "CAS Political Science; Gallatin bireyselleştirilmiş çalışmalarla hukuk/siyaset kesişimi tasarlanabilir. Lisans hukuku yok (Law School lisansüstü). Uluslararası ilişkiler major'ının statüsü bu turda UNVERIFIED bırakıldı.",
+      "psychology_cogsci": "CAS Psychology ve Neural Science (bilişsel/sinirbilim yolu). Tekil detaylar UNVERIFIED.",
+      "humanities_arts_media": "Tisch Film and Television (B.F.A., audition/portfolyo gerekebilir) ve CAS English/History major'ları; Steinhardt kültür/eğitim okulu da lisans seçenekleri sunuyor."
+    },
+    "general_notes": {
+      "advantages": [
+        "Test-optional politikası 2027-2028 döngüsüne kadar geçerli; test gönderilecekse SAT/ACT yerine AP, IB veya A-Level'den biri tek form olarak seçilebiliyor — AP-only strateji resmi olarak mümkün",
+        "NYU Promise: New York campus'e kabul edilen ilk kez birinci sınıf öğrencilerde gösterilen ihtiyacın %100'ü; 100.000 USD altı gelirli ailelerde harç yok",
+        "Aynı kabul standartları vatandaşlıktan bağımsız; 130'dan fazla ülkeden öğrenci (New York campus)",
+        "Okul çeşitliliği: Stern, Tisch, Tandon, CAS, Steinhardt, Gallatin, Rory Meyers tek üniversite altında — 10 alanın tamamına lisans kapısı var (mimarlık hariç UNVERIFIED/nedensel)",
+        "Ücret muafiyeti Common App üzerinden istenebiliyor; gayriresmi transkript/skor incelemede kabul ediliyor, resmi çeviri okul yetkilisi veya akredite kurumdan yapılabiliyor"
+      ],
+      "risks_and_traps": [
+        "Okul bazlı başvuru: NYU'ya genel başvuru yok — CAS, Stern, Tisch, Tandon ayrı okul başvurularıdır; yanlış okul seçimi kabul şansını ve program erişimini doğrudan etkiler. Tek bir okula başvurulduğu için 10 alan aynı başvuruda paralel açılamaz; seçim başvuru anında yapılmalıdır",
+        "ED bağlayıcı: ED I (1 Kasım) ve ED II (1 Ocak) bağlayıcıdır; ED kısıtları resmi sayfadan ayrıca kontrol edilmelidir. RD 5 Ocak",
+        "Mali yardım takvimi kabulden ayrı: CSS Profile ED I için 10 Kasım, ED II için 10 Ocak, RD için 1 Şubat — kabul son tarihinden sonra verilemez",
+        "Transferlerin NYU kurumsal yardımına uygun olmaması ve Promise'in yalnızca ilk kez tam zamanlı birinci sınıf öğrencilerine uygulanması: geç başvuru/yön değişikliği mali riski artırır",
+        "Need-blind belirsizliği: resmi sayfalar %100 need karşılamayı ilk kez birinci sınıf kabul edilenler için yazıyor ancak uluslararası adayda kabulün yardımdan bağımsız olduğunu bu turda doğrulayamadık; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı. Ayrıca F-1/J-1 öğrencileri eğitim giderleri için ABD'de genel olarak çalışamıyor",
+        "Harçlar okula göre değişiyor ve 2027-2028 tahminleri henüz resmen onaylanmadı (Temmuz 2027); kesin tutar UNVERIFIED — bütçe hesabı Bursar lookup ile ayrıca yapılmalıdır",
+        "Tisch gibi okullarda audition/portfolyo: yalnızca program gerektiriyorsa sanatsal materyal gönderiliyor, gereksiz supplement dikkate alınmıyor; portfolyo programlarında başvuru bir ay erken öneriliyor",
+        "NYU Abu Dhabi ve Shanghai ayrı kılavuzlara tabi: New York campus kuralları (son tarihler, yardım) bu kampüslere otomatik taşınmaz"
+      ],
+      "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: L11-L12'de matematik (calculus dahil), fizik, kimya, biyoloji ve bilgisayar bilimi dengesi CAS/Tandon/Stern yollarını açık tutar; beşeri/sosyal alanlar için İngilizce ve yazma gücü dengelenmelidir. AP'ler NYU'da zorunlu değil ancak test formu olarak AP seçeneği resmi olduğundan güçlü AP skorları SAT/ACT yerine geçebilir; AP kredi tablosu UNVERIFIED olduğu için AP'lere kesin ders muafiyeti gözüyle bakılmamalıdır. AP Seminar/Research sayımı UNVERIFIED. (2) Testler: test-optional (2027-28'e kadar); gönderilecekse yalnızca tek form (SAT/ACT/AP/IB/A-Level) seçiliyor, self-reported yeterli. (3) İngilizce: ABD dışı başvuruda yeterlilik kanıtı gerekebilir — minimum skorlar ve İngilizce eğitim veren özel Türk liseleri muafiyeti UNVERIFIED olduğundan resmi sayfa başvuru öncesi kontrol edilmeli, gerekirse TOEFL hazırlığı erken başlamalıdır. (4) Tasarım/Sanat: Tisch hedefleniyorsa portfolyo/audition çalışmaları erken başlamalı ve başvuru bir ay erken gönderilmelidir. (5) Okul seçimi: NYU'da tek okul başvurusu esastır — CS için CAS mı Tandon mu, ekonomi için Stern mi CAS mı gibi seçimler L11'de netleştirilmelidir. (6) Finans: CSS Profile (kod 2785) ED I 10 Kasım / ED II 10 Ocak / RD 1 Şubat tarihlerine göre planlanmalıdır; kabul sonrası dört yıllık finansman kanıtı (Certification of Finances/AFCOE) şarttır."
+    },
+    "verification_gaps": [
+      "QS 2026 genel sırası (#55) doğrulandı; QS by Subject 2026 alan sıralamaları ayrıca teyit edilmedi (UNVERIFIED)",
+      "2026-27 okul bazlı temel harçlar (CAS ~68.574 / Stern ~70.464 / Tisch ~75.326 / Tandon ~67.976 USD) Bursar verisinden eklendi; tekil lab/stüdyo ücretleri, zorunlu üniversite ücretleri ve 2027-2028 kesin tutarlar (Temmuz 2027 onayı) ayrıca kontrol edilmelidir",
+      "İngilizce yeterlilik için 3+ tam ardışık yıl tamamen İngilizce müfredat muafiyeti doğrulandı; okul bazlı kesin minimum test puanları (referans: TOEFL ~100 / IELTS ~7.5 / DET ~130-135) ayrıca teyit edilmelidir",
+      "Need-blind/need-aware: resmi sayfalar ilk kez birinci sınıf kabul edilenlerde %100 need karşılamayı yazıyor ancak uluslararası kabulün yardımdan bağımsız olduğu bu turda açıkça doğrulanmadı; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı",
+      "Merkezi CAS AP kredi tablosu (Calc AB/BC, Bio, Chem, CS A/CSP) eklendi; AP Seminar/Research durumu ile Tandon/Stern'e özgü AP kredi istisnaları ayrıca doğrulanmalıdır (UNVERIFIED)",
+      "Okul/program tekil sayfaları (Stern major'ları, Tisch audition/portfolyo detayları, Tandon tekil mühendislik şartları, International Relations major statüsü) bu turda açılamadı; program listesi resmi okul listesine dayanıyor, detaylar UNVERIFIED",
+      "Öğretmen/danışman mektubu sayısı ve NYU supplement soru listesi bu turda alınamadı (UNVERIFIED)",
+      "Türkiye'ye özgü diploma tablosu International Qualifications Tool üzerinden ayrıca doğrulanmalıdır (araç bu turda açılamadı)"
+    ],
+    "source_urls": [
+      "https://www.nyu.edu/admissions/undergraduate-admissions/apply.html",
+      "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html",
+      "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/international-applicants.html",
+      "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests.html",
+      "https://www.nyu.edu/admissions/financial-aid-and-scholarships.html",
+      "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student.html",
+      "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_duke",
+    "university_name": "Duke University (Trinity College of Arts & Sciences & Pratt School of Engineering)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "duke.edu",
+    "academic_year_checked": "2026-2027 admission cycle (admissions.duke.edu Checklist ve First-Year sayfaları; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "#62 dünya (QS World University Rankings 2026; QS resmi profili topuniversities.com'da 2026 için #62, 2027 için #70)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (bu turda QS by Subject mühendislik/CS sıralaması ayrıca doğrulanmadı)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (B.A. ve B.S.) — Trinity College",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Başvuruda iki okuldan biri seçiliyor: Trinity College of Arts & Sciences veya Pratt School of Engineering (resmi First-Year sayfası)",
+          "Genel ders önerisi: 4 yıl İngilizce ve en az 3'er yıl matematik, fen bilimleri, dünya dili ve sosyal bilimler; her yıl 5 akademik ders öneriliyor. AP/IB/onur dersleri uygun olduğunda teşvik ediliyor",
+          "Computer Science B.A. ve B.S. programları QS profilinde ayrı ayrı listeleniyor"
+        ],
+        "official_program_url": "https://www.cs.duke.edu/undergraduate/degrees"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering, Electrical and Computer Engineering, Civil Engineering ve Environmental Engineering (B.S.E.) — Pratt School of Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Pratt'a başvuracak adaylarda calculus zorunlu, fizik kuvvetle öneriliyor (resmi First-Year sayfası — homeschooled bölümünde de aynısı tekrarlanıyor)",
+          "En az bir tavsiye mektubu matematik veya fen öğretmeninden olmalı (Pratt başvurusu için)",
+          "QS profili B.S.E. Mechanical, ECE (birkaç track), Civil ve Environmental Engineering major'larını listeliyor"
+        ],
+        "official_program_url": "https://pratt.duke.edu/academics/undergrad/majors-minors/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Art History with a Concentration in Architecture (B.A.) ve Visual Arts (B.A.) — Trinity College",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Trinity başvurusu; mimarlık ayağı Art History içindeki Architecture konsantrasyonu, görsel üretim ayağı Visual Arts major'ı",
+          "Sanat pratiğini Duke'da sürdürmeyi planlayan aday isteğe bağlı tek Arts Supplement gönderebiliyor (SlideRoom; cinematic arts, dance, music, photography, theater veya visual arts alanlarından biri); supplement fakülte üyesi tarafından değerlendiriliyor, zorunlu değil",
+          "Endüstriyel/ürün tasarımı lisans major'ı yok; tasarım mühendisliği kesişimi Pratt içindeki mühendislik tasarımı dersleriyle sınırlı (detay UNVERIFIED)"
+        ],
+        "official_program_url": "https://admissions.duke.edu/academic-possibilities/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedical Engineering (B.S.E.) — Pratt School of Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Pratt başvurusu: calculus zorunlu, fizik kuvvetle öneriliyor; matematik/fen öğretmeni tavsiyesi gerekli",
+          "QS profili Biomedical Engineering içeren çift derece programlarını (Mechanical/Biomedical ve Civil & Environmental/Biomedical) listeliyor; bağımsız BME major'ının tekil sayfası bu turda ayrıca açılmadı"
+        ],
+        "official_program_url": "https://pratt.duke.edu/academics/departments/bme/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology (B.A./B.S.) — Cell and Molecular, Genetics, Genomics, Biochemistry konsantrasyonları dahil",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Trinity başvurusu; Biology B.A. ve B.S. programları çok sayıda konsantrasyonla QS profilinde listeleniyor (Cell and Molecular, Genetics, Genomics, Biochemistry, Ecology, Neurobiology vb.)",
+          "Bölüm bazlı ayrı kabul şartı yayımlanmıyor"
+        ],
+        "official_program_url": "https://biology.duke.edu/undergraduate/majors-minor"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Accelerated Bachelor of Science in Nursing (ABSN) — hızlandırılmış hemşirelik lisansı",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S. (hızlandırılmış)",
+        "duration_years": "UNVERIFIED",
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "QS profili Accelerated Bachelor of Science in Nursing programını listeliyor; hızlandırılmış programların hedef kitlesi ve ön şartları (önceki derece vb.) bu turda tekil sayfadan doğrulanamadı (UNVERIFIED)",
+          "Doğrudan lisans tıp (MD) programı yok: School of Medicine lisansüstü düzeydedir. Pre-med hazırlığı Biology vb. Trinity major'larıyla yürütülebilir; bu lisans tıp kabulü değildir"
+        ],
+        "official_program_url": "https://pratt.duke.edu/academics/undergrad/majors-minors/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (B.A. ve B.S.) — Trinity College; Public Policy Studies — Sanford School of Public Policy",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Trinity/Sanford başvurusu bağlamında değerlendirme; lisans işletme major'ı yok (Fuqua School of Business lisansüstü MBA düzeyindedir) — ekonomi yolu Trinity Economics ve Sanford Public Policy üzerinden yürüyor",
+          "QS profili Economics B.A. ve B.S. ile Public Policy Studies (Economic Policy ve Health Policy track'leri) programlarını listeliyor",
+          "Bölüm bazlı lise şartı yayımlanmıyor; ekonomi için calculus hazırlığı Pratt'taki kadar zorunlu değil (Trinity'de calculus şartı resmi sayfada belirtilmiyor)"
+        ],
+        "official_program_url": "https://econ.duke.edu/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science ve International Comparative Studies (Trinity College); Public Policy Studies (Sanford)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Lisans hukuku yok (Duke Law School lisansüstü JD düzeyindedir); hukuk/siyaset yolu Political Science, International Comparative Studies ve Sanford Public Policy Studies üzerinden",
+          "QS profili International Comparative Studies B.A. programını doğruluyor; Political Science tekil sayfası bu turda ayrıca açılmadı (detay UNVERIFIED)"
+        ],
+        "official_program_url": "https://sanford.duke.edu/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (B.A./B.S.) ve Neuroscience (B.A.) — Trinity College",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Trinity başvurusu; QS profili Psychology B.A. ve B.S. ile Neuroscience B.A. programlarını listeliyor",
+          "Bilişsel/sinirbilim kesişimi Neuroscience ve Biology konsantrasyonlarıyla (Neurobiology) desteklenebiliyor"
+        ],
+        "official_program_url": "https://trinity.duke.edu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "English (B.A.), History (B.A.) ve Theater Studies (B.A.) — Trinity College",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Trinity başvurusu; QS profili English, History ve Theater Studies (Acting, Critical Studies, Dramaturgy and Directing track'leri) programlarını listeliyor",
+          "Tiyatro/sinema alanında uygulama hedefleyen aday isteğe bağlı Arts Supplement (SlideRoom) gönderebiliyor",
+          "Bölüm bazlı ayrı şart yayımlanmıyor"
+        ],
+        "official_program_url": "https://trinity.duke.edu/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "true (uluslararası öğrenciler için ayrı başvuru yok; aynı Common Application/QuestBridge süreci ve aynı test politikası geçerli — resmi First-Year sayfası)",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "hayır (uluslararası adaylarda ek foundation şartı belirtilmiyor; resmi lise transkripti doğrudan okuldan gönderiliyor)",
+      "minimum_gpa_percent": null,
+      "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamında) ile doğrudan başvuru: belgeler okul tarafından doğrudan gönderilmeli; transkript İngilizce değilse resmi çeviri/hizmet, EducationUSA danışmanı veya okul yetkilisi çevirisi + orijinal belge birlikte sunuluyor. Öğrenciler 100'den fazla ülkeden geliyor ve uluslararası başvuru ayrı değil. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_optional — AP/IB skorları aday isterse değerlendiriliyor; test-optional politika kapsamında SAT/ACT göndermemek dezavantaj değil. AP Assignment: skorlar dosyada varsa opt-out edilse bile AP/IB skorları bastırılmıyor (resmi sayfa)",
+      "min_ap_count": "AP kotası yok",
+      "min_ap_scores": "Kredi için tabloya göre değişiyor (aşağıdaki not); genel kabul minimumu yok. Calculus AB yalnızca 5 ile kredi; BC 4→MATH 21, 5→MATH 21+22",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu AP yok; AP CS A 4-5 → COMPSCI 101L kredisi (Registrar tablosu)"
+        ],
+        "core_engineering": [
+          "Calculus (Pratt başvurusu için lise calculus zorunlu); kredide AP Calculus AB yalnızca 5 ile, BC 4 veya 5 ile MATH 21/22 kredisi veriyor; AP Physics C 4-5 → PHYSICS 25/26, algebra-based Phys1&2 kabul edilmiyor"
+        ],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [
+          "Calculus (Pratt için lise calculus zorunlu; fizik kuvvetle önerili); AP Chemistry 4→CHEM20/5→CHEM21, AP Biology 4→BIO20/5→BIO21"
+        ],
+        "molecular_compbio": [
+          "Zorunlu AP yok; AP Biology 4→BIOLOGY 20, 5→BIOLOGY 21; AP Chemistry 4→CHEM 20, 5→CHEM 21"
+        ],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar ve AP Research Registrar AP tablosunda YER ALMIYOR (2026-27 incoming tablosu) — kredi/placement verilmiyor; çekirdek AP sayısına girip girmediği bu tablodan pozitif kanıtlanamıyor",
+        "AP Economics: Macroeconomics ve Microeconomics 'Not accepted' olarak tabloda işaretli",
+        "AP Physics 1 & 2 (Algebra-Based) 'Not accepted'; Human Geography 'Not accepted'",
+        "Self-reported AP skorları kredi için uygun DEĞİL — puanlar College Board'dan doğrudan Registrar'a (Duke kodu 5156) gönderilmeli"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "Duke Registrar 2026-2027 incoming tablosu (registrar.duke.edu/student-resources/advanced-placement-credit): AP Calculus AB 5→MATH 21 (sonraki MATH 122L/112L); AP Calculus BC 4→MATH 21, BC 5→MATH 21+22 (sonraki MATH 202/212/218/221); AP Physics C Mechanics 4 veya 5→PHYSICS 25, Electricity & Magnetism 4 veya 5→PHYSICS 26 (sonraki ders bölüm danışmanlığıyla); AP Chemistry 4→CHEM 20, 5→CHEM 21; AP Biology 4→BIOLOGY 20, 5→BIOLOGY 21 (ikisi de BIOLOGY 201L/202L'ye ilerletiyor); AP Computer Science A 4 veya 5→COMPSCI 101L (sonra COMPSCI 201); AP Computer Science Principles 5→COMPSCI 20 (herhangi CS dersi); AP Statistics 5→STA 20; AP Psychology 5→PSY 11; AP English Language 4/5 ve English Literature 4/5 kredi veriyor. AP Seminar/AP Research tabloda yok (kredi yok). Puanlar College Board'dan doğrudan Registrar'a gönderilmeli (kod 5156), self-reported skorlar kredi için kullanılmıyor; puanlar ilk kayıt öncesi gönderilmeli (son tarih mezuniyet öncesi)."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-OPTIONAL (2026-2027 döngüsü): Duke resmi sayfaya göre birinci sınıf ve transfer adaylarında test-optional; skorsuz başvurmak dezavantaj değil. Skor gönderenlerde self-reported kabul; kayıt yaptıranlardan resmi skor isteniyor. SAT'te her bölümden en yüksek skor, ACT'te en yüksek bölüm skorlarından (single date + superscore) composite oluşturuluyor; essay zorunlu değil. ACT science bölümü özellikle STEM için teşvik ediliyor ama zorunlu değil. Son test tarihleri: ED için SAT 7 Kasım, ACT 17 Ekim; RD için SAT 5 Aralık, ACT 12 Aralık. Duke CEEB kodu 5156. AP/IB skorları da raporlanırsa değerlendiriliyor",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Özel giriş sınavı yok (test-optional)",
+          "modules_or_topics": "Duke kendi giriş sınavını uygulamıyor; SAT/ACT/AP/IB skorları isteğe bağlı",
+          "test_dates": "ED: SAT 7 Kasım / ACT 17 Ekim son test; RD: SAT 5 Aralık / ACT 12 Aralık son test",
+          "applies_to_programs": "Tüm lisans başvuruları (Trinity ve Pratt; uluslararası dahil)"
+        }
+      ],
+      "interview_required": "hayır (zorunlu değil) — mezun gönüllü alumni mülakatları kapasiteye göre sunuluyor, herkese verilemiyor; verilmemesi olumsuz değil. Uluslararası adaylarda InitialView mülakatları da değerlendiriliyor. Ayrıca yalnızca ABD liselerinde okuyanlara açık isteğe bağlı Glimpse videosu (60-90 sn, 22 USD; muafiyet var) ED 9 Kasım / RD 11 Ocak'a kadar"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Zorunlu değil ama öneriliyor: ana dili İngilizce olmayan veya İngilizce eğitim veren müfredatta olmayan adayların İngilizce yeterlilik testi alması tavsiye ediliyor (zorunlu değil, en yüksek skor kullanılıyor, sınavlar arasında tercih yok). Beklenen minimumlar (resmi sayfa): Cambridge C1/C2 180; Duolingo 130; IELTS 7; PTE Academic 70; TOEFL 21 Ocak 2026 öncesi testte 100, 21 Ocak 2026 ve sonrası yeni ölçekte 5.0",
+      "rc_english_medium_waiver_accepted": true,
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liseleri diploması bağlamında aday İngilizce müfredatta olduğu için test 'recommend but do not require' kategorisinde; yine de güçlü bir skor dosyayı destekleyebilir. Lisansta yerel dil şartı yok."
+    },
+    "application_process": {
+      "portal": "Common Application (veya uygun öğrenciler için QuestBridge) + Duke'a özgü kısa essay soruları; başvuruda Trinity veya Pratt seçimi yapılıyor",
+      "deadlines": [
+        {
+          "round": "Early Decision (ED) — bağlayıcı",
+          "date": "2 Kasım (2026-2027 döngüsü; kararlar Aralık ortası)",
+          "note": "ED Agreement; First Quarter notları 20 Kasım'a kadar (danışman, Common App Optional Report ile); son testler SAT 7 Kasım / ACT 17 Ekim; Glimpse 9 Kasım'a kadar; ek mali yardım belgeleri 15 Kasım. ED'de ihtiyaç bursu hesabı RD ile aynı; bazı durumlarda mali nedenle ED taahhüdünden muafiyet mümkün"
+        },
+        {
+          "round": "Regular Decision (RD)",
+          "date": "4 Ocak (kararlar Mart sonu/Nisan başı)",
+          "note": "Son testler SAT 5 Aralık / ACT 12 Aralık; Glimpse 11 Ocak'a kadar; Midyear Grade Report 15 Şubat"
+        },
+        {
+          "round": "Mali yardım (CSS Profile)",
+          "date": "ED: 3 Kasım öncelikli (sayfada ayrıca 2 Kasım başvurusu ile birlikte belirtiliyor); RD: 1 Şubat",
+          "note": "FAFSA yalnızca ABD vatandaşı/daímî oturumculara (uluslararası aday atlar); uluslararası adayda yabancı vergi formu + İngilizce işveren yazısı, orijinal + çeviri + USD karşılığı (IDOC üzerinden istenirse)"
+        },
+        {
+          "round": "Transfer",
+          "date": "15 Mart (kararlar Mayıs ortası; reply 1 Haziran)",
+          "note": "Duke Transfer veya Coalition Application; test-optional"
+        }
+      ],
+      "reference_letters_count": "3 zorunlu mektup: 1 okul danışmanı (Secondary School Report) + 2 öğretmen (ana akademik derslerden, tercihen son iki yıl içinde). Pratt'ta en az biri matematik/fen öğretmeni. Ayrıca isteğe bağlı 1 kişisel tavsiye (işveren/mentor vb.)",
+      "essays_or_personal_statement": "Common App personal essay + Duke'a özgü zorunlu iki kısa essay (her biri 250 kelime): 'Why Duke?' ve 'Communities'; ayrıca üç seçenekten birine isteğe bağlı 250 kelimelik essay (Viewpoints and Experiences / Difference of Opinion / Something You Are Excited About)",
+      "portfolio_or_maker_supplement": "'Maker Portfolio' ayrı kanalı yok. Arts Supplement isteğe bağlı ve yalnızca Duke'da sanatsal faaliyeti sürdürmeyi planlayanlar için: SlideRoom üzerinden, yılda bir supplement (sinematik sanatlar, dans, müzik, fotoğraf, tiyatro veya görsel sanatlar); lise düzeyini aşan bağlılık kanıtı bekleniyor. Ayrı resume/research abstract kabul edilmiyor (ek bilgiler Additional Information'a)",
+      "required_documents_checklist": [
+        "Common Application (veya uygun öğrencilerde QuestBridge) — Trinity veya Pratt seçimiyle; $85 başvuru ücreti veya ücret muafiyeti",
+        "Duke'a özgü zorunlu iki kısa essay (Why Duke 250 kelime + Communities 250 kelime) + isteğe bağlı üçüncü 250 kelimelik essay (üç seçenekten biri); Glimpse videosu yalnızca ABD liseleri için (ED 9 Kasım / RD 11 Ocak, 22 USD)",
+        "Lise transkripti (resmi; okul/danışman tarafından doğrudan) — ED'de First Quarter notları 20 Kasım'a kadar; RD'de Midyear Grade Report 15 Şubat; kayıt sonrası Final Report",
+        "Secondary School Report + danışman tavsiyesi (1 mektup)",
+        "2 öğretmen tavsiyesi (ana akademik derslerden; Pratt'ta en az biri matematik/fen öğretmeni) — toplam 3 zorunlu mektup; isteğe bağlı 1 kişisel öneri (işveren/mentor)",
+        "İsteğe bağlı: SAT/ACT skorları (test-optional; self-reported kabul, kayıt sonrası resmi; son testler ED SAT 7 Kasım/ACT 17 Ekim, RD SAT 5 Aralık/ACT 12 Aralık), AP/IB skorları (raporlanırsa değerlendiriliyor; dosyada varsa bastırılamıyor), İngilizce yeterlilik (önerilir, zorunlu değil; IELTS 7/TOEFL 100 vb. beklenen minimumlar)",
+        "İsteğe bağlı Arts Supplement (yalnızca Duke'da sanata devam edecek adaylar; SlideRoom, yılda 1 supplement — cinematic arts/dance/music/photography/theater/visual arts)",
+        "Mali yardım için: CSS Profile (ED 3 Kasım / RD 1 Şubat; uluslararası aday FAFSA'yı atlar) + istenirse IDOC ile yabancı vergi formu ve İngilizce işveren yazısı (orijinal+çeviri+USD); uluslararası adayda başvuruda aid-interest kutusu işaretlenmeli",
+        "Kabul sonrası: AP/IB resmi puanları College Board'dan doğrudan Registrar'a (kod 5156) — self-reported puanlar kredi için kullanılmıyor"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "Sayfada yayımlı tahmini: harç 70.265 USD/yıl + tahmini ücretler 2.907 USD (toplam tahmini budżet 98.549 USD: yurt 10.910 + yemek 10.075 + kitap 536 + kişisel 3.274 + ulaşım (yurt içi) 582 dahil). Resmi 2026-27 COA baharda ilan edildikçe yardım tahminleri güncelleniyor (resmi sayfa notu)",
+      "annual_tuition_eu": "ABD/AB ayrımı yok: aynı liste fiyatı (yukarıdaki tahmini toplam 98.549 USD)",
+      "estimated_annual_living_cost": "Harç dışı kalemler: ücretler 2.907 + yurt 10.910 + yemek 10.075 + kitap 536 + kişisel 3.274 + ulaşım 582 (yurt içi adrese göre değişir) = 28.284 USD/yıl",
+      "visa_blocked_account_or_proof": "F-1 vizesi için eğitim giderlerini karşılama kanıtı + I-20 (Certificate of Eligibility) gerekli; I-20 yalnızca kabul teklifi kabul edildikten ve Certificate of Financial Responsibility tamamlandıktan sonra düzenleniyor (resmi sayfa). Sayısal bloke hesap tutarı bu turda yayımlanmamış (UNVERIFIED tutar)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Need-based financial aid (uluslararası adaylar — ayrı ve daha seçici havuz)",
+          "coverage": "Kritik kural (resmi sayfa): yabancı vatandaşlar ihtiyaç bursuna yalnızca ilk başvurusuyla birlikte başvurursa herhangi bir noktada uygun olabiliyor; 'no financial aid interest' ile kabul edilen uluslararası öğrenci lisans öğrenimi boyunca hiç yardım başvurusunda bulunamıyor. Yardım isteğiyle başvuran uluslararası adaylar ayrı kabul havuzunda değerlendiriliyor ve bu havuzda kabul oranı genellikle genel oranın yarısından az. ABD vatandaşları/uygun göçmen olmayanlarda ise yardım başvurusu kabulü olumsuz etkilemiyor (need-blind beyanı). Duke uluslararası adaylara dört yıllık yardım ödülü veriyor; tamamlanınca otomatik yenileniyor (öğrencinin varışta zorunlu mali yardım oturumuna katılması gerekiyor). Lisans öğrencilerinin %50'si yardım alıyor; öğrencilerin %75'i borçsuz mezun oluyor. Yabancı vatandaş için CSS Profile ED'de 3 Kasım, RD'de 1 Şubat; IDOC istenirse yabancı vergi formu + iki ebeveynin işvereninden İngilizce gelir yazısı (orijinal+çeviri+USD) veya self-employed/non-filer formu",
+          "criteria": "Başvuruda 'financial aid interest' kutusu işaretlenmeli (yanlış işaretlendiyse Admissions'a başvurup düzeltilebilir); CSS Profile (FAFSA uluslararası aday tarafından atlanır); ek belgeler College Board IDOC ile",
+          "deadline": "CSS Profile: ED 3 Kasım / RD 1 Şubat (2026-27); ek belgeler ED'de 15 Kasım'a kadar"
+        },
+        {
+          "name": "Merit scholarships (tüm adaylar otomatik değerlendirilir)",
+          "coverage": "Sınırlı sayıda merit bursu için tüm Duke adayları otomatik değerlendiriliyor; ihtiyaç bursu başvurusu merit seçimini olumsuz etkilemiyor (resmi sayfa). Tutar/kriter detayları bu turda UNVERIFIED (University Scholars and Fellows sayfası ayrıca açılmalıdır)",
+          "criteria": "Otomatik değerlendirme (ayrı başvuru yok)",
+          "deadline": "UNVERIFIED"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Profesyonel okullar (Law JD, Fuqua MBA, Medicine MD, Sanford MPP) lisansüstü düzeydedir; otomatik geçiş yok.",
+    "fit_by_field": {
+      "cs_software": "Computer Science B.A./B.S. (Trinity); Pratt ECE içindeki Computer Engineering track'leriyle kesişim mümkün. AP/IB skorları raporlanırsa değerlendiriliyor (kredi detayları UNVERIFIED).",
+      "core_engineering": "Pratt B.S.E.: Mechanical, ECE, Civil, Environmental Engineering. Pratt başvurusu için lise calculus zorunlu, fizik kuvvetle öneriliyor ve matematik/fen öğretmeni tavsiyesi gerekli — bu, dosyanın en somut alan şartıdır.",
+      "design_3d_modeling": "Art History with a Concentration in Architecture (mimarlık) ve Visual Arts (görsel üretim) Trinity çatısında; isteğe bağlı SlideRoom Arts Supplement yalnızca Duke'da sanata devam edecek adaylar için. Endüstriyel ürün tasarımı major'ı yok.",
+      "biomedical_bioeng": "Pratt Biomedical Engineering (B.S.E.); calculus zorunluluğu ve fizik önerisi geçerli. QS çift-derece listeleri BME varlığını doğruluyor.",
+      "molecular_compbio": "Biology B.A./B.S. konsantrasyonları (Cell and Molecular, Genetics, Genomics, Biochemistry, Neurobiology vb.) — Duke'un en geniş lisans konsantrasyon setlerinden biri.",
+      "medicine_health": "Doğrudan lisans tıp yok; Accelerated BSN (QS listesinde) sağlık bilimleri lisans kapısı olarak var ancak hedef kitlesi/ön şartları UNVERIFIED. Pre-med yolu Biology ve ilgili Trinity major'larıyla yürütülebilir.",
+      "econ_business_finance": "Economics B.A./B.S. (Trinity) ve Public Policy Studies (Sanford; Economic Policy track'i dahil). Fuqua lisans işletmesi sunmuyor; başvuru Trinity/Pratt düzeyinde yapılıyor, major sonra seçiliyor.",
+      "law_ir_politics": "Political Science, International Comparative Studies (B.A., QS doğrulandı) ve Sanford Public Policy Studies; lisans hukuku yok (JD lisansüstü).",
+      "psychology_cogsci": "Psychology B.A./B.S. ve Neuroscience B.A. (QS doğrulandı); Biology Neurobiology konsantrasyonuyla sinirbilim kesişimi geniş.",
+      "humanities_arts_media": "English, History, Theater Studies (Acting/Critical/Dramaturgy track'leri), Music, Visual Arts, Art History — Trinity beşeri/sanat yelpazesi geniş; isteğe bağlı Arts Supplement SlideRoom üzerinden."
+    },
+    "general_notes": {
+      "advantages": [
+        "Test-optional 2026-27: SAT/ACT göndermemek dezavantaj değil; self-reported kabul, AP/IB de raporlanırsa değerlendiriliyor",
+        "İngilizce yeterlilik 'recommend but do not require': İngilizce eğitim veren özel Türk liseleri diploması bağlamında aday muafiyet kategorisinde; istenirse minimumlar açık (IELTS 7, TOEFL 100/5.0 yeni ölçek, Duolingo 130, PTE 70, Cambridge 180)",
+        "Pratt şartı net: calculus zorunlu + fizik önerili + math/science tavsiyesi — mühendislik hedefi L11'de AP Calculus/fizik ile karşılanabilir",
+        "Uluslararası yardımı dört yıllık ve otomatik yenileniyor; merit bursları tüm başvuruculara otomatik değerlendiriliyor (yardım başvurusu merit'i etkilemiyor)",
+        "Maliyet şeffaf: tahmini toplam 98.549 USD yayımlanmış; lisans öğrencilerinin %50'si yardım alıyor, %75'i borçsuz mezun oluyor",
+        "Aday isterse Glimpse videosu/InitialView/alumni mülakatı gibi opsiyonel kanıt kanalları var (Glimpse yalnızca ABD liseleri için)"
+      ],
+      "risks_and_traps": [
+        "Uluslararası need-aware havuz: yardım isteyen yabancı vatandaşlar ayrı ve daha seçici havuzda (kabul oranı genelin yarısından azı); 'aid interest' işaretlenmeden kabul edilen uluslararası öğrenci dört yıl boyunca hiç yardım alamıyor — başvuru anındaki bu tek kutucuk kritik tuzaktır",
+        "ED bağlayıcı: ED'de kabul, diğer başvuruların geri çekilmesi anlamına gelir; ancak Duke ED'de mali yetersizlikte salıverme (release) imkânını belirtiyor — yine de ED kararı aile bütçe incelemesiyle verilmelidir",
+        "Test-optional ama boşluk değil: AP/IB skorları dosyada varsa opt-out ile bastırılamıyor; zayıf AP skorları dosyada kalır — hangi skorların raporlanacağı önceden düşünülmelidir",
+        "Pratt calculus şartı: sonradan eklenemez; L11-L12 ders planı Pratt hedefi için calculus (ve tercihen fizik) içermelidir",
+        "Toplam maliyet yüksek (tahmini ~98,5k USD/yıl); 2026-27 COA baharda güncellenir — yardım tahminleri bu güncellemeyle değişebilir",
+        "Arts Supplement yalnızca Duke'da sanata devam edecek adaylar için ve yalnızca SlideRoom üzerinden; posta/e-posta ile gönderilen materyal kabul edilmiyor, ayrı resume/research abstract ise hiç kabul edilmiyor",
+        "Glimpse yalnızca ABD liselerinde okuyanlara açık (uluslararası aday için uygun değil); InitialView/alumni mülakatı kapasiteye bağlı ve verilmemesi olumsuz değil"
+      ],
+      "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: Duke 4 yıl İngilizce + en az 3'er yıl matematik, fen, dünya dili, sosyal bilimler ve yılda 5 akademik ders öneriyor. L11-L12'de AP Calculus BC + AP Physics (Pratt için calculus zorunlu, fizik kuvvetle önerili) + AP Chemistry/Biology/CS dengesi mühendislik, CS, biyomedikal ve moleküler alanları açık tutar; Trinity hedefleniyorsa AP yükü beşeri/sosyal alanlarla dengelenebilir. AP'ler kredi açısından sınırlı (Registrar değerlendirmesi kabul-sonrası; tablo UNVERIFIED) — kredi varsayımı yapılmamalı, ancak AP/IB skorları dosyaya girerse opt-out ile bastırılamıyor. (2) Testler: SAT/ACT test-optional; gönderilecekse self-reported yeterli, ED için son testler SAT 7 Kasım/ACT 17 Ekim, RD için 5/12 Aralık. (3) İngilizce: test zorunlu değil; İngilizce eğitim veren özel Türk liseleri bağlamında aday 'English-medium curriculum' muafiyetinde — yine de IELTS 7/TOEFL 100 bandında bir skor dosyayı güçlendirebilir (en yüksek skor kullanılıyor). (4) Tasarım/Sanat: Arts Supplement hedefleniyorsa lise düzeyini aşan çalışma ve SlideRoom hazırlığı erken başlamalı; supplement major şartı değil. (5) Finans: uluslararası aday için başvuruda aid-interest kutusu hayatidir — işaretlenmezse dört yıl boyunca yardım yok; CSS Profile ED 3 Kasım / RD 1 Şubat, yabancı vergi + çeviri/USD belgeleri IDOC'a hazır olmalıdır. Erken tur: ED bağlayıcıdır; aile bütçe incelemesi yapılmadan ED seçilmemelidir."
+    },
+    "verification_gaps": [
+      "QS by Subject mühendislik/CS sıralaması bu turda doğrulanmadı; QS genel 2026 #62 QS profilinden alındı",
+      "Biomedical Engineering bağımsız major'ının tekil sayfası ve Accelerated BSN'in hedef kitlesi/ön şartları bu turda açılamadı (UNVERIFIED)",
+      "Political Science tekil sayfası bu turda ayrıca açılmadı; program adı Trinity College yapısından biliniyor ancak içerik detayı UNVERIFIED",
+      "Mali yardım sayfasında ED CSS son tarihi 3 Kasım, Checklist sayfasında ED başvurusu 2 Kasım olarak veriliyor; fark sayfa içi tutarsızlıktan kaynaklanıyor — 2 Kasım başvuru + 3 Kasım CSS olarak dosyaya yazıldı",
+      "Merit burslarının tutar/kriter detayları (University Scholars and Fellows) bu turda açılamadı",
+      "2026-27 resmi Cost of Attendance baharda ilan edilecek; sayfadaki 98.549 USD tahmini bu turda yayımlı değer olarak kullanıldı",
+      "F-1 için sayısal bloke hesap tutarı Duke tarafından bu sayfalarda belirtilmiyor",
+      "AP Seminar/AP Research Registrar 2026-27 tablosunda yer almıyor; kredi verilmediği tablo yokluğundan çıkarıldı (ayrıca 'not accepted' diye tek tek işaretli değil)"
+    ],
+    "source_urls": [
+      "https://admissions.duke.edu/",
+      "https://admissions.duke.edu/checklist/",
+      "https://admissions.duke.edu/first-year-applicants/",
+      "https://admissions.duke.edu/financial-support/",
+      "https://admissions.duke.edu/academic-possibilities/",
+      "https://www.topuniversities.com/universities/duke-university",
+      "https://registrar.duke.edu/student-resources/advanced-placement-credit/",
+      "https://pratt.duke.edu/academics/undergrad/majors-minors/",
+      "https://pratt.duke.edu/academics/departments/bme/",
+      "https://www.cs.duke.edu/undergraduate/degrees",
+      "https://econ.duke.edu/",
+      "https://sanford.duke.edu/",
+      "https://trinity.duke.edu/",
+      "https://biology.duke.edu/undergraduate/majors-minor",
+      "https://www.cs.duke.edu/",
+      "https://pratt.duke.edu/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_northwestern",
+    "university_name": "Northwestern University (Weinberg, McCormick, Medill, Communication, SESP, Bienen okulları)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "northwestern.edu",
+    "academic_year_checked": "2026-2027 başvuru döngüsü (admissions.northwestern.edu deadlines tablosu: ED 1 Kasım 2026, RD 4 Ocak 2027; undergradaid sayfaları; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "#=42 dünya (QS World University Rankings 2026; QS resmi profili topuniversities.com'da 2026 için #=42, 2027 için #=45)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (bu turda QS by Subject mühendislik/CS sıralaması ayrıca doğrulanmadı)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (B.S. ve B.A.-CS) ve Artificial Intelligence — McCormick; Data Science — Weinberg",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S./B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Altı lisans okulu (WCAS, Communication, SESP, Engineering, Journalism & Marketing, Music) ve 100'den fazla major/minor; başvuruda okul seçimi yapılıyor (resmi Majors and Minors sayfası)",
+          "Computer Science (BS) ve Computer Science BA-CS major'ları McCormick listesinde; Artificial Intelligence major'ı da McCormick'te, Data Science major'ı Weinberg'de (resmi liste satırları)",
+          "Integrated Science Program (ISP) ve Mathematical Methods in the Social Sciences (MMSS) genel başvurunun ötesinde ayrı başvuru/kabul süreçlerine tabi seçici major'lar (resmi Testing Policy FAQ)"
+        ],
+        "official_program_url": "https://www.mccormick.northwestern.edu/computer-science/academics/undergraduate/cs-major/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical, Electrical, Computer, Chemical, Civil, Environmental, Materials Science, Industrial Engineering ve Manufacturing & Design Engineering (MaDE) — McCormick School of Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "McCormick başvurusu; resmi major listesi Mechanical, Electrical, Computer, Chemical, Civil ve Environmental Engineering ile Materials Science, Industrial Engineering ve MaDE programlarını satır satır doğruluyor",
+          "Bölüm bazlı ayrı lise ders şartı bu turda tekil sayfalardan doğrulanamadı (UNVERIFIED); genel olarak calculus/fizik hazırlığı mühendislik için beklenir ancak resmi zorunluluk olarak bu turda alınmadı"
+        ],
+        "official_program_url": "https://www.mccormick.northwestern.edu/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Manufacturing & Design Engineering (BS-MaDE) ve Segal Design Certificate — McCormick; Architectural Engineering and Design Minor",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "MaDE, McCormick'te hem major (BS) hem Segal Design Certificate ile sunuluyor (resmi liste); Architectural Engineering and Design bir minor olarak listeleniyor",
+          "Game Design, Media Arts and Animation minor'ı Communication'da mevcut (3B/animasyon kesişimi); portfolyo şartı varsa UNVERIFIED",
+          "Bağımsız mimarlık lisansı yok; mimarlık ayağı Architectural Engineering and Design minor'ı üzerinden"
+        ],
+        "official_program_url": "https://www.mccormick.northwestern.edu/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedical Engineering (Major) — McCormick; Biotechnology and Biochemical Engineering Minor",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "McCormick başvurusu; Biomedical Engineering resmi major listesinde, Biotechnology and Biochemical Engineering minor olarak geçiyor",
+          "Bölüm bazlı ayrı lise şartı UNVERIFIED (tekil sayfada ayrıca doğrulanmadı)"
+        ],
+        "official_program_url": "https://www.mccormick.northwestern.edu/biomedical/academics/undergraduate/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biological Sciences (Major) ve Chemistry (Major) — Weinberg College of Arts and Sciences",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Weinberg başvurusu; Biological Sciences ve Chemistry resmi major listesinde satır olarak var",
+          "Bölüm bazlı ayrı kabul şartı yayımlanmıyor"
+        ],
+        "official_program_url": "https://weinberg.northwestern.edu/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Global Health Studies — Weinberg adjunct major (ek major niteliğinde)",
+        "ucas_or_program_code": null,
+        "degree_type": "Adjunct Major (ek lisans)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "Global Health Studies resmi listede Adjunct Major olarak geçiyor (birincil major ile birlikte alınan sağlık bilimleri kesişimi); tek başına birincil lisans programı değildir",
+          "Doğrudan lisans tıp (MD) veya diş hekimliği yok; Feinberg School of Medicine lisansüstü düzeydedir. Pre-med hazırlığı Biological Sciences gibi Weinberg major'larıyla yürütülebilir; bu lisans tıp kabulü değildir"
+        ],
+        "official_program_url": "https://weinberg.northwestern.edu/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (Major) ve Mathematical Methods in the Social Sciences (MMSS) — Weinberg; Kellogg Certificate ve IMC Certificate (Medill)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. (çoğunlukla)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "Economics resmi major listesinde (WCAS); MMSS ayrı başvuru/kabul sürecine tabi seçici major (Testing FAQ'da açıkça belirtiliyor)",
+          "Doğrudan lisans işletme major'ı yok: Kellogg Program for Undergraduates bir certificate programı, Integrated Marketing Communications da Medill sertifikasıdır; Kellogg School of Management lisansüstü MBA düzeyindedir",
+          "Bölüm bazlı lise şartı yayımlanmıyor (UNVERIFIED detay)"
+        ],
+        "official_program_url": "https://economics.northwestern.edu/undergraduate/major/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (Major), Legal Studies (Major) ve International Studies (Adjunct Major) — Weinberg",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Resmi listede Political Science ve Legal Studies major, International Studies adjunct major olarak geçiyor",
+          "Lisans hukuku yok (Pritzker School of Law lisansüstü JD düzeyindedir); hukuk kesişimi Legal Studies major'ı üzerinden"
+        ],
+        "official_program_url": "https://weinberg.northwestern.edu/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (Major), Cognitive Science (Major) ve Neuroscience (Major) — Weinberg",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Üçü de resmi Majors and Minors listesinde satır olarak doğrulanıyor (WCAS)",
+          "Bölüm bazlı ayrı şart yayımlanmıyor"
+        ],
+        "official_program_url": "https://weinberg.northwestern.edu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Journalism (Major) — Medill; Radio/Television/Film (Major) ve Theatre (Major) — Communication; English: Literature / Creative Writing (Major) ve History (Major) — Weinberg; Music Performance/Studies — Bienen",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S. (Journalism) / B.A./B.Mus.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "Medill Journalism resmi listede major olarak geçiyor (QS profili de B.S. in Journalism programını listeliyor); Communication içinde Radio/Television/Film, Theatre ve Performance Studies major'ları var",
+          "Bienen School of Music adayları ve Communication Music Theater Certificate adayları ek başvuru/audition şartlarına tabi olabilir (resmi Deadlines sayfası 'additional materials' uyarısı veriyor; program bazında detay UNVERIFIED)",
+          "Integrated Marketing Communications Medill'de lisans sertifikası olarak mevcut",
+          "Bienen School of Music başvuruları için admission sayfası (music.northwestern.edu/admission) audition/ön eleme şartlarını duyuruyor; Medill Journalism lisans sayfası medill.northwestern.edu/journalism/undergraduate-journalism adresinde"
+        ],
+        "official_program_url": "https://www.medill.northwestern.edu/journalism/undergraduate-journalism/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "true (uluslararası adaylar için ayrı başvuru süreci yok; aynı prosedürler geçerli — resmi International Applicants FAQ)",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "hayır (uluslararası FAQ'da foundation şartı belirtilmiyor; tam akademik programı bitirmiş olmak bekleniyor — kısmen tamamlanmış programla başvuru dezavantaj olarak değerlendiriliyor)",
+      "minimum_gpa_percent": null,
+      "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamında) ile doğrudan başvuru: tüm adaylar Eylül çeyreği (fall quarter) başlangıcı için başvuruyor. Yabancı akademik belgelerde transkriptlerin onaylı İngilizce çevirisi zorunlu (çeviri hizmeti, ülkedeki hizmet veya EducationUSA/NACES kaynaklı kuruluşlar kullanılabilir). Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_optional — AP/IB skorları isteğe bağlı 'useful but optional' bilgi olarak değerlendiriliyor; SAT/ACT göndermeyen adaydan ek materyal istenmiyor ve AP/IB'ye özel bir mecburiyet getirilmiyor (resmi Testing FAQ). Yalnızca okul bitirmesi dış sınav skoruna bağlıysa bu skorlar istenmeye devam ediyor",
+      "min_ap_count": "AP kotası yok",
+      "min_ap_scores": "Kredi tablosuna göre değişiyor (aşağıdaki not); çoğu derste 5 şartı var, CS A/Principles ile Statistics'te 4 de kredi veriyor",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu AP yok; AP CS A 4/5 → COMP_SCI 1CA, CS Principles 4/5 → COMP_SCI 1CP kredisi (Registrar 2026-27 tablosu)"
+        ],
+        "core_engineering": [
+          "Zorunlu AP yok (kredi ayrı); AP Calculus AB 4→MATH 220-1 / 5→2 ünite, BC 4→2 ünite / 5→3 ünite; AP Physics C yalnızca 5 ile kredi, AP Physics 1/2 de yalnızca 5"
+        ],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [
+          "Zorunlu AP yok; AP Chemistry yalnızca 5→CHEM 1XX, AP Biology yalnızca 5→BIOL_SCI 1XX kredisi"
+        ],
+        "molecular_compbio": [
+          "Zorunlu AP yok; AP Biology yalnızca 5, AP Chemistry yalnızca 5 (1'er ünite)"
+        ],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar ve AP Research, Registrar'ın entering 2026-27 AP tablosunda YER ALMIYOR — kredi verilmiyor",
+        "Aynı alanda AP+IB (veya transfer) çift kredisi yok: yalnızca bir küme sonuç sayılıyor (örn. calculus AP+IB)",
+        "AP/IB kredisi alınan ders Northwestern'da tekrar alınırsa kredi 0 üniteye düşüyor (transkriptte AP notasyonu kalıyor)"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "Northwestern Registrar, entering 2026-27 tablosu (registrar.northwestern.edu AP/IB credits sayfası; kredi lisans okullarında standart, derece şartına kullanımı okul bazlı): AP Calculus AB (veya BC'nin AB alt skoru) 4→MATH 220-1 (1 ünite), 5→MATH 220-1,2 (2 ünite); AP Calculus BC 4→MATH 220-1,2 (2 ünite), 5→MATH 220-1,2 + Math 226-0 (3 ünite), BC 4 altı AB satırına bakıyor; AP Physics 1 yalnızca 5→PHYSICS 130-1+lab (1,34 ünite), Physics 2 yalnızca 5, Physics C Mechanics yalnızca 5→PHYSICS 135-1+136-1, Physics C Electricity & Magnetism yalnızca 5→PHYSICS 135-2+136-2; AP Chemistry yalnızca 5→CHEM 1XX (1 ünite), AP Biology yalnızca 5→BIOL_SCI 1XX (1 ünite); AP Computer Science A 4 veya 5→COMP_SCI 1CA (1 ünite), AP CS Principles 4 veya 5→COMP_SCI 1CP (1 ünite); AP Statistics 4 veya 5→STAT 210-0; AP Psychology yalnızca 5→PSYCH 110-0; AP Statistics/CS Principles dışında çoğu derste 5 şart (örn. English Language/Literature 5→2 ünite, Econ Macro 5→ECON 201-0, Micro 5→ECON 202-0). AP Seminar/AP Research tabloda yok. Tekrarlanan derste kredi düşüyor, aynı alanda çift kredi yok."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-OPTIONAL: SAT/ACT ne birinci sınıf ne transfer adaylarında zorunlu değil; gönderilirse holistik incelemede değerlendiriliyor, gönderilmezse review etkilenmiyor (resmi FAQ). Self-reported kabul (İngilizce yeterlilik hariç — o resmî gönderimle); kayıt yaptıranlar en yüksek self-reported skorları doğrulayan resmi skor gönderiyor. Score Choice serbest; SAT superscore ediliyor; ACT'te en yüksek bölüm skorları + resmi superscore (kendi ACT superscore'unu hesaplamayın uyarısı var). Kodlar: SAT 1565, ACT 1106. Geç skorlar: ED'de Ekim/Kasım testleri 30 Kasım 2026'ya kadar self-report edilebiliyor; RD'de Aralık testleri 15 Şubat 2027'ye kadar. ACT science zorunlu değil",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Özel giriş sınavı yok (test-optional); ancak ISP ve MMSS seçici major'larında ayrı süreç",
+          "modules_or_topics": "SAT/ACT isteğe bağlı; AP/IB isteğe bağlı ek bilgi. Integrated Science Program ve MMSS program sitelerine göre ayrıca değerlendirilebiliyor",
+          "test_dates": "ED: 30 Kasım 2026'ya kadar self-report (Ekim/Kasım testleri); RD: 15 Şubat 2027'ye kadar (Aralık testleri)",
+          "applies_to_programs": "Tüm lisans başvuruları (ISP/MMSS ayrı süreç; Bienen audition şartları ayrıca geçerli olabilir)"
+        }
+      ],
+      "interview_required": "hayır — mülakatlar InitialView üzerinden isteğe bağlı; yapmayan dezavantajda değil, yapanın dosyası holistik incelemede ek bakış açısı olarak değerlendiriliyor (resmi FAQ)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Zorunlu resmi minimum skor YOK ancak skor şart koşuluyor: ana dili İngilizce olmayan VEYA lise eğitimi İngilizce olmayan adaylar İngilizce yeterlilik sınavı göndermek zorunda (resmi FAQ). Kabul edilenler: TOEFL iBT (kod 1565; ITP Plus for China kabul edilmiyor), IELTS (+ Indicator), Duolingo English Test. Skorlar resmî olarak sınav kuruluşundan gönderilmeli, self-report kabul edilmiyor; superscore/MyBest kullanılmıyor. Resmi minimum yok — rekabetçi adayların tüm bölümlerde yüksek aralıkta skor aldığı belirtiliyor (QS profilindeki IELTS 6.5+/TOEFL 83+/DET 115+ bilgileri resmi eşik değildir)",
+      "rc_english_medium_waiver_accepted": true,
+      "local_language_requirement": null,
+      "notes": "Kural 'first language not English OR secondary schooling not in English' şeklinde: İngilizce eğitim veren özel Türk liseleri diploması bağlamında ikinci koşul (İngilizce eğitim) sağlanıyor ancak ana dil koşulunun yorumu Northwestern'a ait — başvuruda İngilizce eğitim kanıtı transkriptle gösterilmeli ve gerekirse resmi skor hazır tutulmalıdır (resmi eşik yorumu UNVERIFIED). Dil muafiyeti varsayımıyla başvurmadan önce requirements sayfası kontrol edilmelidir."
+    },
+    "application_process": {
+      "portal": "Common Application veya Coalition powered by Scoir + Northwestern supplement soruları; başvuruda okul (Weinberg/McCormick/Medill/Communication/SESP/Bienen) seçiliyor",
+      "deadlines": [
+        {
+          "round": "QuestBridge National College Match",
+          "date": "1 Ekim 2026 (yardım son tarihi aynı)",
+          "note": "College Match ile eşleşen bağlayıcı taahhüt veriyor; uygunluk: ABD vatandaşı/daímî oturumcu veya ABD'de lise okuyan (vatandaşlıktan bağımsız) adaylar"
+        },
+        {
+          "round": "Early Decision (ED) — bağlayıcı",
+          "date": "1 Kasım 2026, 23:59 (başvuranın yerel saati); karar Aralık ortası; kayıt/depozito 1 Şubat",
+          "note": "Kabulde diğer başvurular geri çekiliyor ve kayıt zorunlu; yardım teklifi ED/RD ile aynı hesaplanıyor. Northwestern ED kabul oranının genelde RD'den yüksek olduğunu kendisi belirtiyor (havuz gücüne bağlı)"
+        },
+        {
+          "round": "Regular Decision (RD)",
+          "date": "4 Ocak 2027, 23:59 (yerel saat); karar Mart sonu; kayıt 1 Mayıs",
+          "note": "Standart testler için Aralık ayı öneriliyor (geç self-report 15 Şubat'a kadar)"
+        },
+        {
+          "round": "Mali yardım (uluslararası)",
+          "date": "ED: 1 Aralık 2026; RD: CSS Profile 2 Şubat 2027 (admissions tablosunda 1 Şubat) ve vergi belgeleri 5 Şubat",
+          "note": "Sayfalar arasında ED/RD yardım tarihinde küçük farklılık var (1 vs 2 Şubat); dosyada her iki değer not edildi. Kasım 2026 College Board kesintisi nedeniyle Northwestern öncelikli son tarihlerin kaçırılmasının uygunluğu etkilemeyeceğini, ancak ödül bildirimi zamanlamasını geciktirebileceğini duyurdu"
+        },
+        {
+          "round": "Transfer (ED/RD)",
+          "date": "ED Transfer 1 Mart 2027; RD Transfer 1 Nisan 2027 (yalnızca fall-quarter başlangıcı)",
+          "note": "Bienen transferlerinde öncelik/audition takvimi farklı (4 Ocak öncelik bildirimi sayfada)"
+        }
+      ],
+      "reference_letters_count": "1 danışman/okul yöneticisi + 1 akademik öğretmen tavsiyesi zorunlu (ikame edilemiyor); bunun üzerine ek tavsiye gönderilebilir, toplamda en fazla 3 mektup öneriliyor (resmi FAQ)",
+      "essays_or_personal_statement": "2026-27 yapısı (resmi Writing Supplements FAQ): Common/Coalition supplement'ında ZORUNLU bir kısa cevap var; kişisel essay artık İSTEĞE BAĞLI (yeniden kullanımı serbest, supplement cevaplarına kopyala-yapıştır yapılabiliyor). İsteğe bağlı kısa cevaplardan 0-2 tanesi yanıtlanabiliyor (en az birini yanıtlamak öneriliyor ancak daha fazla yanıtlamak ek ağırlık taşımıyor; 0, 1 veya 2 yanıt eşit değerlendiriliyor). QuestBridge başvurularında kısa cevaplar isteğe bağlı (QuestBridge zaten daha fazla zorunlu yazı örneği içeriyor). Kişisel essay gönderilirse yine de inceleniyor. Prompt metinleri requirements sayfasında (admissions.northwestern.edu/apply/requirements.html#supplements) yayımlanıyor; bu turda prompt metinlerinin kendisi akordiyon içinde açılamadığı için soru başlıkları dosyaya UNVERIFIED olarak değil, yapısal bilgi olarak işlendi",
+      "portfolio_or_maker_supplement": "'Maker Portfolio' ayrı kanalı yok. Bienen adayları ve Music Theater Certificate adayları gibi bazı başvurular ek materyal/audition gerektirebiliyor (resmi Deadlines sayfası uyarısı); program bazında portfolyo şartı UNVERIFIED. InitialView mülakatı isteğe bağlı ek kanıt olarak sunulabiliyor",
+      "required_documents_checklist": [
+        "Common Application veya Coalition powered by Scoir (+ QuestBridge uygun adaylar için) — başvuruda altı lisans okulundan biri seçiliyor (Weinberg, McCormick, Medill, Communication, SESP, Bienen); başvuru ücreti veya ücret muafiyeti (Fee Waiver sayfası)",
+        "Northwestern supplement: zorunlu 1 kısa cevap (2026-27) + isteğe bağlı 0-2 kısa cevap (en az 1 öneriliyor, ek ağırlık yok); kişisel essay isteğe bağlı (gönderilirse inceleniyor)",
+        "Lise transkripti — yabancı belgelerde ONAYLI İngilizce çeviri zorunlu (çeviri hizmeti/NACES listesindeki kuruluş/EducationUSA danışmanı kullanılabilir); belgeler okuldan doğrudan gönderiliyor",
+        "1 danışman/okul yöneticisi tavsiyesi + 1 akademik öğretmen tavsiyesi (zorunlu, ikame edilemiyor) — toplam önerilen en fazla 3 mektup",
+        "İsteğe bağlı: SAT/ACT skorları (test-optional; self-reported kabul, kayıtta resmi; kodlar SAT 1565, ACT 1106; geç self-report ED 30 Kasım / RD 15 Şubat), AP/IB skorları (isteğe bağlı kanıt; uygun sonuçlarda kredi — Registrar tablosu), Activity Chart",
+        "İngilizce yeterlilik (gerekirse ZORUNLU ve resmi gönderimle): ana dili İngilizce olmayan veya eğitimi İngilizce olmayan aday TOEFL (kod 1565)/IELTS/Duolingo göndermeli; self-report ve MyBest kabul edilmiyor, minimum skor yok ama yüksek aralık bekleniyor",
+        "İsteğe bağlı InitialView mülakatı (yapmayan dezavantajda değil); Bienen/Music Theater Certificate/ISP/MMSS gibi başvurularda ek materyal/audition şartları ayrıca geçerli olabilir",
+        "Mali yardım için (uluslararası): başvuruda aid-interest kutusu 'yes' (yanlışsa son tarihten önce nuinternational@northwestern.edu'ya e-posta); CSS Profile (kod 1565; kesintide ISAFA alternatifi secure upload ile) ED 1 Aralık / RD 2 Şubat + vergi/kazanç belgeleri 5 Şubat (İngilizce çeviri + USD dönüşümü, cover sheet, ad+doğum tarihi her belgede)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "Tam zamanlı harç 71.802 USD/yıl + ücretler 1.260 USD (resmi Cost of Attendance sayfası; eyalet içi/dışı ayrımı yok, standart yıl fall+winter+spring). On-campus toplam tahmini 99.375 USD (yurt+yemek 22.941 + kitap 1.239 + kişisel 2.079 + kredi ücretleri 54 dahil)",
+      "annual_tuition_eu": "Ayrım yok: aynı liste fiyatı (71.802 USD harç)",
+      "estimated_annual_living_cost": "Harç dışı: ücretler 1.260 + yurt/yemek 22.941 + kitap 1.239 + kişisel 2.079 + kredi ücretleri 54 = 27.573 USD/yıl (+ ulaşım değişken; uluslararası öğrencilerde vize giderleri ayrıca olabilir)",
+      "visa_blocked_account_or_proof": "UNVERIFIED sayısal tutar — COA sayfası uluslararası öğrenciler için vize başvuru giderlerinin ayrıca olabileceğini belirtiyor; bloke hesap/minimum kanıt tutarı bu turda sayısal olarak alınamadı",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Need-based financial aid (uluslararası — NEED-AWARE, dört yıllık ödül)",
+          "coverage": "Resmi sayfa açıkça belirtiyor: yardım isteyen uluslararası adaylar 'need-aware' değerlendiriliyor (istek kabul komitesinde dikkate alınıyor, süreç daha rekabetçi). Kabul edilen ve yardım başvurusunu zamanında yapan uluslararası öğrencilerde Northwestern gösterilen ihtiyacın %100'ünü dört yıl için karşılıyor ve uluslararası adaylara dört yıllık yardım ödülü veriyor. Öğrencilerin %55'inden fazlası yardım alıyor; geliri 70.000 USD altı ailelerin çoğu ücretsiz okuyor. Kritik kural: kurumsal ihtiyaç yardımına başvurma niyeti kabul başvurusuyla birlikte belirtilmeli; belirtmeyen uluslararası öğrenci lisans öğrenimi boyunca kurumsal ihtiyaç yardımına uygun değil (son sınıfta olağanüstü durum itirazı istisnası var — garanti yok, yardım yalnızca harçla sınırlı ve fonla sınırlı olabilir)",
+          "criteria": "Başvuruda aid-interest kutusu 'yes' işaretlenmeli (yanlış işaretlendiyse ilgili yardım son tarihinden önce nuinternational@northwestern.edu'ya e-posta); CSS Profile (kod 1565; RD'de 2 Şubat, erken 1 Ekim'den itibaren) veya kesinti döneminde ISAFA formu (secure upload); ebeveyn ulusal vergi formları veya işveren kazanç yazısı (İngilizce çeviri + USD dönüşümü ve kur oranı belirtilerek, cover sheet ile, her belgede ad+doğum tarihi); ayrı/boşanmış ebeveynlerde her biri ayrı profil. Uluslararası adaylar College Board profil ücret muafiyetine uygun değil; ISAFA alternatifi zorlukta kullanılabiliyor. FAFSA uluslararası adayda federal uygunluk dışındadır",
+          "deadline": "Yardım niyeti: başvuru anında; CSS/ISAFA: ED 1 Aralık 2026 / RD 2 Şubat 2027 (admissions tablosunda RD yardım 1 Şubat); vergi belgeleri RD'de 5 Şubat. Kasım 2026 kesintisi nedeniyle öncelikli tarihler kaçırılsa bile uygunluk korunuyor (ödül bildirimi gecikebilir) — resmi duyuru"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Profesyonel okullar (Pritzker Law JD, Kellogg MBA, Feinberg MD) lisansüstü düzeydedir; otomatik geçiş yok. Northwestern University in Qatar kampüsü ayrı başvuru düzenine tabidir ve bu dosya Evanston/Chicago lisans kapsamındadır.",
+    "fit_by_field": {
+      "cs_software": "McCormick Computer Science (B.S. ve B.A.-CS) ve Artificial Intelligence major'ları; Weinberg Data Science. Seçici ISP/MMSS major'ları kanıt/ayrı süreç gerektirebilir.",
+      "core_engineering": "McCormick major yelpazesi resmi listeyle tam doğrulandı: Mechanical, Electrical, Computer, Chemical, Civil, Environmental, Materials Science, Industrial ve MaDE. Tekil lise ders şartları UNVERIFIED.",
+      "design_3d_modeling": "MaDE (BS) + Segal Design Certificate ürün tasarımı ayağı; Architectural Engineering and Design Minor mimarlık ayağı; Game Design/Animation Communication minor'ı 3B kesişimi. Bağımsız mimarlık major'ı yok.",
+      "biomedical_bioeng": "McCormick Biomedical Engineering major'ı (resmi liste); Biotechnology and Biochemical Engineering minor'ı ek kesişim sunuyor.",
+      "molecular_compbio": "Weinberg Biological Sciences ve Chemistry major'ları; pre-med yolu bu major'larla yürütülebilir.",
+      "medicine_health": "Doğrudan lisans tıp/di... yok (Feinberg lisansüstü). Global Health Studies adjunct major'ı sağlık bilimleri kesişimi verir; nursing lisansı bu turda doğrulanmadı.",
+      "econ_business_finance": "Weinberg Economics major'ı ve ayrı süreçli MMSS; işletme lisansı yok — Kellogg sertifikası lisans öğrencilerine açık (certificate), MBA lisansüstü.",
+      "law_ir_politics": "Political Science ve Legal Studies major'ları; International Studies adjunct major'ı. Lisans hukuku yok (Pritzker JD lisansüstü).",
+      "psychology_cogsci": "Psychology, Cognitive Science ve Neuroscience major'larının üçü de resmi listede — bilişsel/sinirbilim üçgeni güçlü.",
+      "humanities_arts_media": "Medill Journalism (B.S.), Communication Radio/TV/Film ve Theatre, Weinberg English (Literature/Creative Writing) ve History, Bienen Music Performance/Studies — medya/sanat yelpazesi en geniş okullardan biri; audition şartları programa göre değişebilir (UNVERIFIED detay)."
+    },
+    "general_notes": {
+      "advantages": [
+        "Uluslararası yardım modeli şeffaf: need-aware kabul + kabul edilip zamanında başvuranlara dört yıllık %100 demonstrated need; <%70k gelirli ailelerin çoğu ücretsiz",
+        "Test-optional ve AP/IB esnekliği: SAT/ACT'siz başvuruda ek materyal istenmiyor; AP/IB hem kanıt hem kredi (uygun sonuçlarda) olabiliyor; geç test self-report pencereleri (ED 30 Kasım / RD 15 Şubat) var",
+        "Altı okul + 100'den fazla major: Medill gazetecilik, McCormick mühendislik, Bienen müzik, Weinberg fen/beşeri aynı üniversitede; ISP/MMSS gibi seçici kesişim major'ları da mevcut",
+        "İngilizce muafiyet koşulu iki kola bağlı (ana dil + eğitim dili): İngilizce eğitim veren özel Türk liseleri ikinci kolu sağlıyor; resmi minimum skor yok",
+        "Maliyet tablosu şeffaf: harç 71.802 USD, toplam ~99.375 USD on-campus; aid hesaplayıcıları (Net Price Calculator) açık",
+        "Uluslararası öğrenci sayısına ülke kotası yok (resmi FAQ)"
+      ],
+      "risks_and_traps": [
+        "Need-aware + niyet şartı: yardım başvurusu niyeti kabul başvurusunun anında belirtilmeli; belirtilmezse dört yıl boyunca kurumsal ihtiyaç yardımı yok (son sınıf itirazı yalnızca olağanüstü durumda, garanti yok ve harçla sınırlı olabilir)",
+        "İki sayfa arasında küçük tarih farkı: RD yardım son tarihi admissions tablosunda 1 Şubat, aid sayfasında 2 Şubat (CSS) — ihtiyatlı olan erken tarihle (1 Şubat) planlanmalı; ayrıca Kasım 2026 CSS/IDOC kesintisi nedeniyle ISAFA alternatifi ve esneklik duyurusu var — güncel duyurular takip edilmelidir",
+        "ED bağlayıcı ve Northwestern ED'nin daha yüksek kabul oranını kendisi vurguluyor — bu, ED'nin avantajlı olduğu anlamına gelmeyebilir; ED kararı mali incelemeyle verilmelidir (yardım teklifi ED/RD aynı hesaplanıyor ama kabul havuzu farklı olabilir)",
+        "İngilizce yeterlilik resmî gönderim ister: self-report kabul edilmiyor, superscore/MyBest yok; ana dil koşulu muafiyeti Northwestern yorumuna bağlı — 'İngilizce eğitim aldım, test gerekmez' varsayımı başvuru öncesi requirements sayfasından teyit edilmelidir",
+        "Başvuruda okul seçimi: Weinberg/McCormick/Medill/Bienen vb. farklı okullara farklı hazırlık gerekir (Bienen audition, ISP/MMSS ayrı süreç) — okul seçimi L11'de netleşmelidir",
+        "Transkript çevirisi zorunlu: yabancı belgelerde onaylı İngilizce çeviri şart; çeviri hizmeti/NACES/EducationUSA yolları belirtilmiş ancak çeviri maliyeti/zamanı planlanmalıdır",
+        "Toplam maliyet ~99k USD/yıllık on-campus; yardım olmadan dört yıl ~400k USD bandındadır (harç artışları hariç yuvarlak hesap)"
+      ],
+      "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: L11-L12'de matematik (calculus dahil), fizik, kimya, biyoloji ve bilgisayar bilimi dengesi McCormick (CS/mühendislik/BME) ve Weinberg fen major'larını açık tutar; Medill/Communication hedefleniyorsa yazma, medya ve portfolyo pratiği (gerekirse) erken başlamalıdır. AP'ler zorunlu değil ancak güçlü AP skorları hem kanıt hem uygun sonuçlarda kredi olabilir (tablo UNVERIFIED); AP Seminar/Research sayımı doğrulanmadı. (2) Testler: SAT/ACT test-optional; gönderilecekse self-reported yeterli (kayıtta resmi), geç self-report ED'de 30 Kasım, RD'de 15 Şubat'a kadar. AP tek başına test formu olarak da sunulabiliyor. (3) İngilizce: ana dili İngilizce olmayan adayda resmi skor gerekebilir — İngilizce eğitim veren özel Türk liseleri ikinci koşulu sağlıyor ancak muafiyet yorumu üniversiteye ait; risk almamak için IELTS/TOEFL/DET hazırlığı son yıla bırakılmamalıdır (resmi gönderim + kod 1565 unutulmamalıdır). (4) Finans: başvuruda aid-interest kutusu kritik — işaretlenmezse dört yıl yardım yok; CSS Profile (kod 1565) ED 1 Aralık / RD 1-2 Şubat, vergi belgeleri 5 Şubat (çeviri + USD dönüşümü, ISAFA alternatifi kesinti durumunda). Öncelikli tarih kaçırılsa bile uygunluk korunur duyurusu var ancak ödül bildirimi gecikebilir. (5) Okul seçimi: altı okuldan biri başvuru anında seçiliyor; Bienen/ISP/MMSS ek süreçleri L11'de araştırılmalıdır."
+    },
+    "verification_gaps": [
+      "AP/IB kredi tablosu (hangi skorun hangi dersi, AP Calculus AB/BC ayrımı, AP Seminar/Research sayımı) registrar sayfası bu turda açılamadığı için UNVERIFIED; yalnızca uygun AP/IB HL sonuçlarına kredi ilkesi doğrulandı",
+      "QS by Subject mühendislik/CS sıralaması bu turda doğrulanmadı; QS genel 2026 #=42 QS profilinden alındı",
+      "RD mali yardım son tarihinde sayfalar arası fark var: admissions deadlines tablosu 1 Şubat 2027, aid sayfası CSS için 2 Şubat 2027 diyor — ihtiyatlı erken tarih (1 Şubat) esas alındı",
+      "İngilizce muafiyetinin 'ana dil İngilizce değil ancak eğitim İngilizce' durumunda uygulanıp uygulanmayacağı resmi sayfada bu turda kesinleştirilemedi; kural iki kollu yazılıyor",
+      "Suppplement essay soruları, Bienen/ISP/MMSS ek başvuru detayları ve program bazlı portfolyo şartları bu turda tekil sayfalarından alınamadı (UNVERIFIED)",
+      "Mühendislik için calculus/fizik gibi lise ders ön koşulları resmi zorunluluk olarak bu turda doğrulanamadı",
+      "F-1 için sayısal mali kanıt/bloke hesap tutarı Northwestern sayfalarında bu turda belirtilmiyor",
+      "Supplement prompt metinlerinin başlıkları requirements sayfası akordiyonunda bu turda açılamadığı için yalnızca yapısal bilgi (1 zorunlu + 0-2 isteğe bağlı kısa cevap, kişisel essay isteğe bağlı) işlendi",
+      "AP tablosu Registrar entering 2026-27 tablosundan alındı; okul bazlı derece şartına kullanım kuralları (McCormick/Weinberg farkları) tekil katalog sayfalarından ayrıca doğrulanmadı"
+    ],
+    "source_urls": [
+      "https://admissions.northwestern.edu/",
+      "https://admissions.northwestern.edu/apply/application-deadlines.html",
+      "https://admissions.northwestern.edu/apply/requirements.html",
+      "https://admissions.northwestern.edu/faqs/standardized-testing-policy/index.html",
+      "https://admissions.northwestern.edu/faqs/international-applicants/index.html",
+      "https://admissions.northwestern.edu/academics/majors-minors/index.html",
+      "https://undergradaid.northwestern.edu/",
+      "https://undergradaid.northwestern.edu/how-aid-works/cost-of-attendance/index.html",
+      "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/index.html",
+      "https://www.topuniversities.com/universities/northwestern-university",
+      "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/advanced-placement-and-international-baccalaureate-credits.html",
+      "https://admissions.northwestern.edu/faqs/writing-supplements/index.html",
+      "https://admissions.northwestern.edu/apply/requirements.html#supplements",
+      "https://www.mccormick.northwestern.edu/",
+      "https://www.mccormick.northwestern.edu/computer-science/academics/undergraduate/cs-major/",
+      "https://www.mccormick.northwestern.edu/biomedical/academics/undergraduate/",
+      "https://weinberg.northwestern.edu/",
+      "https://www.medill.northwestern.edu/",
+      "https://www.medill.northwestern.edu/journalism/undergraduate-journalism/",
+      "https://www.music.northwestern.edu/admission",
+      "https://economics.northwestern.edu/undergraduate/major/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_ucberkeley",
+    "university_name": "University of California, Berkeley",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "berkeley.edu",
+    "academic_year_checked": "2026/2027 (admissions.berkeley.edu sayfaları; UC Application başvuru dönemi 1 Ekim-30 Kasım; BIO gider tablosu 2025-2026; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "#=17 dünya (QS World University Rankings 2026; QS resmi sıralama sayfası topuniversities.com/world-university-rankings/2026 — University of California, Berkeley (UCB) RANK =17, Overall 91.2)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science ve Data Science — College of Computing, Data Science, and Society (CDSS); Electrical Engineering & Computer Sciences — College of Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "Başvuruda college/major seçiliyor; CDSS Berkeley'in en yeni college'ı olup Computer Science, Data Science ve Statistics major'larını barındırıyor (resmi Majors sayfası)",
+          "Min. şartlar: A-G ders gereksinimleri + 10.-11. sınıflarda A-G derslerinden 3.0 GPA (yerleşik olmayanlar için 3.4) — ancak bu, UC GPA'sıdır; uluslararası kayıtta notların dönüştürülmemesi, okul kaydındaki haliyle ve kendi ölçeğiyle girilmesi isteniyor",
+          "Yüksek talep gören (high-demand) L&S major'ları için özel politika var (resmi sayfada linkleniyor; kriter detayı bu turda UNVERIFIED)",
+          "L&S high-demand kuralı (Fall 2023+ birinci sınıflar): high-demand major başvuruda primary major seçilirse kabulde yer garanti (ön şartlar+iyi akademik durum+declaration formuyla); sonradan değişim yalnızca tek seferlik comprehensive review ile, yedek major planı zorunlu ve fırsatlar son derece sınırlı (resmi L&S High Demand Policy sayfası). CS artık CDSS altındadır; CDSS'ye özgü bölüm kuralı bu turda ayrıca UNVERIFIED"
+        ],
+        "official_program_url": "https://data.berkeley.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Aerospace, Civil, Electrical & Computer, Environmental, Industrial Engineering & Operations Research, Materials Science, Mechanical ve Nuclear Engineering — College of Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "College of Engineering başvurusu; resmi Majors sayfası Aerospace, Bioengineering, Civil, ECE, EECS, Environmental Engineering, IEOR, Materials, Mechanical ve Nuclear major'larını listeliyor",
+          "M.E.T. (Management, Entrepreneurship & Technology) çift-derece programı mühendislik + Haas Business Administration birleşimi; M.E.T. yalnızca birinci sınıf başvurularına açık olarak işaretleniyor",
+          "Profesyonel college başvurularında (örn. Engineering/Chemistry) PIQ'larda hedef alan ve ilgi vurgusu öneriliyor (resmi PIQ sayfası)"
+        ],
+        "official_program_url": "https://engineering.berkeley.edu/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architecture (B.A.), Landscape Architecture ve Sustainable Environmental Design — College of Environmental Design",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Environmental Design başvurusu; Architecture, Landscape Architecture, Sustainable Environmental Design ve Urban Studies major'ları resmi listede",
+          "Portfolyo şartı varsa UNVERIFIED (bu turda tekil sayfalardan doğrulanamadı)",
+          "Endüstriyel/ürün tasarımı mühendislik fakültesi içindeki tasarım dersleri ve M.E.T./Industrial Engineering kesişimiyle sınırlı (detay UNVERIFIED)"
+        ],
+        "official_program_url": "https://ced.berkeley.edu/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Bioengineering — College of Engineering (Bioengineering bölümü)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering başvurusu; Bioengineering resmi major listesinde ayrı satır olarak geçiyor",
+          "Bölüm bazlı lise ders şartı tekil sayfadan doğrulanamadı (UNVERIFIED)"
+        ],
+        "official_program_url": "https://engineering.berkeley.edu/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Molecular and Cell Biology (MCB) — Biochemistry and Molecular Biology, Genetics/Genomics konsantrasyonları dahil; Integrative Biology — College of Letters and Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "L&S başvurusu; MCB konsantrasyonları (Biochemistry and Molecular Biology, Cell and Developmental Biology, Genetics/Genomics/Development, Immunology, Molecular Therapeutics) resmi listede",
+          "Rausser College'da Genetics and Plant Biology (Plant Genetics/Genomics/Bioinformatics) ve Microbial Biology (Evolution/Computational Genomics) kesişimleri mevcut",
+          "Pre-med hazırlığı MCB/Integrative Biology üzerinden yürütülebilir; bu lisans tıp kabulü değildir"
+        ],
+        "official_program_url": "https://ls.berkeley.edu/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Public Health (Major) — College of Letters and Science sağlık bilimleri yolu",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S. (UNVERIFIED kesin unvan)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "Public Health resmi Biological Sciences major listesinde geçiyor",
+          "Doğrudan lisans tıp (MD), diş hekimliği veya eczacılık programı yok; profesyonel okullar lisansüstü düzeydedir. Hemşirelik lisansı bu turda doğrulanmadı; tekil şartlar UNVERIFIED"
+        ],
+        "official_program_url": "https://ls.berkeley.edu/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Spieker Undergraduate Business Program (B.S.) — Haas School of Business; Economics — Letters and Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "Haas'a liseye devam ederken DÖRT farklı giriş yolu var (resmi Haas admissions): (1) Spieker Undergraduate Business Program — 4 yıllık B.S. Business Administration'a liseden doğrudan giriş; (2) Global Management Program (GMP) — doğrudan kabul, B.S. + global management konsantrasyonu; (3) M.E.T. — mühendislik + işletme çift B.S.; (4) Berkeley'e girdikten sonra başvuranlar için Two-year Undergraduate Business Program (M.E.T. yalnızca CoE öğrencilerine; LSBE Robinson programı da continuing yoludur)",
+          "Spieker/GMP/M.E.T. başvuru adımları (resmi Haas high-school sayfası): 1) UC Application 30 Kasım'a kadar, 2) Haas Supplemental Application Ocak başında, değerlendirmesinde notlar/dersler, essay'ler ve aktiviteler/ödüller; kararlar Mart sonu, kabul yanıtı 1 Mayıs",
+          "L&S Economics de aynı UC başvurusunda seçilebiliyor; bölüm bazlı şart UNVERIFIED"
+        ],
+        "official_program_url": "https://haas.berkeley.edu/undergrad/programs/spieker/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science, Political Economy, Legal Studies ve Global Studies — College of Letters and Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Resmi L&S listesinde Political Science, Political Economy, Legal Studies ve Global Studies (birkaç alan çalışması alt başlığıyla) satır olarak var",
+          "Lisans hukuku yok (Berkeley Law lisansüstü JD düzeyindedir); hukuk kesişimi Legal Studies major'ı üzerinden",
+          "Bölüm bazlı ayrı şart yayımlanmıyor"
+        ],
+        "official_program_url": "https://ls.berkeley.edu/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology, Cognitive Science ve Neuroscience — College of Letters and Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A./B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "Üçü de resmi L&S major listesinde (Biological Sciences altında Neuroscience; Social Sciences altında Psychology ve Cognitive Science)",
+          "Bölüm bazlı ayrı şart yayımlanmıyor (high-demand politikası geçerli olabilir — UNVERIFIED detay)"
+        ],
+        "official_program_url": "https://ls.berkeley.edu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "English, History, Film and Media, Art (Practice of / History of), Theater and Performance Studies ve Music — Letters and Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Arts and Humanities listesinde English, History, Film and Media, Art Practice/History, Theater and Performance Studies, Music ve çok sayıda dil/edebiyat major'ı resmi olarak geçiyor",
+          "Portfolyo/audition şartı varsa UNVERIFIED (program bazında bu turda doğrulanamadı)"
+        ],
+        "official_program_url": "https://ls.berkeley.edu/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "true (uluslararası adaylar: liseyi bitirmiş olmak ve ülkesinde üniversiteye kabul sağlayan bitirme sertifikasına sahip olmak — resmi Requirements sayfası)",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "hayır (bitirme sertifikası şartı; IGCSE/O-Level tek başına yeterli değil — A-Level (en az 3 akademik sınav), IB veya benzeri ileri program gerekir. Türk 12 yıllık lise diploması bitirme sertifikası modeline uyar)",
+      "minimum_gpa_percent": null,
+      "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamında) ile doğrudan başvuru: UC Application'a self-reported akademik kayıt giriliyor; uluslararası adaylara notları dönüştürmemeleri, okul kaydını kendi ölçeğiyle aynen girmeleri talimatı veriliyor (her kampüste uluslararası kabul uzmanı var). A-G ders deseni ve 3.0/3.4 GPA minimumları UC GPA tanımına göredir, yüzdeye çevrilmemelidir. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_and_considered — AP/IB sınav skorları holistik incelemede dikkate alınan akademik göstergeler arasında sayılıyor (resmi Selection bölümü: 'Your scores on AP or IB exams'); zorunlu değil",
+      "min_ap_count": "AP kotası yok",
+      "min_ap_scores": "UC kredisi için belirlenmiş AP sınavlarında 3 ve üzeri (aşağıdaki tablo); kabulde minimum yok",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu AP yok; AP CS A 3+→5,3 sem kredi, CS Principles 3+→5,3 sem (UC tablosu)"
+        ],
+        "core_engineering": [
+          "Zorunlu AP yok; AP Calculus AB 3+→2,6 sem, BC 3+→5,3 sem (toplam azami 8 qtr); AP Physics C 3+→2,6'şar sem, Physics 1/2 3+→5,3 sem"
+        ],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [
+          "Zorunlu AP yok; AP Chemistry/Biology 3+→5,3'er sem kredi"
+        ],
+        "molecular_compbio": [
+          "Zorunlu AP yok; AP Biology 3+→5,3 sem, AP Chemistry 3+→5,3 sem"
+        ],
+        "medicine_health": [],
+        "econ_business_finance": [
+          "Zorunlu AP yok; AP Micro/Macro 3+→2,6'şar sem; Calculus AB/BC kredisi nicel hazırlığı destekler"
+        ],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar ve AP Research UC AP kredi tablosunda YER ALMIYOR — kredi verilmiyor",
+        "AP Precalculus (2024 ve sonrası sınav) için kredi yok (UC AP kredileri sayfası notu)",
+        "Aynı içerik alanında mükerrer kredi yok (örn. AP Biology + IB Biology HL ikisinden yalnızca yüksek değerli olan); dersle tekrarlanan sınav kredisi de tek sayılıyor"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "UC AP kredileri tablosu (admission.universityofcalifornia.edu/ap-exam-credits) ve Berkeley CEU examinations sayfası: Belirlenmiş AP sınavlarında 3, 4 veya 5 alan öğrenci UC kredisi alıyor; krediler quarter ünite olarak verilip CEU tarafından x0.67 ile semester ünitesine çevriliyor (8 quarter ≈ 5,3 semester). Calculus AB 3+→2,6 sem/4 qtr; Calculus BC 3+→5,3 sem/8 qtr (iki sınav toplamı azami 8 qtr); BC sınavının AB alt skorunda 3+ almak BC'den 3 alınamasa bile 4 qtr AB kredisi veriyor. Physics 1 3+→5,3/8, Physics 2 3+→5,3/8, Physics C Mechanics 3+→2,6/4, Physics C E&M 3+→2,6/4 (tüm fizik azami 8 qtr); Chemistry 3+→5,3/8, Biology 3+→5,3/8; Computer Science A 3+→5,3/8, CS Principles 3+→5,3/8; Economics Micro/Macro herbiri 3+→2,6/4; Statistics 3+→2,6/4; Psychology 3+→2,6/4. AP Seminar/AP Research tabloda yok. Krediler resmi skorlar testing agency'den Berkeley'e ulaştıktan sonra CalCentral'a işleniyor (yeni öğrencilerde derslerin 5. haftasına kadar); ünite kredisi işlenmeden önce de APR'de derece şartı karşılanmış görünebiliyor."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-FREE / TEST-BLIND: UC Berkeley resmi sayfaya göre SAT/ACT skorları başvuru sürecinin hiçbir aşamasında kullanılmıyor. Holistik incelemede notlar, ders rigor'u ve AP/IB gibi zorunlu olmayan testler değerlendiriliyor. Gönderilen SAT/ACT skorları yalnızca kabul sonrası placement/ders kredisi için kullanılıyor. ETS kodu (TOEFL/SAT resmi gönderim) 4833",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Özel giriş sınavı yok (test-free)",
+          "modules_or_topics": "Berkeley kendi sınavını uygulamıyor; SAT/ACT kabulde kullanılmıyor, AP/IB skorları holistik kanıt olarak değerlendiriliyor",
+          "test_dates": "UC Application dönemi: 1 Ekim-30 Kasım (adaylar Ağustos'tan itibaren hazırlayabiliyor)",
+          "applies_to_programs": "Tüm lisans başvuruları (birinci sınıf tek son tarih; erken karar/erken eylem yok)"
+        }
+      ],
+      "interview_required": "hayır — Berkeley mülakat sunmuyor (resmi sayfa: 'UC Berkeley does not offer alumni or admissions officer interviews'); uluslararası adaylar için isteğe bağlı InitialView materyali 30 Kasım'a kadar kabul ediliyor ancak bu bir İngilizce yeterlilik sınavının yerine geçmiyor"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "TOEFL iBT minimum 90/4.5; IELTS 6.5; Duolingo English Test 115. Alternatif kanıtlar: AP English Language and Composition 3-5; AP English Literature and Composition 3-5; IB SL English (Language A) 6-7; IB HL English 5-7; ACT ELA 24+; SAT Writing and Language 31+. VEYA 3+ yıl İngilizce eğitim dili (Language of Instruction) koşulu — karma eğitim dili bu şartı karşılamıyor. Yeterlilik en geç 31 Ocak'a kadar sağlanmalı; skorlar kayıt tarihinden itibaren 2 yıl geçerli olmalı. TOEFL/SAT ETS resmi kodu 4833",
+      "rc_english_medium_waiver_accepted": true,
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liseleri diploması bağlamında aday 3+ yıl İngilizce LOI koşulunu sağlayabilir (karma dil durumunun karşılamadığı resmi olarak belirtiliyor — okul kayıtlarında LOI seçimi dikkatli yapılmalıdır). Yine de AP English 3+ gibi kanıtlar güçlü alternatiflerdir. Lisansta yerel dil şartı yok."
+    },
+    "application_process": {
+      "portal": "UC Application (University of California başvurusu; Common Application DEĞİL) + Personal Insight Questions (PIQ)",
+      "deadlines": [
+        {
+          "round": "Tek başvuru dönemi (erken karar/erken eylem YOK)",
+          "date": "UC Application 1 Ağustos'ta açılıyor; başvuru dönemi 1 Ekim-30 Kasım; son tarih 30 Kasım",
+          "note": "Berkeley açıkça erken kabul/karar sunmuyor. Başvuru alındı teyidi Aralık başına kadar; kararlar Mart sonu; kabul teklifi yanıtı 1 Mayıs'a kadar. Bazı adaylar waitlist'ten Ocak (spring) başlangıcına kabul edilebiliyor"
+        },
+        {
+          "round": "Zorunlu formlar ve İngilizce yeterlilik",
+          "date": "31 Ocak (mandatory forms deadline; İngilizce yeterliliğin 31 Ocak'a kadar sağlanması)",
+          "note": "Uluslararası adaylar güncel skorları ApplyUC üzerinden yükleyebiliyor; InitialView materyali 30 Kasım'a kadar gönderilmeli"
+        },
+        {
+          "round": "Mali yardım (FAFSA/Dream Act)",
+          "date": "FAFSA 1 Ekim'de açılıyor; son tarih 2 Mart",
+          "note": "Yalnızca uygun ABD vatandaşları/AB540 öğrencileri için federal/eyalet/ihtiyaç yardımı; uluslararası adaylar bu yardımlara uygun değil (aşağıya bakınız). Berkeley federal kodu 001312"
+        }
+      ],
+      "reference_letters_count": "UNVERIFIED — UC Application birinci sınıf başvurularında tavsiye mektubu istenmediği genel UC uygulamasıdır ancak bu turda Applicant Checklist sayfasından ayrıca doğrulanmadı",
+      "essays_or_personal_statement": "UC Personal Insight Questions (seçmeli kısa cevap soruları; resmi PIQ sayfası: Admissions ve Scholarship ofisleri tarafından inceleniyor, akademik/kisisel/ders dışı başarıyı ve zorluklara yanıtı ortaya koymak için). Profesyonel college başvurularında hedef alan/ilgi vurgusu öneriliyor",
+      "portfolio_or_maker_supplement": "UNVERIFIED — bu turda portfolyo/audition gerektiren program (örn. CED/Music) şartları tekil sayfalardan alınamadı; varsa UC Application içinde ayrıca sunulur. InitialView materyali uluslararası adaylar için isteğe bağlı ek kanıt olarak kabul ediliyor (İngilizce sınavı yerine geçmez)",
+      "required_documents_checklist": [
+        "UC Application (universityofcalifornia.edu üzerinden; Common Application DEĞİL) — 1 Ağustos açılır, 1 Ekim-30 Kasım döneminde gönderilir (tek dönem, erken tur yok); Application fee veya fee waiver (UC sistemi kuralı — bu turda tutar UNVERIFIED)",
+        "Personal Insight Questions (UC PIQ'ları; Admissions ve Scholarship ofisleri inceliyor) — profesyonel college başvurularında hedef alan/ilgi vurgusu",
+        "Self-reported akademik kayıt: notlar DÖNÜŞTÜRÜLMEDEN, okulun kendi ölçeğiyle ve transkriptteki haliyle giriliyor (uluslararası aday talimatı)",
+        "İngilizce yeterlilik kanıtı (31 Ocak'a kadar): TOEFL 90/IELTS 6.5/DET 115 veya AP English 3-5 veya IB English eşikleri veya 3+ yıl İngilizce LOI; resmi ETS kodu 4833",
+        "İsteğe bağlı InitialView materyali (uluslararası adaylar; 30 Kasım'a kadar; İngilizce sınavının yerine geçmiyor) — Berkeley mülakat sunmuyor",
+        "Haas Spieker/GMP/M.E.T. başvurusu için ek adım: Haas Supplemental Application (Ocak başı; UC başvurusu 30 Kasım sonrası)",
+        "Mali yardım: FAFSA (2 Mart; Berkeley kodu 001312) yalnızca uygun ABD/AB540 öğrencileri — uluslararası aday ihtiyaç yardımına uygun DEĞİL; fon BIO NIF süreciyle kabul sonrası belgeleniyor",
+        "Kabul sonrası: resmi sınav/AP skorları testing agency'den doğrudan (CEU CalCentral Exam Results ile takip)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-27 Registrar Fee Schedule (2026-27 cohort, dönemlik): harç 7.101 + öğrenci hizmetleri 693 + Berkeley kampüs ücreti 936 + transit 236 + nonresident supplemental tuition 19.635 + IRE ücreti 141 + sağlık sigortası 2.533 = dönemlik toplam 31.275 USD (devam eden öğrenci). Yıllık (2 dönem): 62.550 USD. Financial Aid sayfası yeni eyalet-dışı öğrencilerde ek nonresident supplemental tuition'ı yıllık 39.270 USD olarak belirtiyor (2×19.635 ile tutarlı). İlk dönem yeni öğrenci toplamı dokümantasyon ücretiyle 31.525 USD/dönem. Yerleşik karşılaştırması: aynı kalemler sağlık hariç 18.214 USD/yıl (admissions COA tablosundaki 'Tuition and Fees' kalemi budur)",
+      "annual_tuition_eu": "AB ayrımı yok: tüm eyalet-dışı/uluslararası öğrenciler nonresident supplemental tuition öder (2026-27'de dönemlik 19.635 USD, yıllık 39.270 USD ek)",
+      "estimated_annual_living_cost": "BIO 2025-2026: yaşam 21.600 USD/yıl (2.400 USD/ay, 9 ay). Financial Aid 2026-27 estimated personal expenses tablosu (yurtlu öğrenci): kitap 1.342 + kişisel 3.270 + ulaşım 754 (yurt+yemek kalemleri doğrudan ücret tablosunda). 2026-27 yerleşik toplam COA admissions sayfasında yurtluda 54.674 USD (sağlık 5.066 USD dahil; harç+ücret sağlık hariç 18.214 USD). Uluslararası toplam kabaca: 62.550 (harç+ücret+sağlık) + yaşam ~21-24k ≈ 84-87k USD/yıl ölçeği (2025-26 BIO toplam bütçesi 81.740 USD idi; 2026-27 artışlarıyla)",
+      "visa_blocked_account_or_proof": "Kabul sonrası Berkeley International Office (BIO) süreci: vize konsolosluğuna tüm giderleri karşılayacak yeterli fon kanıtı + fon kaynağı açıklaması sunulmalı; Non-immigrant Information Form (NIF) ve sponsorun ilk yıl fon garantisi gerekli (BIO Required Funding Documentation sayfası). Sayısal bloke tutar BIO gider tablosuyla (yıllık bütçe 81.740 USD ölçeği) ilişkilendirilebilir ancak resmi tek bir 'bloke hesap' tutarı bu turda belirtilmedi",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "İhtiyaç yardımı YOK (uluslararası öğrenciler uygun değil) — yalnızca sınırlı merit/dış burs önerileri",
+          "coverage": "Resmi sayfa açıkça belirtiyor: uluslararası öğrenciler federal, eyalet ve üniversite ihtiyaç temelli mali yardımlarına uygun değil; yalnızca ABD vatandaşları, uygun göçmen olmayanlar ve AB540 öğrencileri bu yardımları alabiliyor. Kabul edilen öğrenciler burslara otomatik değerlendiriliyor ancak uluslararasıya açık burs kapsamı sınırlıdır; Financial Aid sayfası uluslararasılara ABD içi dışı özel kuruluş bursları araştırmayı, bölüm burslarını ve (lisansüstü için) bölüm asistanlıklarını öneriyor. Regents'/Chancellor's gibi programların uluslararası bileşen detayları bu turda UNVERIFIED",
+          "criteria": "FAFSA/Dream Act yalnızca uygun ABD/eyalet öğrencileri içindir (Berkeley federal kodu 001312; son tarih 2 Mart). Uluslararası aday CSS Profile göndermez; fon planı aile/dış kaynaklarla kurulmalıdır",
+          "deadline": "FAFSA uygun adaylar için 2 Mart; uluslararası merit/dış burs son tarihleri programa göre değişir (UNVERIFIED)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Profesyonel okullar (Berkeley Law JD, Haas MBA, Optometry, Public Health lisansüstü) lisansüstü düzeyindedir; otomatik geçiş yok. Ocak (spring) başlangıçlı kabul waitlist yolundan olabilir.",
+    "fit_by_field": {
+      "cs_software": "CDSS Computer Science ve Data Science (Berkeley'in en yeni college'ı) ile College of Engineering EECS yolu; high-demand politikası seçiciliği artırabilir (detay UNVERIFIED).",
+      "core_engineering": "College of Engineering tam yelpazesi resmi listeyle doğrulandı (Aerospace'ten Nuclear'a, Bioengineering dahil 10+ major + M.E.T. çift derecesi).",
+      "design_3d_modeling": "College of Environmental Design: Architecture (B.A.), Landscape Architecture, Sustainable Environmental Design, Urban Studies — mimarlık lisansı bu dosyanın en güçlü tasarım kanıtıdır; portfolyo şartı UNVERIFIED.",
+      "biomedical_bioeng": "College of Engineering Bioengineering major'ı resmi listede ayrı satır.",
+      "molecular_compbio": "MCB (Biochemistry/Genetics/Genomics konsantrasyonları), Integrative Biology; Rausser'de Genetics and Plant Biology (bioinformatics) ve Microbial Biology (computational genomics) kesişimleri.",
+      "medicine_health": "Doğrudan lisans tıp/di.../eczacılık yok. Public Health major'ı sağlık bilimleri lisans yolu; pre-med MCB/IB üzerinden. Hemşirelik lisansı doğrulanmadı.",
+      "econ_business_finance": "Haas Spieker Undergraduate Business Program (B.S.) ve L&S Economics; M.E.T./Global Management/Robinson LSBE yalnızca birinci sınıf başvurularına açık işaretli programlar. Haas giriş yolu detayı UNVERIFIED.",
+      "law_ir_politics": "Political Science, Political Economy, Legal Studies ve Global Studies (L&S); lisans hukuku yok.",
+      "psychology_cogsci": "Psychology, Cognitive Science ve Neuroscience (L&S) — resmi listeyle doğrulandı.",
+      "humanities_arts_media": "L&S Arts & Humanities geniş yelpazesi: English, History, Film and Media, Art Practice/History of Art, Theater and Performance Studies, Music ve çok sayıda dil major'ı."
+    },
+    "general_notes": {
+      "advantages": [
+        "Test-free politika: SAT/ACT hazırlığına gerek yok; değerlendirme notlar, ders rigor'u ve AP/IB kanıtlarıyla yapılıyor — AP ağırlıklı bir Türk lise profili için yapısal avantaj",
+        "İngilizce yeterliliğinde çoklu yol: TOEFL 90/IELTS 6.5/DET 115 yanında AP English 3-5, IB English veya 3+ yıl İngilizce eğitim dili (LOI) muafiyeti — İngilizce eğitim veren özel Türk liseleri diploması LOI yoluyla şartı sağlayabilir",
+        "Altı college + bir school yapısı: CDSS (yeni CS/Data Science college'ı), Engineering, Chemistry, Environmental Design (mimarlık), Rausser, Haas, L&S — 10 alanın tamamına lisans kapısı resmi major listesiyle doğrulandı",
+        "Başvuruda tek son tarih (30 Kasım) ve erken-tur baskısı yok; PIQ'lar makale yerine kısa içgörü soruları",
+        "Yerleşik öğrenci maliyeti düşük (2026-27 COA yurtlu 54.674 USD) ve öğrencilerin ~%38'i harcı burs+hibeyle sıfır ödüyor (yerleşikler için; uluslararasıya uygulanmaz)"
+      ],
+      "risks_and_traps": [
+        "Uluslararası mali yardım YOK: resmi sayfa uluslararası öğrencilerin federal, eyalet ve üniversite ihtiyaç yardımlarına uygun olmadığını açıkça belirtiyor; yalnızca sınırlı merit/dış burs önerileri var. Berkeley, ABD'nin en pahalı kamu üniversitelerinden biridir (nonresident) — mali planlama kabul öncesi şarttır",
+        "Nonresident harç farkı büyük: 2025-26'da harç+ücret toplamı 60.140 USD (yerleşik bileşeni ~22,5k + ek ücret 37,6k); 2026-27 nonresident değeri ayrıca doğrulanmalıdır",
+        "Test-free dikkatli okunmalı: SAT/ACT hiç kullanılmıyor; ancak AP/IB skorları holistik incelemede aktif kanıt — 'test yok' demek 'AP puanları önemsiz' demek değildir; zayıf AP profili risktir",
+        "A-G/GPA yapısı ABD lise sistemine göre: uluslararası aday notlarını dönüştürmemeli, kendi ölçeğiyle self-report etmeli; minimumlar (nonresident 3.4 UC GPA) rekabetçi eşik değildir, Berkeley minimumlarla seçmiyor",
+        "Yüksek talep gören major'lar (L&S high-demand politikası, Haas/MET yolları) ek kısıtlar getirebilir; major seçimi başvuru anında olgunlaşmalıdır",
+        "İngilizce LOI muafiyeti hassas: karma eğitim dili şartı karşılamıyor; LOI seçimi okul kaydıyla uyuşmalıdır, aksi halde sınav (TOEFL 90 vb.) 31 Ocak'a yetişmelidir",
+        "Kabul sonrası mali belge: vize için sponsor garantili ilk yıl fon kanıtı (NIF) BIO'ya verilmeli; vize statüsündeki öğrenci California yerleşik harç sınıfına geçemez"
+      ],
+      "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: UC holistik incelemesi 10.-11. sınıf dersleri, rigor ve AP/IB skorlarına bakıyor; SAT/ACT'ye zaman ayırmak yerine AP Calculus BC, AP Physics, AP Chemistry/Biology ve AP CS dengesi hem seçim kanıtı hem (uygun skorlarda) kredi/placement için çalışılmalıdır. A-G deseni (İngilizce, matematik, fen, sosyal bilimler, dil) 4 yıl sürdürülmelidir; L&S high-demand major'ları ve Haas/MET hedefleri L11'de netleştirilmelidir. AP English 3+ aynı zamanda İngilizce yeterlilik kanıtı olabilir. (2) Testler: SAT/ACT test-free — hiç hazırlanmayıp AP/IB'ye odaklanmak yapısal avantajdır; ancak AP skorları dosyada kanıt olarak durur, zayıf AP'ler dezavantaj olabilir. (3) İngilizce: TOEFL 90/IELTS 6.5/DET 115 eşiklerinden biri veya AP English 3-5 veya 3+ yıl İngilizce LOI — İngilizce eğitim veren özel Türk liseleri için LOI yolu en pratik muafiyettir ancak karma dil sayılmıyor; 31 Ocak son tarihi unutulmamalıdır. (4) Tasarım/Mimarlık: Architecture hedefleniyorsa CED programı ve varsa portfolyo şartı erken araştırılmalıdır (UNVERIFIED). (5) Finans KRİTİK: uluslararası öğrenciye ihtiyaç yardımı yok — dört yıllık nonresident bütçe (~81,7k USD/yıl, 2025-26 BIO) aileyle peşinen kapatılmalı, merit/dış burs araştırması kabul öncesi yapılmalıdır. Başvuru takvimi: UC Application 1 Ekim-30 Kasım tek dönem; PIQ'lar yaz boyunca hazırlanmalıdır."
+    },
+    "verification_gaps": [
+      "Tavsiye mektubu sayısı UC Application checklist'inden ayrıca doğrulanamadı (UNVERIFIED olarak işaretlendi)",
+      "Architecture/Music gibi programlarda portfolyo/audition şartı varsa UNVERIFIED",
+      "Uluslararası adaylara açık merit burslarının (Regents'/Chancellor's uluslararası bileşenleri dahil) tutar/kapsam detayları bu turda açılmadı; ihtiyaç yardımı uygun olmaması resmi olarak doğrulandı",
+      "Public Health kesin derece unvanı (B.A./B.S.) ve hemşirelik lisansı varlığı tekil sayfadan doğrulanamadı",
+      "QS 2026 =17 QS resmi sıralama sayfasından doğrulandı (sheet'te =17 eşit sıra); alan sıralamaları bu turda UNVERIFIED",
+      "AP kredileri UC sistem tablosuna göredir (3+); Berkeley college bazında derece şartına kullanım (örn. CoE/L&S farkları) tekil katalog sayfalarından ayrıca doğrulanmadı",
+      "L&S high-demand listesinin güncel major listesi ve CDSS'ye özel kabul kuralı ayrıntısı bu turda doğrulanmadı; garanti/reuygulama çerçevesi resmi policy sayfasından alındı"
+    ],
+    "source_urls": [
+      "https://admissions.berkeley.edu/",
+      "https://admissions.berkeley.edu/apply-to-berkeley/first-year-applicants-uc-berkeley/freshmen-requirements/",
+      "https://admissions.berkeley.edu/apply-to-berkeley/first-year-applicants-uc-berkeley/first-year-policy-changes/",
+      "https://admissions.berkeley.edu/apply-to-berkeley/international-students/requirements-for-international-students/",
+      "https://admissions.berkeley.edu/apply-to-berkeley/dates-deadlines/",
+      "https://admissions.berkeley.edu/apply-to-berkeley/application-resources/personal-insight-questions/",
+      "https://admissions.berkeley.edu/cost/",
+      "https://admissions.berkeley.edu/cost/apply-for-financial-aid/",
+      "https://admissions.berkeley.edu/academics/academic-programs-majors-uc-berkeley-minors/",
+      "https://financialaid.berkeley.edu/apply-now/international-students/",
+      "https://internationaloffice.berkeley.edu/students/current/expenses",
+      "https://registrar.berkeley.edu/tuition-fees-residency/tuition-fees/fee-schedule/",
+      "https://financialaid.berkeley.edu/how-aid-works/student-budgets-cost-of-attendance/",
+      "https://haas.berkeley.edu/undergrad/admissions/",
+      "https://haas.berkeley.edu/undergrad/admissions/application-process/high-school-students/",
+      "https://haas.berkeley.edu/undergrad/programs/spieker/",
+      "https://admissions.berkeley.edu/academics/ls-high-demand-policy/",
+      "https://data.berkeley.edu/",
+      "https://engineering.berkeley.edu/",
+      "https://ced.berkeley.edu/",
+      "https://chemistry.berkeley.edu/",
+      "https://ls.berkeley.edu/",
+      "https://nature.berkeley.edu/",
+      "https://ceu.berkeley.edu/transfer-credit/examinations/",
+      "https://registrar.berkeley.edu/academic-records/transfer-credit/",
+      "https://admission.universityofcalifornia.edu/admission-requirements/ap-exam-credits/",
+      "https://admission.universityofcalifornia.edu/admission-requirements/ap-exam-credits/ap-credits/index.html",
+      "https://www.topuniversities.com/world-university-rankings/2026"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -13797,19 +17017,19 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 40,
+  "verifiedCount": 49,
   "byRegion": {
     "EU": {
       "total": 39,
-      "done": 20
+      "done": 21
     },
     "UK": {
       "total": 18,
-      "done": 10
+      "done": 12
     },
     "US": {
       "total": 28,
-      "done": 10
+      "done": 16
     },
     "TR": {
       "total": 10,
@@ -14204,8 +17424,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "kcl.ac.uk",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 40,
@@ -14234,8 +17454,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "arts.ac.uk",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 43,
@@ -14244,8 +17464,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "İtalya",
       "region": "EU",
       "official_domain": "unibocconi.it",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 44,
@@ -14344,8 +17564,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "stanford.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 54,
@@ -14354,8 +17574,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "uchicago.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 55,
@@ -14364,8 +17584,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "nyu.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 56,
@@ -14374,8 +17594,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "duke.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 57,
@@ -14384,8 +17604,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "northwestern.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 58,
@@ -14394,8 +17614,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "berkeley.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 59,

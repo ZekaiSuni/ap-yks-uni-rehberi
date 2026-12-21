@@ -175,43 +175,48 @@
   },
   {
     "id": "comm_eu_bocconi_econ",
+    "dossierId": "eu_bocconi",
     "region": "EU",
     "country": "İtalya",
     "university": "Bocconi Üniversitesi (Milano)",
-    "program": "BIEF / BIEM / BEMACS / BESS (%100 İngilizce)",
-    "qsRankLabel": "Avrupa Ekonomi Zirve",
-    "qsRankNumeric": 100,
-    "title": "Bocconi — Ekonomi, Finans, Yönetim & Veri Bilimi (İngilizce)",
+    "program": "BIEF / BIEM / BEMACS / BESS / Global Law (%100 İngilizce)",
+    "qsRankLabel": "QS Subj #10 Bus/Mgmt",
+    "qsRankNumeric": 90,
+    "title": "Bocconi — Ekonomi, Finans, Yönetim, Veri Bilimi & Global Law",
     "degreeDuration": "3 Yıl • İngilizce",
     "tuitionBand": "moderate",
-    "tuitionLabel": "Orta–yüksek özel harç + liyakat/ihtiyaç indirimi (resmi sayfa teyidi gerekir)",
+    "tuitionLabel": "€17.700/yıl (2027/28, AB/AB-dışı sabit) + Bocconi4Access %20–100 muafiyet",
     "instructionLanguage": "EN",
-    "relevantTrackIds": ["econ_business_finance"],
+    "relevantTrackIds": ["econ_business_finance", "cs_software_modeling", "law_ir_politics"],
     "examplePrograms": [
-      "International Economics and Finance (BIEF)",
-      "International Economics and Management (BIEM)",
-      "Economics, Management and Computer Science (BEMACS)"
+      "International Economics and Finance (BIEF) & Management (BIEM)",
+      "Economics, Management and Computer Science (BEMACS)",
+      "Bachelor in Global Law (ayrı Test-Law)"
     ],
     "requiredExams": [
-      "Bocconi Online Test VEYA SAT / ACT",
-      "Lise transkripti (L10–L11 not ortalaması ağırlıklı)",
-      "B2/C1 İngilizce sertifikası"
+      "Değerlendirme tamamen sayısal: %55 Bocconi Online Test (veya SAT/ACT) + %45 L10–L11 GPA",
+      "Türk lise diploması için YKS (TYT ve AYT) geçme şartı resmî sayfada yazılı",
+      "IELTS 6.5 (en düşük alt skor 6.0) — İngilizce eğitim veren özel Türk liseleri muaf değil"
     ],
     "deadlineNote": "Early Session: Sonbahar • Winter: Kış • Spring: İlkbahar",
-    "sourceNote": "Topluluk başlangıç kartı — güncel yıllık harç ve burs oranları unibocconi.it üzerinden doğrulanmalıdır.",
+    "sourceNote": "Resmî unibocconi.it / unibocconi.eu (2027/28) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
     "rules": {
       "requiresEconOrStats": true,
+      "requiresYks": true,
       "minGpa": 84,
       "budgetGate": "moderate"
     },
     "advantages": [
-      "Kıta Avrupası'nın en güçlü ekonomi/finans yerleştirme ağlarından biri; YKS şartı olmadan SAT/Bocconi testiyle erken kabul şansı."
+      "Essay, CV, referans ve mülakat yok; %55 test + %45 not ortalamasıyla şeffaf seçim.",
+      "AB/AB-dışı ücret ayrımı yok (€17.700/yıl) ve Bocconi4Access ile %20–100 ihtiyaç indirimi mümkün."
     ],
     "risks": [
-      "Özel üniversite harcı İtalya devlet okullarından yüksektir; yüksek SAT (1400–1500+) rekabette belirleyicidir."
+      "Türk lise diploması için YKS (TYT+AYT) geçme şartı ve IELTS 6.5/6.0 zorunludur.",
+      "Özel üniversite harcı İtalya devlet okullarından yüksektir; genel QS sıralamasında uzman kurum olduğu için yer almaz."
     ],
     "bridgeActions": [
-      "L11'de SAT veya Bocconi Test hazırlığına başlayın; AP Ekonomi + AP Calc AB/BC/İstatistik profili güçlendirir."
+      "L11'de SAT veya Bocconi Test (yılda 4 deneme) hazırlığına başlayın; AP Ekonomi + AP Calc AB/BC/İstatistik profili destekler.",
+      "L12 Haziran'da YKS'ye (TYT+AYT) girip IELTS 6.5/6.0 belgenizi hazırlayın."
     ]
   },
   {
@@ -583,6 +588,361 @@
     "bridgeActions": [
       "Year 12 genel ortalamasını ≥%88 ve CS/Mühendislik için Matematik+Fen notlarını ≥%85 tutun.",
       "Okulunuzun Durham onaylı listesinde olup olmadığını L11'de yazılı teyit edin; Hukuk için LNAT'ı 13 Ocak öncesi tamamlayın."
+    ]
+  },
+  {
+    "id": "comm_uk_kcl_multi",
+    "dossierId": "uk_kcl",
+    "region": "UK",
+    "country": "İngiltere",
+    "university": "King's College London",
+    "program": "Tıp (MBBS) / Diş (BDS) / Hukuk (LLB) / CS-AI / Mühendislik / Psikoloji / Beşeri",
+    "qsRankLabel": "QS 2026 #31",
+    "qsRankNumeric": 31,
+    "title": "KCL — Tıp, Hukuk (LNAT), CS/AI, Psikoloji & 9 Alan Kapsamı",
+    "degreeDuration": "3–5 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "Yüksek uluslararası harç (MBBS £60.200/yıl, BDS £66.800/yıl — 2027/28)",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["medicine_health", "law_ir_politics", "psychology_cogsci", "econ_business_finance", "cs_software_modeling", "core_engineering_cad", "biomed_medtech", "molbio_compbio", "humanities_arts_media"],
+    "examplePrograms": [
+      "MBBS Medicine & BDS Dentistry (UCAT zorunlu, 15 Ekim UCAS)",
+      "LLB Law (LNAT zorunlu — 31 Aralık 2026 son tarih)",
+      "BSc/MSci Computer Science & AI (A*A*A, IELTS Band D 6.5/6.0)",
+      "BSc Psychology, Economics, Biomedical Eng. & War Studies / Humanities"
+    ],
+    "requiredExams": [
+      "LNAT (LLB Law için 31 Aralık 2026'ya kadar zorunlu — geciken başvuru düşer)",
+      "UCAT (Tıp/Diş için 15 Ekim UCAS öncesi zorunlu)",
+      "4–5 Çekirdek AP (CS/AI A*A*A; AP rotası / ülke eşdeğerlikleri resmi sayfadan teyit edilmelidir)",
+      "IELTS Academic: Hukuk/Tıp Band B (7.0/6.5), CS Band D (6.5/6.0)"
+    ],
+    "deadlineNote": "Tıp/Diş: 15 Ekim • LNAT (LLB): 31 Aralık • UCAS: 13 Ocak",
+    "sourceNote": "Resmî kcl.ac.uk Contensis API verileri (2027 girişi) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
+    "rules": {
+      "minCoreAp": 4,
+      "minGpa": 86,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "QS 2026 #31; Londra merkezinde 9 farklı alanda güçlü lisans yelpazesi (Tıp, Hukuk, CS, Siyaset/War Studies).",
+      "CS/AI gibi teknik bölümlerde IELTS Band D (6.5/6.0) görece erişilebilir."
+    ],
+    "risks": [
+      "İngilizce eğitim veren özel Türk liseleri için dil muafiyeti yoktur; Türk diploması eşdeğerliği JS tablosunda UNVERIFIED bırakıldı.",
+      "UK-dışı foundation programları ve Kaplan programları kabul edilmiyor; Tıp/Diş harçları £60k–£66k bandındadır."
+    ],
+    "bridgeActions": [
+      "Hukuk hedefinde LNAT'ı 31 Aralık öncesi tamamlayın; Tıp/Diş hedefinde UCAT'ı L11 yazında planlayın.",
+      "IELTS Academic hazırlığını (hedef programa göre 6.5–7.0) L11 yazına bırakmadan tamamlayın."
+    ]
+  },
+  {
+    "id": "comm_uk_ual_arts_cci",
+    "dossierId": "uk_ual",
+    "region": "UK",
+    "country": "İngiltere",
+    "university": "University of the Arts London (UAL)",
+    "program": "Tasarım / 3B / Güzel Sanatlar / Film-Medya & CCI BSc (CS/AI/Robotik)",
+    "qsRankLabel": "QS Art & Design #2",
+    "qsRankNumeric": 65,
+    "title": "UAL — Sanat, Tasarım, Film Portfolyo & Portfolyosuz CCI BSc",
+    "degreeDuration": "3 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "£31.510/yıl (2027/28 uluslararası lisans)",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["design_3d_industrial", "humanities_arts_media", "cs_software_modeling"],
+    "examplePrograms": [
+      "CCI BSc Computer Science / Data Science & AI / Creative Computing / Creative Robotics (portfolyosuz)",
+      "BA Graphic Design / Product & Industrial Design / Fashion / Architecture",
+      "BA Film & Television (3 dk film portfolyosu + mülakat)"
+    ],
+    "requiredExams": [
+      "Pratik sanat/tasarım kursları: PebblePad dijital portfolyo (10–30 sayfa) + mülakat",
+      "CCI'nin 4 BSc programı: portfolyosuz, kişisel ifade + kodlama deneyimi odaklı değerlendirme",
+      "IELTS Academic 6.0 genel (en düşük alt skor 5.5 — incelenen tüm lisanslarda tek standart)"
+    ],
+    "deadlineNote": "UCAS: 13 Ocak (portfolyo daveti UCAS sonrası PebblePad üzerinden)",
+    "sourceNote": "Resmî arts.ac.uk (2027/28) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
+    "rules": {
+      "minGpa": 75,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Tüm incelenen lisanslarda düşük IELTS eşiği (6.0/5.5) ve erişilebilir akademik eşik (104–120 UCAS puanı).",
+      "CCI'deki 4 BSc programı (CS, AI, Creative Computing, Robotics) portfolyo gerektirmeden teknoloji + yaratıcılık sunar."
+    ],
+    "risks": [
+      "Türk lise diploması / AP eşdeğerliği resmi sayfada yayımlanmamış (UNVERIFIED).",
+      "Film & TV'de zorunlu 3 dakikalık kısa film, pratik kurslarda 10–30 sayfalık güçlü PebblePad portfolyo şarttır."
+    ],
+    "bridgeActions": [
+      "Sanat/tasarım/medya hedefinde L10–L12 boyunca süreç odaklı PebblePad portfolyosu (eskiz, 3B model, kısa film) biriktirin.",
+      "CCI hedefinde GitHub/proje ve kodlama deneyimini kişisel ifadede somutlaştırın."
+    ]
+  },
+  {
+    "id": "comm_us_stanford_all",
+    "dossierId": "us_stanford",
+    "region": "US",
+    "country": "ABD",
+    "university": "Stanford University",
+    "program": "66 Major — CS (10 Track) / Mühendislik / Product Design / Ekonomi / Biyomüh.",
+    "qsRankLabel": "QS 2026 #3",
+    "qsRankNumeric": 3,
+    "title": "Stanford — 66 Major, CS (10 Track) & Esnek Çift Alan Yapısı",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "Harç $67.731/yıl (2026/27; tahmini COA ~$97,5k+) • <$150k harçsız / <$100k tam burs",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "design_3d_industrial", "biomed_medtech", "molbio_compbio", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "Computer Science B.S. (10 track: AI, Systems, Visual Computing, Computational Bio, HCI vb.)",
+      "Mechanical / Electrical / AeroAstro / Bioengineering / Product Design",
+      "Economics, Symbolic Systems, Political Science, International Relations"
+    ],
+    "requiredExams": [
+      "SAT veya ACT ZORUNLU (test-required)",
+      "REA: 1 Kasım (sanat portfolyosu 15 Ekim) • RD: 5 Ocak (sanat portfolyosu 5 Aralık)",
+      "AP kredi tablosu: Calc BC 5 → 10 ünite, Chem 5 → 10 ünite, CS A 4+ → 5 ünite (AP Bio ve Seminar/Research kredi vermez)"
+    ],
+    "deadlineNote": "REA: 1 Kasım (sanat 15 Ekim) • RD: 5 Ocak (sanat 5 Aralık)",
+    "sourceNote": "Resmî stanford.edu / Student Services (2026/27) doğrulandı — admission alt sayfası zaman aşımında kalan başlıklar UNVERIFIED notlu.",
+    "rules": {
+      "minGpa": 90,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "QS 2026 #3; sophomore sonuna kadar 66 lisans alanı arasında özgür major seçimi ve CS'de sıfırdan (CS106) giriş.",
+      "Kabulde gösterilen ihtiyacın %100'ü borçsuz karşılanır (<$150k harçsız, <$100k harç+yurt+yemek ücretsiz)."
+    ],
+    "risks": [
+      "Uluslararası adaylar için NEED-AWARE (bazı uluslararası adaylarda yardım talebi kabul kararını etkiler).",
+      "Sanat portfolyosu son tarihi ana başvurudan 15–30 gün önce kapanır; doğrudan lisans tıp ve hukuk yoktur."
+    ],
+    "bridgeActions": [
+      "L11'de SAT/ACT hazırlığını tamamlayın; AP Calculus BC, AP Fizik C ve AP Kimya güçlü teknik temel kurar.",
+      "Mali yardım başvurusu yapılacaksa ilk başvuru anında talep edilmelidir."
+    ]
+  },
+  {
+    "id": "comm_us_uchicago_all",
+    "dossierId": "us_uchicago",
+    "region": "US",
+    "country": "ABD",
+    "university": "University of Chicago",
+    "program": "Economics / Law Letters & Society / CS / Molecular Eng. / CogSci / Beşeri",
+    "qsRankLabel": "QS 2026 #13",
+    "qsRankNumeric": 13,
+    "title": "UChicago — Test-Optional 'No Harm', Ekonomi & %100 Loan-Free Aid",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "Harç $75.960/yıl (2026/27 flat-rate) • Uluslararası %100 loan-free need",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media", "cs_software_modeling", "molbio_compbio", "core_engineering_cad", "design_3d_industrial"],
+    "examplePrograms": [
+      "Economics (A.B.) & Public Policy Studies / Law, Letters, and Society",
+      "Computer Science & Data Science • Pritzker Molecular Engineering (B.S.)",
+      "Biological Sciences, Psychology, Cognitive Science, Cinema & Media Studies"
+    ],
+    "requiredExams": [
+      "Test-Optional + 'No Harm' politikası: gönderilen SAT/ACT yalnızca olumlu katkı yaparsa kullanılır",
+      "ED I / EA: 2 Kasım 2026 • ED II / RD: 4 Ocak 2027",
+      "İngilizce testi zorunlu değil (başvurunun başka yerlerinde yeterlilik gösterilebiliyorsa)"
+    ],
+    "deadlineNote": "ED I/EA: 2 Kas (aid 15 Kas) • ED II: 4 Oca (aid 15 Oca) • RD: 4 Oca (aid 15 Şub)",
+    "sourceNote": "Resmî collegeadmissions.uchicago.edu & Bursar (2026/27) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
+    "rules": {
+      "minGpa": 88,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "'No Harm' test-optional politika ve CSS Profile gerektirmeyen ücretsiz Student Financial Aid Worksheet.",
+      "Uluslararasılara başvuru anında talep edilmek şartıyla %100 loan-free demonstrated need ve otomatik ücret muafiyeti."
+    ],
+    "risks": [
+      "İlk başvuruda yardım istenmezse 4 yıl boyunca hiç kurumsal ihtiyaç yardımı alınamaz.",
+      "Geleneksel makine/elektrik/biyomedikal mühendisliği ve ürün tasarımı lisansı yoktur (Molecular Engineering mevcuttur)."
+    ],
+    "bridgeActions": [
+      "UChicago Extended Essay + Why UChicago yazılarına yaz aylarında başlayın.",
+      "Uluslararası yardım için CSS değil UChicago Student Financial Aid Worksheet ve 2025 vergi belgelerini hazırlayın."
+    ]
+  },
+  {
+    "id": "comm_us_nyu_all",
+    "dossierId": "us_nyu",
+    "region": "US",
+    "country": "ABD",
+    "university": "New York University (NYU)",
+    "program": "Stern / Tisch / Tandon Eng. / CAS / Rory Meyers Nursing (10 Alan)",
+    "qsRankLabel": "QS 2026 #55",
+    "qsRankNumeric": 55,
+    "title": "NYU — Stern, Tisch, Tandon, CAS & NYU Promise (%100 Need)",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "Harç ~$67.976–$75.326/yıl (2026/27, okula göre; COA ~$95k–$99k+) • NYU Promise",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["econ_business_finance", "humanities_arts_media", "cs_software_modeling", "core_engineering_cad", "design_3d_industrial", "biomed_medtech", "molbio_compbio", "medicine_health", "law_ir_politics", "psychology_cogsci"],
+    "examplePrograms": [
+      "Stern School of Business (B.S.) & CAS Economics",
+      "Tisch Film & TV / Photography / Games • Tandon Integrated Design & Media",
+      "Tandon Engineering (ME, ECE, BME, CS) & CAS CS / Biology / Neural Science"
+    ],
+    "requiredExams": [
+      "Test-Optional (2027/28'e kadar): test gönderilecekse tek form (SAT / ACT / AP / IB / A-Level)",
+      "3+ tam ardışık yıl tamamen İngilizce eğitim gören adaylarda dil testi muafiyeti",
+      "Tisch/sanat programlarında audition veya portfolyo (1 ay erken başvuru önerilir)"
+    ],
+    "deadlineNote": "ED I: 1 Kas (CSS 10 Kas) • ED II: 1 Oca (CSS 10 Oca) • RD: 5 Oca (CSS 1 Şub)",
+    "sourceNote": "Resmî nyu.edu & Bursar (2026/27) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
+    "rules": {
+      "minGpa": 85,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "AP-only tek test formu seçimi resmi olarak mümkün; 10 akademik alanın tamamına New York kampüsünde okul kapısı var.",
+      "NYU Promise ile kabul edilen ilk yıl öğrencilerde %100 demonstrated need (<$100k aile gelirinde harçsız)."
+    ],
+    "risks": [
+      "Okul bazlı başvuru (Stern/Tisch/Tandon/CAS ayrı) — başvuru anında doğru fakülte seçilmelidir.",
+      "CSS Profile son tarihleri (kod 2785) kabul tarihlerinden ayrıdır; transferlere kurumsal burs yoktur."
+    ],
+    "bridgeActions": [
+      "L11'de hangi NYU okuluna (Stern/Tandon/CAS/Tisch) başvuracağınızı netleştirin; Tisch için portfolyoyu erken hazırlayın.",
+      "Mali yardım için CSS Profile 2785 takvimini kaçırmayın."
+    ]
+  },
+  {
+    "id": "comm_us_duke_all",
+    "dossierId": "us_duke",
+    "region": "US",
+    "country": "ABD",
+    "university": "Duke University",
+    "program": "Pratt Eng. & BME / Trinity CS / Economics / Sanford Public Policy / Biyoloji",
+    "qsRankLabel": "QS 2026 #62",
+    "qsRankNumeric": 62,
+    "title": "Duke — Pratt (Calculus Şartlı), Biyomüh., Ekonomi & Kamu Politikası",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "Harç ~$70.265/yıl • tahmini COA ~$98.549/yıl (2026/27) • 4 yıllık aid",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["econ_business_finance", "biomed_medtech", "core_engineering_cad", "cs_software_modeling", "law_ir_politics", "psychology_cogsci", "molbio_compbio", "humanities_arts_media", "design_3d_industrial"],
+    "examplePrograms": [
+      "Pratt School of Engineering: BME, Mechanical, ECE, Civil (lise calculus zorunlu)",
+      "Trinity College: CS (B.A./B.S.), Economics, Biology, Psychology, Neuroscience",
+      "Sanford School of Public Policy • Art History (Architecture conc.) / Theater"
+    ],
+    "requiredExams": [
+      "Test-Optional (2026/27); AP/IB skorları dosyada varsa opt-out ile gizlenmez",
+      "Pratt mühendislik başvurusu için lise Calculus ZORUNLU + fizik kuvvetle önerili",
+      "Registrar AP tablosu: Physics C 4–5 kredi (Physics 1/2 yok), Calc AB yalnız 5, Seminar/Research yok"
+    ],
+    "deadlineNote": "ED: 2 Kas (CSS 3 Kas) • RD: 4 Oca (CSS 1 Şub)",
+    "sourceNote": "Resmî admissions.duke.edu & Registrar (2026/27) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
+    "rules": {
+      "minGpa": 88,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Pratt + Trinity + Sanford ile güçlü mühendislik/biyomedikal, ekonomi ve kamu politikası ekosistemi.",
+      "Uluslararasılara kabulde 4 yıllık yenilenen ihtiyaç bursu + tüm adaylara otomatik merit değerlendirmesi."
+    ],
+    "risks": [
+      "Uluslararası ihtiyaç bursu isteyenler ayrı ve çok daha seçici havuzdadır (kabul oranı genelin yarısından az).",
+      "İlk başvuruda 'aid interest' kutusu işaretlenmezse 4 yıl boyunca hiç kurumsal ihtiyaç yardımı alınamaz."
+    ],
+    "bridgeActions": [
+      "Pratt hedefinde L11–L12'de AP Calculus BC + AP Physics C + mat/fen öğretmeni referansı planlayın.",
+      "Yardım gerekiyorsa ilk başvuruda aid-interest kutusunu ve CSS Profile tarihini kaçırmayın."
+    ]
+  },
+  {
+    "id": "comm_us_northwestern_all",
+    "dossierId": "us_northwestern",
+    "region": "US",
+    "country": "ABD",
+    "university": "Northwestern University",
+    "program": "McCormick Eng. & MaDE / Weinberg / Medill Gazetecilik / Bienen Müzik",
+    "qsRankLabel": "QS 2026 #=42",
+    "qsRankNumeric": 42,
+    "title": "Northwestern — McCormick, Medill, Weinberg & 4 Yıllık %100 Need",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "Harç $71.802/yıl • on-campus COA ~$99.375/yıl (2026/27)",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["humanities_arts_media", "econ_business_finance", "core_engineering_cad", "design_3d_industrial", "biomed_medtech", "psychology_cogsci", "cs_software_modeling", "law_ir_politics", "molbio_compbio"],
+    "examplePrograms": [
+      "McCormick: CS, Mechanical, ECE, Materials, BME, Manufacturing & Design Eng. (MaDE)",
+      "Medill School of Journalism • Communication (Radio/TV/Film, Theatre) • Bienen Music",
+      "Weinberg: Economics, MMSS, Legal Studies, Political Science, Psychology, CogSci"
+    ],
+    "requiredExams": [
+      "Test-Optional (SAT/ACT isteğe bağlı, self-report kabul)",
+      "Writing 2026/27: 1 zorunlu kısa cevap + 0–2 isteğe bağlı (kişisel essay isteğe bağlı hale geldi)",
+      "Registrar AP tablosu: Calc AB/BC, Physics 1/2/C (yalnız 5), Bio/Chem (yalnız 5), CS A/CSP (4–5)"
+    ],
+    "deadlineNote": "ED: 1 Kas (CSS 1 Ara) • RD: 4 Oca (CSS 1–2 Şub, vergi belgeleri 5 Şub)",
+    "sourceNote": "Resmî admissions.northwestern.edu & UndergradAid (2026/27) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
+    "rules": {
+      "minGpa": 88,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "6 farklı okul (McCormick, Medill, Weinberg, Communication, SESP, Bienen) ve MaDE ürün tasarımı mühendisliği.",
+      "Uluslararasılara kabulde 4 yıllık %100 demonstrated need; <$70k aile gelirinde çoğunlukla ücretsiz."
+    ],
+    "risks": [
+      "Uluslararası adaylar için NEED-AWARE; yardım niyeti başvuru anında belirtilmezse 4 yıl burs kapalıdır.",
+      "İngilizce testi resmi gönderim ister (self-report kabul edilmez); muafiyet yorumu üniversiteye aittir."
+    ],
+    "bridgeActions": [
+      "Başvuru anında seçilecek okulu (McCormick/Medill/Weinberg/Bienen) ve varsa audition şartını L11'de belirleyin.",
+      "Mali yardım için CSS Profile 1565 takvimini ve çevrilmiş vergi belgelerini önceden hazırlayın."
+    ]
+  },
+  {
+    "id": "comm_us_ucberkeley_all",
+    "dossierId": "us_ucberkeley",
+    "region": "US",
+    "country": "ABD",
+    "university": "University of California, Berkeley",
+    "program": "CDSS CS-Data / EECS & Engineering / Haas Spieker / CED Architecture / L&S",
+    "qsRankLabel": "QS 2026 #=17",
+    "qsRankNumeric": 17,
+    "title": "UC Berkeley — Test-Free, CDSS CS, Haas Spieker & Nonresident Kamu",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "Nonresident harç+ücret ~$63k/yıl (2026/27 NRST $39.270) • bütçe ~$82k–$95k+",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "econ_business_finance", "design_3d_industrial", "biomed_medtech", "molbio_compbio", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "CDSS Computer Science / Data Science & Engineering EECS / Bioengineering / M.E.T.",
+      "Haas Spieker 4-Year Direct Admit Business Program (+ GMP)",
+      "CED Architecture (B.A.) • L&S Economics, Legal Studies, MCB, Psychology, Film & Media"
+    ],
+    "requiredExams": [
+      "TEST-FREE / TEST-BLIND: SAT/ACT kabulün hiçbir aşamasında kullanılmaz (AP/IB skorları aktif kanıttır)",
+      "Tek başvuru dönemi: 1 Ekim–30 Kasım (UC Application + Personal Insight Questions; erken tur yok)",
+      "İngilizce: TOEFL 90 / IELTS 6.5 / DET 115 VEYA AP English 3+ VEYA 3+ yıl İngilizce eğitim dili (LOI)"
+    ],
+    "deadlineNote": "UC App: 1 Ekim–30 Kasım (tek dönem) • İngilizce kanıtı: 31 Ocak",
+    "sourceNote": "Resmî admissions.berkeley.edu & Registrar (2026/27) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
+    "rules": {
+      "minGpa": 88,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "QS 2026 #=17; SAT/ACT gerektirmeyen test-free değerlendirme — güçlü AP/not profiline yapısal avantaj.",
+      "Haas Spieker 4 yıllık doğrudan giriş, yeni CDSS (CS/Data) ve CED Mimarlık dahil 9 alanda zirve kamu üniversitesi."
+    ],
+    "risks": [
+      "ULUSLARARASI ÖĞRENCİLERE İHTİYAÇ YARDIMI YOK ($0) — yıllık ~$82k–$95k+ nonresident bütçe peşinen karşılanmalıdır.",
+      "High-demand major (CS/Haas vb.) seçiminde sonradan geçiş çok sınırlıdır; başvuru anında primary major seçimi kritiktir."
+    ],
+    "bridgeActions": [
+      "SAT/ACT yerine L10–L11 ders rigor ve AP skorlarına (3+ kredi) ve yazın UC PIQ yanıtlarına odaklanın.",
+      "Haas Spieker hedefleniyorsa 30 Kasım UC App sonrası Haas Supplemental tarihini takip edin."
     ]
   }
 ]

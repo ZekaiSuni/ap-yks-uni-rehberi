@@ -634,7 +634,7 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "kcl.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "law_ir_politics",
@@ -642,8 +642,8 @@
         "econ_business_finance",
         "cs_software"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Tıp (UCAT), Hukuk (LNAT), Psikoloji, Uİ & CS"
+      "verified_date": "2026-12-21",
+      "notes": "2027 girisi (2026-12-21; resmi kurs sayfalari + Contensis API kayitlari). QS 2026 #31 (resmi haber). Turkiye esdegerlik tablosu JS dropdown arkasinda - OKUNAMADI (UNVERIFIED); Ingilizce egitim veren ozel Turk liseleri dahil dil muafiyeti YOK (majority English-speaking vatandasligi sart). UK disi foundation ve Kaplan programlari KABUL EDILMIYOR. AP rotasi: Route 1 (AP+Honors/DualEnrolment+SAT/ACT) ve Route 2 (yalniz AP; ust bant 5 AP 55555); matematik sarti Calculus BC, fizik Physics C; AP Research/Seminar KABUL EDILMIYOR. UCAT: MBBS A100 (A*AA Chem+Bio; 60,200 GBP; SJT sayilmaz, esik yok; mulakat Aralik'tan rolling; 2. sinf basinda 18 yas) ve BDS A205 (A*AA; 66,800 GBP; SJT de dikkate alinir); UCAT basvuru yili icinde (2026: kayit 20 May, testler 13 Tem-24 Eyl). LLB M100: A*AA/ctx AAB; LNAT 31 ARALIK 2026'ya kadar ZORUNLU (gec yapanin basvurusu dondurulmez); 35,900 GBP; yurt disi yollar 2. sinif transferi (M121/M122/M123/LM21 ayri UCAS girişi). Ekonomi L100 A*AA Maths A (TMUA yok), Isletme/EconMgmt A*AA Humanities/SocialSci A. CS G400/MSci G404/AI G700: A*A*A Maths/FM A, Band D (IELTS 6.5/6.0), 42,900 GBP, sinav yok. Genel/Elektronik Muh. H100/H610 AAA Band B (muhendislik istisnasi). Biomed Muh H160 AAA Maths+fen. Biokimya/BiomedBilim C700/BC99 AAA Bio+Chem, Band D. Dil bantlari: B 7.0/6.5 (tip/hukuk/ekonomi/psikoloji), D 6.5/6.0 (CS/fen/matematik fakultesi); Duolingo yok. Ucretler 20 program icin 30,750-66,800 GBP (yil etiketi API'de yok - gaps); Biomed Muh ucreti bos geldi. Lisans uluslararasi burs semasi resmi kaynaklarda gorunmuyor (hardship fonlari UK ikametli). Mechanical/Aero/Civil muh., mimarlik, sanat/muzik lisansi YOK. Vize 1,570 GBP/ay x9. 20 program yazildi; lise adi kuralina uygun (notlarda \"Ingilizce egitim veren ozel Turk liseleri\" ifadesi kullanildi)."
     },
     {
       "order": 40,
@@ -688,13 +688,13 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "arts.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "design_3d_modeling",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Güzel Sanatlar, 3B/Ürün Tasarımı, Medya & Portfolyo"
+      "verified_date": "2026-12-21",
+      "notes": "2027 girisi (2026-12-21; resmi kurs sayfalari). Uzman sanat-tasarim universitesi; 6 kolejin 100+ kursu. UCAS U65; portfolyo UCAS'tan DEGIL PebblePad ile basvuru sonrasi yukleniyor; kisisel ifade = 3 UCAS sorusu / 4000 karakter; son tarih 13 Oca 2027 18:00 GMT; kararlar 12 May 2027'ye kadar. Akademik esikler erisilebilir: 104-120 UCAS puani (Film&TV 104, Photography 104, Illustration/Graphic/Interior 112, Product Design 120=3 A-level ABC+5 GCSE incl English+Maths); IB 24-26 puan; BTEC DMM. CCI BSc'leri (Computer Science I10F, Data Science and AI I214, Creative Computing W299) PORTFOLYOSUZ - kisisel ifade + kod deneyimi; BCC A-level; GCSE Maths B/6 sarti (fen/matematik A-level yoksa); Data Science 4 yillik varyanti 2027'de acilmiyor, LCC'ye tasinıyor. Dil: TUM kurslarda IELTS 6.0/5.5; pre-sessional 7 (0.5 bant) / 12 (1.0 bant) hafta. Ucret: 31,510 GBP/yil (2027 girisi, tum incelenen kurslar; Home 10,050; 2026 girisi 30,890; sonraki yillara yilda en fazla %5; sandwich yili 5,725). Turkiye/AP esdegerlik tablosu yok (UNVERIFIED) - kabul listesi A-level/BTEC/UAL ExtDiploma/Foundation/IB/Access + 'equivalent international qualifications'; Ingilizce egitim veren ozel Turk liseleri dahil dil muafiyeti yok. Mulakat: Product Design 15-20 dk zorunlu, Interior Architecture kisaliste, Photography istege bagli, CCI yok. Film and TV portfolyosunda ZORUNLU max 3 dk film + 2x60 sn. Muhendislik/biyobilim/ipta/hukuk/isletme/psikoloji lisansi YOK (7 alan null). BA/MArch Architecture (Integrated) resmi listede var (giris duzeyi teyitsiz). QS ibaresi resmi sayfada bulunamadi (UNVERIFIED). Burs arama araci var, detay cekilemedi. Vize 1,570 GBP/ay x9. 9 program yazildi; lise adi kuralina uygun."
     },
     {
       "order": 43,
@@ -703,14 +703,14 @@
       "country": "İtalya",
       "region": "EU",
       "official_domain": "unibocconi.it",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "cs_software",
         "law_ir_politics"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: BIEF/BIEM/BEMACS, Bocconi Test / SAT & burslar"
+      "verified_date": "2026-12-21",
+      "notes": "2027-28 a.y. (2026-12-21; ucretler '2027-28 a.y.' etiketli, test kayitlari 13 Tem 2026'da acilmis durumda). QS: uzman kurum olarak genel QS/THE/Shanghai'da YER ALMIYOR (resmi ranking sayfasi); Subject 2026: Business & Mgmt #10, Marketing #9, Econ #18, Acc&Fin #20, SocSci&Mgmt #12 (Avrupa 4). KRITIK: Turk Lise Diplomasi kabul + ulusal giris sinavi SARTI acikca yazilmis: \"YKS (TYT and AYT) in Turkey ... must be passed\"; 12 yil egitim + son sisteme min 2 yil; 11 yillik diploma -> 1 yil universite / 10 yillik -> 2 yil / Foundation komite degerlendirmesi. Amerikan diplomasina min 3 AP (her biri 3/5, Temmuz'a kadar); GED yok; AP'siz AB diplomasina 1 yil universite. Kabul: test %55 + GPA(11-12. sinif) %45; essay/CV/referans/mulakat YOK; basvuru ucreti 100 EUR (iadesiz); Bocconi Test + hukuk icin ayri Test-Law, yilda her tur icin 4 deneme; SAT/ACT/LSAT alternatif (min skor yayimlanmamis). Test kayitlari 13 Tem 2026-19 Oca 2027; Early denemeleri 24 Eyl 2026'ya kadar; Winter son test 21 Oca 2027; (tur takvimi tablosu henuz 2026-27 ornek tarihleriyle yayimli - gaps). Ingilizce: IELTS 6.5/6.0 (yuksek!), TOEFL yeni olcek 4.5 (88), CAE/FCE 173, Duolingo 110 veya Bocconi Ingilizce testi B2+; Ingilizce diploma muafiyet listesinde Turk diploması YOK - Ingilizce egitim veren ozel Turk liseleri diploması da muaf degil. Ucret 2027-28: 17,700 EUR/yil (BSc+Law, AB/AB-disi ayrimsiz); HEC cift diploma 24,000; muafiyetler 20/40/60/80% (3,540-14,160 bandi); Bocconi4Access (2027-28) ihtiyac esasli 100/80/60/40/20% harc muafiyeti, tek form, fon bitince durur; mezuniyet 215 EUR. 17 yas alti kabul edilmiyor; 17-18 yas icin Italya'da vasi sarti. Global Law: 3y/EN/180 CFU, avukatlik ruhsati DEGIL (danismanlik odakli), 'law in action' internship/legal clinic; IPG: HEC Paris DD track. Programlar: Economics/Finance/Management/MgmtArts&Mgmt (econ), Mgmt&CS + MaCS-AI (cs), IPG + Global Law (law), WBB 4y (USC+HKUST; ucret ayri sayfada). Yasam/vize tutarlari bu turda teyit edilmedi (gaps). 9 program yazildi; lise adi kuralina uygun."
     },
     {
       "order": 44,
@@ -872,7 +872,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "stanford.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -884,8 +884,8 @@
         "psychology_cogsci",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: REA, uluslararası mali yardım (Need-Aware) & 10 alan"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #3. 66 lisans major'ı (CS 10 track, sophomore sonuna kadar beyan). Student Services 2026-27 harç 67.731 USD + AP kredi tablosu (Calc BC 5->10, Chem 5->10, CS A 4+->5; AP Bio ve Seminar/Research kredi yok). SAT/ACT zorunlu (REA 1 Kas / sanat 15 Eki; RD 5 Oca / sanat 5 Ara; admission alt sayfası zaman aşımında kalan başlıklar UNVERIFIED). Uluslararası need-aware + <150k USD harçsız / <100k USD tam burs."
     },
     {
       "order": 54,
@@ -894,7 +894,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "uchicago.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "law_ir_politics",
@@ -903,8 +903,8 @@
         "cs_software",
         "molecular_compbio"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Ekonomi zirvesi, ED1/ED2/EA & test-optional durumu"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #13. Test-Optional + 'No Harm' politikası. ED I/EA 2 Kas 2026, ED II/RD 4 Oca 2027. Bursar 2026-27 harç 75.960 USD (+ ücret 2.715 USD; toplam COA UNVERIFIED). Uluslararası: başvuru anında isteme şartıyla %100 loan-free need, CSS Profile yok — ücretsiz Student Financial Aid Worksheet. Geleneksel makine/elektrik/biyomedikal mühendislik yok (Molecular Engineering mevcut)."
     },
     {
       "order": 55,
@@ -913,7 +913,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "nyu.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "humanities_arts_media",
@@ -922,8 +922,8 @@
         "psychology_cogsci",
         "design_3d_modeling"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Stern, Tisch, CAS, Tandon & uluslararası yardım politikası"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #55. Test-Optional (2027-28'e kadar; tek test formu olarak AP seçilebilir). ED I 1 Kas / ED II 1 Oca / RD 5 Oca. NYU Promise: ilk yıl kabulde %100 demonstrated need (<100k USD harçsız, CSS kod 2785). 2026-27 Bursar harçlar: CAS ~68.574, Stern ~70.464, Tisch ~75.326, Tandon ~67.976 USD. Son 3 ardışık tam yıl İngilizce eğitim muafiyeti; merkezi CAS AP kredi tablosu işlendi."
     },
     {
       "order": 56,
@@ -932,7 +932,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "duke.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "biomedical_bioeng",
@@ -942,8 +942,8 @@
         "psychology_cogsci",
         "molecular_compbio"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Pratt Eng., Kamu Politikası, Ekonomi & burslar"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #62. Test-Optional 2026-27. ED 2 Kas / RD 4 Oca. Pratt mühendislik başvurusu için lise calculus zorunlu + fizik önerili. Registrar 2026-27 AP kredi tablosu (Physics C 4-5, Calc AB yalnız 5, Seminar/Research yok). Tahmini harç 70.265 / COA 98.549 USD. Uluslararası need-aware ayrı havuz (CSS ED 3 Kas / RD 1 Şub, 4 yıllık otomatik yenilenen ödül)."
     },
     {
       "order": 57,
@@ -952,7 +952,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "northwestern.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "humanities_arts_media",
         "econ_business_finance",
@@ -961,8 +961,8 @@
         "psychology_cogsci",
         "cs_software"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Medill Gazetecilik, Ekonomi, McCormick Eng. & burslar"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #=42. Test-Optional; 2026-27 writing: 1 zorunlu kısa + 0-2 opsiyonel. ED 1 Kas / RD 4 Oca. Registrar 2026-27 AP kredi tablosu (Calc, Physics 1/2/C yalnız 5, Bio/Chem yalnız 5, CS A/CSP 4-5). Harç 71.802 / COA ~99.375 USD. Uluslararası need-aware ama kabulde 4 yıllık %100 need (CSS 1565, ED 1 Ara / RD 1-2 Şub). Medill/McCormick/Weinberg/Bienen."
     },
     {
       "order": 58,
@@ -971,7 +971,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "berkeley.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -981,8 +981,8 @@
         "law_ir_politics",
         "psychology_cogsci"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Test-blind UC politikası, uluslararası ücret & Haas/Mimarlık"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #=17. Test-Free (SAT/ACT kullanılmaz). Tek dönem 1 Eki-30 Kas (UC App + PIQ; erken tur yok). 2026-27 NRST 39.270 USD/yıl (nonresident harç+ücret ~63k+ USD, BIO 25-26 bütçe 81.740 USD). Uluslararası ihtiyaç yardımı YOK. Haas Spieker 4 yıllık doğrudan giriş + CDSS/L&S high-demand primary major. UC AP tablosu (3+ kredi) ve 3+ yıl İngilizce LOI / AP English 3+ muafiyeti."
     },
     {
       "order": 59,

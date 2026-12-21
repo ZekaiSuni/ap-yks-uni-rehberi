@@ -1,0 +1,318 @@
+{
+  "id": "eu_bocconi",
+  "university_name": "Università Bocconi (Bocconi University)",
+  "country": "İtalya",
+  "region": "EU",
+  "official_domain": "unibocconi.it",
+  "academic_year_checked": "2027-28 akademik yılı (2026-12-21 tarihinde resmi sitede ücretler '2027-28 a.y.' etiketiyle yayımlı; giriş testi kayıtları 13 Temmuz 2026'da açılmış durumda; başvuru tur takviminin tam 2027-28 satırları sayfada henüz güncellenmemiş - gaps)",
+  "qs_2026_overall": "Resmî açıklama: Bocconi uzman kurum olduğu için genel ('overall') QS/THE/Shanghai sıralamalarında YER ALMIYOR - 'Bocconi doesn't appear in the rankings qualified as overall' (üniversitenin kendi rankings sayfası)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (Bocconi resmi rankings sayfası): Business and Management #10 dünya (Avrupa #5), Marketing #9 (Avrupa #4), Economics and Econometrics #18 (Avrupa #5), Accounting and Finance #20 (Avrupa #6), Social Sciences & Management (broad area) #12 dünya / Avrupa #4",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Management and Computer Science",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+        "Kabul: giriş testi (Bocconi Test / SAT / ACT) %55 + 3. ve sondan bir önceki yıl GPA'sı %45; ders bazlı ön şart yok",
+        "Yılda ~3.000 toplam kontenjan (tüm lisanslar), sınıf büyüklüğü ~115; tur bazında kontenjan ve başvuru hacmine göre sıralama",
+        "Mülakat yok, motivasyon mektubu/CV/referans değerlendirmeye alınmıyor"
+      ],
+      "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/management-and-computer-science"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Mathematical and Computing Sciences for Artificial Intelligence",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+        "Kabul: aynı lisans kabul formülü (test %55 + GPA %45); ders bazlı ön şart yok",
+        "Sayısal ağırlıklı program - güçlü matematik profili değerlendirmede GPA üzerinden etki eder (test+GPA kuralı)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/mathematical-and-computing-sciences-artificial-intelligence"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+        "Kabul: Bocconi Test/SAT/ACT %55 + GPA %45; ek essay/referans yok",
+        "QS Subject 2026 Economics and Econometrics #18 dünya (üniversite resmi sayfası)"
+      ],
+      "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/economics"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Finance",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+        "Kabul: aynı formül (test %55 + GPA %45)",
+        "QS Subject 2026 Accounting and Finance #20 dünya (üniversite resmi sayfası)"
+      ],
+      "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/finance"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Management",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / 180 CFU / İngilizce öğretim (resmi program listesi); program sayfası başlığından 3 yıl ve 180 CFU doğrulandı",
+        "Kabul: aynı formül (test %55 + GPA %45)",
+        "QS Subject 2026 Business and Management #10 dünya (üniversite resmi sayfası)"
+      ],
+      "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/management"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Management for the Arts and Cultures",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+        "Kabul: aynı formül (test %55 + GPA %45)",
+        "İşletme çekirdeği + kültür/sanat sektörü yönetimi odaklı ekonomi kartı (beşeri/sanat ders programı DEĞİL)"
+      ],
+      "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/management-arts-and-cultures"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "World Bachelor in Business (WBB)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "4 yıl - USC Marshall (Los Angeles) + Bocconi (Milano) + HKUST (Hong Kong) üç şehirde rotasyonlu ortak program (resmi program listesi)",
+        "Kabul: Bocconi'nin ortak kabul süreci (test/GPA); ücret ve kurallar ayrı WBB sayfasında (bu turda açılmadı - UNVERIFIED)",
+        "Farklı harç şeması: fees sayfası WBB ücretini ayrı sayfaya yönlendiriyor"
+      ],
+      "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/world-bachelor-business"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "International Politics and Government (IPG)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+        "HEC Paris ile çift diploma track'i (DD - HEC Paris, 'Data, Society and Organization') mevcut - çift diploma ücreti €24,000/yıl (2027-28 resmi ücret sayfası)",
+        "Kabul: standart formül (test %55 + GPA %45)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.unibocconi.it/en/programs/bachelor-science/international-politics-and-government"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor in Global Law",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Bachelor in Law)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / 180 CFU / tam İngilizce (resmi program sayfası doğrulaması)",
+        "Hukuk programları için ÖZEL kabul track'i var: 'Legal-area programs require a dedicated admission track' - Bocconi Test'in yalnız hukuk için ayrı türü (Test-Law) kullanılıyor; akademik yılda her iki test türü için ayrı ayrı 4 deneme hakkı",
+        "Klasik İtalyan 5 yıllık Giurisprudenza'dan farklı: avukatlık ruhsatı değil, uluslararası danışmanlık odaklı hukuk lisansı; 'law in action' deneyimi (internship veya pro-bono legal clinic) curriculum parçası; 3. yılda esnek müfredat",
+        "Moot court, legal clinic ve grup çalışması temelli öğretim (resmi program açıklaması)",
+        "Mülakatın kabul sürecinde olup olmadığı ayrıca yayımlanmamış (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.unibocconi.it/en/programs/law/bachelor-global-law"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (koşullu) - Türk Lise Diplomasi kabul ediliyor AMA iki şartla: (1) diploma en az 12 yıl eğitimden sonra verilmiş olmalı ve son sisteme en az 2 tam yıl devam edilmiş olmalı; (2) 'If there is a national test for University entrance in the country of origin (such as ... YKS (TYT and AYT) in Turkey ...), this must be passed' - YKS (TYT+AYT) GEÇİLMİŞ olmalı (resmi secondary school diplomas sayfası)",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "if_below_requirements - 11 yıllık diploma için akredite üniversitede 1 tam yıl (tüm sınavları geçilmiş); 10 yıllık diploma için 2 tam yıl; veya Foundation programı (İtalya'da veya yurt dışında; uygunluk Kabul Komitesi tarafından belgelere göre değerlendiriliyor, otomatik kabul yok)",
+    "minimum_gpa_percent": "Sabit bir yüzde eşiği yok; GPA (sondan 2. ve 3. yıl) kabul skorunun %45'i olarak portala 10 üzerinden GPA hesaplayıcısıyla giriliyor (beden eğitimi/davranış/din dersleri hariç)",
+    "details": "Bocconi'nin kabul skoru = giriş testi %55 + (11+12. sınıf) GPA %45; motivasyon mektubu/CV/referans dikkate alınmıyor. Türk adayları için YKS belgesi şartı AB-dışı ülkeler listesinde açıkça Türkiye'yi işaret ediyor. Amerikan diploması olanlar için en az 3 AP (her biri min 3/5, Temmuz'a kadar College Board sonuçlu) şartı var - GED kabul edilmiyor; AP'siz Amerikan diploması ancak 1 yıl üniversite sonrası kabul ediliyor (Türk diploması + AP kombinasyonu için ayrı bir tanım yok: YKS geçilmişse AP gerekmiyor). 17 yaşını 1 Eylül 2027'ye kadar doldurmamış adaylar (1 Eylül 2010'dan sonra doğanlar) kabul edilmıyor; 17-18 yaş arası İtalya'da ikamet etmeyen adaylar için İtalya'da ikamet eden yasal vasi tayini zorunlu (vasi belgeleri Temmuz'a kadar). Diploma Temmuz'a kadar teslim edilmeli."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_required_for_tr_diploma - Türk Lise Diploması rotasında AP şartı yok (YKS geçme şartı var); AP yalnız Amerikan lise diploması rotasında zorunlu: en az 3 AP, her biri min 3/5, sonuçlar College Board'dan Temmuz'a kadar; okul AP dersi sunmuyorsa self-study adaylar da College Board sınavına girebiliyor; kabul edilen AP ders listesi program sayfasının Download alanında",
+    "min_ap_count": "Amerikan diploması için: en az 3 AP",
+    "min_ap_scores": "Her AP için min 3/5 (Temmuz'a kadar sonuçlanmış)",
+    "ap_calc_ab_accepted": "UNVERIFIED - AP ders bazlı şart yok; kabul edilen AP ders listesi Download dosyasında (bu turda indirilmedi)",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Türk diploması rotasında AP şartı yok; kabul tamamen test (Bocconi Test/SAT/ACT) + GPA üzerinden"
+      ],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [
+        "Ekonomi/İşletme için ders bazlı AP şartı tanımlı değil; matematik gücü GPA ve test üzerinden değerlendiriliyor"
+      ],
+      "law_ir_politics": [
+        "Global Law için ayrı Test-Law türü kullanılıyor; AP'nin bu track'teki rolü tanımlı değil (UNVERIFIED)"
+      ],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research için açık kural yayımlanmamış (UNVERIFIED); kabul edilen AP ders listesi Download dosyasında"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED - resmi sayfada açık kural yok",
+    "ap_credit_exemption_note": "UNVERIFIED - Bocconi'de AP ile ders muafiyeti/kredisine dair resmi bilgi bulunamadı"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Bocconi Test alternatifi olarak SAT (LSAT dahil) ve ACT kabul ediliyor; minimum skor yayımlanmamış; portal birden fazla sonuç varsa en yükseğini otomatik alıyor; test seçimi adayın serbestisi ve değerlendirme aynı formülle (test %55 + GPA %45)",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Bocconi Test (online) ve Test-Law (hukuk track)",
+        "modules_or_topics": "Bocconi'nin kendi çevrimiçi giriş testi; hukuk programları (Bachelor in Global Law) için ayrı 'Test-Law' türü; akademik yılda her test türü için en fazla 4 deneme; iki tür arasında ayrı deneme hakları var",
+        "test_dates": "2027-28 döngüsü (resmi admissions sayfası): test platformu/kayıt 13 Temmuz 2026'da açıldı; Early oturumu denemeleri 24 Eylül 2026'ya kadar; Winter oturumu son test tarihi 21 Ocak 2027; (2026-27 döngüsü referans takvimi: Early başvuru 3-26 Eyl 2025, Winter 28 Kas 2025-23 Oca 2026, Spring 27 Mar-13 Nis 2026, saat 15:00 İtalya; sonuçlar sırasıyla Kasım sonu / Mart ortası / Mayıs sonu)",
+        "applies_to_programs": "Tüm lisans programları (Bocconi Test); Bachelor in Global Law ve hukuk alanı programları (Test-Law, özel track)"
+      }
+    ],
+    "interview_required": "Hayır - resmi kabul süreci 'yalnızca bu iki unsura dayanıyor: test skoru ve GPA'; mülakat, motivasyon mektubu, referans değerlendirmeye alınmıyor (Global Law'da mülakat olup olmadığı ayrıca yayımlanmamış - UNVERIFIED)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce programlara kayıt için (resmi accepted certificates sayfası, B2 hedefi): IELTS Academic/Online 6.5 genel + her bölümden 6.0 (IELTS UKVI ve One Skill Retake kabul); TOEFL iBT yeni ölçek 4.5 (eski karşılık 88 parantezli); Cambridge CAE/FCE/BEC Higher/Vantage 173; CPE 180; Duolingo 110; Trinity ISE II; IGCSE varyantları (First Language C/6, Second Language A/8 vb.). ALTERNATİF: Bocconi English Proficiency Test ile B2+ (üniversitenin kendi platform testi; sonuç belgesi 30 Haziran'a kadar - döngü 2026 etiketli); veya native speaker (majority English-speaking ülke vatandaşı: ABD, UK, Kanada, Avustralya, NZ); veya İngilizce verilen diploma (IB, Amerikan HS, İngiliz/İskoç/İrlanda, tamamen İngilizce Kanada lisesi, BFI, Avrupa Bakaloryası, Hindistan CISCE/CBSE). Türk lise diploması bu 'İngilizce diploma' listesinde YOK",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "İtalyanca öğretimli programlarda İngilizce şartı B1'e düşüyor (aynı sertifika tablosu alt eşiklerle). İngilizce eğitim veren özel Türk liseleri diploması muafiyet listesinde tanımlı olmadığından bu okullardan gelen adaylar da IELTS 6.5/6.0 veya Bocconi İngilizce testi (B2+) sunmalı. Sertifika kayıt son tarihine kadar teslim edilmeli."
+  },
+  "application_process": {
+    "portal": "Apply2B portalı (Bocconi kendi başvuru sistemi); başvuru ücreti €100 (iade edilmez)",
+    "deadlines": [
+      { "round": "Early oturumu (önerilen: vize süreci için)", "date": "2026-27 döngüsü örneği: 3 Eylül - 26 Eylül 2025 15:00 İtalya; test denemeleri 24 Eylül 2026'ya kadar (2027-28)", "note": "Sonuçlar ~Kasım sonu; tam 2027-28 tur tarihleri sayfada henüz güncellenmemiş (UNVERIFIED)" },
+      { "round": "Winter oturumu", "date": "2026-27 örneği: 28 Kasım 2025 - 23 Ocak 2026; 2027-28'de son test tarihi 21 Ocak 2027", "note": "Sonuçlar ~Mart ortası" },
+      { "round": "Spring oturumu", "date": "2026-27 örneği: 27 Mart - 13 Nisan 2026", "note": "Sonuçlar ~Mayıs sonu; kalan kontenjana bağlı" },
+      { "round": "İngilizce şartı", "date": "Kayıt son tarihine kadar (Bocconi İngilizce testi sonucu için döngü 2026 etiketiyle 30 Haziran)", "note": "Harici sertifika elde edildikçe gönderilebilir" },
+      { "round": "Program değişikliği talebi", "date": "2026-27 Early örneği: 20 Kasım 2025 23:59", "note": "Tercihler kabul sonrası tek yön; talep geri alınamaz" },
+      { "round": "Kayıt (enrollment)", "date": "Sonuçlardan sonra ~3 hafta", "note": "1. taksit ön ödemesi + dil şartı + diploma Temmuz'a kadar" }
+    ],
+    "reference_letters_count": "0 - referans mektubu değerlendirmeye alınmıyor (resmi admissions sayfası)",
+    "essays_or_personal_statement": "Yok - motivasyon mektubu ve CV değerlendirmeye alınmıyor; seçim yalnız test skoru (55%) + GPA (45%)",
+    "portfolio_or_maker_supplement": "Yok",
+    "required_documents_checklist": [
+      "Apply2B başvurusu + €100 başvuru ücreti",
+      "Kimlik/pasaport (AB-dışı aday); reşit adaylarda velilerin kimliği",
+      "3. ve sondan bir önceki yıl transkriptleri (portaldaki hesaplayıcıyla 10'luk ölçekte GPA; beden eğitimi/davranış/din hariç)",
+      "Giriş testi sonucu (Bocconi Test / Test-Law / SAT / ACT / LSAT - en az biri)",
+      "YKS (TYT+AYT) geçmiş olduğunu gösteren belge (Türkiye kuralı)",
+      "İngilizce şartı: IELTS 6.5/6.0 veya Bocconi İngilizce testi B2+ (kayıt aşamasında)",
+      "18 yaşından küçük İtalya-dışı adaylar: İtalya'da ikamet eden yasal vasi tayini (Temmuz'a kadar)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027-28: BSc ve Law programlarında YILLIK €17,700 - ücret uluslararası/AB ayrımı yapılmadan tek oran olarak belirlendi (resmi fees sayfası); sonraki yıllar enflasyona göre ayarlanabilir; mezuniyet ücreti €215; taksitler: 1. taksit düzeltmesi 15/10/2027, 2. taksit 31/01/2028, 3. taksit 28/04/2028; gecikme cezası €100, 1. yıl düzeltme taksitinin gecikmesi kaydı iptal eder. HEC Paris çift diploma: €24,000/yıl (25/08/2027 + 01/12/2027). WBB ücreti ayrı sayfada (UNVERIFIED)",
+    "annual_tuition_eu": "AB öğrencileri için de aynı €17,700 oranı (EU/non-EU ayrımı fees sayfasında yok); İtalyan resmi yükseköğrenim aidatı (DSU) sistemi Bocconi özel ücretine paralel işleyebilir (bu turda incelenmedi)",
+    "estimated_annual_living_cost": "UNVERIFIED - Bocconi'nin resmi yaşam gideri tahmini bu turda ayrı sayfadan çekilemedi; Milano konut/diğer giderler için üniversitenin Housing ve maliyet sayfaları sonraki turda taranmalı",
+    "visa_blocked_account_or_proof": "UNVERIFIED - İtalya öğrenci vizesi geçim kaynağı kanıtının güncel national tutarı bu turda Universitaly/vize kaynaklarından teyit edilmedi; kayıt sonrası İtalya oturma izni (permesso di soggiorno) süreci için Üniversite Uluslararası Ofis rehberine bakılmalı",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Bocconi4Access to Education (a.y. 2027-28)",
+        "coverage": "İhtiyaç esaslı harç muafiyetleri: Access to Education Scholarships (100% tam muafiyet / 80% / 60%) ve Boost Your Future Scholarships (40% / 20%); tek ortak başvuru; fon tükenene kadar dağıtılıyor; uluslararası adaylar bu şemaya başvuruyor (İtalyan adaylar için ayrı sayfa yönlendirmesi var)",
+        "criteria": "Öğrencinin ve ailenin ekonomik/durum değerlendirmesi (need-based) + başarı; fırsatlar her yıl bağış fonlarına göre değişebiliyor; 2. yıldan itibaren ek avantajlar ayrı duyuruluyor",
+        "deadline": "2027-28 şeması sayfada yayımlı; tek tek son tarihler başvuru döngüsüyle teyit edilmeli (UNVERIFIED)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "Management and Computer Science (3y/EN) ve Mathematical and Computing Sciences for Artificial Intelligence (3y/EN) - ikisi de işletme/yönetim çekirdeğiyle birleşen hesaplamalı kartlar; kabul test+GPA, portfolyo/mülakat yok. Derin bilgisayar bilimi (algoritmalar mühendislik düzeyi) değil 'yönetim + veri/yapay zekâ' profili.",
+    "core_engineering": null,
+    "design_3d_modeling": null,
+    "biomedical_bioeng": null,
+    "molecular_compbio": null,
+    "medicine_health": null,
+    "econ_business_finance": "Bocconi'nin çekirdeği: Economics, Finance, Management, Management for the Arts and Cultures (hepsi 3y/EN) + World Bachelor in Business (4y, USC+HKUST rotasyonu). QS Subject 2026: Business & Management #10, Economics & Econometrics #18, Accounting & Finance #20. Ekonomi hedefi için Avrupa'nın en güçlü tek-alan kartlarından; €17,700/yıl ücreti Anglo-Amerikan eşdeğerlerine göre düşük.",
+    "law_ir_politics": "Bachelor in Global Law (3y/EN; hukuk alanına özel Test-Law track'i; uluslararası danışmanlık odaklı, avukatlık ruhsatı programı DEĞİL) ve International Politics and Government (3y/EN; HEC Paris çift diploma track'i). Uluslararası hukuk/siyaset hedefi için ikili kart; İtalyanca 5 yıllık Giurisprudenza ayrı (İtalyanca).",
+    "psychology_cogsci": null,
+    "humanities_arts_media": null
+  },
+  "general_notes": {
+    "advantages": [
+      "Kabul süreci şeffaf ve nesnel: yalnız test (55%) + GPA (45%); essay/referans/mülakat yok - güçlü sayısal profili olan aday için öngörülebilir",
+      "Türk diploması kabul ediliyor: YKS (TYT+AYT) geçme şartıyla direct entry yolu açık - İngiliz sistemleri gibi AP istemiyor",
+      "€17,700/yıl tek ücret (AB/AB-dışı ayrımı yok) - İngiltere/ABD lisans ücretlerinin yarısı altında; %20-80 arası ihtiyaç muafiyetleri (€3,540-€14,160 bandı) gerçekçi indirim kartları",
+      "QS Subject 2026'da Business & Management #10, Economics #18, Accounting & Finance #20 - alanın dünya zirvesi; işveren itibarı yüksek (Employer Reputation 77-81)",
+      "Bocconi Test'i yılda 4 deneme hakkı (her test türü için ayrı) ve portal en yüksek skoru otomatik alıyor - diğer UK testlerinden esnek",
+      "Tam İngilizce lisans ekosistemi + Global Law gibi nadir İngilizce hukuk lisansı; HEC Paris ve WBB (USC/HKUST) çift diploma kartları",
+      "Bocconi4Access ihtiyaç bursları uluslararası adaylara da açık (100/80/60/40/20% muafiyet)"
+    ],
+    "risks_and_traps": [
+      "YKS (TYT+AYT) ŞARTI: Türk adayı hem Bocconi testine hem YKS'ye hazırlanmalı - çift sınav yükü; YKS geçmek için yerleşme şartı değil 'geçme' şartı yazıyor ama belgeleyici süreç önceden planlanmalı",
+      "Kabul tamamen sayısal (test 55% + GPA 45%): 11-12. sınıf ortalaması ve test performansı her şey; kısa liste turları, kişisel ifade kanalı yok",
+      "Early/Winter/Spring turlarında kontenjan tur bazında: erken turun avantajı yüksek (vize + konut + burs zamanlaması); Spring'te kontenjan kalmama riski",
+      "İngilizce şartı beklenmedik kadar yüksek: IELTS 6.5/6.0 (UAL 6.0/5.5 ve KCL Band D 6.5/6.0'dan sert); İngilizce eğitim veren özel Türk liseleri diploması muafiyet listesinde yok - herkes sertifika veya Bocconi İngilizce testi (B2+) vermeli",
+      "Genel üniversite sıralamasında görünmüyor (uzman kurum) - 'üniversite markası' arayanlar için alan sıralamalarına bakılmalı (resmi açıklama)",
+      "Global Law avukatlık ruhsatı vermiyor: İtalya'da avukatlık için 5 yıllık İtalyanca Giurisprudenza gerekir - hedef kariyeri netleştirin",
+      "17 yaş altı kabul edilmiyor; 17-18 yaş arası için İtalya'da ikamet eden vasi şartı pratik maliyet çıkarır",
+      "€100 başvuru ücreti iade edilmez; 1. yıl düzeltme taksitini ödemeyen kaydı kaybediyor",
+      "Türkiye'de YKS + Bocconi test + IELTS üçlüsünün L12 sonbaharına sığdırılması yoğun bir takvim",
+      "Yaşam gideri ve vize tutarları bu turda resmi kaynaklardan teyit edilmedi (Milano yaşam maliyeti ve Universitaly vize kanıtı sonraki turda taranmalı)"
+    ],
+    "rk_l11_l12_course_advice": "Bocconi hedefi için: (1) 11-12. sınıf (sondan 2. ve 3. yıl) ortalaması kabul skorunun %45'i - L11 başından itibaren sayısal derslerde (Matematik, Fizik) istikrarlı yüksek notlar tut; beden eğitimi/davranış gibi dersler GPA hesabına girmediği için asıl ağırlık akademik derslerde; (2) Bocconi Test'e L12 sonbaharında (Early oturumu; test kayıtları Temmuz'da açılıyor, Early denemeleri Eylül sonuna kadar) gir - 4 deneme hakkı olduğu için Haziran-Temmuz'da ilk deneme provalı çalışılabilir; SAT/ACT de alternatif (en yüksek skor otomatik seçiliyor); (3) YKS'yi mutlaka planla ve geç - Türkiye kuralı açık; TYT+AYT hazırlığı Bocconi testinin nicel bölümünü de besler; (4) IELTS 6.5/6.0'ı L11 yazında bitir (Bocconi'nin eşiği UAL/KCL'den yüksek); alternatif olarak Bocconi'nin kendi İngilizce testi (B2+) kayıt aşamasında var ama sertifika garantili yol; (5) Global Law hedefinse hukuk track'i (Test-Law) için ayrı deneme planla; avukatlık yerine uluslararası danışmanlık kariyerini doğrula; (6) HEC Paris çift diploma veya WBB (USC/HKUST) hedefinse ilgili ücretleri (€24,000; WBB ayrı şema) önceden bütçele; (7) Bocconi4Access başvurusunu (ihtiyaç esaslı %20-100 muafiyet) kabul turuyla birlikte tek formda gönder; (8) finansman planı: €17,700/yıl + Milano yaşam giderleri; burs muafiyetleri ihtiyaç değerlendirmesine bağlı olduğundan aile gelir belgelerini (çevirili) önceden hazırla."
+  },
+  "verification_gaps": [
+    "2027-28 başvuru tur takviminin tam satırları (Early/Winter/Spring açılış-kapanış tarihleri) resmi timeline sayfasında henüz 2026-27 döngüsü değerleriyle yayımlı; 2027-28 güncellemesi bekleniyor",
+    "Türkiye'de YKS belgesinin hangi formatta (ÖSYM sonuç belgesi mi, baraj skoru mu) ve hangi skor eşiğiyle talep edileceği ayrıca açıklanmamış",
+    "AP Seminar/Research durumu ve kabul edilen AP ders listesi program sayfalarının Download dosyalarında (bu turda indirilmedi)",
+    "Bachelor in Global Law kabul track'inde mülakat olup olmadığı yayımlanmamış",
+    "WBB (World Bachelor in Business) ücreti ve kabul kuralları ayrı sayfada; bu turda açılamadı",
+    "Bocconi'nin resmi yaşam gideri tahmini ve konut (residence) ücretleri bu turda çekilemedi (6 residence listesi görüldü, fiyatlar alınmadı)",
+    "İtalya öğrenci vizesi geçim kaynağı kanıtının güncel tutarı Universitaly/VistoperItalia kaynaklarından teyit edilmedi",
+    "Bocconi4Access başvuru son tarihleri ve gelir belgesi formatları ayrı teyit gerektiriyor",
+    "İtalyan DSU (bölgesel aidat) sistemi ile Bocconi özel ücretinin etkileşimi (İtalya'da ikamet eden Türk aileler için) incelenmedi",
+    "HEC Paris çift diploma track'ine giriş şartları (ayrı seçim mi) açılamadı",
+    "2027-28 verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.unibocconi.it/en",
+    "https://www.unibocconi.it/en/programs/bachelor-science-programs",
+    "https://www.unibocconi.it/en/programs/law-programs",
+    "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions",
+    "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/timeline",
+    "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+    "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/results-and-enrollment",
+    "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/secondary-school-diplomas",
+    "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/english-certificates-accepted-enrollment",
+    "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/fees",
+    "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding",
+    "https://www.unibocconi.it/en/about-us/education-quality-rankings-world",
+    "https://www.unibocconi.it/en/programs/law/bachelor-global-law",
+    "https://www.unibocconi.it/en/programs/bachelor-science/international-politics-and-government",
+    "https://www.unibocconi.it/en/programs/bachelor-science/economics",
+    "https://www.unibocconi.it/en/programs/bachelor-science/finance",
+    "https://www.unibocconi.it/en/programs/bachelor-science/management",
+    "https://www.unibocconi.it/en/programs/bachelor-science/management-and-computer-science",
+    "https://www.unibocconi.it/en/programs/bachelor-science/management-arts-and-cultures",
+    "https://www.unibocconi.it/en/programs/bachelor-science/mathematical-and-computing-sciences-artificial-intelligence",
+    "https://www.unibocconi.it/en/programs/bachelor-science/world-bachelor-business"
+  ],
+  "verified_date": "2026-12-21"
+}

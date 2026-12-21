@@ -1,0 +1,304 @@
+{
+  "id": "us_nyu",
+  "university_name": "New York University (NYU — New York campus; CAS, Stern, Tisch, Tandon başta olmak üzere okullar)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "nyu.edu",
+  "academic_year_checked": "2026/2027 (NYU Undergraduate Admissions ve Financial Aid sayfaları nyu.edu; ED I 1 Kasım, ED II 1 Ocak, RD 5 Ocak son tarihleri; test-optional politikası 2027-2028 başvuru döngüsü için geçerli; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#55 dünya (QS World University Rankings 2026)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (College of Arts & Science) ve Computer Science/Data Science (Tandon School of Engineering)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "NYU'da başvuruda okul/college ve program seçiliyor (Common App); okul bazlı değerlendirme var, tek bir 'genel üniversite' başvurusu değil",
+        "Bölüm bazlı ayrı lise ders ön koşulu bu turda tekil sayfalardan doğrulanamadı (UNVERIFIED)",
+        "NYU Cost of Attendance sayfası CAS ve Tandon School of Engineering'i lisans okulları arasında listeliyor"
+      ],
+      "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering, Electrical and Computer Engineering, Civil and Urban Engineering ve Chemical and Biomolecular Engineering (Tandon School of Engineering)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tandon'a başvuruda mühendislik okulu seçiliyor; bölüm bazlı ayrı şartlar bu turda tekil sayfalardan doğrulanamadı (UNVERIFIED)",
+        "Tandon School of Engineering, NYU'nun resmi lisans okulları listesinde (Cost of Attendance sayfası)"
+      ],
+      "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Integrated Design and Media (Tandon) ve Tisch oyun/fotoğraf programları (Photography and Imaging, Games)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S./B.F.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "NYU'da sanat programlarında audition/portfolyo gerekebilir: resmi sayfa 'Only submit artistic materials if your program requires an audition or portfolio' diyor; audition/portfolyo gerektiren programlarda Common App'ın bir ay önceden gönderilmesi öneriliyor",
+        "Integrated Design and Media ve Tisch programlarının tekil sayfaları bu turda açılamadı; kesin portfolyo/audition şartı program bazında UNVERIFIED",
+        "Bağımsız mimarlık lisansı bu turda doğrulanamadı"
+      ],
+      "official_program_url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (Tandon School of Engineering)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tandon'a mühendislik başvurusu; bölüm bazlı ayrı şartlar tekil sayfadan doğrulanamadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology ve Biochemistry (College of Arts and Science) — pre-med hazırlık yolu dahil",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "CAS Biology/Biochemistry major'ları; bölüm bazlı ayrı kabul kuralı yayımlanmıyor (tekil sayfalar bu turda UNVERIFIED)",
+        "Tıp öncesi (pre-med) hazırlık CAS fen major'ları üzerinden yürütülebilir; bu lisans tıp kabulü değildir"
+      ],
+      "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Nursing (B.S.) — Rory Meyers College of Nursing",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Rory Meyers College of Nursing, NYU Cost of Attendance sayfasında lisans okulu olarak listeleniyor",
+        "Doğrudan lisans tıp (MD) veya diş hekimliği programı yok; Grossman School of Medicine ve College of Dentistry lisansüstü düzeydedir. Tekil şartlar bu turda UNVERIFIED"
+      ],
+      "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business (B.S.) — Stern School of Business ve Economics (College of Arts and Science)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Stern) / B.A. (CAS)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "NYU'da başvuruda okul seçiliyor: Stern'e Stern başvurusu, CAS Economics'e CAS başvurusu yapılıyor; okullar arası geçiş ayrıca düzenleniyor (bu turda detayı UNVERIFIED)",
+        "Bölüm bazlı ayrı lise ders şartı tekil sayfalardan doğrulanamadı (UNVERIFIED); ekonomi/nicel alanlar için calculus hazırlığı faydalı olabilir ancak zorunluluk resmi sayfada belirtilmiyor"
+      ],
+      "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science (College of Arts and Science); Gallatin School of Individualized Study üzerinden bireysel hukuk/siyaset tasarımları",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kuruma okul bazlı başvuru; lisans hukuku (JD) yok — School of Law lisansüstü düzeydedir",
+        "Gallatin bireyselleştirilmiş çalışma okulu olarak resmi listede geçiyor; tekil major/konsantrasyon detayları bu turda UNVERIFIED"
+      ],
+      "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology ve Neural Science (College of Arts and Science)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "CAS başvurusu; bölüm bazlı ayrı şart yayımlanmıyor (tekil sayfalar UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film and Television (B.F.A.) — Tisch School of the Arts; English ve History — College of Arts and Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.F.A. / B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tisch programlarında audition/portfolyo gerekebilir (resmi sayfa kuralı: yalnızca program gerektiriyorsa sanatsal materyal gönderilir); program bazında kesin şart UNVERIFIED",
+        "Tisch School of the Arts ve CAS resmi lisans okulları listesinde geçiyor"
+      ],
+      "official_program_url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (resmi sayfa: tüm adaylar vatandaşlıktan bağımsız aynı kabul standartlarına tabi; uluslararası aday aynı genel süreci izliyor)",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "hayır (12 yıllık ön-üniversite eğitiminin tamamlanması yeterli; foundation yılı alternatif bir yeterlilik yolu olarak sayılıyor ancak Türk diploması için şart değil)",
+    "minimum_gpa_percent": null,
+    "details": "Resmi International Applicants sayfasına göre birinci sınıf uygunluğu: ABD 12. sınıfına eşdeğer ülkenin ön-üniversite eğitimini kayıt öncesi tamamlamak. 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamı) bu modele uygundur; Türkiye'ye özgü tablo International Qualifications Tool üzerinden ayrıca kontrol edilmelidir (bu turda araç açılamadı — UNVERIFIED detay). YKS yerleştirmesi şartı yok. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional — NYU test politikasına göre AP sınavları, test göndermeyi seçen adayın gönderebileceği tek test formu seçeneklerinden biri (SAT/ACT/AP/IB/A-Level/Uluslararası sınavlar arasından yalnızca biri seçilebiliyor); test göndermek zorunlu değil",
+    "min_ap_count": "AP kotası yok",
+    "min_ap_scores": "Kredi için genellikle 4 veya 5 (CAS/merkezi NYU tablosu; toplam test/transfer kredisi genelde en fazla 32 kredi)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": ["UNVERIFIED — AP Seminar/AP Research'ın çekirdek sayımı ve kredi durumu"],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "NYU merkezi lisans AP tablosu (CAS referansı, College Board & nyu.edu): AP Calculus AB 4-5 -> 4 kredi (MATH-UA 121), AP Calculus BC 4 -> 4 kredi (MATH-UA 121) / 5 -> 8 kredi (MATH-UA 121+122); AP Biology 4-5 -> 8 kredi (BIOL-UA 11+12); AP Chemistry 4-5 -> 8 kredi (CHEM-UA 125+126); AP CS A 4-5 -> 4 kredi (CSCI-UA 101), AP CS Principles 4-5 -> 4 kredi (CSCI-UA 2/3). Maksimum test/transfer kredisi genelde 32 kredi (okula göre değişir); AP Seminar/Research durumu okul danışmanından teyit edilmelidir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-OPTIONAL: NYU resmi sayfaya göre test-optional politikası 2027-2028 başvuru döngüsüne kadar sürecek. Common App'te test gönderip göndermeme ve hangi formun değerlendirileceği seçiliyor; test gönderilecekse yalnızca BİR form seçilebiliyor (SAT, ACT, AP Exams, IB Diploma, GCE A-Level veya International Examinations). Self-reported/resmi olmayan skorlar Applicant Portal üzerinden başvuru incelemesinde kabul ediliyor; kayıt yaptıranlardan resmi skor isteniyor",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Özel giriş sınavı yok (test-optional)",
+        "modules_or_topics": "NYU kendi giriş sınavını uygulamıyor; yukarıdaki tek-form seçeneği geçerli",
+        "test_dates": "Son tarihler başvuru planına göre (ED I 1 Kasım, ED II 1 Ocak, RD 5 Ocak; 23:59 yerel saat)",
+        "applies_to_programs": "Tüm lisans başvuruları (New York campus; Abu Dhabi/Shanghai ayrı kılavuzlara tabi)"
+      }
+    ],
+    "interview_required": "hayır — zorunlu mülakat belirtilmiyor (UNVERIFIED; Tisch gibi programlarda audition/portfolyo ayrıca gerekebilir)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce ana dil değilse ve başvurudan önceki son 3 tam ardışık akademik yıl tamamen İngilizce müfredatlı (ESL/karma olmayan) okulda okunmadıysa İngilizce yeterlilik testi zorunlu: TOEFL iBT (MyBest kabul edilmez), IELTS Academic (One Skill Retake kabul edilmez), PTE Academic, Cambridge C1/C2, Duolingo English Test (rekabetçi referans bandı: TOEFL ~100, IELTS ~7.5, DET ~130-135; kesin eşik okula göre değişebilir).",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": null,
+    "notes": "Son 3 tam ardışık akademik yıl tamamen İngilizce eğitim veren (ESL/karma müfredat olmayan) okul mezunları muafiyet kapsamındadır; İngilizce eğitim veren özel Türk liseleri bu koşulu belgelerle teyit ederek muafiyetten yararlanabilir. Lisansta yerel dil şartı yok (New York campus)."
+  },
+  "application_process": {
+    "portal": "Common Application (tüm kampüsler için) + NYU'ya özgü okul/program seçimi ve gerekirse audition/portfolyo; başvuru sonrası Applicant Portal",
+    "deadlines": [
+      {
+        "round": "Early Decision I (ED I) — bağlayıcı",
+        "date": "1 Kasım (karar 15 Aralık; 23:59 yerel saat)",
+        "note": "Bağlayıcı; kesin kısıtlar resmi sayfadan ayrıca teyit edilmelidir"
+      },
+      {
+        "round": "Early Decision II (ED II) — bağlayıcı",
+        "date": "1 Ocak (karar 15 Şubat)",
+        "note": "UNVERIFIED kısıt detayları"
+      },
+      {
+        "round": "Regular Decision (RD)",
+        "date": "5 Ocak (karar 1 Nisan)",
+        "note": "Audition/portfolyo gerektiren programlarda Common App'ın bir ay önceden gönderilmesi öneriliyor"
+      },
+      {
+        "round": "Mali yardım (CSS Profile) — birinci sınıf",
+        "date": "ED I: 10 Kasım; ED II: 10 Ocak; RD: 1 Şubat (CSS Profile, NYU kodu 2785)",
+        "note": "Yardım son tarihleri kabul son tarihlerinden ayrıdır; FAFSA kodu 002785 (ABD vatandaşları/daímî oturumculara yönelik federal form; uluslararası aday CSS Profile kullanır)"
+      }
+    ],
+    "reference_letters_count": "UNVERIFIED ( resmi öğretmen/danışman mektubu sayısı bu turda tekil sayfalardan alınamadı)",
+    "essays_or_personal_statement": "Common App personal statement + NYU'ya özgü sorular (bu turda tekil soru listesi UNVERIFIED)",
+    "portfolio_or_maker_supplement": "Maker Portfolio adlı ayrı kanal yok. Tisch gibi programlarda audition/portfolyo gerekebilir — resmi kurala göre sanatsal materyal yalnızca program gerektiriyorsa gönderilir (araştırma yazısı/fotoğraf gibi istenmeyen supplement'lar dikkate alınmıyor). Audition/portfolyo programlarında başvuru bir ay erken öneriliyor",
+    "required_documents_checklist": [
+      "Common Application (okul/program ve kampüs seçimiyle) + NYU supplement soruları",
+      "Başvuru ücreti veya Common App üzerinden ücret muafiyeti (mali zorlukta istenebiliyor)",
+      "Transkript (resmi veya gayriresmi kabul ediliyor; İngilizce dışı belgede resmi İngilizce çeviri — okul yetkilisi veya akredite çeviri kurumu)",
+      "İsteğe bağlı tek test formu: SAT, ACT, AP Exams, IB, A-Level veya International Examinations (self-reported kabul; kayıt sonrası resmi skor)",
+      "İngilizce yeterlilik kanıtı (gerekirse — eşikler UNVERIFIED, resmi sayfadan kontrol edilmelidir)",
+      "Program gerektiriyorsa audition/portfolyo",
+      "Mali yardım için: CSS Profile (kod 2785; ED I 10 Kasım / ED II 10 Ocak / RD 1 Şubat) — uluslararası adaylar için de geçerli yol bu sayfada belirtiliyor",
+      "Kabul sonrası: dört yıllık finansmanı gösteren Certification of Finances + AFCOE (kayıt depozitosu sonrası, I-20/DS-2019 öncesi)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-27 NYU Bursar tam zamanlı (12-18 kredi/dönem) okul bazlı harçlar: CAS ~68.574 USD/yıl (34.287/dönem), Stern ~70.464 USD/yıl (35.232/dönem), Tisch ~75.326 USD/yıl (37.663/dönem), Tandon ~67.976 USD/yıl (sabit plan bazlı 135.952/4 dönem). Yurt, yemek, kitap ve sigorta dahil tahmini toplam COA ~95.000-99.000+ USD/yıl; kesin zorunlu ücretler NYU Bursar look-up aracından teyit edilmelidir.",
+    "annual_tuition_eu": "ABD/AB ayrımı yok; okul bazlı aynı tam zamanlı liste harcı geçerlidir (yukarıdaki 2026-27 Bursar tutarları).",
+    "estimated_annual_living_cost": "UNVERIFIED (resmi yurt/yemek/kitap/ulaşım kalemleri sayfada okul bazlı tablolarda; bu turda sayısal değerler alınamadı)",
+    "visa_blocked_account_or_proof": "Kabul edilen öğrenciler dört yıllık öğrenimin finansmanını gösteren Certification of Finances sunmak zorunda; AFCOE formu kayıt depozitosu sonrası online dolduruluyor ve destek belgeleri (tasarruf, aile desteği, dış burs mektupları vb.) I-20/DS-2019 verilmeden önce iletiliyor. Sayısal bloke tutar resmi sayfada bu turda belirtilmedi (UNVERIFIED tutar)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "NYU Promise / need-based aid (birinci sınıf, New York campus)",
+        "coverage": "Resmi sayfalara göre: ilk kez tam zamanlı birinci sınıf olarak New York campus'e kabul edilen öğrencilerde NYU gösterilen ihtiyacın %100'ünü karşılıyor (NYU Promise); geliri 100.000 USD altında ve tipik varlıklardaki aileler harç ödemiyor; burslar harç artışlarına göre her yıl ayarlanıyor. Ayrıca resmi International Applicants sayfası: ABD vatandaşı/daímî oturumcu olmayan birinci sınıf adaylarına da ihtiyaç temelli burslar mevcut (CSS Profile ile başvuru). Kritik sınırlar: transfer ve ikinci lisans öğrencileri NYU kurumsal yardımına uygun değil; Promise yalnızca ilk kez tam zamanlı birinci sınıf öğrencilerine. İhtiyacın %100 karşılanmasının uluslararası adaylarda need-blind kabul anlamına gelip gelmediği resmi sayfalarda bu turda açıkça doğrulanmadı (UNVERIFIED) — NYU'nun uluslararası adayda yardımı sınırlı/need-aware uyguladığı genel olarak bilinse de bu dosyada resmi sayfa metni esas alındı ve belirsizlik verification_gaps'e yazıldı",
+        "criteria": "CSS Profile (NYU kodu 2785) son tarihleri: ED I 10 Kasım, ED II 10 Ocak, RD 1 Şubat; belgeler applicant type'a göre değişiyor (ABD içi/dışı ayrımı sayfada belirtiliyor ancak detaylar bu turda UNVERIFIED)",
+        "deadline": "CSS Profile: ED I 10 Kasım / ED II 10 Ocak / RD 1 Şubat (kabul son tarihlerinden ayrı)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Profesyonel okullar (Grossman Medicine, Law, Dentistry, Stern MBA vb.) lisansüstü düzeydedir; otomatik geçiş yok, ayrı başvuru gerekir. NYU'nun Abu Dhabi ve Shanghai kampüsleri ayrı başvuru kılavuzlarına tabidir ve bu dosya New York campus kapsamındadır.",
+  "fit_by_field": {
+    "cs_software": "CAS Computer Science ve Tandon Computer Science/Data Science yolları; başvuruda okul seçimi kritik (CAS mı Tandon mu). Tekil müfredat detayları UNVERIFIED.",
+    "core_engineering": "Tandon School of Engineering: makine, elektrik-bilgisayar, inşaat-şehir ve kimya-biyomoleküler mühendislikleri. Okul bazlı başvuru; tekil şartlar UNVERIFIED.",
+    "design_3d_modeling": "Tandon Integrated Design and Media ile Tisch Photography/Games programları; audition/portfolyo program bazında gerekebilir (resmi kural doğrulandı, program bazında şart UNVERIFIED). Bağımsız mimarlık major'ı doğrulanamadı.",
+    "biomedical_bioeng": "Tandon Biomedical Engineering (B.S.) lisans yolu. Tekil sayfa detayı UNVERIFIED.",
+    "molecular_compbio": "CAS Biology ve Biochemistry major'ları; pre-med hazırlığı bu yoldan yürütülebilir. Tekil detaylar UNVERIFIED.",
+    "medicine_health": "Rory Meyers College of Nursing (B.S.) sağlık bilimleri lisans yolu; doğrudan lisans tıp/di... yok (Grossman/Dentistry lisansüstü). Pre-med CAS fen major'larıyla mümkündür.",
+    "econ_business_finance": "Stern School of Business (B.S. Business) ve CAS Economics — NYU başvurusu okul bazlıdır, Stern ile CAS ayrı başvurulardır.",
+    "law_ir_politics": "CAS Political Science; Gallatin bireyselleştirilmiş çalışmalarla hukuk/siyaset kesişimi tasarlanabilir. Lisans hukuku yok (Law School lisansüstü). Uluslararası ilişkiler major'ının statüsü bu turda UNVERIFIED bırakıldı.",
+    "psychology_cogsci": "CAS Psychology ve Neural Science (bilişsel/sinirbilim yolu). Tekil detaylar UNVERIFIED.",
+    "humanities_arts_media": "Tisch Film and Television (B.F.A., audition/portfolyo gerekebilir) ve CAS English/History major'ları; Steinhardt kültür/eğitim okulu da lisans seçenekleri sunuyor."
+  },
+  "general_notes": {
+    "advantages": [
+      "Test-optional politikası 2027-2028 döngüsüne kadar geçerli; test gönderilecekse SAT/ACT yerine AP, IB veya A-Level'den biri tek form olarak seçilebiliyor — AP-only strateji resmi olarak mümkün",
+      "NYU Promise: New York campus'e kabul edilen ilk kez birinci sınıf öğrencilerde gösterilen ihtiyacın %100'ü; 100.000 USD altı gelirli ailelerde harç yok",
+      "Aynı kabul standartları vatandaşlıktan bağımsız; 130'dan fazla ülkeden öğrenci (New York campus)",
+      "Okul çeşitliliği: Stern, Tisch, Tandon, CAS, Steinhardt, Gallatin, Rory Meyers tek üniversite altında — 10 alanın tamamına lisans kapısı var (mimarlık hariç UNVERIFIED/nedensel)",
+      "Ücret muafiyeti Common App üzerinden istenebiliyor; gayriresmi transkript/skor incelemede kabul ediliyor, resmi çeviri okul yetkilisi veya akredite kurumdan yapılabiliyor"
+    ],
+    "risks_and_traps": [
+      "Okul bazlı başvuru: NYU'ya genel başvuru yok — CAS, Stern, Tisch, Tandon ayrı okul başvurularıdır; yanlış okul seçimi kabul şansını ve program erişimini doğrudan etkiler. Tek bir okula başvurulduğu için 10 alan aynı başvuruda paralel açılamaz; seçim başvuru anında yapılmalıdır",
+      "ED bağlayıcı: ED I (1 Kasım) ve ED II (1 Ocak) bağlayıcıdır; ED kısıtları resmi sayfadan ayrıca kontrol edilmelidir. RD 5 Ocak",
+      "Mali yardım takvimi kabulden ayrı: CSS Profile ED I için 10 Kasım, ED II için 10 Ocak, RD için 1 Şubat — kabul son tarihinden sonra verilemez",
+      "Transferlerin NYU kurumsal yardımına uygun olmaması ve Promise'in yalnızca ilk kez tam zamanlı birinci sınıf öğrencilerine uygulanması: geç başvuru/yön değişikliği mali riski artırır",
+      "Need-blind belirsizliği: resmi sayfalar %100 need karşılamayı ilk kez birinci sınıf kabul edilenler için yazıyor ancak uluslararası adayda kabulün yardımdan bağımsız olduğunu bu turda doğrulayamadık; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı. Ayrıca F-1/J-1 öğrencileri eğitim giderleri için ABD'de genel olarak çalışamıyor",
+      "Harçlar okula göre değişiyor ve 2027-2028 tahminleri henüz resmen onaylanmadı (Temmuz 2027); kesin tutar UNVERIFIED — bütçe hesabı Bursar lookup ile ayrıca yapılmalıdır",
+      "Tisch gibi okullarda audition/portfolyo: yalnızca program gerektiriyorsa sanatsal materyal gönderiliyor, gereksiz supplement dikkate alınmıyor; portfolyo programlarında başvuru bir ay erken öneriliyor",
+      "NYU Abu Dhabi ve Shanghai ayrı kılavuzlara tabi: New York campus kuralları (son tarihler, yardım) bu kampüslere otomatik taşınmaz"
+    ],
+    "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: L11-L12'de matematik (calculus dahil), fizik, kimya, biyoloji ve bilgisayar bilimi dengesi CAS/Tandon/Stern yollarını açık tutar; beşeri/sosyal alanlar için İngilizce ve yazma gücü dengelenmelidir. AP'ler NYU'da zorunlu değil ancak test formu olarak AP seçeneği resmi olduğundan güçlü AP skorları SAT/ACT yerine geçebilir; AP kredi tablosu UNVERIFIED olduğu için AP'lere kesin ders muafiyeti gözüyle bakılmamalıdır. AP Seminar/Research sayımı UNVERIFIED. (2) Testler: test-optional (2027-28'e kadar); gönderilecekse yalnızca tek form (SAT/ACT/AP/IB/A-Level) seçiliyor, self-reported yeterli. (3) İngilizce: ABD dışı başvuruda yeterlilik kanıtı gerekebilir — minimum skorlar ve İngilizce eğitim veren özel Türk liseleri muafiyeti UNVERIFIED olduğundan resmi sayfa başvuru öncesi kontrol edilmeli, gerekirse TOEFL hazırlığı erken başlamalıdır. (4) Tasarım/Sanat: Tisch hedefleniyorsa portfolyo/audition çalışmaları erken başlamalı ve başvuru bir ay erken gönderilmelidir. (5) Okul seçimi: NYU'da tek okul başvurusu esastır — CS için CAS mı Tandon mu, ekonomi için Stern mi CAS mı gibi seçimler L11'de netleştirilmelidir. (6) Finans: CSS Profile (kod 2785) ED I 10 Kasım / ED II 10 Ocak / RD 1 Şubat tarihlerine göre planlanmalıdır; kabul sonrası dört yıllık finansman kanıtı (Certification of Finances/AFCOE) şarttır."
+  },
+  "verification_gaps": [
+    "QS 2026 genel sırası (#55) doğrulandı; QS by Subject 2026 alan sıralamaları ayrıca teyit edilmedi (UNVERIFIED)",
+    "2026-27 okul bazlı temel harçlar (CAS ~68.574 / Stern ~70.464 / Tisch ~75.326 / Tandon ~67.976 USD) Bursar verisinden eklendi; tekil lab/stüdyo ücretleri, zorunlu üniversite ücretleri ve 2027-2028 kesin tutarlar (Temmuz 2027 onayı) ayrıca kontrol edilmelidir",
+    "İngilizce yeterlilik için 3+ tam ardışık yıl tamamen İngilizce müfredat muafiyeti doğrulandı; okul bazlı kesin minimum test puanları (referans: TOEFL ~100 / IELTS ~7.5 / DET ~130-135) ayrıca teyit edilmelidir",
+    "Need-blind/need-aware: resmi sayfalar ilk kez birinci sınıf kabul edilenlerde %100 need karşılamayı yazıyor ancak uluslararası kabulün yardımdan bağımsız olduğu bu turda açıkça doğrulanmadı; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı",
+    "Merkezi CAS AP kredi tablosu (Calc AB/BC, Bio, Chem, CS A/CSP) eklendi; AP Seminar/Research durumu ile Tandon/Stern'e özgü AP kredi istisnaları ayrıca doğrulanmalıdır (UNVERIFIED)",
+    "Okul/program tekil sayfaları (Stern major'ları, Tisch audition/portfolyo detayları, Tandon tekil mühendislik şartları, International Relations major statüsü) bu turda açılamadı; program listesi resmi okul listesine dayanıyor, detaylar UNVERIFIED",
+    "Öğretmen/danışman mektubu sayısı ve NYU supplement soru listesi bu turda alınamadı (UNVERIFIED)",
+    "Türkiye'ye özgü diploma tablosu International Qualifications Tool üzerinden ayrıca doğrulanmalıdır (araç bu turda açılamadı)"
+  ],
+  "source_urls": [
+    "https://www.nyu.edu/admissions/undergraduate-admissions/apply.html",
+    "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html",
+    "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/international-applicants.html",
+    "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests.html",
+    "https://www.nyu.edu/admissions/financial-aid-and-scholarships.html",
+    "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student.html",
+    "https://www.nyu.edu/admissions/financial-aid-and-scholarships/cost-of-attendance.html"
+  ],
+  "verified_date": "2026-12-21"
+}

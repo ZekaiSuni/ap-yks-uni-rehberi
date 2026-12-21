@@ -1,0 +1,317 @@
+{
+  "id": "uk_ual",
+  "university_name": "University of the Arts London (UAL)",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "arts.ac.uk",
+  "academic_year_checked": "2027 girişi, Eylül 2027 (2026-12-21 tarihinde resmi kurs sayfaları 'September 2027 entry' etiketiyle yayımlı; UCAS eşit değerlendirme son tarihi 13 Ocak 2027 18:00 GMT)",
+  "qs_2026_overall": "UNVERIFIED - UAL'in resmi sayfalarında (ana sayfa ve lisans study sayfası) bu turda QS genel sıralama ibaresi bulunamadı; UAL'in alan sıralaması için de resmi sayfa açılamadı",
+  "qs_2026_engineering_or_subject": "UNVERIFIED - UAL'in Art & Design alan sıralaması bu turda resmi bir UAL sayfasından teyit edilmedi",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "BSc (Hons) Computer Science",
+      "ucas_or_program_code": "I10F / I100",
+      "degree_type": "BSc (Hons)",
+      "duration_years": "3 (veya 4, opsiyonel foundation yılı)",
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: BCC ve üzeri; BTEC Extended Diploma MMM; Access to HE Diploma 104 UCAS puanı; IB Diploma dahil eşdeğer uluslararası nitelikler (Year 0 giriş için A-level CC/BTEC MPP/64 puan)",
+        "GCSE: 3 ders 4/C üzeri; fen/matematik A-level'i yoksa GCSE Mathematics en az B/6",
+        "PORTFOLYO YOK: seçim kişisel ifade (UCAS 4.000 karakter) ve kod deneyimi değerlendirmesiyle",
+        "İngilizce: IELTS 6.0 genel, her beceride 5.5",
+        "Ücret: £10,050 (Home) / £31,510 (International, 2027 girişi); son tarih 13 Ocak 2027 18:00 GMT",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-computer-science"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc (Hons) Data Science and AI",
+      "ucas_or_program_code": "I2IF / I214",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: BCC ve üzeri; BTEC MMM (tercihen Computer Science/ICT veya Design and Technology); Access 104 puan; IB dahil eşdeğer nitelikler",
+        "2027 girişi için 4 yıllık foundation varyantı AÇILMAYACAK (resmi uyarı); kurs 2027'den itibaren London College of Communication kampüsüne taşınyor",
+        "GCSE: 3 ders 4/C; fen/matematik A-level yoksa GCSE Mathematics B/6",
+        "Portfolyo yok - kişisel ifade ve kod deneyimi üzerinden seçim; IELTS 6.0/5.5",
+        "Ücret: £10,050 (Home) / £31,510 (International); son tarih 13 Ocak 2027 18:00 GMT",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-data-science-and-ai"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc (Hons) Creative Computing",
+      "ucas_or_program_code": "W299 / W29F",
+      "degree_type": "BSc (Hons)",
+      "duration_years": "3 (veya 4, opsiyonel foundation yılı)",
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: BCC ve üzeri; veya Foundation Diploma Pass + bir A-level C+; BTEC MMM; Access 104 puan (Year 0: CC/MPP/64 puan + 3 GCSE)",
+        "Fen/matematik A-level yoksa GCSE Mathematics B/6",
+        "Portfolyo şartı listelenmedi - kişisel ifade ağırlıklı seçim; IELTS 6.0/5.5",
+        "Ücret: £10,050 / £31,510 (International, 2027); son tarih 13 Ocak 2027 18:00 GMT"
+      ],
+      "official_program_url": "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-creative-computing"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "BA (Hons) Product and Industrial Design",
+      "ucas_or_program_code": "W246",
+      "degree_type": "BA (Hons)",
+      "duration_years": "3 (veya 4, Diploma in Professional Studies ile)",
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "120 UCAS puanı: 3 A-level ABC (tercihen Art, Art & Design, Design & Technology); Foundation Diploma Pass; BTEC DMM; IB Diploma 26 puan; APEL (mesleki deneyim) istisnai yolu var",
+        "GCSE: 5 ders 4/C ve İÇİNDE English Language ve Mathematics (bu kursun ek şartı)",
+        "Portfolyo: PebblePad ile dijital, en fazla 25 sayfa; iş süreci/çalışma defterleri ve 3B işlerin fotoğrafları (ürün tasarımı işi olmak zorunda değil)",
+        "Başvuru akışı: UCAS + kişisel ifade -> dijital portfolyo -> 15-20 dk çevrimiçi mülakat",
+        "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, Eylül 2027); son tarih 13 Ocak 2027 18:00 GMT"
+      ],
+      "official_program_url": "https://www.arts.ac.uk/subjects/3d-design-and-product-design/undergraduate/ba-hons-product-and-industrial-design-csm"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "BA (Hons) Interior Architecture",
+      "ucas_or_program_code": "W254",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "112 UCAS puanı (2+ A-level ile karşılanabilir; BTEC DMM; UAL Extended Diploma Merit; Foundation Diploma Distinction; IB Diploma min 25 puan)",
+        "GCSE: 3 ders 4/C",
+        "Portfolyo: PebblePad, en fazla 30 sayfa; çizim, fotoğraf, maket, eskiz ve iş süreci dahil",
+        "Kısa listeye girenler 15-20 dk çevrimiçi mülakata çağrılabiliyor",
+        "Kurs adı 2027/28 girişiyle 'Interior and Spatial Design'dan 'Interior Architecture'a dönüştü (resmi not)",
+        "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, 2027 girişi); son tarih 13 Ocak 2027 18:00 GMT"
+      ],
+      "official_program_url": "https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/undergraduate/ba-hons-interior-architecture-camberwell"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "BA (Hons) Graphic Design",
+      "ucas_or_program_code": "W210",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "112 UCAS puanı (2+ A-level; BTEC DMM; UAL Extended Diploma Merit; IB 25 puan); GCSE 3 ders 4/C",
+        "Portfolyo: PebblePad, en fazla 30 sayfa; araştırma, iş süreci ve açıklamalar dahil net sunum",
+        "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, 2027); son tarih 13 Ocak 2027 18:00 GMT"
+      ],
+      "official_program_url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-design-camberwell"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA (Hons) Film and Television",
+      "ucas_or_program_code": "W601",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "104 UCAS puanı; A-level'lerde C ve üzeri (tercihen English, History, Media, Business, Art and Design, Social Sciences); BTEC (Art and Design/Media tercih); IB Diploma min 24 puan; GCSE 3 ders 4/C",
+        "Portfolyo: PebblePad, en fazla 10 sayfa + ZORUNLU sürelı iş: en fazla 3 dakikalık film/moving image + en fazla 2 adet 60 saniyelik ek iş; fikir gelişimi kanıtı ve net kredi listeleri",
+        "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, 2027); son tarih 13 Ocak 2027 18:00 GMT",
+        "Mülakat: kurs sayfasında zorunlu mülakat görünmüyor"
+      ],
+      "official_program_url": "https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/undergraduate/ba-hons-film-and-television-lcc"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA (Hons) Photography",
+      "ucas_or_program_code": "W640",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "104 UCAS puanı; A-level C üzeri; Foundation Diploma Distinction; BTEC DMM; IB min 24 puan; GCSE 5 ders 4/C; APEL yolu mevcut",
+        "Portfolyo: PebblePad, en fazla 20 sayfa özgün fotoğraf işi (iş süreci, araştırma notları, temas kağıtları dahil)",
+        "İsteğe bağlı çevrimiçi mülakat (15-20 dk)",
+        "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, Eylül 2027); son tarih 13 Ocak 2027 18:00 GMT"
+      ],
+      "official_program_url": "https://www.arts.ac.uk/subjects/photography/undergraduate/ba-hons-photography-lcc"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA (Hons) Illustration",
+      "ucas_or_program_code": "W222",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "112 UCAS puanı (2+ A-level; BTEC DMM; UAL Extended Diploma Merit; Foundation Distinction; IB 25 puan); GCSE 3 ders 4/C; APEL yolu",
+        "Portfolyo: PebblePad, en fazla 30 sayfa; çalışma defterlerinin ve 3B işlerin fotoğraf/videosu dahil geniş yelpaze",
+        "İngilizce: IELTS 6.0/5.5; Ücret: £10,050 / £31,510 (International, Eylül 2027); son tarih 13 Ocak 2027 18:00 GMT"
+      ],
+      "official_program_url": "https://www.arts.ac.uk/subjects/illustration/undergraduate/ba-hons-illustration-camberwell"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "UNVERIFIED - UAL'in kabul edilen nitelikler listesi UK temelli tanımlı (A-levels, T-Levels, BTEC Extended Diploma, UAL Extended Diploma, IB Diploma, Access to HE) ve 'equivalent international qualifications' ifadesi içeriyor; Türk Lise Diploması için yayımlanmış puan karşılığı (UCAS tariff eşdeğerliği) bu turda resmi kaynaklardan bulunamadı",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "recommended_if_no_uk_qualification - UAL'in kendi Pre-degree/Foundation yapısı güçlü: Integrated Foundation Year'lar ve Level 3 International: Introduction to the Study of Fashion (LCF) gibi uluslararası hazırlık kursları mevcut; lisans sayfalarında 'Foundation Diploma in Art and Design' kabul edilen nitelikler arasında ve birçok pratik kursda en yaygın giriş yolu olarak görünüyor",
+    "minimum_gpa_percent": null,
+    "details": "UAL lisans girişi UCAS tariff puanına dayalı (incelenen kurslarda 104-120 puan bandı): A-level (2+ ders), BTEC DMM/DMM, UAL Extended Diploma Merit, Foundation Diploma Distinction veya IB 24-26 puan ile karşılanabiliyor. Türk lise diplomasının bu puan tablosuna eşlenmesi resmi olarak yayımlanmamış (UNVERIFIED); İngilizce eğitim veren özel Türk liseleri dahil uluslararası okullardan gelen adayların 'equivalent international qualifications' kapsamında değerlendirilmesi için Başvuru danışmanlığına yazılı sorulması gerekli. Portfolyo ağır olmanın pratik sonucu: akademik puan eşiği görece erişilebilir (104-120 UCAS puanı) ama portfolyo/mülakat seçimde belirleyici. Başvuru UCAS (kod U65) üzerinden; portfolyo UCAS'tan DEĞİL, başvuru sonrası PebblePad bağlantısıyla yükleniyor; İran/Kırım/Küba/Kuzey Kore/Suriye uyruklular UCAS kullanamıyor. Transkriptler resmi ve İngilizce çevirili olmalı (ekran görüntüsü kabul edilmez); UK dışı uyruklular Immigration History Form'u UAL Portal'da dolduruyor."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional_unclear - UAL'in incelenen kurs sayfalarında AP (Advanced Placement) için açık bir eşdeğerlik satırı yok; kabul listeleri A-level/BTEC/UAL Extended Diploma/Foundation/IB/Access ve 'equivalent international qualifications' olarak yazıyor. AP skorlarının UCAS tariff puanına nasıl çevrildiği resmi olarak yayımlanmamış (UNVERIFIED)",
+    "min_ap_count": "UNVERIFIED - AP adedi/skoru için resmi tablo bulunamadı",
+    "min_ap_scores": "UNVERIFIED",
+    "ap_calc_ab_accepted": "UNVERIFIED - matematik şartı olan kurslar (ör. Product and Industrial Design: GCSE Maths B/6) için AP Calculus karşılığı tanımlanmamış",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "CCI kurslarında portfolyo YOK; seçim kişisel ifade + kod deneyimi; AP şartı tanımlı değil (UNVERIFIED); GCSE Maths B/6 eşdeğerine karşılık AP Calculus bekleniyor ancak resmi eşleme yok"
+      ],
+      "core_engineering": [],
+      "design_3d_modeling": [
+        "Portfolyo (25-30 sayfa PebblePad) ve mülakat seçimde belirleyici; akademik şart UCAS puanı (104-120) - AP ile puan karşılığı tanımlı değil (UNVERIFIED)"
+      ],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": [
+        "Film and Television: portfolyoda ZORUNLU sürelı iş (max 3 dk film + 2x60 sn); Photography: 20 sayfa fotoğraf portfolyosu - AP sanat/film dersleri yerine iş cüzdanı (portfolyo) ağırlıklı değerlendirme"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar/AP Research için UAL resmi sayfalarında açık kural yok (UNVERIFIED) - UAL zaten AP tabanlı bir giriş tanımlamıyor"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED - UAL AP kabul tablosu yayımlamıyor; plan AP'ye değil portfolyoya dayanmalı",
+    "ap_credit_exemption_note": "UNVERIFIED - AP ile ders muafiyeti/kredisi bilgisi bulunamadı; UAL'de Advanced Entry (2. yıla giriş) transfer/tamamlanmış 1. yıl/APEL/artikülasyon anlaşmaları ile mümkün (resmi başvuru sayfası); 3. yıla giriş nadiren kabul ediliyor (derecenin üçte ikisi UAL'de tamamlanmalı)"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT/ACT için resmi bir eşdeğerlik satırı bu turda bulunamadı (UNVERIFIED); UAL seçiminde akademik puan şartı görece düşük (104-120 UCAS puanı) olduğundan belirleyici bileşen portfolyo/kişisel ifade/mülakat",
+    "subject_entrance_tests": [],
+    "interview_required": "Kursa göre değişiyor: BA Product and Industrial Design'da 15-20 dk çevrimiçi mülakat başvuru akışının parçası; Interior Architecture'da kısa listeye girenler çağrılıyor; Photography'de isteğe bağlı çevrimiçi mülakat; CCI BSc kurslarında mülakat yok"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İncelenen 9 lisans kursunun tamamında aynı şart: IELTS 6.0 genel, her beceride (reading, writing, listening, speaking) en az 5.5 ('or equivalent'). Eşdeğer testlerin tam skor tablosu ayrı bir resmi sayfada (bu turda açılamadı - UNVERIFIED). Pre-sessional English: teklif sahipleri için 7 hafta (0.5 IELTS bant iyileştirme, kampüs) veya 12 hafta (1.0 bant, çevrimiçi) kursları; BALEAP akreditasyonlu",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Türkiye majority English-speaking ülke değil; İngilizce eğitim veren özel Türk liselerinden gelen adaylar dahil IELTS/eşdeğer sertifika bekleniyor. Transkript ve dil sertifikaları resmi ve İngilizce çevirili olmalı (ekran görüntüsü kabul edilmez)."
+  },
+  "application_process": {
+    "portal": "UCAS (UAL kurum kodu U65) + sonrasında UAL Portal (iletişim/belgeler) ve PebblePad (portfolyo); portfolyo UCAS üzerinden YÜKLENMİYOR, başvuru sonrası e-postayla gelen PebblePad bağlantısıyla",
+    "deadlines": [
+      { "round": "UCAS eşit değerlendirme son tarihi", "date": "13 Ocak 2027, 18:00 GMT", "note": "Eylül 2027 girişi; sonrası sadece kontenjan kalan kurslar açık kalıyor" },
+      { "round": "Kararlar", "date": "Zamanında başvuranlara en geç 12 Mayıs 2027", "note": "Resmi başvuru kılavuzu" },
+      { "round": "UCAS Extra", "date": "25 Şubat - 1 Temmuz 2027", "note": "5 tercihi bitip teklif almayanlar" },
+      { "round": "UCAS son gönderim", "date": "30 Haziran 2027, 18:00", "note": "Açık kurslar için son tarih" },
+      { "round": "Portfolyo / yazılı-video görevi", "date": "Başvuru sonrası e-posta ile davet edilince", "note": "PebblePad; az sayıda kurs ek yazılı/video görevi istiyor" }
+    ],
+    "reference_letters_count": "1 akademik referans (UCAS standardı)",
+    "essays_or_personal_statement": "UCAS kişisel ifadesi: 3 resmi soruya toplam 4.000 karakter (neden bu kurs; eğitimin sizi nasıl hazırladı; eğitim dışında ne yaptınız); benzerlik taramasından geçiyor",
+    "portfolio_or_maker_supplement": "PORTFOLYO MERKEZİ: pratik kurslarda PebblePad ile dijital portfolyo (kursa göre 10/20/25/30 sayfa limiti; Film and Television'da zorunlu 3 dakikalık sürelı iş; Photography'de 20 sayfa özgün fotoğraf işi; Product Design'da 3B işlerin fotoğrafları kabul); Creative Computing kurslarında portfolyo yok (kişisel ifade ağırlıklı)",
+    "required_documents_checklist": [
+      "UCAS başvurusu (U65) - 13 Ocak 2027 18:00 GMT",
+      "Resmi transkriptler (İngilizce çevirili; ekran görüntüsü kabul edilmez)",
+      "İngilizce yeterlilik: IELTS 6.0/5.5 (veya eşdeğeri; pre-sessional 7/12 hafta seçenekleri var)",
+      "PebblePad dijital portfolyosu (kursa göre 10-30 sayfa; Film and Television'da zorunlu 3 dk sürelı iş)",
+      "İmmigration History Form (UK dışı uyruklular, UAL Portal)",
+      "Kişisel ifade: 3 UCAS sorusuna toplam 4.000 karakter"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027 girişi (Eylül 2027): £31,510/yıl - incelenen 9 lisans kursunun hepsinde aynı (Home £10,050; sonraki yıllarda yılda en fazla %5 artış uyarısı). 2026 girişliler için yayımlı oran £30,890 (yalnız 2026/27 akademik yılı). Sandwich (placement) yılı ücreti: International £5,725 veya standard ücretin %20'si (hangisi düşükse); Turing yurt dışı dönem ücreti £1,465",
+    "annual_tuition_eu": "AB vatandaşları Brexit sonrası genellikle international ücret statüsünde; Home £10,050 UK nitelemeli öğrenciler için",
+    "estimated_annual_living_cost": "UNVERIFIED - UAL'in resmi living-costs sayfası bu turda açılamadı; UKVI vize kanıtı (Londra): £1,570/ay × 9 ay = £14,130 (gov.uk)",
+    "visa_blocked_account_or_proof": "£1,570/ay × 9 ay £14,130 + CAS'ta yazan harç; para 28 gün üst üste hesapta olmalı (gov.uk)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "UAL burs sistemi (genel durum)",
+        "coverage": "UNVERIFIED - UAL'in burs arama aracı ve 'Foundation scholarships and funding' sayfası mevcut; lisans düzeyinde uluslararası öğrencilere açık bursların tutarları/kontenjanları bu turda ayrıca çekilemedi",
+        "criteria": "Overseas ücret statüsü; burs arama aracından kurs/kademe bazında filtreleme önerilir",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "UAL'in Creative Computing Institute (CCI) 4 BSc sunuyor: Computer Science (I10F/I100), Data Science and AI (I2IF/I214; 2027'de LCC'ye taşınıyor), Creative Computing (W299/W29F), Creative Robotics (sayfası açılmadı). Hepsi BCC A-level eşiği, PORTFOLYOSUZ, IELTS 6.0/5.5 - UAL'in kod+yaratıcılık kesişimi için en erişilebilir giriş kartlarından.",
+    "core_engineering": null,
+    "design_3d_modeling": "UAL'in amiral gemisi alanı: BA Product and Industrial Design (CSM, W246; 120 puan/ABC; 25 sayfalık portfolyo + mülakat; 5 GCSE incl English+Maths), BA Interior Architecture (Camberwell, W254; 112 puan; 30 sayfalık portfolyo), BA Graphic Design (Camberwell, W210; 112 puan). Ek kartlar: Jewellery Design, Textile Design, Performance: Design and Practice (CSM) ve BA/MArch Architecture (Integrated) resmi listede mevcut (giriş düzeyi detayı açılmadı - UNVERIFIED).",
+    "biomedical_bioeng": null,
+    "molecular_compbio": null,
+    "medicine_health": null,
+    "econ_business_finance": null,
+    "law_ir_politics": null,
+    "psychology_cogsci": null,
+    "humanities_arts_media": "BA Film and Television (LCC, W601; 104 puan; portfolyoda zorunlu max 3 dk film), BA Photography (LCC, W640; 104 puan; 20 sayfa portfolyo; isteğe bağlı mülakat), BA Illustration (Camberwell, W222; 112 puan; 30 sayfa). Ek seçenekler: BA Fine Art (CSM/Camberwell varyantları; Computational Arts dahil), Journalism and Publishing (LCC), Fashion Communication: Journalism (CSM), Culture, Criticism and Curation (CSM)."
+  },
+  "general_notes": {
+    "advantages": [
+      "Dünya çapında sanat-tasarım odaklı uzman üniversite; 6 kolejin (CSM, LCC, Camberwell, Chelsea, LCF, Wimbledon) kurs çeşitliliği",
+      "Akademik puan eşiği görece erişilebilir: 104-120 UCAS puanı (Film and Television 104; Product Design 120) - A-level BCC/CC bandları veya IB 24-26 puan",
+      "CS/Yapay zeka kartları portfolyosuz: BSc Computer Science, Data Science and AI ve Creative Computing yalnız kişisel ifade + kod deneyimiyle seçim (BCC)",
+      "Ücretler Oxford/KCL ücretlerinin altında: £31,510/yıl (2027) tüm incelenen lisanslarda; placement yılı £5,725",
+      "Bütün UG kurslarda tek dil şartı: IELTS 6.0/5.5 - İngiltere'nin en erişilebilir dil eşiklerinden",
+      "APEL (mesleki deneyimle giriş) yolu ve Integrated Foundation Year seçenekleri - standart niteliği olmayan adaylar için resmi yollar",
+      "Portfolyo PebblePad ile başvuru SONRASI yükleniyor - UCAS tercih listesi esnek kalıyor"
+    ],
+    "risks_and_traps": [
+      "Türk lise diplomasının UCAS tariff puan karşılığı resmi olarak yayımlanmamış (UNVERIFIED) - Lise Diplomasi ile doğrudan giriş garantisi yok; IB/A-level/Foundation rotası belgelenmiş yol",
+      "AP/SAT için UAL eşdeğerlik tablosu yok - AP'ye dayalı bir giriş stratejisi UAL için tanımlı değil",
+      "Portfolyo seçimde belirleyici: 10-30 sayfalık dengeli iş süreci sunumu haftalarca hazırlık ister; Film and Television'da zorunlu 3 dakikalık film üretimi ek maliyet/planlama demek",
+      "GCSE şartları çeşitli: 3/5 ders 4/C; Product and Industrial Design'da GCSE English Language VE Mathematics açıkça isteniyor - Türk lise notlarıyla eşdeğerlik kanıtı gerekebilir",
+      "İngilizce şartı düşük (6.0/5.5) AMA muafiyet yok: İngilizce eğitim veren özel Türk liselerinden gelenler dahil herkes sertifika vermeli",
+      "Data Science and AI'nin 4 yıllık foundation varyantı 2027 girişinde açılmıyor; kurs LCC kampüsüne taşınıyor (plan değişkenliği)",
+      "Mühendislik, biyobilim, tıp, hukuk, işletme, psikoloji lisansı YOK - UAL yalnız yaratıcı alanlara yönelik; 10 alanın 7'si boş",
+      "Burs detayları bu turda çekilemedi; £31,510 + Londra yaşam maliyeti tam finansman planı gerektiriyor",
+      "QS sıralama ibaresi UAL resmi sayfalarında bu turda bulunamadı - alan sıralaması UNVERIFIED kaldı",
+      "2027 ücretleri 'subject to change' etiketiyle yayımlı; %5/yıl artış tavanı sonraki yıllar için geçerli"
+    ],
+    "rk_l11_l12_course_advice": "UAL hedefi için AP'den çok portfolyo stratejisi: (1) L10-L11'den itibaren süreklilik gösteren bir iş süreci arşivi tut (eskiz defterleri, araştırma sayfaları, maket/foto/video kayıtları) - PebblePad portfolyosunun ham maddesi bu; (2) hedef kursun portfolyo limitine göre seçki kur (Film and Television 10 sayfa + zorunlu 3 dk film; Photography 20 sayfa; Illustration/Graphic/Interior 30 sayfa; Product Design 25 sayfa + 3B iş fotoğrafları); (3) CCI BSc'leri (Computer Science, Data Science and AI, Creative Computing) portfolyosuz ikinci kart olarak planla - Python/JavaScript deneme projeleri kişisel ifadenin kanıt katmanı; bu rota için GCSE Maths B/6 eşdeğerini belgelendir; (4) akademik şart 104-120 UCAS puanı: IB Diploma (24-26 puan) veya A-level 2-3 ders planla; Türk lise diploması puan karşılığını L11'de UAL başvuru danışmanlığına yazılı sor; (5) IELTS 6.0/5.5'i L11 yazında bitir (tek eşik tüm kurslarda; pre-sessional 7/12 hafta imkânı var ama önce sertifika güvenli); (6) Product and Industrial Design hedefinse GCSE English + Maths şartını ve 15-20 dk mülakat formatını önceden provasız bırak; (7) UCAS 13 Ocak 2027 18:00'i kaçırmama koşuluyla portfolyo davetini takip et - portfolyo UCAS ile birlikte değil, sonrasında geliyor; (8) finansmanda £31,510/yıl + Londra yaşam maliyeti (UKVI £1,570/ay kanıt eşiği) temel alın; bursları UAL burs arama aracından sonraki turda ayrıca tarat."
+  },
+  "verification_gaps": [
+    "Türk Lise Diploması'nın UAL UCAS tariff eşdeğerliği ve 'equivalent international qualifications' kapsamındaki yeri resmi olarak yayımlanmamış; başvuru danışmanlığından yazılı teyit gerekli",
+    "AP (Advanced Placement) ve SAT/ACT için UAL eşdeğerlik tablosu bulunamadı (UAL AP tabanlı giriş tanımlamıyor gibi görünüyor - UNVERIFIED)",
+    "İngilizce eşdeğer testlerin tam tablosu (TOEFL/PTE/Duolingo vb.) ayrı resmi sayfada; bu turda açılamadı",
+    "QS World University Rankings 2026 genel sırası ve Art & Design alan sırası UAL resmi sayfalarından teyit edilmedi",
+    "UAL'in resmi yaşam gideri tahmini (living-costs sayfası) açılamadı; yalnız UKVI £1,570/ay kanıt eşiği doğrulandı",
+    "Lisans düzeyi uluslararası bursların adları/tutarları/son tarihleri burs arama aracı sayfası açılmadan listelenemedi",
+    "BA/MArch Architecture (Integrated) kursunun giriş düzeyi (lisans girişli mi, üst kademe mi) ayrı sayfadan teyit edilmedi",
+    "BSc Creative Robotics, BA Fine Art, BA Jewellery Design, BA Textile Design, Journalism ve Fashion Communication kurs sayfaları açılmadı (yalnız adları resmi listelerden doğrulandı)",
+    "Ücret kayıtları 'subject to change' etiketiyle yayımlı; 2027/28 sonrası yıllarda en fazla %5 artış kuralı dışında garanti yok",
+    "GCSE şartlarının Türk lise notlarıyla eşdeğerlik değerlendirmesi açıklanmamış (UNVERIFIED)",
+    "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.arts.ac.uk/study-at-ual/apply/undergraduate",
+    "https://www.arts.ac.uk/study-at-ual/international",
+    "https://www.arts.ac.uk/study-at-ual/fees-and-funding",
+    "https://www.arts.ac.uk/study-at-ual/fees-and-funding/tuition-fees",
+    "https://www.arts.ac.uk/study-at-ual/fees-and-funding/tuition-fees/undergraduate-tuition-fees",
+    "https://www.arts.ac.uk/study-at-ual/international/pre-sessional-english",
+    "https://www.arts.ac.uk/colleges/camberwell-college-of-arts/courses/undergraduate-courses",
+    "https://www.arts.ac.uk/colleges/london-college-of-communication/courses/undergraduate-courses/film-and-television",
+    "https://www.arts.ac.uk/creative-computing-institute/courses/undergraduate",
+    "https://www.arts.ac.uk/colleges/central-saint-martins/courses/undergraduate-courses",
+    "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-computer-science",
+    "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-data-science-and-ai",
+    "https://www.arts.ac.uk/subjects/creative-computing/undergraduate/bsc-hons-creative-computing",
+    "https://www.arts.ac.uk/subjects/3d-design-and-product-design/undergraduate/ba-hons-product-and-industrial-design-csm",
+    "https://www.arts.ac.uk/subjects/architecture-spatial-and-interior-design/undergraduate/ba-hons-interior-architecture-camberwell",
+    "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-design-camberwell",
+    "https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/undergraduate/ba-hons-film-and-television-lcc",
+    "https://www.arts.ac.uk/subjects/photography/undergraduate/ba-hons-photography-lcc",
+    "https://www.arts.ac.uk/subjects/illustration/undergraduate/ba-hons-illustration-camberwell",
+    "https://www.gov.uk/student-visa/money"
+  ],
+  "verified_date": "2026-12-21"
+}

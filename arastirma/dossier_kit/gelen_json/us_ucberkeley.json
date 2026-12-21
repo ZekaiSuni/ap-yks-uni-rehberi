@@ -1,0 +1,339 @@
+{
+  "id": "us_ucberkeley",
+  "university_name": "University of California, Berkeley",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "berkeley.edu",
+  "academic_year_checked": "2026/2027 (admissions.berkeley.edu sayfaları; UC Application başvuru dönemi 1 Ekim-30 Kasım; BIO gider tablosu 2025-2026; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#=17 dünya (QS World University Rankings 2026; QS resmi sıralama sayfası topuniversities.com/world-university-rankings/2026 — University of California, Berkeley (UCB) RANK =17, Overall 91.2)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science ve Data Science — College of Computing, Data Science, and Society (CDSS); Electrical Engineering & Computer Sciences — College of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Başvuruda college/major seçiliyor; CDSS Berkeley'in en yeni college'ı olup Computer Science, Data Science ve Statistics major'larını barındırıyor (resmi Majors sayfası)",
+        "Min. şartlar: A-G ders gereksinimleri + 10.-11. sınıflarda A-G derslerinden 3.0 GPA (yerleşik olmayanlar için 3.4) — ancak bu, UC GPA'sıdır; uluslararası kayıtta notların dönüştürülmemesi, okul kaydındaki haliyle ve kendi ölçeğiyle girilmesi isteniyor",
+        "Yüksek talep gören (high-demand) L&S major'ları için özel politika var (resmi sayfada linkleniyor; kriter detayı bu turda UNVERIFIED)",
+        "L&S high-demand kuralı (Fall 2023+ birinci sınıflar): high-demand major başvuruda primary major seçilirse kabulde yer garanti (ön şartlar+iyi akademik durum+declaration formuyla); sonradan değişim yalnızca tek seferlik comprehensive review ile, yedek major planı zorunlu ve fırsatlar son derece sınırlı (resmi L&S High Demand Policy sayfası). CS artık CDSS altındadır; CDSS'ye özgü bölüm kuralı bu turda ayrıca UNVERIFIED"
+      ],
+      "official_program_url": "https://data.berkeley.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace, Civil, Electrical & Computer, Environmental, Industrial Engineering & Operations Research, Materials Science, Mechanical ve Nuclear Engineering — College of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "College of Engineering başvurusu; resmi Majors sayfası Aerospace, Bioengineering, Civil, ECE, EECS, Environmental Engineering, IEOR, Materials, Mechanical ve Nuclear major'larını listeliyor",
+        "M.E.T. (Management, Entrepreneurship & Technology) çift-derece programı mühendislik + Haas Business Administration birleşimi; M.E.T. yalnızca birinci sınıf başvurularına açık olarak işaretleniyor",
+        "Profesyonel college başvurularında (örn. Engineering/Chemistry) PIQ'larda hedef alan ve ilgi vurgusu öneriliyor (resmi PIQ sayfası)"
+      ],
+      "official_program_url": "https://engineering.berkeley.edu/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture (B.A.), Landscape Architecture ve Sustainable Environmental Design — College of Environmental Design",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Environmental Design başvurusu; Architecture, Landscape Architecture, Sustainable Environmental Design ve Urban Studies major'ları resmi listede",
+        "Portfolyo şartı varsa UNVERIFIED (bu turda tekil sayfalardan doğrulanamadı)",
+        "Endüstriyel/ürün tasarımı mühendislik fakültesi içindeki tasarım dersleri ve M.E.T./Industrial Engineering kesişimiyle sınırlı (detay UNVERIFIED)"
+      ],
+      "official_program_url": "https://ced.berkeley.edu/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Bioengineering — College of Engineering (Bioengineering bölümü)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering başvurusu; Bioengineering resmi major listesinde ayrı satır olarak geçiyor",
+        "Bölüm bazlı lise ders şartı tekil sayfadan doğrulanamadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://engineering.berkeley.edu/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Molecular and Cell Biology (MCB) — Biochemistry and Molecular Biology, Genetics/Genomics konsantrasyonları dahil; Integrative Biology — College of Letters and Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "L&S başvurusu; MCB konsantrasyonları (Biochemistry and Molecular Biology, Cell and Developmental Biology, Genetics/Genomics/Development, Immunology, Molecular Therapeutics) resmi listede",
+        "Rausser College'da Genetics and Plant Biology (Plant Genetics/Genomics/Bioinformatics) ve Microbial Biology (Evolution/Computational Genomics) kesişimleri mevcut",
+        "Pre-med hazırlığı MCB/Integrative Biology üzerinden yürütülebilir; bu lisans tıp kabulü değildir"
+      ],
+      "official_program_url": "https://ls.berkeley.edu/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Public Health (Major) — College of Letters and Science sağlık bilimleri yolu",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S. (UNVERIFIED kesin unvan)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Public Health resmi Biological Sciences major listesinde geçiyor",
+        "Doğrudan lisans tıp (MD), diş hekimliği veya eczacılık programı yok; profesyonel okullar lisansüstü düzeydedir. Hemşirelik lisansı bu turda doğrulanmadı; tekil şartlar UNVERIFIED"
+      ],
+      "official_program_url": "https://ls.berkeley.edu/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Spieker Undergraduate Business Program (B.S.) — Haas School of Business; Economics — Letters and Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Haas'a liseye devam ederken DÖRT farklı giriş yolu var (resmi Haas admissions): (1) Spieker Undergraduate Business Program — 4 yıllık B.S. Business Administration'a liseden doğrudan giriş; (2) Global Management Program (GMP) — doğrudan kabul, B.S. + global management konsantrasyonu; (3) M.E.T. — mühendislik + işletme çift B.S.; (4) Berkeley'e girdikten sonra başvuranlar için Two-year Undergraduate Business Program (M.E.T. yalnızca CoE öğrencilerine; LSBE Robinson programı da continuing yoludur)",
+        "Spieker/GMP/M.E.T. başvuru adımları (resmi Haas high-school sayfası): 1) UC Application 30 Kasım'a kadar, 2) Haas Supplemental Application Ocak başında, değerlendirmesinde notlar/dersler, essay'ler ve aktiviteler/ödüller; kararlar Mart sonu, kabul yanıtı 1 Mayıs",
+        "L&S Economics de aynı UC başvurusunda seçilebiliyor; bölüm bazlı şart UNVERIFIED"
+      ],
+      "official_program_url": "https://haas.berkeley.edu/undergrad/programs/spieker/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science, Political Economy, Legal Studies ve Global Studies — College of Letters and Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Resmi L&S listesinde Political Science, Political Economy, Legal Studies ve Global Studies (birkaç alan çalışması alt başlığıyla) satır olarak var",
+        "Lisans hukuku yok (Berkeley Law lisansüstü JD düzeyindedir); hukuk kesişimi Legal Studies major'ı üzerinden",
+        "Bölüm bazlı ayrı şart yayımlanmıyor"
+      ],
+      "official_program_url": "https://ls.berkeley.edu/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology, Cognitive Science ve Neuroscience — College of Letters and Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A./B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Üçü de resmi L&S major listesinde (Biological Sciences altında Neuroscience; Social Sciences altında Psychology ve Cognitive Science)",
+        "Bölüm bazlı ayrı şart yayımlanmıyor (high-demand politikası geçerli olabilir — UNVERIFIED detay)"
+      ],
+      "official_program_url": "https://ls.berkeley.edu/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English, History, Film and Media, Art (Practice of / History of), Theater and Performance Studies ve Music — Letters and Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Arts and Humanities listesinde English, History, Film and Media, Art Practice/History, Theater and Performance Studies, Music ve çok sayıda dil/edebiyat major'ı resmi olarak geçiyor",
+        "Portfolyo/audition şartı varsa UNVERIFIED (program bazında bu turda doğrulanamadı)"
+      ],
+      "official_program_url": "https://ls.berkeley.edu/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (uluslararası adaylar: liseyi bitirmiş olmak ve ülkesinde üniversiteye kabul sağlayan bitirme sertifikasına sahip olmak — resmi Requirements sayfası)",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "hayır (bitirme sertifikası şartı; IGCSE/O-Level tek başına yeterli değil — A-Level (en az 3 akademik sınav), IB veya benzeri ileri program gerekir. Türk 12 yıllık lise diploması bitirme sertifikası modeline uyar)",
+    "minimum_gpa_percent": null,
+    "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamında) ile doğrudan başvuru: UC Application'a self-reported akademik kayıt giriliyor; uluslararası adaylara notları dönüştürmemeleri, okul kaydını kendi ölçeğiyle aynen girmeleri talimatı veriliyor (her kampüste uluslararası kabul uzmanı var). A-G ders deseni ve 3.0/3.4 GPA minimumları UC GPA tanımına göredir, yüzdeye çevrilmemelidir. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_and_considered — AP/IB sınav skorları holistik incelemede dikkate alınan akademik göstergeler arasında sayılıyor (resmi Selection bölümü: 'Your scores on AP or IB exams'); zorunlu değil",
+    "min_ap_count": "AP kotası yok",
+    "min_ap_scores": "UC kredisi için belirlenmiş AP sınavlarında 3 ve üzeri (aşağıdaki tablo); kabulde minimum yok",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu AP yok; AP CS A 3+→5,3 sem kredi, CS Principles 3+→5,3 sem (UC tablosu)"
+      ],
+      "core_engineering": [
+        "Zorunlu AP yok; AP Calculus AB 3+→2,6 sem, BC 3+→5,3 sem (toplam azami 8 qtr); AP Physics C 3+→2,6'şar sem, Physics 1/2 3+→5,3 sem"
+      ],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [
+        "Zorunlu AP yok; AP Chemistry/Biology 3+→5,3'er sem kredi"
+      ],
+      "molecular_compbio": [
+        "Zorunlu AP yok; AP Biology 3+→5,3 sem, AP Chemistry 3+→5,3 sem"
+      ],
+      "medicine_health": [],
+      "econ_business_finance": [
+        "Zorunlu AP yok; AP Micro/Macro 3+→2,6'şar sem; Calculus AB/BC kredisi nicel hazırlığı destekler"
+      ],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research UC AP kredi tablosunda YER ALMIYOR — kredi verilmiyor",
+      "AP Precalculus (2024 ve sonrası sınav) için kredi yok (UC AP kredileri sayfası notu)",
+      "Aynı içerik alanında mükerrer kredi yok (örn. AP Biology + IB Biology HL ikisinden yalnızca yüksek değerli olan); dersle tekrarlanan sınav kredisi de tek sayılıyor"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UC AP kredileri tablosu (admission.universityofcalifornia.edu/ap-exam-credits) ve Berkeley CEU examinations sayfası: Belirlenmiş AP sınavlarında 3, 4 veya 5 alan öğrenci UC kredisi alıyor; krediler quarter ünite olarak verilip CEU tarafından x0.67 ile semester ünitesine çevriliyor (8 quarter ≈ 5,3 semester). Calculus AB 3+→2,6 sem/4 qtr; Calculus BC 3+→5,3 sem/8 qtr (iki sınav toplamı azami 8 qtr); BC sınavının AB alt skorunda 3+ almak BC'den 3 alınamasa bile 4 qtr AB kredisi veriyor. Physics 1 3+→5,3/8, Physics 2 3+→5,3/8, Physics C Mechanics 3+→2,6/4, Physics C E&M 3+→2,6/4 (tüm fizik azami 8 qtr); Chemistry 3+→5,3/8, Biology 3+→5,3/8; Computer Science A 3+→5,3/8, CS Principles 3+→5,3/8; Economics Micro/Macro herbiri 3+→2,6/4; Statistics 3+→2,6/4; Psychology 3+→2,6/4. AP Seminar/AP Research tabloda yok. Krediler resmi skorlar testing agency'den Berkeley'e ulaştıktan sonra CalCentral'a işleniyor (yeni öğrencilerde derslerin 5. haftasına kadar); ünite kredisi işlenmeden önce de APR'de derece şartı karşılanmış görünebiliyor."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-FREE / TEST-BLIND: UC Berkeley resmi sayfaya göre SAT/ACT skorları başvuru sürecinin hiçbir aşamasında kullanılmıyor. Holistik incelemede notlar, ders rigor'u ve AP/IB gibi zorunlu olmayan testler değerlendiriliyor. Gönderilen SAT/ACT skorları yalnızca kabul sonrası placement/ders kredisi için kullanılıyor. ETS kodu (TOEFL/SAT resmi gönderim) 4833",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Özel giriş sınavı yok (test-free)",
+        "modules_or_topics": "Berkeley kendi sınavını uygulamıyor; SAT/ACT kabulde kullanılmıyor, AP/IB skorları holistik kanıt olarak değerlendiriliyor",
+        "test_dates": "UC Application dönemi: 1 Ekim-30 Kasım (adaylar Ağustos'tan itibaren hazırlayabiliyor)",
+        "applies_to_programs": "Tüm lisans başvuruları (birinci sınıf tek son tarih; erken karar/erken eylem yok)"
+      }
+    ],
+    "interview_required": "hayır — Berkeley mülakat sunmuyor (resmi sayfa: 'UC Berkeley does not offer alumni or admissions officer interviews'); uluslararası adaylar için isteğe bağlı InitialView materyali 30 Kasım'a kadar kabul ediliyor ancak bu bir İngilizce yeterlilik sınavının yerine geçmiyor"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "TOEFL iBT minimum 90/4.5; IELTS 6.5; Duolingo English Test 115. Alternatif kanıtlar: AP English Language and Composition 3-5; AP English Literature and Composition 3-5; IB SL English (Language A) 6-7; IB HL English 5-7; ACT ELA 24+; SAT Writing and Language 31+. VEYA 3+ yıl İngilizce eğitim dili (Language of Instruction) koşulu — karma eğitim dili bu şartı karşılamıyor. Yeterlilik en geç 31 Ocak'a kadar sağlanmalı; skorlar kayıt tarihinden itibaren 2 yıl geçerli olmalı. TOEFL/SAT ETS resmi kodu 4833",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": null,
+    "notes": "İngilizce eğitim veren özel Türk liseleri diploması bağlamında aday 3+ yıl İngilizce LOI koşulunu sağlayabilir (karma dil durumunun karşılamadığı resmi olarak belirtiliyor — okul kayıtlarında LOI seçimi dikkatli yapılmalıdır). Yine de AP English 3+ gibi kanıtlar güçlü alternatiflerdir. Lisansta yerel dil şartı yok."
+  },
+  "application_process": {
+    "portal": "UC Application (University of California başvurusu; Common Application DEĞİL) + Personal Insight Questions (PIQ)",
+    "deadlines": [
+      {
+        "round": "Tek başvuru dönemi (erken karar/erken eylem YOK)",
+        "date": "UC Application 1 Ağustos'ta açılıyor; başvuru dönemi 1 Ekim-30 Kasım; son tarih 30 Kasım",
+        "note": "Berkeley açıkça erken kabul/karar sunmuyor. Başvuru alındı teyidi Aralık başına kadar; kararlar Mart sonu; kabul teklifi yanıtı 1 Mayıs'a kadar. Bazı adaylar waitlist'ten Ocak (spring) başlangıcına kabul edilebiliyor"
+      },
+      {
+        "round": "Zorunlu formlar ve İngilizce yeterlilik",
+        "date": "31 Ocak (mandatory forms deadline; İngilizce yeterliliğin 31 Ocak'a kadar sağlanması)",
+        "note": "Uluslararası adaylar güncel skorları ApplyUC üzerinden yükleyebiliyor; InitialView materyali 30 Kasım'a kadar gönderilmeli"
+      },
+      {
+        "round": "Mali yardım (FAFSA/Dream Act)",
+        "date": "FAFSA 1 Ekim'de açılıyor; son tarih 2 Mart",
+        "note": "Yalnızca uygun ABD vatandaşları/AB540 öğrencileri için federal/eyalet/ihtiyaç yardımı; uluslararası adaylar bu yardımlara uygun değil (aşağıya bakınız). Berkeley federal kodu 001312"
+      }
+    ],
+    "reference_letters_count": "UNVERIFIED — UC Application birinci sınıf başvurularında tavsiye mektubu istenmediği genel UC uygulamasıdır ancak bu turda Applicant Checklist sayfasından ayrıca doğrulanmadı",
+    "essays_or_personal_statement": "UC Personal Insight Questions (seçmeli kısa cevap soruları; resmi PIQ sayfası: Admissions ve Scholarship ofisleri tarafından inceleniyor, akademik/kisisel/ders dışı başarıyı ve zorluklara yanıtı ortaya koymak için). Profesyonel college başvurularında hedef alan/ilgi vurgusu öneriliyor",
+    "portfolio_or_maker_supplement": "UNVERIFIED — bu turda portfolyo/audition gerektiren program (örn. CED/Music) şartları tekil sayfalardan alınamadı; varsa UC Application içinde ayrıca sunulur. InitialView materyali uluslararası adaylar için isteğe bağlı ek kanıt olarak kabul ediliyor (İngilizce sınavı yerine geçmez)",
+    "required_documents_checklist": [
+      "UC Application (universityofcalifornia.edu üzerinden; Common Application DEĞİL) — 1 Ağustos açılır, 1 Ekim-30 Kasım döneminde gönderilir (tek dönem, erken tur yok); Application fee veya fee waiver (UC sistemi kuralı — bu turda tutar UNVERIFIED)",
+      "Personal Insight Questions (UC PIQ'ları; Admissions ve Scholarship ofisleri inceliyor) — profesyonel college başvurularında hedef alan/ilgi vurgusu",
+      "Self-reported akademik kayıt: notlar DÖNÜŞTÜRÜLMEDEN, okulun kendi ölçeğiyle ve transkriptteki haliyle giriliyor (uluslararası aday talimatı)",
+      "İngilizce yeterlilik kanıtı (31 Ocak'a kadar): TOEFL 90/IELTS 6.5/DET 115 veya AP English 3-5 veya IB English eşikleri veya 3+ yıl İngilizce LOI; resmi ETS kodu 4833",
+      "İsteğe bağlı InitialView materyali (uluslararası adaylar; 30 Kasım'a kadar; İngilizce sınavının yerine geçmiyor) — Berkeley mülakat sunmuyor",
+      "Haas Spieker/GMP/M.E.T. başvurusu için ek adım: Haas Supplemental Application (Ocak başı; UC başvurusu 30 Kasım sonrası)",
+      "Mali yardım: FAFSA (2 Mart; Berkeley kodu 001312) yalnızca uygun ABD/AB540 öğrencileri — uluslararası aday ihtiyaç yardımına uygun DEĞİL; fon BIO NIF süreciyle kabul sonrası belgeleniyor",
+      "Kabul sonrası: resmi sınav/AP skorları testing agency'den doğrudan (CEU CalCentral Exam Results ile takip)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-27 Registrar Fee Schedule (2026-27 cohort, dönemlik): harç 7.101 + öğrenci hizmetleri 693 + Berkeley kampüs ücreti 936 + transit 236 + nonresident supplemental tuition 19.635 + IRE ücreti 141 + sağlık sigortası 2.533 = dönemlik toplam 31.275 USD (devam eden öğrenci). Yıllık (2 dönem): 62.550 USD. Financial Aid sayfası yeni eyalet-dışı öğrencilerde ek nonresident supplemental tuition'ı yıllık 39.270 USD olarak belirtiyor (2×19.635 ile tutarlı). İlk dönem yeni öğrenci toplamı dokümantasyon ücretiyle 31.525 USD/dönem. Yerleşik karşılaştırması: aynı kalemler sağlık hariç 18.214 USD/yıl (admissions COA tablosundaki 'Tuition and Fees' kalemi budur)",
+    "annual_tuition_eu": "AB ayrımı yok: tüm eyalet-dışı/uluslararası öğrenciler nonresident supplemental tuition öder (2026-27'de dönemlik 19.635 USD, yıllık 39.270 USD ek)",
+    "estimated_annual_living_cost": "BIO 2025-2026: yaşam 21.600 USD/yıl (2.400 USD/ay, 9 ay). Financial Aid 2026-27 estimated personal expenses tablosu (yurtlu öğrenci): kitap 1.342 + kişisel 3.270 + ulaşım 754 (yurt+yemek kalemleri doğrudan ücret tablosunda). 2026-27 yerleşik toplam COA admissions sayfasında yurtluda 54.674 USD (sağlık 5.066 USD dahil; harç+ücret sağlık hariç 18.214 USD). Uluslararası toplam kabaca: 62.550 (harç+ücret+sağlık) + yaşam ~21-24k ≈ 84-87k USD/yıl ölçeği (2025-26 BIO toplam bütçesi 81.740 USD idi; 2026-27 artışlarıyla)",
+    "visa_blocked_account_or_proof": "Kabul sonrası Berkeley International Office (BIO) süreci: vize konsolosluğuna tüm giderleri karşılayacak yeterli fon kanıtı + fon kaynağı açıklaması sunulmalı; Non-immigrant Information Form (NIF) ve sponsorun ilk yıl fon garantisi gerekli (BIO Required Funding Documentation sayfası). Sayısal bloke tutar BIO gider tablosuyla (yıllık bütçe 81.740 USD ölçeği) ilişkilendirilebilir ancak resmi tek bir 'bloke hesap' tutarı bu turda belirtilmedi",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "İhtiyaç yardımı YOK (uluslararası öğrenciler uygun değil) — yalnızca sınırlı merit/dış burs önerileri",
+        "coverage": "Resmi sayfa açıkça belirtiyor: uluslararası öğrenciler federal, eyalet ve üniversite ihtiyaç temelli mali yardımlarına uygun değil; yalnızca ABD vatandaşları, uygun göçmen olmayanlar ve AB540 öğrencileri bu yardımları alabiliyor. Kabul edilen öğrenciler burslara otomatik değerlendiriliyor ancak uluslararasıya açık burs kapsamı sınırlıdır; Financial Aid sayfası uluslararasılara ABD içi dışı özel kuruluş bursları araştırmayı, bölüm burslarını ve (lisansüstü için) bölüm asistanlıklarını öneriyor. Regents'/Chancellor's gibi programların uluslararası bileşen detayları bu turda UNVERIFIED",
+        "criteria": "FAFSA/Dream Act yalnızca uygun ABD/eyalet öğrencileri içindir (Berkeley federal kodu 001312; son tarih 2 Mart). Uluslararası aday CSS Profile göndermez; fon planı aile/dış kaynaklarla kurulmalıdır",
+        "deadline": "FAFSA uygun adaylar için 2 Mart; uluslararası merit/dış burs son tarihleri programa göre değişir (UNVERIFIED)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Profesyonel okullar (Berkeley Law JD, Haas MBA, Optometry, Public Health lisansüstü) lisansüstü düzeyindedir; otomatik geçiş yok. Ocak (spring) başlangıçlı kabul waitlist yolundan olabilir.",
+  "fit_by_field": {
+    "cs_software": "CDSS Computer Science ve Data Science (Berkeley'in en yeni college'ı) ile College of Engineering EECS yolu; high-demand politikası seçiciliği artırabilir (detay UNVERIFIED).",
+    "core_engineering": "College of Engineering tam yelpazesi resmi listeyle doğrulandı (Aerospace'ten Nuclear'a, Bioengineering dahil 10+ major + M.E.T. çift derecesi).",
+    "design_3d_modeling": "College of Environmental Design: Architecture (B.A.), Landscape Architecture, Sustainable Environmental Design, Urban Studies — mimarlık lisansı bu dosyanın en güçlü tasarım kanıtıdır; portfolyo şartı UNVERIFIED.",
+    "biomedical_bioeng": "College of Engineering Bioengineering major'ı resmi listede ayrı satır.",
+    "molecular_compbio": "MCB (Biochemistry/Genetics/Genomics konsantrasyonları), Integrative Biology; Rausser'de Genetics and Plant Biology (bioinformatics) ve Microbial Biology (computational genomics) kesişimleri.",
+    "medicine_health": "Doğrudan lisans tıp/di.../eczacılık yok. Public Health major'ı sağlık bilimleri lisans yolu; pre-med MCB/IB üzerinden. Hemşirelik lisansı doğrulanmadı.",
+    "econ_business_finance": "Haas Spieker Undergraduate Business Program (B.S.) ve L&S Economics; M.E.T./Global Management/Robinson LSBE yalnızca birinci sınıf başvurularına açık işaretli programlar. Haas giriş yolu detayı UNVERIFIED.",
+    "law_ir_politics": "Political Science, Political Economy, Legal Studies ve Global Studies (L&S); lisans hukuku yok.",
+    "psychology_cogsci": "Psychology, Cognitive Science ve Neuroscience (L&S) — resmi listeyle doğrulandı.",
+    "humanities_arts_media": "L&S Arts & Humanities geniş yelpazesi: English, History, Film and Media, Art Practice/History of Art, Theater and Performance Studies, Music ve çok sayıda dil major'ı."
+  },
+  "general_notes": {
+    "advantages": [
+      "Test-free politika: SAT/ACT hazırlığına gerek yok; değerlendirme notlar, ders rigor'u ve AP/IB kanıtlarıyla yapılıyor — AP ağırlıklı bir Türk lise profili için yapısal avantaj",
+      "İngilizce yeterliliğinde çoklu yol: TOEFL 90/IELTS 6.5/DET 115 yanında AP English 3-5, IB English veya 3+ yıl İngilizce eğitim dili (LOI) muafiyeti — İngilizce eğitim veren özel Türk liseleri diploması LOI yoluyla şartı sağlayabilir",
+      "Altı college + bir school yapısı: CDSS (yeni CS/Data Science college'ı), Engineering, Chemistry, Environmental Design (mimarlık), Rausser, Haas, L&S — 10 alanın tamamına lisans kapısı resmi major listesiyle doğrulandı",
+      "Başvuruda tek son tarih (30 Kasım) ve erken-tur baskısı yok; PIQ'lar makale yerine kısa içgörü soruları",
+      "Yerleşik öğrenci maliyeti düşük (2026-27 COA yurtlu 54.674 USD) ve öğrencilerin ~%38'i harcı burs+hibeyle sıfır ödüyor (yerleşikler için; uluslararasıya uygulanmaz)"
+    ],
+    "risks_and_traps": [
+      "Uluslararası mali yardım YOK: resmi sayfa uluslararası öğrencilerin federal, eyalet ve üniversite ihtiyaç yardımlarına uygun olmadığını açıkça belirtiyor; yalnızca sınırlı merit/dış burs önerileri var. Berkeley, ABD'nin en pahalı kamu üniversitelerinden biridir (nonresident) — mali planlama kabul öncesi şarttır",
+      "Nonresident harç farkı büyük: 2025-26'da harç+ücret toplamı 60.140 USD (yerleşik bileşeni ~22,5k + ek ücret 37,6k); 2026-27 nonresident değeri ayrıca doğrulanmalıdır",
+      "Test-free dikkatli okunmalı: SAT/ACT hiç kullanılmıyor; ancak AP/IB skorları holistik incelemede aktif kanıt — 'test yok' demek 'AP puanları önemsiz' demek değildir; zayıf AP profili risktir",
+      "A-G/GPA yapısı ABD lise sistemine göre: uluslararası aday notlarını dönüştürmemeli, kendi ölçeğiyle self-report etmeli; minimumlar (nonresident 3.4 UC GPA) rekabetçi eşik değildir, Berkeley minimumlarla seçmiyor",
+      "Yüksek talep gören major'lar (L&S high-demand politikası, Haas/MET yolları) ek kısıtlar getirebilir; major seçimi başvuru anında olgunlaşmalıdır",
+      "İngilizce LOI muafiyeti hassas: karma eğitim dili şartı karşılamıyor; LOI seçimi okul kaydıyla uyuşmalıdır, aksi halde sınav (TOEFL 90 vb.) 31 Ocak'a yetişmelidir",
+      "Kabul sonrası mali belge: vize için sponsor garantili ilk yıl fon kanıtı (NIF) BIO'ya verilmeli; vize statüsündeki öğrenci California yerleşik harç sınıfına geçemez"
+    ],
+    "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: UC holistik incelemesi 10.-11. sınıf dersleri, rigor ve AP/IB skorlarına bakıyor; SAT/ACT'ye zaman ayırmak yerine AP Calculus BC, AP Physics, AP Chemistry/Biology ve AP CS dengesi hem seçim kanıtı hem (uygun skorlarda) kredi/placement için çalışılmalıdır. A-G deseni (İngilizce, matematik, fen, sosyal bilimler, dil) 4 yıl sürdürülmelidir; L&S high-demand major'ları ve Haas/MET hedefleri L11'de netleştirilmelidir. AP English 3+ aynı zamanda İngilizce yeterlilik kanıtı olabilir. (2) Testler: SAT/ACT test-free — hiç hazırlanmayıp AP/IB'ye odaklanmak yapısal avantajdır; ancak AP skorları dosyada kanıt olarak durur, zayıf AP'ler dezavantaj olabilir. (3) İngilizce: TOEFL 90/IELTS 6.5/DET 115 eşiklerinden biri veya AP English 3-5 veya 3+ yıl İngilizce LOI — İngilizce eğitim veren özel Türk liseleri için LOI yolu en pratik muafiyettir ancak karma dil sayılmıyor; 31 Ocak son tarihi unutulmamalıdır. (4) Tasarım/Mimarlık: Architecture hedefleniyorsa CED programı ve varsa portfolyo şartı erken araştırılmalıdır (UNVERIFIED). (5) Finans KRİTİK: uluslararası öğrenciye ihtiyaç yardımı yok — dört yıllık nonresident bütçe (~81,7k USD/yıl, 2025-26 BIO) aileyle peşinen kapatılmalı, merit/dış burs araştırması kabul öncesi yapılmalıdır. Başvuru takvimi: UC Application 1 Ekim-30 Kasım tek dönem; PIQ'lar yaz boyunca hazırlanmalıdır."
+  },
+  "verification_gaps": [
+    "Tavsiye mektubu sayısı UC Application checklist'inden ayrıca doğrulanamadı (UNVERIFIED olarak işaretlendi)",
+    "Architecture/Music gibi programlarda portfolyo/audition şartı varsa UNVERIFIED",
+    "Uluslararası adaylara açık merit burslarının (Regents'/Chancellor's uluslararası bileşenleri dahil) tutar/kapsam detayları bu turda açılmadı; ihtiyaç yardımı uygun olmaması resmi olarak doğrulandı",
+    "Public Health kesin derece unvanı (B.A./B.S.) ve hemşirelik lisansı varlığı tekil sayfadan doğrulanamadı",
+    "QS 2026 =17 QS resmi sıralama sayfasından doğrulandı (sheet'te =17 eşit sıra); alan sıralamaları bu turda UNVERIFIED",
+    "AP kredileri UC sistem tablosuna göredir (3+); Berkeley college bazında derece şartına kullanım (örn. CoE/L&S farkları) tekil katalog sayfalarından ayrıca doğrulanmadı",
+    "L&S high-demand listesinin güncel major listesi ve CDSS'ye özel kabul kuralı ayrıntısı bu turda doğrulanmadı; garanti/reuygulama çerçevesi resmi policy sayfasından alındı"
+  ],
+  "source_urls": [
+    "https://admissions.berkeley.edu/",
+    "https://admissions.berkeley.edu/apply-to-berkeley/first-year-applicants-uc-berkeley/freshmen-requirements/",
+    "https://admissions.berkeley.edu/apply-to-berkeley/first-year-applicants-uc-berkeley/first-year-policy-changes/",
+    "https://admissions.berkeley.edu/apply-to-berkeley/international-students/requirements-for-international-students/",
+    "https://admissions.berkeley.edu/apply-to-berkeley/dates-deadlines/",
+    "https://admissions.berkeley.edu/apply-to-berkeley/application-resources/personal-insight-questions/",
+    "https://admissions.berkeley.edu/cost/",
+    "https://admissions.berkeley.edu/cost/apply-for-financial-aid/",
+    "https://admissions.berkeley.edu/academics/academic-programs-majors-uc-berkeley-minors/",
+    "https://financialaid.berkeley.edu/apply-now/international-students/",
+    "https://internationaloffice.berkeley.edu/students/current/expenses",
+    "https://registrar.berkeley.edu/tuition-fees-residency/tuition-fees/fee-schedule/",
+    "https://financialaid.berkeley.edu/how-aid-works/student-budgets-cost-of-attendance/",
+    "https://haas.berkeley.edu/undergrad/admissions/",
+    "https://haas.berkeley.edu/undergrad/admissions/application-process/high-school-students/",
+    "https://haas.berkeley.edu/undergrad/programs/spieker/",
+    "https://admissions.berkeley.edu/academics/ls-high-demand-policy/",
+    "https://data.berkeley.edu/",
+    "https://engineering.berkeley.edu/",
+    "https://ced.berkeley.edu/",
+    "https://chemistry.berkeley.edu/",
+    "https://ls.berkeley.edu/",
+    "https://nature.berkeley.edu/",
+    "https://ceu.berkeley.edu/transfer-credit/examinations/",
+    "https://registrar.berkeley.edu/academic-records/transfer-credit/",
+    "https://admission.universityofcalifornia.edu/admission-requirements/ap-exam-credits/",
+    "https://admission.universityofcalifornia.edu/admission-requirements/ap-exam-credits/ap-credits/index.html",
+    "https://www.topuniversities.com/world-university-rankings/2026"
+  ],
+  "verified_date": "2026-12-21"
+}

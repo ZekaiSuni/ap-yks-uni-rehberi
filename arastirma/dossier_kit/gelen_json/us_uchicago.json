@@ -1,0 +1,307 @@
+{
+  "id": "us_uchicago",
+  "university_name": "University of Chicago (The College)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "uchicago.edu",
+  "academic_year_checked": "2026/2027 (kabul sayfaları collegeadmissions.uchicago.edu; ED I/EA 2 Kasım 2026, ED II/RD 4 Ocak 2027 son tarihleri; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#13 dünya (QS World University Rankings 2026; QS resmi profili topuniversities.com'da 2026 için #13 satırını gösteriyor, 2027 için #24)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (bu turda QS by Subject mühendislik/CS sıralaması ayrıca doğrulanmadı)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science ve Data Science (College major'ları)",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor's (A.B./B.S.)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kuruma (College) genel başvuru; UChicago nearly 70 major ve 60 minor sunuyor, Core Curriculum tüm major'ların temelini oluşturuyor (Kolej sayfaları)",
+        "Computer Science ve Data Science, resmi Areas of Study listesinde major olarak geçiyor; bölüm bazlı ayrı lise ders ön koşulu yayımlanmıyor",
+        "Kesin derece unvanı (A.B. mi B.S. mi) bu turda tekil katalog sayfasından doğrulanamadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://cs.uchicago.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Molecular Engineering (Pritzker School of Molecular Engineering lisans major'ı)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kuruma genel başvuru; College sayfası Molecular Engineering programını ayrıca listeliyor",
+        "UChicago'da geleneksel makine/elektrik/havacılık mühendisliği lisans major'ları yok; mühendislik lisans yolu Molecular Engineering üzerinden yürüyor. Areas of Study listesindeki genel 'Engineering' başlığının major/minor/specialization statüsü bu turda doğrulanamadı (UNVERIFIED)",
+        "Bölüm bazlı ayrı lise ders şartı yayımlanmıyor"
+      ],
+      "official_program_url": "https://pme.uchicago.edu/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architectural Studies ve Visual Arts",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Kuruma genel başvuru; Architectural Studies resmi Areas of Study listesinde geçiyor, Visual Arts QS profilinde BA programı olarak listeleniyor",
+        "Endüstriyel/ürün tasarımı lisans major'ı yok; mimarlık ayağı Architectural Studies üzerinden, görsel üretim ayağı Visual Arts üzerinden veriliyor",
+        "Portfolyo şartı varsa UNVERIFIED (bu turda tekil sayfalardan doğrulanamadı); başvuru portalında isteğe bağlı sanat araştırma ek materyali gönderilebiliyor (Optional Materials sayfası)"
+      ],
+      "official_program_url": "https://college.uchicago.edu/academics/programs-study"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences (A.B.) ve Biological Chemistry (B.S.); Cellular and Molecular Biology specialization'ı",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kuruma genel başvuru; Biological Sciences, Biological Chemistry ve Cellular and Molecular Biology resmi listede geçiyor (QS profili BA Biological Sciences ve BS Biological Chemistry programlarını ayrıca listeliyor)",
+        "Bölüm bazlı ayrı kabul kuralı yayımlanmıyor"
+      ],
+      "official_program_url": "https://college.uchicago.edu/academics/programs-study"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics (A.B.)",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kuruma genel başvuru; Economics resmi Areas of Study ve QS profilinde BA programı olarak geçiyor",
+        "Doğrudan lisans işletme major'ı yok (Booth School of Business lisansüstü düzeydedir); lisans ekonomi yolu College üzerinden yürüyor. Areas of Study listesindeki 'Business' başlığının statüsü (major/minor/specialization) bu turda doğrulanamadı (UNVERIFIED)",
+        "Bölüm bazlı ayrı lise ders şartı yayımlanmıyor; ekonomi için AP Calculus hazırlığı faydalı olabilir ancak zorunluluk resmi sayfada belirtilmiyor (UNVERIFIED)"
+      ],
+      "official_program_url": "https://economics.uchicago.edu/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science (A.B.), Public Policy Studies (A.B.) ve Law, Letters, and Society (A.B.)",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kuruma genel başvuru; Political Science, Public Policy Studies ve Law, Letters, and Society QS profilinde BA programları olarak listeleniyor",
+        "Lisans hukuku yok; JD ve ilgili profesyonel programlar lisansüstü düzeydedir",
+        "Bölüm bazlı ayrı şart yayımlanmıyor"
+      ],
+      "official_program_url": "https://college.uchicago.edu/academics/programs-study"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology ve Cognitive Science",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kuruma genel başvuru; Cognitive Science resmi Areas of Study listesinde geçiyor; Psychology major'ı tekil sayfada bu turda ayrıca görüntülenemedi ancak College program yapısının parçasıdır (detay UNVERIFIED)",
+        "Bölüm bazlı ayrı şart yayımlanmıyor"
+      ],
+      "official_program_url": "https://psychology.uchicago.edu/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English Language and Literature (A.B.), History (A.B.), Comparative Literature (A.B.), Cinema and Media Studies (A.B.) ve Theater and Performance Studies (A.B.)",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kuruma genel başvuru; bu programlar QS profilinde BA programları olarak listeleniyor: English Language and Literature, History, Comparative Literature, Cinema and Media Studies, Theater and Performance Studies",
+        "Kolej, Core Curriculum ile beşeri bilimleri tüm öğrenciler için zorunlu çekirdek derslerin parçası yapıyor (Kolej sayfası)",
+        "Portfolyo şartı varsa UNVERIFIED"
+      ],
+      "official_program_url": "https://college.uchicago.edu/academics/programs-study"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (holistik değerlendirme; uluslararası adaylar için gerekli materyaller ve son tarihler ABD'li adaylarla aynı — resmi International Applicants sayfası)",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "hayır (UNVERIFIED — Türkiye'ye özgü diploma tablosu bu turda ayrıca doğrulanamadı; resmi sayfa uluslararası adaylarda foundation şartından söz etmiyor)",
+    "minimum_gpa_percent": null,
+    "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri bağlamı) ile doğrudan başvuru: resmi sayfaya göre uluslararası adaylar birinci sınıf adaylarıyla aynı materyalleri ve aynı son tarihleri izliyor. Transkript İngilizce değilse onaylı (certified) çeviri ve not ölçeği (grading scale) isteniyor. Resmi transkript veya self-submitted transkript kabul ediliyor. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional (UNVERIFIED kredi tablosu; AP zorunlu değil — SAT/ACT bile zorunlu olmadığından AP kotası yok)",
+    "min_ap_count": "AP kotası yok (UNVERIFIED resmi beyan, ancak test-optional politikası AP'nin zorunlu olmadığını gösteriyor)",
+    "min_ap_scores": "UNVERIFIED",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "UNVERIFIED — AP Seminar/AP Research'ın çekirdek AP sayısına girip girmediği bu turda doğrulanamadı"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "UNVERIFIED: UChicago'ın AP kredi/muafiyet tablosu (hangi skorun hangi dersi) bu turda resmi sayfadan açılamadı; AP'ler genel akademik güç kanıtı olarak değerlendirilmeli, kesin lisans kredisi varsayılmamalıdır"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-OPTIONAL ('No Harm' Testing Policy): resmi Required Materials sayfasına göre SAT veya ACT göndermek isteğe bağlı ve kabul için gerekli değil; UChicago 'No Harm' politikası uyguluyor — skor göndermek adaya zarar vermiyor. Skor gönderecekler resmi veya self-reported skor paylaşabiliyor; kayıt yaptıranlardan resmi rapor istenmiyor (self-reported yeterli). Score Choice/superscore hesaplama adaya ait değil, skorlar alındığı gibi gönderiliyor. Test son tarihleri: EA için Ekim ACT / Kasım SAT skorları kabul ediliyor (sayfadaki Testing Deadlines bölümü)",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Özel giriş sınavı yok",
+        "modules_or_topics": "UChicago kendi özel giriş sınavını uygulamıyor; SAT/ACT test-optional",
+        "test_dates": "EA: Ekim ACT / Kasım SAT kabul; genel son tarihler başvuru planına göre (ED I/EA 2 Kasım, ED II/RD 4 Ocak)",
+        "applies_to_programs": "Tüm College lisans başvuruları (uluslararası dahil)"
+      }
+    ],
+    "interview_required": "hayır — zorunlu mülakat yok (resmi sayfada mülakat şartı belirtilmiyor; isteğe bağlı video profili ayrıca mevcut)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Zorunlu resmi minimum skor yayımlanmıyor: resmi International Applicants sayfasına göre öğrencilerden üstün İngilizce yeterliliği bekleniyor; öğrenciler herhangi bir İngilizce yeterlilik sınavından skor göndermeye davet ediliyor ancak başvurusunun başka yerlerinde İngilizce hâkimiyeti gösteriliyorsa resmî sınav skoru göndermek zorunlu değil. Skor gönderenler resmi veya self-reported skor paylaşabiliyor. QS profili üniversite kutusunda IELTS 7+ / TOEFL 100+ bilgisi veriyor ancak bunlar resmi kabul eşiği olarak teyit edilemedi",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": null,
+    "notes": "İngilizce eğitim veren özel Türk liseleri diploması bağlamında resmî sınav zorunlu olmadığından muafiyet belgesi gerekmiyor; ancak başvuruda İngilizce hâkimiyetinin gösterilmesi bekleniyor. UChicago kabul edilen öğrenciler için ESL programı sunmuyor (resmi sayfa). Lisansta yerel dil şartı yok."
+  },
+  "application_process": {
+    "portal": "Common Application veya Apply Coalition powered by Scoir (ikisi de eşit değerlendiriliyor) + University of Chicago Supplement; ayrıca UChicago Account oluşturuluyor",
+    "deadlines": [
+      {
+        "round": "Early Decision I (ED I) — bağlayıcı",
+        "date": "2 Kasım 2026 (site: APPLICATION DEADLINE Nov 2, 2026; DECISION Mid-December)",
+        "note": "Bağlayıcı erken karar; kesin kısıtlar resmi Application Plans sayfasından ayrıca teyit edilmelidir"
+      },
+      {
+        "round": "Early Action (EA) — bağlayıcı olmayan",
+        "date": "2 Kasım 2026 (DECISION Mid-December)",
+        "note": "EA uygulamasında Ekim ACT / Kasım SAT skorları kabul ediliyor"
+      },
+      {
+        "round": "Early Decision II (ED II) — bağlayıcı",
+        "date": "4 Ocak 2027 (DECISION Mid-February)",
+        "note": "UNVERIFIED kısıt detayları resmi sayfadan kontrol edilmelidir"
+      },
+      {
+        "round": "Regular Decision (RD)",
+        "date": "4 Ocak 2027 (DECISION Late March)",
+        "note": "Uluslararası adaylar için son tarihler tüm birinci sınıf adaylarıyla aynı (resmi International Applicants sayfası)"
+      },
+      {
+        "round": "Midyear Report",
+        "date": "1 Şubat (birinci dönem notlarıyla)",
+        "note": "Danışman Midyear Report gönderir; öğrenciler kendi ara dönem transkriptlerini de self-submit edebilir"
+      }
+    ],
+    "reference_letters_count": "2 öğretmen değerlendirmesi (akademik derslerden, kendisini iyi tanıyan öğretmenler) + okul danışmanından Secondary School Report (transkript ve okul profiliyle). Gerekirse üçüncü bir tavsiye (başka öğretmen, işveren, rol model vb.) eklenebiliyor",
+    "essays_or_personal_statement": "Common/Coalition kişisel statement + UChicago Supplement: (1) listedeki promptlardan birini seçen bir extended essay ve (2) neden UChicago'ya gelmek istediğinize dair kısa bir essay. Opsiyonel video profili de mevcut",
+    "portfolio_or_maker_supplement": "Maker Portfolio adlı ayrı kanal yok. İsteğe bağlı ek materyaller (Optional Materials sayfası): sanat/yaratıcı çalışma, araştırma veya diğer supplement'lar UChicago Account üzerinden gönderilebiliyor; opsiyonel video profili de sunuluyor",
+    "required_documents_checklist": [
+      "Common Application veya Coalition/Scoir başvurusu + UChicago Supplement (extended essay + why UChicago kısa essay)",
+      "Başvuru ücreti (ihtiyaç temelli yardım başvurusu yapanlardan ücret alınmıyor; otomatik ücret muafiyeti) veya fee waiver",
+      "Secondary School Report (danışman mektubu) + resmi transkript (veya self-submitted transkript); İngilizce dışındaki transkript için onaylı çeviri + not ölçeği",
+      "2 öğretmen değerlendirmesi (akademik derslerden)",
+      "Midyear Report (1 Şubat'a kadar)",
+      "İsteğe bağlı: SAT/ACT skorları (test-optional/No Harm), İngilizce yeterlilik skorları (resmi veya self-reported), sanat/araştırma supplement'ları, video profili",
+      "Mali yardım için (uluslararası): Student Financial Aid Worksheet + 2025 vergi belgeleri (İngilizce çeviri ve USD karşılığı) + varlık belgeleri — CSS Profile/FAFSA GÖNDERİLMİYOR"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-27 Bursar (College, flat-rate): çeyreklik harç 25.320 USD → yıllık (3 çeyrek) 75.960 USD. Çeyreklik ek ücretler: College Student Services Fee 559 + U-Pass 106 + Class Fee 240 = 905 USD/çeyrek (2.715 USD/yıl) + USHIP sağlık sigortası (tutarı bu turda panelde görünmedi — UNVERIFIED). Bursar sayfası ayrıca konut/yemek oranlarına ve Financial Aid COA sayfasına bağlıyor ancak Financial Aid COA sayfası bu turda metin olarak açılamadığı için resmi toplam COA UNVERIFIED bırakıldı",
+    "annual_tuition_eu": "AB ayrımı yok: College flat-rate harç (2026-27'de çeyreklik 25.320 USD) tüm öğrenciler için aynı",
+    "estimated_annual_living_cost": "Harç dışı doğrulanmış kalemler: çeyreklik ücretler 905 USD (yıllık 2.715) + USHIP (UNVERIFIED tutar) + konut/yemek (Bursar Housing/Dining Rates sayfaları — tutarlar bu turda alınamadı, UNVERIFIED) + kitap/kişisel tahminleri. Toplam COA resmi sayfadan bu turda alınamadığı için UNVERIFIED; yalnızca harç+ücret bileşenleri doğrudur (75.960 + 2.715 = 78.675 USD/yıl, USHIP ve yaşam hariç)",
+    "visa_blocked_account_or_proof": "UNVERIFIED — sayısal mali kanıt tutarı bu turda doğrulanamadı",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "UChicago need-based financial aid (uluslararası birinci sınıf öğrenciler için — loan-free, %100 demonstrated need)",
+        "coverage": "Resmi International Financial Aid sayfasına göre: kabul edilip yardım başvurusunda bulunan öğrencilere gösterilen ihtiyacın %100'ü loan-free paketle karşılanıyor; paket harç, yurt, sağlık sigortası, yemek planı ve kitap/kişisel gider tahminlerini kapsayan tam maliyet üzerinden hesaplanıyor. Son dört yılda uluslararası öğrencilere yaklaşık 20 milyon USD ihtiyaç bursu teklif edilmiş; yakın tarihli 35 milyon USD'lik bağış uluslararası yardımı güçlendirmiş. Kritik kural: uluslararası öğrenciler yardıma yalnızca kabul başvurusuyla birlikte başvurursa uygun; kabul kararı sonrası veya dört yıl içinde yardım başvurusu yapılamıyor. Uluslararası transfer adaylarına mali yardım yok",
+        "criteria": "Student Financial Aid Worksheet (ABD vatandaşı/daímî oturumcu olmayanlar için tek form; UChicago Account üzerinden online) + 2025 vergi belgeleri (ABD dışıysa ülke eşdeğeri, İngilizce çeviri ve USD karşılığı; vergi beyanı yoksa işveren yazısı veya düzenli maaş yatışlı banka ekstresi) + Asset Verification Form (hesap bakiyeleri, birincil konut dışı gayrimenkul değeri vb.). CSS Profile ve FAFSA gönderilmiyor; Certification of Finances formu başvuruyla verilmiyor",
+        "deadline": "Yardım niyeti kabul başvurusuyla birlikte (denetim notundaki takvim: ED I/EA için 15 Kasım, ED II için 15 Ocak, RD için 15 Şubat — Worksheet son tarihleri). NOT: Bu tarihler uluslararası yardım sayfasının bu turda okunan metninde ayrıca görünmedi (sayfa tarihler içermiyordu); denetim notundaki tarihler olarak işlendi ve canlı sayfadan ayrıca teyit edilmelidir. Kabul son tarihleri: ED I/EA 2 Kasım 2026, ED II/RD 4 Ocak 2027"
+      },
+      {
+        "name": "Merit scholarships (uluslararası adaylar dahil)",
+        "coverage": "Akademik/ders dışı başarı, liderlik ve topluma bağlılığı tanımak için uluslararası adaylara kısmi harç bursu (tek seferlik veya yenilenebilir yıllık) sunuluyor (resmi International Financial Aid sayfası; tutar ve kriter detayları bu turda UNVERIFIED)",
+        "criteria": "UNVERIFIED detaylar (merit sayfası ayrıca açılmalıdır)",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Profesyonel okullar (Booth, Law, Pritzker Medicine, Harris Public Policy) lisansüstü düzeydedir; College'dan bu okullara otomatik geçiş yok (uluslararası FAQ'da bu soru özellikle ele alınıyor).",
+  "fit_by_field": {
+    "cs_software": "Computer Science ve Data Science major'ları resmi Areas of Study listesinde; neredeyse 70 major/60 minor ve Core Curriculum çerçevesinde. Kesin derece unvanı UNVERIFIED.",
+    "core_engineering": "Molecular Engineering (B.S.) lisans yolu; geleneksel makine/elektrik/havacılık major'ları yok. Genel 'Engineering' başlığının statüsü UNVERIFIED.",
+    "design_3d_modeling": "Architectural Studies major'ı ve Visual Arts programı; endüstriyel ürün tasarımı major'ı yok. İsteğe bağlı sanat supplement'ı portaldan gönderilebiliyor; portfolyo zorunluluğu VARSA UNVERIFIED.",
+    "biomedical_bioeng": "Bağımsız biyomedikal/biyomühendislik lisans major'ı bu turda doğrulanamadı (UNVERIFIED/yok olarak değerlendirildi); biyoloji ve moleküler mühendislik kesişimi ile pre-professional hazırlık yolları mevcut.",
+    "molecular_compbio": "Biological Sciences (A.B.), Biological Chemistry (B.S.) ve Cellular and Molecular Biology specialization'ı; Computational Neuroscience gibi kesişimler de resmi listede geçiyor.",
+    "medicine_health": "Doğrudan lisans tıp/di.../eczacılık yok; Pritzker School of Medicine lisansüstü düzeydedir. College, pre-professional hazırlık alanları sunuyor; Biological Sciences üzerinden pre-med yolu yürütülebilir ancak bu lisans tıp kabulü değildir.",
+    "econ_business_finance": "Economics (A.B.) güçlü lisans yolu; Booth lisansüstü. Doğrudan lisans işletme major'ı doğrulanamadı ('Business' başlığının statüsü UNVERIFIED).",
+    "law_ir_politics": "Political Science (A.B.), Public Policy Studies (A.B.) ve Law, Letters, and Society (A.B.) — hukukla kesişen disiplinlerarası lisans yolu; JD lisansüstü.",
+    "psychology_cogsci": "Psychology major'ı ve Cognitive Science (resmi listede); Comparative Human Development gibi komşu alanlar da mevcut. Psychology tekil detayları UNVERIFIED.",
+    "humanities_arts_media": "English Language and Literature, History, Comparative Literature, Cinema and Media Studies, Theater and Performance Studies (tümü QS profilinde BA programı); Core Curriculum beşeri bilimleri tüm öğrenciler için çekirdek yapıyor."
+  },
+  "general_notes": {
+    "advantages": [
+      "Test-optional + 'No Harm' politikası: SAT/ACT zorunlu değil; skor göndermek adaya zarar vermiyor, self-reported skor yeterli",
+      "İngilizce yeterlilik sınavı zorunlu değil: yeterlilik başvurunun başka yerinden gösterilebiliyorsa resmî skor gerekmiyor; self-reported skor kabul ediliyor",
+      "Uluslararası yardımı: kabul + başvuru anında yardım talebi varsa %100 demonstrated need, loan-free paket; merit bursları da uluslararası adaylara açık. Son dört yılda ~20M USD, 35M USD'lik yeni bağış",
+      "Başvuru ücreti, ihtiyaç temelli yardım başvurusu yapanlardan alınmıyor (otomatik muafiyet)",
+      "EA bağlayıcı değil; ED I/ED II seçenekleri de mevcut. Aynı son tarihler uluslararası adaylar için de geçerli",
+      "69 major + Core Curriculum: ekonomi, siyaset, psikoloji, beşeri bilimler ve moleküler bilimlerin tamamı aynı College çatısı altında"
+    ],
+    "risks_and_traps": [
+      "Yardım başvuru anına bağlı: uluslararası öğrenci kabulle birlikte yardım başvurusu yapmadıysa sonradan (kabul sonrası veya dört yıl içinde) yardım alamıyor — bu kritik takvim tuzağıdır; ayrıca uluslararası transfer adaylarına hiç yardım yok",
+      "CSS Profile/FAFSA gönderilmiyor: uluslararası adaylar yalnızca Student Financial Aid Worksheet + 2025 vergi belgeleri (çeviri + USD) + varlık formunu UChicago Account üzerinden veriyor; yanlış form göndermek süreci geciktirebilir",
+      "Need-blind durumu: resmi uluslararası yardım sayfası %100 need karşılama taahhüdü veriyor ancak kabulün mali durumdan bağımsız (need-blind) olduğunu bu turda açıkça doğrulamadık; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı ve bu başlık verification_gaps'e yazıldı — başvuru öncesi resmi Financial Overview sayfasından teyit edilmelidir",
+      "ED I ve ED II bağlayıcıdır: aynı dönemde başka okula ED yapılamaz; EA bağlayıcı değildir ancak EA stratejisi erken tur kısıtlarıyla birlikte planlanmalıdır",
+      "Harç/yurt tutarları bu turda resmi tablodan alınamadı (UNVERIFIED); burs olmadan maliyet yüksek varsayılmalıdır",
+      "Geleneksel mühendislik ve ürün tasarımı lisans major'ları yok: mühendislik Molecular Engineering, tasarım Architectural Studies/Visual Arts üzerinden dolaylı sağlanıyor",
+      "ESL/conditional acceptance programı yok: İngilizce yeterliliği kabul anında yeterli görülmelidir"
+    ],
+    "rk_l11_l12_course_advice": "10 alanı eşit açık tutmak için: (1) Ders programı: L11-L12'de matematik (calculus dahil), fizik, kimya, biyoloji ve bilgisayar bilimi dengesi CS/moleküler/mühendislik alanlarını açık tutar; ekonomi/siyaset/psikoloji için yazma, tarih ve sosyal bilimler ağırlığı dengelenmelidir. AP'ler UChicago'da zorunlu değil ve test-optional politika nedeniyle AP kotası yok; AP yükü genel akademik güç için planlanmalı, kredi tablosu UNVERIFIED olduğu için kesin muafiyet varsayılmamalıdır. AP Calculus BC ekonomi/nicel alanlar için faydalı hazırlıktır ancak resmi zorunluluk olarak bu turda doğrulanmadı. (2) Testler: SAT/ACT isteğe bağlı (No Harm); gönderilirse self-reported yeterli. İngilizce: resmî TOEFL/IELTS zorunlu değil — İngilizce eğitim veren özel Türk liseleri bağlamında yeterlilik başvurudan gösterilebilir; yine de güçlü bir skor adayı destekleyebilir. (3) Tasarım/Sanat: portfolyo zorunluluğu varsa UNVERIFIED; sanat supplement'ı isteğe bağlı olarak portaldan gönderilebiliyor. (4) Finans: yardım yalnızca başvuru anında talep edilebiliyor — Student Financial Aid Worksheet + 2025 vergi belgeleri (İngilizce çeviri/USD) kabul başvurusu son tarihiyle birlikte verilmelidir; CSS Profile GÖNDERİLMEZ. Erken tur: ED bağlayıcıdır, EA bağlayıcı değildir; EA 2 Kasım / RD 4 Ocak takvimiyle planlanmalıdır."
+  },
+  "verification_gaps": [
+    "2026-27 College harcı Bursar'dan doğrulandı (çeyreklik 25.320 USD flat-rate = yıllık 75.960 USD + çeyreklik ücretler 905 USD); ancak USHIP tutarı, konut/yemek oranları ve Financial Aid resmi COA toplamı bu turda metin olarak açılamadığı için toplam COA UNVERIFIED",
+    "Need-blind/need-aware ayrımı: resmi uluslararası yardım sayfası %100 demonstrated need (loan-free) taahhüdü veriyor ancak kabulün yardımdan bağımsız olduğunu açıkça belirtmiyor; dosyada need_blind_for_internationals=false ihtiyatlı değeri kullanıldı",
+    "QS by Subject 2026 mühendislik/CS sıralaması bu turda doğrulanmadı (UNVERIFIED); QS genel sıralama 2026 #13 QS profilinden alındı",
+    "AP kredi/muafiyet tablosu, AP Calculus AB/BC kabulü ve AP Seminar/Research sayımı resmi sayfadan doğrulanamadı (UNVERIFIED)",
+    "Computer Science/Data Science'ın kesin derece unvanı (A.B./B.S.), 'Business' ve genel 'Engineering' başlıklarının statüsü ile Psychology tekil sayfası bu turda doğrulanamadı",
+    "ED I/ED II kısıt detayları ve merit burs tutar/kriter detayları resmi sayfalardan bu turda tam alınamadı",
+    "İngilizce yeterlilik için resmi minimum skor yayımlanmıyor; QS profilindeki IELTS 7+/TOEFL 100+ bilgileri resmi eşik olarak teyit edilmedi",
+    "Biyomedikal mühendisliği bağımsız lisans major'ı bulunamadı; bu alanda programs[]'a kayıt girilmedi, eksiklik fit_by_field içinde belirtildi",
+    "AP kredi tablosu: collegecatalog.uchicago.edu alt alanı bu turda bağlantı reddi verdi (tarayıcı+webfetch); tablo açılamadığı için AP kredi detayları UNVERIFIED bırakıldı — AP'ler yalnızca isteğe bağlı kanıt olarak işlendi",
+    "Uluslararası yardım Worksheet son tarihleri (ED I/EA 15 Kasım, ED II 15 Ocak, RD 15 Şubat) denetim notundan işlendi; okunan resmi sayfa metninde tarihler yer almadığı için canlı teyit UNVERIFIED"
+  ],
+  "source_urls": [
+    "https://college.uchicago.edu/",
+    "https://college.uchicago.edu/academics/programs-study",
+    "https://collegeadmissions.uchicago.edu/apply/",
+    "https://collegeadmissions.uchicago.edu/apply/application/",
+    "https://collegeadmissions.uchicago.edu/apply/application/required-materials/",
+    "https://collegeadmissions.uchicago.edu/apply/application/optional-materials/",
+    "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+    "https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/",
+    "https://collegeadmissions.uchicago.edu/apply/application/required-materials/#no-harm-testing",
+    "https://collegeadmissions.uchicago.edu/academics/areas-of-study/",
+    "https://www.topuniversities.com/universities/university-chicago",
+    "https://bursar.uchicago.edu/tuition-and-fees/tuition-and-fees-2026-27/tuition-and-fees-2026-27-college",
+    "https://bursar.uchicago.edu/tuition-and-fees/tuition-and-fees-2026-27",
+    "https://cs.uchicago.edu/",
+    "https://pme.uchicago.edu/",
+    "https://economics.uchicago.edu/",
+    "https://psychology.uchicago.edu/",
+    "https://collegeadmissions.uchicago.edu/financial-support/financial-overview/"
+  ],
+  "verified_date": "2026-12-21"
+}
