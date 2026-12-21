@@ -1,0 +1,501 @@
+{
+  "id": "eu_uppsala",
+  "university_name": "Uppsala University",
+  "country": "İsveç",
+  "region": "EU",
+  "official_domain": "uu.se",
+  "academic_year_checked": "2027-2028 akademik yılı (Güz 2027 uluslararası başvuru döngüsü; 2026-2027 karşılaştırmalı ücret ve mevzuat verileriyle)",
+  "qs_2026_overall": "#93 dünya (QS World University Rankings 2026; uu.se resmî duyurusu 19 Haziran 2025). Güncel QS World University Rankings 2027: #87 dünya, İsveç 3.'sü (Lund #71, KTH #82; uu.se 18 Haziran 2026).",
+  "qs_2026_engineering_or_subject": "Pharmacy & Pharmacology #24 dünya (uu.se Eczacılık Fakültesi resmî duyurusu, 13 Nisan 2026; bir önceki yıl #47'den 23 sıra yükselme; not: duyuru metninde QS sürüm yılı etiketi 2025/2026 olarak karışık geçtiğinden diğer tekil alan sıralamaları için UNVERIFIED). Diğer güncel resmî sıralamalar (uu.se/en/about-uu/rankings): ARWU/Shanghai 2026 #94, THE World University Rankings 2027 #133 (İsveç 4.; 1 Ekim 2026), QS Sustainability 2026 #26 (önceki yıl #32; çevre araştırmaları ve sağlık/refah alt göstergelerinde #6), ARTU 2025 #81, Leiden 2025 #451 (PP top 10%).",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Game Design and Programming",
+      "ucas_or_program_code": "HSP1K / UU-K5370",
+      "degree_type": "BA (Bachelor of Arts, major: Game Design)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; çalışma dönemi: 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı: İleri düzey matematik (İsveç yeni sisteminde matematik fortsättning, nivå 1c / eski Matematik 3c dengi) + genel lisans giriş şartları",
+        "İngilizce: English level 2 / English 6 (IELTS Academic 6.5 / alt 5.5; TOEFL iBT 21 Ocak 2026 sonrası yeni ölçek 4.5 / alt 4.0 veya eski 90 / W20; Cambridge C1 180)",
+        "Seçim: Tamamlanmış lise mezuniyet notları (ücretli ve ücretsiz öğrenciler farklı seçim gruplarında yarışır); portfolyo/mülakat yoktur",
+        "Güz 2027 AB-dışı harç: SEK 75,000/dönem (SEK 150,000/yıl), toplam SEK 450,000 — Güz 2026'ya göre +%19,05 artış (Güz 2026: SEK 63,000/dönem, toplam SEK 378,000)"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-programming"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Game Design and Graphics",
+      "ucas_or_program_code": "HSG1K / UU-K5365",
+      "degree_type": "BA (Bachelor of Arts, major: Game Design)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı: Orta düzey matematik (İsveç yeni sisteminde matematik, nivå 2a/2b/2c / eski Matematik 2a/2b/2c dengi) + genel giriş şartları",
+        "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+        "Seçim: Tamamlanmış lise notları (portfolyo zorunluluğu belirtilmemiştir)",
+        "Güz 2027 AB-dışı harç: SEK 75,000/dönem (SEK 150,000/yıl), toplam SEK 450,000 (Güz 2026: SEK 63,000/dönem, toplam SEK 378,000)"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-graphics"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Game Design and Level Design",
+      "ucas_or_program_code": "HLD1K / UU-K5367",
+      "degree_type": "BA (Bachelor of Arts, major: Game Design)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı: Orta düzey matematik (nivå 2a/2b/2c) + genel giriş şartları",
+        "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+        "Seçim: Tamamlanmış lise notları (portfolyo zorunluluğu belirtilmemiştir)",
+        "Güz 2027 AB-dışı harç: SEK 75,000/dönem (SEK 150,000/yıl), toplam SEK 450,000 (Güz 2026: SEK 63,000/dönem, toplam SEK 378,000)"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-level-design"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Game Design and Project Management",
+      "ucas_or_program_code": "HSL1K / UU-K5375",
+      "degree_type": "BA (Bachelor of Arts, major: Game Design)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; oyun üretimi ve proje yönetimi odağı (klasik Ekonomi/Finans lisansı değildir)",
+        "Özel giriş şartı: Orta düzey matematik (nivå 2a/2b/2c) + genel giriş şartları",
+        "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+        "Güz 2027 AB-dışı harç: SEK 75,000/dönem (SEK 150,000/yıl), toplam SEK 450,000 (Güz 2026: SEK 63,000/dönem, toplam SEK 378,000)"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-project-management"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Energy Transition – Sustainability and Leadership",
+      "ucas_or_program_code": "TEO1K / UU-K1810",
+      "degree_type": "BSc (Bachelor of Science, major: Sustainable Energy Transition)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartları: İleri düzey matematik (fortsättning nivå 1b veya 1c), orta düzey fen bilimleri (naturkunskap nivå 2) ve temel düzey sosyal bilimler (samhällskunskap nivå 1b veya 1a2)",
+        "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+        "Güz 2026 ve Güz 2027 AB-dışı harç: SEK 82,500/dönem (SEK 165,000/yıl), toplam SEK 495,000 (en pahalı İngilizce lisans)"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-energy-transition-sustainability-and-leadership"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Leadership – Quality Management – Improvement",
+      "ucas_or_program_code": "TKV1K / UU-K1460",
+      "degree_type": "BSc (Bachelor of Science, major: Industrial Engineering and Management)",
+      "duration_years": 3,
+      "language": "İngilizce (İsveççe çevrimiçi versiyonu da mevcuttur)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; ana dal resmî olarak Industrial Engineering and Management (Endüstri Mühendisliği ve Yönetimi)",
+        "Özel giriş şartı: İleri düzey matematik (fortsättning nivå 1b veya 1c) + genel giriş şartları",
+        "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+        "Güz 2026 ve Güz 2027 AB-dışı harç: SEK 75,000/dönem (SEK 150,000/yıl), toplam SEK 450,000"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-leadership-quality-management-improvement"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Egyptology",
+      "ucas_or_program_code": "HEG1K / UU-K5010",
+      "degree_type": "BA (Bachelor of Arts, major: Egyptology)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Uppsala ana kampüs — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartları: Temel düzey tarih (historia nivå 1b veya 1a2) ve temel düzey sosyal bilimler (samhällskunskap nivå 1b veya 1a2)",
+        "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+        "Güz 2026 ve Güz 2027 AB-dışı harç: SEK 49,500/dönem (SEK 99,000/yıl), toplam SEK 297,000"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-egyptology"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Holocaust and Genocide Studies",
+      "ucas_or_program_code": "HFF1K / UU-K5067",
+      "degree_type": "BA (Bachelor of Arts, major: Holocaust and Genocide Studies)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Uppsala ana kampüs — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; insan hakları, kitlesel şiddet ve uluslararası tarih/siyaset odaklı disiplinlerarası program",
+        "Özel ders şartı yok (yalnız genel giriş şartları + English level 2 / English 6)",
+        "Güz 2026 ve Güz 2027 AB-dışı harç: SEK 49,500/dönem (SEK 99,000/yıl), toplam SEK 297,000"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-holocaust-and-genocide-studies"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Theoretical Philosophy",
+      "ucas_or_program_code": "HTF1K / UU-K5045",
+      "degree_type": "BA (Bachelor of Arts, major: Theoretical Philosophy)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Uppsala ana kampüs — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; Güz 2027 başlangıçlı yeni açılım (30 Ağustos 2027 – 9 Haziran 2030)",
+        "Özel ders şartı yok (yalnız genel giriş şartları + English level 2 / English 6)",
+        "Seçim: Tamamlanmış lise notları (%66) + İsveççe SweSAT / Högskoleprovet (%34); İsveç dışında mezun olup SweSAT almayan adaylar lise notlarıyla değerlendirilir",
+        "Güz 2027 AB-dışı harç: SEK 49,500/dönem (SEK 99,000/yıl), toplam SEK 297,000"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-theoretical-philosophy"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Bachelor's Programme in Computer Science",
+      "ucas_or_program_code": "TDV1K",
+      "degree_type": "BSc (180 credits)",
+      "duration_years": 3,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — uluslararası İngilizce CS lisansı Uppsala'da YOKTUR; İsveççe yeterliği (örn. TISUS / İsveç lisesi İsveççe 3) gerekir",
+        "İngilizce lisans alternatifi yalnız Game Design and Programming (Campus Gotland) programıdır"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-computer-science"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Bachelor's Programme in Mechanical Engineering",
+      "ucas_or_program_code": "TMA1Y",
+      "degree_type": "BSc (Högskoleingenjör, 180 credits)",
+      "duration_years": 3,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — klasik çekirdek mühendislik lisansları (Makine vb.) İsveççe yürütülür; İngilizce lisans düzeyinde en yakın mühendislik programları Campus Gotland'daki Industrial Engineering & Management (Leadership–Quality–Improvement) ve Sustainable Energy Transition'dır"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-mechanical-engineering"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Bachelor's Programme in Biomedical Engineering",
+      "ucas_or_program_code": "TME1Y",
+      "degree_type": "BSc (Högskoleingenjör, 180 credits)",
+      "duration_years": 3,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — İngilizce biyomedikal mühendislik lisansı Uppsala'da YOKTUR"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-biomedical-engineering"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedicine Programme",
+      "ucas_or_program_code": "MBN1K",
+      "degree_type": "BSc (180 credits)",
+      "duration_years": 3,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — İngilizce biyomedikal bilimler yalnız yüksek lisans (MSc Biomedicine) düzeyinde sunulur"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/biomedicine-programme"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Bachelor's Programme in Biology/Molecular Biology",
+      "ucas_or_program_code": "TBM1K",
+      "degree_type": "BSc (180 credits)",
+      "duration_years": 3,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — Uppsala'da temel fen bilimleri (Biyoloji, Moleküler Biyoloji, Kimya vb.) lisansları İsveççedir"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-biology"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine Programme (Läkarprogrammet)",
+      "ucas_or_program_code": "MLA2Y",
+      "degree_type": "Professional Degree (360 credits)",
+      "duration_years": 6,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — klinik staj ve hasta iletişimi nedeniyle ileri İsveççe zorunludur; İngilizce Tıp programı YOKTUR"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/medicine-programme"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Bachelor of Science Programme in Pharmacy",
+      "ucas_or_program_code": "FRC1Y",
+      "degree_type": "BSc (180 credits)",
+      "duration_years": 3,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — İsveç'in tek Eczacılık Fakültesi (QS Pharmacy & Pharmacology #24 dünya); İngilizce lisans yoktur"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-pharmacy"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Master of Science Programme in Pharmacy (Apotekarprogrammet)",
+      "ucas_or_program_code": "FAO2Y",
+      "degree_type": "Integrated Professional Degree (300 credits)",
+      "duration_years": 5,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — 5 yıllık bütünleşik eczacılık programı"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/masters-programme-pharmacy"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Bachelor's Programme in Business and Economics",
+      "ucas_or_program_code": "SEK1K",
+      "degree_type": "BSc (180 credits)",
+      "duration_years": 3,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — klasik Ekonomi ve İşletme lisansı İsveççe yürütülür; İngilizce lisans düzeyinde işletme/yönetim odaklı en yakın seçenekler Game Design and Project Management ile Industrial Engineering & Management (Leadership–Quality–Improvement) programlarıdır"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-business-and-economics"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law Programme (Juristprogrammet)",
+      "ucas_or_program_code": null,
+      "degree_type": "Professional Degree (270 credits)",
+      "duration_years": 4.5,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — İsveç mevzuatına dayalı 4,5 yıllık hukuk eğitimi; İngilizce LLB programı YOKTUR"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/law-programme"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology Programme (Psykologprogrammet)",
+      "ucas_or_program_code": "SPS2Y",
+      "degree_type": "Professional Degree (300 credits)",
+      "duration_years": 5,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eğitim dili İSVEÇÇE — klinik uygulama ve psikolog lisansı için İsveççe zorunludur; Uppsala'da İngilizce Psikoloji lisansı YOKTUR"
+      ],
+      "official_program_url": "https://www.uu.se/en/study/programme/psychology-programme"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes_after_graduation_no_final_year_conditional",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "not_required_for_general_entry",
+    "minimum_gpa_percent": null,
+    "details": "Resmî UniversityAdmissions.se Türkiye lisans sayfasına göre (güncelleme: 6 Ekim 2026), tamamlanmış Türk Lise Diploması (Lise/Lisesi Diploması, Devlet Lise Diploması, Anadolu Lisesi Diploması, Devlet Teknik/Meslek Lisesi Diploması) ve tüm yılları kapsayan final transkripti GENEL giriş şartını doğrudan karşılar; YKS yerleştirme belgesi istenmez. KRİTİK KISIT (KOŞULLU KABUL YOK!): Uppsala University resmî başvuru kılavuzu ve giriş şartları sayfalarında açıkça 'students who are in their last year of upper secondary studies are not able to apply for a Bachelor's programme at Uppsala University' ve 'You cannot apply until you have completed your upper secondary (high school) studies. You must submit an official transcript and your Certificate of Graduation/Diploma by the document deadline 1 February' denilmektedir. Dolayısıyla L12'de okuyan (Haziran'da mezun olacak) bir aday 15 Ocak 2027 / 1 Şubat 2027 belgeli Güz 2027 uluslararası turuna BAŞVURAMAZ; mezuniyet sonrası bir sonraki döngüde (ör. Güz 2028) başvurabilir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_used_for_specific_subject_prerequisites",
+    "min_ap_count": "Sabit zorunlu AP adedi yoktur (Türk Lise Diploması genel şartı tek başına karşılar; AP yalnız program-özel İsveç lise dersi denkliklerini karşılamak için kullanılır)",
+    "min_ap_scores": "3 (College Board AP sınavı ile özel ders denkliği aranırken minimum 3/5 — universityadmissions.se ABD tablosu)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Game Design & Programming (EN): ileri düzey matematik (matematik fortsättning nivå 1c) gerekir — UA ABD AP tablosunda AP Calculus AB veya BC (min 3/5) matematik 5 / fördjupning nivå 1 denkliğini dahi aşarak güçlü karşılık verir; AP Pre-calculus matematik 3b (fortsättning nivå 1b) olarak eşlenir."
+      ],
+      "core_engineering": [
+        "Energy Transition (EN): ileri matematik (1b/1c) + orta düzey fen (naturkunskap nivå 2 — AP Environmental Science veya son 3 yılda biyoloji/kimya/fizikten 2'si) + temel sosyal bilimler (1b/1a2)",
+        "Leadership–Quality–Improvement (EN): ileri matematik (fortsättning nivå 1b/1c)"
+      ],
+      "design_3d_modeling": [
+        "Game Design & Graphics / Level Design (EN): orta düzey matematik (nivå 2a/2b/2c)"
+      ],
+      "biomedical_bioeng": [
+        "İngilizce lisans yok (Biomedical Engineering & Biomedicine İsveççe)"
+      ],
+      "molecular_compbio": [
+        "İngilizce lisans yok (Biology/Molecular Biology İsveççe)"
+      ],
+      "medicine_health": [
+        "İngilizce lisans yok (Medicine & Pharmacy İsveççe)"
+      ],
+      "econ_business_finance": [
+        "Game Design & Project Management (EN): orta düzey matematik (nivå 2a/2b/2c); klasik Business & Economics İsveççe"
+      ],
+      "law_ir_politics": [
+        "Holocaust & Genocide Studies (EN): özel ders şartı yok (yalnız genel giriş + İngilizce); Law İsveççe"
+      ],
+      "psychology_cogsci": [
+        "İngilizce lisans yok (Psychology İsveççe)"
+      ],
+      "humanities_arts_media": [
+        "Egyptology (EN): temel düzey tarih (1b/1a2) + temel sosyal bilimler (1b/1a2)",
+        "Theoretical Philosophy (EN): özel ders şartı yok (yalnız genel giriş + İngilizce)"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP dersleri genel kabul için zorunlu tutulmadığından ayrıca yayımlanmış bir 'yasaklı AP listesi' yoktur; ancak UniversityAdmissions.se ABD tablosu yalnız çekirdek akademik dersleri (Calculus AB/BC, Pre-calculus, Physics 1/2/C, Chemistry, Biology, Environmental Science, Comparative Gov & Politics, History, Modern Languages) eşler."
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "UniversityAdmissions.se'de College Board AP sınavları (min 3/5) 1. sınıf üniversite kredi/ders muafiyeti için değil, lisans programlarının özel lise dersi giriş şartlarını (ör. İsveç yeni Gy25 sistemindeki matematik fortsättning nivå 1b/1c, fysik 2, kemi 1/2, biologi 2, naturkunskap 2, samhällskunskap 2, historia 1b) karşılamak için kullanılır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT veya ACT İsveç merkezi kabul sisteminde (UniversityAdmissions.se) genel kabul veya not ortalaması sıralaması için kullanılmaz. Yalnız İsveççe yürütülen SweSAT (Högskoleprovet) bazı programlarda (ör. Theoretical Philosophy %34) İsveççe sınava girenler için ek sıralama kanalı sunar; uluslararası adaylar lise notlarıyla değerlendirilir.",
+    "subject_entrance_tests": [],
+    "interview_required": "Hayır. 9 İngilizce lisans programının tamamında seçim tamamlanmış lise mezuniyet notları üzerinden yapılır (Theoretical Philosophy'de İsveççe SweSAT alanlar için %34 ek kota); mülakat, motivasyon mektubu veya portfolyo istenmez."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İsveç genel lisans İngilizce şartı: English level 2 / English 6 (2025 Gy25 adlandırma reformuyla eski 'English 6', yeni 'English level 2' oldu). UniversityAdmissions.se onaylı eşikler: (1) IELTS Academic / IELTS Online / IELTS UKVI (Academic) / IELTS One Skill Retake (Academic): genel 6.5, hiçbir alt bölüm 5.5 altında değil (General Training ve IELTS Indicator kabul edilmez). (2) TOEFL iBT / Home Edition / Paper Edition: 21 Ocak 2026 ve sonrası sonuçlarda yeni 1–6 ölçeğinde toplam 4.5, hiçbir bölüm 4.0 altında değil; 20 Ocak 2026 ve öncesi sonuçlarda toplam 90, Yazma (Writing) min 20 (MyBest, ITP, Essentials kabul edilmez). (3) Cambridge: C1 Advanced (CAE) min 180 veya C2 Proficiency (CPE). (4) Pearson PTE Academic / Online: 62 (Yazma 61). (Not: İngilizce seviye 3 / English 7 isteyen yüksek lisans programları için IELTS 7.0/6.0, TOEFL yeni 5.0/4.5 veya eski 100/W20 gerekir.)",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "9 İngilizce lisans programı için İsveççe şartı yoktur. Ancak Tıp (Medicine), Eczacılık (Pharmacy), Hukuk (Law), Psikoloji (Psychology), Bilgisayar Bilimi (CS), Makine Mühendisliği, Biyomedikal Mühendislik, Biyomedisin, Biyoloji/Moleküler Biyoloji ve Ekonomi/İşletme lisanslarının TAMAMI İSVEÇÇE'dir ve ileri düzey İsveççe yeterliği (TISUS veya İsveç lise İsveççe 3 dengi) gerektirir.",
+    "notes": "Resmî UniversityAdmissions.se Türkiye sayfası açıktır: 'Upper secondary studies completed in this country do not meet the English requirement for studies in Sweden. Even if you studied English at your upper secondary school, it is not enough to give you eligibility in regard to English.' İngilizce eğitim veren özel Türk liselerinden mezun olmak muafiyet SAĞLAMAZ; onaylı İngilizce sınavı zorunludur. (ABD lisesini 4 yıl tam bitirenlerde English 6 muafiyeti vardır; ancak GED yalnız English 5 sayılır.)"
+  },
+  "application_process": {
+    "portal": "UniversityAdmissions.se (İsveç ulusal merkezi başvuru portalı — Uppsala'ya ayrıca belge gönderilmez). En fazla 8 lisans programı tercih sırasına göre dizilir (aynı anda en fazla 45 ECTS / 1 tam zamanlı lisans programından teklif alınabilir; tercih sırası kritiktir!). AB/EEA/İsviçre dışı vatandaşlar için dönem başına iade edilmeyen SEK 900 başvuru ücreti.",
+    "deadlines": [
+      { "round": "Güz 2027 Uluslararası Başvuru Açılışı", "date": "16 Ekim 2026", "note": "UniversityAdmissions.se portalı açılır" },
+      { "round": "Güz 2027 Başvuru ve Tercih Sıralama Son Tarihi", "date": "15 Ocak 2027", "note": "AB-dışı adaylar için kesin son tarih; geç başvurular burs hakkı doğurmaz ve çoğu lisans geç başvuru kabul etmez" },
+      { "round": "Başvuru Ücreti (SEK 900) ve Belgeler Son Tarihi", "date": "1 Şubat 2027", "note": "Lise diploması, final transkript, pasaport ve İngilizce sınav skorunun ulaşması gerekir (final sınıf öğrencileri başvuramaz!)" },
+      { "round": "Burs Başvuru Penceresi (yalnız uygun ülke vatandaşları)", "date": "16 Ocak – 1 Şubat 2027", "note": "1. sıraya Uppsala programı yazanlara 16 Ocak'ta bağlantı e-postası gider (T.C. vatandaşları lisans düzeyinde kurumsal UU burslarına uygun değildir)" },
+      { "round": "Kabul Sonuçları (Lisans)", "date": "8 Nisan 2027", "note": "Yüksek lisans sonuçları 1 Nisan 2027; uluslararası turda teklifi ayrıca 'kabul etme' adımı gerekmez" },
+      { "round": "Dönem Başlangıcı", "date": "30 Ağustos 2027", "note": "Güz 2027 – 9 Haziran 2030 (3 yıllık 180 ECTS lisanslar)" }
+    ],
+    "reference_letters_count": "İstenmez (lisans kabulü merkezi olarak lise mezuniyet notu + özel ders yeterliği + İngilizce üzerinden yapılır).",
+    "essays_or_personal_statement": "İstenmez (lisans kabulünde motivasyon mektubu değerlendirilmez).",
+    "portfolio_or_maker_supplement": "İstenmez (Game Design lisansları dahil 9 İngilizce lisansın program sayfalarında portfolyo şartı yoktur).",
+    "required_documents_checklist": [
+      "UniversityAdmissions.se hesabı, en fazla 8 tercihli ve doğru sıralanmış başvuru (son tarih: 15 Ocak 2027)",
+      "SEK 900 iade edilmeyen başvuru ücreti ödeme kanıtı (AB-dışı, son tarih: 1 Şubat 2027)",
+      "Geçerli pasaportun fotoğraflı ve kişisel bilgi sayfası taraması",
+      "Tamamlanmış Türk MEB Lise Diploması (orijinal Türkçe + onaylı/mühürlü İngilizce veya İsveççe çeviri; okul İngilizce düzenliyorsa yalnız İngilizce genellikle yeterlidir, gerekirse orijinal de istenebilir) — L12 ara transkriptle koşullu başvuru YAPILAMAZ",
+      "Tüm lise yıllarını kapsayan final transkripti (orijinal + resmî çeviri; isim ve doğum tarihi pasaportla birebir aynı olmalıdır)",
+      "İngilizce yeterlik belgesi: IELTS Academic/Online/One Skill Retake (6.5, alt ≥5.5) veya TOEFL iBT/Home (yeni 4.5, alt ≥4.0; eski 90, W≥20) veya Cambridge C1 (180) veya PTE Academic (62, W≥61) — çevrimiçi doğrulanabilir TRF/rapor",
+      "Varsa program-özel ders eksiklerini gösteren resmî College Board AP skor raporu (min 3/5) veya okul müfredatı",
+      "Varsa önceki üniversite transkriptleri (genel lise diplomasının yerine geçmez ama özel ders denkliklerini sağlayabilir)",
+      "Oturum izni aşaması (kabul sonrası): İlk dönem harç dekontu + Migrationsverket geçim kanıtı (SEK 10,656/ay, 2026 kuralı)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "Program bazlı AB/EEA/İsviçre dışı Güz 2027 resmî harçları (uu.se program sayfaları; dönemlik 2 taksit = 1 yıl): (1) Uppsala Beşeri Bilimler — Egyptology, Holocaust & Genocide Studies, Theoretical Philosophy: SEK 49,500/dönem = SEK 99,000/yıl (toplam 3 yıl SEK 297,000). (2) Campus Gotland — 4 Game Design programı (Programming, Graphics, Level Design, Project Management) ve Leadership–Quality Management–Improvement (Industrial Engineering & Management): SEK 75,000/dönem = SEK 150,000/yıl (toplam 3 yıl SEK 450,000). [ÖNEMLİ ARTIŞ: 4 Game Design programı Güz 2026'da SEK 63,000/dönem = SEK 126,000/yıl (toplam SEK 378,000) iken Güz 2027'de +%19,05 zamlanmıştır!] (3) Energy Transition – Sustainability and Leadership: SEK 82,500/dönem = SEK 165,000/yıl (toplam 3 yıl SEK 495,000). (Genel uu.se lisans harç bandı: SEK 49,500 – 90,000/dönem.)",
+    "annual_tuition_eu": "0 SEK (AB/EEA ve İsviçre vatandaşları için başvuru ücreti ve öğrenim ücreti tamamen ücretsizdir).",
+    "estimated_annual_living_cost": "Uppsala University resmî örnek aylık öğrenci bütçesi (uu.se/living-in-sweden/financing — enflasyon hariç eski taban): Konaklama SEK 4,000–6,500 + Yemek SEK 3,400 + Ulaşım SEK 500 + Mobil/İnternet SEK 300 + Giyim SEK 500 + Sosyal SEK 800 = Toplam SEK 9,500–11,600/ay (yıllık ~SEK 114,000–139,200). BÜYÜK AVANTAJ (KONUT GARANTİSİ!): AB-dışı ücret ödeyen öğrenciler (T.C. vatandaşları dahil), zamanında başvurup teklifi zamanında kabul etmeleri şartıyla Uppsala University Housing Office tarafından GARANTİLİ öğrenci yurdu odası hakkına sahiptir (kira öğrenciye aittir; AB/EEA öğrencilerine garanti yoktur!).",
+    "visa_blocked_account_or_proof": "Migrationsverket resmî geçim şartı (2026 başvuruları): en az SEK 10,656/ay (2025: SEK 10,584/ay) — 10 ay/yıl için ~SEK 106,560, 12 ay için ~SEK 127,872 (üniversite ücretsiz yemek/konut sağlarsa sırasıyla SEK 2,960 ve SEK 4,736/ay düşülebilir). 2027 resmi endeks tutarı henüz sitede yayımlanmamıştır (UNVERIFIED). KRİTİK ÇALIŞMA SAATİ DEĞİŞİKLİĞİ (11 Haziran 2026 yürürlük!): 11 Haziran 2026 ve sonrasında verilen lisans/yüksek lisans öğrenci oturum izinlerinde dönem içinde HAFTADA EN FAZLA 15 SAAT çalışma sınırı getirilmiştir (Haziran, Temmuz, Ağustos yaz aylarında ve zorunlu staj/araştırma/üniversite temsilciliği görevlerinde sınırsızdır). Not: uu.se'nin 12 Mayıs 2023 tarihli eski finans sayfasında hâlâ 'sınır yoktur' yazsa da güncel yasal bağlayıcı kural Migrationsverket'in 15 saat/hafta sınırıdır!",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Uppsala University Global Scholarship (YALNIZ YÜKSEK LİSANS!)",
+        "coverage": "Tam öğrenim ücreti muafiyeti (yaşam giderlerini kapsamaz; son derece rekabetçi — başvuranların yalnız ~%2'sine verilir)",
+        "criteria": "AB-dışı vatandaşlar (T.C. dahil) UYGUNDUR ANCAK YALNIZCA uluslararası YÜKSEK LİSANS (Master's) programları içindir; LİSANS (Bachelor's) öğrencileri BAŞVURAMAZ!",
+        "deadline": "16 Ocak – 1 Şubat 2027 (Yüksek lisans için; 1. sıra Uppsala olmalı)"
+      },
+      {
+        "name": "Anders Wall's Scholarship & Swedish Chamber of Commerce in Hong Kong Scholarship (Lisans)",
+        "coverage": "Tam harç (Anders Wall) / İlk dönem kısmi katkı (Hong Kong Chamber)",
+        "criteria": "T.C. vatandaşları UYGUN DEĞİLDİR (Anders Wall yalnız Afrika ülkeleri vatandaşlarına; Hong Kong Chamber yalnız Hong Kong SAR pasaport sahiplerine açıktır). Uppsala'da 21 Aralık 2026 güncel resmî lisans bursları sayfasına göre T.C. vatandaşlarının başvurabileceği başka kurumsal lisans bursu YOKTUR.",
+        "deadline": "16 Ocak – 1 Şubat 2027"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Uppsala University'de Tıp, Eczacılık (QS Pharmacy #24), Hukuk, Psikoloji, Bilgisayar Bilimi, Makine Mühendisliği, Biyomedikal Mühendislik, Biyomedisin, Biyoloji/Moleküler Biyoloji ve Ekonomi/İşletme lisansları İSVEÇÇE'dir; Liberal Arts lisansı yoktur ve Sustainable Management yalnız Yüksek Lisans (Master's) düzeyindedir. Buna karşılık yüksek lisans düzeyinde Uppsala çok geniş bir İngilizce portföye (ör. MSc Biomedicine, MSc Molecular Medicine, MSc Precision Medicine, MSc Sustainable Management, MSc Psychology, MSc Game Design vb.) ve AB-dışı T.C. vatandaşlarına açık tam harç kapsamlı Uppsala University Global Scholarship (%2 kabul oranlı!) imkânına sahiptir.",
+  "fit_by_field": {
+    "cs_software": "Klasik Computer Science lisansı İSVEÇÇE'dir (TDV1K). Tek İngilizce bilişim/kodlama odaklı lisans Campus Gotland'daki BA Game Design and Programming (HSP1K, ileri mat 1c gerekir, Güz 2027 SEK 150,000/yıl)'dir.",
+    "core_engineering": "Klasik Makine/EE mühendislikleri İSVEÇÇE'dir. İngilizce olarak Campus Gotland'da iki güçlü BSc vardır: Leadership – Quality Management – Improvement (ana dal: Industrial Engineering and Management, SEK 150,000/yıl) ve Energy Transition – Sustainability and Leadership (SEK 165,000/yıl).",
+    "design_3d_modeling": "Oyun/3B tasarım alanında Campus Gotland Avrupa'nın bilinen merkezlerindendir: BA Game Design and Graphics ve BA Game Design and Level Design (İngilizce, portfolyosuz, orta mat 2a/2b/2c, Güz 2027 SEK 150,000/yıl). Klasik Mimarlık/Endüstriyel Tasarım lisansı yoktur.",
+    "biomedical_bioeng": "Biomedical Engineering (TME1Y) ve Biomedicine (MBN1K) lisanslarının her ikisi de İSVEÇÇE'dir; İngilizce biyomedikal eğitim yalnız yüksek lisans (MSc Biomedicine vb.) düzeyindedir.",
+    "molecular_compbio": "Biology / Molecular Biology (TBM1K) ve diğer temel fen bilimleri lisansları İSVEÇÇE'dir; İngilizce lisans seçeneği yoktur.",
+    "medicine_health": "QS Pharmacy & Pharmacology #24 dünya başarısına rağmen Tıp (MLA2Y, 6 yıl), Eczacılık BSc (FRC1Y, 3 yıl) ve Bütünleşik Eczacılık (FAO2Y, 5 yıl) dahil tüm sağlık lisansları İSVEÇÇE'dir.",
+    "econ_business_finance": "Klasik Business and Economics lisansı (SEK1K) İSVEÇÇE'dir; Sustainable Management yalnız Master's düzeyindedir. İngilizce olarak oyun yönetimi odaklı Game Design and Project Management (SEK 150,000/yıl) veya endüstri mühendisliği/kalite yönetimi (Leadership–Quality–Improvement) vardır.",
+    "law_ir_politics": "Law Programme (4,5 yıl) İSVEÇÇE'dir. İngilizce tek yakın sosyal/tarihsel seçenek Uppsala ana kampüsteki BA Holocaust and Genocide Studies (SEK 99,000/yıl)'dir.",
+    "psychology_cogsci": "Psychology Programme (SPS2Y, 5 yıl) İSVEÇÇE'dir; İngilizce Psikoloji lisansı yoktur (MSc Psychology mevcuttur).",
+    "humanities_arts_media": "Uppsala ana kampüste çok uygun harçlı (SEK 99,000/yıl) 2 İngilizce beşeri lisans vardır: BA Egyptology (tarih + sosyal bilimler şartı) ve Güz 2027 yeni açılan BA Theoretical Philosophy (özel ders şartı yok). Liberal Arts lisansı mevcut değildir."
+  },
+  "general_notes": {
+    "advantages": [
+      "Dünya ilk 100 köklü araştırma üniversitesi: QS 2026 #93, QS 2027 #87 (İsveç 3.), ARWU 2026 #94, QS Sustainability 2026 #26; Pharmacy & Pharmacology #24",
+      "AB-dışı ücret ödeyen öğrencilere GARANTİLİ KONUT (Uppsala University Housing Office — Hollanda/Amsterdam konut krizine kıyasla büyük avantaj!)",
+      "Çok düşük beşeri lisans harcı (Uppsala ana kampüs: SEK 99,000/yıl ≈ €8,700–€9,000 düzeyinde; Campus Gotland SEK 150,000–165,000/yıl)",
+      "Türk Lise Diploması tek başına genel giriş şartını karşılar; YKS, SAT/ACT, mülakat, referans mektubu veya portfolyo istenmez",
+      "College Board AP sınavları (min 3/5) özel İsveç lise dersi denkliklerini (özellikle AP Calculus AB/BC → matematik 5) kolayca karşılar",
+      "IELTS Online, IELTS One Skill Retake ve TOEFL iBT Home Edition UniversityAdmissions.se tarafından kabul edilir"
+    ],
+    "risks_and_traps": [
+      "KOŞULLU KABUL YOK (EN BÜYÜK TUZAK!): L12 son sınıf öğrencileri Güz 2027 uluslararası turuna BAŞVURAMAZ; 1 Şubat 2027'ye kadar tamamlanmış lise diploması ve final transkripti zorunludur (1 yıl ara / gap year planı gerekir!)",
+      "ÇOK DAR İNGİLİZCE LİSANS YELPAZESİ: Yalnız 9 İngilizce lisans vardır (6'sı Visby/Gotland adası kampüsünde!). Tıp, Eczacılık, Hukuk, Psikoloji, CS, Makine/Biyomedikal Mühendislik, Biyoloji ve Ekonomi lisanslarının TAMAMI İSVEÇÇE'dir",
+      "LİSANS BURSU YOK (T.C. İÇİN): Uppsala University Global Scholarship YALNIZ YÜKSEK LİSANS içindir; lisans düzeyindeki 2 burs (Anders Wall ve Hong Kong Chamber) T.C. vatandaşlarına kapalıdır",
+      "GAME DESIGN +%19,05 HARÇ ZAMMI: 4 Game Design programı Güz 2026'da SEK 126,000/yıl (toplam 378,000) iken Güz 2027'de SEK 150,000/yıl (toplam 450,000)'e yükselmiştir",
+      "15 SAAT/HAFTA ÇALIŞMA SINIRI (11 Haziran 2026): Yeni İsveç mevzuatı dönem içinde lisans/YL öğrencilerini haftada max 15 saatle sınırlar (Haziran–Ağustos hariç); uu.se'nin 2023 tarihli eski sayfasındaki 'sınır yok' ifadesi güncelliğini yitirmiştir!",
+      "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liselerinden mezuniyet UniversityAdmissions.se'de English level 2/6 muafiyeti sağlamaz"
+    ],
+    "rk_l11_l12_course_advice": "Uppsala University hedefleyen adaylar için L11–L12 planı: (1) EN KRİTİK KURAL — mezuniyet sonrası 1 yıllık gap year/bekleme olmadan L12'den doğrudan Güz girişine başvurulamaz (1 Şubat'a kadar lise diploması şarttır); bu yüzden Uppsala'yı ya gap year planına ya da gelecekte tam harç burslu (Global Scholarship) İngilizce Yüksek Lisans (Master's) hedefine konumlandırın. (2) İngilizce lisans yalnız 9 adettir ve 6'sı Gotland adasındaki Visby kampüsündedir: Game Design (Programming, Graphics, Level Design, Project Mgmt), Energy Transition ve Leadership–Quality–Improvement (Industrial Engineering & Management). Uppsala ana kampüste yalnız Egyptology, Holocaust & Genocide Studies ve Theoretical Philosophy İngilizcedir. (3) Özel giriş şartları için AP stratejisi: Energy Transition, Leadership–Quality–Improvement ve Game Design & Programming için AP Calculus AB veya BC (min 3/5, hedef 4–5) ileri matematik şartını rahatlıkla karşılar; Energy Transition için ek olarak AP Environmental Science (veya 2 fen dersi) avantajlıdır. (4) İngilizce eğitim veren özel Türk liseleri muafiyet sağlamadığından IELTS Academic/Online (6.5, alt ≥5.5) veya TOEFL iBT (yeni 4.5, alt ≥4.0) skorunu başvuru öncesi hazır edin. (5) T.C. vatandaşları için lisans bursu bulunmadığından yıllık SEK 99,000–165,000 harç + SEK 10,656/ay geçim kanıtını (2026 bazı) tam finanse edin; dönem içi çalışma 11 Haziran 2026 sonrası haftada max 15 saatle sınırlıdır."
+  },
+  "verification_gaps": [
+    "QS World University Rankings by Subject 2026 için Eczacılık Fakültesi'nin 13 Nisan 2026 tarihli resmî haberinde Pharmacy & Pharmacology #24 olarak geçmekle birlikte aynı haber gövdesi 'QS 2025' ifadesini kullanarak sürüm yılı etiketini karıştırmıştır; diğer tekil alan sıralamaları (Engineering, Computer Science, Humanities vb.) uu.se resmî duyurularında bulunamadığından UNVERIFIED bırakılmıştır.",
+    "UniversityAdmissions.se resmî ABD/AP tablosunda AP Seminar ve AP Research (AP Capstone) açıkça listelenmemiştir; bu nedenle ap_seminar_research_counted 'UNVERIFIED' olarak işaretlenmiştir.",
+    "Türk Lise Diploması için Uppsala University'nin program bazında en son yerleşen minimum lise not ortalaması (merit rating / GPA cutoff) merkezi uluslararası seçim verilerinde yayımlanmamaktadır (minimum_gpa_percent: null).",
+    "Migrationsverket sayfasında 2026 başvuruları için aylık geçim kanıtı SEK 10,656/ay (2025: SEK 10,584/ay) olarak doğrulandı; 2027 başvuruları için güncellenmiş tutar henüz migrationsverket.se sayfasında yayımlanmamıştır.",
+    "uu.se/en/study/bachelors-studies/living-in-sweden/financing sayfası 12 Mayıs 2023 tarihli olup hâlâ çalışma saatlerinde sınır olmadığını yazmaktadır; ancak Migrationsverket'in güncel sayfası 11 Haziran 2026 itibarıyla dönem içi haftada 15 saat sınırını resmî olarak doğrulamıştır.",
+    "İsveççe yürütülen lisans programlarının (ör. CS, Makine Müh., Tıp, Eczacılık, Hukuk, Psikoloji, Ekonomi) AB-dışı harçları ve kesin son başvuru tarihleri bu İngilizce odaklı dosyada ayrı ayrı çekilmemiştir.",
+    "2026-2027 ve 2027-2028 verileri esas alınmıştır; sonraki başvuru döngülerinde harç, Migrationsverket geçim miktarı ve İngilizce lisans listesi yeniden teyit edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.uu.se/en/about-uu/rankings",
+    "https://www.uu.se/en/news/2025/2025-06-19-uppsala-university-in-the-worlds-top-100",
+    "https://www.uu.se/en/news/2026/2026-06-18-uppsala-university-climbs-international-rankings",
+    "https://www.uu.se/en/news/2026/2026-10-01-competition-growing-in-thes-world-rankings",
+    "https://www.uu.se/en/news/2026/2026-11-18-uppsala-university-climbing-in-sustainability-ranking",
+    "https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy/news/archive/uppsala-university-rises-to-24th-in-the-world-in-pharmacy-and-pharmacology",
+    "https://www.uu.se/en/study/bachelors-studies/bachelors-programmes",
+    "https://www.uu.se/en/study/search?type=Programmes&level=Bachelor%27s+level&language=English&semester=Autumn+2027",
+    "https://www.uu.se/en/study/bachelors-studies/application",
+    "https://www.uu.se/en/study/bachelors-studies/application/application-guide",
+    "https://www.uu.se/en/study/bachelors-studies/application/entry-requirements",
+    "https://www.uu.se/en/study/bachelors-studies/fees",
+    "https://www.uu.se/en/study/bachelors-studies/scholarships",
+    "https://www.uu.se/en/study/bachelors-studies/scholarships/uppsala-university-scholarships",
+    "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+    "https://www.uu.se/en/study/bachelors-studies/living-in-sweden/financing",
+    "https://www.uu.se/en/study/bachelors-studies/living-in-sweden/housing",
+    "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-programming",
+    "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-graphics",
+    "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-level-design",
+    "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-project-management",
+    "https://www.uu.se/en/study/programme/bachelors-programme-energy-transition-sustainability-and-leadership",
+    "https://www.uu.se/en/study/programme/bachelors-programme-leadership-quality-management-improvement",
+    "https://www.uu.se/en/study/programme/bachelors-programme-egyptology",
+    "https://www.uu.se/en/study/programme/bachelors-programme-holocaust-and-genocide-studies",
+    "https://www.uu.se/en/study/programme/bachelors-programme-theoretical-philosophy",
+    "https://www.uu.se/en/study/programme/bachelors-programme-computer-science",
+    "https://www.uu.se/en/study/programme/bachelors-programme-mechanical-engineering",
+    "https://www.uu.se/en/study/programme/bachelors-programme-biomedical-engineering",
+    "https://www.uu.se/en/study/programme/biomedicine-programme",
+    "https://www.uu.se/en/study/programme/bachelors-programme-biology",
+    "https://www.uu.se/en/study/programme/medicine-programme",
+    "https://www.uu.se/en/study/programme/bachelors-programme-pharmacy",
+    "https://www.uu.se/en/study/programme/masters-programme-pharmacy",
+    "https://www.uu.se/en/study/programme/bachelors-programme-business-and-economics",
+    "https://www.uu.se/en/study/programme/law-programme",
+    "https://www.uu.se/en/study/programme/psychology-programme",
+    "https://www.uu.se/en/study/programme/masters-programme-sustainable-management",
+    "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/turkey/",
+    "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/united-states-of-america/",
+    "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "https://www.universityadmissions.se/en/apply-to-bachelors/pay-your-application-fee-non-eu-eea-bachelors/",
+    "https://www.universityadmissions.se/en/apply-to-bachelors/rank-your-selections-bachelors/",
+    "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/who-is-required-to-pay-fees/",
+    "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+  ],
+  "verified_date": "2026-12-21"
+}

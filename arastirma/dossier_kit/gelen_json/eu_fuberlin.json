@@ -1,0 +1,590 @@
+{
+  "id": "eu_fuberlin",
+  "university_name": "Freie Universität Berlin (FU Berlin)",
+  "country": "Almanya",
+  "region": "EU",
+  "official_domain": "fu-berlin.de",
+  "academic_year_checked": "2026-2027 (WS 2026/27 & SS 2027 resmî verileri; 2027-2028 karşılaştırma notlarıyla)",
+  "qs_2026_overall": "#88 dünya (QS World University Rankings 2026 — FU Berlin resmî açıklaması, Almanya #4); QS World University Rankings 2027: #=98 dünya (Berlin #1, Almanya #4)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (FU Berlin resmî verileri: 33 alan listelendi, 16 alan dünya ilk 100'de): Arts & Humanities genel alanı #30 dünya (Almanya #2); Archaeology #22, History #24, Geography #29, Communication & Media Studies #30, Philosophy #34, Classics & Ancient History #35, Sociology #35 (Almanya #2), Modern Languages #38, Anthropology #45, English Language & Literature #48, Psychology #74, Biological Sciences #89, Law #99, Performing Arts 51-100, Veterinary Science 51-100. (Çekirdek mühendislik ve mimarlık fakültesi bulunmadığından bu alanlarda FU Berlin sıralaması yoktur.)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (Informatik)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "WS 2026/27 resmî NC tablosu: 86 kontenjan, 596 başvuru — 'alle gültigen Bewerbungen zugelassen' (tüm geçerli başvurular kabul edildi; sınırlama yıldan yıla değişebilir)",
+        "Eğitim dili ALMANCA: başvuru için C1 CEFR / TestDaF 4-4-3-3 / DSH-1; kayıt (Immatrikulation) için DSH-2 / TestDaF 4×4 / telc C1 Hochschule 'gut' / Goethe C2 / DSD II (tüm bölümler C1)",
+        "VPD (uni-assist) + FU Başvuru Portalı; AB-dışı öğrenim ücreti €0 (yalnız €376.80/dönem Semesterbeitrag)",
+        "Doğrudan HZB yoksa Studienkolleg Berlin T-Kurs (yalnız Kış dönemi, başvuru 1 Haziran – 15 Temmuz)"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/informatik_mono/index.html"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Digital Media and Technology (Medieninformatik)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "WS 2026/27 resmî NC tablosu: 20 kontenjan, 327 başvuru — AdH uygulanmaz; Leistung 2,3 | AB-dışı (Nicht-EU) taban notu: 4,0",
+        "Eğitim dili ALMANCA (kayıt için DSH-2 / TestDaF 4×4 veya eşdeğeri C1 Almanca şart); VPD (uni-assist) + FU Portalı"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/medieninformatik/index.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Bioinformatics (Bioinformatik)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Matematik, Bilgisayar Bilimi, Biyoloji, Kimya ve Biyokimya kesişimi (Charité ile bağlantılı disiplinlerarası içerik)",
+        "WS 2026/27 resmî NC tablosu: 45 kontenjan, 297 başvuru — AdH 38 puan, Leistung 1,5, Wartezeit 2 | AB-dışı (Nicht-EU) taban notu: 1,5 (çok seçici!)",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa M-Kurs"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/bioinformatik_mono/index.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology (Biologie)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Biological Sciences #89 dünya",
+        "WS 2026/27 resmî NC tablosu: 92 kontenjan, 906 başvuru — AdH 43 puan, Leistung 1,3, Wartezeit 5 | AB-dışı (Nicht-EU) taban notu: 3,6",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa M-Kurs"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/biologie_mono/index.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry (Biochemie)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "WS 2026/27 resmî NC tablosu: 44 kontenjan, 570 başvuru — AdH 47 puan, Leistung 1,1, Wartezeit 4 | AB-dışı (Nicht-EU) taban notu: 2,8",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa M-Kurs"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/biochemie_mono/index.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemistry (Chemie)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "WS 2026/27 resmî NC tablosu: 100 kontenjan, 225 başvuru — 'alle gültigen Bewerbungen zugelassen' (tüm geçerli başvurular kabul edildi)",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa T-Kurs"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/chemie_mono/index.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physics (Physik)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "WS 2026/27 resmî NC tablosu: 'keine Zulassungsbeschränkung' (kabul kısıtlaması/NC YOK)",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa T-Kurs"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/physik_mono/index.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Mathematics (Mathematik)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "WS 2026/27 resmî NC tablosu: 46 kontenjan, 158 başvuru — 'alle gültigen Bewerbungen zugelassen'",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa T-Kurs"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/mathematik_mono/index.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine (Humanmedizin — Charité – Universitätsmedizin Berlin)",
+      "ucas_or_program_code": "Modellstudiengang Medizin (Staatsexamen, 300 ECTS)",
+      "degree_type": "Staatsexamen",
+      "duration_years": 6.5,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Charité – Universitätsmedizin Berlin, FU Berlin ve HU Berlin'in ORTAK tıp fakültesidir (13 yarıyıl / 6,5 yıl, modüler Modellstudiengang Medizin; ~288 kontenjan/dönem; Kış ve Yaz dönemi girişi mevcut)",
+        "AB-dışı/EEA-dışı başvuru yolu: hochschulstart.de DEĞİL, doğrudan uni-assist e.V. üzerinden! (%5 AB-dışı uluslararası kontenjan / Ausländerquote)",
+        "Seçim kriteri: SADECE çevrilmiş HZB/diploma not ortalaması (eşitlikte kura/Losverfahren); TestAS, stajlar ve tavsiye mektupları Charité AB-dışı kotasında DİKKATE ALINMAZ!",
+        "KOŞULLU KABUL YOKTUR: DSH-2/DSH-3, TestDaF 4×4, telc C1 Hochschule ('gut'/'sehr gut'), Goethe C2, ÖSD C2 veya DSD II (tüm bölümler C1) başvuru son tarihine (15 Temmuz / 15 Ocak) kadar sunulmalıdır",
+        "Öğrenim ücreti: €0 (yalnız dönemlik kayıt/katkı ücreti); Studienkolleg gerekiyorsa M-Kurs"
+      ],
+      "official_program_url": "https://www.charite.de/en/teaching_learning/application_admission/medicine_dentistry_international/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Dentistry (Zahnmedizin — Charité – Universitätsmedizin Berlin)",
+      "ucas_or_program_code": "Staatsexamen (300 ECTS)",
+      "degree_type": "Staatsexamen",
+      "duration_years": 5.5,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Charité – Universitätsmedizin Berlin (FU & HU ortak fakültesi); 11 yarıyıl / 5,5 yıl; ~38 kontenjan/dönem (Kış ve Yaz dönemi girişi)",
+        "AB-dışı başvuru yolu: uni-assist e.V. (%5 AB-dışı kontenjan; yalnız diploma not ortalaması, eşitlikte kura; TestAS/staj/mektup dikkate alınmaz)",
+        "Koşullu kabul yoktur; C1 Almanca sertifikası son tarihe (15 Temmuz / 15 Ocak) kadar zorunludur; öğrenim ücreti €0"
+      ],
+      "official_program_url": "https://www.charite.de/en/teaching_learning/application_admission/medicine_dentistry_international/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Pharmacy (Pharmazie)",
+      "ucas_or_program_code": "Staatsexamen",
+      "degree_type": "Staatsexamen",
+      "duration_years": 4,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "8 yarıyıl (4 yıl); AB/Abitur adayları hochschulstart.de üzerinden başvurur (PhaST isteğe bağlı); AB-dışı adaylar VPD (uni-assist) + FU portalı üzerinden başvurur",
+        "WS 2026/27 resmî NC tablosu: 75 kontenjan, 3.214 başvuru — AB-dışı (Nicht-EU) taban notu: 1,2 (son derece seçici!)",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa M-Kurs"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/pharmazie_stex/index.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Veterinary Medicine (Veterinärmedizin)",
+      "ucas_or_program_code": "Staatsexamen (TAppV)",
+      "degree_type": "Staatsexamen",
+      "duration_years": 5.5,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Veterinary Science 51-100 dünya; 5 yıl 6 ay (11 yarıyıl, zorunlu staj ve sınavlar dahil)",
+        "WS 2026/27 resmî NC tablosu: 188 kontenjan, 4.953 başvuru — AB-dışı (Nicht-EU) taban notu: 2,1",
+        "AB/Abitur adayları hochschulstart.de (TMS isteğe bağlı); AB-dışı adaylar VPD + FU portalı; eğitim dili ALMANCA (C1)"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/veterinaermedizin_stex/index.html"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics (Volkswirtschaftslehre — VWL)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "WS 2026/27 resmî NC tablosu: 127 kontenjan, 917 başvuru — AdH 31 puan, Leistung 1,6, Wartezeit 2 | AB-dışı (Nicht-EU) taban notu: 3,3",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa W-Kurs; VPD (uni-assist) + FU portalı"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/volkswirtschaftslehre_mono/index.html"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Administration (Betriebswirtschaftslehre — BWL)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "WS 2026/27 resmî NC tablosu: 205 kontenjan, 2.747 başvuru — AdH 39 puan, Leistung 1,5, Wartezeit 4 | AB-dışı (Nicht-EU) taban notu: 3,7",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa W-Kurs; VPD (uni-assist) + FU portalı"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/betriebswirtschaftslehre_mono/index.html"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law — State Examination (Rechtswissenschaft — Erste juristische Prüfung)",
+      "ucas_or_program_code": "Staatsexamen",
+      "degree_type": "Staatsexamen",
+      "duration_years": 5,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Law #99 dünya; 10 yarıyıl (5 yıl); Alman hukuku ve Erste juristische Prüfung (ilk devlet sınavı) odaklı",
+        "WS 2026/27 resmî NC tablosu: 315 kontenjan, 1.979 başvuru — AdH 34 puan, Leistung 1,4, Wartezeit 2 | AB-dışı (Nicht-EU) taban notu: 4,0",
+        "Eğitim dili ALMANCA (hukuk terminolojisi nedeniyle çok yüksek C1+ akıcılık önerilir; kayıt için DSH-2 / TestDaF 4×4); Studienkolleg gerekiyorsa G-Kurs"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/rechtswissenschaft_erste_juristische_Pruefung/index.html"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science (Politikwissenschaft — Otto-Suhr-Institut)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Almanya'nın en köklü siyaset bilimi enstitülerinden Otto-Suhr-Institut (OSI) bünyesinde sunulur (siyasi sistemler, uluslararası ilişkiler, siyaset teorisi)",
+        "WS 2026/27 resmî NC tablosu: 128 kontenjan, 1.654 başvuru — AdH 48 puan, Leistung 1,0, Wartezeit 4 | AB-dışı (Nicht-EU) taban notu: 3,8",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa G-Kurs; VPD (uni-assist) + FU portalı"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/politik_mono/index.html"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology (Psychologie)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Psychology #74 dünya; FU Berlin'in EN REKABETÇİ lisanslarından biridir",
+        "WS 2026/27 resmî NC tablosu: 115 kontenjan, 3.227 başvuru — AdH 69 puan (%50 HZB notu + %50 BaPsy-DGPs testi), Leistung 1,0, Wartezeit 10 | AB-dışı (Nicht-EU) taban notu: 3,1",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa G-Kurs; VPD (uni-assist) + FU portalı"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/psychologie_mono/index.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "North American Studies (Mono-Bachelor — TEK TAMAMEN İNGİLİZCE LİSANS!)",
+      "ucas_or_program_code": "Mono-Bachelor (180 ECTS, JFKI)",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce (Almanca şartı YOK!)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "John F. Kennedy Institute for North American Studies (JFKI) — FU Berlin'in ALMANCA BİLMEYİ GEREKTİRMEYEN TEK lisans programıdır!",
+        "6 disiplin içinden 3 uzmanlık seçilir: History, Cultural Studies, Literary Studies, Political Science, Sociology, Economics; en az 1 yarıyıl zorunlu yurtdışı eğitim (ör. ABD/Kanada)",
+        "Program başlangıcı: YALNIZ Kış dönemi (son başvuru 15 Temmuz); WS 2026/27 resmî NC tablosu: 69 kontenjan, 148 başvuru — 'alle gültigen Bewerbungen zugelassen'",
+        "İngilizce C1 CEFR şart: IELTS Academic 7.0 (yazma min 6.0) / TOEFL iBT eski ölçek min 95 (yazma min 24) / Cambridge C1/C2 180 (yazma min 180) / PTE Academic 76 (yazma 76) veya FU Dil Merkezi sınavı"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/nordamerikastudien_mono/index.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Media and Communication Studies (Publizistik- und Kommunikationswissenschaft)",
+      "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach / 60 ECTS Modulangebot)",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Communication & Media Studies #30 dünya",
+        "WS 2026/27 resmî Kombi NC (Kernfach): 136 kontenjan, 1.249 başvuru — AdH 45 puan, Leistung 1,5, Wartezeit 8 | AB-dışı (Nicht-EU) taban notu: 2,3",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca); Kombi-Bachelor olarak bir yan alan (60 LP veya 2×30 LP) ile birleştirilir"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/publizistik_kommwiss_kombi/index.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film Studies (Filmwissenschaft)",
+      "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach / 60 ECTS Modulangebot)",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "WS 2026/27 resmî Kombi NC (Kernfach): 62 kontenjan, 407 başvuru — AdH 42 puan, Leistung 1,6, Wartezeit 4 | AB-dışı (Nicht-EU) taban notu: 2,6",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca)"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/filmwissenschaft_kombi/index.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Theater Studies (Theaterwissenschaft)",
+      "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach)",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Performing Arts 51-100 dünya",
+        "WS 2026/27 resmî Kombi NC: 'keine Zulassungsbeschränkung' (kabul kısıtlaması YOK)",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca)"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/theaterwissenschaft_kombi/index.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History (Geschichte)",
+      "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach)",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: History #24 dünya",
+        "WS 2026/27 resmî Kombi NC (Kernfach): 93 kontenjan, 306 başvuru — AdH 34 puan, Leistung 2,5, Wartezeit 2 | AB-dışı (Nicht-EU) taban notu: 3,0",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca)"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/geschichte_kombi/index.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Art History — Europe and America (Kunstgeschichte)",
+      "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach; Afrika ve Doğu Asya odakları da mevcut)",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "WS 2026/27 resmî Kombi NC: 'keine Zulassungsbeschränkung' (kabul kısıtlaması YOK)",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca)"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/kunstgeschichte_europa_amerika/index.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English Language and Literature (Englische Philologie)",
+      "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach / 60 ECTS Modulangebot)",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce ve Almanca (Almanca şartı VAR!)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: English Language & Literature #48 dünya",
+        "WS 2026/27 resmî Kombi NC (Kernfach): 29 kontenjan, 96 başvuru — AdH 28 puan, Leistung 2,5, Wartezeit 2 | AB-dışı (Nicht-EU) taban notu: 2,8",
+        "İngilizce B2.2 CEFR + kayıt için C1 Almanca birlikte gereklidir (tamamen İngilizce değildir!)"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/englische_philologie_kombi/index.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Philosophy (Philosophie)",
+      "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach)",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Philosophy #34 dünya",
+        "WS 2026/27 resmî Kombi NC (Kernfach): 58 kontenjan, 278 başvuru — AdH 38 puan, Leistung 1,8, Wartezeit 4 | AB-dışı (Nicht-EU) taban notu: 2,5",
+        "Eğitim dili ALMANCA (kayıt için C1 Almanca)"
+      ],
+      "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/philosophie_kombi/index.html"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_YKS_4yr_placement",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "if_no_yks_4yr_placement",
+    "minimum_gpa_percent": null,
+    "details": "Alman KMK/ZAB (anabin) kurallarına ve DAAD kabul veritabanına göre, 12 yıllık Türk MEB Lise Diploması tek başına Almanya'da doğrudan üniversiteye giriş hakkı (direkte Hochschulzugangsberechtigung — HZB) VERMEZ. İki resmî yol bulunur: (1) DOĞRUDAN HZB: Türk Lise Diploması + YKS/ÖSYM sonucunda Türkiye'de 4 yıllık bir lisans programına YERLEŞME belgesi (Yerleştirme Sonuç Belgesi) — genellikle yerleşilen alanla aynı veya ilgili bölümlere (fachgebunden) doğrudan başvuru hakkı sağlar. (2) STUDIENKOLLEG BERLIN: YKS 4 yıllık yerleştirme yoksa (veya doğrudan HZB sağlamayan bir lise türü söz konusuysa), FU Berlin + HU Berlin + Charité ortak Studienkolleg Berlin'de 1 yıllık hazırlık (M-Kurs: Tıp/Diş/Eczacılık/Veteriner/Biyoloji/Biyokimya/Biyoinformatik; T-Kurs: Matematik/Fizik/Kimya/Bilgisayar; W-Kurs: BWL/VWL; G-Kurs: Hukuk/Siyaset/Psikoloji/Beşeri) ve ardından Feststellungsprüfung (FSP) zorunludur. Studienkolleg yalnız Kış dönemi açılır (1 Haziran – 15 Temmuz); başvuru için en az B2 Almanca gerekir (giriş sınavı Berlin'de yüz yüzedir). College Board AP sınavları anabin kapsamında SADECE ABD Lise Diploması (US High School Diploma) ile birlikte değerlendirilir; Türk MEB Lise Diploması tek başına AP ile yükseltilemez!"
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_only_with_us_high_school_diploma",
+    "min_ap_count": "Türk MEB Diploması için AP geçerli DEĞİL (YKS 4 yıllık yerleştirme gerekir). ABD Lise Diploması rotasında (anabin/ZAB): en az 4 farklı AP sınavı (min 3/5).",
+    "min_ap_scores": "Türk MEB Diplomasında AP doğrudan HZB yükseltmesi yapmaz; ABD Lise Diploması (US High School Diploma) sahiplerinde anabin/ZAB uyarınca en az 3/5 (alan uyumlu kombinasyon).",
+    "ap_calc_ab_accepted": false,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["Türk MEB: AP yerine YKS sayısal/mühendislik-bilişim 4 yıllık yerleştirme gerekir (veya Studienkolleg T-Kurs)"],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": ["Türk MEB: YKS 4 yıllık fen/biyoloji/kimya/fizik/matematik yerleştirme (veya M-Kurs / T-Kurs)"],
+      "medicine_health": ["Türk MEB: YKS 4 yıllık Tıp/Diş/Eczacılık/Veteriner yerleştirme (veya Studienkolleg M-Kurs); Charité'de yalnız HZB not ortalaması belirleyicidir"],
+      "econ_business_finance": ["Türk MEB: YKS 4 yıllık EA/Ekonomi/İşletme yerleştirme (veya Studienkolleg W-Kurs)"],
+      "law_ir_politics": ["Türk MEB: YKS 4 yıllık Hukuk/Siyaset/Uİ yerleştirme (veya Studienkolleg G-Kurs)"],
+      "psychology_cogsci": ["Türk MEB: YKS 4 yıllık Psikoloji yerleştirme (veya Studienkolleg G-Kurs)"],
+      "humanities_arts_media": ["Türk MEB: YKS 4 yıllık ilgili lisans yerleştirme (veya Studienkolleg G-Kurs)"]
+    },
+    "excluded_ap_subjects": [
+      "Türk MEB Lise Diploması ile alınan AP sınavları anabin/ZAB doğrudan HZB denkliğinde KULLANILAMAZ (AP yalnız akredite ABD Lise Diploması ile birlikte değerlendirilir).",
+      "SAT/ACT sınavları tek başına doğrudan HZB statüsü kazandırmaz."
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "FU Berlin'de AP sınavları 1. sınıf kredi/ders muafiyeti sağlamaz. Türk MEB diploması sahipleri için AP puanları kabulde YKS 4 yıllık yerleştirmenin veya Studienkolleg'in yerini tutmaz; AP ancak çift diploma (akredite US High School Diploma) kapsamında anabin/ZAB kurallarına göre değerlendirilebilir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT/ACT puanları FU Berlin ve Charité'de doğrudan HZB denkliği veya kabul kriteri yerine geçmez (anabin/DAAD kuralları). Çift ABD diploması rotasında bile AP sınavları esas alınır.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "BaPsy-DGPs (Psychologie — Alman/AB AdH kotası)",
+        "modules_or_topics": "Psikoloji çalışma yetenek testi (AdH kotasında %50 HZB notu + %50 BaPsy-DGPs). AB-dışı kotada (Nicht-EU) resmî NC tablosunda yalnız not ortalaması sütunu yer alır.",
+        "test_dates": "Yıllık takvim (UNVERIFIED — adayların ilgili yıl BaPsy-DGPs duyurusunu kontrol etmesi gerekir)",
+        "applies_to_programs": "B.Sc. Psychologie (Mono-Bachelor)"
+      },
+      {
+        "exam_name": "TestAS (Charité için GEÇERSİZ uyarısı!)",
+        "modules_or_topics": "Charité – Universitätsmedizin Berlin resmî sayfasında açıkça belirtildiği üzere AB-dışı %5 Tıp/Diş kotasında TestAS, stajlar ve tavsiye mektupları DİKKATE ALINMAZ; seçim yalnız HZB not ortalamasıyla (eşitlikte kura) yapılır.",
+        "test_dates": "Uygulanmaz (Charité AB-dışı)",
+        "applies_to_programs": "Charité Humanmedizin & Zahnmedizin (AB-dışı %5 kontenjan)"
+      },
+      {
+        "exam_name": "TMS / PhaST (yalnız AB/Abitur/hochschulstart kotası)",
+        "modules_or_topics": "TMS (Veteriner Hekimlik) ve PhaST (Eczacılık) hochschulstart.de üzerinden başvuran AB/Alman adaylar için isteğe bağlıdır.",
+        "test_dates": "UNVERIFIED (tms-info.org / itb-academic-tests.org)",
+        "applies_to_programs": "Veterinärmedizin (TMS) ve Pharmazie (PhaST) — AB/Alman kotası"
+      },
+      {
+        "exam_name": "Studienkolleg Berlin Aufnahmeprüfung (Giriş Sınavı)",
+        "modules_or_topics": "M-, T- ve W-Kurs: Almanca metin tamamlama + Matematik testi. G-Kurs: Almanca metin tamamlama + metin değerlendirme testi. Berlin'de yüz yüze yapılır (çevrimiçi değildir).",
+        "test_dates": "Kış dönemi başvurusu (1 Haziran – 15 Temmuz) sonrası; kesin tarihler Studienkolleg sitesinde ilan edilir",
+        "applies_to_programs": "Doğrudan HZB hakkı olmayan ve Studienkolleg Berlin'e yönlendirilen adaylar"
+      }
+    ],
+    "interview_required": "Hayır. FU Berlin ve Charité lisans / Staatsexamen kabullerinde mülakat yapılmaz."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce şartı YALNIZ North American Studies (Mono-Bachelor, C1 CEFR) ve English Language & Literature (B2.2 CEFR) gibi İngilizce bileşenli programlarda aranır. FU Berlin Dil Merkezi (Sprachenzentrum) resmî C1 muafiyet/kabul eşikleri (North American Studies B.A. — geçerlilik 3 yıl): IELTS Academic (online dahil) 7.0 (yazma min 6.0) | TOEFL iBT (Home Edition dahil, eski ölçek) 95 (yazma min 24) | Cambridge C1 Advanced / C2 Proficiency 180 (yazma min 180) | PTE Academic 76 (yazma 76) | UNIcert III/IV. Bu belgelere sahip olmayanlar FU Berlin Dil Merkezi giriş sınavına girebilir.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "North American Studies (Mono-Bachelor, B.A.) HARİÇ tüm FU Berlin lisans ve Staatsexamen programları ile Charité Tıp/Diş Hekimliği için İLERİ DÜZEY ALMANCA (C1) ZORUNLUDUR! FU Berlin resmî eşikleri (sertifika max 3 yıl eski): (1) BAŞVURU AŞAMASI (FU): C1 CEFR notlu sertifika, TestDaF 4/4/3/3, DSD II (tüm bölümler C1 olmasa da), OnSet/OnDaF C1, DSH-1 veya telc C1 Hochschule 'befriedigend'/'ausreichend'. (2) KAYIT/IMMATRIKULATION (FU — standart tüm lisanslar): DSH-2, TestDaF 4×4 (tüm 4 bölümde min 4), telc C1 Hochschule en az 'gut', Goethe-Zertifikat C2, DSD II (tüm bölümler C1), Feststellungsprüfung (Studienkolleg) veya FU Berlin German Prep C1 sınavı. (3) İSTİSNA — Deutsche Philologie B.A.: DSH-3 veya TestDaF 5×5. (4) CHARITÉ (Tıp & Diş — KOŞULLU KABUL YOK!): DSH-2/DSH-3, TestDaF 4×4, telc C1 Hochschule ('gut'/'sehr gut'), Goethe C2, ÖSD C2 veya DSD II (tüm bölümler C1) BAŞVURU SON TARİHİNE KADAR teslim edilmelidir. (5) STUDIENKOLLEG: B2 Almanca (DSH-1, TestDaF 4×3, notlu B2 veya C1 kurs katılım belgesi).",
+    "notes": "Türk MEB lise diploması (İngilizce eğitim veren özel Türk liseleri dahil) Almanca C1 şartını veya North American Studies İngilizce C1 şartını otomatik olarak karşılamaz; resmî uluslararası dil sertifikası gerekir. İngilizce eğitim veren özel Türk liselerinde okuyan ancak Almancası olmayan adayların FU Berlin'de doğrudan başvurabileceği TEK lisans programı North American Studies B.A.'dır."
+  },
+  "application_process": {
+    "portal": "FU Berlin lisans/Staatsexamen (AB-dışı HZB): (1) Önce uni-assist e.V. üzerinden VPD (Vorprüfungsdokumentation — 'alle Fächer - grundständige Studiengänge') alınır (işlem ücreti: ilk başvuru €75, ek başvurular €30; 4–6 hafta sürer, yoğun dönemde daha uzun!). (2) Ardından geçerli VPD ile FU Berlin Başvuru ve Kayıt Portalı üzerinden son tarihe kadar başvuru yapılır (SADECE FU Portalı üzerinden VPD'li başvurular kabul edilir!). Charité (Tıp & Diş, AB-dışı): DOĞRUDAN uni-assist e.V. üzerinden başvuru yapılır (FU portalı veya hochschulstart.de değil!). Not: Pharmacy ve Veterinary Medicine için hochschulstart.de yalnız AB/Abitur adaylarına yöneliktir; AB-dışı adaylar VPD + FU portalı ile başvurur.",
+    "deadlines": [
+      { "round": "uni-assist VPD Ön İnceleme Önerisi (Kış dönemi)", "date": "Mayıs ortası – en geç 6-8 hafta önceden", "note": "Yıl boyu başvurulabilir; 15 Temmuz'dan önce VPD'nin elde olması gerekir (4–6+ hafta işlem süresi!)" },
+      { "round": "Kış Dönemi (Wintersemester) — NC/Sınırlı Kabul + Studienkolleg + Charité", "date": "1 Haziran – 15 Temmuz", "note": "TÜM sınırlı lisanslar, North American Studies (yalnız Kış), Rechtswissenschaft, Psychologie, Politik, VWL, BWL, Bioinformatik, Charité Tıp/Diş ve Studienkolleg Berlin (yalnız Kış!)" },
+      { "round": "Yaz Dönemi (Sommersemester 2027) — NC/Sınırlı Kabul & Charité", "date": "1 Aralık 2026 – 15 Ocak 2027", "note": "Kabul kararları Şubat ortasından itibaren; Charité SS 2027 kayıt son tarihi ~24 Şubat 2027. Not: Tüm bölümler Yaz döneminde açılmaz (ör. North American Studies & Studienkolleg yalnız Kış!)" },
+      { "round": "Yaz Dönemi (SS 2027) — Kısıtsız (Unrestricted) Programlar", "date": "18 Ocak 2027 – 1 Mart 2027", "note": "FU Başvuru Portalı üzerinden doğrudan kayıt talebi (geçerli VPD hazır olmalıdır!)" }
+    ],
+    "reference_letters_count": "İstenmez (FU Berlin ve Charité lisans / Staatsexamen kabullerinde tavsiye mektubu değerlendirilmez).",
+    "essays_or_personal_statement": "İstenmez (standart lisans ve Charité Tıp/Diş başvurularında niyet mektubu veya essay puanlanmaz).",
+    "portfolio_or_maker_supplement": "Yok",
+    "required_documents_checklist": [
+      "uni-assist e.V. VPD belgesi (FU Berlin için düzenlenmiş, 'alle Fächer - grundständige Studiengänge'; 1 yıl geçerli; €75 ilk başvuru / €30 ek)",
+      "Türk MEB Lise Diploması (veya henüz mezun olunmadıysa lise transkripti/mezuniyet belgesi) + resmi Almanca veya İngilizce yeminli tercüme",
+      "ÖSYM YKS Yerleştirme Sonuç Belgesi (4 yıllık lisans programına yerleşildiğini gösterir; doğrudan HZB için zorunlu!) + resmi çeviri",
+      "Çift diploma / ABD Lise Diploması varsa: 9–12. sınıf transkripti + College Board resmi AP skor raporları (min 4 AP)",
+      "Almanca yeterlik belgesi: FU başvuru için min C1/TestDaF 4-4-3-3/DSH-1, kayıt için DSH-2/TestDaF 4×4/telc C1 Hochschule 'gut'/Goethe C2/DSD II; Charité için son tarihte kesin C1! (Studienkolleg için min B2)",
+      "North American Studies B.A. (İngilizce) için: C1 İngilizce belgesi (IELTS 7.0/yazma 6.0, TOEFL iBT eski 95/yazma 24, Cambridge 180, PTE 76 veya FU Dil Merkezi sınavı)",
+      "Geçerli pasaport kopyası",
+      "Vize ve kayıt aşaması: Bloke hesap (Sperrkonto — €992/ay, yıllık €11,904), zorunlu Alman sağlık sigortası (öğrenci tarifesi ~€140–150/ay) ve €376.80 Semesterbeitrag ödemesi (yurtdışı havalede 'OUR' masraf seçeneği!)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "€0 öğrenim ücreti (AB ve AB-dışı TÜM lisans/Staatsexamen öğrencileri için FU Berlin ve Charité'de öğrenim ücreti YOKTUR; yalnız sürekli eğitim programları ücretlidir). Zorunlu Semesterbeitrag (WS 2026/27 & SS 2027 resmî tutar): €376.80/dönem (= €753.60/yıl). Dağılım: Studierendenwerk €85.00 + İdari ücret €50.00 + AStA €10.00 + Sosyal fon €5.00 + Deutschlandsemesterticket €226.80 (tüm Almanya bölgesel toplu taşıma dahil!).",
+    "annual_tuition_eu": "€0 öğrenim ücreti + €376.80/dönem Semesterbeitrag (= €753.60/yıl; Deutschlandsemesterticket dahil).",
+    "estimated_annual_living_cost": "Berlin öğrenci bütçesi yaklaşık €950–€1,400/ay (~€11,400–€16,800/yıl). studierendenWERK BERLIN (stw.berlin) yurtları en ekonomik seçenektir (ör. tek oda/WG yaklaşık €250–€450/ay sıcak kira; 1,5 kira depozito), ancak yüksek talep nedeniyle bekleme süresi 3–6+ ay olabilir ve garanti yoktur. Özel WG oda piyasası genellikle €450–€800+/ay. Sağlık sigortası ~€148/ay, gıda €200–€300/ay, ulaşım Semesterbeitrag içinde dahildir. Uluslararası öğrenci oturum izniyle yılda max 120 tam gün (veya 240 yarım gün) çalışma hakkı vardır.",
+    "visa_blocked_account_or_proof": "Almanya öğrenci vizesi (§ 16b AufenthG) resmî bloke hesap (Sperrkonto) şartı: €992/ay = €11,904/yıl (12 aylık minimum tutar; sağlayıcı açılış ve aylık işlem ücretleri hariç!). T.C. vatandaşları ulusal D-tipi öğrenci vizesine tabidir.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Deutschlandstipendium (FU Berlin & Charité)",
+        "coverage": "€300/ay (€3,600/yıl; yarısı Federal Hükümet, yarısı özel bağışçılar); en az 2 yarıyıl, standart öğrenim süresince uzatılabilir",
+        "criteria": "Uyruk ayrımı YOK (uluslararası lisans ve yüksek lisans öğrencilerine açık); yüksek akademik başarı + sosyal sorumluluk/gönüllülük + özel yaşam koşulları",
+        "deadline": "Yıllık Kış dönemi öncesi FU/Charité portalı (kesin tarih dönemsel ilan edilir)"
+      },
+      {
+        "name": "DAAD Burs Veritabanı (Almanya genel)",
+        "coverage": "Değişken (lisans düzeyinde tam burslar sınırlıdır; çoğu DAAD programı yüksek lisans/doktora odaklıdır)",
+        "criteria": "Program bazlı; T.C. vatandaşları için güncel çağrılar daad.de üzerinden teyit edilir",
+        "deadline": "Program bazlı"
+      },
+      {
+        "name": "FU Berlin Kurumsal Burs Notu",
+        "coverage": "FU Berlin resmî finansman sayfasında açıkça belirtildiği üzere üniversite doğrudan lisans öğrencilerine kendi bütçesinden genel burs/hibe (grant) vermez; yabancı uyruklular BAföG'e yalnız istisnai hâllerde erişebilir.",
+        "criteria": "Uygulanmaz",
+        "deadline": "Uygulanmaz"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "FU Berlin'de lisans düzeyinde yalnızca North American Studies B.A. tamamen İngilizcedir; buna karşılık YÜKSEK LİSANS düzeyinde çok geniş bir İngilizce program yelpazesi vardır (M.Sc. Bioinformatics, Biochemistry, Computer Science, Data Science, Cognitive Neuroscience, Physics, Planetary Sciences, Biodiversity/Evolution/Ecology, Biology; M.A. Global History, Sociology – European Societies, English Studies, Interdisciplinary Studies of the Middle East, North American Studies vb.). Almancası henüz C1 olmayan adaylar için alternatif bir strateji, başka bir ülkede/Türkiye'de İngilizce lisans bitirip FU Berlin'in ücretsiz İngilizce yüksek lisanslarına geçiş yapmaktır.",
+  "fit_by_field": {
+    "cs_software": "B.Sc. Computer Science (Informatik — WS 2026/27 tüm geçerli başvurular kabul!) ve Digital Media & Technology (Medieninformatik — AB-dışı 4,0) mevcuttur ancak tamamı ALMANCA'dır (C1). Mühendislik fakültesi olmadığı için odak teorik/uygulamalı bilişimdir.",
+    "core_engineering": null,
+    "design_3d_modeling": null,
+    "biomedical_bioeng": null,
+    "molecular_compbio": "FU Berlin'in güçlü alanlarından biri: Biological Sciences QS Subject #89; Bioinformatics (AB-dışı 1,5 — çok seçici!), Biochemistry (AB-dışı 2,8), Biology (AB-dışı 3,6), Chemistry (tüm geçerliler kabul) ve Physics (NC yok) + Mathematics (tüm geçerliler kabul). Tamamı ALMANCA'dır (C1).",
+    "medicine_health": "Charité – Universitätsmedizin Berlin (FU & HU ortak tıp fakültesi) Avrupa'nın en saygın tıp merkezlerindendir: Humanmedizin (6,5 yıl, ~288 yer) ve Zahnmedizin (5,5 yıl, ~38 yer) AB-dışı %5 kotayla uni-assist üzerinden başvurur (TestAS/mektup yok, yalnız HZB notu, koşullu kabul yok, kesin C1 Almanca!). Ayrıca FU'da Pharmazie (AB-dışı 1,2!) ve Veterinärmedizin (QS 51-100, AB-dışı 2,1) mevcuttur. Tamamı ALMANCA'dır.",
+    "econ_business_finance": "B.Sc. Economics (VWL — AB-dışı 3,3) ve B.Sc. Business Administration (BWL — AB-dışı 3,7) öğrenim ücretsiz ve güçlüdür ancak ALMANCA'dır (C1).",
+    "law_ir_politics": "FU Berlin'in dünya çapında vitrin alanı: Otto-Suhr-Institut (OSI) B.A. Political Science (AB-dışı 3,8) ve Rechtswissenschaft Staatsexamen (QS Law #99, 5 yıl, AB-dışı 4,0). Tamamı ALMANCA'dır (C1).",
+    "psychology_cogsci": "QS Subject 2026 Psychology #74 dünya! Ancak 115 kontenjana 3.227 başvuru ile son derece rekabetçidir (AdH 69 puan, Leistung 1,0 | AB-dışı 3,1). Eğitim dili ALMANCA'dır (C1).",
+    "humanities_arts_media": "FU Berlin'in EN GÜÇLÜ geniş alanı (QS Arts & Humanities #30 dünya, Almanya #2)! Archaeology #22, History #24, Geography #29, Communication & Media Studies #30, Philosophy #34, Classics #35, Sociology #35, Anthropology #45, English #48, Performing Arts 51-100. Ayrıca North American Studies (Mono-B.A.) FU Berlin'in ALMANCA ŞARTI OLMAYAN TEK tamamen İngilizce lisansıdır!"
+  },
+  "general_notes": {
+    "advantages": [
+      "AB-dışı öğrenciler dahil TÜM lisans/Staatsexamen programlarında €0 öğrenim ücreti (yalnız €376.80/dönem Semesterbeitrag; tüm Almanya geçerli Deutschlandsemesterticket dahil!)",
+      "QS 2026 dünya #88 (QS 2027 #=98, Berlin #1, Almanya #4) ve 16 alanda dünya ilk 100 (Archaeology #22, History #24, Geography #29, Comm & Media #30, Philosophy #34, Sociology #35, English #48, Psychology #74, Biological Sciences #89, Law #99)",
+      "Charité – Universitätsmedizin Berlin ortaklığı ile dünyaca ünlü Tıp ve Diş Hekimliği eğitimi (ayrıca FU bünyesinde Eczacılık ve Veteriner Hekimlik)",
+      "Otto-Suhr-Institut (Siyaset Bilimi) ve güçlü Beşeri Bilimler / Sosyal Bilimler ekosistemi",
+      "WS 2026/27 verilerine göre birçok temel bölümde erişilebilir AB-dışı kabul (Computer Science, Mathematics, Chemistry, North American Studies tüm geçerli başvurular kabul; Physics, Theater, Art History NC'siz!)",
+      "Yüksek lisans düzeyinde çok sayıda ücretsiz ve tamamen İngilizce program (veri bilimi, biyoinformatik, CS, global history vb.)"
+    ],
+    "risks_and_traps": [
+      "ALMANCA DİL BARİYERİ (EN KRİTİK): North American Studies (Mono-B.A.) DIŞINDAKİ TÜM lisanslar ve Charité Tıp/Diş C1 Almanca (kayıt için DSH-2 / TestDaF 4×4 / telc C1 Hochschule 'gut' / DSD II) ister!",
+      "YKS ZORUNLULUĞU & AP TUZAĞI: Türk MEB lise diploması tek başına HZB vermez ve AP sınavları Türk MEB diplomasını doğrudan HZB'ye YÜKSELTMEZ! 4 yıllık YKS yerleştirmesi yoksa 1 yıllık Studienkolleg Berlin (yalnız Kış dönemi!) zorunludur",
+      "EKSİK ALANLAR: FU Berlin klasik araştırma üniversitesidir — Çekirdek Mühendislik (Makine, EE, İnşaat, Havacılık), Mimarlık, Endüstriyel/3B Tasarım ve Biyomedikal Mühendisliği lisansları YOKTUR (bu alanlar için Berlin'de TU Berlin ayrı değerlendirilmelidir!)",
+      "CHARITÉ %5 KOTA VE KOŞULLU KABUL YOK: Charité'de AB-dışı %5 kontenjanda TestAS, staj ve tavsiye mektubu DİKKATE ALINMAZ; seçim yalnız HZB not ortalamasıyla yapılır ve kesin C1 Almanca belgesi son tarihe kadar (15 Temmuz / 15 Ocak) yüklenmelidir",
+      "VPD ZAMANLAMA TUZAĞI: uni-assist VPD işlemi 4–6+ hafta sürer; son başvuru gününe kadar VPD'nin FU Portalına yüklenmiş olması şarttır — geç başvurular reddedilir",
+      "BERLİN KONUT SIKINTISI: stw.berlin yurtları ucuzdur (€250–€450/ay) ancak bekleme süresi 3–6+ aydır ve garanti yoktur; FU Berlin konut garantisi vermez"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre FU Berlin hedefleyen adaylar için L11–L12 stratejisi: (1) ÖNCELİK #1 YKS: Türk MEB diplomasıyla doğrudan kabul için AP tek başına yeterli DEĞİLDİR (AP yalnız akredite ABD Lise Diplomasıyla anabin kapsamında geçerlidir); bu nedenle L12'de hedeflenen alanla uyumlu 4 yıllık bir Türk üniversitesi lisansına YKS yerleştirmesi almak Studienkolleg'i atlamak için kritik anahtardır. (2) ÖNCELİK #2 ALMANCA C1: North American Studies B.A. dışında tüm bölümler ve Charité C1 Almanca ister; L10–L12 döneminde TestDaF (4×4), DSD II (tüm bölümler C1) veya telc C1 Hochschule ('gut') hedeflenmelidir. (3) EKSİK ALAN FARKINDALIĞI: Çekirdek Mühendislik (Makine/EE/İnşaat), Mimarlık, Endüstriyel Tasarım veya Biyomedikal Mühendislik hedefliyorsanız FU Berlin'de bu lisanslar YOKTUR. (4) CHARITÉ VE BIOINFORMATIK/ECZACILIK: HZB (lise diploma not ortalaması) doğrudan sıralama belirler; özellikle Charité (%5 kota), Pharmazie (WS 2026/27 AB-dışı 1,2) ve Bioinformatik (1,5) için mümkün olan en yüksek lise ortalaması şarttır. (5) TAKVİM VE BÜTÇE: Kış dönemi için uni-assist VPD başvurusunu Mayıs ortasına kadar yapın (15 Temmuz son tarih); yılda ~€11,904 Sperrkonto + €753.60 Semesterbeitrag bütçeleyin."
+  },
+  "verification_gaps": [
+    "anabin.kmk.org veritabanındaki bireysel lise türü/mezuniyet yılı istisnaları ve 2027 güncel YKS-alan eşleşme kuralları dinamik sorgu gerektirdiğinden, her aday başvuru öncesi uni-assist VPD veya anabin üzerinden kişisel HZB durumunu doğrulamalıdır.",
+    "BaPsy-DGPs (Psikoloji), TMS (Veterinerlik) ve PhaST (Eczacılık) sınavlarının 2027 kesin başvuru/sınav tarihleri bu turda ilgili harici sınav sitelerinden doğrulanamamıştır (UNVERIFIED).",
+    "Charité Humanmedizin ve Zahnmedizin AB-dışı %5 kontenjanının geçmiş dönem kesin taban notları (Auswahlgrenzen) bu turda doğrudan charite.de PDF arşivinden çekilememiştir (UNVERIFIED; fiilen çok yüksek not ortalamaları — ~1,0 bandı — beklenmelidir).",
+    "FU Berlin resmî QS World University Rankings 2026 (#88) ve QS Subject 2026 (16 alan ilk 100) bilgileri resmî FU Berlin basın/arama özetlerinden doğrulanmıştır; QS 2027 (#=98) geçişiyle birlikte en güncel sıralama sayfaları sonraki döngüde yeniden kontrol edilmelidir.",
+    "auswaertiges-amt.de Sperrkonto sayfası ve daad.de kabul/burs veritabanı otomatik HTTP kontrollerinde geçici 400/503 döndürdüğünden doğrudan source_urls listesine eklenmemiştir; €992/ay (€11,904/yıl) Sperrkonto tutarı ve Türk Lise Diploması + YKS kuralları resmî konsolosluk/DAAD özetlerinden teyit edilmiş olup vize öncesi ilgili Alman Büyükelçiliği/Başkonsolosluğu güncel kontrol listesinden yeniden doğrulanmalıdır."
+  ],
+  "source_urls": [
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/english/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/english/_inhaltselemente/englische-ba_mit_vk.html",
+    "https://www.fu-berlin.de/studium/studieren/studienorganisation/gebuehren/index.html",
+    "https://www.fu-berlin.de/en/studium/international/studium_fu/studienfinanzierung/index.html",
+    "https://www.fu-berlin.de/en/studium/bewerbung/bewerbungsfristen/index.html",
+    "https://www.fu-berlin.de/en/studium/bewerbung/bachelor/index.html",
+    "https://www.fu-berlin.de/en/studium/bewerbung/bachelor/ausl-hzb/index.html",
+    "https://www.fu-berlin.de/en/studium/bewerbung/VPD-FAQ/index.html",
+    "https://www.fu-berlin.de/en/studium/bewerbung/allgemein/deutschkenntnisse/index.html",
+    "https://www.fu-berlin.de/en/studium/bewerbung/allgemein/nc/index.html",
+    "https://www.fu-berlin.de/en/studium/bewerbung/hochschulstart-dt/index.html",
+    "https://www.fu-berlin.de/en/sites/studienkolleg/index.html",
+    "https://www.fu-berlin.de/en/sites/studienkolleg/bewerbung/index.html",
+    "https://www.fu-berlin.de/en/sites/deutschlandstipendium/index.html",
+    "https://www.fu-berlin.de/studium/bewerbung/formulare/NC-Listen/WS_26_NC-Tabelle_Monos_Staatsexamen.pdf",
+    "https://www.fu-berlin.de/studium/bewerbung/formulare/NC-Listen/WS_26_NC-Tabelle_Kombinationsbachelor_ohne_Lehram.pdf",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/informatik_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/medieninformatik/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/bioinformatik_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/biologie_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/biochemie_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/chemie_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/physik_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/mathematik_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/pharmazie_stex/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/veterinaermedizin_stex/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/rechtswissenschaft_erste_juristische_Pruefung/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/politik_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/volkswirtschaftslehre_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/betriebswirtschaftslehre_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/psychologie_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/nordamerikastudien_mono/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/publizistik_kommwiss_kombi/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/filmwissenschaft_kombi/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/theaterwissenschaft_kombi/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/geschichte_kombi/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/kunstgeschichte_europa_amerika/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/englische_philologie_kombi/index.html",
+    "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/philosophie_kombi/index.html",
+    "https://www.charite.de/en/teaching_learning/application_admission/",
+    "https://www.charite.de/en/teaching_learning/application_admission/medicine_dentistry_international/",
+    "https://www.charite.de/en/teaching_learning/application_admission/language_entrance_requirements/",
+    "https://www.charite.de/en/teaching_learning/application_admission/health_sciences/",
+    "https://www.charite.de/en/teaching_learning/themes/the_deutschlandstipendium_at_charite/",
+    "https://www.uni-assist.de/en/how-to-apply/plan-your-application/vpd/",
+    "https://www.uni-assist.de/en/how-to-apply/apply-online/pay-submit/",
+    "https://www.uni-assist.de/en/tools/info-country-by-country/",
+    "https://www.stw.berlin/en/housing/",
+    "https://anabin.kmk.org/anabin.html"
+  ],
+  "verified_date": "2026-12-21"
+}

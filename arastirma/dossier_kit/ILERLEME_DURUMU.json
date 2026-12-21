@@ -1444,7 +1444,7 @@
       "country": "Almanya",
       "region": "EU",
       "official_domain": "fu-berlin.de",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "law_ir_politics",
         "humanities_arts_media",
@@ -1453,8 +1453,8 @@
         "econ_business_finance",
         "cs_software"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #88): €0 harç, Hukuk/Siyaset/Beşeri/Biyoinformatik, uni-assist + YKS & C1 Almanca"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #88 (QS 2027 #=98; 16 alan ilk 100). 25 program, 50 canlı URL, 5 doğrulama boşluğu. €0 öğrenim harcı (Charité dahil!) + €376,80/dönem Semesterbeitrag (Deutschlandsemesterticket dahil). Türk MEB + 4 yıllık YKS yerleşimi + uni-assist VPD (AP yalnız ABD diplomasında). Tek İngilizce lisans: North American Studies (IELTS 7.0); diğerleri C1 Almanca. Charité Tıp/Diş: doğrudan uni-assist (%5 kota, TestAS yok, koşullu kabul yok). WiSe 15 Tem, SoSe 15 Oca. Sperrkonto €992/ay."
     },
     {
       "order": 84,
@@ -1463,7 +1463,7 @@
       "country": "İsveç",
       "region": "EU",
       "official_domain": "uu.se",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "design_3d_modeling",
@@ -1472,8 +1472,8 @@
         "molecular_compbio",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #93): İngilizce lisanslar (Game Design, Energy Transition vb.), UniversityAdmissions"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #93 (QS 2027 #87; Pharmacy #24). 20 program (9 tam EN + 11 SV), 46 canlı URL, 7 doğrulama boşluğu. Güz 2027 EN lisanslar: 4 Game Design (Gotland, SEK 150k/yıl — +%19 artış!), Energy Transition (SEK 165k), Leadership–Quality–Imp. (SEK 150k), Egyptology, Holocaust & Genocide, Theoretical Philosophy (SEK 99k). Lise son sınıflara koşullu kabul YOK (1 Şub final diploma şart!). YKS yok; AP Calc AB/BC Math 5. Global Scholarship yalnız Master! Migrationsverket 2026: SEK 10.656/ay + 15 saat/hf. Konut garantisi var."
     },
     {
       "order": 85,
@@ -1482,7 +1482,7 @@
       "country": "İsviçre",
       "region": "EU",
       "official_domain": "uzh.ch",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "law_ir_politics",
@@ -1492,8 +1492,8 @@
         "medicine_health",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #100): İsviçre kapsamlı üniversite, Ekonomi/Hukuk/Tıp/CS, Almanca C1 + TR kabul"
+      "verified_date": "2026-12-21",
+      "notes": "EU 39/39 tamamlandı! 33 program, 71 canlı URL, 8 doğrulama boşluğu (QS 2026 genel #100 / QS 2027 #=98). swissuniversities 2026/27: Türk MEB + 4 yıllık YKS yerleşimi (AP yalnız ABD diploması 6 AP). Kritik tarih: vizeye tabi AB-dışı Güz son tarih 1 Oca–28 Şub (dil sertifikası dahil!). Tıp/Diş/Vet/Chiropractic standart yabancılara KAPALI (Permit C şart). C1 Almanca; istisna yeni BSc Computational Linguistics (EN). Harç yabancı CHF 1.279/dönem (CHF 2.558/yıl); vize kanıtı CHF 21.000/yıl (kendi adına FINMA banka). 1. yıl uluslararası burs yok."
     },
     {
       "order": 86,

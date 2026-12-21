@@ -2415,6 +2415,156 @@ export const COMMUNITY_PATHWAY_ENTRIES: DeclarativePathwayEntry[] = [
       "Yüksek rekabetli bölümler için DSH-3 / TestDaF (2×4+2×5) / Goethe C2 ve TestAS MINT/Medicine hazırlığını L12 öncesi planlayın.",
       "YKS 4 yıllık yerleşimini ilgili alana hizalayın ve €1.500/dönem BW harcını bütçeye dahil edin."
     ]
+  },
+  {
+    "id": "comm_eu_fuberlin_de",
+    "dossierId": "eu_fuberlin",
+    "region": "EU",
+    "country": "Almanya",
+    "university": "Freie Universität Berlin (FU Berlin)",
+    "program": "Charité Tıp / Hukuk / Siyaset (OSI) / Psikoloji / Biyoinformatik / Beşeri (DE)",
+    "qsRankLabel": "QS 2026 #88 • €0 Harç",
+    "qsRankNumeric": 88,
+    "title": "FU Berlin — €0 Harç (Charité Dahil!), Beşeri/Siyaset & North American Studies (EN)",
+    "degreeDuration": "3–6 Yıl • Almanca (1 EN Lisans)",
+    "tuitionBand": "free",
+    "tuitionLabel": "€0 öğrenim harcı + €376,80/dönem (Deutschlandsemesterticket dahil) • Sperrkonto €992/ay",
+    "instructionLanguage": "DE_FR_NL",
+    "relevantTrackIds": [
+      "law_ir_politics",
+      "humanities_arts_media",
+      "psychology_cogsci",
+      "molbio_compbio",
+      "medicine_health",
+      "econ_business_finance",
+      "cs_software_modeling"
+    ],
+    "examplePrograms": [
+      "Charité (FU+HU ortak): Tıp & Diş (%5 AB-dışı kota, uni-assist — TestAS yok!)",
+      "Rechtswissenschaft, Politikwissenschaft (OSI), VWL/BWL, Psychologie, Bioinformatik, CS, Beşeri/Film/Medya",
+      "Tek %100 EN lisans: North American Studies (Mono-B.A., JFKI — IELTS 7.0)"
+    ],
+    "requiredExams": [
+      "Türk MEB diploması + 4 yıllık YKS yerleşimi + uni-assist VPD (AP yalnız ABD lise diplomasında)",
+      "Almanca C1 (DSH-2 / TestDaF 4×4 / telc C1 Hochschule 'gut' / Goethe C2 / DSD II)",
+      "North American Studies: C1 İngilizce (IELTS 7.0/W 6.0)"
+    ],
+    "deadlineNote": "WiSe: 15 Temmuz • SoSe: 15 Ocak (VPD için 4–6+ hafta erken başvurun)",
+    "sourceNote": "Resmî fu-berlin.de (50 canlı URL, WS 2026/27 NC tablosu, QS 2026 #88 / 16 alan ilk 100) doğrulandı.",
+    "rules": {
+      "requiresYks": true
+    },
+    "advantages": [
+      "Charité Tıp dahil €0 öğrenim harcı + €376,80/dönem ulaşım dahil katkı; 16 alanda QS dünya ilk 100.",
+      "CS, Matematik ve North American Studies açık kabul; Charité'de TestAS istenmez."
+    ],
+    "risks": [
+      "North American Studies dışındaki tüm lisanslar ve Charité C1 Almanca şartı arar; koşullu kabul yok.",
+      "Çekirdek mühendislik, mimarlık/ürün tasarımı ve biyomedikal müh. lisansları yoktur."
+    ],
+    "bridgeActions": [
+      "Almanca C1 belgesini L12 ilkbaharında, uni-assist VPD başvurusunu en az 6 hafta erken tamamlayın.",
+      "Yalnız İngilizce hedefliyorsanız North American Studies (JFKI) C1 İngilizce koşulunu hazırlayın."
+    ]
+  },
+  {
+    "id": "comm_eu_uppsala_sweden",
+    "dossierId": "eu_uppsala",
+    "region": "EU",
+    "country": "İsveç",
+    "university": "Uppsala University",
+    "program": "Game Design (4 EN) / Energy Transition / Leadership / Beşeri (EN) + SV",
+    "qsRankLabel": "QS 2026 #93 • Pharm #24",
+    "qsRankNumeric": 93,
+    "title": "Uppsala — Game Design (Gotland EN), Energy Transition & Konut Garantisi",
+    "degreeDuration": "3 Yıl • EN (9 Lisans) & SV",
+    "tuitionBand": "moderate",
+    "tuitionLabel": "AB-dışı SEK 99k–165k/yıl (2027; Game Design 150k; AB 0) • Lisans bursu yok",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": [
+      "design_3d_industrial",
+      "cs_software_modeling",
+      "core_engineering_cad",
+      "humanities_arts_media"
+    ],
+    "examplePrograms": [
+      "Campus Gotland EN: Game Design (Programming, Graphics, Level Design, Project Mgmt — SEK 150k/yıl)",
+      "Campus Gotland EN: Energy Transition (SEK 165k) • Leadership–Quality–Improvement (SEK 150k)",
+      "Uppsala EN: Egyptology, Holocaust & Genocide Studies, Theoretical Philosophy (SEK 99k)"
+    ],
+    "requiredExams": [
+      "KRİTİK: Lise son sınıflara koşullu kabul YOK — final Türk Lise Diploması 1 Şubat'ta hazır olmalı!",
+      "YKS gerekmez • AP Calc AB/BC → Math 5 • UniversityAdmissions.se (SEK 900)",
+      "IELTS 6.5/5.5 veya TOEFL yeni 4.5/4.0 (eski 90/W20; TR özel lise muaf değil)"
+    ],
+    "deadlineNote": "Son başvuru: 15 Ocak • Ücret/belge: 1 Şubat • Sonuç: 8 Nisan",
+    "sourceNote": "Resmî uu.se & universityadmissions.se (46 canlı URL, Güz 2027 tam katalog, QS 2026 #93 / QS 2027 #87) doğrulandı.",
+    "rules": {
+      "budgetGate": "moderate"
+    },
+    "advantages": [
+      "Oyun tasarımı ve sürdürülebilir enerji geçişi alanlarında tam İngilizce niş lisanslar ve AB-dışı konut garantisi.",
+      "YKS gerekmez; AB vatandaşlığında SEK 0 ücretsiz eğitim."
+    ],
+    "risks": [
+      "Haziran mezunları aynı yıl 15 Ocak turuna başvuramaz (koşullu kabul yok); Uppsala Global bursu yalnız Master!",
+      "Tıp, Eczacılık (#24), Hukuk, Psikoloji, CS, Makine/Biyomedikal Müh. ve Ekonomi yalnız İsveççe."
+    ],
+    "bridgeActions": [
+      "Mezuniyet sonrası takip eden 15 Ocak turunu planlayın ve 4 Game Design'daki +%19 harç artışını bütçeye alın.",
+      "Migrationsverket 11 Haz 2026+ kuralına (haftada max 15 saat çalışma, SEK 10.656/ay) dikkat edin."
+    ]
+  },
+  {
+    "id": "comm_eu_uzh_zurich",
+    "dossierId": "eu_uzh",
+    "region": "EU",
+    "country": "İsviçre",
+    "university": "University of Zurich (UZH)",
+    "program": "Informatics / CL&LT (EN!) / Ekonomi / Hukuk / Biyoloji / Psikoloji (DE)",
+    "qsRankLabel": "QS 2026 #100 • Dent #7",
+    "qsRankNumeric": 100,
+    "title": "UZH Zürih — CHF 2.558/yıl, TR+YKS, 28 Şub Vize Tarihi & Yeni EN BSc",
+    "degreeDuration": "3 Yıl • Almanca C1 (CL&LT EN)",
+    "tuitionBand": "low_scholarship",
+    "tuitionLabel": "Yabancı CHF 1.279/dönem (CHF 2.558/yıl) • Yaşam ~CHF 26.4k/yıl (vize CHF 21k)",
+    "instructionLanguage": "DE_FR_NL",
+    "relevantTrackIds": [
+      "econ_business_finance",
+      "law_ir_politics",
+      "psychology_cogsci",
+      "molbio_compbio",
+      "biomed_medtech",
+      "cs_software_modeling",
+      "humanities_arts_media"
+    ],
+    "examplePrograms": [
+      "Informatics (Software Systems/IS), yeni BSc Computational Linguistics & Language Tech (Güz 2026+, EN!)",
+      "Economics, Business Admin, Finance, BLaw, Political Science, Psychology, Comm. & Media/Film",
+      "Biology, Biomedicine, Biochemistry, Physics, Chemistry, Math, Bioinformatics"
+    ],
+    "requiredExams": [
+      "swissuniversities 2026/27: Türk MEB (Anadolu/Fen) + istenen alanda 4 yıllık YKS yerleşim belgesi",
+      "AP yalnız ABD lise diplomasında (6 bağımsız AP min 3/5); Türk diplomasında AP kabul edilmez",
+      "Almanca C1 (28 Şubat'a kadar yüklenmeli!) — TR özel lise muafiyet sağlamaz"
+    ],
+    "deadlineNote": "Vizeye tabi AB-dışı Güz: 1 Oca–28 Şub (30 Nis DEĞİL!) • CHF 150 ücret",
+    "sourceNote": "Resmî uzh.ch & swissuniversities.ch (71 canlı URL, QS 2026 #100 / QS 2027 #=98) doğrulandı.",
+    "rules": {
+      "requiresYks": true
+    },
+    "advantages": [
+      "QS ilk 100 İsviçre üniversitesinde yalnız CHF 2.558/yıl harç ve Güz 2026+ İngilizce CL&LT BSc seçeneği.",
+      "İngiltere/ABD'ye kıyasla çok düşük öğrenim ücreti (ETH/ZHdK ekosistemiyle aynı şehir)."
+    ],
+    "risks": [
+      "Tıp, Diş, Veterinerlik ve Kayropraktik standart T.C. vatandaşlarına KAPALI (İsviçre Permit C şart!).",
+      "Vizeye tabi adaylarda son tarih 28 Şubat ve dil sertifikası o gün hazır olmalı; 1. yıl burs yok."
+    ],
+    "bridgeActions": [
+      "C1 Almanca sertifikanızı L12 Şubat ayından önce alın; vize için kendi adınıza FINMA bankada CHF 21.000 planlayın.",
+      "Çekirdek mühendislik/mimarlık için ETH Zurich, tıp için Almanya/İtalya/İngiltere/TR alternatiflerini değerlendirin."
+    ]
   }
 ];
 

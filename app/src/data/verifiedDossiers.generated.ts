@@ -37775,6 +37775,1895 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://www.testas.de/en/"
     ],
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "eu_fuberlin",
+    "university_name": "Freie Universität Berlin (FU Berlin)",
+    "country": "Almanya",
+    "region": "EU",
+    "official_domain": "fu-berlin.de",
+    "academic_year_checked": "2026-2027 (WS 2026/27 & SS 2027 resmî verileri; 2027-2028 karşılaştırma notlarıyla)",
+    "qs_2026_overall": "#88 dünya (QS World University Rankings 2026 — FU Berlin resmî açıklaması, Almanya #4); QS World University Rankings 2027: #=98 dünya (Berlin #1, Almanya #4)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (FU Berlin resmî verileri: 33 alan listelendi, 16 alan dünya ilk 100'de): Arts & Humanities genel alanı #30 dünya (Almanya #2); Archaeology #22, History #24, Geography #29, Communication & Media Studies #30, Philosophy #34, Classics & Ancient History #35, Sociology #35 (Almanya #2), Modern Languages #38, Anthropology #45, English Language & Literature #48, Psychology #74, Biological Sciences #89, Law #99, Performing Arts 51-100, Veterinary Science 51-100. (Çekirdek mühendislik ve mimarlık fakültesi bulunmadığından bu alanlarda FU Berlin sıralaması yoktur.)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (Informatik)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "WS 2026/27 resmî NC tablosu: 86 kontenjan, 596 başvuru — 'alle gültigen Bewerbungen zugelassen' (tüm geçerli başvurular kabul edildi; sınırlama yıldan yıla değişebilir)",
+          "Eğitim dili ALMANCA: başvuru için C1 CEFR / TestDaF 4-4-3-3 / DSH-1; kayıt (Immatrikulation) için DSH-2 / TestDaF 4×4 / telc C1 Hochschule 'gut' / Goethe C2 / DSD II (tüm bölümler C1)",
+          "VPD (uni-assist) + FU Başvuru Portalı; AB-dışı öğrenim ücreti €0 (yalnız €376.80/dönem Semesterbeitrag)",
+          "Doğrudan HZB yoksa Studienkolleg Berlin T-Kurs (yalnız Kış dönemi, başvuru 1 Haziran – 15 Temmuz)"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/informatik_mono/index.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Digital Media and Technology (Medieninformatik)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "WS 2026/27 resmî NC tablosu: 20 kontenjan, 327 başvuru — AdH uygulanmaz; Leistung 2,3 | AB-dışı (Nicht-EU) taban notu: 4,0",
+          "Eğitim dili ALMANCA (kayıt için DSH-2 / TestDaF 4×4 veya eşdeğeri C1 Almanca şart); VPD (uni-assist) + FU Portalı"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/medieninformatik/index.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Bioinformatics (Bioinformatik)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Matematik, Bilgisayar Bilimi, Biyoloji, Kimya ve Biyokimya kesişimi (Charité ile bağlantılı disiplinlerarası içerik)",
+          "WS 2026/27 resmî NC tablosu: 45 kontenjan, 297 başvuru — AdH 38 puan, Leistung 1,5, Wartezeit 2 | AB-dışı (Nicht-EU) taban notu: 1,5 (çok seçici!)",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa M-Kurs"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/bioinformatik_mono/index.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology (Biologie)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: Biological Sciences #89 dünya",
+          "WS 2026/27 resmî NC tablosu: 92 kontenjan, 906 başvuru — AdH 43 puan, Leistung 1,3, Wartezeit 5 | AB-dışı (Nicht-EU) taban notu: 3,6",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa M-Kurs"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/biologie_mono/index.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biochemistry (Biochemie)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "WS 2026/27 resmî NC tablosu: 44 kontenjan, 570 başvuru — AdH 47 puan, Leistung 1,1, Wartezeit 4 | AB-dışı (Nicht-EU) taban notu: 2,8",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa M-Kurs"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/biochemie_mono/index.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Chemistry (Chemie)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "WS 2026/27 resmî NC tablosu: 100 kontenjan, 225 başvuru — 'alle gültigen Bewerbungen zugelassen' (tüm geçerli başvurular kabul edildi)",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa T-Kurs"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/chemie_mono/index.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Physics (Physik)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "WS 2026/27 resmî NC tablosu: 'keine Zulassungsbeschränkung' (kabul kısıtlaması/NC YOK)",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa T-Kurs"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/physik_mono/index.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Mathematics (Mathematik)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "WS 2026/27 resmî NC tablosu: 46 kontenjan, 158 başvuru — 'alle gültigen Bewerbungen zugelassen'",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa T-Kurs"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/mathematik_mono/index.html"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Medicine (Humanmedizin — Charité – Universitätsmedizin Berlin)",
+        "ucas_or_program_code": "Modellstudiengang Medizin (Staatsexamen, 300 ECTS)",
+        "degree_type": "Staatsexamen",
+        "duration_years": 6.5,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Charité – Universitätsmedizin Berlin, FU Berlin ve HU Berlin'in ORTAK tıp fakültesidir (13 yarıyıl / 6,5 yıl, modüler Modellstudiengang Medizin; ~288 kontenjan/dönem; Kış ve Yaz dönemi girişi mevcut)",
+          "AB-dışı/EEA-dışı başvuru yolu: hochschulstart.de DEĞİL, doğrudan uni-assist e.V. üzerinden! (%5 AB-dışı uluslararası kontenjan / Ausländerquote)",
+          "Seçim kriteri: SADECE çevrilmiş HZB/diploma not ortalaması (eşitlikte kura/Losverfahren); TestAS, stajlar ve tavsiye mektupları Charité AB-dışı kotasında DİKKATE ALINMAZ!",
+          "KOŞULLU KABUL YOKTUR: DSH-2/DSH-3, TestDaF 4×4, telc C1 Hochschule ('gut'/'sehr gut'), Goethe C2, ÖSD C2 veya DSD II (tüm bölümler C1) başvuru son tarihine (15 Temmuz / 15 Ocak) kadar sunulmalıdır",
+          "Öğrenim ücreti: €0 (yalnız dönemlik kayıt/katkı ücreti); Studienkolleg gerekiyorsa M-Kurs"
+        ],
+        "official_program_url": "https://www.charite.de/en/teaching_learning/application_admission/medicine_dentistry_international/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Dentistry (Zahnmedizin — Charité – Universitätsmedizin Berlin)",
+        "ucas_or_program_code": "Staatsexamen (300 ECTS)",
+        "degree_type": "Staatsexamen",
+        "duration_years": 5.5,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Charité – Universitätsmedizin Berlin (FU & HU ortak fakültesi); 11 yarıyıl / 5,5 yıl; ~38 kontenjan/dönem (Kış ve Yaz dönemi girişi)",
+          "AB-dışı başvuru yolu: uni-assist e.V. (%5 AB-dışı kontenjan; yalnız diploma not ortalaması, eşitlikte kura; TestAS/staj/mektup dikkate alınmaz)",
+          "Koşullu kabul yoktur; C1 Almanca sertifikası son tarihe (15 Temmuz / 15 Ocak) kadar zorunludur; öğrenim ücreti €0"
+        ],
+        "official_program_url": "https://www.charite.de/en/teaching_learning/application_admission/medicine_dentistry_international/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Pharmacy (Pharmazie)",
+        "ucas_or_program_code": "Staatsexamen",
+        "degree_type": "Staatsexamen",
+        "duration_years": 4,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "8 yarıyıl (4 yıl); AB/Abitur adayları hochschulstart.de üzerinden başvurur (PhaST isteğe bağlı); AB-dışı adaylar VPD (uni-assist) + FU portalı üzerinden başvurur",
+          "WS 2026/27 resmî NC tablosu: 75 kontenjan, 3.214 başvuru — AB-dışı (Nicht-EU) taban notu: 1,2 (son derece seçici!)",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa M-Kurs"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/pharmazie_stex/index.html"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Veterinary Medicine (Veterinärmedizin)",
+        "ucas_or_program_code": "Staatsexamen (TAppV)",
+        "degree_type": "Staatsexamen",
+        "duration_years": 5.5,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: Veterinary Science 51-100 dünya; 5 yıl 6 ay (11 yarıyıl, zorunlu staj ve sınavlar dahil)",
+          "WS 2026/27 resmî NC tablosu: 188 kontenjan, 4.953 başvuru — AB-dışı (Nicht-EU) taban notu: 2,1",
+          "AB/Abitur adayları hochschulstart.de (TMS isteğe bağlı); AB-dışı adaylar VPD + FU portalı; eğitim dili ALMANCA (C1)"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/veterinaermedizin_stex/index.html"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (Volkswirtschaftslehre — VWL)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "WS 2026/27 resmî NC tablosu: 127 kontenjan, 917 başvuru — AdH 31 puan, Leistung 1,6, Wartezeit 2 | AB-dışı (Nicht-EU) taban notu: 3,3",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa W-Kurs; VPD (uni-assist) + FU portalı"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/volkswirtschaftslehre_mono/index.html"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business Administration (Betriebswirtschaftslehre — BWL)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "WS 2026/27 resmî NC tablosu: 205 kontenjan, 2.747 başvuru — AdH 39 puan, Leistung 1,5, Wartezeit 4 | AB-dışı (Nicht-EU) taban notu: 3,7",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa W-Kurs; VPD (uni-assist) + FU portalı"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/betriebswirtschaftslehre_mono/index.html"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Law — State Examination (Rechtswissenschaft — Erste juristische Prüfung)",
+        "ucas_or_program_code": "Staatsexamen",
+        "degree_type": "Staatsexamen",
+        "duration_years": 5,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: Law #99 dünya; 10 yarıyıl (5 yıl); Alman hukuku ve Erste juristische Prüfung (ilk devlet sınavı) odaklı",
+          "WS 2026/27 resmî NC tablosu: 315 kontenjan, 1.979 başvuru — AdH 34 puan, Leistung 1,4, Wartezeit 2 | AB-dışı (Nicht-EU) taban notu: 4,0",
+          "Eğitim dili ALMANCA (hukuk terminolojisi nedeniyle çok yüksek C1+ akıcılık önerilir; kayıt için DSH-2 / TestDaF 4×4); Studienkolleg gerekiyorsa G-Kurs"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/rechtswissenschaft_erste_juristische_Pruefung/index.html"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (Politikwissenschaft — Otto-Suhr-Institut)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Almanya'nın en köklü siyaset bilimi enstitülerinden Otto-Suhr-Institut (OSI) bünyesinde sunulur (siyasi sistemler, uluslararası ilişkiler, siyaset teorisi)",
+          "WS 2026/27 resmî NC tablosu: 128 kontenjan, 1.654 başvuru — AdH 48 puan, Leistung 1,0, Wartezeit 4 | AB-dışı (Nicht-EU) taban notu: 3,8",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa G-Kurs; VPD (uni-assist) + FU portalı"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/politik_mono/index.html"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (Psychologie)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS)",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: Psychology #74 dünya; FU Berlin'in EN REKABETÇİ lisanslarından biridir",
+          "WS 2026/27 resmî NC tablosu: 115 kontenjan, 3.227 başvuru — AdH 69 puan (%50 HZB notu + %50 BaPsy-DGPs testi), Leistung 1,0, Wartezeit 10 | AB-dışı (Nicht-EU) taban notu: 3,1",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Studienkolleg gerekiyorsa G-Kurs; VPD (uni-assist) + FU portalı"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/psychologie_mono/index.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "North American Studies (Mono-Bachelor — TEK TAMAMEN İNGİLİZCE LİSANS!)",
+        "ucas_or_program_code": "Mono-Bachelor (180 ECTS, JFKI)",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "İngilizce (Almanca şartı YOK!)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "John F. Kennedy Institute for North American Studies (JFKI) — FU Berlin'in ALMANCA BİLMEYİ GEREKTİRMEYEN TEK lisans programıdır!",
+          "6 disiplin içinden 3 uzmanlık seçilir: History, Cultural Studies, Literary Studies, Political Science, Sociology, Economics; en az 1 yarıyıl zorunlu yurtdışı eğitim (ör. ABD/Kanada)",
+          "Program başlangıcı: YALNIZ Kış dönemi (son başvuru 15 Temmuz); WS 2026/27 resmî NC tablosu: 69 kontenjan, 148 başvuru — 'alle gültigen Bewerbungen zugelassen'",
+          "İngilizce C1 CEFR şart: IELTS Academic 7.0 (yazma min 6.0) / TOEFL iBT eski ölçek min 95 (yazma min 24) / Cambridge C1/C2 180 (yazma min 180) / PTE Academic 76 (yazma 76) veya FU Dil Merkezi sınavı"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/nordamerikastudien_mono/index.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Media and Communication Studies (Publizistik- und Kommunikationswissenschaft)",
+        "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach / 60 ECTS Modulangebot)",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: Communication & Media Studies #30 dünya",
+          "WS 2026/27 resmî Kombi NC (Kernfach): 136 kontenjan, 1.249 başvuru — AdH 45 puan, Leistung 1,5, Wartezeit 8 | AB-dışı (Nicht-EU) taban notu: 2,3",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca); Kombi-Bachelor olarak bir yan alan (60 LP veya 2×30 LP) ile birleştirilir"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/publizistik_kommwiss_kombi/index.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Film Studies (Filmwissenschaft)",
+        "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach / 60 ECTS Modulangebot)",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "WS 2026/27 resmî Kombi NC (Kernfach): 62 kontenjan, 407 başvuru — AdH 42 puan, Leistung 1,6, Wartezeit 4 | AB-dışı (Nicht-EU) taban notu: 2,6",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca)"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/filmwissenschaft_kombi/index.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Theater Studies (Theaterwissenschaft)",
+        "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach)",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: Performing Arts 51-100 dünya",
+          "WS 2026/27 resmî Kombi NC: 'keine Zulassungsbeschränkung' (kabul kısıtlaması YOK)",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca)"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/theaterwissenschaft_kombi/index.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History (Geschichte)",
+        "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach)",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: History #24 dünya",
+          "WS 2026/27 resmî Kombi NC (Kernfach): 93 kontenjan, 306 başvuru — AdH 34 puan, Leistung 2,5, Wartezeit 2 | AB-dışı (Nicht-EU) taban notu: 3,0",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca)"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/geschichte_kombi/index.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Art History — Europe and America (Kunstgeschichte)",
+        "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach; Afrika ve Doğu Asya odakları da mevcut)",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "WS 2026/27 resmî Kombi NC: 'keine Zulassungsbeschränkung' (kabul kısıtlaması YOK)",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca)"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/kunstgeschichte_europa_amerika/index.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "English Language and Literature (Englische Philologie)",
+        "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach / 60 ECTS Modulangebot)",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "İngilizce ve Almanca (Almanca şartı VAR!)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: English Language & Literature #48 dünya",
+          "WS 2026/27 resmî Kombi NC (Kernfach): 29 kontenjan, 96 başvuru — AdH 28 puan, Leistung 2,5, Wartezeit 2 | AB-dışı (Nicht-EU) taban notu: 2,8",
+          "İngilizce B2.2 CEFR + kayıt için C1 Almanca birlikte gereklidir (tamamen İngilizce değildir!)"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/englische_philologie_kombi/index.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Philosophy (Philosophie)",
+        "ucas_or_program_code": "Kombi-Bachelor (90 ECTS Kernfach)",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: Philosophy #34 dünya",
+          "WS 2026/27 resmî Kombi NC (Kernfach): 58 kontenjan, 278 başvuru — AdH 38 puan, Leistung 1,8, Wartezeit 4 | AB-dışı (Nicht-EU) taban notu: 2,5",
+          "Eğitim dili ALMANCA (kayıt için C1 Almanca)"
+        ],
+        "official_program_url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/philosophie_kombi/index.html"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "conditional_with_YKS_4yr_placement",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "if_no_yks_4yr_placement",
+      "minimum_gpa_percent": null,
+      "details": "Alman KMK/ZAB (anabin) kurallarına ve DAAD kabul veritabanına göre, 12 yıllık Türk MEB Lise Diploması tek başına Almanya'da doğrudan üniversiteye giriş hakkı (direkte Hochschulzugangsberechtigung — HZB) VERMEZ. İki resmî yol bulunur: (1) DOĞRUDAN HZB: Türk Lise Diploması + YKS/ÖSYM sonucunda Türkiye'de 4 yıllık bir lisans programına YERLEŞME belgesi (Yerleştirme Sonuç Belgesi) — genellikle yerleşilen alanla aynı veya ilgili bölümlere (fachgebunden) doğrudan başvuru hakkı sağlar. (2) STUDIENKOLLEG BERLIN: YKS 4 yıllık yerleştirme yoksa (veya doğrudan HZB sağlamayan bir lise türü söz konusuysa), FU Berlin + HU Berlin + Charité ortak Studienkolleg Berlin'de 1 yıllık hazırlık (M-Kurs: Tıp/Diş/Eczacılık/Veteriner/Biyoloji/Biyokimya/Biyoinformatik; T-Kurs: Matematik/Fizik/Kimya/Bilgisayar; W-Kurs: BWL/VWL; G-Kurs: Hukuk/Siyaset/Psikoloji/Beşeri) ve ardından Feststellungsprüfung (FSP) zorunludur. Studienkolleg yalnız Kış dönemi açılır (1 Haziran – 15 Temmuz); başvuru için en az B2 Almanca gerekir (giriş sınavı Berlin'de yüz yüzedir). College Board AP sınavları anabin kapsamında SADECE ABD Lise Diploması (US High School Diploma) ile birlikte değerlendirilir; Türk MEB Lise Diploması tek başına AP ile yükseltilemez!"
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_only_with_us_high_school_diploma",
+      "min_ap_count": "Türk MEB Diploması için AP geçerli DEĞİL (YKS 4 yıllık yerleştirme gerekir). ABD Lise Diploması rotasında (anabin/ZAB): en az 4 farklı AP sınavı (min 3/5).",
+      "min_ap_scores": "Türk MEB Diplomasında AP doğrudan HZB yükseltmesi yapmaz; ABD Lise Diploması (US High School Diploma) sahiplerinde anabin/ZAB uyarınca en az 3/5 (alan uyumlu kombinasyon).",
+      "ap_calc_ab_accepted": false,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Türk MEB: AP yerine YKS sayısal/mühendislik-bilişim 4 yıllık yerleştirme gerekir (veya Studienkolleg T-Kurs)"
+        ],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [
+          "Türk MEB: YKS 4 yıllık fen/biyoloji/kimya/fizik/matematik yerleştirme (veya M-Kurs / T-Kurs)"
+        ],
+        "medicine_health": [
+          "Türk MEB: YKS 4 yıllık Tıp/Diş/Eczacılık/Veteriner yerleştirme (veya Studienkolleg M-Kurs); Charité'de yalnız HZB not ortalaması belirleyicidir"
+        ],
+        "econ_business_finance": [
+          "Türk MEB: YKS 4 yıllık EA/Ekonomi/İşletme yerleştirme (veya Studienkolleg W-Kurs)"
+        ],
+        "law_ir_politics": [
+          "Türk MEB: YKS 4 yıllık Hukuk/Siyaset/Uİ yerleştirme (veya Studienkolleg G-Kurs)"
+        ],
+        "psychology_cogsci": [
+          "Türk MEB: YKS 4 yıllık Psikoloji yerleştirme (veya Studienkolleg G-Kurs)"
+        ],
+        "humanities_arts_media": [
+          "Türk MEB: YKS 4 yıllık ilgili lisans yerleştirme (veya Studienkolleg G-Kurs)"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "Türk MEB Lise Diploması ile alınan AP sınavları anabin/ZAB doğrudan HZB denkliğinde KULLANILAMAZ (AP yalnız akredite ABD Lise Diploması ile birlikte değerlendirilir).",
+        "SAT/ACT sınavları tek başına doğrudan HZB statüsü kazandırmaz."
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "FU Berlin'de AP sınavları 1. sınıf kredi/ders muafiyeti sağlamaz. Türk MEB diploması sahipleri için AP puanları kabulde YKS 4 yıllık yerleştirmenin veya Studienkolleg'in yerini tutmaz; AP ancak çift diploma (akredite US High School Diploma) kapsamında anabin/ZAB kurallarına göre değerlendirilebilir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "SAT/ACT puanları FU Berlin ve Charité'de doğrudan HZB denkliği veya kabul kriteri yerine geçmez (anabin/DAAD kuralları). Çift ABD diploması rotasında bile AP sınavları esas alınır.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "BaPsy-DGPs (Psychologie — Alman/AB AdH kotası)",
+          "modules_or_topics": "Psikoloji çalışma yetenek testi (AdH kotasında %50 HZB notu + %50 BaPsy-DGPs). AB-dışı kotada (Nicht-EU) resmî NC tablosunda yalnız not ortalaması sütunu yer alır.",
+          "test_dates": "Yıllık takvim (UNVERIFIED — adayların ilgili yıl BaPsy-DGPs duyurusunu kontrol etmesi gerekir)",
+          "applies_to_programs": "B.Sc. Psychologie (Mono-Bachelor)"
+        },
+        {
+          "exam_name": "TestAS (Charité için GEÇERSİZ uyarısı!)",
+          "modules_or_topics": "Charité – Universitätsmedizin Berlin resmî sayfasında açıkça belirtildiği üzere AB-dışı %5 Tıp/Diş kotasında TestAS, stajlar ve tavsiye mektupları DİKKATE ALINMAZ; seçim yalnız HZB not ortalamasıyla (eşitlikte kura) yapılır.",
+          "test_dates": "Uygulanmaz (Charité AB-dışı)",
+          "applies_to_programs": "Charité Humanmedizin & Zahnmedizin (AB-dışı %5 kontenjan)"
+        },
+        {
+          "exam_name": "TMS / PhaST (yalnız AB/Abitur/hochschulstart kotası)",
+          "modules_or_topics": "TMS (Veteriner Hekimlik) ve PhaST (Eczacılık) hochschulstart.de üzerinden başvuran AB/Alman adaylar için isteğe bağlıdır.",
+          "test_dates": "UNVERIFIED (tms-info.org / itb-academic-tests.org)",
+          "applies_to_programs": "Veterinärmedizin (TMS) ve Pharmazie (PhaST) — AB/Alman kotası"
+        },
+        {
+          "exam_name": "Studienkolleg Berlin Aufnahmeprüfung (Giriş Sınavı)",
+          "modules_or_topics": "M-, T- ve W-Kurs: Almanca metin tamamlama + Matematik testi. G-Kurs: Almanca metin tamamlama + metin değerlendirme testi. Berlin'de yüz yüze yapılır (çevrimiçi değildir).",
+          "test_dates": "Kış dönemi başvurusu (1 Haziran – 15 Temmuz) sonrası; kesin tarihler Studienkolleg sitesinde ilan edilir",
+          "applies_to_programs": "Doğrudan HZB hakkı olmayan ve Studienkolleg Berlin'e yönlendirilen adaylar"
+        }
+      ],
+      "interview_required": "Hayır. FU Berlin ve Charité lisans / Staatsexamen kabullerinde mülakat yapılmaz."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "İngilizce şartı YALNIZ North American Studies (Mono-Bachelor, C1 CEFR) ve English Language & Literature (B2.2 CEFR) gibi İngilizce bileşenli programlarda aranır. FU Berlin Dil Merkezi (Sprachenzentrum) resmî C1 muafiyet/kabul eşikleri (North American Studies B.A. — geçerlilik 3 yıl): IELTS Academic (online dahil) 7.0 (yazma min 6.0) | TOEFL iBT (Home Edition dahil, eski ölçek) 95 (yazma min 24) | Cambridge C1 Advanced / C2 Proficiency 180 (yazma min 180) | PTE Academic 76 (yazma 76) | UNIcert III/IV. Bu belgelere sahip olmayanlar FU Berlin Dil Merkezi giriş sınavına girebilir.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "North American Studies (Mono-Bachelor, B.A.) HARİÇ tüm FU Berlin lisans ve Staatsexamen programları ile Charité Tıp/Diş Hekimliği için İLERİ DÜZEY ALMANCA (C1) ZORUNLUDUR! FU Berlin resmî eşikleri (sertifika max 3 yıl eski): (1) BAŞVURU AŞAMASI (FU): C1 CEFR notlu sertifika, TestDaF 4/4/3/3, DSD II (tüm bölümler C1 olmasa da), OnSet/OnDaF C1, DSH-1 veya telc C1 Hochschule 'befriedigend'/'ausreichend'. (2) KAYIT/IMMATRIKULATION (FU — standart tüm lisanslar): DSH-2, TestDaF 4×4 (tüm 4 bölümde min 4), telc C1 Hochschule en az 'gut', Goethe-Zertifikat C2, DSD II (tüm bölümler C1), Feststellungsprüfung (Studienkolleg) veya FU Berlin German Prep C1 sınavı. (3) İSTİSNA — Deutsche Philologie B.A.: DSH-3 veya TestDaF 5×5. (4) CHARITÉ (Tıp & Diş — KOŞULLU KABUL YOK!): DSH-2/DSH-3, TestDaF 4×4, telc C1 Hochschule ('gut'/'sehr gut'), Goethe C2, ÖSD C2 veya DSD II (tüm bölümler C1) BAŞVURU SON TARİHİNE KADAR teslim edilmelidir. (5) STUDIENKOLLEG: B2 Almanca (DSH-1, TestDaF 4×3, notlu B2 veya C1 kurs katılım belgesi).",
+      "notes": "Türk MEB lise diploması (İngilizce eğitim veren özel Türk liseleri dahil) Almanca C1 şartını veya North American Studies İngilizce C1 şartını otomatik olarak karşılamaz; resmî uluslararası dil sertifikası gerekir. İngilizce eğitim veren özel Türk liselerinde okuyan ancak Almancası olmayan adayların FU Berlin'de doğrudan başvurabileceği TEK lisans programı North American Studies B.A.'dır."
+    },
+    "application_process": {
+      "portal": "FU Berlin lisans/Staatsexamen (AB-dışı HZB): (1) Önce uni-assist e.V. üzerinden VPD (Vorprüfungsdokumentation — 'alle Fächer - grundständige Studiengänge') alınır (işlem ücreti: ilk başvuru €75, ek başvurular €30; 4–6 hafta sürer, yoğun dönemde daha uzun!). (2) Ardından geçerli VPD ile FU Berlin Başvuru ve Kayıt Portalı üzerinden son tarihe kadar başvuru yapılır (SADECE FU Portalı üzerinden VPD'li başvurular kabul edilir!). Charité (Tıp & Diş, AB-dışı): DOĞRUDAN uni-assist e.V. üzerinden başvuru yapılır (FU portalı veya hochschulstart.de değil!). Not: Pharmacy ve Veterinary Medicine için hochschulstart.de yalnız AB/Abitur adaylarına yöneliktir; AB-dışı adaylar VPD + FU portalı ile başvurur.",
+      "deadlines": [
+        {
+          "round": "uni-assist VPD Ön İnceleme Önerisi (Kış dönemi)",
+          "date": "Mayıs ortası – en geç 6-8 hafta önceden",
+          "note": "Yıl boyu başvurulabilir; 15 Temmuz'dan önce VPD'nin elde olması gerekir (4–6+ hafta işlem süresi!)"
+        },
+        {
+          "round": "Kış Dönemi (Wintersemester) — NC/Sınırlı Kabul + Studienkolleg + Charité",
+          "date": "1 Haziran – 15 Temmuz",
+          "note": "TÜM sınırlı lisanslar, North American Studies (yalnız Kış), Rechtswissenschaft, Psychologie, Politik, VWL, BWL, Bioinformatik, Charité Tıp/Diş ve Studienkolleg Berlin (yalnız Kış!)"
+        },
+        {
+          "round": "Yaz Dönemi (Sommersemester 2027) — NC/Sınırlı Kabul & Charité",
+          "date": "1 Aralık 2026 – 15 Ocak 2027",
+          "note": "Kabul kararları Şubat ortasından itibaren; Charité SS 2027 kayıt son tarihi ~24 Şubat 2027. Not: Tüm bölümler Yaz döneminde açılmaz (ör. North American Studies & Studienkolleg yalnız Kış!)"
+        },
+        {
+          "round": "Yaz Dönemi (SS 2027) — Kısıtsız (Unrestricted) Programlar",
+          "date": "18 Ocak 2027 – 1 Mart 2027",
+          "note": "FU Başvuru Portalı üzerinden doğrudan kayıt talebi (geçerli VPD hazır olmalıdır!)"
+        }
+      ],
+      "reference_letters_count": "İstenmez (FU Berlin ve Charité lisans / Staatsexamen kabullerinde tavsiye mektubu değerlendirilmez).",
+      "essays_or_personal_statement": "İstenmez (standart lisans ve Charité Tıp/Diş başvurularında niyet mektubu veya essay puanlanmaz).",
+      "portfolio_or_maker_supplement": "Yok",
+      "required_documents_checklist": [
+        "uni-assist e.V. VPD belgesi (FU Berlin için düzenlenmiş, 'alle Fächer - grundständige Studiengänge'; 1 yıl geçerli; €75 ilk başvuru / €30 ek)",
+        "Türk MEB Lise Diploması (veya henüz mezun olunmadıysa lise transkripti/mezuniyet belgesi) + resmi Almanca veya İngilizce yeminli tercüme",
+        "ÖSYM YKS Yerleştirme Sonuç Belgesi (4 yıllık lisans programına yerleşildiğini gösterir; doğrudan HZB için zorunlu!) + resmi çeviri",
+        "Çift diploma / ABD Lise Diploması varsa: 9–12. sınıf transkripti + College Board resmi AP skor raporları (min 4 AP)",
+        "Almanca yeterlik belgesi: FU başvuru için min C1/TestDaF 4-4-3-3/DSH-1, kayıt için DSH-2/TestDaF 4×4/telc C1 Hochschule 'gut'/Goethe C2/DSD II; Charité için son tarihte kesin C1! (Studienkolleg için min B2)",
+        "North American Studies B.A. (İngilizce) için: C1 İngilizce belgesi (IELTS 7.0/yazma 6.0, TOEFL iBT eski 95/yazma 24, Cambridge 180, PTE 76 veya FU Dil Merkezi sınavı)",
+        "Geçerli pasaport kopyası",
+        "Vize ve kayıt aşaması: Bloke hesap (Sperrkonto — €992/ay, yıllık €11,904), zorunlu Alman sağlık sigortası (öğrenci tarifesi ~€140–150/ay) ve €376.80 Semesterbeitrag ödemesi (yurtdışı havalede 'OUR' masraf seçeneği!)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "€0 öğrenim ücreti (AB ve AB-dışı TÜM lisans/Staatsexamen öğrencileri için FU Berlin ve Charité'de öğrenim ücreti YOKTUR; yalnız sürekli eğitim programları ücretlidir). Zorunlu Semesterbeitrag (WS 2026/27 & SS 2027 resmî tutar): €376.80/dönem (= €753.60/yıl). Dağılım: Studierendenwerk €85.00 + İdari ücret €50.00 + AStA €10.00 + Sosyal fon €5.00 + Deutschlandsemesterticket €226.80 (tüm Almanya bölgesel toplu taşıma dahil!).",
+      "annual_tuition_eu": "€0 öğrenim ücreti + €376.80/dönem Semesterbeitrag (= €753.60/yıl; Deutschlandsemesterticket dahil).",
+      "estimated_annual_living_cost": "Berlin öğrenci bütçesi yaklaşık €950–€1,400/ay (~€11,400–€16,800/yıl). studierendenWERK BERLIN (stw.berlin) yurtları en ekonomik seçenektir (ör. tek oda/WG yaklaşık €250–€450/ay sıcak kira; 1,5 kira depozito), ancak yüksek talep nedeniyle bekleme süresi 3–6+ ay olabilir ve garanti yoktur. Özel WG oda piyasası genellikle €450–€800+/ay. Sağlık sigortası ~€148/ay, gıda €200–€300/ay, ulaşım Semesterbeitrag içinde dahildir. Uluslararası öğrenci oturum izniyle yılda max 120 tam gün (veya 240 yarım gün) çalışma hakkı vardır.",
+      "visa_blocked_account_or_proof": "Almanya öğrenci vizesi (§ 16b AufenthG) resmî bloke hesap (Sperrkonto) şartı: €992/ay = €11,904/yıl (12 aylık minimum tutar; sağlayıcı açılış ve aylık işlem ücretleri hariç!). T.C. vatandaşları ulusal D-tipi öğrenci vizesine tabidir.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Deutschlandstipendium (FU Berlin & Charité)",
+          "coverage": "€300/ay (€3,600/yıl; yarısı Federal Hükümet, yarısı özel bağışçılar); en az 2 yarıyıl, standart öğrenim süresince uzatılabilir",
+          "criteria": "Uyruk ayrımı YOK (uluslararası lisans ve yüksek lisans öğrencilerine açık); yüksek akademik başarı + sosyal sorumluluk/gönüllülük + özel yaşam koşulları",
+          "deadline": "Yıllık Kış dönemi öncesi FU/Charité portalı (kesin tarih dönemsel ilan edilir)"
+        },
+        {
+          "name": "DAAD Burs Veritabanı (Almanya genel)",
+          "coverage": "Değişken (lisans düzeyinde tam burslar sınırlıdır; çoğu DAAD programı yüksek lisans/doktora odaklıdır)",
+          "criteria": "Program bazlı; T.C. vatandaşları için güncel çağrılar daad.de üzerinden teyit edilir",
+          "deadline": "Program bazlı"
+        },
+        {
+          "name": "FU Berlin Kurumsal Burs Notu",
+          "coverage": "FU Berlin resmî finansman sayfasında açıkça belirtildiği üzere üniversite doğrudan lisans öğrencilerine kendi bütçesinden genel burs/hibe (grant) vermez; yabancı uyruklular BAföG'e yalnız istisnai hâllerde erişebilir.",
+          "criteria": "Uygulanmaz",
+          "deadline": "Uygulanmaz"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "FU Berlin'de lisans düzeyinde yalnızca North American Studies B.A. tamamen İngilizcedir; buna karşılık YÜKSEK LİSANS düzeyinde çok geniş bir İngilizce program yelpazesi vardır (M.Sc. Bioinformatics, Biochemistry, Computer Science, Data Science, Cognitive Neuroscience, Physics, Planetary Sciences, Biodiversity/Evolution/Ecology, Biology; M.A. Global History, Sociology – European Societies, English Studies, Interdisciplinary Studies of the Middle East, North American Studies vb.). Almancası henüz C1 olmayan adaylar için alternatif bir strateji, başka bir ülkede/Türkiye'de İngilizce lisans bitirip FU Berlin'in ücretsiz İngilizce yüksek lisanslarına geçiş yapmaktır.",
+    "fit_by_field": {
+      "cs_software": "B.Sc. Computer Science (Informatik — WS 2026/27 tüm geçerli başvurular kabul!) ve Digital Media & Technology (Medieninformatik — AB-dışı 4,0) mevcuttur ancak tamamı ALMANCA'dır (C1). Mühendislik fakültesi olmadığı için odak teorik/uygulamalı bilişimdir.",
+      "core_engineering": null,
+      "design_3d_modeling": null,
+      "biomedical_bioeng": null,
+      "molecular_compbio": "FU Berlin'in güçlü alanlarından biri: Biological Sciences QS Subject #89; Bioinformatics (AB-dışı 1,5 — çok seçici!), Biochemistry (AB-dışı 2,8), Biology (AB-dışı 3,6), Chemistry (tüm geçerliler kabul) ve Physics (NC yok) + Mathematics (tüm geçerliler kabul). Tamamı ALMANCA'dır (C1).",
+      "medicine_health": "Charité – Universitätsmedizin Berlin (FU & HU ortak tıp fakültesi) Avrupa'nın en saygın tıp merkezlerindendir: Humanmedizin (6,5 yıl, ~288 yer) ve Zahnmedizin (5,5 yıl, ~38 yer) AB-dışı %5 kotayla uni-assist üzerinden başvurur (TestAS/mektup yok, yalnız HZB notu, koşullu kabul yok, kesin C1 Almanca!). Ayrıca FU'da Pharmazie (AB-dışı 1,2!) ve Veterinärmedizin (QS 51-100, AB-dışı 2,1) mevcuttur. Tamamı ALMANCA'dır.",
+      "econ_business_finance": "B.Sc. Economics (VWL — AB-dışı 3,3) ve B.Sc. Business Administration (BWL — AB-dışı 3,7) öğrenim ücretsiz ve güçlüdür ancak ALMANCA'dır (C1).",
+      "law_ir_politics": "FU Berlin'in dünya çapında vitrin alanı: Otto-Suhr-Institut (OSI) B.A. Political Science (AB-dışı 3,8) ve Rechtswissenschaft Staatsexamen (QS Law #99, 5 yıl, AB-dışı 4,0). Tamamı ALMANCA'dır (C1).",
+      "psychology_cogsci": "QS Subject 2026 Psychology #74 dünya! Ancak 115 kontenjana 3.227 başvuru ile son derece rekabetçidir (AdH 69 puan, Leistung 1,0 | AB-dışı 3,1). Eğitim dili ALMANCA'dır (C1).",
+      "humanities_arts_media": "FU Berlin'in EN GÜÇLÜ geniş alanı (QS Arts & Humanities #30 dünya, Almanya #2)! Archaeology #22, History #24, Geography #29, Communication & Media Studies #30, Philosophy #34, Classics #35, Sociology #35, Anthropology #45, English #48, Performing Arts 51-100. Ayrıca North American Studies (Mono-B.A.) FU Berlin'in ALMANCA ŞARTI OLMAYAN TEK tamamen İngilizce lisansıdır!"
+    },
+    "general_notes": {
+      "advantages": [
+        "AB-dışı öğrenciler dahil TÜM lisans/Staatsexamen programlarında €0 öğrenim ücreti (yalnız €376.80/dönem Semesterbeitrag; tüm Almanya geçerli Deutschlandsemesterticket dahil!)",
+        "QS 2026 dünya #88 (QS 2027 #=98, Berlin #1, Almanya #4) ve 16 alanda dünya ilk 100 (Archaeology #22, History #24, Geography #29, Comm & Media #30, Philosophy #34, Sociology #35, English #48, Psychology #74, Biological Sciences #89, Law #99)",
+        "Charité – Universitätsmedizin Berlin ortaklığı ile dünyaca ünlü Tıp ve Diş Hekimliği eğitimi (ayrıca FU bünyesinde Eczacılık ve Veteriner Hekimlik)",
+        "Otto-Suhr-Institut (Siyaset Bilimi) ve güçlü Beşeri Bilimler / Sosyal Bilimler ekosistemi",
+        "WS 2026/27 verilerine göre birçok temel bölümde erişilebilir AB-dışı kabul (Computer Science, Mathematics, Chemistry, North American Studies tüm geçerli başvurular kabul; Physics, Theater, Art History NC'siz!)",
+        "Yüksek lisans düzeyinde çok sayıda ücretsiz ve tamamen İngilizce program (veri bilimi, biyoinformatik, CS, global history vb.)"
+      ],
+      "risks_and_traps": [
+        "ALMANCA DİL BARİYERİ (EN KRİTİK): North American Studies (Mono-B.A.) DIŞINDAKİ TÜM lisanslar ve Charité Tıp/Diş C1 Almanca (kayıt için DSH-2 / TestDaF 4×4 / telc C1 Hochschule 'gut' / DSD II) ister!",
+        "YKS ZORUNLULUĞU & AP TUZAĞI: Türk MEB lise diploması tek başına HZB vermez ve AP sınavları Türk MEB diplomasını doğrudan HZB'ye YÜKSELTMEZ! 4 yıllık YKS yerleştirmesi yoksa 1 yıllık Studienkolleg Berlin (yalnız Kış dönemi!) zorunludur",
+        "EKSİK ALANLAR: FU Berlin klasik araştırma üniversitesidir — Çekirdek Mühendislik (Makine, EE, İnşaat, Havacılık), Mimarlık, Endüstriyel/3B Tasarım ve Biyomedikal Mühendisliği lisansları YOKTUR (bu alanlar için Berlin'de TU Berlin ayrı değerlendirilmelidir!)",
+        "CHARITÉ %5 KOTA VE KOŞULLU KABUL YOK: Charité'de AB-dışı %5 kontenjanda TestAS, staj ve tavsiye mektubu DİKKATE ALINMAZ; seçim yalnız HZB not ortalamasıyla yapılır ve kesin C1 Almanca belgesi son tarihe kadar (15 Temmuz / 15 Ocak) yüklenmelidir",
+        "VPD ZAMANLAMA TUZAĞI: uni-assist VPD işlemi 4–6+ hafta sürer; son başvuru gününe kadar VPD'nin FU Portalına yüklenmiş olması şarttır — geç başvurular reddedilir",
+        "BERLİN KONUT SIKINTISI: stw.berlin yurtları ucuzdur (€250–€450/ay) ancak bekleme süresi 3–6+ aydır ve garanti yoktur; FU Berlin konut garantisi vermez"
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre FU Berlin hedefleyen adaylar için L11–L12 stratejisi: (1) ÖNCELİK #1 YKS: Türk MEB diplomasıyla doğrudan kabul için AP tek başına yeterli DEĞİLDİR (AP yalnız akredite ABD Lise Diplomasıyla anabin kapsamında geçerlidir); bu nedenle L12'de hedeflenen alanla uyumlu 4 yıllık bir Türk üniversitesi lisansına YKS yerleştirmesi almak Studienkolleg'i atlamak için kritik anahtardır. (2) ÖNCELİK #2 ALMANCA C1: North American Studies B.A. dışında tüm bölümler ve Charité C1 Almanca ister; L10–L12 döneminde TestDaF (4×4), DSD II (tüm bölümler C1) veya telc C1 Hochschule ('gut') hedeflenmelidir. (3) EKSİK ALAN FARKINDALIĞI: Çekirdek Mühendislik (Makine/EE/İnşaat), Mimarlık, Endüstriyel Tasarım veya Biyomedikal Mühendislik hedefliyorsanız FU Berlin'de bu lisanslar YOKTUR. (4) CHARITÉ VE BIOINFORMATIK/ECZACILIK: HZB (lise diploma not ortalaması) doğrudan sıralama belirler; özellikle Charité (%5 kota), Pharmazie (WS 2026/27 AB-dışı 1,2) ve Bioinformatik (1,5) için mümkün olan en yüksek lise ortalaması şarttır. (5) TAKVİM VE BÜTÇE: Kış dönemi için uni-assist VPD başvurusunu Mayıs ortasına kadar yapın (15 Temmuz son tarih); yılda ~€11,904 Sperrkonto + €753.60 Semesterbeitrag bütçeleyin."
+    },
+    "verification_gaps": [
+      "anabin.kmk.org veritabanındaki bireysel lise türü/mezuniyet yılı istisnaları ve 2027 güncel YKS-alan eşleşme kuralları dinamik sorgu gerektirdiğinden, her aday başvuru öncesi uni-assist VPD veya anabin üzerinden kişisel HZB durumunu doğrulamalıdır.",
+      "BaPsy-DGPs (Psikoloji), TMS (Veterinerlik) ve PhaST (Eczacılık) sınavlarının 2027 kesin başvuru/sınav tarihleri bu turda ilgili harici sınav sitelerinden doğrulanamamıştır (UNVERIFIED).",
+      "Charité Humanmedizin ve Zahnmedizin AB-dışı %5 kontenjanının geçmiş dönem kesin taban notları (Auswahlgrenzen) bu turda doğrudan charite.de PDF arşivinden çekilememiştir (UNVERIFIED; fiilen çok yüksek not ortalamaları — ~1,0 bandı — beklenmelidir).",
+      "FU Berlin resmî QS World University Rankings 2026 (#88) ve QS Subject 2026 (16 alan ilk 100) bilgileri resmî FU Berlin basın/arama özetlerinden doğrulanmıştır; QS 2027 (#=98) geçişiyle birlikte en güncel sıralama sayfaları sonraki döngüde yeniden kontrol edilmelidir.",
+      "auswaertiges-amt.de Sperrkonto sayfası ve daad.de kabul/burs veritabanı otomatik HTTP kontrollerinde geçici 400/503 döndürdüğünden doğrudan source_urls listesine eklenmemiştir; €992/ay (€11,904/yıl) Sperrkonto tutarı ve Türk Lise Diploması + YKS kuralları resmî konsolosluk/DAAD özetlerinden teyit edilmiş olup vize öncesi ilgili Alman Büyükelçiliği/Başkonsolosluğu güncel kontrol listesinden yeniden doğrulanmalıdır."
+    ],
+    "source_urls": [
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/english/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/english/_inhaltselemente/englische-ba_mit_vk.html",
+      "https://www.fu-berlin.de/studium/studieren/studienorganisation/gebuehren/index.html",
+      "https://www.fu-berlin.de/en/studium/international/studium_fu/studienfinanzierung/index.html",
+      "https://www.fu-berlin.de/en/studium/bewerbung/bewerbungsfristen/index.html",
+      "https://www.fu-berlin.de/en/studium/bewerbung/bachelor/index.html",
+      "https://www.fu-berlin.de/en/studium/bewerbung/bachelor/ausl-hzb/index.html",
+      "https://www.fu-berlin.de/en/studium/bewerbung/VPD-FAQ/index.html",
+      "https://www.fu-berlin.de/en/studium/bewerbung/allgemein/deutschkenntnisse/index.html",
+      "https://www.fu-berlin.de/en/studium/bewerbung/allgemein/nc/index.html",
+      "https://www.fu-berlin.de/en/studium/bewerbung/hochschulstart-dt/index.html",
+      "https://www.fu-berlin.de/en/sites/studienkolleg/index.html",
+      "https://www.fu-berlin.de/en/sites/studienkolleg/bewerbung/index.html",
+      "https://www.fu-berlin.de/en/sites/deutschlandstipendium/index.html",
+      "https://www.fu-berlin.de/studium/bewerbung/formulare/NC-Listen/WS_26_NC-Tabelle_Monos_Staatsexamen.pdf",
+      "https://www.fu-berlin.de/studium/bewerbung/formulare/NC-Listen/WS_26_NC-Tabelle_Kombinationsbachelor_ohne_Lehram.pdf",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/informatik_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/medieninformatik/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/bioinformatik_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/biologie_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/biochemie_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/chemie_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/physik_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/mathematik_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/pharmazie_stex/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/veterinaermedizin_stex/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/rechtswissenschaft_erste_juristische_Pruefung/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/politik_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/volkswirtschaftslehre_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/betriebswirtschaftslehre_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/psychologie_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/nordamerikastudien_mono/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/publizistik_kommwiss_kombi/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/filmwissenschaft_kombi/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/theaterwissenschaft_kombi/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/geschichte_kombi/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/kunstgeschichte_europa_amerika/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/englische_philologie_kombi/index.html",
+      "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/philosophie_kombi/index.html",
+      "https://www.charite.de/en/teaching_learning/application_admission/",
+      "https://www.charite.de/en/teaching_learning/application_admission/medicine_dentistry_international/",
+      "https://www.charite.de/en/teaching_learning/application_admission/language_entrance_requirements/",
+      "https://www.charite.de/en/teaching_learning/application_admission/health_sciences/",
+      "https://www.charite.de/en/teaching_learning/themes/the_deutschlandstipendium_at_charite/",
+      "https://www.uni-assist.de/en/how-to-apply/plan-your-application/vpd/",
+      "https://www.uni-assist.de/en/how-to-apply/apply-online/pay-submit/",
+      "https://www.uni-assist.de/en/tools/info-country-by-country/",
+      "https://www.stw.berlin/en/housing/",
+      "https://anabin.kmk.org/anabin.html"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "eu_uppsala",
+    "university_name": "Uppsala University",
+    "country": "İsveç",
+    "region": "EU",
+    "official_domain": "uu.se",
+    "academic_year_checked": "2027-2028 akademik yılı (Güz 2027 uluslararası başvuru döngüsü; 2026-2027 karşılaştırmalı ücret ve mevzuat verileriyle)",
+    "qs_2026_overall": "#93 dünya (QS World University Rankings 2026; uu.se resmî duyurusu 19 Haziran 2025). Güncel QS World University Rankings 2027: #87 dünya, İsveç 3.'sü (Lund #71, KTH #82; uu.se 18 Haziran 2026).",
+    "qs_2026_engineering_or_subject": "Pharmacy & Pharmacology #24 dünya (uu.se Eczacılık Fakültesi resmî duyurusu, 13 Nisan 2026; bir önceki yıl #47'den 23 sıra yükselme; not: duyuru metninde QS sürüm yılı etiketi 2025/2026 olarak karışık geçtiğinden diğer tekil alan sıralamaları için UNVERIFIED). Diğer güncel resmî sıralamalar (uu.se/en/about-uu/rankings): ARWU/Shanghai 2026 #94, THE World University Rankings 2027 #133 (İsveç 4.; 1 Ekim 2026), QS Sustainability 2026 #26 (önceki yıl #32; çevre araştırmaları ve sağlık/refah alt göstergelerinde #6), ARTU 2025 #81, Leiden 2025 #451 (PP top 10%).",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Game Design and Programming",
+        "ucas_or_program_code": "HSP1K / UU-K5370",
+        "degree_type": "BA (Bachelor of Arts, major: Game Design)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; çalışma dönemi: 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı: İleri düzey matematik (İsveç yeni sisteminde matematik fortsättning, nivå 1c / eski Matematik 3c dengi) + genel lisans giriş şartları",
+          "İngilizce: English level 2 / English 6 (IELTS Academic 6.5 / alt 5.5; TOEFL iBT 21 Ocak 2026 sonrası yeni ölçek 4.5 / alt 4.0 veya eski 90 / W20; Cambridge C1 180)",
+          "Seçim: Tamamlanmış lise mezuniyet notları (ücretli ve ücretsiz öğrenciler farklı seçim gruplarında yarışır); portfolyo/mülakat yoktur",
+          "Güz 2027 AB-dışı harç: SEK 75,000/dönem (SEK 150,000/yıl), toplam SEK 450,000 — Güz 2026'ya göre +%19,05 artış (Güz 2026: SEK 63,000/dönem, toplam SEK 378,000)"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-programming"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Game Design and Graphics",
+        "ucas_or_program_code": "HSG1K / UU-K5365",
+        "degree_type": "BA (Bachelor of Arts, major: Game Design)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı: Orta düzey matematik (İsveç yeni sisteminde matematik, nivå 2a/2b/2c / eski Matematik 2a/2b/2c dengi) + genel giriş şartları",
+          "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+          "Seçim: Tamamlanmış lise notları (portfolyo zorunluluğu belirtilmemiştir)",
+          "Güz 2027 AB-dışı harç: SEK 75,000/dönem (SEK 150,000/yıl), toplam SEK 450,000 (Güz 2026: SEK 63,000/dönem, toplam SEK 378,000)"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-graphics"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Game Design and Level Design",
+        "ucas_or_program_code": "HLD1K / UU-K5367",
+        "degree_type": "BA (Bachelor of Arts, major: Game Design)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı: Orta düzey matematik (nivå 2a/2b/2c) + genel giriş şartları",
+          "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+          "Seçim: Tamamlanmış lise notları (portfolyo zorunluluğu belirtilmemiştir)",
+          "Güz 2027 AB-dışı harç: SEK 75,000/dönem (SEK 150,000/yıl), toplam SEK 450,000 (Güz 2026: SEK 63,000/dönem, toplam SEK 378,000)"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-level-design"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Game Design and Project Management",
+        "ucas_or_program_code": "HSL1K / UU-K5375",
+        "degree_type": "BA (Bachelor of Arts, major: Game Design)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; oyun üretimi ve proje yönetimi odağı (klasik Ekonomi/Finans lisansı değildir)",
+          "Özel giriş şartı: Orta düzey matematik (nivå 2a/2b/2c) + genel giriş şartları",
+          "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+          "Güz 2027 AB-dışı harç: SEK 75,000/dönem (SEK 150,000/yıl), toplam SEK 450,000 (Güz 2026: SEK 63,000/dönem, toplam SEK 378,000)"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-project-management"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Energy Transition – Sustainability and Leadership",
+        "ucas_or_program_code": "TEO1K / UU-K1810",
+        "degree_type": "BSc (Bachelor of Science, major: Sustainable Energy Transition)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartları: İleri düzey matematik (fortsättning nivå 1b veya 1c), orta düzey fen bilimleri (naturkunskap nivå 2) ve temel düzey sosyal bilimler (samhällskunskap nivå 1b veya 1a2)",
+          "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+          "Güz 2026 ve Güz 2027 AB-dışı harç: SEK 82,500/dönem (SEK 165,000/yıl), toplam SEK 495,000 (en pahalı İngilizce lisans)"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-energy-transition-sustainability-and-leadership"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Leadership – Quality Management – Improvement",
+        "ucas_or_program_code": "TKV1K / UU-K1460",
+        "degree_type": "BSc (Bachelor of Science, major: Industrial Engineering and Management)",
+        "duration_years": 3,
+        "language": "İngilizce (İsveççe çevrimiçi versiyonu da mevcuttur)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Campus Gotland (Visby) — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; ana dal resmî olarak Industrial Engineering and Management (Endüstri Mühendisliği ve Yönetimi)",
+          "Özel giriş şartı: İleri düzey matematik (fortsättning nivå 1b veya 1c) + genel giriş şartları",
+          "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+          "Güz 2026 ve Güz 2027 AB-dışı harç: SEK 75,000/dönem (SEK 150,000/yıl), toplam SEK 450,000"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-leadership-quality-management-improvement"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Egyptology",
+        "ucas_or_program_code": "HEG1K / UU-K5010",
+        "degree_type": "BA (Bachelor of Arts, major: Egyptology)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Uppsala ana kampüs — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartları: Temel düzey tarih (historia nivå 1b veya 1a2) ve temel düzey sosyal bilimler (samhällskunskap nivå 1b veya 1a2)",
+          "İngilizce: English level 2 / English 6 (IELTS 6.5 / alt 5.5; TOEFL yeni 4.5 / alt 4.0 veya eski 90 / W20)",
+          "Güz 2026 ve Güz 2027 AB-dışı harç: SEK 49,500/dönem (SEK 99,000/yıl), toplam SEK 297,000"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-egyptology"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Holocaust and Genocide Studies",
+        "ucas_or_program_code": "HFF1K / UU-K5067",
+        "degree_type": "BA (Bachelor of Arts, major: Holocaust and Genocide Studies)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Uppsala ana kampüs — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; insan hakları, kitlesel şiddet ve uluslararası tarih/siyaset odaklı disiplinlerarası program",
+          "Özel ders şartı yok (yalnız genel giriş şartları + English level 2 / English 6)",
+          "Güz 2026 ve Güz 2027 AB-dışı harç: SEK 49,500/dönem (SEK 99,000/yıl), toplam SEK 297,000"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-holocaust-and-genocide-studies"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Theoretical Philosophy",
+        "ucas_or_program_code": "HTF1K / UU-K5045",
+        "degree_type": "BA (Bachelor of Arts, major: Theoretical Philosophy)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Uppsala ana kampüs — 180 ECTS, tam zamanlı, yüz yüze; eğitim dili İNGİLİZCE; Güz 2027 başlangıçlı yeni açılım (30 Ağustos 2027 – 9 Haziran 2030)",
+          "Özel ders şartı yok (yalnız genel giriş şartları + English level 2 / English 6)",
+          "Seçim: Tamamlanmış lise notları (%66) + İsveççe SweSAT / Högskoleprovet (%34); İsveç dışında mezun olup SweSAT almayan adaylar lise notlarıyla değerlendirilir",
+          "Güz 2027 AB-dışı harç: SEK 49,500/dönem (SEK 99,000/yıl), toplam SEK 297,000"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-theoretical-philosophy"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Bachelor's Programme in Computer Science",
+        "ucas_or_program_code": "TDV1K",
+        "degree_type": "BSc (180 credits)",
+        "duration_years": 3,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — uluslararası İngilizce CS lisansı Uppsala'da YOKTUR; İsveççe yeterliği (örn. TISUS / İsveç lisesi İsveççe 3) gerekir",
+          "İngilizce lisans alternatifi yalnız Game Design and Programming (Campus Gotland) programıdır"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-computer-science"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Bachelor's Programme in Mechanical Engineering",
+        "ucas_or_program_code": "TMA1Y",
+        "degree_type": "BSc (Högskoleingenjör, 180 credits)",
+        "duration_years": 3,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — klasik çekirdek mühendislik lisansları (Makine vb.) İsveççe yürütülür; İngilizce lisans düzeyinde en yakın mühendislik programları Campus Gotland'daki Industrial Engineering & Management (Leadership–Quality–Improvement) ve Sustainable Energy Transition'dır"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-mechanical-engineering"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Bachelor's Programme in Biomedical Engineering",
+        "ucas_or_program_code": "TME1Y",
+        "degree_type": "BSc (Högskoleingenjör, 180 credits)",
+        "duration_years": 3,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — İngilizce biyomedikal mühendislik lisansı Uppsala'da YOKTUR"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-biomedical-engineering"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedicine Programme",
+        "ucas_or_program_code": "MBN1K",
+        "degree_type": "BSc (180 credits)",
+        "duration_years": 3,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — İngilizce biyomedikal bilimler yalnız yüksek lisans (MSc Biomedicine) düzeyinde sunulur"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/biomedicine-programme"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Bachelor's Programme in Biology/Molecular Biology",
+        "ucas_or_program_code": "TBM1K",
+        "degree_type": "BSc (180 credits)",
+        "duration_years": 3,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — Uppsala'da temel fen bilimleri (Biyoloji, Moleküler Biyoloji, Kimya vb.) lisansları İsveççedir"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-biology"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Medicine Programme (Läkarprogrammet)",
+        "ucas_or_program_code": "MLA2Y",
+        "degree_type": "Professional Degree (360 credits)",
+        "duration_years": 6,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — klinik staj ve hasta iletişimi nedeniyle ileri İsveççe zorunludur; İngilizce Tıp programı YOKTUR"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/medicine-programme"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Bachelor of Science Programme in Pharmacy",
+        "ucas_or_program_code": "FRC1Y",
+        "degree_type": "BSc (180 credits)",
+        "duration_years": 3,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — İsveç'in tek Eczacılık Fakültesi (QS Pharmacy & Pharmacology #24 dünya); İngilizce lisans yoktur"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-pharmacy"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Master of Science Programme in Pharmacy (Apotekarprogrammet)",
+        "ucas_or_program_code": "FAO2Y",
+        "degree_type": "Integrated Professional Degree (300 credits)",
+        "duration_years": 5,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — 5 yıllık bütünleşik eczacılık programı"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/masters-programme-pharmacy"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Bachelor's Programme in Business and Economics",
+        "ucas_or_program_code": "SEK1K",
+        "degree_type": "BSc (180 credits)",
+        "duration_years": 3,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — klasik Ekonomi ve İşletme lisansı İsveççe yürütülür; İngilizce lisans düzeyinde işletme/yönetim odaklı en yakın seçenekler Game Design and Project Management ile Industrial Engineering & Management (Leadership–Quality–Improvement) programlarıdır"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/bachelors-programme-business-and-economics"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Law Programme (Juristprogrammet)",
+        "ucas_or_program_code": null,
+        "degree_type": "Professional Degree (270 credits)",
+        "duration_years": 4.5,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — İsveç mevzuatına dayalı 4,5 yıllık hukuk eğitimi; İngilizce LLB programı YOKTUR"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/law-programme"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology Programme (Psykologprogrammet)",
+        "ucas_or_program_code": "SPS2Y",
+        "degree_type": "Professional Degree (300 credits)",
+        "duration_years": 5,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Eğitim dili İSVEÇÇE — klinik uygulama ve psikolog lisansı için İsveççe zorunludur; Uppsala'da İngilizce Psikoloji lisansı YOKTUR"
+        ],
+        "official_program_url": "https://www.uu.se/en/study/programme/psychology-programme"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes_after_graduation_no_final_year_conditional",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "not_required_for_general_entry",
+      "minimum_gpa_percent": null,
+      "details": "Resmî UniversityAdmissions.se Türkiye lisans sayfasına göre (güncelleme: 6 Ekim 2026), tamamlanmış Türk Lise Diploması (Lise/Lisesi Diploması, Devlet Lise Diploması, Anadolu Lisesi Diploması, Devlet Teknik/Meslek Lisesi Diploması) ve tüm yılları kapsayan final transkripti GENEL giriş şartını doğrudan karşılar; YKS yerleştirme belgesi istenmez. KRİTİK KISIT (KOŞULLU KABUL YOK!): Uppsala University resmî başvuru kılavuzu ve giriş şartları sayfalarında açıkça 'students who are in their last year of upper secondary studies are not able to apply for a Bachelor's programme at Uppsala University' ve 'You cannot apply until you have completed your upper secondary (high school) studies. You must submit an official transcript and your Certificate of Graduation/Diploma by the document deadline 1 February' denilmektedir. Dolayısıyla L12'de okuyan (Haziran'da mezun olacak) bir aday 15 Ocak 2027 / 1 Şubat 2027 belgeli Güz 2027 uluslararası turuna BAŞVURAMAZ; mezuniyet sonrası bir sonraki döngüde (ör. Güz 2028) başvurabilir."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_used_for_specific_subject_prerequisites",
+      "min_ap_count": "Sabit zorunlu AP adedi yoktur (Türk Lise Diploması genel şartı tek başına karşılar; AP yalnız program-özel İsveç lise dersi denkliklerini karşılamak için kullanılır)",
+      "min_ap_scores": "3 (College Board AP sınavı ile özel ders denkliği aranırken minimum 3/5 — universityadmissions.se ABD tablosu)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Game Design & Programming (EN): ileri düzey matematik (matematik fortsättning nivå 1c) gerekir — UA ABD AP tablosunda AP Calculus AB veya BC (min 3/5) matematik 5 / fördjupning nivå 1 denkliğini dahi aşarak güçlü karşılık verir; AP Pre-calculus matematik 3b (fortsättning nivå 1b) olarak eşlenir."
+        ],
+        "core_engineering": [
+          "Energy Transition (EN): ileri matematik (1b/1c) + orta düzey fen (naturkunskap nivå 2 — AP Environmental Science veya son 3 yılda biyoloji/kimya/fizikten 2'si) + temel sosyal bilimler (1b/1a2)",
+          "Leadership–Quality–Improvement (EN): ileri matematik (fortsättning nivå 1b/1c)"
+        ],
+        "design_3d_modeling": [
+          "Game Design & Graphics / Level Design (EN): orta düzey matematik (nivå 2a/2b/2c)"
+        ],
+        "biomedical_bioeng": [
+          "İngilizce lisans yok (Biomedical Engineering & Biomedicine İsveççe)"
+        ],
+        "molecular_compbio": [
+          "İngilizce lisans yok (Biology/Molecular Biology İsveççe)"
+        ],
+        "medicine_health": [
+          "İngilizce lisans yok (Medicine & Pharmacy İsveççe)"
+        ],
+        "econ_business_finance": [
+          "Game Design & Project Management (EN): orta düzey matematik (nivå 2a/2b/2c); klasik Business & Economics İsveççe"
+        ],
+        "law_ir_politics": [
+          "Holocaust & Genocide Studies (EN): özel ders şartı yok (yalnız genel giriş + İngilizce); Law İsveççe"
+        ],
+        "psychology_cogsci": [
+          "İngilizce lisans yok (Psychology İsveççe)"
+        ],
+        "humanities_arts_media": [
+          "Egyptology (EN): temel düzey tarih (1b/1a2) + temel sosyal bilimler (1b/1a2)",
+          "Theoretical Philosophy (EN): özel ders şartı yok (yalnız genel giriş + İngilizce)"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP dersleri genel kabul için zorunlu tutulmadığından ayrıca yayımlanmış bir 'yasaklı AP listesi' yoktur; ancak UniversityAdmissions.se ABD tablosu yalnız çekirdek akademik dersleri (Calculus AB/BC, Pre-calculus, Physics 1/2/C, Chemistry, Biology, Environmental Science, Comparative Gov & Politics, History, Modern Languages) eşler."
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "UniversityAdmissions.se'de College Board AP sınavları (min 3/5) 1. sınıf üniversite kredi/ders muafiyeti için değil, lisans programlarının özel lise dersi giriş şartlarını (ör. İsveç yeni Gy25 sistemindeki matematik fortsättning nivå 1b/1c, fysik 2, kemi 1/2, biologi 2, naturkunskap 2, samhällskunskap 2, historia 1b) karşılamak için kullanılır."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "SAT veya ACT İsveç merkezi kabul sisteminde (UniversityAdmissions.se) genel kabul veya not ortalaması sıralaması için kullanılmaz. Yalnız İsveççe yürütülen SweSAT (Högskoleprovet) bazı programlarda (ör. Theoretical Philosophy %34) İsveççe sınava girenler için ek sıralama kanalı sunar; uluslararası adaylar lise notlarıyla değerlendirilir.",
+      "subject_entrance_tests": [],
+      "interview_required": "Hayır. 9 İngilizce lisans programının tamamında seçim tamamlanmış lise mezuniyet notları üzerinden yapılır (Theoretical Philosophy'de İsveççe SweSAT alanlar için %34 ek kota); mülakat, motivasyon mektubu veya portfolyo istenmez."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "İsveç genel lisans İngilizce şartı: English level 2 / English 6 (2025 Gy25 adlandırma reformuyla eski 'English 6', yeni 'English level 2' oldu). UniversityAdmissions.se onaylı eşikler: (1) IELTS Academic / IELTS Online / IELTS UKVI (Academic) / IELTS One Skill Retake (Academic): genel 6.5, hiçbir alt bölüm 5.5 altında değil (General Training ve IELTS Indicator kabul edilmez). (2) TOEFL iBT / Home Edition / Paper Edition: 21 Ocak 2026 ve sonrası sonuçlarda yeni 1–6 ölçeğinde toplam 4.5, hiçbir bölüm 4.0 altında değil; 20 Ocak 2026 ve öncesi sonuçlarda toplam 90, Yazma (Writing) min 20 (MyBest, ITP, Essentials kabul edilmez). (3) Cambridge: C1 Advanced (CAE) min 180 veya C2 Proficiency (CPE). (4) Pearson PTE Academic / Online: 62 (Yazma 61). (Not: İngilizce seviye 3 / English 7 isteyen yüksek lisans programları için IELTS 7.0/6.0, TOEFL yeni 5.0/4.5 veya eski 100/W20 gerekir.)",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "9 İngilizce lisans programı için İsveççe şartı yoktur. Ancak Tıp (Medicine), Eczacılık (Pharmacy), Hukuk (Law), Psikoloji (Psychology), Bilgisayar Bilimi (CS), Makine Mühendisliği, Biyomedikal Mühendislik, Biyomedisin, Biyoloji/Moleküler Biyoloji ve Ekonomi/İşletme lisanslarının TAMAMI İSVEÇÇE'dir ve ileri düzey İsveççe yeterliği (TISUS veya İsveç lise İsveççe 3 dengi) gerektirir.",
+      "notes": "Resmî UniversityAdmissions.se Türkiye sayfası açıktır: 'Upper secondary studies completed in this country do not meet the English requirement for studies in Sweden. Even if you studied English at your upper secondary school, it is not enough to give you eligibility in regard to English.' İngilizce eğitim veren özel Türk liselerinden mezun olmak muafiyet SAĞLAMAZ; onaylı İngilizce sınavı zorunludur. (ABD lisesini 4 yıl tam bitirenlerde English 6 muafiyeti vardır; ancak GED yalnız English 5 sayılır.)"
+    },
+    "application_process": {
+      "portal": "UniversityAdmissions.se (İsveç ulusal merkezi başvuru portalı — Uppsala'ya ayrıca belge gönderilmez). En fazla 8 lisans programı tercih sırasına göre dizilir (aynı anda en fazla 45 ECTS / 1 tam zamanlı lisans programından teklif alınabilir; tercih sırası kritiktir!). AB/EEA/İsviçre dışı vatandaşlar için dönem başına iade edilmeyen SEK 900 başvuru ücreti.",
+      "deadlines": [
+        {
+          "round": "Güz 2027 Uluslararası Başvuru Açılışı",
+          "date": "16 Ekim 2026",
+          "note": "UniversityAdmissions.se portalı açılır"
+        },
+        {
+          "round": "Güz 2027 Başvuru ve Tercih Sıralama Son Tarihi",
+          "date": "15 Ocak 2027",
+          "note": "AB-dışı adaylar için kesin son tarih; geç başvurular burs hakkı doğurmaz ve çoğu lisans geç başvuru kabul etmez"
+        },
+        {
+          "round": "Başvuru Ücreti (SEK 900) ve Belgeler Son Tarihi",
+          "date": "1 Şubat 2027",
+          "note": "Lise diploması, final transkript, pasaport ve İngilizce sınav skorunun ulaşması gerekir (final sınıf öğrencileri başvuramaz!)"
+        },
+        {
+          "round": "Burs Başvuru Penceresi (yalnız uygun ülke vatandaşları)",
+          "date": "16 Ocak – 1 Şubat 2027",
+          "note": "1. sıraya Uppsala programı yazanlara 16 Ocak'ta bağlantı e-postası gider (T.C. vatandaşları lisans düzeyinde kurumsal UU burslarına uygun değildir)"
+        },
+        {
+          "round": "Kabul Sonuçları (Lisans)",
+          "date": "8 Nisan 2027",
+          "note": "Yüksek lisans sonuçları 1 Nisan 2027; uluslararası turda teklifi ayrıca 'kabul etme' adımı gerekmez"
+        },
+        {
+          "round": "Dönem Başlangıcı",
+          "date": "30 Ağustos 2027",
+          "note": "Güz 2027 – 9 Haziran 2030 (3 yıllık 180 ECTS lisanslar)"
+        }
+      ],
+      "reference_letters_count": "İstenmez (lisans kabulü merkezi olarak lise mezuniyet notu + özel ders yeterliği + İngilizce üzerinden yapılır).",
+      "essays_or_personal_statement": "İstenmez (lisans kabulünde motivasyon mektubu değerlendirilmez).",
+      "portfolio_or_maker_supplement": "İstenmez (Game Design lisansları dahil 9 İngilizce lisansın program sayfalarında portfolyo şartı yoktur).",
+      "required_documents_checklist": [
+        "UniversityAdmissions.se hesabı, en fazla 8 tercihli ve doğru sıralanmış başvuru (son tarih: 15 Ocak 2027)",
+        "SEK 900 iade edilmeyen başvuru ücreti ödeme kanıtı (AB-dışı, son tarih: 1 Şubat 2027)",
+        "Geçerli pasaportun fotoğraflı ve kişisel bilgi sayfası taraması",
+        "Tamamlanmış Türk MEB Lise Diploması (orijinal Türkçe + onaylı/mühürlü İngilizce veya İsveççe çeviri; okul İngilizce düzenliyorsa yalnız İngilizce genellikle yeterlidir, gerekirse orijinal de istenebilir) — L12 ara transkriptle koşullu başvuru YAPILAMAZ",
+        "Tüm lise yıllarını kapsayan final transkripti (orijinal + resmî çeviri; isim ve doğum tarihi pasaportla birebir aynı olmalıdır)",
+        "İngilizce yeterlik belgesi: IELTS Academic/Online/One Skill Retake (6.5, alt ≥5.5) veya TOEFL iBT/Home (yeni 4.5, alt ≥4.0; eski 90, W≥20) veya Cambridge C1 (180) veya PTE Academic (62, W≥61) — çevrimiçi doğrulanabilir TRF/rapor",
+        "Varsa program-özel ders eksiklerini gösteren resmî College Board AP skor raporu (min 3/5) veya okul müfredatı",
+        "Varsa önceki üniversite transkriptleri (genel lise diplomasının yerine geçmez ama özel ders denkliklerini sağlayabilir)",
+        "Oturum izni aşaması (kabul sonrası): İlk dönem harç dekontu + Migrationsverket geçim kanıtı (SEK 10,656/ay, 2026 kuralı)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "Program bazlı AB/EEA/İsviçre dışı Güz 2027 resmî harçları (uu.se program sayfaları; dönemlik 2 taksit = 1 yıl): (1) Uppsala Beşeri Bilimler — Egyptology, Holocaust & Genocide Studies, Theoretical Philosophy: SEK 49,500/dönem = SEK 99,000/yıl (toplam 3 yıl SEK 297,000). (2) Campus Gotland — 4 Game Design programı (Programming, Graphics, Level Design, Project Management) ve Leadership–Quality Management–Improvement (Industrial Engineering & Management): SEK 75,000/dönem = SEK 150,000/yıl (toplam 3 yıl SEK 450,000). [ÖNEMLİ ARTIŞ: 4 Game Design programı Güz 2026'da SEK 63,000/dönem = SEK 126,000/yıl (toplam SEK 378,000) iken Güz 2027'de +%19,05 zamlanmıştır!] (3) Energy Transition – Sustainability and Leadership: SEK 82,500/dönem = SEK 165,000/yıl (toplam 3 yıl SEK 495,000). (Genel uu.se lisans harç bandı: SEK 49,500 – 90,000/dönem.)",
+      "annual_tuition_eu": "0 SEK (AB/EEA ve İsviçre vatandaşları için başvuru ücreti ve öğrenim ücreti tamamen ücretsizdir).",
+      "estimated_annual_living_cost": "Uppsala University resmî örnek aylık öğrenci bütçesi (uu.se/living-in-sweden/financing — enflasyon hariç eski taban): Konaklama SEK 4,000–6,500 + Yemek SEK 3,400 + Ulaşım SEK 500 + Mobil/İnternet SEK 300 + Giyim SEK 500 + Sosyal SEK 800 = Toplam SEK 9,500–11,600/ay (yıllık ~SEK 114,000–139,200). BÜYÜK AVANTAJ (KONUT GARANTİSİ!): AB-dışı ücret ödeyen öğrenciler (T.C. vatandaşları dahil), zamanında başvurup teklifi zamanında kabul etmeleri şartıyla Uppsala University Housing Office tarafından GARANTİLİ öğrenci yurdu odası hakkına sahiptir (kira öğrenciye aittir; AB/EEA öğrencilerine garanti yoktur!).",
+      "visa_blocked_account_or_proof": "Migrationsverket resmî geçim şartı (2026 başvuruları): en az SEK 10,656/ay (2025: SEK 10,584/ay) — 10 ay/yıl için ~SEK 106,560, 12 ay için ~SEK 127,872 (üniversite ücretsiz yemek/konut sağlarsa sırasıyla SEK 2,960 ve SEK 4,736/ay düşülebilir). 2027 resmi endeks tutarı henüz sitede yayımlanmamıştır (UNVERIFIED). KRİTİK ÇALIŞMA SAATİ DEĞİŞİKLİĞİ (11 Haziran 2026 yürürlük!): 11 Haziran 2026 ve sonrasında verilen lisans/yüksek lisans öğrenci oturum izinlerinde dönem içinde HAFTADA EN FAZLA 15 SAAT çalışma sınırı getirilmiştir (Haziran, Temmuz, Ağustos yaz aylarında ve zorunlu staj/araştırma/üniversite temsilciliği görevlerinde sınırsızdır). Not: uu.se'nin 12 Mayıs 2023 tarihli eski finans sayfasında hâlâ 'sınır yoktur' yazsa da güncel yasal bağlayıcı kural Migrationsverket'in 15 saat/hafta sınırıdır!",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Uppsala University Global Scholarship (YALNIZ YÜKSEK LİSANS!)",
+          "coverage": "Tam öğrenim ücreti muafiyeti (yaşam giderlerini kapsamaz; son derece rekabetçi — başvuranların yalnız ~%2'sine verilir)",
+          "criteria": "AB-dışı vatandaşlar (T.C. dahil) UYGUNDUR ANCAK YALNIZCA uluslararası YÜKSEK LİSANS (Master's) programları içindir; LİSANS (Bachelor's) öğrencileri BAŞVURAMAZ!",
+          "deadline": "16 Ocak – 1 Şubat 2027 (Yüksek lisans için; 1. sıra Uppsala olmalı)"
+        },
+        {
+          "name": "Anders Wall's Scholarship & Swedish Chamber of Commerce in Hong Kong Scholarship (Lisans)",
+          "coverage": "Tam harç (Anders Wall) / İlk dönem kısmi katkı (Hong Kong Chamber)",
+          "criteria": "T.C. vatandaşları UYGUN DEĞİLDİR (Anders Wall yalnız Afrika ülkeleri vatandaşlarına; Hong Kong Chamber yalnız Hong Kong SAR pasaport sahiplerine açıktır). Uppsala'da 21 Aralık 2026 güncel resmî lisans bursları sayfasına göre T.C. vatandaşlarının başvurabileceği başka kurumsal lisans bursu YOKTUR.",
+          "deadline": "16 Ocak – 1 Şubat 2027"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Uppsala University'de Tıp, Eczacılık (QS Pharmacy #24), Hukuk, Psikoloji, Bilgisayar Bilimi, Makine Mühendisliği, Biyomedikal Mühendislik, Biyomedisin, Biyoloji/Moleküler Biyoloji ve Ekonomi/İşletme lisansları İSVEÇÇE'dir; Liberal Arts lisansı yoktur ve Sustainable Management yalnız Yüksek Lisans (Master's) düzeyindedir. Buna karşılık yüksek lisans düzeyinde Uppsala çok geniş bir İngilizce portföye (ör. MSc Biomedicine, MSc Molecular Medicine, MSc Precision Medicine, MSc Sustainable Management, MSc Psychology, MSc Game Design vb.) ve AB-dışı T.C. vatandaşlarına açık tam harç kapsamlı Uppsala University Global Scholarship (%2 kabul oranlı!) imkânına sahiptir.",
+    "fit_by_field": {
+      "cs_software": "Klasik Computer Science lisansı İSVEÇÇE'dir (TDV1K). Tek İngilizce bilişim/kodlama odaklı lisans Campus Gotland'daki BA Game Design and Programming (HSP1K, ileri mat 1c gerekir, Güz 2027 SEK 150,000/yıl)'dir.",
+      "core_engineering": "Klasik Makine/EE mühendislikleri İSVEÇÇE'dir. İngilizce olarak Campus Gotland'da iki güçlü BSc vardır: Leadership – Quality Management – Improvement (ana dal: Industrial Engineering and Management, SEK 150,000/yıl) ve Energy Transition – Sustainability and Leadership (SEK 165,000/yıl).",
+      "design_3d_modeling": "Oyun/3B tasarım alanında Campus Gotland Avrupa'nın bilinen merkezlerindendir: BA Game Design and Graphics ve BA Game Design and Level Design (İngilizce, portfolyosuz, orta mat 2a/2b/2c, Güz 2027 SEK 150,000/yıl). Klasik Mimarlık/Endüstriyel Tasarım lisansı yoktur.",
+      "biomedical_bioeng": "Biomedical Engineering (TME1Y) ve Biomedicine (MBN1K) lisanslarının her ikisi de İSVEÇÇE'dir; İngilizce biyomedikal eğitim yalnız yüksek lisans (MSc Biomedicine vb.) düzeyindedir.",
+      "molecular_compbio": "Biology / Molecular Biology (TBM1K) ve diğer temel fen bilimleri lisansları İSVEÇÇE'dir; İngilizce lisans seçeneği yoktur.",
+      "medicine_health": "QS Pharmacy & Pharmacology #24 dünya başarısına rağmen Tıp (MLA2Y, 6 yıl), Eczacılık BSc (FRC1Y, 3 yıl) ve Bütünleşik Eczacılık (FAO2Y, 5 yıl) dahil tüm sağlık lisansları İSVEÇÇE'dir.",
+      "econ_business_finance": "Klasik Business and Economics lisansı (SEK1K) İSVEÇÇE'dir; Sustainable Management yalnız Master's düzeyindedir. İngilizce olarak oyun yönetimi odaklı Game Design and Project Management (SEK 150,000/yıl) veya endüstri mühendisliği/kalite yönetimi (Leadership–Quality–Improvement) vardır.",
+      "law_ir_politics": "Law Programme (4,5 yıl) İSVEÇÇE'dir. İngilizce tek yakın sosyal/tarihsel seçenek Uppsala ana kampüsteki BA Holocaust and Genocide Studies (SEK 99,000/yıl)'dir.",
+      "psychology_cogsci": "Psychology Programme (SPS2Y, 5 yıl) İSVEÇÇE'dir; İngilizce Psikoloji lisansı yoktur (MSc Psychology mevcuttur).",
+      "humanities_arts_media": "Uppsala ana kampüste çok uygun harçlı (SEK 99,000/yıl) 2 İngilizce beşeri lisans vardır: BA Egyptology (tarih + sosyal bilimler şartı) ve Güz 2027 yeni açılan BA Theoretical Philosophy (özel ders şartı yok). Liberal Arts lisansı mevcut değildir."
+    },
+    "general_notes": {
+      "advantages": [
+        "Dünya ilk 100 köklü araştırma üniversitesi: QS 2026 #93, QS 2027 #87 (İsveç 3.), ARWU 2026 #94, QS Sustainability 2026 #26; Pharmacy & Pharmacology #24",
+        "AB-dışı ücret ödeyen öğrencilere GARANTİLİ KONUT (Uppsala University Housing Office — Hollanda/Amsterdam konut krizine kıyasla büyük avantaj!)",
+        "Çok düşük beşeri lisans harcı (Uppsala ana kampüs: SEK 99,000/yıl ≈ €8,700–€9,000 düzeyinde; Campus Gotland SEK 150,000–165,000/yıl)",
+        "Türk Lise Diploması tek başına genel giriş şartını karşılar; YKS, SAT/ACT, mülakat, referans mektubu veya portfolyo istenmez",
+        "College Board AP sınavları (min 3/5) özel İsveç lise dersi denkliklerini (özellikle AP Calculus AB/BC → matematik 5) kolayca karşılar",
+        "IELTS Online, IELTS One Skill Retake ve TOEFL iBT Home Edition UniversityAdmissions.se tarafından kabul edilir"
+      ],
+      "risks_and_traps": [
+        "KOŞULLU KABUL YOK (EN BÜYÜK TUZAK!): L12 son sınıf öğrencileri Güz 2027 uluslararası turuna BAŞVURAMAZ; 1 Şubat 2027'ye kadar tamamlanmış lise diploması ve final transkripti zorunludur (1 yıl ara / gap year planı gerekir!)",
+        "ÇOK DAR İNGİLİZCE LİSANS YELPAZESİ: Yalnız 9 İngilizce lisans vardır (6'sı Visby/Gotland adası kampüsünde!). Tıp, Eczacılık, Hukuk, Psikoloji, CS, Makine/Biyomedikal Mühendislik, Biyoloji ve Ekonomi lisanslarının TAMAMI İSVEÇÇE'dir",
+        "LİSANS BURSU YOK (T.C. İÇİN): Uppsala University Global Scholarship YALNIZ YÜKSEK LİSANS içindir; lisans düzeyindeki 2 burs (Anders Wall ve Hong Kong Chamber) T.C. vatandaşlarına kapalıdır",
+        "GAME DESIGN +%19,05 HARÇ ZAMMI: 4 Game Design programı Güz 2026'da SEK 126,000/yıl (toplam 378,000) iken Güz 2027'de SEK 150,000/yıl (toplam 450,000)'e yükselmiştir",
+        "15 SAAT/HAFTA ÇALIŞMA SINIRI (11 Haziran 2026): Yeni İsveç mevzuatı dönem içinde lisans/YL öğrencilerini haftada max 15 saatle sınırlar (Haziran–Ağustos hariç); uu.se'nin 2023 tarihli eski sayfasındaki 'sınır yok' ifadesi güncelliğini yitirmiştir!",
+        "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liselerinden mezuniyet UniversityAdmissions.se'de English level 2/6 muafiyeti sağlamaz"
+      ],
+      "rk_l11_l12_course_advice": "Uppsala University hedefleyen adaylar için L11–L12 planı: (1) EN KRİTİK KURAL — mezuniyet sonrası 1 yıllık gap year/bekleme olmadan L12'den doğrudan Güz girişine başvurulamaz (1 Şubat'a kadar lise diploması şarttır); bu yüzden Uppsala'yı ya gap year planına ya da gelecekte tam harç burslu (Global Scholarship) İngilizce Yüksek Lisans (Master's) hedefine konumlandırın. (2) İngilizce lisans yalnız 9 adettir ve 6'sı Gotland adasındaki Visby kampüsündedir: Game Design (Programming, Graphics, Level Design, Project Mgmt), Energy Transition ve Leadership–Quality–Improvement (Industrial Engineering & Management). Uppsala ana kampüste yalnız Egyptology, Holocaust & Genocide Studies ve Theoretical Philosophy İngilizcedir. (3) Özel giriş şartları için AP stratejisi: Energy Transition, Leadership–Quality–Improvement ve Game Design & Programming için AP Calculus AB veya BC (min 3/5, hedef 4–5) ileri matematik şartını rahatlıkla karşılar; Energy Transition için ek olarak AP Environmental Science (veya 2 fen dersi) avantajlıdır. (4) İngilizce eğitim veren özel Türk liseleri muafiyet sağlamadığından IELTS Academic/Online (6.5, alt ≥5.5) veya TOEFL iBT (yeni 4.5, alt ≥4.0) skorunu başvuru öncesi hazır edin. (5) T.C. vatandaşları için lisans bursu bulunmadığından yıllık SEK 99,000–165,000 harç + SEK 10,656/ay geçim kanıtını (2026 bazı) tam finanse edin; dönem içi çalışma 11 Haziran 2026 sonrası haftada max 15 saatle sınırlıdır."
+    },
+    "verification_gaps": [
+      "QS World University Rankings by Subject 2026 için Eczacılık Fakültesi'nin 13 Nisan 2026 tarihli resmî haberinde Pharmacy & Pharmacology #24 olarak geçmekle birlikte aynı haber gövdesi 'QS 2025' ifadesini kullanarak sürüm yılı etiketini karıştırmıştır; diğer tekil alan sıralamaları (Engineering, Computer Science, Humanities vb.) uu.se resmî duyurularında bulunamadığından UNVERIFIED bırakılmıştır.",
+      "UniversityAdmissions.se resmî ABD/AP tablosunda AP Seminar ve AP Research (AP Capstone) açıkça listelenmemiştir; bu nedenle ap_seminar_research_counted 'UNVERIFIED' olarak işaretlenmiştir.",
+      "Türk Lise Diploması için Uppsala University'nin program bazında en son yerleşen minimum lise not ortalaması (merit rating / GPA cutoff) merkezi uluslararası seçim verilerinde yayımlanmamaktadır (minimum_gpa_percent: null).",
+      "Migrationsverket sayfasında 2026 başvuruları için aylık geçim kanıtı SEK 10,656/ay (2025: SEK 10,584/ay) olarak doğrulandı; 2027 başvuruları için güncellenmiş tutar henüz migrationsverket.se sayfasında yayımlanmamıştır.",
+      "uu.se/en/study/bachelors-studies/living-in-sweden/financing sayfası 12 Mayıs 2023 tarihli olup hâlâ çalışma saatlerinde sınır olmadığını yazmaktadır; ancak Migrationsverket'in güncel sayfası 11 Haziran 2026 itibarıyla dönem içi haftada 15 saat sınırını resmî olarak doğrulamıştır.",
+      "İsveççe yürütülen lisans programlarının (ör. CS, Makine Müh., Tıp, Eczacılık, Hukuk, Psikoloji, Ekonomi) AB-dışı harçları ve kesin son başvuru tarihleri bu İngilizce odaklı dosyada ayrı ayrı çekilmemiştir.",
+      "2026-2027 ve 2027-2028 verileri esas alınmıştır; sonraki başvuru döngülerinde harç, Migrationsverket geçim miktarı ve İngilizce lisans listesi yeniden teyit edilmelidir."
+    ],
+    "source_urls": [
+      "https://www.uu.se/en/about-uu/rankings",
+      "https://www.uu.se/en/news/2025/2025-06-19-uppsala-university-in-the-worlds-top-100",
+      "https://www.uu.se/en/news/2026/2026-06-18-uppsala-university-climbs-international-rankings",
+      "https://www.uu.se/en/news/2026/2026-10-01-competition-growing-in-thes-world-rankings",
+      "https://www.uu.se/en/news/2026/2026-11-18-uppsala-university-climbing-in-sustainability-ranking",
+      "https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy/news/archive/uppsala-university-rises-to-24th-in-the-world-in-pharmacy-and-pharmacology",
+      "https://www.uu.se/en/study/bachelors-studies/bachelors-programmes",
+      "https://www.uu.se/en/study/search?type=Programmes&level=Bachelor%27s+level&language=English&semester=Autumn+2027",
+      "https://www.uu.se/en/study/bachelors-studies/application",
+      "https://www.uu.se/en/study/bachelors-studies/application/application-guide",
+      "https://www.uu.se/en/study/bachelors-studies/application/entry-requirements",
+      "https://www.uu.se/en/study/bachelors-studies/fees",
+      "https://www.uu.se/en/study/bachelors-studies/scholarships",
+      "https://www.uu.se/en/study/bachelors-studies/scholarships/uppsala-university-scholarships",
+      "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+      "https://www.uu.se/en/study/bachelors-studies/living-in-sweden/financing",
+      "https://www.uu.se/en/study/bachelors-studies/living-in-sweden/housing",
+      "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-programming",
+      "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-graphics",
+      "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-level-design",
+      "https://www.uu.se/en/study/programme/bachelors-programme-game-design-and-project-management",
+      "https://www.uu.se/en/study/programme/bachelors-programme-energy-transition-sustainability-and-leadership",
+      "https://www.uu.se/en/study/programme/bachelors-programme-leadership-quality-management-improvement",
+      "https://www.uu.se/en/study/programme/bachelors-programme-egyptology",
+      "https://www.uu.se/en/study/programme/bachelors-programme-holocaust-and-genocide-studies",
+      "https://www.uu.se/en/study/programme/bachelors-programme-theoretical-philosophy",
+      "https://www.uu.se/en/study/programme/bachelors-programme-computer-science",
+      "https://www.uu.se/en/study/programme/bachelors-programme-mechanical-engineering",
+      "https://www.uu.se/en/study/programme/bachelors-programme-biomedical-engineering",
+      "https://www.uu.se/en/study/programme/biomedicine-programme",
+      "https://www.uu.se/en/study/programme/bachelors-programme-biology",
+      "https://www.uu.se/en/study/programme/medicine-programme",
+      "https://www.uu.se/en/study/programme/bachelors-programme-pharmacy",
+      "https://www.uu.se/en/study/programme/masters-programme-pharmacy",
+      "https://www.uu.se/en/study/programme/bachelors-programme-business-and-economics",
+      "https://www.uu.se/en/study/programme/law-programme",
+      "https://www.uu.se/en/study/programme/psychology-programme",
+      "https://www.uu.se/en/study/programme/masters-programme-sustainable-management",
+      "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/turkey/",
+      "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/united-states-of-america/",
+      "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+      "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+      "https://www.universityadmissions.se/en/apply-to-bachelors/pay-your-application-fee-non-eu-eea-bachelors/",
+      "https://www.universityadmissions.se/en/apply-to-bachelors/rank-your-selections-bachelors/",
+      "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/who-is-required-to-pay-fees/",
+      "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "eu_uzh",
+    "university_name": "University of Zurich (UZH)",
+    "country": "İsviçre",
+    "region": "EU",
+    "official_domain": "uzh.ch",
+    "academic_year_checked": "2026-2027 / 2027-2028 akademik döngüsü (2027 Tıp EMS ve ECUS takvimi dahil)",
+    "qs_2026_overall": "#100 dünya (QS World University Rankings 2026; arama özetleri üzerinden derlendi, UZH doğrudan sıralama sayfası bu oturumda 404 döndü; QS 2027'de #=98 olarak raporlanmaktadır)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (arama özetleri kaynaklı; topuniversities.com tam tablosu bu oturumda doğrudan çekilemediği için verification_gaps'te işaretlendi): Dentistry #7 dünya (skor 88.2), Medicine #=62 dünya; Anatomy & Physiology (skor 80.2), Biological Sciences (skor 75.7), Veterinary Science ve Economics & Econometrics kesin 2026 sıra numaraları doğrudan doğrulanamadı (UNVERIFIED). UZH resmî profili (uzh.ch/en/explore/portrait/profile.html) tıp, immünoloji, genetik, nörobilim, yapısal biyoloji ve ekonomi alanlarında uluslararası güçlü konum vurgulamaktadır.",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Software Systems (Softwaresysteme)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu; ileri modüllerde/literatürde İngilizce bileşenler)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Business, Economics and Informatics (OEC) — Major 150 ECTS + 30 ECTS Minor (toplam 180 ECTS)",
+          "Sadece Güz Dönemi (Fall Semester) başlangıcı mümkündür; Bahar Dönemi başvuruları işleme alınmaz ve CHF 150 başvuru ücreti iade edilmez",
+          "Türk MEB diploması (Anadolu/Fen Lisesi) + İsviçre'de tanınan bir Türk üniversitesinde ilgili alanda 4 yıllık programa YKS/ÖSYM yerleşme/kabul belgesi",
+          "Almanca C1 sertifikası (vizeye tabi adaylar için en geç 28 Şubat son teslim!)"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/software_systems.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Information Systems (Wirtschaftsinformatik)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu; ileri modüllerde/literatürde İngilizce bileşenler)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "OEC — Major 150 ECTS + 30 ECTS Minor",
+          "Sadece Güz Dönemi başlangıcı; ilk yıl ortak Informatics Assessment Level (programlama, matematik, istatistik, mikroekonomi, People-Oriented Computing)"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/information_systems.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Informatics with Natural Sciences (Informatik mit Naturwissenschaften)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "OEC — Major 120 ECTS + doğa bilimleri ağırlıklı Minor 60 ECTS",
+          "Sadece Güz Dönemi başlangıcı (Informatics)"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/informatics_sciences.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Artificial Intelligence (Minor Program)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc Minor (30 / 60 ECTS)",
+        "duration_years": 3,
+        "language": "Almanca / İngilizce modüller (ana lisans için C1 Almanca gerekir)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "ÖNEMLİ AYRIM: UZH'de Artificial Intelligence tek başına lisans MAJOR'u değil, OEC ve diğer fakülteler için Minor (30 veya 60 ECTS) programıdır",
+          "Yazılım Sistemleri, Bilişim Sistemleri, Ekonomi veya Fen bilimleri Major'u ile birleştirilmelidir"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/artificial_intelligence.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Human Centered Computing / People-Oriented Computing (Minor Program)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc Minor (30 / 60 ECTS)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "OEC — Tek başına Major değildir; 30 ECTS (OEC içi) veya 30/60 ECTS (diğer fakülte öğrencileri için) Minor olarak sunulur",
+          "İnsan-bilgisayar etkileşimi, kullanıcı odaklı bilişim ve toplum-teknoloji kesişimi odağındadır"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/human_centered_computing.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computational Linguistics and Language Technology",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH (Major 120 ECTS + Minor 60 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce (öğretim dili İngilizce; Fakülte idari belgeleri ve yan dal gerekliliği nedeniyle Almanca C1 uyarısına dikkat!)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Arts and Social Sciences (PhF) — Güz 2026 itibarıyla BA'dan BSc derecesine geçmiştir (eski BA Major 120 artık yeni kayıt almamaktadır)",
+          "cl.uzh.ch resmî sayfası: Tüm CL programlarında (Major 120 BSc, Minor 60, Digital Humanities & Text Mining Minor 30) öğretim dili İNGİLİZCE'dir",
+          "Python zorunlu olarak öğretilir (ön programlama bilgisi şart değil, lise düzeyi matematik temeli gerekir); 18 ECTS Computer Science + 15 ECTS tez içerir",
+          "Kritik uyarı: Resmî yönetmelikler Almancadır; ayrıca 180 ECTS lisans için 60 ECTS Minor zorunludur ve İngilizce program için C1 İngilizce (IELTS 7.0 alt S/W 6.5 veya TOEFL yeni 5 / eski 100) ile ek Minor dil gerekliliği Admissions Office'ten teyit edilmelidir"
+        ],
+        "official_program_url": "https://www.cl.uzh.ch/en/Studies/Bachelor/Major-120.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Spatial Data Science",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH (Minor / Study Program)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu; İngilizce literatür/araçlar)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Science (MNF) — Coğrafi veri analitiği, programlama ve mekânsal modelleme odağı; UZH'de bağımsız 'BSc Data Science' Major yerine bu alan ve Minor/yüksek lisans köprüleri sunulmaktadır"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/spatial_data_science.html"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedicine (Biomedizin)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Science (MNF) — Mono 180 ECTS veya Major 150 ECTS + Minor 30 ECTS",
+          "Biyomühendislik (Bioengineering) değil, insan biyolojisi/hastalık mekanizmaları ve translasyonel biyomedikal temel bilim programıdır",
+          "Türk diploması + ilgili alanda 4 yıllık Türk üniversitesine YKS yerleşme belgesi + C1 Almanca"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/biomedicine.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology (Biologie)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Science (MNF) — Molekülden gene, hücreye, organizmaya ve ekosistemlere uzanan kapsamlı temel biyoloji eğitimi",
+          "Türk diploması + ilgili alanda 4 yıllık Türk üniversitesine YKS yerleşme belgesi + C1 Almanca"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/biology.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biochemistry (Biochemie)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH (Mono 180 ECTS)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Science (MNF) — Kimya, fizik, matematik, moleküler biyoloji, biyokimya ve biyofizik odaklı laboratuvar ağırlıklı Mono program"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/biochemistry.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Chemistry (Chemie) & Business Chemistry (Wirtschaftschemie)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Science (MNF) — Saf Kimya (Chemie) ve kimya-ekonomi/yönetim birleşimli Wirtschaftschemie ayrı lisans seçenekleri olarak mevcuttur"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/chemistry.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Physics (Physik)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Science (MNF) — Güçlü lise matematik ve fizik temeli + C1 Almanca"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/physics.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Mathematics (Mathematik)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Science (MNF) — İleri analiz, cebir ve uygulamalı matematik odağı + C1 Almanca"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/mathematics.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Bioinformatics (Minor / Interdisciplinary Study Program)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc Minor / Study Program",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu; İngilizce teknik ders/literatür)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Science (MNF) — Biology, Biochemistry, Biomedicine ve Medicine verilerinin hesaplamalı analizi"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/bioinformatics.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Computational Science (Data Analytics in Natural Science — Minor)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc Minor (30 / 60 ECTS)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Science (MNF) — Bağımsız Major değildir; doğa bilimleri öğrencileri için 30 veya 60 ECTS veri analitiği ve hesaplamalı modelleme yan dalıdır"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/data_analytics_natural_science.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Environmental Sciences (Umweltwissenschaften) / Earth System Science / Geography",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Science (MNF) — Çevre bilimleri, yer sistem bilimleri ve coğrafya lisans seçenekleri"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/geography.html"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Human Medicine (Humanmedizin)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH (ardından MMed)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "KRİTİK ENGEL (01.01.2027 Merkblatt Aufenthaltsstatus): Yalnızca İsviçre/Lihtenştayn vatandaşları, İsviçre'de Daimi Oturum İzni (Permit C / Niederlassungsbewilligung) sahipleri veya yönetmelikteki özel kategoriler (a–h: en az 5 yıl kesintisiz çalışma izinli B, İsviçre Matura'sı sahibi B/F/N/S, en az 2 yıl ikametli ve C izinli/5 yıl çalışma izinli ebeveyn çocukları, diplomat çocukları, tanınmış mülteciler) başvurabilir!",
+          "Türkiye'den başvuran standart T.C. vatandaşı (Permit C veya özel İsviçre bağı olmayan) ADAYLAR KABUL EDİLMEZ",
+          "Uygun statüde olanlar için: swissuniversities kaydı 15 Şubat (kesin tarih!) + UZH online başvuru 1 Ocak–31 Mart + EMS yetenek testi (2027/28 tarihi: 7 Temmuz 2027); sadece Güz Dönemi başlangıcı"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/medicine.html"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Dental Medicine (Zahnmedizin)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026 Dentistry #7 dünya (arama özeti); ancak Permit C / özel oturum statüsü şartı (VZMS / Merkblatt a–h) nedeniyle standart T.C. vatandaşları için KAPALIDIR",
+          "Uygun statüde olanlar için: swissuniversities 15 Şubat + UZH 31 Mart + EMS 7 Temmuz 2027"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/dentistry.html"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Veterinary Medicine (Veterinärmedizin)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH (Vetsuisse Faculty)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Vetsuisse Faculty (Zürih-Bern ortak) — Permit C / özel oturum statüsü şartı (Merkblatt a–h) nedeniyle standart T.C. vatandaşları için KAPALIDIR",
+          "Uygun statüde olanlar için: swissuniversities 15 Şubat + UZH 31 Mart + EMS 7 Temmuz 2027"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/veterinary_medicine.html"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Chiropractic Medicine (Chiropraktische Medizin)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Permit C / özel oturum statüsü şartı (Merkblatt a–h) nedeniyle standart T.C. vatandaşları için KAPALIDIR",
+          "Uygun statüde olanlar için: swissuniversities 15 Şubat + UZH 31 Mart + EMS 7 Temmuz 2027"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/chiropractic_medicine.html"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (Volkswirtschaftslehre)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu; ileri ders/literatürde İngilizce)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "OEC — Major 150 ECTS + 30 ECTS Minor (ör. AI, Finance, Informatics veya dış fakülte)",
+          "SADECE Güz Dönemi başlangıcı (Bahar Dönemi başvurusu işlenmez, ücret iade edilmez!)",
+          "Türk diploması + ilgili alanda 4 yıllık Türk üniversitesine YKS yerleşme belgesi + C1 Almanca"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/economics.html"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business Administration (Betriebswirtschaftslehre)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "OEC — Major 150 ECTS + 30 ECTS Minor; Sadece Güz Dönemi başlangıcı",
+          "Assessment Level (1. yıl) işletme, ekonomi, matematik ve istatistik temellerini kapsar (en fazla 2 yılda tamamlanmalıdır)"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/business.html"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Finance (Banking & Finance)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "OEC — Major 150 ECTS + 30 ECTS Minor; Zürih finans merkezi ile doğrudan ekosistem bağı",
+          "Sadece Güz Dönemi başlangıcı; güçlü matematik ve istatistik altyapısı gerekir"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/finance.html"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Law (Rechtswissenschaft)",
+        "ucas_or_program_code": null,
+        "degree_type": "BLaw UZH (180 ECTS)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Law (Rechtswissenschaftliche Fakultät) — 60 ECTS Assessment Level + 120 ECTS ileri düzey (İsviçre özel hukuku, ceza hukuku, kamu hukuku)",
+          "Türk diploması + 4 yıllık Hukuk lisans programına YKS yerleşme belgesi + C1 Almanca"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/law.html"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (Politikwissenschaft)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA UZH in Social Sciences (Major 120 ECTS + Minor 60 ECTS)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Arts and Social Sciences (IPZ) — Siyaset teorisi, karşılaştırmalı siyaset, uluslararası ilişkiler ve araştırma yöntemleri",
+          "Bahar Dönemi başlangıcı yalnızca sınırlı ölçüde mümkündür (Güz Dönemi önerilir)"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/political_science.html"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor of Arts in European Studies (BAES — Joint Degree)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA (UNA Europa Joint Degree)",
+        "duration_years": 3,
+        "language": "Çok dilli / ortak üniversiteye bağlı (İngilizce/Almanca vb.)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "10 UNA Europa üniversitesi ortak programı; derece veren başlangıç ortakları KU Leuven, Bologna, Complutense Madrid ve Jagiellonian Krakow'dur",
+          "UZH hareketlilik (mobility) ortağı olarak Uluslararası/Karşılaştırmalı Hukuk, Dil ve Edebiyat/Kültür, Modern Tarih, Felsefe ve Siyaset Bilimi uzmanlıklarını (60 ECTS) sunar"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/BAES.html"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor in Sustainability (BASUS — Joint Degree)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA / Joint Degree (8 Avrupa Üniversitesi)",
+        "duration_years": 3,
+        "language": "Çok dilli / ortaklara bağlı (İngilizce odaklı hareketlilik)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Tüm öğrenciler 1. yılı Jagiellonian University (Krakow, Polonya)'da ortak giriş aşaması olarak geçirir",
+          "UZH, 2. ve 3. yıllarda Sosyoloji, Antropoloji, Etik ve Finans entegreli Social Sciences and Humanities uzmanlık yolunu sunar"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/Bachelor-Sustainabilty.html"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (Psychologie)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc UZH (Major 120 ECTS + Minor 60 ECTS)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Arts and Social Sciences — Ampirik ve istatistik ağırlıklı olduğu için BSc derecesi verir (klinik psikoloji, bilişsel sinirbilim, istatistik)",
+          "Bahar Dönemi başlangıcı sınırlıdır; Güz Dönemi önerilir; Türk diploması + 4 yıllık Psikoloji lisans programına YKS yerleşme belgesi + C1 Almanca"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/psychology.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Communication Science and Media Research (Publizistik- und Kommunikationswissenschaft)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA UZH in Social Sciences (Major 120 + Minor 60 ECTS)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Arts and Social Sciences — Kamusal iletişim, medya sistemleri, gazetecilik ve dijital iletişim"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/communication_media_studies.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Film Studies (Filmwissenschaft)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA UZH (Major 120 / Minor 60 ECTS)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Arts and Social Sciences — Film tarihi, film teorisi, estetik ve görsel kültür"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/film_studies.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History (Geschichte) / Art History (Kunstgeschichte) / Philosophy (Philosophie)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA UZH (Major 120 + Minor 60 ECTS)",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Arts and Social Sciences — Her üç alan da Major 120 veya Minor 60 ECTS olarak seçilebilir (uzmanlık sayfaları ayrı URL'lerle source_urls içinde doğrulanmıştır)"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/history.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "English Literature and Linguistics",
+        "ucas_or_program_code": null,
+        "degree_type": "BA UZH",
+        "duration_years": 3,
+        "language": "İngilizce / Fakülte genel kuralı (teyit gerektirir)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Arts and Social Sciences — İngiliz dili, edebiyatı ve kültürü; program dili ve ek Minor için C1 Almanca gerekliliği Admissions Office'ten teyit edilmelidir"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/english_language_literature.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sociology (Soziologie)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA UZH in Social Sciences",
+        "duration_years": 3,
+        "language": "Almanca (C1 zorunlu)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Faculty of Arts and Social Sciences — Sosyal bilimler yöntemleri ve toplumsal analiz"
+        ],
+        "official_program_url": "https://www.uzh.ch/en/studies/programs/bachelor/social_studies.html"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "conditional_with_YKS_4yr_university_admission",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "if_diploma_does_not_match_swissuniversities_criteria_ECUS",
+      "minimum_gpa_percent": null,
+      "details": "RESMÎ swissuniversities 2026/27 TÜRKİYE KURALI (doğrudan okundu — swissuniversities.ch/en/topics/studying/admission-to-universities/countries-1): Türkiye Lizbon Tanıma Sözleşmesi imzacısıdır (L). Tanınan diplomalar: Anadolu Lisesi Diploması ve Fen Lisesi Diploması (Açık Öğretim Lisesi diplomaları KESİNLİKLE TANINMAZ!). Son 3 lise yılında şu 6 genel eğitim dersinin kesintisiz alınmış olması gerekir: (1) Birinci dil (ana dil), (2) İkinci dil (yabancı dil), (3) Matematik, (4) Doğa bilimleri (biyoloji, kimya veya fizik), (5) Beşeri ve sosyal bilimler (coğrafya, tarih veya ekonomi/hukuk), (6) Seçmeli (kategori 2, 4 veya 5'ten bir ders ya da sadece 6. ders olarak bilgisayar bilimi veya felsefe). ZÜRiH ÜNİVERSİTESİ (UZH) ÖZEL KURALI: 'Upper secondary school-leaving certificate + certificate of university admission to a 4 year programme in the desired academic subject provided by a recognised Turkish university' — yani YKS/ÖSYM ile Türkiye'de tanınan bir üniversitede İSTENEN ALANDA 4 yıllık örgün lisans programına kabul/yerleşme belgesi zorunludur! (Uzaktan eğitim/açıköğretim kabul belgesi geçersizdir; ETH Zurich'ten farklı olarak UZH standart Türkiye satırında İndirgenmiş Giriş Sınavı/ECUS şartı koşmaz.) Belge son teslim tarihi Güz Dönemi için 20 Ağustos, Bahar Dönemi için 27 Ocak'tır. Eğer lise diploması içerik/süre açısından İsviçre Matura'sına eşdeğer bulunmazsa ECUS (Merkezi Tamamlama Sınavı — Zürih KME 2027 tarihleri: 19–20 Ağustos yazılı, 30–31 Ağustos sözlü) veya Lizbon Sözleşmesi kapsamında 2 başarılı tam zamanlı üniversite yılı istenebilir. UZH'nin kendi Aufnahmeprüfung sınavı (2026 ücreti CHF 800) Tıp ve Vetsuisse hariç tüm fakültelere giriş sağlar."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "not_accepted_for_tr_meb_diploma_only_us_high_school_diploma",
+      "min_ap_count": "6 bağımsız genel eğitim AP dersi (yalnızca akredite ABD Lise Diploması rotası için!)",
+      "min_ap_scores": "3/5 (her bir AP dersinden en az 3/5 — yalnız ABD Lise Diploması için; Türk MEB diplomasında AP kabul edilmez)",
+      "ap_calc_ab_accepted": "UNVERIFIED",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Türk MEB diplomasında AP DEĞİL, Anadolu/Fen Lisesi + ilgili alanda 4 yıllık Türk üniversitesi YKS/ÖSYM kabul belgesi istenir. (ABD Lise Diploması rotasında: 1. ana dil, 2. yabancı dil, 3. Mathematics/Calculus, 4. Doğa bilimleri [Bio/Chem/Phys], 5. Beşeri/Sosyal [Geo/Hist/Econ/Law], 6. Seçmeli [2/4/5 veya yalnız 6. ders olarak Computer Science / Philosophy] — her biri min 3/5)"
+        ],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [
+          "Türk MEB: ilgili alanda 4 yıllık YKS/ÖSYM kabul belgesi (ABD rotası: 6 bağımsız AP min 3/5)"
+        ],
+        "molecular_compbio": [
+          "Türk MEB: ilgili alanda 4 yıllık YKS/ÖSYM kabul belgesi (ABD rotası: 6 bağımsız AP min 3/5)"
+        ],
+        "medicine_health": [
+          "Standart T.C. vatandaşlarına (Permit C / özel oturum statüsü olmadan) KAPALIDIR"
+        ],
+        "econ_business_finance": [
+          "Türk MEB: ilgili alanda 4 yıllık YKS/ÖSYM kabul belgesi (ABD rotası: 6 bağımsız AP min 3/5)"
+        ],
+        "law_ir_politics": [
+          "Türk MEB: ilgili alanda 4 yıllık YKS/ÖSYM kabul belgesi (ABD rotası: 6 bağımsız AP min 3/5)"
+        ],
+        "psychology_cogsci": [
+          "Türk MEB: ilgili alanda 4 yıllık YKS/ÖSYM kabul belgesi (ABD rotası: 6 bağımsız AP min 3/5)"
+        ],
+        "humanities_arts_media": [
+          "Türk MEB: ilgili alanda 4 yıllık YKS/ÖSYM kabul belgesi (ABD rotası: 6 bağımsız AP min 3/5)"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Art and Design Program (swissuniversities ABD tablosunda tanınmıyor)",
+        "AP Art History (tanınmıyor)",
+        "AP Comparative Government & Politics (tanınmıyor)",
+        "AP Environmental Science (tanınmıyor)",
+        "AP Music Theory (tanınmıyor)",
+        "AP Psychology (tanınmıyor)",
+        "AP Statistics (tanınmıyor — Mathematics/Calculus yerine geçmez!)",
+        "AP U.S. Government & Politics (tanınmıyor)"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "UZH ve swissuniversities sisteminde AP sınavları Türk MEB Lise Diplomasını desteklemek veya 1. sınıf kredi muafiyeti almak için KULLANILMAZ. AP yalnızca tam ve akredite bir ABD Lise Diploması (tüm lise eğitimi ABD sisteminde alınmış olmak kaydıyla) ile başvuran adaylarda kabul eşdeğerliği sağlamak için geçerlidir. (Kredi transferi yalnız başka bir üniversitede alınmış lisans dersleri için kabul kararı sonrası ilgili fakülteye başvuruyla değerlendirilir.)"
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "SAT ve ACT sınavları UZH ve swissuniversities tarafından diploma denkliği veya giriş şartı olarak kabul edilmez.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "ECUS (Ergänzungsprüfung der schweizerischen Hochschulen)",
+          "modules_or_topics": "Yalnızca yabancı lise diploması İsviçre Matura'sına eşdeğer bulunmazsa UZH tarafından atanır (bireysel başvuru yapılamaz!). Almanca dil sınavı (C1 düzeyinde yazılı+sözlü — 15 Haziran'a kadar geçerli C1 belgesi sunulursa muafiyet mümkün) + Matematik (yazılı+sözlü), İngilizce (yazılı+sözlü), Tarih/Hukuk giriş (sözlü) ve bir doğa/sosyal bilim dersi (sözlü). Ücret (arama özetleri kaynaklı): Almanca CHF 310 + konu sınavları CHF 670.",
+          "test_dates": "Yılda 1 kez (sadece Güz Dönemi girişi için!). Zürih KME 2027 kesin tarihleri (ecus-edu.ch): Yazılı 19.08.2027 Matematik, 20.08.2027 İngilizce, Almanca bireysel tarih; Sözlü 30–31.08.2027.",
+          "applies_to_programs": "UZH tarafından ECUS atanmış yabancı diplomalı lisans adayları"
+        },
+        {
+          "exam_name": "EMS (Eignungstest für das Medizinstudium)",
+          "modules_or_topics": "İsviçre ulusal tıp yetenek testi (swissuniversities organizasyonu); 90 günlük ön kayıt ve ücret ödeme süreci vardır.",
+          "test_dates": "2027/28: swissuniversities kaydı en geç 15 Şubat; UZH online başvuru 1 Ocak–31 Mart; EMS sınav tarihi 7 Temmuz 2027; sonuçlar Temmuz sonu.",
+          "applies_to_programs": "Human Medicine, Dental Medicine, Veterinary Medicine, Chiropractic Medicine — YALNIZCA İsviçre vatandaşları, Permit C sahipleri ve Merkblatt a–h özel statü sahipleri!"
+        },
+        {
+          "exam_name": "UZH Entrance Examination (Aufnahmeprüfung)",
+          "modules_or_topics": "9 sınav dersi (ortalama en az 4.0, 2 altı yok, en fazla bir 3 altı, en fazla üç 4 altı gerekir). Ücret: CHF 800. C1 Almanca sertifikası kayıt sırasında zorunludur.",
+          "test_dates": "2026 döngüsü referansı: başvuru son tarih 1 Nisan 2026; yazılı 26–29 Mayıs 2026; sözlü 1–12 Haziran 2026 (2027 tarihleri henüz güncellenmedi).",
+          "applies_to_programs": "Tıp ve Vetsuisse hariç tüm UZH fakülteleri"
+        }
+      ],
+      "interview_required": "Standart UZH lisans programlarında mülakat yoktur."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "İngilizce öğretimli programlarda (ör. CL & LT BSc veya seçilmiş yüksek lisanslar; geçerlilik max 2 yıl; online/evden sınavlar KABUL EDİLMEZ): IELTS Academic 7.0 (Speaking ve Writing min 6.5) | TOEFL iBT yeni 1–6 ölçeği (21 Ocak 2026 sonrası): 5 (Speaking ve Writing min 5) veya eski 0–120 ölçeği (21 Ocak 2026 öncesi): 100 (Speaking min 25, Writing min 26; ETS kurum kodu 0348; Home Edition kabul edilmez, MyBest belirtilmiş) | Cambridge C1 Advanced Grade B veya C2 Proficiency.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "ALMANCA C1 ZORUNLULUĞU (genel lisans kuralı — uzh.ch/en/studies/application/languagerequirements.html): UZH'deki neredeyse tüm lisans programlarının ana öğretim dili ALMANCA'dır. Kabul edilen resmî C1+ Almanca sertifikaları: Goethe-Zertifikat C1 | Goethe-Zertifikat C2 (GDS) | DSH-2 veya DSH-3 | DSD II (KMK Stufe II) | telc Deutsch C1 Hochschule | TestDaF (ortalama TDN 4, her bölüm min TDN 3) | ÖSD Zertifikat C1 / C1 Jugendliche / C2 / C2 Wirtschaftssprache. DİKKAT — Vizeye tabi adaylar için KESİN TESLİM TARİHİ: Dil sertifikası en geç vize başvuru son tarihi olan 28 ŞUBAT'a (Güz) veya 31 TEMMUZ'a (Bahar) kadar yüklenmelidir; aksi hâlde başvuru işlenmez ve CHF 150 iade edilmez!",
+      "notes": "Dil muafiyeti yalnızca İsviçre Matura'sı veya 'son 3 lise yılının ilgili dilin RESMÎ dil olduğu bir bölgede o dilde tamamlanması' hâlinde verilir. Türkiye'de İngilizce eğitim veren özel liseler UZH'de İngilizce veya Almanca muafiyeti SAĞLAMAZ. Tek belirgin İngilizce öğretimli lisans istisnası Department of Computational Linguistics altındaki BSc Computational Linguistics and Language Technology (Major 120, Minor 60, DH&TM Minor 30)'dir; ancak Fakülte yan dal (Minor 60) zorunluluğu ve idari belgelerin Almanca olması nedeniyle başvuru öncesi UZH Admissions Office'ten Almanca C1 gereksinimi teyit edilmelidir."
+    },
+    "application_process": {
+      "portal": "UZH Online Application Portal (uzh.ch/en/studies/application/apply.html). Kişi başına dönemlik kural olarak yalnızca 1 başvuru değerlendirilir (Tıp + 1 alternatif lisans programı hariç; ikinci başvuru ayrı ücretlidir). Başvuru ücreti (yabancı yeterlik, 1 Ocak 2025'ten itibaren): CHF 150 (iade edilmez; Visa/Mastercard/PostFinance/TWINT ile ödenir).",
+      "deadlines": [
+        {
+          "round": "Güz Dönemi — VİZE GEREKTİREN ADAYLAR (T.C. vatandaşları için KRİTİK!)",
+          "date": "1 Ocak – 28 Şubat",
+          "note": "Ulusal D vizesi için karar 3 ay önceden gerektiğinden 28 ŞUBAT kesindir! Dil sertifikası da EN GEÇ 28 Şubat'ta yüklenmelidir."
+        },
+        {
+          "round": "Güz Dönemi — Vize gerektirmeyenler (AB/EFTA veya İsviçre oturumlu)",
+          "date": "1 Ocak – 30 Nisan",
+          "note": "ECUS atanırsa sınavlar Ağustos sonunda Zürih KME'de yapılır."
+        },
+        {
+          "round": "Güz Dönemi — Bachelor Medicine (sadece Permit C / özel statü)",
+          "date": "15 Şubat (swissuniversities) / 1 Ocak – 31 Mart (UZH)",
+          "note": "EMS sınav tarihi 2027/28: 7 Temmuz 2027. Standart T.C. vatandaşları başvuramaz."
+        },
+        {
+          "round": "YKS / Üniversite Kabul Belgesi Son Teslim (Güz)",
+          "date": "20 Ağustos",
+          "note": "Başvuru sırasında henüz çıkmadıysa sonradan tamamlanabilir (MB_DOK_Bachelor_Ausland_EN_20260701.pdf)."
+        },
+        {
+          "round": "Bahar Dönemi — Vize gerektiren adaylar",
+          "date": "1 Temmuz – 31 Temmuz",
+          "note": "DİKKAT: Business & Economics ve Informatics gibi pek çok Major Bahar Döneminde BAŞLAMAZ (ücret iade edilmez!)."
+        },
+        {
+          "round": "Bahar Dönemi — Vize gerektirmeyenler",
+          "date": "1 Temmuz – 30 Kasım",
+          "note": "YKS/üniversite kabul belgesi son teslim: 27 Ocak."
+        },
+        {
+          "round": "UZH Öğrenci Mali Destek / Solidarity Fund (Yalnız 55+ ECTS sonrası!)",
+          "date": "15 Ağustos (Güz) / 1 Şubat (Bahar)",
+          "note": "1. yıl uluslararası öğrenciler başvuramaz."
+        }
+      ],
+      "reference_letters_count": "Standart UZH lisans başvurularında tavsiye mektubu istenmez.",
+      "essays_or_personal_statement": "Standart lisans başvurusunda niyet mektubu istenmez; ancak ulusal D vizesi başvurusunda İsviçre'de eğitim gerekçesi ve mezuniyet sonrası planları içeren motivasyon mektubu (tercihen Almanca) ZORUNLUDUR.",
+      "portfolio_or_maker_supplement": "Yok",
+      "required_documents_checklist": [
+        "UZH Online Application Portal kaydı + CHF 150 iade edilmeyen başvuru ücreti ödemesi (Visa/Mastercard/PostFinance/TWINT)",
+        "İmzalı Declaration of Consent (PDF form)",
+        "Güncel renkli vesikalık fotoğraf (3:4 oranı, min 400×533 piksel, nötr arka plan — UZH Card için)",
+        "Geçerli pasaport veya kimlik fotokopisi (önlü-arkalı tarama; vize için kalış bitiminden en az 3 ay daha geçerli pasaport)",
+        "Özgeçmiş / CV (tüm ilköğretim, ortaöğretim ve varsa önceki üniversite yıllarını eksiksiz gösteren tablo formatı)",
+        "Anadolu/Fen Lisesi Diploması (tüm sayfaların PDF taraması; mezuniyet öncesiyse çıkar çıkmaz yüklenir) + Almanca/İngilizce/Fransızca/İtalyanca dışındaki belgeler için yeminli/onaylı çeviri",
+        "Son 3 lise yılına (6 döneme) ait tüm dersleri gösteren resmi transkript/karneler + onaylı çeviri",
+        "Tanınan C1 Almanca dil sertifikası (vizeye tabi adaylar için EN GEÇ 28 Şubat Güz / 31 Temmuz Bahar son teslim!)",
+        "İstenen alanda 4 yıllık örgün lisans programına kabul/yerleşme belgesi — YKS/ÖSYM (son teslim: 20 Ağustos Güz / 27 Ocak Bahar; açıköğretim/uzaktan eğitim kabul edilmez)",
+        "Varsa önceki yükseköğrenim belgeleri (orijinal elektronik imzalı PDF'leri değiştirmeden/birleştirmeden yükleyin!)",
+        "Vize aşaması (İsviçre Konsolosluğu / Kanton Zürih Göçmenlik Ofisi): Ulusal D vize formu (3 kopya), 3 fotoğraf, UZH kabul yazısı, Almanca motivasyon mektubu, FINMA onaylı bankada KENDİ ADINA en az CHF 21,000/yıl bakiye kanıtı (veya İsviçre'de yerleşik kefilden Verpflichtungserklärung)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027/2027-2028 resmî UZH ücret tablosu (uzh.ch/en/studies/application/fees.html): Lisans temel harç CHF 720/dönem + yabancı öğrenci lisans ek ücreti CHF 500/dönem = CHF 1,220/dönem (CHF 2,440/yıl) + zorunlu dönem katkıları CHF 59/dönem (Burs fonu CHF 6.50, kütüphaneler CHF 15, ASVZ spor CHF 35, öğrenci işleri CHF 2.50) = TOPLAM CHF 1,279/dönem (CHF 2,558/yıl)! (İsteğe bağlı katkılar: CHF 7 kredi birliği + CHF 5 Solidarity Fund + CHF 14 VSUZH = CHF 26/dönem.) Yüksek lisansta yabancı ek ücreti CHF 100/dönem'dir (CHF 820 + CHF 59 = CHF 879/dönem); doktorada CHF 150 + CHF 100 = CHF 250/dönem + CHF 59.",
+      "annual_tuition_eu": "İsviçre vatandaşı / İsviçre'de yerleşik: Lisans/Yüksek Lisans CHF 720/dönem + CHF 59 zorunlu katkı = CHF 779/dönem (CHF 1,558/yıl). AB/EFTA vatandaşları da yabancı öğrenci ek ücretine (lisans +CHF 500/dönem = CHF 1,279/dönem) tabidir (bireysel istisnalar hariç; ücret tablosu 'foreign students' olarak tanımlar).",
+      "estimated_annual_living_cost": "UZH resmî minimum öğrenci bütçesi (finances.html & bachelor_students.html): CHF 2,200/ay = CHF 26,400/yıl! Aylık kalemler: Konaklama CHF 910, Gıda CHF 450, Personal CHF 270, Eğitim/harç/materyal CHF 250, Sağlık sigortası + AHV/IV sosyal sigorta CHF 200, Ulaşım CHF 95, Vergi rezervi CHF 25. (İsviçre'de 3 aydan uzun kalan tüm öğrenciler için İsviçre zorunlu sağlık sigortası ve AHV/IV katkısı zorunludur; Türkiye seyahat sigortası kabul edilmez.) UZH bir şehir üniversitesidir ve kampüs içi yurt garantisi YOKTUR; öğrenciler Housing Office (UZH/ETH ortak), WOKO, Juwo ve UZH Alumni Marktplatz üzerinden erken başvuru yapmalı ve dolandırıcılıklara karşı sözleşme öncesi asla ödeme yapmamalıdır.",
+      "visa_blocked_account_or_proof": "Kanton Zürih Göçmenlik Ofisi şartı (uzh.ch/en/studies/application/entry/guidelines.html): Yıllık en az CHF 21,000 tutarında finansal yeterlik kanıtı ZORUNLUDUR. ÇOK KRİTİK BANKA KURALI: Hesap öğrencinin KENDİ ADINA, CHF/EUR/USD cinsinden ve FINMA onaylı (İsviçre'de şubesi olan!) bir bankada açılmalıdır — ebeveyn veya akraba banka hesap dökümleri ve sponsorluk mektupları KABUL EDİLMEZ! Alternatif olarak İsviçre vatandaşı veya B/C izinli yerleşik bir kefil tarafından imzalanan resmi Guarantee Declaration (Verpflichtungserklärung) kabul edilir. Her yıl oturum uzatmasında finansal kanıt yeniden istenir. Ek vize/oturum harçları: Büyükelçilik CHF 50–100 + Kanton Göçmenlik Ofisi CHF 95 + Zürih Belediyesi Kreisbüro CHF 162. (30 yaş üstü adaylara öğrenci vizesi yalnızca istisnai hallerde verilir.)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Gelen 1. Sınıf Uluslararası Lisans Bursları",
+          "coverage": "YOK (0 CHF)",
+          "criteria": "UZH, ilk yıl gelen uluslararası lisans öğrencilerine merit/need-based tam veya kısmi giriş bursu VERMEZ; öğrencilerin en az CHF 26,400/yıl bütçeyi kendilerinin/ailelerinin karşılaması beklenir.",
+          "deadline": "Uygulanamaz"
+        },
+        {
+          "name": "UZH Student Financial Aid Office / Solidarity Fund Foundation (55+ ECTS sonrası)",
+          "coverage": "İhtiyaca dayalı ek destek / burs veya faizsiz kredi (tam yaşam masrafı garantisi değildir; tamamlayıcıdır)",
+          "criteria": "Yalnızca UZH'ye kayıtlı olup 1. yılını başarıyla tamamlayan (en az 55 ECTS) ve maddi sıkıntı yaşayan uluslararası lisans öğrencileri başvurabilir (çok yüksek notlarla istisnai olarak 1. dönem sonrası kısmi destek). Solidarity Fund'a doğrudan başvuru yoktur; merkezi portaldan incelenir. (Yüksek lisans için ise yalnız İSVİÇRE lisans mezunu olanlar başvurabilir!)",
+          "deadline": "Güz: 15 Ağustos (15 Haz–15 Ağu) | Bahar: 1 Şubat (1 Ara–1 Şub)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "UZH lisanslarının neredeyse tamamı Almanca (C1) olduğu için Almanca bilmeyen uluslararası adaylar İngilizce yüksek lisans (MSc) rotasında UZH'yi hedefleyebilir (ör. Informatics, Economics/Quantitative Finance, Biomedicine/Biology). Ancak kritik finans uyarısı: Yurt dışı lisans diplomasıyla gelen yüksek lisans öğrencileri UZH Mali Destek Ofisi ve Solidarity Fund burslarına BAŞVURAMAZLAR. Ayrıca Tıp/Diş/Veterinerlik fakültelerindeki yüksek lisans kotaları da aynı oturum statüsü (Permit C vb.) engeline tabidir.",
+    "fit_by_field": {
+      "cs_software": "Güçlü ancak çoğunlukla ALMANCA (C1): Software Systems, Information Systems ve Informatics with Natural Sciences Major olarak mevcut; Artificial Intelligence ve Human-Centered Computing ise Minor (30/60 ECTS) düzeyindedir. İstisnai İNGİLİZCE seçenek olarak Güz 2026'da BSc'ye geçen Computational Linguistics and Language Technology (Major 120 ECTS, Python+ML/NLP odağı) öne çıkar (yan dal 60 ECTS dil gerekliliği teyit edilmelidir).",
+      "core_engineering": null,
+      "design_3d_modeling": null,
+      "biomedical_bioeng": "Biyomühendislik (Bioengineering) yoktur (ETH Zurich alanıdır). BSc Biomedicine (Biomedizin) güçlü bir translasyonel biyomedikal temel bilim programıdır ancak ALMANCA (C1) öğretimlidir.",
+      "molecular_compbio": "Çok güçlü (QS/ARWU/US News üst sıralar, Nobel ödüllü gelenek): Biology, Biochemistry (Mono 180), Chemistry, Business Chemistry, Physics, Mathematics ve Bioinformatics/Computational Science Minor seçenekleri — tamamı ALMANCA (C1).",
+      "medicine_health": "KRİTİK ENGEL: QS Dentistry #7 ve Medicine #=62 (arama özeti) ile dünya çapında çok güçlü olmasına rağmen Human Medicine, Dental Medicine, Veterinary Medicine ve Chiropractic Medicine programlarına Permit C (daimi oturum) veya özel İsviçre bağı (Merkblatt a–h) olmayan standart T.C. vatandaşları KESİNLİKLE KABUL EDİLMEZ!",
+      "econ_business_finance": "Zürih finans merkezinin kalbinde çok güçlü: BSc Economics, Business Administration ve Finance (Major 150 ECTS + 30 ECTS AI/Informatics Minor fırsatı!). Ancak tamamı ALMANCA (C1) ve SADECE Güz Dönemi başlangıçlıdır.",
+      "law_ir_politics": "Law (BLaw Rechtswissenschaft) ve Political Science (BA) köklü ve uygundur (CHF 2,558/yıl harç!) ancak tamamı ALMANCA (C1). Ayrıca uluslararası ortak dereceler BAES (UNA Europa) ve BASUS (Sustainability) mevcuttur.",
+      "psychology_cogsci": "Güçlü ve ampirik BSc Psychology (Major 120 + Minor 60) — ancak ALMANCA (C1) zorunludur ve Bahar Dönemi başlangıcı sınırlıdır.",
+      "humanities_arts_media": "Geniş Fakülte yelpazesi: Communication Science & Media Research, Film Studies, History, Art History, Philosophy, Sociology (tamamı Almanca C1) ve English Literature & Linguistics (İngilizce içerik; idari/yan dal C1 Almanca kuralı teyit edilmelidir)."
+    },
+    "general_notes": {
+      "advantages": [
+        "Olağanüstü düşük öğrenim ücreti: Yabancı lisans öğrencileri için bile tüm zorunlu katkılar dahil yıllık yalnızca CHF 2,558 (CHF 1,279/dönem)!",
+        "Dünya ilk 100 araştırma üniversitesi (QS 2026 #100, QS 2027 #=98; Dentistry #7, Medicine #=62; LERU, Universitas 21 ve UNA Europa üyesi, 12 Nobel ödüllü akademisyen)",
+        "Türk Anadolu/Fen Lisesi diploması + ilgili alanda 4 yıllık Türk üniversitesi YKS/ÖSYM kabul belgesi ile standart UZH lisanslarında ECUS/giriş sınavına girmeden doğrudan başvuru imkânı",
+        "Ekonomi/İşletme/Finans (OEC) öğrencilerinin 30 ECTS Minor olarak Artificial Intelligence, Human-Centered Computing veya Informatics alabilmesi",
+        "Güz 2026 itibarıyla BSc'ye dönüşen İngilizce öğretimli Computational Linguistics and Language Technology (Major 120) gibi nadir İngilizce bilişim/dil teknolojisi seçeneği"
+      ],
+      "risks_and_traps": [
+        "TIP/DİŞ/VETERİNERLİK YASAĞI (KRİTİK): Permit C veya özel İsviçre oturum bağı olmayan T.C. vatandaşları Human Medicine, Dentistry, Veterinary Medicine ve Chiropractic Medicine programlarına BAŞVURAMAZ (01.01.2027 Merkblatt a–h)",
+        "28 ŞUBAT VİZE + DİL SERTİFİKASI TUZAĞI: Vize gerektiren T.C. vatandaşları için Güz Dönemi son tarihi 30 Nisan değil 28 ŞUBAT'tır ve C1 dil sertifikası da EN GEÇ 28 Şubat'ta yüklenmelidir (eksikse başvuru işlenmez, CHF 150 yanar!)",
+        "ALMANCA C1 BARIYERİ: İngilizce eğitim veren özel Türk liseleri muafiyet sağlamaz; neredeyse tüm lisanslar C1 Almanca ister (CL BSc istisnasında bile 60 ECTS Minor zorunluluğu ve Almanca idari belgeler dikkatle teyit edilmelidir)",
+        "AP / AÇIK LİSE TUZAĞI: AP sınavları Türk MEB diplomasıyla kabul edilmez (yalnız tam ABD Lise Diploması + 6 bağımsız AP min 3/5!). Açık Öğretim Lisesi diploması kesinlikle tanınmaz!",
+        "FINMA BANKA KURALI & YAŞAM MALİYETİ: Harç çok ucuz (CHF 2,558/yıl) olsa da Zürih yaşam maliyeti minimum CHF 26,400/yıl'dır; vize için CHF 21,000 öğrencinin KENDİ adına FINMA onaylı bir bankada gösterilmelidir (ebeveyn hesap dökümü reddedilir!). Konut garantisi yoktur",
+        "1. YIL BURS YOK: Gelen uluslararası lisans öğrencilerine ilk yıl hiçbir kurumsal burs/destek verilmez; yalnız 55+ ECTS sonrası tamamlayıcı yardım başvurusu yapılabilir",
+        "MÜHENDİSLİK/MİMARLIK YOK: Çekirdek Mühendislik, Biyomühendislik, Mimarlık ve Endüstriyel Tasarım UZH'de bulunmaz (ETH Zurich veya ZHdK alanlarıdır)"
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre UZH hedefleyen Türkiye'deki adaylar için L11–L12 stratejisi: (1) ÖNCELİK YKS + ALMANCA C1! UZH'de Türk MEB diploması için AP sınavları (ABD Lise Diploması verilmiyorsa) diploma denkliği yerine geçmez; bunun yerine Anadolu/Fen Lisesi müfredatındaki 6 genel eğitim ders grubunun (ana dil, yabancı dil, matematik, fen, sosyal, seçmeli) eksiksiz tamamlanması ve L12 sonunda YKS/ÖSYM ile UZH'de hedeflenen ALANLA AYNI 4 yıllık örgün lisans programına yerleşilmesi şarttır. (2) Almanca C1 (TestDaF TDN 4 / Goethe C1 / telc C1 Hochschule / DSD II / ÖSD C1) sınavını L12'nin 28 ŞUBAT vize son tarihinden önce tamamlamayı planlayın; İngilizce eğitim veren özel Türk liseleri dil muafiyeti sağlamaz! (3) Çekirdek Mühendislik, Biyomühendislik, Mimarlık/3B Tasarım veya Tıp/Diş/Veterinerlik hedefliyorsanız (Permit C yoksa) UZH yerine ETH Zurich, Almanya veya diğer Avrupa/İngiltere seçeneklerine odaklanın. (4) Yalnızca İngilizce lisans arıyorsanız UZH'deki tek güçlü seçenek BSc Computational Linguistics & Language Technology'dir; ancak yan dal (60 ECTS) ve dil kuralını önceden Admissions Office'ten teyit edin. (5) Bütçede harçtan çok Zürih yaşam maliyetini (CHF 26,400/yıl), vize için FINMA onaylı şahsi banka hesabını (CHF 21,000/yıl) ve erken konut arayışını (WOKO/Juwo/Housing Office) L12 sonbaharından itibaren planlayın."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 genel sırası (#100) ve QS Subject 2026 sayıları (Dentistry #7, Medicine #=62; Anatomy & Physiology skor 80.2, Biological Sciences skor 75.7) arama özetleri üzerinden derlenmiştir; UZH'nin eski rankings URL'si bu oturumda 404 döndüğü ve topuniversities.com tam subject tablosu doğrudan çekilemediği için kesin 2026 Veterinary Science, Biological Sciences, Anatomy & Physiology ve Economics & Econometrics sıra numaraları doğrudan doğrulanamadı (UNVERIFIED).",
+      "swissuniversities ABD tablosu yalnızca 'Mathematics/calculus' ifadesini kullandığı için AP Calculus AB ile AP Calculus BC arasında özel bir ayrım belirtilmemiştir; bu nedenle ap_calc_ab_accepted 'UNVERIFIED' olarak işaretlenmiştir.",
+      "swissuniversities hariç tutulan AP listesinde AP Seminar ve AP Research (AP Capstone) açıkça geçmediğinden ap_seminar_research_counted 'UNVERIFIED' olarak bırakılmıştır.",
+      "BSc Computational Linguistics and Language Technology (cl.uzh.ch) öğretim dili İngilizce olarak doğrulanmış olmakla birlikte, Faculty of Arts and Social Sciences bünyesindeki zorunlu 60 ECTS Minor ve Almanca idari düzenlemeler nedeniyle C1 İngilizce sertifikasının tek başına yeterli olup olmayacağı veya ek C1 Almanca gerekip gerekmeyeceği UZH Admissions Office'ten doğrudan teyit edilmelidir.",
+      "Benzer şekilde BA English Literature and Linguistics ve ortak dereceler (BAES / BASUS) için kesin C1 Almanca muafiyeti ve Türk vatandaşları açısından başvuru/ücret akışı ilgili ortak üniversite portallarından (KU Leuven / Jagiellonian University) ayrıca teyit edilmelidir.",
+      "ECUS ücretleri (Almanca CHF 310, konu sınavları CHF 670) arama özetlerinden alınmış olup ecus-edu.ch ana sayfası yalnızca 2027 sınav tarihlerini göstermiştir; kesin 2027 sınav ücreti UZH ECUS atama bildirimiyle teyit edilmelidir.",
+      "UZH Admissions sayfasındaki Aufnahmeprüfung tarihleri (26–29 Mayıs / 1–12 Haziran) 2026 döngüsüne aittir; 2027 takvimi henüz yayımlanmamıştır.",
+      "OEC/MNF/IUS/PhF lisans programlarının harç ve oturum koşulları 2026-2027 / 2027-2028 verilerine dayanmaktadır; AB/EFTA vatandaşlarının yabancı öğrenci CHF 500 ek ücretine istisnası olup olmadığı başvuru öncesinde Fees & Contributions hukuk metninden kontrol edilmelidir."
+    ],
+    "source_urls": [
+      "https://www.uzh.ch/en/studies/application/bachelor.html",
+      "https://www.uzh.ch/en/studies/application/apply.html",
+      "https://www.uzh.ch/en/studies/application/apply/documents.html",
+      "https://www.uzh.ch/dam/jcr:41834162-ccea-4d12-9e51-af7240b95af1/MB_DOK_Bachelor_Ausland_EN_20260701.pdf",
+      "https://www.uzh.ch/en/studies/application/certifiedtranslations.html",
+      "https://www.uzh.ch/en/studies/application/deadlines.html",
+      "https://www.uzh.ch/en/studies/application/fees.html",
+      "https://www.uzh.ch/en/studies/application/languagerequirements.html",
+      "https://www.uzh.ch/en/studies/application/legalbasis.html",
+      "https://www.uzh.ch/en/studies/application/medicine.html",
+      "https://www.uzh.ch/de/studies/application/medicine.html",
+      "https://www.uzh.ch/de/studies/application/medicine/bachelor.html",
+      "https://www.uzh.ch/dam/jcr:73a4490e-3f40-4c7c-91f6-e5bc9c8dd67c/2027_Merkblatt_Aufenthaltsstatus.pdf",
+      "https://www.uzh.ch/dam/jcr:37106cd2-2345-4264-ae69-e8fbc7b83f16/MB_DOK_Bachelor_Medizin_Ausland_DE_20260701.pdf",
+      "https://www.uzh.ch/en/studies/application/bachelor/entrancexamination.html",
+      "https://www.uzh.ch/de/studies/application/bachelor/entrancexamination.html",
+      "https://www.uzh.ch/en/studies/application/entry.html",
+      "https://www.uzh.ch/en/studies/application/entry/guidelines.html",
+      "https://www.uzh.ch/en/studies/planning/finances.html",
+      "https://www.uzh.ch/en/studies/planning/accomodation.html",
+      "https://www.uzh.ch/en/explore/portrait/profile.html",
+      "https://www.evaluation.uzh.ch/en/5_weitere_projekte0/ranking.html",
+      "https://www.internationals.uzh.ch/en/living-in-zurich/cost-of-living.html",
+      "https://www.studienfinanzierung.uzh.ch/en.html",
+      "https://www.studienfinanzierung.uzh.ch/en/financial_support/prospective_students.html",
+      "https://www.studienfinanzierung.uzh.ch/en/financial_support/bachelor_students.html",
+      "https://www.studienfinanzierung.uzh.ch/en/financial_support/Solidarity-Fund.html",
+      "https://www.studienfinanzierung.uzh.ch/en/application_deadlines.html",
+      "https://www.swissuniversities.ch/en/topics/studying/admission-to-universities/countries-1",
+      "https://www.swissuniversities.ch/service/anmeldung-zum-medizinstudium",
+      "https://www.ecus-edu.ch/",
+      "https://www.ch.ch/en/work/working-in-switzerland-as-a-foreign-national/",
+      "https://www.oec.uzh.ch/en/studies/bachelor.html",
+      "https://www.cl.uzh.ch/en/Studies/Bachelor.html",
+      "https://www.cl.uzh.ch/en/Studies/Bachelor/Major-120.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/software_systems.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/information_systems.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/informatics_sciences.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/artificial_intelligence.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/human_centered_computing.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/spatial_data_science.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/computerlinguistics_language_technology.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/biomedicine.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/biology.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/biochemistry.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/chemistry.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/physics.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/mathematics.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/bioinformatics.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/data_analytics_natural_science.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/geography.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/medicine.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/dentistry.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/veterinary_medicine.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/chiropractic_medicine.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/economics.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/business.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/finance.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/law.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/political_science.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/BAES.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/Bachelor-Sustainabilty.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/psychology.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/communication_media_studies.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/film_studies.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/history.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/art_history.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/philosophy.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/english_language_literature.html",
+      "https://www.uzh.ch/en/studies/programs/bachelor/social_studies.html"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -37784,11 +39673,11 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 82,
+  "verifiedCount": 85,
   "byRegion": {
     "EU": {
       "total": 39,
-      "done": 36
+      "done": 39
     },
     "UK": {
       "total": 18,
@@ -38631,8 +40520,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Almanya",
       "region": "EU",
       "official_domain": "fu-berlin.de",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 84,
@@ -38641,8 +40530,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "İsveç",
       "region": "EU",
       "official_domain": "uu.se",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 85,
@@ -38651,8 +40540,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "İsviçre",
       "region": "EU",
       "official_domain": "uzh.ch",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 86,
