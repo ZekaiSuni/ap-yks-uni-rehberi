@@ -1,0 +1,268 @@
+{
+  "id": "eu_saarland",
+  "university_name": "Saarland University",
+  "country": "Almanya",
+  "region": "EU",
+  "official_domain": "uni-saarland.de",
+  "academic_year_checked": "2026/2027 (program sayfaları + SIC FAQ + Welcome Center finansman sayfaları; kontrol tarihi 2026-12-17). Dönem ücreti tablosu SS 2027 tutarlarını gösteriyor.",
+  "qs_2026_overall": "UNVERIFIED - QS World University Rankings 2026 genel sırası Saarland resmi sayfasından bu turda çıkarılamadı (listelerde #635 olarak gösteriliyor ancak üniversite resmi kaynağından teyit edilmedi)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED - Saarland'ın QS by Subject 2026'da CS/Elektrik dallarındaki bireysel sıraları bu turda resmi sayfadan çıkarılmadı",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (English) B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı (restricted entry), yalnızca kış dönemi başlangıçlı; düzenli son tarih 15 Temmuz, erken kabul (early admission) için 15 Ocak ve 15 Nisan ara son tarihleri var. Başvurular Aralık başında SIC application portal üzerinden açılıyor",
+        "Merkezi şart: Alman üniversitelerine doğrudan giriş sağlayan üniversite giriş yeterliliği (UEQ) kanıtı + ek yeterlilikler; iki başvuru yolundan biri seçilmeli (başvuru sonrası yol değiştirilemiyor): (1) Olympiad track - tanınmış bir bilim/bilişim/matematik olimpiyatına başarılı katılım belgesi + İngilizce test sonucu; (2) Aptitude track - tanınmış standart yetenek testi sonucu + İngilizce test sonucu + video mülakat",
+        "Kabul edilen yetenek testleri (SIC FAQ): SAT Standard Test (essay gerekmez), TestAS (digital), ACT, Gaokao, JEE Advanced, Suneung; test 2 yıldan eski olamaz. Resmi minimum skor yok; koltuklar aday sıralamasıyla doluyor - geçmiş yıllarda başarılı başvurular 95. persentilde (SAT 1400+) gelmiş; programlar oldukça rekabetçi olarak tanımlanıyor",
+        "İngilizce testleri (her iki yolda da): IELTS Academic, TOEFL iBT, TOEFL Essential, Cambridge Certificate, PTE Academic; ana dili İngilizce sayılanlar yalnızca diploması Avustralya/Kanada/İrlanda/Yeni Zelanda/Birleşik Krallık/ABD'den olanlar ('no exceptions'). Program sayfası İngilizce şartını CEFR B2 (recommended) olarak belirtiyor; kabul edilen testlerdeki kesin minimum skorlar bu turda çıkarılmadı -> UNVERIFIED. RC Türk diploması ana dili muafiyetine girmiyor - İngilizce sertifika gerekli",
+        "Seçim: UEQ notu + yol sonuçları birlikte puanlanıp sıralama yapılıyor; en iyi N aday kabul ediliyor (N mevcut koltuk sayısına bağlı)",
+        "Belgeler yasal tasdik/Apostille gerektirmiyor; Almanca/İngilizce/Fransızca dışı belgelerde yeminli çeviri + beyan/stamp gerekli (SIC FAQ). Tüm belgeler son tarihten önce yüklenmiş olmalı; eksik belge işleme alınmıyor",
+        "Harç: Tuition fees not applicable (öğrenim harcı yok); dönem ücreti güncel 412,30 EUR (SS 2027 tablosu: öğrencilik hizmeti 121,20 + kaza/hırsızlık/sorumluluk sigortası 1,30 + AStA 13,00 + idari ücret 50,00 + ülke çapında öğrenci ulaşım bileti 226,80 EUR)",
+        "İçerik: zorunlu matematik, programlama, algoritmalar/veri yapıları, teorik CS, makine öğrenmesi, sistem mimarisi; 4. dönemden itibaren 20+ çekirdek dersten uzmanlaşma (AI, bilgisayar grafikleri, görsel hesaplama, karmaşıklık teorisi, yazılım mühendisliği, veritabanları, derleyiciler vb.). SIC ekosistemi: DFKI, Max Planck Informatics/Software Systems, CISPA Cyber Security (yürüme mesafesinde)"
+      ],
+      "official_program_url": "https://www.uni-saarland.de/en/study/programmes/bachelor/computer-science.html"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Cybersecurity (English) B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı, yalnızca kış dönemi başlangıçlı; son tarih 15 Temmuz, erken kabul seçenekleri 15 Ocak ve 15 Nisan; başvuru Aralık başı SIC portalından",
+        "CS (English) ile aynı iki başvuru yolu (olympiad / aptitude + İngilizce test) ve aynı kabul edilen testler; seçim sıralama temelli",
+        "Müfredat: Mathematics for Computer Scientists 1-2, Programming 1-2, Data Structures & Algorithms, Theoretical CS, System Architecture, Statistics Lab, Elements of Machine Learning; zorunlu pratikler Software Engineering Lab + Cyber Security Lab; Siber Güvenlik uzmanlık alanı (Foundations of Cyber Security 1-2, Cryptography) + seçmeli siber güvenlik dersleri/seminerleri; programın erken döneminde İngilizce konuşanlara Almanca kursu da sunuluyor",
+        "Harç yok; dönem ücreti 412,30 EUR (SS 2027)"
+      ],
+      "official_program_url": "https://www.uni-saarland.de/en/study/programmes/bachelor/cybersecurity-english.html"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (German) B.Sc. (Informatik)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Almanca öğretimli CS lisansı; ilk dönemden itibaren iyi İngilizce dinleme/okuma anlayışı gerekli (program sayfası)",
+        "Almanca yeterlilik şartı geçerli (DSH-2 düzeyi - genel Almanca yeterlilik politikası); kesin kontenjan durumu bu turda çıkarılmadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.uni-saarland.de/en/study/programmes/bachelor/computer-science-german.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Science and Engineering B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Öğretim dili Almanca; kontenjan yok (unrestricted entry); kış/yaz başlangıçlı",
+        "ATLANTIS programı da mevcut: Materials Science and Mechanical Engineering (Almanca+İngilizce; ilk üç yıl Saarbrücken, 4. yıl Oregon State University'de geçirilebiliyor + ABD derecesi imkânı; program-spesifik başvuru)"
+      ],
+      "official_program_url": "https://www.uni-saarland.de/en/study/programmes/bachelor/materials-engineering.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Systems Engineering B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Öğretim dili Almanca; kontenjan yok (unrestricted entry); kış/yaz başlangıçlı",
+        "Program makine mühendisliği (mekanik ürünlerin tasarımı ve üretimi), elektrik mühendisliği ve bilişimin kesişimini kapsıyor - ürün tasarımı içeriği bu çatıda takip edilebilir",
+        "Almanca yeterlilik şartı geçerli (DSH-2)"
+      ],
+      "official_program_url": "https://www.uni-saarland.de/en/study/programmes/bachelor/systems-engineering.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Bioinformatics B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca ve İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kontenjansız (unrestricted entry); kış/yaz başlangıçlı; öğretim dili listede 'German and English'",
+        "Pratikte temel dersler (egzersiz grupları/tutoriyaller, bioinformatics temelleri, kimya ve biyoloji dersleri) ağırlıklı Almanca veriliyor; Almanca bilgisi (örn. Alman Abitur belgesi düzeyi) + ilk dönemden itibaren iyi İngilizce dinleme/okuma ve en geç 5. dönemden itibaren aktif İngilizce gerekli (program sayfası Almanca metni)",
+        "DSH-2 Almanca şartı geçerli"
+      ],
+      "official_program_url": "https://www.uni-saarland.de/en/study/programmes/bachelor/bioinformatics.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Human and Molecular Biology B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Öğretim dili Almanca; yerel kontenjan kısıtlaması var (DoSV); biyokimya, biyofizik, yapısal biyoloji, bioinformatics giriş dersleriyle başlıyor",
+        "DSH-2 Almanca şartı geçerli"
+      ],
+      "official_program_url": "https://www.uni-saarland.de/en/study/programmes/bachelor/biology.html"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_YKS_placement_or_studienkolleg (Saarland Non-EU/EEA sayfası: yurt dışı HZB sahipleri için iki yol - uni-assist ön değerlendirme belgesi (VPD) gerektiren kısıtlı girişli programlar veya Almanca kursu/studienkolleg üzerinden genel başvuru; nihai uygunluk anabin önerilerine göre)",
+    "requires_yks_placement": "true (pratikte) - uni-assist Türkiye sayfası Lise Diploması + YKS (ÖSYM) Yerleştirme Sonuçları belgesini zorunlu belgeler arasında sayıyor; Saarland kısıtlı girişli programlarda VPD istiyor. CS/Cybersecurity (English) istisna prosedürüne sahip: merkezi şart 'Alman üniversitelerine doğrudan giriş sağlayan UEQ' + ek yeterlilikler (olympiad/aptitude) - UEQ'nun Türkiye için YKS yerleşmesiyle karşılanması yukarıdaki belge setiyle aynı kapıya çıkıyor",
+    "requires_foundation_or_studienkolleg": "if_no_yks_placement (Saarland International Study Centre'da DSH hazırlık Almanca kursuna başvuru: kış 15 Temmuz / yaz 15 Ocak son tarihleri, VPD başvurusu sırasında hedef program belirtilmeli; kursu bitirip DSH'yi geçince programa başvuru yapılıyor)",
+    "minimum_gpa_percent": null,
+    "details": "Başvuru yolları: (1) Kısıtlı girişli lisanslar/Lehramt: SIM portalından 15 Temmuz (kış) / Aralık başı-15 Ocak (yaz) + uni-assist VPD; (2) CS/Cyber (English): kendi prosedürü (SIC portalı, olympiad/aptitude); (3) Kontenjansız programlarda doğrudan kayıt yolu (Almanca yeterlilikle birlikte). Öğrenci bağlamı: RC yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ayrı ABD diploması yok) - başvuru Türkiye rotasından yapılır."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission (Saarland CS/Cyber İngilizce programları SAT/ACT/TestAS/Gaokao/JEE/Suneung yetenek testlerini veya olympiad belgesini kabul ediyor; AP kabul edilen testler arasında sayılmıyor. Türkiye rotasında kabul YKS yerleşmesine dayanıyor)",
+    "min_ap_count": "AP şartı yok",
+    "min_ap_scores": "AP puan şartı yok",
+    "ap_calc_ab_accepted": "UNVERIFIED (Saarland'da AP kullanılmıyor)",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["AP şartı yok; SIC İngilizce programlarında SAT/ACT/TestAS veya olympiad belgesi + İngilizce test isteniyor (AP bu listede yok)"],
+      "core_engineering": ["AP şartı yok"],
+      "design_3d_modeling": ["AP şartı yok"],
+      "biomedical_bioeng": ["AP şartı yok"],
+      "molecular_compbio": ["AP şartı yok"]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (haftada 2 saat ders yükü) ve AP Chemistry (haftada 5 saat) öğrencinin L10 dersleridir, puan değildir (sınavlar Mayıs 2027); Saarland yetenek testleri listesinde AP yer almıyor, Türkiye rotasında da AP puanları YKS yerine geçmiyor"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UNVERIFIED - Saarland sayfalarında AP ile kredi muafiyetine dair bu turda bilgi bulunamadı"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "CS/Cybersecurity (English) aptitude track için kabul edilen testler: SAT Standard (essay gerekmez), TestAS digital, ACT, Gaokao, JEE Advanced, Suneung - test 2 yıldan eski olamaz, resmi minimum skor yok (sıralama temelli; geçmiş başarılı başvurular ~95. persentil / SAT 1400+). Olympiad track'te tanınmış bilim/informatik/matematik olimpiyata katılım belgesi + İngilizce test. AP kabul listesinde yok",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "SIC Aptitude/Olympiad Track değerlendirmesi + video mülakat (aptitude track)",
+        "modules_or_topics": "Belgeler incelendikten sonra UEQ notu + yol sonuçları birleştirilip katılımcı sıralaması yapılıyor; aptitude track adayları video konferans mülakatına katılıyor. Erken kabul feedback'i için 15 Ocak / 15 Nisan ara son tarihleri mevcut",
+        "test_dates": "Son tarih 15 Temmuz (kış girişi); portal Aralık başında açılıyor; program Ekim ortasında başlıyor",
+        "applies_to_programs": "Computer Science (English) B.Sc., Cybersecurity (English) B.Sc."
+      }
+    ],
+    "interview_required": "koşullu - aptitude track'te video mülakat zorunlu; olympiad track'te mülakat şartı SIC FAQ özetinde geçmiyor"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "SIC İngilizce programlarında IELTS Academic / TOEFL iBT / TOEFL Essential / Cambridge Certificate / PTE Academic kabul ediliyor; ana dili muafiyeti yalnızca diploması AU/CA/IE/NZ/UK/USA olanlara ('no exceptions' - RC Türk diploması muafiyete girmiyor, İngilizce sertifika gerekli). Program sayfaları İngilizce şartını CEFR B2 (recommended) olarak belirtiyor; test bazlı kesin minimum skorlar bu turda çıkarılmadı (UNVERIFIED)",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "Almanca programlarda DSH seviye 2 (DSH-2) kanıtı gerekli (Saarland Almanca Yeterlilik sayfası); DSH hazırlık kursu International Study Centre Saar'da veriliyor (kış 15 Tem / yaz 15 Oca başvurusu). Bioinformatics'te derslerin çoğu pratikte Almanca; temel Almanca + iyi İngilizce birlikte gerekiyor",
+    "notes": "Öğrencinin Almancası çok başlangıç (A1 altı): Almanca programlar (Bioinformatics dahil) DSH-2 hazırlığı ister; İngilizce CS/Cyber kapısı Almanca şartı olmadan erişilebilir ancak rekabetçi (SAT ~1400+ düzeyi geçmiş başarılı profili) ve İngilizce sertifika istiyor."
+  },
+  "application_process": {
+    "portal": "CS/Cyber (English): SIC application portal (Aralık başında açılıyor). Diğer kısıtlı girişli programlar: SIM application portal + uni-assist VPD. Kontenjansız programlar: doğrudan kayıt yolu",
+    "deadlines": [
+      { "round": "CS (English) / Cybersecurity (English) - ana son tarih", "date": "15 Temmuz (kış dönemi); erken kabul ara tarihleri 15 Ocak ve 15 Nisan", "note": "Portal Aralık başında açılıyor; tüm belgeler son tarihten önce yüklü olmalı, eksik belgeyle işlem yapılmıyor" },
+      { "round": "Kısıtlı girişli diğer programlar (Non-EU)", "date": "Kış: 15 Temmuz; Yaz: Aralık başı-15 Ocak", "note": "SIM portalı + uni-assist VPD" },
+      { "round": "DSH hazırlık Almanca kursu başvurusu", "date": "Kış: 15 Temmuz; Yaz: 15 Ocak", "note": "Başvuruda hedef lisans programı belirtilmeli; VPD başvurusu da yapılmalı; DSH geçilince programa ayrıca başvuru" },
+      { "round": "Deutschlandstipendium başvurusu", "date": "1-30 Haziran (her yıl)", "note": "Aylık 300 EUR; uyruğa bakılmaksızın tüm öğrenciler başvurabiliyor" }
+    ],
+    "reference_letters_count": "UNVERIFIED - SIC başvurusunda referans mektubu şartı özetlerde geçmiyor (başvuru UEQ + test/olympiad + İngilizce test belgelerine dayanıyor)",
+    "essays_or_personal_statement": "UNVERIFIED - SIC FAQ özetinde essay şartı geçmiyor; motivasyon yazısı istenip istenmediği portal kontrol listesinde teyit edilmeli",
+    "portfolio_or_maker_supplement": "UNVERIFIED - portfolyo şartı bu turda görülmedi",
+    "required_documents_checklist": [
+      "SIC portalı başvurusu (CS/Cyber) veya SIM portalı + uni-assist VPD (diğer programlar)",
+      "UEQ kanıtı: Türkiye için Lise Diploması + YKS (ÖSYM) Yerleştirme Sonuçları belgesi (VPD değerlendirmesi)",
+      "Aptitude track: SAT/ACT/TestAS vb. sonuç belgesi (2 yıldan eski olmayan) + İngilizce test belgesi; veya Olympiad track: olimpiyat katılım belgesi + İngilizce test belgesi",
+      "Noter tasdikli çeviriler yalnızca Almanca/İngilizce/Fransızca dışı belgeler için (yeminli çeviri + imza/mühür beyanı); Apostille/legalizasyon SIC'te gerekmiyor (basit dijital kopyalar yeterli)",
+      "Almanca programlarda DSH-2 kanıtı veya DSH hazırlık kursu kabulü",
+      "Kayda hazırlık: sağlık sigortası kanıtı + dönem ücreti ödemesi (412,30 EUR)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "Öğrenim harcı yok ('Tuition fees: Not applicable' - CS ve Cybersecurity EN sayfaları; 'Most programmes have no tuition fees'). Yalnızca dönem ücreti: güncel 412,30 EUR/dönem (SS 2027: Studierendenwerk 121,20 + sigorta 1,30 + AStA 13,00 + idari 50,00 + ülke çapı ulaşım bileti 226,80 EUR). AB vatandaşı da aynı ücreti öder - Non-EU farkı yok",
+    "annual_tuition_eu": "AB/EU öğrenciler için de aynı: harç yok, dönem ücreti 412,30 EUR",
+    "estimated_annual_living_cost": "Saarland Welcome Center: Almanya için aylık 950-1.050 EUR planlama aralığı; örnek hesap toplamı aylık 1.114 EUR (market 198 EUR + diğer 144 EUR + barınma vb.). Yurt yurtları 280-380 EUR/ay (Welcome Center), paylaşımlı ev odaları 300-450 EUR/ay",
+    "visa_blocked_account_or_proof": "Saarland Welcome Center: oturum izni için aylık 992 EUR kanıt (yıllık 11.904 EUR, Eylül 2024 itibarıyla) - AB dışı öğrenciler için zorunlu finansal kanıt",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Deutschlandstipendium (Germany Scholarship)",
+        "coverage": "Aylık 300 EUR; uyruğa, yaşa, dönem sayısına ve bölüme bakılmaksızın tüm öğrenciler başvurabiliyor",
+        "criteria": "Akademik performans + sosyal katılım kriterleriyle StudienStiftungSaar desteğiyle üniversite tarafından veriliyor",
+        "deadline": "Her yıl 1-30 Haziran başvurusu"
+      },
+      {
+        "name": "Saarland Scholarship (Studienstiftung Saar)",
+        "coverage": "Son aşamadaki uluslararası öğrenciler ve doktora adayları için (tutar bu turda çıkarılmadı - UNVERIFIED)",
+        "criteria": "Eğitimin son döneminde olmak",
+        "deadline": "28 Şubat veya 31 Temmuz (online başvuru, Almanca/İngilizce)"
+      },
+      {
+        "name": "DAAD burs veritabanı + DAAD Prize",
+        "coverage": "DAAD Prize: üstün akademik başarı ve sosyal/kültürel katılım gösteren öğrencilere (aday gösterme usulü, kişinin kendisi başvuramıyor)",
+        "criteria": "Programa göre değişiyor",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": "UNVERIFIED - Saarland need-blind olduğunu belirtmiyor; kabul UEQ + test/olympiad sıralamasına dayanıyor, maddi destek ayrı burs başvurularıyla"
+  },
+  "masters_bridge_note": "İngilizce yüksek lisans köprüleri: Systems Engineering M.Sc. (Almanca+İngilizce, uzmanlaşmalar arasında medical/communications technology uygulamaları), Computer Science/Cybersecurity yüksek lisansları (SIC ekosistemi: DFKI, MPI, CISPA), Data Science & AI M.Sc., Materials Science (German/English). Almanca lisans sonrası İngilizce M.Sc.'ye geçiş yolunun program bazında teyidi gerekir.",
+  "fit_by_field": {
+    "cs_software": "Saarland'ın en güçlü kapısı: CS (English) ve Cybersecurity (English) B.Sc. tamamen İngilizce, harçsız (dönem ücreti 412,30 EUR) ancak kısıtlı ve oldukça rekabetçi (aptitude track'te geçmiş başarılı profil ~SAT 1400+/95. persentil; olympiad track alternatif yol). SIC kampüs ekosistemi (DFKI, Max Planck, CISPA) CS/siber güvenlikte Almanya'nın öne çıkan araştırma yuvalarından. Almanca CS alternatifi de var.",
+    "core_engineering": "Materials Science and Engineering (Almanca, kontenjansız) ve ATLANTIS (Almanca+İngilizce, 4. yıl Oregon State seçeneği) ile Systems Engineering (Almanca; makine+elektrik+bilişim kesişimi) mevcut. Klasik ayrı ayrı Mechanical/Electrical mühendisliği başlıkları yerine kesişim programları öne çıkıyor.",
+    "design_3d_modeling": "Bu üniversitede bu alanda İngilizce lisans yok. Bağımsız endüstriyel ürün tasarımı / design engineering B.Sc. programına bu turda rastlanmadı; tasarım içeriği Systems Engineering (makine ürünlerinin tasarımı/üretimi odağı) ve ATLANTIS müfredatlarında izlenebilir ancak bağımsız tasarım kapısı yok.",
+    "biomedical_bioeng": "Bu üniversitede bu alanda İngilizce lisans yok. Bağımsız Biyomedikal Mühendisliği B.Sc. programına bu turda rastlanmadı (üniversitenin 'BioMed – Life and Materials' disiplinlerarası alanı var; lisans başlığı düzeyinde doğrulanmadı). Köprüler yüksek lisansta: Systems Engineering M.Sc.'nin medical technology uygulamaları ve Biyoteknoloji/biomedikal kesişimleri (program bazında teyit UNVERIFIED).",
+    "molecular_compbio": "Bioinformatics B.Sc. (Almanca ağırlıklı, kontenjansız, Almanca+İngilizce listeleniyor ancak temel dersler pratikte Almanca) ve Human and Molecular Biology B.Sc. (Almanca, DoSV kısıtlı) mevcut. İngilizce moleküler/biyoinformatik B.Sc. yok; İngilizce köprü M.Sc. düzeyinde (ayrıca bkz. masters_bridge_note)."
+  },
+  "general_notes": {
+    "advantages": [
+      "İki gerçek İngilizce lisans (CS, Cybersecurity), harçsız - yalnız 412,30 EUR/dönem ücreti (ülke çapı ulaşım bileti dahil)",
+      "Olympiad track alternatifi: SAT/ACT yoluna girmeyen güçlü olimpiyat geçmişi olan öğrenci için ikinci kapı",
+      "Erken kabul ara tarihleri (15 Ocak / 15 Nisan) başvuru sonucunu erken öğrenme imkânı veriyor; portal Aralık başında açılıyor",
+      "SIC araştırma ekosistemi olağanüstü: DFKI, Max Planck Institute for Informatics & Software Systems, CISPA (siber güvenlik) ve Center for Bioinformatics aynı kampüste",
+      "Saarbrücken yaşam maliyeti düşük: yurt 280-380 EUR/ay; Welcome Center finansal kanıtı 992 EUR/ay olarak açıkça yazıyor",
+      "Deutschlandstipendium uyruğa bakmaksızın aylık 300 EUR ile tüm öğrenciler açık (1-30 Haziran başvurusu)"
+    ],
+    "risks_and_traps": [
+      "Rekabet çok yüksek: aptitude track'te resmi minimum yok ancak koltuklar sıralamayla doluyor ve geçmiş başarılı başvurular SAT 1400+ / 95. persentil bandında; programs are highly competitive uyarısı FAQ'da açıkça yazıyor",
+      "İngilizce test muafiyeti yok: RC Türk diploması 'native speaker' listesinde sayılmıyor - IELTS/TOEFL/Cambridge/PTE belgesi zorunlu (kesin minimum skorlar UNVERIFIED)",
+      "Yol seçimi geri alınamaz: olympiad / aptitude track'ten biri seçiliyor, başvuru sonrası değişiklik yok - L11'de olimpiyat geçmişi ve test hazırlığı birlikte değerlendirilmeli",
+      "Türkiye rotasında YKS yerleşmesi + VPD şartı geçerli; AP'ler yetenek testleri listesinde yok - AP puanları (Mayıs 2027 sınavları) Saarland yolunda kullanılmıyor",
+      "Almanca programlar DSH-2 istiyor; Bioinformatics bile pratikte Almanca ağırlıklı - öğrencinin Almancası A1 altında olduğundan bu kapılar hazırlık gerektirir",
+      "Bağımsız İngilizce tasarım ve biyomedikal lisansı yok",
+      "QS genel sırası resmi kaynaktan doğrulanamadı (UNVERIFIED)"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) CS/Cyber İngilizce yolu: SAT hazırlığını L10-L11'e yaymayı ve 1400+ bandını hedeflemeyi planla (veya varsa bilim/informatik/matematik olimpiyatı geçmişini belgeleyen olympiad track'i değerlendir - ikisinden yalnızca biri seçilebiliyor, L11 başında karar ver). IELTS/TOEFL sertifikasını L11'de al (RC muafiyeti yok). (2) AP'ler Saarland'da kullanılmıyor: L10 AP Chemistry (5 saat/hafta) ve AP Seminar (2 saat/hafta) ders yüküdür, puan değildir (sınavlar Mayıs 2027); Almanya planında SAT/TestAS + YKS hazırlığına ağırlık ver. (3) YKS: L12'de 4 yıllık örgün yerleşme belgesini al (VPD + UEQ için); keskin 15 Temmuz son tarihini YKS takvimine göre planla, erken kabul ara tarihlerini (15 Ocak/15 Nisan) erken sonuç için kullanmayı düşün. (4) Almanca: Bioinformatics gibi Almanca ağırlıklı programları açık tutmak istersen DSH hazırlığına L11'den başla. (5) Maddi plan: 412,30 EUR/dönem + Saarbrücken yaşam (~950-1.114 EUR/ay) + Sperrkonto 11.904 EUR/yıl hesabını L11'de yap; Deutschlandstipendium takvimini (1-30 Haziran) not et."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sırası ve QS by Subject 2026'da CS/Mühendislik bireysel sıraları Saarland resmi sayfasından çıkarılamadı (UNVERIFIED)",
+    "SIC İngilizce testlerinde kesin minimum skorlar (IELTS/TOEFL puan eşikleri) FAQ eki/Appendix'ten bu turda çıkarılmadı; program sayfası CEFR B2 (recommended) diyor",
+    "Aptitude track video mülakatının kapsamı ve olympiad track'te kabul edilen olimpiyatların kesin listesi Appendix'ten çıkarılmadı",
+    "Almanca CS B.Sc.'nin kontenjan durumu ve kesin Almanca seviye tablosu (DSH-2 genel kuralı dışında) bu turda çıkarılmadı",
+    "Saarland Scholarship tutarı ve ATLANTIS/Special application şartlarının güncel ayrıntıları çıkarılmadı",
+    "CISPA/Cybersecurity sayfası (cysec.uni-saarland.de) bu turda teknik nedenle açılamadı; bilgiler üniversite program sayfasından alındı",
+    "2027/28 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.uni-saarland.de/en/study/programmes/bachelor/computer-science.html",
+    "https://www.uni-saarland.de/en/study/programmes/bachelor/cybersecurity-english.html",
+    "https://www.uni-saarland.de/en/study/programmes/bachelor/computer-science-german.html",
+    "https://www.uni-saarland.de/en/study/programmes/bachelor/materials-engineering.html",
+    "https://www.uni-saarland.de/en/study/programmes/bachelor/materials-science-atlantis.html",
+    "https://www.uni-saarland.de/en/study/programmes/bachelor/systems-engineering.html",
+    "https://www.uni-saarland.de/en/study/programmes/bachelor/bioinformatics.html",
+    "https://www.uni-saarland.de/en/study/programmes/bachelor/biology.html",
+    "https://saarland-informatics-campus.de/en/computerscience-course/faq/",
+    "https://www.uni-saarland.de/en/studies/international/undergraduate-degree/no-eu-eea-applicants.html",
+    "https://www.uni-saarland.de/en/studies/international/undergraduate-degree/no-eu-eea-applicants/restricted-entry.html",
+    "https://www.uni-saarland.de/en/studies/international/further-info/german-language-proficiency.html",
+    "https://www.uni-saarland.de/en/study/organisation/fees/semester-fee.html",
+    "https://www.uni-saarland.de/en/global/welcome-center/preparing/financing/cost-of-living.html",
+    "https://www.uni-saarland.de/en/global/welcome-center/preparing/financing.html",
+    "https://www.uni-saarland.de/en/study/organisation/fees.html",
+    "https://uni-assist.de/en/tools/info-country-by-country/details-country/country/tr",
+    "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/"
+  ],
+  "verified_date": "2026-12-17"
+}

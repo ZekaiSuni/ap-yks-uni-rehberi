@@ -1,0 +1,241 @@
+{
+  "id": "eu_tue",
+  "university_name": "Eindhoven University of Technology (TU/e)",
+  "country": "Hollanda",
+  "region": "EU",
+  "official_domain": "tue.nl",
+  "academic_year_checked": "2026/2027 ve 2027/2028 (Türkiye ülke sayfası 10 Eylül 2026 güncellemesi, 2027-2028 başvuruları için; kontrol tarihi 2026-12-17)",
+  "qs_2026_overall": "#140 (QS World University Rankings 2026; Cursor haberi Haziran 2025: önceki yıllar 136/124/138'in ardından 140)",
+  "qs_2026_engineering_or_subject": "QS by Subject 2026'da Engineering & Technology (geniş alan) #91 (TU/e resmi rankings sayfası)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science and Engineering B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Seçimli program (numerus fixus): başvuru 1 Ekim 2026-15 Ocak 2027 (Studielink); seçim günü çevrimiçi test 6 Mart 2027 (2027/28 döngüsü)",
+        "Zorunlu sınav dersleri: Matematik (yalnızca); AP rotasında Calculus AB veya BC (BC zorunlu değil, AB kabul ediliyor) + toplam en az 4 AP (her biri min 3) - bkz. ap_requirements",
+        "180 ECTS; yazılım sistemleri/web servisleri ilkeleri, kullanıcı perspektifi, program doğruluğu/verimliliğinin biçimsel matematikle gerekçelendirilmesi"
+      ],
+      "official_program_url": "https://www.tue.nl/en/education/bachelor-college/bachelor-computer-science-and-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Program with selection (numerus fixus): son tarih 15 Ocak; seçim testi çevrimiçi 13 Mart 2027 (2027/28)",
+        "Zorunlu sınav dersleri: Matematik + Fizik; AP rotasında Calculus AB/BC + Physics 1&2 (birleşik tek AP sayılıyor) veya Physics C: Mechanics",
+        "İçerik: ısı ve akış, mekanik, dinamik, kontrol teorisi, malzeme özellikleri; disiplinler arası proje ekipleri"
+      ],
+      "official_program_url": "https://www.tue.nl/en/education/bachelor-college/bachelor-mechanical-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Öğretim dili İngilizce; seçim yok; son tarih 1 Mayıs (2027/28 broşürü)",
+        "Zorunlu sınav dersleri: Matematik + Fizik; AP rotasında Calculus + Physics şartı (bkz. ap_requirements tablosu)"
+      ],
+      "official_program_url": "https://www.tue.nl/en/education/degree-programs/bachelor-programs"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Industrial Design B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Öğretim dili İngilizce ('Voertaal Engels'); seçim yok; son tarih 1 Mayıs (2027/28 broşürü)",
+        "Zorunlu sınav dersleri: Matematik + Fizik (Wiskunde B + Natuurkunde profili); AP rotasında Calculus + Physics şartı",
+        "Programın odağı: inovasyon, veri, yaratıcılık, teknoloji, kullanıcı ihtiyaçları, estetik, sosyal etki ve ticari çıkarların ürün/hizmet/sistem tasarımında bütünleştirilmesi; bol prototipleme/learning-by-doing"
+      ],
+      "official_program_url": "https://www.tue.nl/en/education/bachelor-college/bachelor-industrial-design"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Hollandaca ve İngilizce (kısmen Hollandaca - ek Hollandaca şartı uygulanıyor)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kısmen Hollandaca öğretildiği için İngilizce şartına ek olarak Hollandaca dil şartı uygulanıyor (program sayfası açıkça belirtiyor)",
+        "Zorunlu sınav dersleri: Matematik + Fizik + Kimya; AP rotasında Calculus + Physics (1&2/C) + Chemistry üçü birden zorunlu (toplamdaki 4 AP içinde)",
+        "Seçim yok; son tarih 1 Mayıs (2027/28 broşürü); çalışma programı öncesi studiekeuzecheck (zorunlu anket) tamamlanıyor",
+        "İçerik: yapay rahim, MRI görüntülerinde AI ile tümör işaretleme, giyilebilir ultrason yamaları gibi tıbbi teknoloji tasarımı projeleri"
+      ],
+      "official_program_url": "https://www.tue.nl/en/education/bachelor-college/bachelor-biomedical-engineering"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemical Engineering and Chemistry B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce track (seçimli) ve Hollandaca Scheikundige Technologie (bilingual yapısı - broşürde ayrı listeleniyor)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "İngilizce track seçimli (son tarih 15 Ocak); Hollandaca karşılık program (Scheikundige Technologie) broşürde bilingual track olarak listeleniyor",
+        "Zorunlu sınav dersleri: Matematik + Fizik + Kimya; AP rotasında Calculus + Physics + Chemistry üçü zorunlu",
+        "Not: Bağımsız moleküler biyoloji/biyoinformatik B.Sc. TU/e kataloğunda yok; moleküler içerik bu program + Medical Sciences and Technology üzerinden taşınıyor (bkz. fit_by_field)"
+      ],
+      "official_program_url": "https://www.tue.nl/en/education/degree-programs/bachelor-programs"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_AP_or_university_year (TU/e Türkiye sayfası, 10 Eylül 2026 güncellemesi - 2027/28 başvuruları için: (1) Lise Diplomasi + en az 4 USA College Board AP sınavı (zorunlu dersler/skorlar için American High School bölümüne bakınız); VEYA (2) Lise Diplomasi + YÖK akreditasyonlu teknik üniversitede ilgili programda ilk yıl 60 ECTS (program VWO düzeyinde matematik ve bazı programlarda fizik/kimya içermeli; ilk yıl GPA ≥3.0/4.0))",
+    "requires_yks_placement": "hayır (TU/e Türkiye için YKS belgesi istemiyor; iki yoldan biri: 4 AP kombinasyonu veya 60 ECTS üniversite ilk yılı)",
+    "requires_foundation_or_studienkolleg": "if_no_ap_or_university_year (diploma şartı karşılanmazsa başka üniversitede ek yıl veya eksik yeterliliklerin Boswell-Bèta üzerinden VWO sertifikalarıyla tamamlanması öneriliyor - TU/e broşürü)",
+    "minimum_gpa_percent": null,
+    "details": "Değerlendirme yalnızca tam başvuru alındığında yapılıyor; Admissions Board nihai karara sahip. Öğrenci bağlamı: RC yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) ancak TU/e Türkiye sayfası AP kombinasyonunu Türk diplomasıyla birlikte açıkça sunuyor - bu, Delft'ten farklı olarak TU/e'de AP yolunun RC için de geçerli olduğu anlamına geliyor. Fransız lisesi varyantı (Label France Education) da ek olarak 4 AP istiyor; RC için genel Türkiye satırı geçerli."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "mandatory_alternative_route_for_turkish_diploma (TU/e Türkiye sayfası: Lise Diplomasi kabulü için iki yoldan biri - 4 AP kombinasyonu veya 60 ECTS ilk yıl. ABD diploması rotasıyla aynı AP tablosu uygulanıyor)",
+    "min_ap_count": "4 AP sınavı (toplam)",
+    "min_ap_scores": "Her AP'den minimum 3 (AP sub-score'ları kabul edilmiyor; Physics 1+2 birleşik tek AP sayılıyor)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["Computer Science and Engineering / Data Science / Applied Mathematics: Calculus AB veya BC (ikisi de kabul; BC zorunlu değil)"],
+      "core_engineering": ["Mechanical Engineering / Electrical Engineering / Applied Physics / Automotive / Industrial Design: Calculus AB veya BC + Physics 1&2 veya Physics C: Mechanics"],
+      "design_3d_modeling": ["Industrial Design: Calculus AB veya BC + Physics 1&2 veya Physics C: Mechanics (Kimya gerekmiyor)"],
+      "biomedical_bioeng": ["Biomedical Engineering / Medical Sciences and Technology: Calculus AB veya BC + Physics 1&2 veya Physics C: Mechanics + Chemistry (üçü birden zorunlu)"],
+      "molecular_compbio": ["Chemical Engineering and Chemistry: Calculus + Physics + Chemistry (üçü birden zorunlu). Not: TU/e AP tablosunda Biology zorunlu AP olarak hiçbir programda listelenmiyor"]
+    },
+    "excluded_ap_subjects": [
+      "AP Precalculus, AP Research, AP Capstone, AP Seminar, AP 2-D/3-D Art and Design, AP Drawing, AP Business with Personal Finance, AP Cybersecurity, AP Networking - kabul edilmeyenler olarak açıkça listeleniyor (TU/e eligibility sayfası)",
+      "Öğrencinin L10 AP Seminar'ı (haftada 2 saat ders yükü) bu kotaya sayılmıyor; AP Chemistry (haftada 5 saat ders yükü) yalnızca Kimya zorunlu programlarda (Biomedical, Chemical Eng., Medical Sci. & Tech.) zorunlu AP'lerden biri olarak sayılabilir - ancak sınavlar Mayıs 2027'de, yani puanlar henüz yok; dördüncü AP için ayrıca bir AP daha planlanmalı (ör. AP Physics 1/2 veya AP Statistics - kesin seçim L11'de AP tablosuna göre yapılmalı)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UNVERIFIED - TU/e sayfalarında AP ile kredi muafiyetine dair bu turda bilgi bulunamadı"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TU/e lisans kabulünde SAT/ACT alternatifi tanımlanmıyor; kabul diploma uygunluğu (AP kombinasyonu veya 60 ECTS) + program bazlı seçim prosedürüne dayanıyor",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "TU/e Selection Procedure (seçimli programlar için çevrimiçi test)",
+        "modules_or_topics": "2027/28'de seçimli programlar: Architecture/Urbanism & Building Sciences, Computer Science & Engineering, Mechanical Engineering, Chemical Engineering & Chemistry (yalnızca İngilizce track). Katılım zorunlu; CSE çevrimiçi testi 6 Mart 2027, Mechanical + Architecture çevrimiçi testi 13 Mart, Chemical çevrimiçi testi 20 Mart, Architecture kampüs seçim günü 3 Nisan 2027. Sıralama notu Studielink e-postasıyla 15 Nisan'da bildiriliyor; aynı programa en fazla 3 kez seçim_prosedürüne girilebiliyor; akademik yıl başına en fazla 2 numerus fixus programına başvurulabiliyor",
+        "test_dates": "Başvuru 1 Ekim 2026-15 Ocak 2027 (Studielink); seçim testleri Mart 2027",
+        "applies_to_programs": "Architecture, Computer Science & Engineering, Mechanical Engineering, Chemical Engineering & Chemistry (EN track)"
+      }
+    ],
+    "interview_required": "koşullu - seçim testleri çevrimiçi; ayrıca tüm kabul edilen öğrenciler için zorunlu study choice check (anket) var; ayrı mülakat şartı bu turda görülmedi"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "TOEFL iBT: 21 Ocak 2026 öncesi testlerde ≥90 (bölüm başına min 21); 21 Ocak 2026 sonrası yeni ölçekte ≥4.5 (bölüm başına min 4.5). IELTS Academic ≥6.5 (bölüm başına min 6.0). Cambridge C2 Proficiency (CPE) overall ≥180 (bölüm ≥169) veya C1 Advanced (CAE) overall ≥176 (bölüm ≥169). Diğer kabul edilen testler/muafiyetler TU/e language proficiency sayfasında",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "İngilizce programlarda Hollandaca şartı yok. Biomedical Engineering ve Medical Sciences and Technology kısmen Hollandaca öğretildiği için ek Hollandaca şartı uygulanıyor (program sayfası). Scheikundige Technologie (Hollandaca) ve Psychology & Technology (Hollandaca, broşür tablosu) Hollandaca programlar",
+    "notes": "İngilizce muafiyet kategorileri (örn. Amerikan diploması sahipleri) TU/e sayfasında listeleniyor ancak RC Türk diplomasıyla İngilizce öğretim görmüş olmak tek başına bu listede muafiyet sağlamıyor - sertifika (IELTS 6.5/TOEFL 90) gerekli. Öğrencinin Almancası A1 altında; TU/e'de tüm ilgili mühendislik lisansları İngilizce olduğundan Almanca bariyeri yok, Hollandaca yalnızca Biomedical/Medical Sci. programlarında ek şart olarak geliyor."
+  },
+  "application_process": {
+    "portal": "Studielink kaydı + Osiris online başvurusu (48 saat içinde TU/e e-postası alınıyor) + program başına 100 EUR başvuru ücreti (iade yok; dekont yükleniyor)",
+    "deadlines": [
+      { "round": "Seçimli (numerus fixus) programlar", "date": "15 Ocak (Studielink; başvuru penceresi 1 Ekim'de açılıyor)", "note": "Architecture/Urbanism, Computer Science & Engineering, Mechanical Engineering, Chemical Engineering & Chemistry (EN track)" },
+      { "round": "Normal programlar", "date": "1 Mayıs (2027/28 broşürü: çoğu program 1 May)", "note": "Industrial Design, Electrical Engineering, Biomedical Engineering vb." },
+      { "round": "Non-EEA finansal adımlar", "date": "Mayıs (guarantee fee + proof of financial means); harç garanti ücretine dahil", "note": "2027/28 guarantee fee (BSc) 22.700 EUR - ilk yıl harcı (22.400) + vize/izin (~270 tahmin) + başvuru ücreti içeriyor; IND geçim kanıtı 2027'de henüz belirlenmedi (2026: 13.600 EUR; TU/e tahmini 14.400 EUR)" }
+    ],
+    "reference_letters_count": "UNVERIFIED - lisans başvurularında referans mektubu şartı bu turda görülmedi",
+    "essays_or_personal_statement": "UNVERIFIED - lisans başvurusunda essay şartı görülmedi (seçim testleri ve study choice check esas); Architecture seçim gününde tasarım ödevi olabilir (program sayfasından teyit edilmeli)",
+    "portfolio_or_maker_supplement": "UNVERIFIED - Industrial Design'da portfolyo şartı bu turda görülmedi; Architecture seçim günü (3 Nisan 2027 kampüs) içerik olarak portfolyo/ödev içerebilir - program sayfasından teyit edilmeli",
+    "required_documents_checklist": [
+      "Studielink kaydı + Osiris başvurusu + 100 EUR başvuru ücreti dekontu",
+      "Diploma uygunluğu: Lise Diplomasi + 4 AP belgesi (College Board raporu; zorunlu dersler programa göre) VEYA 60 ECTS ilk yıl transkripti (YÖK akredite teknik üniversite, GPA ≥3.0/4.0)",
+      "İngilizce test belgesi (IELTS 6.5/TOEFL iBT 90/yeni ölçek 4.5/Cambridge CAE 176+/CPE 180+) veya muafiyet kanıtı",
+      "Seçimli programlarda çevrimiçi seçim testine katılım (Mart 2027 takvimine göre)",
+      "Kabul sonrası: study choice check anketi; Non-EEA için guarantee fee (22.700 EUR, 2027/28) + IND geçim kanıtı (~14.400 EUR tahmini, TU/e'ye transfer - hesap açıldıktan sonra iade) + banka ekstresi"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "Institutional fee BSc: 2026/27 18.600 EUR/yıl; 2027/28 22.400 EUR/yıl (yeni öğrenciler için master tarifesiyle eşitlendi - TU/e basın duyurusu Ekim 2026). Geçiş düzenlemesi: 2025/26 veya 2026/27'de başlamış Non-EEA lisans öğrencileri 31 Ağustos 2030'a kadar düşük tarifede (2027/28'de 19.200 EUR) kalıyor - 2029 girişli öğrenci için yeni tarife (22.400) esas alınmalı. Öğrenci bu artışı bilerek planlamalı",
+    "annual_tuition_eu": "Statutory fee (EU/EEA/İsviçre/Surinam, daha önce denk Hollanda derecesi almamış ilk derece için): 2026/27 2.694 EUR; 2027/28 2.771 EUR. T.C. vatandaşı institutional fee'ye tabi",
+    "estimated_annual_living_cost": "TU/e broşürü: Hollanda'da yaşam gideri yılda yaklaşık 15.000 EUR (kira, sigorta, kitaplar, yerel ulaşım). IND geçim kanıtı: 2026'da 13.600 EUR; 2027 için TU/e tahmini 14.400 EUR (Ocak 2027'de açıklanacak). Eindhoven'da konut bulma zorluğu biliniyor; TU/e lisans öğrencilerine konut garantisi vermiyor (konut çekilişi yalnızca 1. yıl master öğrencileri için - admission.ai özetine göre; TU/e resmi sayfasından ayrıca teyit edilmeli)",
+    "visa_blocked_account_or_proof": "Non-EEA öğrenciler için iki ödeme: (1) Guarantee fee 2027/28 BSc 22.700 EUR (ilk yıl harcı + vize/izin ~270 EUR + başvuru ücreti; Mayıs'ta ödeniyor, vize işlemleri ancak tam ödeme sonrası başlıyor); (2) IND proof of financial means (~14.400 EUR tahmini) - TU/e'ye transfer ediliyor, Hollanda banka hesabı açıldıktan sonra iade. Tam maliyet bursu varsa (TL) ikinci ödeme yerine burs mektubu yüklenebiliyor",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "TU/e lisans bursu YOK",
+        "coverage": "TU/e resmi sayfası: 'TU/e does not offer scholarships for bachelor's students.' Burslar yalnızca master düzeyinde (TU/e Scholarship for Excellence: mühendislik fakültelerinde seçili master programlarına uluslararası öğrencilere dönemlik 7.500 EUR × 2 yıl - tam burs değil, kısmi)",
+        "criteria": "Master burslarında: olağanüstü akademik başarı; lisans aşamasında başvuru yok",
+        "deadline": "Master bursu için 1 Ocak 2027 (2027 girişliler) - lisans için uygulanamaz"
+      },
+      {
+        "name": "TU/e High Potential Bachelor Scholarships (master köprüsü)",
+        "coverage": "TU/e lisansının 3. yılında ilk kez okuyan ve programında ilk %30'da yer alan öğrencilere master geçişinde dönemlik 7.500 EUR (Non-EEA, 2 yıl) - lisans bursu değil, TU/e lisansından TU/e masterına geçiş bursu",
+        "criteria": "TU/e BSc 3. sınıf + ilk %30 dilimi + seçili master programları (Applied Physics, EE, ME, M&CS fakülteleri)",
+        "deadline": "Master başvuru takvimine bağlı"
+      }
+    ],
+    "need_blind_for_internationals": "hayır (kabul diploma uygunluğu + seçim sıralamasına dayanıyor; finansman burs olmadan öğrenciye ait)"
+  },
+  "masters_bridge_note": "TU/e master programları İngilizce ağırlıklıdır; lisans bursu olmadığından maddi köprü master aşamasında kuruluyor: TU/e Scholarship for Excellence (dönemlik 7.500 EUR, 2 yıl, seçili master programları) ve High Potential Bachelor Scholarships (TU/e lisansından geçenlere). TU/e lisansından mezun olan Non-EEA öğrenciler için master harcı da institutional tarifede (2027/28'de 22.400 EUR) - geçiş düzenlemelerinin kapsamı master başlangıcında teyit edilmeli.",
+  "fit_by_field": {
+    "cs_software": "Computer Science & Engineering B.Sc. (İngilizce, seçimli, 15 Ocak) + Data Science B.Sc. (Tilburg ile ortak, 1 Mayıs) mevcut. AP rotasında yalnızca Calculus zorunlu (AB kabul); toplam 4 AP şartı ayrıca aranıyor. QS 2026 Engineering & Technology #91.",
+    "core_engineering": "Mechanical Engineering (İngilizce, seçimli), Electrical Engineering (İngilizce, seçimsiz), Automotive Technology, Applied Physics lisansları güçlü seçenekler;Brainport ekosistemi (ASML/Philips) endüstri bağlantısı açısından öne çıkıyor.",
+    "design_3d_modeling": "Industrial Design B.Sc. (İngilizce, seçimsiz, 1 Mayıs) - Hollanda'daki İngilizce endüstriyel tasarım lisanslarından biri; Delft'in aksine TU/e'de tasarım lisansı İngilizce ve seçim yok. Zorunlu dersler Matematik+Fizik; AP rotasında Calculus+Physics.",
+    "biomedical_bioeng": "Biomedical Engineering B.Sc. (kısmen Hollandaca - ek Hollandaca şartı) ve Medical Sciences and Technology (aynı yapı) mevcut; AP rotasında Calculus+Physics+Chemistry üçü zorunlu. Tamamen İngilizce biyomedikal lisansı yok (Hollandaca şartı var).",
+    "molecular_compbio": "Bağımsız biyoinformatik/moleküler biyoloji lisansı yok; Chemical Engineering and Chemistry (İngilizce track seçimli, 15 Ocak) moleküler içeriğin ana kapısı (AP: Calculus+Physics+Chemistry). Hesaplama tarafı Data Science B.Sc. ve CSE içindeki uzmanlaşmalarla takip edilebilir."
+  },
+  "general_notes": {
+    "advantages": [
+      "Türkiye rotası AP ile açık: Lise Diplomasi + 4 AP (min 3) kombinasyonu TU/e Türkiye sayfasında resmi olarak tanımlı - Delft'ten farklı olarak RC öğrencisi için uygulanabilir yol",
+      "AP tablosu program bazında net: CS'te yalnızca Calculus (AB kabul), Mechanical/EE/Industrial Design'da Calculus+Physics, Biomedical/Chemical'da +Chemistry; Physics 1+2 tek AP sayılıyor",
+      "Beş alanın tamamında İngilizce lisans var (Biomedical kısmen Hollandaca olsa da): CSE, Mechanical (seçimli), Electrical, Industrial Design (seçimsiz), Chemical Eng. (İngilizce track)",
+      "Seçim testleri tamamen çevrimiçi (Architecture kampüs günü hariç); sıralama numarası 15 Nisan'da bildiriliyor",
+      "Brainport Eindhoven endüstri ekosistemi (ASML, Philips) staj/iş bağlantıları açısından güçlü"
+    ],
+    "risks_and_traps": [
+      "4 AP şartı gerçekçi planlama ister: mevcut L10 AP Chemistry (5 sa/hafta ders yükü; sınav Mayıs 2027'de olduğundan puan henüz yok) ≥3 alındığında genel 4 AP kotasına sayılır ve Kimya zorunlu programlarda (Biomedical, Chemical Eng., Medical Sci. & Tech.) zorunlu dersi karşılar; AP Seminar (2 sa/hafta) ise açıkça hariç tutulanlar arasındadır. Toplam 4 AP'ye Calculus + Physics (1&2 tek sayılıyor) + Chemistry/CS kombinasyonlarıyla ulaşmak L11-L12 AP planını belirler",
+      "Harç sıçraması: 2027/28'de Non-EEA BSc harcı 18.600 → 22.400 EUR'a çıktı (kapasite yönetimi); 2029 girişlisi için güncel tarife esas alınmalı - üç yıllık toplam ~67.200 EUR + yaşam",
+      "Lisans bursu yok: TU/e bursları yalnızca master düzeyinde ve kısmi (7.500 EUR/dönem); lisans bütçesi tamamen öğrenciye ait",
+      "Seçimli programlarda (CSE, Mechanical, Architecture, Chemical EN) 15 Ocak son tarihi ve Mart çevrimiçi testleri kritik; aynı programa en fazla 3 katılım hakkı var",
+      "Biomedical/Medical Sciences programlarında ek Hollandaca şartı var - tamamen İngilizce biyomedikal lisansı yok",
+      "IND geçim kanıtı 2027 tutarı henüz açıklanmadı (TU/e tahmini 14.400 EUR); guarantee fee ilk yıl harcını içeriyor, iki ödemeyi karıştırmamak gerekir",
+      "Konut: TU/e lisans öğrencilerine konut garantisi sunmuyor; Eindhoven'da erken oda arama şart"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) AP planı: TU/e rotası için toplam 4 AP (her biri ≥3) hedefle - programınıza göre Calculus AB (kabul ediliyor, BC şart değil) + Physics 1&2 (tek AP sayılıyor) veya Physics C + Chemistry (Biomedical/Chemical için) kombinasyonunu L11 başında kesinleştir. AP Seminar bu kotaya sayılmıyor; L10 AP Chemistry dersi (5 sa/hafta) kimya zorunlu programlarda hazırlık değeri taşır ancak Mayıs 2027 sınav puanı henüz yok - L11-L12 AP ders seçimini TU/e tablosuna göre yap. (2) İngilizce: IELTS ≥6.5 (bölüm ≥6.0) veya TOEFL iBT ≥90/yeni ölçek 4.5 sertifikasını L11'de al; RC muafiyeti yok. (3) Seçim testleri: CSE/Mechanical için Mart çevrimiçi testlerine L12 güz-pazarında hazırlık planla (15 Ocak Studielink son tarihi). (4) YKS: TU/e YKS istemiyor - AP rotası veya 60 ECTS ilk yıl rotası; YKS hazırlığını Almanya/İtalya planına ayır. (5) Maddi plan: 2027/28 Non-EU harcı 22.400 EUR/yıl + yaşam ~15.000 EUR/yıl + guarantee fee/IND kanıtı takvimini (Mayıs ödemeleri) L12'de takip et; lisans bursu olmadığını bütçeye yansıt. (6) Konut: Eindhoven'da odayı başvuru kabulünden hemen sonra ara."
+  },
+  "verification_gaps": [
+    "TU/e AP tablosunda (Required AP subjects PDF) Biology hiçbir programda zorunlu AP olarak listelenmiyor - doğrulandı ancak PDF'in 2027/28 güncellemesi ayrıca teyit edilmeli",
+    "IND geçim kanıtı 2027 tutarı henüz yayımlanmadı (TU/e tahmini 14.400 EUR; 2026 tutarı 13.600 EUR)",
+    "QS 2026 genel sırası #140 Cursor haberinden alındı (TU/e resmi rankings sayfası 2027'yi #152 olarak gösteriyor; 2026 için Cursor/TU-e kaynaklı haber esas alındı)",
+    "Industrial Design ve Architecture seçim gününde portfolyo/ödev şartları çıkarılmadı",
+    "TU/e lisans öğrencilerine konut garantisi verilmediğine dair bilgi resmi sayfadan ayrıca doğrulanmadı (üçüncü taraf özet + TU/e Housing prosedüründen çıkarım)",
+    "Hollanda'da 1 Mayıs genel son tarihinin tüm normal programlar için geçerli olup olmadığı program bazında (broşür 2027/28 tablosu esas alındı)",
+    "2026/27-2027/28 verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/bachelor-1/program/bouwkunde/country/turkije",
+    "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/eligibility",
+    "https://assets.w3.tue.nl/w/fileadmin/content/Education/4_BecomeTUeStudent/Admission%20and%20Enrollment/Required%20AP%20subjects%20NEW.pdf",
+    "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/admission-to-the-bachelor",
+    "https://www.tue.nl/en/education/bachelor-college/selection",
+    "https://www.tue.nl/en/education/degree-programs/bachelor-programs",
+    "https://www.tue.nl/en/education/bachelor-college/bachelor-computer-science-and-engineering",
+    "https://www.tue.nl/en/education/bachelor-college/bachelor-mechanical-engineering",
+    "https://www.tue.nl/en/education/bachelor-college/bachelor-industrial-design",
+    "https://www.tue.nl/en/education/bachelor-college/bachelor-biomedical-engineering",
+    "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-living-expenses",
+    "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-and-other-study-costs/tuition-fee",
+    "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-and-other-study-costs/guarantee-fee",
+    "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-and-other-study-costs/proof-of-financial-means",
+    "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants",
+    "https://www.tue.nl/en/our-university/about-the-university/world-leading-university-in-cooperation-with-industry/rankings",
+    "https://www.cursor.tue.nl/en/news/2025/juni/week-3/netherlands-higher-in-global-ranking-tu-e-drops-slightly"
+  ],
+  "verified_date": "2026-12-17"
+}

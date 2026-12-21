@@ -1,0 +1,251 @@
+{
+  "id": "eu_tum",
+  "university_name": "Technical University of Munich (TUM)",
+  "country": "Almanya",
+  "region": "EU",
+  "official_domain": "tum.de",
+  "academic_year_checked": "2026/2027 ve 2027/2028 harç artışı duyurusu (WS 2027/28'den itibaren B.Sc. 2.300 veya 3.400 EUR/dönem); kontrol tarihi 2026-12-17. Program sayfaları güncel dönem harçlarını (çoğu B.Sc. için 3.000 EUR/dönem) gösteriyor; WS 2027/28 artış tablosu ayrıca kaydedildi.",
+  "qs_2026_overall": "#22 dünya (QS World University Rankings 2026; TUM basın açıklaması 19 Haziran 2025: AB'de 1., Almanya'da 1.)",
+  "qs_2026_engineering_or_subject": "QS by Subject 2026 (TUM basın açıklaması): Engineering 19., Natural Sciences 18., Data Science/AI 20. (bireysel disiplinler). QS 2027'de genel #25, Engineering 16. olarak ayrıca duyuruldu - bu dosyada istenen alan QS 2026'dır.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Informatics B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (bazı dersler İngilizce olabilir)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Öğretim dili Almanca; başvuru için yeterli Almanca kanıtı başvuru dönemi sonuna kadar sunulmalı (DSH-2, telc Deutsch C1 Hochschule, TestDaF her bölümde seviye 4, Goethe/ÖSD C2 vb. - TUM Language Certificates sayfası)",
+        "Kabul kategorisi: Aptitude Assessment for Bachelor (iki aşamalı: lise genel notları + ders bazlı notlar puan sistemiyle; doğrudan kabul / ret / mülakat daveti). Almanca olmayan okuldan gelen ve ana dili Almanca olmayan adaylar mülakata davet edilebilir",
+        "Başvuru penceresi: Kış dönemi her yıl 15 Mayıs-15 Temmuz; TUMonline üzerinden; uluslararası HZB sahipleri için uni-assist VPD zorunlu",
+        "Program harcı (AB-dışı, güncel sayfa): 3.000 EUR/dönem + yarıyıl ücreti 97 EUR (Münih/Garching, SS 2026 itibarıyla)"
+      ],
+      "official_program_url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-bachelor-of-science-bsc"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Information Engineering B.Sc. (TUM Campus Heilbronn)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce (bazı seçmeli modüller Almanca)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Öğretim dili İngilizce; İngilizce yeterliliği aptitude assessment içinde doğrulanıyor (ayrı İngilizce sertifikası başvuru için zorunlu değil - Language Certificates sayfası bu programı açıkça listeliyor)",
+        "Buna karşın Almanca sertifika zorunlu (bazı seçmeli modüller Almanca olduğu için); kanıt başvuru dönemi sonuna kadar. Aerospace ve Information Engineering için Almanca alt eşik: DSH-1, TestDaF her bölümde 3, telc/Goethe/ÖSD A2 (veya üzeri), DSD I",
+        "Kabul: Aptitude Assessment for Bachelor (iki aşamalı puan sistemi; doğrudan kabul veya mülakat). Belgeler: HZB, Almanca kanıtı, motivasyon mektubu (statement of purpose), güncel CV, pasaport, VPD (uluslararası adaylar)",
+        "Başvuru: 15 Mayıs-15 Temmuz (kış dönemi); yarıyıl ücreti Heilbronn'da 97 EUR (SS 2026); AB-dışı öğrenim harcı program sayfasında ayrıca gösteriliyor - güncel tutar program detay sayfasından teyit edilmeli (WS 2027/28 artış tablosu B.Sc. için 2.300/3.400 EUR/dönem)"
+      ],
+      "official_program_url": "https://www.tum.de/en/studies/degree-programs/detail/information-engineering-at-tum-campus-heilbronn-bachelor-of-science-bsc"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering B.Sc. (Maschinenwesen)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Öğretim dili Almanca; yeterli Almanca kanıtı başvuru dönemi sonuna kadar (DSH-2 / TestDaF 4x4 / telc C1 / C2 düzeyi - genel Almanca tablosu)",
+        "Kabul kategorisi aptitude assessment; başvuru 15 Mayıs-15 Temmuz (kış); VPD (uni-assist) uluslararası adaylar için zorunlu",
+        "AB-dışı harç (program sayfası): 3.000 EUR/dönem + 97 EUR yarıyıl ücreti"
+      ],
+      "official_program_url": "https://www.tum.de/en/studies/degree-programs/detail/mechanical-engineering-bachelor-of-science-bsc"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce (seçmeli Almanca dersler mevcut)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Tamamen İngilizce öğretilen 6 dönemlik program (Garching + Ottobrunn/Taufkirchen)",
+        "İngilizce: aptitude assessment içinde doğrulanıyor veya en az B2 sertifikasıyla kanıtlanabiliyor; ayrıca Almanca sertifika gerekli - minimum A2 düzeyi, kanıt başvuru dönemi sonuna kadar (Language Certificates sayfasındaki Aerospace istisnası: DSH-1/TestDaF 3/telc-Goethe-ÖSD A2/DSD I)",
+        "En az 8 haftalık ön staj (pre-study internship) şartı: başvuru stajsız yapılabiliyor ancak kanıt en geç 31 Ekim'e (başlangıç) veya en geç ilk yılın sonundan iki hafta öncesine kadar sunulmalı (program sayfası)",
+        "Belgeler: HZB, Almanca kanıtı, İngilizce motivasyon mektubu, güncel CV, pasaport, VPD; AB-dışı harç 3.000 EUR/dönem (program sayfası) + 97 EUR yarıyıl ücreti. Başvuru 15 Mayıs-15 Temmuz"
+      ],
+      "official_program_url": "https://www.tum.de/en/studies/degree-programs/detail/aerospace-bachelor-of-science-bsc"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Engineering Science B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca ve İngilizce (iki dilde modüller zorunlu)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "210 ECTS, 6 dönem; klasik mühendislik dallarına (makine, elektrik, bilgisayar) veya mekatronik, süreç, biyomedikal, malzeme gibi kesişim alanlarına hazırlayan geniş temel programı",
+        "Öğretim dilleri Almanca + İngilizce birlikte; yeterli Almanca kanıtı başvuru sonuna kadar gerekli",
+        "Aday Almanca olmayan okuldan geliyorsa mülakata davet edilebilir (ders-spesifik dil becerisi değerlendirmesi). AB-dışı harç 3.000 EUR/dönem (program sayfası)"
+      ],
+      "official_program_url": "https://www.tum.de/en/studies/degree-programs/detail/engineering-science-bachelor-of-science-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Bioinformatics B.Sc. (TUM-LMU ortak)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (gereken dil: German)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "TUM-LMU ortak programı; kontenjanlı (Restricted Admission/NC); başvuru LMU üzerinden (Apply online via LMU)",
+        "Gereken dil Almanca; disiplinler: informatics, mathematics, biology, biochemistry, medicine temelleri; son yıl biyoinformatik ağırlığı + molecular biology uzman dersleri",
+        "İkinci moleküler seçenek: Molecular Biotechnology B.Sc. (Weihenstephan/Garching; Almanca dil şartı; aptitude assessment; 15 Mayıs-15 Temmuz başvurusu)"
+      ],
+      "official_program_url": "https://www.tum.de/en/studies/degree-programs/detail/bioinformatics-bachelor-of-science-bsc"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_YKS_placement_or_studienkolleg (Türk Lise Diploması tek başına doğrudan giriş için yeterli değil; uni-assist Türkiye sayfası diploma + YKS (ÖSYM) Yerleştirme Sonuçları belgesini birlikte istiyor - üniversite/fakülte adı ve puan türü dahil)",
+    "requires_yks_placement": "true - uni-assist'in resmi Türkiye ülke sayfası: Lise Diploması + ikinci bölüm YKS/ÖSYM 'Yerleştirme Sonuçları' belgesi (Türkiye'de bir üniversiteye yerleştirildiğinizi gösteren; üniversite adı, fakülte ve puan türü dahil) zorunlu belgeler arasında. Kesin uygunluk (fachegebunden/genel) VPD değerlendirmesinde belirlenir; 4 yıllık lisans yerleşmesi kuralı DAAD admission database'de de 'Requirement: assigned to a four-year Lisans/Mühendis/Bachelor degree course in an on-campus programme' olarak özetleniyor (DAAD veritabanı etkileşimli olduğundan nihai sonuç başvuru anında teyit edilmeli)",
+    "requires_foundation_or_studienkolleg": "if_no_yks_placement (yerleşme yoksa Studienkolleg + Feststellungsprüfung yolu; en az 1 yıl Türkiye üniversite eğitimi de alternatif olabilir - uni-assist Türkiye sayfası kayıtlı üniversite eğitimi varsa e-Devlet transkripti istiyor)",
+    "minimum_gpa_percent": null,
+    "details": "TUM'un uluslararası HZB sayfası: diploma Alman HZB ile eşdeğer değilse doğrudan kabul ancak Studienkolleg + qualification assessment sınavı sonrasına veriliyor; Rusya/İran gibi özel ülke koşullarından farklı olarak Türkiye için belge seti uni-assist Türkiye sayfasında tanımlı. Öğrenci bağlamı: Robert Kolej yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ayrı ABD diploması yok) - bu nedenle başvuru Türkiye rotasından yapılır; ABD diploması rotasındaki AP yolu (bkz. ap_requirements) bu diplomaya uygulanmaz. YKS yerleşme belgesi olmadan AP puanlarıyla doğrudan giriş resmi sayfalarda tanımlanmadı."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_turkish_diploma_route (AP yolu yalnızca ABD lise diploması bağlamında tanımlı; Türk diploması rotasında kabul YKS yerleşmesine dayanıyor)",
+    "min_ap_count": "Türkiye diploması için AP şartı yok; ABD diploması rotasında uni-assist: 'Direct studies are possible only if you have passed AP exams and achieved specific results' (ZAB kurallarına göre; College Board tarafından verilmiş sonuçlar, lise döneminde alınmış sınavlar)",
+    "min_ap_scores": "UNVERIFIED - ABD rotasındaki spesifik AP skor eşikleri bu turda ZAB belgesinden çıkarılmadı; Türkiye rotası için uygulanabilir değil",
+    "ap_calc_ab_accepted": "UNVERIFIED (Türkiye rotasında AP kullanılmıyor)",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["Türkiye rotası: AP şartı yok (YKS yerleşmesi + Almanca şartı esas)"],
+      "core_engineering": ["Türkiye rotası: AP şartı yok"],
+      "design_3d_modeling": ["Türkiye rotası: AP şartı yok"],
+      "biomedical_bioeng": ["Türkiye rotası: AP şartı yok"],
+      "molecular_compbio": ["Türkiye rotası: AP şartı yok"]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (haftada 2 saat ders yükü) ve AP Chemistry (haftada 5 saat) öğrencinin L10 dersleridir, AP puanı değildir (sınavlar Mayıs 2027); Türkiye rotasında puan olarak da kullanılmaları resmi sayfalarda tanımlanmadı"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UNVERIFIED - TUM sayfalarında AP ile kredi muafiyetine dair bu turda bilgi bulunamadı. TUM'un Almanca kanıtı seçenekleri arasında 'US AP Exam in German (for applicants with a US high school diploma)' geçiyor - bu da AP yolunun ABD diplomasına bağlı olduğunu doğruluyor; RC'de ABD diploması olmadığı için geçerli değil."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "UNVERIFIED - TUM lisans sayfalarında SAT/ACT alternatifi bu turda görülmedi; kabul HZB/VPD + aptitude assessment temelli. ABD diploması rotasında SAT/ACT/AP kombinasyonları uni-assist ABD sayfasında geçiyor ancak RC için uygulanabilir değil.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Aptitude Assessment for Bachelor (Bölüme özgü yetenek/uygunluk değerlendirmesi)",
+        "modules_or_topics": "İki aşamalı: 1) lise genel notları + bölüm ders notları + pratik deneyim/ek yeterlilikler puan sistemiyle değerlendirilir (doğrudan kabul / ret / mülakat); 2) mülakat (aday davet edilirse) - Informatics, Information Engineering, Aerospace, Mechanical Engineering, Engineering Science, Molecular Biotechnology sayfalarında ortak yapı",
+        "test_dates": "Merkezi sınav tarihi yok; başvuru penceresi kış dönemi için 15 Mayıs-15 Temmuz (her program sayfasında). Mülakat tarihleri kabul sürecinde adaylara bildiriliyor",
+        "applies_to_programs": "Informatics, Information Engineering, Aerospace, Mechanical Engineering, Engineering Science, Molecular Biotechnology (B.Sc.)"
+      }
+    ],
+    "interview_required": "koşullu - puan aşamasında ara bölgede kalan veya Almanca okulu olmayan adaylar mülakata davet edilebilir; Engineering Science sayfası özellikle 'Almanca olmayan okuldan gelen adayların mülakata katılması gerekir' diyor"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce öğretimli programlarda (genel kural): TOEFL iBT (test-date score, MyBest kabul edilmiyor) ≥88, IELTS Academic ≥6.5, Cambridge CAE/CPE A-C, PTE Academic ≥65. İSTİSNA: Aerospace, Information Engineering, Management and Data Science, Management and Technology, Political Science, Sustainable Management and Technology B.Sc. programlarında İngilizce yeterliliği aptitude assessment içinde doğrulanıyor - ayrı sertifika başvuru için zorunlu değil (Aerospace'ta B2 sertifikası alternatif kanıt olarak da geçiyor). Öğrencinin İngilizce eğitim görmüş olması programa göre İngilizce kanıtı olarak değerlendirilebilir (en az %50 İngilizce öğretim şartıyla) - başvuru öncesi program sayfasından teyit edilmeli",
+    "rc_english_medium_waiver_accepted": "kısmen/programa bağlı - TUM, önceki eğitimin en az %50'sinin İngilizce olduğunu gösteren belgeyle (transkript/diploma; belirtilmemişse resmi onay) İngilizce kanıtını kabul edebiliyor; RC'nin İngilizce eğitim verdiği resmi belgeyle kanıtlanırsa Aerospace/Information Engineering'de zaten aptitude içinde doğrulama var. Genel İngilizce programlarda ham okul notu tek başına yeterli değil (TUM: 'English language proficiency may no longer be proven by school grades')",
+    "local_language_requirement": "Almanca öğretimli programlarda DSH-2 / TestDaF her bölüm 4 / telc Deutsch C1 Hochschule / Goethe-ÖSD C2 (veya DSD II B2x4 vb.) - başvuru dönemi sonuna kadar. İSTİSNA: Aerospace ve Information Engineering'de Almanca alt eşiği A2 (DSH-1, TestDaF her bölüm 3, telc/Goethe/ÖSD A2, DSD I). Innsbruck/Engineering Science gibi çift dilli programlarda Almanca+İngilizce modüller zorunlu olduğundan Almanca şartı tam uygulanıyor",
+    "notes": "Öğrencinin Almancası çok başlangıç (A1 altı): Almanca B.Sc. programları DSH-2/TestDaF4 düzeyine kadar uzun hazırlık ister; Aerospace/Information Engineering'deki A2 Almanca istisnası erişilebilir ilk hedef. İngilizce programlarda TOEFL/IELTS sertifikasız aptitude içi doğrulama bu iki programda avantaj."
+  },
+  "application_process": {
+    "portal": "uni-assist VPD (ön değerlendirme) + TUMonline (asıl başvuru) - 'An application for a VPD via uni-assist alone does not qualify as an application for a degree program at TUM. An application via TUMonline is always necessary.'",
+    "deadlines": [
+      { "round": "VPD başvurusu (uni-assist) - kış dönemi lisans", "date": "15 Temmuz", "note": "TUM Uni-Assist sayfası: 'if applying for a bachelor's degree program for the winter semester, by July 15; for the summer semester, by January 15'. Portal o dönem için açılmadıysa içinde bulunulan dönem seçilebilir; önemli olan TUM son tarihine yetişmek" },
+      { "round": "TUMonline başvurusu - kış dönemi (Informatics, Information Engineering, Aerospace, Mechanical, Engineering Science, Molecular Biotechnology)", "date": "15 Mayıs-15 Temmuz", "note": "Tüm belgeler başvuru dönemi içinde yüklenmeli; eksik belge işleme alınmıyor. Yaz dönemi başvuruları 15 Kasım-15 Ocak (çoğu programda üst dönem girişi)" },
+      { "round": "Yarıyıl ücreti ödeme son tarihi (ilk kayıt)", "date": "Kış: 15 Eylül; Yaz: 15 Mart", "note": "Tekrar kayıt: kış 15 Ağustos, yaz 15 Şubat. Ödeme TUMonline hesabına son tarihte işlenmiş olmalı" },
+      { "round": "Aerospace ön staj kanıtı", "date": "En geç 31 Ekim (başlangıç) veya ilk yıl sonundan 2 hafta önce", "note": "Başvuru stajsız yapılabiliyor; şartlı kayıt uygulanıyor" }
+    ],
+    "reference_letters_count": "UNVERIFIED - program sayfalarında referans mektubu şartı görülmedi (Informatics sayfasında referans yok; Aerospace/Information Engineering belge listelerinde referans geçmiyor)",
+    "essays_or_personal_statement": "Programa bağlı: Aerospace'te İngilizce motivasyon mektubu (Letter of Motivation), Information Engineering'de statement of purpose/motivasyon mektubu isteniyor; Informatics ve Mechanical Engineering sayfalarında motivasyon mektubu listelenmiyor (CV + pasaport + Almanca kanıtı + VPD)",
+    "portfolio_or_maker_supplement": "UNVERIFIED - portfolyo şartı program sayfalarında görülmedi (tasarım alanında bağımsız lisans programı yok; IPD projeleri lisans programı değil)",
+    "required_documents_checklist": [
+      "uni-assist VPD (uluslararası HZB sahipleri için zorunlu; Lisans ve Yüksek Lisans VPD'leri ayrı belgelerdir)",
+      "TUMonline başvurusu + motivasyon mektubu (programa göre) + güncel CV + pasaport",
+      "HZB belgeleri: Türkiye için Lise Diploması + YKS (ÖSYM) Yerleştirme Sonuçları belgesi (yerleşilen üniversite/fakülte/puan türü dahil); kayıtlı üniversite eğitimi varsa e-Devlet transkripti; yeminli tercüme şartları uni-assist Türkiye sayfasında",
+      "Almanca programlarda Almanca kanıtı (DSH-2 vb.); Aerospace/InfoEng'de A2 Almanca; İngilizce programlarda genel kural TOEFL iBT 88 / IELTS 6.5 (istisna programlarında aptitude içi doğrulama)",
+      "Kayıt belgeleri: imzalı kayıt başvurusu, orijinal HZB belgesi, fotoğraf, Alman kamu sağlık sigortasından dijital bildirim"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "Güncel program harçları: Informatics, Mechanical Engineering, Engineering Science, Aerospace sayfalarının her biri 3.000 EUR/dönem (yılda 6.000 EUR) gösteriyor. WS 2027/28'den itibaren artış duyuruldu: B.Sc. 2.300 veya 3.400 EUR/dönem (Master 4.600/6.800 EUR/dönem); artış öncesi kayıtlı öğrenciler başlangıç tarifesinde kalıyor. Öğrenci giriş yılı 2029/30 civarı olacağından WS 2027/28 tarifesi esas alınmalı - program bazında 2.300/3.400 ayrımı program detay sayfasından teyit edilmeli (UNVERIFIED ayrımı). Buna ek olarak dönem ücreti: Münih/Garching/Weihenstephan ve Heilbronn 97 EUR/dönem (SS 2026), Straubing 82 EUR",
+    "annual_tuition_eu": "AB/EEA vatandaşları için öğrenim harcı yok (yalnız dönem ücreti 97 EUR/dönem, SS 2026). T.C. vatandaşı Non-EU kategorisinde olduğu için bu muafiyet geçerli değil",
+    "estimated_annual_living_cost": "TUM resmi tahmini: Münih bölgesinde aylık yaklaşık 1.300-2.000 EUR (tek kişilik hane); Straubing/Heilbronn'da aylık yaklaşık 900-1.200 EUR. Heilbronn kampusu (Information Engineering) için alt bant esas alınmalı",
+    "visa_blocked_account_or_proof": "DAAD (1 Ocak 2025 itibarıyla): ayda 992 EUR kanıtı (yıllık yaklaşık 11.904 EUR bloke hesap veya ebeveyn geliri/burs kanıtı). Dışişleri Bakanlığı Sperrkonto sayfası tutarı misyon/konsolosluk sayfasına bağlıyor ('amount to be paid in ... on the website of the competent mission abroad or in the Consular Services Portal') - 2029 girişinde güncel tutar Alman misyonundan teyit edilmeli. TUM ayrıca vize sürecinin kabulden önce bile başlatılabileceğini belirtiyor",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "TUM waiver scholarships / harç muafiyeti bursları (outstanding achievements or financial need)",
+        "coverage": "Onaylanırsa öğrenim harcının tamamı muafiyet olarak doğrudan harç hesabına işleniyor (nakit ödeme yok). Başlangıç için veya dönem içinde başvurulabiliyor; her başvuru bireysel değerlendiriliyor, otomatik değil",
+        "criteria": "Olağanüstü akademik başarı veya finansal ihtiyaç; özel durumlarda ayrıca exemption (örn. ortak program, izin dönemi, Almanya ile yerleşik bağ) ve waiver (çocuk bakımı, hasta yakını bakımı, kontrol dışı mali sıkıntı) yolları var. Başvurular yarıyıldan önce yapılmalı",
+        "deadline": "Seçeneğe göre değişiyor (TUM scholarships-and-waivers sayfasındaki tablo esas); dönem içi başvurular kabul edilebiliyor"
+      },
+      {
+        "name": "TUM Scholarship for International Students (study grant)",
+        "coverage": "Dönemlik 500-1.800 EUR tek seferlik destek (her dönem yeniden başvurulabilir); nakit ödeme bursundan farklı olarak harç hesabına işlenmiyor",
+        "criteria": "Akademik performans + mali durum birlikte değerlendiriliyor",
+        "deadline": "Dönemlik başvuru pencereleri TUM burs sayfasında (bu turda kesin tarihler çıkarılmadı - UNVERIFIED)"
+      }
+    ],
+    "need_blind_for_internationals": "UNVERIFIED - TUM uluslararası başvurularda need-blind olduğunu resmi sayfalarda belirtmiyor; kabul aptitude assessment temelli, harç muafiyeti ayrı başvuru"
+  },
+  "masters_bridge_note": "İngilizce M.Sc. köprüleri güçlü: Biomedical Engineering and Medical Physics M.Sc. (İngilizce, 4 dönem), AI in Biomedicine M.Sc., Bioinformatics M.Sc. (TUM-LMU, Almanca/İngilizce durumu programa göre), Informatics M.Sc. (çoğu modül İngilizce). Almanca lisans (Informatics/Mechanical) sonrası da İngilizce yüksek lisanslara geçiş mümkün; ancak lisansın kendisi için Almanca DSH-2 şartı geçerli. Aerospace/Information Engineering İngilizce lisansları doğrudan erişilebilir kapılar.",
+  "fit_by_field": {
+    "cs_software": "İki kapı: (1) Information Engineering B.Sc. (Heilbronn, İngilizce; sensörden iş modeline bütüncül IT sistemleri; aptitude içinde İngilizce doğrulama; A2 Almanca istisnası) - öğrenci profiline en uygun İngilizce lisans. (2) Informatics B.Sc. (Garching, Almanca; DSH-2 şartı; AI, bilgisayar grafikleri, IT güvenliği uzmanlaşmaları). QS 2026 Data Science/AI #20.",
+    "core_engineering": "Aerospace B.Sc. (tamamı İngilizce; A2 Almanca istisnası; 8 hafta ön staj) ve Engineering Science (210 ECTS, Almanca+İngilizce çift dil, mekatronik/süreç/biyomedikal/malzeme arayüzleri) öne çıkıyor. Mechanical Engineering ve Electrical Engineering klasik dalları Almanca. QS 2026 Engineering #19.",
+    "design_3d_modeling": "Bağımsız İngilizce ürün tasarımı lisansı yok. Integrated Product Design kürsüsü (ürün/iç mekan/mimarlık, proje bazlı) lisans programı değil; 3B/CAD içeriği Aerospace/Makine müfredatlarında izlenebilir (modül bazında teyit edilmeli).",
+    "biomedical_bioeng": "Bağımsız İngilizce biyomedikal B.Sc. yok. Köprüler: Biomedical Engineering and Medical Physics M.Sc. (İngilizce), Mechatronics Robotics & Biomechanical Engineering M.Sc. (Alm/İng), AI in Biomedicine M.Sc. Lisans aşamasında Engineering Science içindeki biyomedikal arayüz uzmanlaşması yolu var.",
+    "molecular_compbio": "Bioinformatics B.Sc. (TUM-LMU ortak, Almanca, NC, LMU başvurusu) ve Molecular Biotechnology B.Sc. (Almanca) mevcut; ikisi de Almanca şartına takılıyor. İngilizce köprü yüksek lisansta (Bioinformatics M.Sc. TUM-LMU ortaklığı)."
+  },
+  "general_notes": {
+    "advantages": [
+      "İki gerçek İngilizce lisans kapısı: Aerospace (Garching/Ottobrunn) ve Information Engineering (Heilbronn) - ikisinde de İngilizce aptitude içinde doğrulanıyor, Almanca yalnızca A2 istisnasıyla isteniyor",
+      "Harç şeffaf ve program sayfalarında sabit: güncel 3.000 EUR/dönem; WS 2027/28 artışı önceden duyuruldu (B.Sc. 2.300/3.400 EUR/dönem) - bütçe planlaması erken yapılabiliyor; artış öncesi kayıtlılar eski tarifede kalıyor",
+      "Türkiye rotası uni-assist'te belgeli: Lise Diploması + YKS Yerleştirme belgesi; VPD süreci yıl boyu başvurulabiliyor, TUM son tarihi 15 Temmuz (kış) - YKS sonucuyla çakışmayı yönetmek için takvim net",
+      "TUM Scholarship for International Students dönemlik 500-1.800 EUR destek + waiver scholarships ile harç muafiyeti yolları açık",
+      "QS 2026 #22 (Engineering #19, Data Science/AI #20); M.Sc. köprüleri (BEMP, AI in Biomedicine, Informatics) İngilizce ve güçlü",
+      "Heilbronn kampusunda yaşam maliyeti Münih'e göre düşük (aylık 900-1.200 EUR bandı)"
+    ],
+    "risks_and_traps": [
+      "Türkiye rotasında YKS yerleşmesi şart: Lise Diploması tek başına doğrudan giriş vermiyor; AP puanları bu diplomayla YKS yerine geçmiyor (AP yolu yalnızca ABD lise diploması sahipleri için ZAB kurallarıyla tanımlı; RC ABD diploması vermiyor)",
+      "Almanca lisanslar (Informatics, Mechanical, Bioinformatics, Molecular Biotechnology) DSH-2/TestDaF 4x4 düzeyinde Almanca istiyor - öğrencinin Almancası A1 altında olduğundan bu kapılar uzun hazırlık gerektirir; İngilizce kapılar (Aerospace/InfoEng) bile A2 Almanca sertifikası istiyor",
+      "VPD + TUMonline iki aşamalı başvuru: VPD tek başına TUM başvurusu sayılmıyor; 15 Temmuz son tarihine her ikisi de yetişmeli (YKS yerleştirme sonuçları genelde temmuz-ağustos - kış girişi için zamanlama kritik, gerekirse yaz dönemi girişi planlanmalı)",
+      "Harç artışı: WS 2027/28'den itibaren B.Sc. harçları 2.300/3.400 EUR/döneme çıkıyor - öğrenci 2029/30 girişli olacağından güncel 3.000 EUR/dönem tahmini düşük kalabilir; program bazında hangi kademenin geçerli olduğunu L11'de program sayfasından teyit et",
+      "Bağımsız İngilizce tasarım ve biyomedikal lisansı yok; bu iki alanda TUM kapısı lisans düzeyinde kapalı, köprü M.Sc. düzeyinde",
+      "Aerospace'te 8 haftalık ön staj şartı var (başvuru stajsız yapılabiliyor ancak kanıt ilk yıl içinde tamamlanmalı)",
+      "İngilizce programlarda TOEFL/IELTS genel eşiği yüksek (88/6.5) ancak Aerospace/InfoEng'de aptitude içi doğrulama bu sertifikaları başvuru anında zorunlu kılmıyor - yine de güçlü İngilizce kanıtı aptitude puanlamasında avantaj sağlar"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) Türkiye rotası için L12'de YKS'ye girip 4 yıllık örgün lisans/mühendislik yerleşmesi al - TUM (ve RWTH/KIT) başvurularında Yerleştirme Sonuçları belgesi zorunlu; zamanlama için 15 Temmuz VPD/TUMonline son tarihini YKS sonuç takvimine göre planla (gerekirse yaz dönemi girişi). (2) AP'ler: L10 AP Chemistry (5 saat/hafta) ve AP Seminar (2 saat/hafta) ders yüküdür, puan değildir (sınavlar Mayıs 2027); Almanya rotasında bu AP'ler YKS yerine geçmiyor - AP çalışmasını İngiltere/ABD planına ayır, Almanya için Almanca + YKS hazırlığına odaklan. (3) Almanca: Aerospace/Information Engineering için en az A2 Almanca sertifikasını L10-L11'de hedefle (Goethe/telc A2); Almanca lisansları da açık tutmak istersen DSH-2/TestDaF 4 düzeyine L11'den başla - mevcut seviye (A1 altı) bu hedef için uzun yol demek. (4) İngilizce: Aerospace/InfoEng'de aptitude içi doğrulama var ancak TOEFL iBT 88 / IELTS 6.5 düzeyinde sertifika puanlamada güç verir; RC İngilizce eğitimi belgesini (en az %50 İngilizce öğretim kanıtı) okuldan iste. (5) Maddi plan: WS 2027/28 harç artış tablosunu (B.Sc. 2.300/3.400 EUR/dönem) ve waiver/TUM Scholarship başvuru takvimini L11'de takip et; Sperrkonto için 992 EUR/ay (DAAD, 2025) hesabını güncel tutarla planla."
+  },
+  "verification_gaps": [
+    "WS 2027/28 harç artışında hangi programın 2.300 ve hangisinin 3.400 EUR/dönem kademesinde olduğu program bazında çıkarılmadı (Information Engineering ve diğer İngilizce programların güncel detay sayfalarından teyit edilmeli)",
+    "DAAD admission database'de Türkiye için 4 yıllık örgün yerleşme şartının Lise Diploması tipi (12 yıllık genel) ve hedef bölüm ilişkisi etkileşimli sorguda nihai sonuç olarak çıkarılmadı; uni-assist Türkiye sayfası ve DAAD özet şartı esas alındı",
+    "ABD diploması rotasındaki spesifik AP skor eşikleri ve bölüm bazlı AP ders kombinasyonları ZAB belgesinden çıkarılmadı (RC için uygulanabilir olmadığından kapsam dışı bırakıldı ancak dosyada UNVERIFIED olarak işaretlendi)",
+    "Bağımsız B.Sc. Biomedical Engineering ve bağımsız İngilizce ürün tasarımı lisansının olmadığı, program kataloğunda yapılan aramaya dayanıyor; TUM'un yeni program duyuruları L11'de tekrar kontrol edilmeli",
+    "TUM Scholarship for International Students'ın dönemlik başvuru tarihlerinin güncel tablosu ve waiver scholarship başvuru pencereleri takvim olarak çıkarılmadı",
+    "Sperrkonto tutarı 992 EUR/ay (DAAD, 1 Ocak 2025) olarak alındı; 2029 girişi için güncel tutar Alman misyonu/Konsolosluk portalından teyit edilmeli",
+    "QS by Subject 2026'da CS/Elektrik dallarının bireysel sıraları bu turda çıkarılmadı (Engineering genel #19 ve Data Science/AI #20 TUM basın açıklamasından alındı)",
+    "2027/28 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.tum.de/en/studies/application/application-info-portal/higher-education-entrance-qualification/international-higher-education-entrance-qualification",
+    "https://www.tum.de/en/studies/application/application-info-portal/application-international",
+    "https://www.tum.de/en/studies/application/application-info-portal/uni-assist",
+    "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+    "https://www.tum.de/en/studies/fees/tuition",
+    "https://www.tum.de/en/studies/fees",
+    "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers",
+    "https://www.tum.de/en/studies/degree-programs/detail/informatics-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/information-engineering-at-tum-campus-heilbronn-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/aerospace-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/mechanical-engineering-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/engineering-science-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/bioinformatics-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/molecular-biotechnology-bachelor-of-science-bsc",
+    "https://www.tum.de/en/studies/degree-programs/detail/biomedical-engineering-and-medical-physics-master-of-science-msc",
+    "https://arc.ed.tum.de/en/ipd/startseite",
+    "https://www.tum.de/en/news-and-events/all-news/press-releases/details/tum-continues-its-rise-now-number-22-worldwide",
+    "https://tum.de/en/news-and-events/all-news/press-releases/details/tum-once-again-named-the-best-university-in-the-eu",
+    "https://uni-assist.de/en/tools/info-country-by-country/details-country/country/tr",
+    "https://uni-assist.de/en/tools/info-country-by-country/details-country/country/us",
+    "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/",
+    "https://auswaertiges-amt.de/en/sperrkonto-388600"
+  ],
+  "verified_date": "2026-12-17"
+}

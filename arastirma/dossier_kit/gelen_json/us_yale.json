@@ -1,0 +1,373 @@
+{
+  "id": "us_yale",
+  "university_name": "Yale University",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "yale.edu",
+  "academic_year_checked": "2026-27 kabul döngüsü ve 2026-27 mali yıl; 2027-28 (2027 güz girişi) mali yardım için 2025 gelir belgeleri isteniyor (kontrol: 2026-12-17). Test politikası: 27 Mayıs 2026 duyurusuyla SAT/ACT yeniden ZORUNLU (Class of 2031 / 2027 güz girişi ve sonrası; AP/IB artık SAT/ACT yerine geçmiyor). 2027-28 ücret/COA tablosu bu turda henüz yayımlanmamış.",
+  "qs_2026_overall": "#21 (QS World University Rankings 2026). Not: topuniversities.com Yale profil sayfası Aralık 2026 itibarıyla güncel QS 2027 sıralamasını #=16 olarak gösteriyor; 2026 sırası #21.",
+  "qs_2026_engineering_or_subject": "UNVERIFIED — QS by Subject 2026 (CS/mühendislik/yaşam bilimi) bu turda doğrulanmadı",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (B.S.) — Department of Computer Science, School of Engineering & Applied Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Yale College'a başvuruluyor: başvuruda major seçilmiyor; major beyanı ikinci sınıf bahar dönemine kadar yapılabiliyor. Lisans düzeyinde bölüme ayrı kabul yok",
+        "B.S. toplam 12 dönem dersi (12 kredi): 5 çekirdek ders CPSC 2010, CPSC 2020 (veya MATH 2440), CPSC 2230, CPSC 3230, CPSC 3650 veya 3660 + 6 ileri/orta seviye CPSC seçmeli + senior project CPSC 4900",
+        "Önkoşul yok; CPSC 2010 ve 2230 ikinci sınıf sonuna kadar tamamlanması öneriliyor. Diğer bölümlerden en fazla 2 ileri ders DUS onayıyla B.S. seçmelisine sayılabiliyor",
+        "Tüm major dersleri harf notuyla alınmalı (Credit/D/Fail kabul edilmiyor). Ortak dereceler: Computer Science & Economics (B.S.), Computer Science & Mathematics (B.S.), Computer Science & Psychology (B.S.), Electrical Engineering & Computer Science (B.S.), Computing & Linguistics (B.A./B.S.), Computing & the Arts (B.S.)",
+        "Combined B.S./M.S. in Computer Science: 8 dönemde lisans+yüksek lisans; 5. dönem sonunda en az 9 CPSC kredisi ve bu derslerin en az dörtte üçünde A notu şartı + 8 yüksek lisans dersi"
+      ],
+      "official_program_url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (B.A.) — Department of Computer Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. (Bachelor of Arts)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "B.A. toplam 10 dönem dersi: 5 çekirdek ders (CPSC 2010, CPSC 2020 veya MATH 2440, CPSC 2230, CPSC 3230, CPSC 3650 veya 3660) + 4 ileri/orta seviye CPSC seçmeli + senior project CPSC 4900",
+        "B.A. muhasebe/finans, hukuk, yönetim veya tıp gibi başka alanlara hazırlık olarak tasarlanmış; B.S.'ye göre 2 ders daha az CPSC seçmelisi. Diğer bölümlerden en fazla 1 ileri ders DUS onayıyla sayılabiliyor",
+        "B.A. adayları Yale College dağılım gereksinimlerini (yalnızca B.A. için geçerli olan yabancı dil şartı dahil) tamamlamak zorunda; Tüm major dersleri harf notuyla"
+      ],
+      "official_program_url": "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering (B.S., ABET akredite) — Department of Mechanical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Yale Engineering'de üç kademeli ME yolu: (1) B.S. in Mechanical Engineering — ABET akredite, en yoğun ve profesyonel mühendislik/grad yol için önerilen; (2) B.S. in Engineering Sciences (Mechanical) — daha esnek, çift major/sertifika ile uyumlu; (3) B.A. in Engineering Sciences (Mechanical) — önkoşullar dışında yalnızca 8 ders",
+        "B.S. (ABET) müfredatı matematik, fizik ve mühendislik temelleri ağırlıklı; ders yükü nedeniyle birinci sınıfta erken karar öneriliyor. Dönem başına en fazla 4–4,5 STEM dersi",
+        "Senior tasarım kapanışı: Mechanical Design Capstone MENG 4137L / 4138L (ekip olarak sistem tasarımı, üretimi ve testi); ayrıca MENG 4991/4992 Special Projects ile fakülte danışmanlığında araştırma/bağımsız mühendislik projesi",
+        "Yakın alanlar: Materials Science lisans major'ı yok (malzeme Yale'de lisansüstü seviyede); Biomedical Engineering ayrı bölüm olarak mevcut; Mechanical & Aerospace Engineering'de olduğu gibi ayrı Aerospace lisans programı Yale'de bulunmuyor"
+      ],
+      "official_program_url": "https://engineering.yale.edu/academic-study/departments/mechanical-engineering/undergraduate-study"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Engineering Sciences (Mechanical) — B.S. — Department of Mechanical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ABET B.S. Mechanical Engineering'e göre daha hafif mühendislik yükü, sağlam teknik çekirdek; çift major veya sertifika ile birleştirmek isteyenler için tasarlanmış",
+        "ABET gereksinimlerini kalan dönemlerde tamamlamak zor olacaksa seçilen alternatif yol; B.S. (ABET) ile aynı bölüm kaynaklarını kullanıyor",
+        "B.A. in Engineering Sciences (Mechanical) seçeneği önkoşullar dışında 8 ders ile en esnek yol (profesyonel yeterlilik değil, liberal arts çerçevesi)"
+      ],
+      "official_program_url": "https://engineering.yale.edu/academic-study/departments/mechanical-engineering/undergraduate-study"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering (B.S., ABET akredite) — Department of Electrical & Computer Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ECE bölümü dört yol sunuyor: B.S. in Electrical Engineering (ABET; en yoğun, takım tasarım projesiyle kapanıyor), B.S. in Engineering Sciences (Electrical) (daha esnek), B.A. in Engineering Sciences (Electrical) (genellikle çift major), B.S. in Electrical Engineering and Computer Science (EECS ortak derecesi)",
+        "Uzmanlaşma alanları: Microelectronics and Photonics; Computer Engineering; Signal Processing, Control, and Communications",
+        "ABET B.S. EE mezuniyet hedefleri: lisansüstü araştırma, endüstriyel yönetim/politika, girişimcilik veya hukuk/tıp/işletme gibi profesyonel yollar",
+        "EECS ortak derecesi elektrik mühendisliği + bilgisayar biliminin disiplinini birlikte koruyor; bilgisayar mühendisliği ve BT kariyerleri için popüler"
+      ],
+      "official_program_url": "https://engineering.yale.edu/academic-study/departments/electrical-and-computer-engineering/undergraduate-study"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering and Computer Science (B.S.) — joint degree, Department of Electrical & Computer Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ECE ve CS bölümlerinin ortak derecesi; elektrik mühendisliği ve bilgisayar biliminin ortak çekirdeğini koruyor",
+        "Bilgisayar mühendisliği, gömülü sistemler, donanım-yazılım kesişimi ve bilgi teknolojileri kariyerleri hedefleyenler için tasarlanmış",
+        "Başvuru Yale College üzerinden; major beyanı ikinci sınıf bahar dönemine kadar. Tüm major dersleri harf notuyla"
+      ],
+      "official_program_url": "https://engineering.yale.edu/academic-study/departments/electrical-and-computer-engineering/undergraduate-study"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Art (B.A.) — Yale School of Art, undergraduate program",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. (Bachelor of Arts)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Yale College'ın B.A. derecesi kapsamında School of Art tarafından sunulan sanat major'ı; başvuru doğrudan Yale College'a yapılıyor (School of Art'a ayrı lisans başvurusu yok)",
+        "Konsantrasyon medyası seçimi: painting/printmaking, sculpture, graphic design, photography veya filmmaking; önkoşullar, dersler ve review'lar DUS ve bölüm fakültesi tarafından yürütülüyor",
+        "Stüdyo temelli müfredat: görsel sanat kavramları, çeşitli medya ve disiplinler, sanat tarihi/teori ile ilişki ve en az bir sanat disiplininde yüksek yetkinlik hedefi",
+        "Senior yıl: tez sergisi (2026 lisans tez sergisi 'This And'); Yale Norfolk School of Art (6 haftalık yaz rezidansı, 26 yükselen senior) gibi yaz programları"
+      ],
+      "official_program_url": "https://art.yale.edu/program/undergraduate"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Computing and the Arts (B.S.) — interdepartmental major (Computer Science + Arts)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Yale College içinde disiplinlerarası major: 14 Yale College dersi — 7'si bilgisayar bilimi, 7'si seçilen sanat disiplini track'inden",
+        "Sanat disiplini track'leri: Architecture, Art, History of Art, Music, Theater, Dance and Performance Studies (beş sanat alanı)",
+        "Senior gereksinimi: hesaplama ve sanat fakültelerinden ortak rehberlikle iki dönemlik proje dersi (bağımsız çalışma)",
+        "Tasarım + hesaplama kesişimi için Yale'in en güçlü lisans rotası; lisansüstü karşılığı CS M.S. 'Computing and the Arts' track (7 ders + proje) ve Ph.D."
+      ],
+      "official_program_url": "https://c2.cs.yale.edu/academics"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (B.S.) — Department of Biomedical Engineering (SEAS + School of Medicine)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science); ayrıca Combined B.S./M.S. in Biomedical Engineering",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Önkoşullar: BIOL 1010 ve 1020 (veya DUS onayıyla üst düzey MCDB/MB&B dersi); CHEM 1610 veya üzeri bir kimya dersi; MATH 1150 veya 1160 (MATH 1200/ENAS 1510'a yerleşenler için gerekmiyor); MATH 1200 veya ENAS 1510; ENAS 1940; PHYS 1800, 1810 ve PHYS 2050L, 2060L (veya 1650L, 1660L). İleri lise hazırlığı önkoşulu atlatmıyor; DUS onayıyla daha ileri derse geçiliyor",
+        "Major: önkoşulların üzerine en az 11 kredilik 13 dönem dersi. Zorunlu çekirdek: BENG 2800, 2080, 3200, 3600, 3400, 3500, 3100, 3110, 4080 (senior seminar)",
+        "Dört konsantrasyon (her birinden en az 3 ders): Bioimaging; Biomechanics and Mechanobiology; Biomolecular Engineering; Systems Biology",
+        "Senior gereksinimi: BENG 2080 (ikinci sınıf, yarım kredi) + BENG 4080 (senior, yarım kredi) + son dönemde tek dönemlik BENG 4974 veya iki dönemlik BENG 4973+4974 senior projesi. Erken araştırma için BENG 4971/4972 (Pass/Fail)",
+        "SEAS ve School of Medicine ortak programı; hedef alanlar bioimaging, biomechanics, systems biology ve biomolecular engineering. Combined B.S./M.S. seçeneği var"
+      ],
+      "official_program_url": "https://catalog.yale.edu/ycps/subjects-of-instruction/biomedical-engineering/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Molecular Biophysics and Biochemistry (B.S.) — Department of Molecular Biophysics & Biochemistry",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science); ayrıca B.A. ve Combined B.S./M.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "B.S. araştırmaya güçlü ilgi duyan öğrenciler için; modern laboratuvar tekniklerine yoğun giriş dersi ve junior/senior yıllarında zorunlu MB&B laboratuvar dersi sonrası fakülte laboratuvarlarında araştırma imkânı içeriyor",
+        "Fen veya matematikte AP yoksa ve alınan derslere bağlı olarak B.S. için 12,5 kredi fen dersi gerekiyor (resmi B.S. sayfası: 'In absence of AP in any of the natural sciences or mathematics... 12.5 credits of science courses are required')",
+        "B.S. programı dört yılda B.S.+M.S. eşzamanlı dereceye (combined B.S./M.S.) uyarlanabiliyor; B.A. seçeneği daha az laboratuvar yoğun, major dışı alanlara zaman bırakan derece",
+        "Detaylı ders listesi MBB 'Bachelor of Science Degree' sayfasındaki bağlantılı gereksinim tablosunda ve MBB Undergraduate Handbook'ta; bu turda tam ders listesi çıkarılmadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://mbb.yale.edu/undergraduate-education/programs-study/bachelor-science-degree-bs"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": true,
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": false,
+    "minimum_gpa_percent": "Resmi sayfalarda sayısal bir GPA/taban not yüzdesi yayımlanmıyor; başvurular holistik değerlendiriliyor. Okul profili, ders yükü ve bağlam içinde inceleniyor",
+    "details": "Türkiye'deki Robert Kolej gibi okullardan mezun öğrenciler aynı başvuru platformları (Common App / Coalition on SCOIR / QuestBridge) ve aynı gereksinimlerle doğrudan birinci sınıf adayı oluyor; YKS/ÖSYM yerleştirmesi veya hazırlık yılı gerekmiyor. Yale uluslararası adayların da aynı bütün-öğrenci değerlendirmesinden geçtiğini ve ödeme gücüne bakılmaksızın kabul edildiğini açıkça belirtiyor. Tüm başvuru belgeleri İngilizce olmalı; başka dildeki belgeler (transkript, öğretmen mektupları) yeminli/resmi çeviri ile gönderilmeli — kendi çevirisi kabul edilmiyor. Uluslararası bitirme sınavları (YKS dahil) SAT/ACT yerine geçmiyor. Başvuru ücreti 85 USD (Common App 2026-27 Requirements Grid); Yale kendi fee waiver'ını vermiyor, ücretsiz başvuru platformun (Common App/SCOIR) uygunluk kriterleriyle veya QuestBridge (her zaman ücretsiz) ile; ABD askeri personeli/gazileri otomatik muaf"
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional — Yale kabul için AP zorunlu değil; SAT/ACT zorunlu olduğu için AP/IB skorları SAT/ACT yerine geçmiyor, ancak tamamlanan AP/IB derslerinin skorları başvurunun testing bölümünde isteğe bağlı olarak gönderilip değerlendiriliyor (özellikle AP/IB programındaki dersler için teşvik ediliyor; predicted IB skorları opsiyonel). AP'nin asıl işlevi 'acceleration credit': yalnızca 8 dönemden kısa sürede mezun olmak (erken mezuniyet) için aktive edilebilen ekstra ders kredisi; normal 36 derslik mezuniyet kredisine sayılmıyor, ders muafiyeti/placement de otomatik değil",
+    "min_ap_count": "Kabulde AP kotası yok. Erken mezuniyet için en az 36 ders kredisi + hızlandırma kredileri gerekli; bir konuda en fazla 2 acceleration credit kazanılabiliyor. Acceleration credit'ler ancak öğrenci 8 dönemden az okuyacaksa aktive ediliyor",
+    "min_ap_scores": "Tablo (YCPS 2025-26, Class of 2029): İngilizce dil ve kompozisyon veya edebiyat 5 → 1 kredi; Çince, Fransızca, Almanca, Japonca, Latince, İspanyolca 5 → 2 kredi (İtalyanca 5 → 1); Sanat Tarihi 5 → 1; Matematik: Calculus AB 5 → 1 kredi, Calculus BC 4 → 1 kredi, Calculus BC 5 → 2 kredi; Müzik Teorisi 5 → 1; Fizik: Physics C'nin bir bölümü 5 (Calc AB 5 veya Calc BC 4–5 ile) → 1 kredi, her iki Physics C bölümü 5 (aynı matematik şartıyla) → 2 kredi. Kimya, Bilgisayar Bilimi, Ekonomi: hiç kredi yok. IB HL 6–7 / A-Level B–A, AP 4–5 kredisi verilen konularda; IB HL 7 / A-Level A, AP 5 isteyen konularda geçerli",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu AP yok. Acceleration credit: Matematik BC 5 → 2 kredi (AB 5 → 1; BC 4 → 1); İngilizce 5 → 1 kredi. Bilgisayar Bilimi AP'leri (CS A/Principles) hiç acceleration credit vermiyor; CPSC 2010/2230 gibi dersler placement sınavı/placement ile ayrı değerlendiriliyor",
+        "Yale'de AP ile ders atlama otomatik değil; CPSC 2010'ı sınavla atlamak mümkün değil (danışmanlık/placement süreçleriyle değerlendirilir). CPSC 2020/2230 güçlü matematik ve programlama hazırlığı isteyen çekirdek dersler"
+      ],
+      "core_engineering": [
+        "Zorunlu AP yok. En değerli AP'ler: Calculus BC 5 → 2 kredi (BC 4 → 1; AB 5 → 1); Physics C: her iki bölümde 5 + Calc AB 5 veya Calc BC 4–5 → 2 kredi (tek bölüm 5 → 1 kredi; AP Physics 1/2 hiç kredi vermiyor)",
+        "Kimya AP 5 → acceleration credit YOK (Yale Chemistry tablosu 'None'); Biyoloji de yok. Bu nedenle Kimya AP 5, Princeton'ın aksine Yale'de genel kimya dersini kredi olarak karşılamıyor; ders placement'ı bölüm/placement sınavıyla yapılıyor"
+      ],
+      "design_3d_modeling": [
+        "Zorunlu AP yok. Sanat Tarihi 5 → 1 acceleration credit; İngilizce 5 → 1; Yabancı dil (Çince, Fransızca, Almanca, Japonca, Latince, İspanyolca) 5 → 2; Matematik BC 5 → 2",
+        "Görsel sanat (Studio Art/Drawing) AP'leri tabloda yok, acceleration credit vermiyor. Sanat değerlendirmesi isteğe bağlı arts supplement portfolyosu (5–8 özgün eser) ile yapılıyor"
+      ],
+      "biomedical_bioeng": [
+        "Zorunlu AP yok. Kimya ve Biyoloji AP'leri acceleration credit vermiyor; BME önkoşulları (BIOL 1010/1020, CHEM 1610+, fizik, matematik) üniversite dersleriyle tamamlanıyor",
+        "Matematik BC 5 → 2 kredi; Physics C çift 5 → 2 kredi (Calc şartıyla) yalnızca erken mezuniyet için kullanılabilir; BME ders sırası (BENG 2080/2800/3200 ikinci sınıfa kadar) placement ile hızlandırılabilir"
+      ],
+      "molecular_compbio": [
+        "Zorunlu AP yok. Kimya AP 5 ve Biyoloji AP 5 acceleration credit vermiyor; MB&B B.S. fen dersleri (genel kimya, organik kimya, fizik, biyoloji) Yale'de alınıyor. Resmi B.S. sayfası AP yoksa 12,5 kredi fen dersi gerektiğini belirtiyor",
+        "Matematik BC 5 → 2 kredi, Physics C çift 5 → 2 kredi (yalnızca hızlandırma için); AP ile fen önkoşullarının atlanması otomatik değil"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research: tabloda yok, acceleration credit saymıyor",
+      "AP Chemistry, AP Computer Science A/Principles, AP Economics (Micro/Macro), AP Biology: tabloda 'None' — kredi yok",
+      "AP Physics 1 ve 2: kredi yok; yalnızca AP Physics C bölümleri (matematik şartıyla) sayılıyor",
+      "Yabancı diller: yalnızca Çince, Fransızca, Almanca, Japonca, Latince, İspanyolca (2 kredi) ve İtalyanca (1 kredi); diğer tüm diller (ör. Arapça, Rusça, Türkçe) yok",
+      "AP Art History ve Music Theory dışındaki sanat AP'leri (Studio Art/Drawing), AP History (US/European/World), Psychology, Statistics, Government, Human Geography, Environmental Science vb. tabloda yok"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Yale'in resmi 'Table of Acceleration Credit' tablosu (YCPS 2025-2026, Class of 2029): Kredi verilen konular İngilizce (5), yabancı diller (5; liste yukarıda), History of Art (5), Mathematics (AB 5 → 1; BC 4 → 1; BC 5 → 2), Music (5), Physics C (matematik şartıyla). Kimya, Bilgisayar Bilimi, Ekonomi hiç kredi vermiyor. Kredi yalnızca 'acceleration' (8 dönemden az okuyarak erken mezuniyet) için aktive edilirse anlamlı; bir konuda en fazla 2 kredi; ilgili konuda daha düşük seviyeli ders alınca kredi yanıyor. Ayrıca yalnızca ilk iki dönemde alınan ileri Yale dersleri (B veya üstü) için de acceleration credit kazanılabiliyor. Tablo Class of 2029 için; 2027-28 başvurusu için güncel YCPS tablosu kontrol edilmeli (UNVERIFIED — Class of 2031 tablosu bu turda görülmedi)"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT veya ACT ZORUNLU (tüm first-year ve transfer adayları; uluslararasılar dahil). 27 Mayıs 2026 duyurusuyla Yale 2020 öncesi politikaya döndü: Class of 2031 (2027 güz girişi) ve sonrası için ACT veya SAT şartı var; AP/IB scores, uluslararası bitirme sınavları ve İngilizce yeterlilik sınavları SAT/ACT yerine GEÇMİYOR. Yale iki sınav arasında tercih belirtmiyor; ACT'de Science ve Writing bölümleri opsiyonel, İngilizce, Matematik, Reading + Composite gönderiliyor. 'Super-scoring' (SAT bölüm en yüksekleri / ACT composite birden çok oturumdan) kabul; ACT composite testing agency'nin verdiği değerle aynı olmalı (Science'lı ve Science'sız oturumların composite'i yeniden hesaplanmamalı). Skorlar başvuruda self-report ediliyor; kabul edilip kayıt yapanlar resmi skorları self-report ile eşleşecek şekilde gönderiyor; uyuşmazlık kabul teklifinin geri çekilmesine yol açabiliyor. Yale CEEB (SAT/AP) 3987; ACT 0618. Ek/gecikmeli skorlar portal 'Update Admissions Application' formuyla veya resmi skor alıcısı olarak Yale'i listeleyerek eklenebiliyor. SCEA için Ekim veya Kasım sınav tarihleri genellikle değerlendirmeye yetişiyor; RD için Ocak veya Şubat; transfer için Mart. Başvuru sonrası yeni skorlar da gelebiliyor",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Özel giriş sınavı yok — SAT veya ACT zorunlu; AP/IB opsiyonel ek skor",
+        "modules_or_topics": "Yale kendi giriş sınavını uygulamıyor; SAT (dijital) veya ACT dışında subject test şartı yok. AP/IB skorları tamamlanmış AP/IB dersleri için isteğe bağlı ve teşvik ediliyor; predicted IB skorları opsiyonel. Placement için Yale placement sınavları (kimya, fizik, matematik, yabancı dil vb.) ayrıca var",
+        "test_dates": "SCEA: Ekim veya Kasım SAT/ACT genellikle yetişir; RD: Ocak veya Şubat; transfer: Mart. Ocak/Şubat sonrası skorlar için portal güncelleme formu kullanılabilir. Erken başvuruda Ekim SAT ve Kasım ACT'a kadar girilebiliyor",
+        "applies_to_programs": "Tüm first-year ve transfer adayları (uluslararasılar dahil); istisna yok"
+      }
+    ],
+    "interview_required": "Hayır. Yale'in resmi gereksinim listesinde mülakat yok; standart uygulama olarak alumni mülakatı zorunlu değil. InitialView canlı video görüşmesi isteğe bağlı ek materyal olarak gönderilebiliyor (puanlama yok). Başvuru sonrası portal checklist'inde ek gereksinimler görülebilir"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Anadili İngilizce olmayan ve en az 2 yıl İngilizce öğretim dili olan bir ortaokulda okumamış adaylar SAT/ACT'ye EK OLARAK İngilizce yeterlilik sınavı göndermek zorunda: TOEFL iBT (21 Ocak 2026 sonrası sınavlarda yeni ölçekte '5 veya üzeri'; 21 Ocak 2026 öncesi sınavlarda en az 100) — Yale'in en rekabetçi adayları bu skorlara sahip; IELTS 7.0+; Cambridge English (C1 Advanced, C2 Proficiency veya B2 First) 185+; Duolingo English Test (DET) 120+. InitialView canlı video görüşmesi opsiyonel ek seçenek (puan yok). Yale 'most competitive applicants' ifadesini kullanıyor; katı kesme sınırı değil ama fiili referans eşikler bunlar",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": "Yerel dil şartı yok. Yale College'ın dağılım gereksinimleri arasında yabancı dil/dağılım dersleri var; bu dersler üniversitede alınıyor ve Türkçe lise diploması ek bir yerel dil şartı doğurmuyor (Yale College dağılım gereksinimlerinin ayrıntılı listesi bu turda doğrulanmadı)",
+    "notes": "Muafiyet kuralı resmi: 'Non-native English-speakers who have not taken at least two years of secondary education where English is the medium of instruction are required to submit results' — en az 2 yıl İngilizce öğretim dili olan ortaöğretim → İngilizce sınavından MUAF. Robert Kolej İngilizce öğretim dili olduğundan RC öğrencileri muaftır; muafiyet başvurudaki okul bilgisiyle uygulanıyor, ayrı muafiyet formu yok. İngilizce sınavı muafiyeti SAT/ACT zorunluluğunu kaldırmıyor. Tüm belgeler İngilizce veya yeminli çeviriyle olmalı; kendi yaptığı çeviri kabul edilmiyor. İngilizce yeterlilik sınavları SAT/ACT şartını karşılamıyor"
+  },
+  "application_process": {
+    "portal": "Common Application, Coalition Application on SCOIR veya QuestBridge Application (bir döngüde yalnızca BİR tanesi) → başvuru sonrası Yale Admissions Status Portal: başvuru kontrol listesi, 'Update Admissions Application' formu (ek skor/bilgi), financial aid checklist, Arts Portfolio Submission Tool / STEM Research Supplement formu (yalnızca başvuruda 'Yes' denmişse görünür)",
+    "deadlines": [
+      {
+        "round": "Single-Choice Early Action (SCEA) — non-binding ama kısıtlayıcı",
+        "date": "1 Kasım: başvuru. Ek belgeler: arts/STEM supplement 8 Kasım. Mali yardım: ABD vatandaşı/PR 1 Kasım, uluslararası vatandaşlar 1 Aralık. Kararlar Aralık ortası. Kabul edilenlerin yanıtı 1 Mayıs 2027",
+        "note": "Kısıt: Yale SCEA'ya başvuracak öğrenci başka bir okula EA veya ED ile başvuramaz — istisnalar: (1) non-binding rolling admission, (2) kamu kurumunun non-binding erken programı, (3) 1 Ocak'tan sonra bildirim yapan ED/EA programları (tipik olarak 'Round 2'), (4) ABD dışındaki kurumun erken programı. Erken başvuru avantajı yok. Sonuçlar: kabul, nihai ret, veya RD havuzuna defer (ertelenenler RD ile yeniden değerlendirilir; SCEA'da reddedilen aynı döngüde RD'ye başvuramaz). Kabul edilirse diğer başvurular aktif kalabilir (non-binding); yanıt 1 Mayıs 2027"
+      },
+      {
+        "round": "Regular Decision (RD)",
+        "date": "2 Ocak: başvuru. Ek belgeler: arts/STEM supplement 9 Ocak. Mali yardım: 15 Şubat (2027-28 girişi için 2025 gelir belgeleri). Kararlar Mart sonu (2026-27 döngüsünde 31 Mart 2027 olarak duyuruldu). Yanıt 1 Mayıs 2027",
+        "note": "RD'de başka okullara başvuru kısıtı yok. Waitlist 1 Mayıs'a kadar yanıtlanabiliyor"
+      },
+      {
+        "round": "QuestBridge National College Match — bağlayıcı",
+        "date": "1 Kasım: QuestBridge başvurusu. Eşleşme bildirimi Aralık başı; eşleşmeyenler otomatik RD'ye geçer (Mart sonu kararı). Ek belgeler: 1 Kasım",
+        "note": "Eşleşme bağlayıcıdır: öğrenci diğer başvurularını geri çekmeyi ve aynı döngüde yeni başvuru yapmamayı kabul eder. QuestBridge Finalistlerine Yale'in en cömert 'zero parent share' paketi (harç, yurt, yemek, seyahat, hastane sigortası, ilk yıl 2.000 USD başlangıç bursu)"
+      },
+      {
+        "round": "Mid-Year Report",
+        "date": "Senior yılın ilk yarıyıl notları çıkınca (tipik olarak Ocak veya Şubat 2027)",
+        "note": "Senior öğrenciler için gerekli; School Report ile birlikte okuldan gönderiliyor"
+      },
+      {
+        "round": "Transfer başvurusu (bilgi amaçlı)",
+        "date": "Transfer başvurusu ve supplementary 8 Mart; mali yardım 1 Nisan 2027",
+        "note": "Bu dosya birinci sınıf adaylarına odaklı"
+      }
+    ],
+    "reference_letters_count": "2 öğretmen değerlendirmesi + 1 okul danışmanı değerlendirmesi (okulda danışman yoksa okul yöneticisi). Öğretmenler son dönemde temel akademik derslerden (dil, matematik, fen, sosyal bilimler) seçilmeli; bu alanlardaki seçmeli ders öğretmenleri (bilgisayar bilimi, mühendislik, sanat tarihi, felsefe, psikoloji, araştırma, gazetecilik) da uygun. Sahne sanatları, stüdyo sanatı veya liderlik öğretmenlerinin mektupları şartı karşılamıyor, ancak destekleyici ek mektup olarak gönderilebiliyor",
+    "essays_or_personal_statement": "Common App/Coalition kişisel makalesi + Yale-specific sorular (2026-27 konuları): (1) Kısa yanıtlar: 'Şu an hangi akademik alanlar ilgi/hedeflerinize en uygun? Listeden en fazla üçünü belirtin' + seçilen alanla ilgili heyecan veren konu (200 kelime veya daha az); (2) 'Short takes' — her biri en fazla 200 karakter (~35 kelime): üniversitede ders verseydiniz/kitap yazsaydınız/herhangi bir sanat eseri yaratsaydınız ne olurdu; üniversitede geliştirmeyi umduğunuz bir yönünüz; başvurunun başka hiçbir yerinde bulunmayan bir yönünüz; (3) 400 kelime veya daha az bir deneme, üç konudan biri: (a) karşıt görüşte biriyle önemli bir konuyu tartıştığınız bir an ve bu deneyimin neden anlamlı olduğu, (b) bağlı hissettiğiniz bir topluluk üyeliği ve topluluğun sizin için anlamı, (c) kişisel deneyiminizin üniversiteyi nasıl zenginleştireceği. QuestBridge kullanılıyorsa kısa yanıtlar Yale QuestBridge Questionnaire ile portalda tamamlanıyor. Zorunlu graded paper yok (Princeton'ın aksine)",
+    "portfolio_or_maker_supplement": "İsteğe bağlı arts/STEM supplement; başvuruda 'Do you plan to submit an arts or science/engineering supplement?' sorusuna Yes denip tür seçilirse portalda araçlar açılıyor. Türler ve kurallar: Music — ses/video kayıtları, notalar (tüm türler, müzik tiyatrosu/caz/Batı dışı dahil; yalnızca güçlü ve yüksek yetenek gösteriyorsa); Visual Art — 5–8 özgün eserden oluşan portfolyo, seçilenler Yale School of Art fakültesi tarafından inceleniyor; Film — bir veya birden fazla örnek + Arts Supplement Questionnaire ile katkı açıklaması; Dance — en fazla 15 dakika video; STEM research — STEM Research Supplement Formu: araştırma makalesi (tercihen tam makale), abstract veya poster + özel katkı açıklaması + araştırma mentorundan isteğe bağlı tavsiye mektubu daveti; Creative writing/diğer akademik çalışma — bölgesel/ulusal düzeyde tanınmışsa kısa bir örnek (4–5 şiir veya kısa yazı) portal Update Admissions Application formuyla. Son tarihler: QuestBridge 1 Kasım, Early Action 8 Kasım, Regular Decision 9 Ocak, Transfer 8 Mart. Yale 'çoğu başarılı aday yalnızca zorunlu materyalleri gönderir' diyor; maker portfolyosu ayrı kanal yok, STEM araştırması STEM Research Supplement formuyla gidiyor",
+    "required_documents_checklist": [
+      "Common Application / Coalition Application on SCOIR / QuestBridge Application (yalnızca biri) + Yale-specific kısa yanıtlar, short takes ve 400 kelimelik deneme",
+      "85 USD başvuru ücreti veya platform fee waiver (Common App/SCOIR; Yale kendi waiver'ını vermiyor; QuestBridge ücretsiz; ABD askeri personeli/gazileri otomatik muaf)",
+      "2 öğretmen tavsiye mektubu (son dönemde temel akademik derslerden)",
+      "1 okul danışmanı tavsiye mektubu (yoksa okul yöneticisi)",
+      "School Report + resmi transkript (tüm ortaöğretim dersleri; başka okullarda/kolejde alınan dersler transkriptte yoksa ayrı resmi transkript)",
+      "Mid-Year Report (senior ilk yarıyıl notları; Ocak-Şubat)",
+      "SAT veya ACT skorları — ZORUNLU (self-report; kabul edilip kayıt yapanlar resmi skorları gönderir; SAT kodu 3987, ACT kodu 0618)",
+      "İngilizce yeterlilik sınavı — yalnızca anadili İngilizce olmayan ve en az 2 yıl İngilizce öğretim dili olan okulda okumamış adaylar için (TOEFL/IELTS/Cambridge/DET; InitialView opsiyonel)",
+      "AP/IB skorları — opsiyonel, tamamlanan AP/IB dersleri için teşvik ediliyor; AP/IB SAT/ACT yerine geçmez",
+      "İsteğe bağlı supplements: arts portfolio (müzik/görsel sanat/film/dans), STEM Research Supplement formu, creative writing (portal üzerinden)",
+      "Mali yardım: başvuruda ilgi belirtilirse portalda kişiselleştirilmiş checklist. Uluslararası vatandaşlar (Kanada dahil): Yale Undergraduate Financial Aid, ilgi beyanı sonrası gerekli belgeleri doğrudan iletiyor; 2027-28 girişi için 2025 gelir belgeleri isteniyor. ABD vatandaşı/PR: CSS Profile (kod 3987), FAFSA (kod 001426), vergi beyannameleri (Form 1040), W-2'ler, gerekli formlar, IDOC. Uluslararasılar için CSS Profile, Yale talep etmedikçe zorunlu değil; ISFAA kabul edilmiyor. Boşanmış/ayrı yaşayan velilerde her iki ebeveynin mali bilgisi gerekli; noncustodial waiver dilekçesi mümkün"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-27: harç 72.500 USD + Student Activity Fee 185 USD; yurt 12.080 USD + yemek 9.520 USD ile faturalanan toplam 94.100 USD (student-accounts.yale.edu). Resmi COA (finaid.yale.edu/coa) ayrıca kitap/ders materyali 1.000 USD + kişisel giderler 2.700 USD ekler → ulaşım hariç 97.985 USD; seyahat gideri öğrencinin ikamet adresine göre değişiyor (standart tahmin olarak COA'ya ekleniyor). Yale Health hastane/specialty sigortası ayrı (en yüksek ihtiyaçlı öğrenciler ve uluslararası vatandaşlar için yardıma dahil; prim bu turda yakalanmadı). 2027-28 ücret/COA tablosu henüz yayımlanmadı (UNVERIFIED; Yale geleneksel olarak Şubat'ta açıklıyor)",
+    "annual_tuition_eu": "ABD/AB ayrımı yok: aynı liste fiyatı ve aynı need-based yardım havuzu. Uluslararası öğrenciler ABD'lilerle aynı need-based yardıma erişiyor; kabul need-blind (ödeme gücüne bakılmıyor). Uluslararası öğrencilerin aid tekliflerine yurt, yemek ve yılda iki kez memleket-New Haven gidiş-dönüş seyahat ödeneği dahil ediliyor; yardım başvurusunda ABD ekonomisi ile memleket ekonomisi arasındaki fark dikkate alınıyor",
+    "estimated_annual_living_cost": "Harç dışı kalemler 2026-27: yurt 12.080 + yemek 9.520 + kitap/ders materyali 1.000 + kişisel 2.700 = 25.300 USD/yıl (+ Student Activity Fee 185; ulaşım değişken; Yale Health hospitalizasyon sigortası hariç). Standart kampüs içi yurt ve yemek planı faturalanıyor; 2026-27'den itibaren kampüs içi standart çamaşır hizmeti ücretsiz. Off-campus yaşamda faturalanan kalemler düşse de aid COA üzerinden hesaplanmaya devam ediyor",
+    "visa_blocked_account_or_proof": "UNVERIFIED — Yale sabit bir bloke hesap veya I-20 için sayısal kanıt tutarı yayımlamıyor. International Students & Scholars (OISS) I-20 sürecinde mali kanıt ister; ihtiyaç temelli yardım kabulle birlikte geldiğinde yardım teklifi (Yale Scholarship + varsa aile katkısı) kanıt olarak kullanılıyor. Tam tutar ve kabul edilen belge türleri bu turda doğrulanmadı",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Yale Financial Aid — need-based Yale Scholarship (need-blind kabul; uluslararası öğrenciler dahil; kredisiz)",
+        "coverage": "Yale College tüm öğrencilerin %100 demonstrated need'ini karşılıyor (vatandaşlık/immigration statüsünden bağımsız); yardım tamamen scholarship (geri ödenmez), ilk paketlerde kredi yok; ortalama yıllık need-based burs 75.220 USD; mezunların %88'i öğrenci kredisiz; öğrencilerin %21'inin ailesi hiç ödeme yapmıyor; ABD'li ailelerin %80'i en az harç tutarında bursa nitelikli. Zero parent share (aile geliri 100.000 USD altı ve tipik varlıklar): harç, ücretler, yurt, yemek ve seyahat tamamı + hastane sigortası + ilk yıl 2.000 USD başlangıç bursu. Geliri 200.000 USD altı (tipik varlıklar): en az harç tutarında burs",
+        "criteria": "Mali ihtiyaç (gelir, varlıklar, aile büyüklüğü, özel durumlar); tipik ABD'li aile için yıllık gelir → beklenen ödeme tablosu: 100.000 USD → 0; 150.000 → 10.000; 200.000 → 20.000; 250.000 → 43.000; 300.000 → 53.000; 350.000 → 63.000. Uluslararası öğrenciler için memleket ekonomisi göreli olarak dikkate alınıyor; bu nedenle tablo TR aileleri için birebir kılavuz değil. Başvuruda mali yardım ilgisi belirtilince Yale Undergraduate Financial Aid gerekli belgeleri doğrudan bildiriyor; uluslararasılar için CSS Profile Yale talep etmedikçe zorunlu değil; ISFAA kabul edilmiyor. Başvuru öncesi kabul need-blind; aid başvurusu kabul kararını etkilemiyor. Kabul alıp kayıt olan uluslararası öğrencilerin her yıl yeniden aid başvurusu yapması gerekmiyor (Yale resmi uluslararası sayfası)",
+        "deadline": "Early Action: ABD vatandaşı/PR 1 Kasım 2026, uluslararası vatandaşlar 1 Aralık 2026. Regular Decision: 15 Şubat 2027. QuestBridge: 1 Kasım 2026. Transfer: 1 Nisan 2027. 2027-28 girişi için 2025 gelir belgeleri. Priority deadline kaçırılırsa başvuru hâlâ değerlendiriliyor ve geç teslim nedeniyle aid teklifi azaltılmıyor (kabul açıklanmadan önce tamamlanırsa kabulle birlikte teklif)"
+      }
+    ],
+    "need_blind_for_internationals": true
+  },
+  "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Yale lisansüstü köprüleri: School of Architecture M.Arch (lisans mimarlık eğitimi üzerine profesyonel yüksek lisans; ayrı başvuru), School of Art MFA (Graphic Design, Painting/Printmaking, Photography, Sculpture), Yale School of Management ve diğer profesyonel okullar; SEAS M.S./Ph.D. ve MB&B yüksek lisans. Yale içi hızlandırılmış ortak dereceler: Combined B.S./M.S. in Computer Science, Biomedical Engineering ve MB&B (8 dönemde lisans+yüksek lisans; ayrı dış başvuru değil, iç program şartlarıyla). Lisansüstü kabuller bu dosyanın kapsamı dışında.",
+  "fit_by_field": {
+    "cs_software": "Computer Science B.S. (12 ders: CPSC 2010, 2020/ MATH 2440, 2230, 3230, 3650/3660 + 6 seçmeli + CPSC 4900 senior projesi) ve B.A. (10 ders); ortak dereceler CS&Economics, CS&Mathematics, CS&Psychology, EECS, Computing & Linguistics, Computing & the Arts; Combined B.S./M.S. (8 dönem). Ders yükü birçok okula göre daha esnek (çift major'e imkân). AP CS kredi vermiyor, SAT/ACT zorunlu.",
+    "core_engineering": "Mechanical Engineering B.S. (ABET; capstone MENG 4137L/4138L; Special Projects MENG 4991/4992; ayrıca B.S. Engineering Sciences (Mechanical) ve B.A. Engineering Sciences (Mechanical) seçenekleri), Electrical Engineering B.S. (ABET; 4 yol: ABET EE, Engineering Sciences (Electrical) B.S./B.A., EECS B.S.; konsantrasyonlar Microelectronics & Photonics, Computer Engineering, Signal Processing/Control/Communications), EECS B.S. Ayrı Aerospace Engineering lisans programı yok; Materials Science lisans major'ı yok; Chemical Engineering B.S. ABET ve Environmental Engineering B.S. ayrı programlar (kaynak: engineering.yale.edu disciplines sayfası).",
+    "design_3d_modeling": "Endüstriyel/ürün tasarımı major'ı yok. En güçlü tasarım+teknoloji rotası: Computing and the Arts B.S. (14 ders: 7 CS + 7 sanat disiplini — Architecture, Art, History of Art, Music, Theater/Dance/Performance Studies; iki dönemlik ortak senior projesi). Stüdyo sanat: Art B.A. (Yale School of Art: painting/printmaking, sculpture, graphic design, photography, filmmaking; senior tez sergisi; Yale Norfolk School of Art yaz rezidansı). Mimarlık lisansüstü School of Architecture'da M.Arch; lisans Architecture major'ı YCPS'te listeli (bu turda ayrıntısı doğrulanmadı). İsteğe bağlı arts supplement: görsel sanat 5–8 eser, film, dans, müzik, STEM research formu; ayrı maker portfolyosu yok. Creative writing supplement sadece bölgesel/ulusal tanınırlıkla.",
+    "biomedical_bioeng": "Biomedical Engineering B.S. (SEAS + School of Medicine ortak; 4 konsantrasyon: Bioimaging, Biomechanics & Mechanobiology, Biomolecular Engineering, Systems Biology; 13 dönem dersi ≥11 kredi; çekirdek BENG 2800, 2080, 3200, 3600, 3400, 3500, 3100, 3110, 4080 + konsantrasyonda 3 ders + senior projesi BENG 4974 veya 4973+4974; erken araştırma BENG 4971/4972; Combined B.S./M.S.). Önkoşullar: BIOL 1010/1020, CHEM 1610+, MATH 1150/1160 + 1200 veya ENAS 1510, ENAS 1940, PHYS 1800/1810 + lab. Kimya/Biyoloji AP kredi vermiyor.",
+    "molecular_compbio": "Molecular Biophysics and Biochemistry B.A./B.S./Combined B.S./M.S. (B.S. araştırma odaklı: modern lab tekniklerine yoğun giriş + junior/senior fakülte laboratuvarında araştırma; AP yoksa 12,5 kredi fen dersi). Komşu Yale major'ları: Molecular, Cellular, and Developmental Biology; Neuroscience; Chemistry; Chemical Engineering (biyomoleküler kesişim). Princeton'ın aksine Yale'de ayrı MOL major'ı değil MB&B tercih ediliyor; Kimya AP acceleration credit vermiyor."
+  },
+  "general_notes": {
+    "advantages": [
+      "Need-blind kabul + uluslararasılar dahil %100 demonstrated need; tüm yardım grant, kredi yok. Zero parent share (<100.000 USD tipik varlık) tüm faturalanan masrafları + seyahat + hastane sigortası + 2.000 USD başlangıç bursunu kapsıyor; <200.000 USD tipik varlıkta en az harç karşılanıyor",
+      "Kabul edilen uluslararası öğrenciler her yıl aid başvurusu yapmak zorunda değil (Yale'in açık avantajı); aid teklifine yılda 2 memleket-New Haven seyahati ve memleket ekonomisi düzeltmesi dahil",
+      "Liberal arts + 80+ major + residential college sistemi; CS/EE/ME için hem ABET B.S. hem daha esnek Engineering Sciences yolları; birçok ortak derece (CS&Econ, CS&Math, CS&Psych, EECS, Computing & Linguistics, Computing & the Arts) ve Combined B.S./M.S.",
+      "BME ve MB&B araştırma ağırlıklı: SEAS + School of Medicine ortak BME; MB&B'de lisans öğrencisi fakülte laboratuvarında araştırma yapabiliyor; Yale School of Art ve School of Drama lisans stüdyo programlarına kaynak sağlıyor",
+      "Kabulde AP kotası yok; SAT/ACT 'super-score' kabul ediliyor; SCEA erken başvuru non-binding ve erken avantaj iddiası yok",
+      "Aile geliri tablosu ABD'li aileler için şeffaf: 100k → 0, 150k → 10k, 200k → 20k, 250k → 43k, 300k → 53k, 350k → 63k"
+    ],
+    "risks_and_traps": [
+      "Test politikası değişti: Mayıs 2026'dan itibaren SAT veya ACT ZORUNLU (Class of 2031 / 2027 güz girişi ve sonrası). AP/IB, IB/ulusal bitirme sınavları SAT/ACT yerine geçmiyor — RK L12 öğrencisi SAT veya ACT'yi kesinlikle almalı",
+      "SCEA kısıtı: başka özel okulun EA/ED'sine başvurulamaz (MIT EA, Harvard REA, Princeton SCEA, Brown ED gibi Aralık bildirimli programlar yasak). İstisnalar yalnızca rolling, kamu non-binding erken, 1 Ocak sonrası bildirimli ED/EA ve ABD dışı kurumlar. SCEA'da red alan aynı yıl RD'ye başvuramaz",
+      "Mali yardım: uluslararasılar başvuruda ilgi belirtmeli; Yale'in belge listesi kişiye göre portalda açıklanıyor; CSS Profile uluslararasılar için rutin zorunlu değil (talep edilirse gönderilir); ISFAA kabul edilmiyor. 2027-28 girişi için 2025 gelir belgeleri (gelir vergisi + W-2 / eşdeğerleri) isteniyor. Aralık 2026 itibarıyla College Board CSS Profile ve IDOC servis kesintisi var; Yale gecikmeden ceza uygulamayacağını açıkladı",
+      "Erken tur uluslararası mali yardım öncelik tarihi 1 Aralık (ABD'liler 1 Kasım); RD 15 Şubat. Geç teslimde teklif kesilmiyor ama kabulle birlikte gelmesi için öncelik tarihi önemli",
+      "AP kredisi sadece 'acceleration credit': 8 dönemden kısa mezuniyet için aktive edilir; Kimya, Bilgisayar Bilimi, Ekonomi hiç kredi vermiyor; Biyoloji, Fizik 1/2, çoğu tarih/sosyal bilim AP'si yok. AP Seminar/Research sayılmıyor. 'AP 5 ile genel kimya/ders atlama' Yale'de otomatik değil",
+      "Türkçe lise diploması doğrudan geçerli; YKS/ulusal bitirme sınavı kabul için gerekmiyor ama SAT/ACT yerine de geçmiyor. Yabancı dildeki belgeler yeminli çeviri ister; kendi çevirisi kabul edilmez",
+      "Yale'de ayrı Aerospace Engineering ve Materials Science lisans major'ı yok; endüstriyel tasarım yok. Tasarım isteyenler için Computing and the Arts veya Art B.A. + arts supplement; mimarlık lisansüstü M.Arch'a gidiyor",
+      "Erken başvuru 'avantaj' sağlamıyor; SCEA/RD iki havuzda da rekabet çok yüksek: Class of 2030'da 54.919 başvuru, 2.328 kabul (~%4.2), 1.652 kayıt; Class of 2031 EA'da 6.813 başvuru, 764 kabul (%11.2), %17 defer, %68 ret. Uluslararası kabul oranı Yale tarafından ayrıca sayısal olarak yayımlanmadı (UNVERIFIED)",
+      "Başvuru ücreti 85 USD; Yale kendi fee waiver'ını vermiyor (platform waiver/QuestBridge kullanılmalı). 2027-28 COA henüz yok; 2026-27'yı referans alıp bütçe planlaması güncellenmeli"
+    ],
+    "rk_l11_l12_course_advice": "5 alan dengesi: (1) SAT veya ACT artık Yale'de ZORUNLU — L11-L12'de 2027 içinde hedef skora ulaşılmalı (SCEA için Ekim/Kasım 2027 sınavları yeterli; SAT kodu 3987, ACT 0618). (2) CS/mühendislik için Calculus BC (Yale'de BC 5 → 2 acceleration credit; AB 5 → 1) + Physics C (her iki bölüm 5 + Calc şartı → 2 kredi) + CS A; Kimya AP YALE'DE KREDİ VERMİYOR (Princeton'ın aksine) — yine de L10 AP Chemistry ders yükü ve 5 skoru kabulde ileri seviye kanıt olarak değerli, ama üniversitede genel kimya tekrar alınır. (3) BME/MB&B için Biology + Chemistry + araştırma; MB&B B.S. AP yoksa 12,5 kredi fen dersi istiyor. (4) Tasarım için art/STEM supplement: görsel sanat 5–8 özgün eser (EA 8 Kasım / RD 9 Ocak) veya STEM Research Supplement formu; Computing and the Arts B.S. için sanat disiplini (Art, Architecture, Music, Theater/Dance, History of Art) ile CS'yi birlikte götüren ders seçimi. (5) AP Seminar (2 saat/hafta) ve AP Chemistry (5 saat/hafta) L11'de ders yükü olarak dengelenmeli; AP Seminar/Research Yale'de kredi saymıyor, ancak 400 kelimelik deneme ve kısa yanıtlar için yazı/araştırma deneyimi sağlıyor. İngilizce muafiyeti: Robert Kolej'de ≥2 yıl İngilizce öğretim → TOEFL/IELTS/DET gerekmiyor (ayrı form yok). SCEA 1 Kasım + (uluslararası) mali yardım 1 Aralık; veya RD 2 Ocak + mali yardım 15 Şubat. SCEA Harvard REA/MIT EA/Princeton SCEA/Brown ED ile çakışır; Yale non-binding olduğu için kabulde Mayıs 1'e kadar düşünme süresi kalır."
+  },
+  "verification_gaps": [
+    "2027-28 (2027 güz girişi) tuition/COA tablosu Yale tarafından henüz yayımlanmadı; 2026-27 rakamları kullanıldı (student-accounts.yale.edu: harç 72.500 + yurt 12.080 + yemek 9.520 = 94.100 USD; finaid COA: ulaşım hariç 97.985 USD). 2027-28 ücretleri genellikle Şubat'ta duyuruluyor",
+    "QS 2026 sırası #21 (QS 2026 listesi/üçüncü taraf doğrulaması; topuniversities.com Yale profili Aralık 2026'da güncel QS 2027 sırasını #=16 gösteriyor). QS by Subject 2026 bu turda doğrulanmadı",
+    "Yale Health Hospitalization & Specialty Care sigorta primi sayısal olarak yakalanmadı; uluslararası vatandaşlar ve en yüksek ihtiyaçlı öğrenciler için aid kapsamında olduğu FAQ'da teyitli",
+    "Uluslararası adaylar için mali yardım form listesi kişiye özel portaldan geliyor; CSS Profile uluslararasılar için 'talep edilmedikçe zorunlu değil' (FAQ). Uluslararasıların hangi belgeleri göndereceğinin tam listesi kamuya açık tek sayfada yok. ISFAA kabul edilmiyor",
+    "AP acceleration credit tablosu YCPS 2025-2026'dan (Class of 2029); Class of 2031/2032 için güncel tablo (YCPS 2026-27 veya 2027-28) bu turda indirilmedi — kurallar büyük olasılıkla aynı, teyit edilmeli",
+    "Yale College dağılım gereksinimleri (distributional requirements; yabancı dil dahil) ayrıntılı doğrulanmadı; bu dosyada yalnızca major gereksinimleri ve genel lisans yapısı var",
+    "Art B.A. (School of Art) ve Architecture B.A. için ayrıntılı ders gereksinim listeleri bu turda açılmadı; Art sayfası stüdyo alanlarını, konsantrasyon yapısını ve DUS sürecini doğruluyor. YCPS içindekiler listesinde 'Architecture' major'ı var (B.A.)",
+    "Yale'in uluslararası kabul oranı/uluslararası başvuru sayısı resmi istatistik olarak bu turda bulunamadı; toplam: Class of 2030 54.919 başvuru / 2.328 kabul / 1.652 kayıt; Class of 2031 EA 6.813 başvuru / 764 kabul",
+    "MAE/EECS dışındaki (Chemical Engineering, Environmental Engineering) programların ayrıntılı müfredatı bu turda çıkarılmadı; yalnızca engineering.yale.edu disciplines sayfasındaki derece listesi doğrulandı",
+    "Vize/I-20 için sayısal kanıt tutarı ve OISS belge kuralları bu turda doğrulanmadı (UNVERIFIED)",
+    "Yale'in SAT/ACT'de 'Class of 2031 ve sonrası' zorunluluğu resmi haber ve Aralık 2026 EA haberiyle teyitli; başka istisna (ör. aktif askerlik, uluslararası) duyurulmadı — ilerleyen dönemde politikada değişiklik olursa güncellenmeli"
+  ],
+  "source_urls": [
+    "https://admissions.yale.edu/standardized-testing",
+    "https://admissions.yale.edu/timelines",
+    "https://admissions.yale.edu/requirements",
+    "https://admissions.yale.edu/international",
+    "https://admissions.yale.edu/supplementary",
+    "https://admissions.yale.edu/essay-topics",
+    "https://admissions.yale.edu/affordability",
+    "https://admissions.yale.edu/apply",
+    "https://admission.yale.edu/apply/",
+    "https://finaid.yale.edu/coa",
+    "https://finaid.yale.edu/apply/prospective",
+    "https://finaid.yale.edu/faq",
+    "https://student-accounts.yale.edu/tuition-and-fees",
+    "https://news.yale.edu/2026/12/14/yale-college-admits-764-early-applicants",
+    "https://news.yale.edu/2026/03/26/yale-admits-2328-applicants-class-2030",
+    "https://advising.yalecollege.yale.edu/acceleration",
+    "https://advising.yalecollege.yale.edu/acceleration-and-acceleration-credits",
+    "https://college.yale.edu/academics/acceleration",
+    "https://yalecollege.yale.edu/academics/acceleration",
+    "https://bulletin.yale.edu/sites/default/files/ycps-2024-2025.pdf",
+    "https://bulletin.yale.edu/sites/default/files/ycps-2025-2026.pdf",
+    "https://engineering.yale.edu/academic-study/undergraduate/disciplines-and-degrees",
+    "https://engineering.yale.edu/academic-study/departments/computer-science/undergraduate-study",
+    "https://engineering.yale.edu/academic-study/departments/biomedical-engineering/undergraduate-study",
+    "https://engineering.yale.edu/academic-study/departments/electrical-and-computer-engineering/undergraduate-study",
+    "https://engineering.yale.edu/academic-study/departments/mechanical-engineering/undergraduate-study",
+    "https://art.yale.edu/program/undergraduate",
+    "https://mbb.yale.edu/introduction-undergraduate-program",
+    "https://mbb.yale.edu/undergraduate-education/programs-study/bachelor-science-degree-bs",
+    "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/",
+    "https://catalog.yale.edu/ycps/subjects-of-instruction/biomedical-engineering/",
+    "https://c2.cs.yale.edu/academics",
+    "https://www.topuniversities.com/universities/yale-university"
+  ],
+  "verified_date": "2026-12-17"
+}

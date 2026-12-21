@@ -1,0 +1,232 @@
+{
+  "id": "eu_aalto",
+  "university_name": "Aalto University",
+  "country": "Finlandiya",
+  "region": "EU",
+  "official_domain": "aalto.fi",
+  "academic_year_checked": "2027/2028 girişi (başvurular 7-22 Ocak 2027, SAT sonuçları 29 Ocak 2027'ye kadar) + 2026 kabul istatistikleri; kontrol tarihi 2026-12-17",
+  "qs_2026_overall": "#114 (QS World University Rankings 2026; Aalto basın açıklaması Haziran 2025: Finlandiya'da 1., dünya 114 - önceki yıl 113)",
+  "qs_2026_engineering_or_subject": "QS by Subject 2026 (Aalto resmi sıralama sayfası): Art & Design #9, Architecture/Built Environment #36, Data Science & AI 51-100, Mineral & Mining Engineering 51-100, Electrical & Electronic Engineering #135/#136",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Bachelor's Programme in Science and Technology - Computer Engineering major",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc. (Technology) + M.Sc. (Technology) study right, 3+2 years",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kabul yolu: Admission Round A (SAT/ACT tabanlı, Group I) - başka ülkeden alınan üst ortaöğretim diploması Finlandiya/IB/EB/DIA-RP değilse bu yoldan başvuruluyor (Türk Lise Diploması bu kategoriye giriyor). Dersler: SAT Evidence-Based Reading & Writing + Mathematics veya ACT Reading/English/Mathematics/Science bölümleri",
+        "Minimum eşikler (2027): SAT toplam ≥1350 VE Matematik ≥700 (ACT composite ≥29 VE Matematik ≥30). Sıralama toplam puana göre (ACT SAT'a çevriliyor); eşitlikte matematik bölümü skoru belirleyici. 2026'da Group I en düşük kabul skorları: Computer Engineering 1500 (aşağıdaki tabloya bakınız)",
+        "2027 kontenjanı (Computer Engineering): Round A 22 + Round B 18 = toplam 40 yer",
+        "İçerik: bilişim teknolojisi + elektrik mühendisliği birleşimi; düşük seviye programlama, mikroelektronik, bilgisayar mimarisi, gömülü sistemler, donanım hızlandırma; AI & IoT inovasyonu"
+      ],
+      "official_program_url": "https://www.aalto.fi/en/study-options/computer-engineering-bachelor-of-science-and-master-of-science-technology"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Bachelor's Programme in Science and Technology - Data Science major",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc. (Technology) + M.Sc. (Technology) study right, 3+2 years",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Aynı SAT/ACT Round A yolu ve eşikleri (SAT ≥1350 + Matematik ≥700). 2026'da Group I en düşük kabul skoru 1550 ile en rekabetçi seçenek",
+        "2027 kontenjanı: Round A 19 + Round B 11 = toplam 30 yer"
+      ],
+      "official_program_url": "https://www.aalto.fi/en/study-options/data-science-bachelor-of-science-and-master-of-science-technology"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Bachelor's Programme in Science and Technology - Mechanical and Civil Engineering major (Computational Engineering)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc. (Technology) + M.Sc. (Technology) study right, 3+2 years",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Aynı SAT/ACT Round A yolu/eşikleri. 2026 istatistiklerinde 'Computational Engineering' başlığıyla en düşük Group I skoru 1430 olarak yayımlanıyor; 2027 kontenjan tablosunda seçenek 'Mechanical and Civil Engineering' adıyla geçiyor (27 Round A + 18 Round B = 45 yer) - isimlendirme değişikliği başvuru öncesi teyit edilmeli (UNVERIFIED ayrımı)",
+        "İçerik: fiziksel dünyanın modellenmesi/tahmini, klasik mühendislik + hesaplamalı simülasyon (katı/akışkan/gaz davranışlarının simülasyonu)"
+      ],
+      "official_program_url": "https://www.aalto.fi/en/study-options/computational-engineering-bachelor-of-science-technology-master-of-science-technology"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Bachelor's Programme in Science and Technology - Quantum Technology major",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc. (Technology) + M.Sc. (Technology) study right, 3+2 years",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Aynı SAT/ACT Round A yolu/eşikleri; 2026 Group I en düşük kabul 1450; 2027 kontenjanı Round A 20 + Round B 15 = 35 yer",
+        "İçerik: kuantum hesaplama/iletişim/algılama paradigmaları"
+      ],
+      "official_program_url": "https://www.aalto.fi/en/study-options/quantum-technology-bachelor-of-science-and-master-of-science-technology"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Design and Media, Bachelor of Arts and Master of Arts (Art and Design)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA (Art and Design) + MA (Art and Design), 3+2 years",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kabul SAT'a dayanmıyor: ön ödevler (preliminary assignments, pass/fail) + kabul ödevleri (intake assignments) + mülakat; portfolyo istenmiyor ('You are not required to submit a portfolio'). Değerlendirme ölçütleri: alana uygunluk/yetenek, eğitilebilirlik, kavramsallaştırma, yaratıcı düşünce, motivasyon, vizyon, etkileşim becerileri; toplam puan intake ödevleri + mülakat üzerinden (maks 100 puan)",
+        "Başvuru penceresi 7-22 Ocak 2027 (Studyinfo); ön ödevler Aralık ortasında yayımlanıyor, teslim son tarihi başvuru döneminden yaklaşık bir hafta sonra (örn. 29 Ocak); kontenjan 2027'de 43 (2026 intake bilgisi) - güncel teyit edilmeli",
+        "Bu program dışında başvurulan Round A programlarıyla çift başvuru yapılabilecek tek senaryo SAT-tabanlı Round A + Design and Media (Round B) kombinasyonu; aynı yıl yalnızca bir BA-of-Arts seçeneğine başvurulabiliyor (Finlandiya/İsveççe seçeneklerle çakışıyor)",
+        "Harç (1 Ağustos 2025 sonrası başlayanlar): Art and Architecture alanı 15.000 EUR/yıl lisans"
+      ],
+      "official_program_url": "https://www.aalto.fi/en/study-options/design-and-media-bachelor-of-arts-and-master-of-arts-art-and-design"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Bachelor's Programme in Science and Technology - Chemical Engineering major (biyomedikal kesişim notuyla)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc. (Technology) + M.Sc. (Technology) study right, 3+2 years",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Aynı SAT/ACT Round A yolu/eşikleri; 2026 Group I en düşük kabul 1410; 2027 kontenjanı Round A 20 + Round B 15 = 35 yer",
+        "İçerik: biyoyakıt/ilaç/textil dahil sürdürülebilir süreç ve materyaller - biyomedikal kesişim bu majör ve ilerideki master uzmanlaşmalarıyla (örn. biyomalzemeler) takip edilebilir; bağımsız biyomedikal mühendisliği lisansı yok (bkz. fit_by_field)"
+      ],
+      "official_program_url": "https://www.aalto.fi/en/study-options/chemical-engineering-bachelor-of-science-and-master-of-science-technology"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_SAT_or_ACT (Aalto'da Türk diploması sahibi Round A'ya SAT/ACT ile başvuruyor: 'Upper secondary education completed outside Finland... The qualification must give eligibility to the corresponding level of higher education in the country in which it was awarded' - Türkiye'de üniversiteye giriş hakkı veren diploma (YKS ile kanıtlanabilen) bu genel uygunluğu sağlıyor; Round B sertifika yolu yalnızca Finnish Matriculation/IB/EB/DIA-RP sahiplerine açık)",
+    "requires_yks_placement": "hayır (tablo olarak zorunlu değil; ancak diploma uygunluğu için ülkenin yükseköğretimine giriş hakkı göstermeli - Türkiye'de bu hak fiilen YKS yerleşmesiyle doğuyor, dosya değerlendirmesinde ayrıca teyit edilmeli)",
+    "requires_foundation_or_studienkolleg": "UNVERIFIED - Aalto sayfalarında Türk diploması için hazırlık yılı tanımlı değil; SAT yolu esas rota",
+    "minimum_gpa_percent": null,
+    "details": "Değerlendirme SAT toplam puanına göre sıralanıyor (ACT SAT'a çevriliyor); diploma notları Round A'da sıralamada kullanılmıyor. Öğrenci bağlamı: RC yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) - Aalto'da başvuru SAT/ACT puanıyla yapılıyor, AP/YKS zorunluluğu tanımlı değil ancak YKS yerleşmesi diploma uygunluğunu destekler."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission (Aalto kabulü SAT/ACT puanına Round A'da dayanıyor; AP sınavları kabul yolu olarak tanımlanmıyor. AP Chemistry/Seminar puanları Aalto başvurusunda kota oluşturmuyor)",
+    "min_ap_count": "AP şartı yok",
+    "min_ap_scores": "AP puan şartı yok",
+    "ap_calc_ab_accepted": "UNVERIFIED (Aalto'da AP kullanılmıyor - SAT Mathematics bölümü esas)",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["AP şartı yok; SAT toplam ≥1350 + Matematik ≥700 (Science & Technology)"],
+      "core_engineering": ["AP şartı yok (aynı SAT eşikleri)"],
+      "design_3d_modeling": ["AP şartı yok (ön ödev + intake ödevleri + mülakat)"],
+      "biomedical_bioeng": ["AP şartı yok"],
+      "molecular_compbio": ["AP şartı yok (bkz. fit_by_field - bağımsız biyoinformatik lisansı yok)"]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (haftada 2 saat ders yükü) ve AP Chemistry (haftada 5 saat ders yükü) öğrencinin L10 dersleridir, puan değildir (sınavlar Mayıs 2027) ve Aalto SAT yolunda kullanılmıyor - çalışma SAT hazırlığına (özellikle matematik bölümü) yönlendirilmeli"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UNVERIFIED - Aalto sayfalarında AP/SAT ile kredi muafiyetine dair bu turda bilgi bulunamadı"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Science & Technology ve Technology/Business/Design için SAT toplam ≥1350 VE Matematik ≥700 (ACT composite ≥29 VE Matematik ≥30); Economics/Finance/International Business için SAT ≥1200 (ACT ≥25, matematik alt sınırı yok ancak eşitlik bozucu). Yalnızca tek test tarihinin en iyi toplam puanı sayılıyor (superscoring yok); eşitlikte en yüksek matematik bölüm puanı belirleyici. Yalnızca 1 Ocak 2025 veya sonrası testler 2027 admissions'da geçerli; sonuçlar test kuruluşundan (SAT kodu 1700, ACT kodu 3008) doğrudan Aalto'ya 29 Ocak 2027 23:59 (UTC+2)'ye kadar ulaşmalı + sonuç raporu kopyası başvuruya eklenmeli; geç/yalnızca adaydan gelen sonuçlar kabul edilmiyor. Testler 2 yıl geçerli",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Design and Media ön ödevler + kabul ödevleri + mülakat",
+        "modules_or_topics": "Ön ödevler pass/fail (örn. 2026'da tek sayfalık PDF: yerel festival tanıtımı + poster + ölçekli giriş modeli); geçen adaylar intake ödevlerine (örn. mektup, pavyon modeli, görsel zaman çizelgesi - her yıl değişen ödevler) ve mülakata davet ediliyor; toplam puan (maks 100) intake ödevleri + mülakat üzerinden",
+        "test_dates": "Ön ödevler aralık ortasında yayımlanıyor (2027 için 17 Aralık 2026 - TBD programı için); başvuru 7-22 Ocak 2027",
+        "applies_to_programs": "Bachelor's Programme in Design and Media"
+      }
+    ],
+    "interview_required": "Design and Media'da evet (son aşama mülakat); SAT tabanlı programlarda mülakat yok (yalnızca puan sıralaması). Technology, Business and Design'da SAT puanına ek olarak ön ödev var (pass/fail aşamasını geçenler puan sıralamasına giriyor)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce lisanslarda dil testi sonucu sunma şartı yok ('You are not required to submit a language test result' - öğrencilerin İngilizce'de okuyabilecek yeterliliğe sahip olması bekleniyor). Design and Media'da İngilizce yeterliliği ayrıca değerlendiriliyor (resmi test veya Finnish Matriculation/IB/EB/DIA-RP'de İngilizce ders notu veya tamamen İngilizce bitirilmiş derece gibi kanıtlarla gösterilebiliyor - FAQ)",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": "İngilizce programlarda Fince/İsveççe şartı yok",
+    "notes": "Aalto'da IELTS/TOEFL muafiyeti fiilen herkes için geçerli (test istenmiyor) - RC öğrencisi için SAT'ın Reading & Writing bölümü ve Design and Media mülakatı İngilizce yeterliliğin gerçek kanıtı olacak. Başvuru belgeleri (diploma/transkript) İngilizce/Fince/İsveççe değilse yetkili çeviri gerekli"
+  },
+  "application_process": {
+    "portal": "Studyinfo (opintopolku.fi) üzerinden başvuru - her round için ayrı başvuru formu; ek belgeler round bazında ayrı yükleniyor; SAT/ACT sonuçları test kuruluşundan doğrudan Aalto'ya",
+    "deadlines": [
+      { "round": "Başvuru dönemi (Round A ve Round B aynı pencere)", "date": "7-22 Ocak 2027 (Studyinfo)", "note": "Ekim 2026 sayfalarında dönemin iki tur için de 7-22 Ocak 2027 olduğu belirtiliyor; sonuçlar Round A'da Mart 2027, Round B'de Mayıs 2027 civarında yayımlanıyor" },
+      { "round": "SAT/ACT resmi sonuç teslimi", "date": "29 Ocak 2027 23:59 (UTC+2)", "note": "Kuruluş kodu SAT 1700 / ACT 3008; ayrıca sonuç raporu kopyası + College Board/ACT ID başvuruya ekleniyor; yalnızca 1 Ocak 2025 sonrası testler geçerli" },
+      { "round": "Design and Media ön ödev teslimi", "date": "Başvuru döneminden yaklaşık bir hafta sonra (2026 örneğinde 29 Ocak); 2027 talimatları aralık ortasında yayımlanıyor", "note": "Tek BA seçeneği başvurusu bağlayıcı; seçim dönem sonunda değiştirilemiyor" },
+      { "round": "Technology, Business and Design ön ödevi", "date": "Yayın: 17 Aralık 2026; teslim: 29 Ocak 2027", "note": "Pass/fail aşaması; geçenler SAT puan sıralamasına giriyor" }
+    ],
+    "reference_letters_count": "Yok - Aalto İngilizce lisans başvurularında referans/ek faaliyet belgesi istenmiyor ve dikkate alınmıyor (FAQ: 'Do not submit any extra documents, as they are not taken into account')",
+    "essays_or_personal_statement": "Yok - SAT tabanlı programlarda essay istenmiyor; Design and Media'da ön/intake ödevleri essay yerine geçiyor (mektup, özgün çalışmalar)",
+    "portfolio_or_maker_supplement": "Design and Media'da portfolyo istenmiyor - değerlendirme yeni üretilen ön/intake ödevlerine dayanıyor (yıllık değişen görevler: poster, model, mektup, zaman çizelgesi vb.)",
+    "required_documents_checklist": [
+      "Studyinfo başvurusu (7-22 Ocak 2027; doğru round seçimi: Türk diploması Round A - SAT/ACT)",
+      "Diploma uygunluk belgeleri: lise diploması + transkriptler (yetkili çeviriyle, gerekirse) - 'qualification must give eligibility in awarding country' kanıtı",
+      "SAT/ACT resmi sonucu (kuruluş koduyla Aalto'ya doğrudan gönderim + rapor kopyası ve ID başvuruda; 29 Ocak 2027'ye kadar)",
+      "Design and Media için: pasaport/ID kopyası (29 Ocak'a kadar) + ön ödevler (ve ilerlerse intake ödevleri)",
+      "Harç/burs: Excellence Scholarship başvurusu başvuru formu içinde (dönem sonrası başvurulamıyor); kabul sonrası 21 gün içinde peşin ödeme ile ilk yıl %25 indirim imkânı"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "1 Ağustos 2025 sonrası başlayan çalışma hakkı için: Technology alanı 12.000 EUR/yıl, Business 12.000 EUR/yıl, Art and Architecture 15.000 EUR/yıl (Design and Media lisansı 15.000 EUR), multidisipliner Technology/Business/Design 12.000 EUR/yıl. Eski 1 Ağustos 2024 öncesi başlayanlar için tüm alanlar 12.000 EUR'ydu (Art/Architecture 2025'ten itibaren 15.000'e çıktı). Yeni lisans öğrencilerinde kabul teklifini bağlayıcı kabul edip 21 gün içinde harcı ödemeye %25 ilk yıl indirimi uygulanıyor",
+    "annual_tuition_eu": "EU/EEA/İsviçre vatandaşları harç ödemiyor (0 EUR). Belirli Finlandiya oturum izinleri de muafiyet sağlıyor (P/P-EU, EU Blue Card vb. - T.C. vatandaşı için doğrudan geçerli değil)",
+    "estimated_annual_living_cost": "UNVERIFIED - Aalto sayfalarında bu turda Helsinki/Espoo aylık yaşam maliyeti aralığı çıkarılmadı; Migri şartı (aylık 800 EUR, aşağıya bakınız) resmi alt sınırdır. Espoo/Helsinki kiraları Finlandiya ortalamasının üstünde olabiliyor (güncel rakamlar L11'de Aalto housing sayfalarından alınmalı)",
+    "visa_blocked_account_or_proof": "Migri (Finlandiya Göçmenlik Servisi): öğrenci, konaklama/yemek/diğer ihtiyaçlar için ayda en az 800 EUR'ya sahip olmalı; 1 yıl veya uzun süreli başvuruda başvuru anında hesapta en az 9.600 EUR (12 × 800) bulunmalı. Harç ayrıca kanıtlanmalı (ödenmişse belgesi, ödenecekse harç için ayrılmış fon - yaşam gideri için ayrılan parayla harç ödenemiyor). Sponsorluk anlaşması tek başına yeterli değil; tüm tutar adayın kendi hesabında olmalı (son 6 ayın hesap dökümü); sağlık sigortası zorunlu (özel sigorta, muafiyet üst sınırı 300 EUR)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Aalto University Excellence Scholarship",
+        "coverage": "1 Ağustos 2025 sonrası başlayanlarda %100 harç muafiyeti (tamamı) - önceki %50 muafiyet modeli değişti. Yaşam giderlerini karşılamıyor; burs normal süre (lisans 3 yıl) için veriliyor, devam şartı yıllık ilerleme kontrolü (kişisel plana uygun ilerleme, tipik olarak yılda ~45 ECTS) - Migri de oturum yenilemesi için yılda en az 45 ECTS istiyor. Sınırlı sayıda, programa göre hiç verilmeyebilir; kabul kararıyla aynı anda bildiriliyor, itiraz edilemiyor",
+        "criteria": "En yüksek başarılı başvuru sahipleri (program değerlendirme ölçütlerine göre liyakat esaslı, rekabetçi); harç ödemekle yükümlü Non-EU öğrenciler başvuru formunda burs seçeneğini işaretleyerek başvuruyor",
+        "deadline": "Yalnızca başvuru dönemi içinde (dönem sonrası başvuru yapılamıyor)"
+      },
+      {
+        "name": "Ek dönem bursu (5./7. dönem) ve Reserve bursları",
+        "coverage": "Normal süreyi bir dönem aşan öğrencilere %100 harç muafiyetli ek dönem (çalışma hakkı 1 Ağustos 2025 veya öncesi başlayanlar için; 1 Ağustos 2026 sonrası başlayanlarda 7. dönem harç tahsilatı durduruluyor); oturum durumu ortasında değişip harç yükümlüsü haline gelenlere Reserve bursu (%100 muafiyet)",
+        "criteria": "İlerleme planı uygunluğu; thesis ilerlemesi onayı (master'da)",
+        "deadline": "Ek dönem başvurusu genellikle Nisan-Mayıs"
+      }
+    ],
+    "need_blind_for_internationals": "hayır (kabul SAT puan sıralamasına dayanıyor; burs liyakat temelli ve sınırlı sayıda)"
+  },
+  "masters_bridge_note": "Aalto lisansları 3+2 çalışma hakkıyla veriliyor: lisans mezunları seçili master programlarına otomatik geçiş hakkına sahip. Excellence bursuyla lisansı bitirenler (3 yılda, ağırlıklı ortalama ≥3,50) master'da da %100 muafiyet bursunu sürdürebiliyor. SAT tabanlı lisanslarda master'a geçiş ders programına göre planlanıyor.",
+  "fit_by_field": {
+    "cs_software": "Computer Engineering (donanım+yazılım, AI & IoT; 2026 Group I tabanı 1500) ve Data Science (2026 tabanı 1550 - en rekabetçi) - SAT puanına göre sıralama; Quantum Technology (1450) kuantum hesaplama tarafında.",
+    "core_engineering": "Mechanical and Civil Engineering/Computational Engineering (1430), Chemical Engineering (1410), Digital Systems and Design (1420), Quantum Technology (1450) - hepsi aynı SAT eşiği (1350+Matematik 700) ile yarışmalı; 2026 tabanları eşiğin belirgin üstünde.",
+    "design_3d_modeling": "Design and Media BA (İngilizce, 43 kontenjan) - portfolyo yok, ön/intake ödevleri + mülakatla seçim; QS 2026 Art & Design #9 ile dünyada önde. Dijital Sistemler ve Tasarım majörü de EE-tasarım kesişiminde güçlü alternatif.",
+    "biomedical_bioeng": "Bağımsız biyomedikal mühendisliği lisansı yok; biyomedikal kesişim Chemical Engineering üzerinden (sürdürülebilir süreçler/materyaller) ve master uzmanlaşmalarıyla takip ediliyor (örn. Biomedical Engineering master alanı - program bazında teyit edilmeli).",
+    "molecular_compbio": "Bağımsız moleküler biyoloji/biyoinformatik lisansı yok; hesaplamalı taraf Data Science majörü ve Computational Engineering üzerinden, moleküler içerik Chemical Engineering ve master programlarıyla."
+  },
+  "general_notes": {
+    "advantages": [
+      "SAT yolu şeffaf ve sayısal: minimum eşikler (1350+700) önceden biliniyor; 2026 gerçek tabanları programa göre 1410-1550 bandında yayımlanıyor (resmi istatistikler)",
+      "Dil testi şartı yok: İngilizce lisanslarda IELTS/TOEFL sunma zorunluluğu bulunmuyor (SAT Reading & Writing ve Design and Media mülakatı dil yeterliliğini fiilen ölçüyor)",
+      "Burs modeli iyileşti: 1 Ağustos 2025 sonrası başlayanlara %100 harç muafiyeti (eskiden %50'lik muafiyetler de vardı) - ancak sayı çok sınırlı ve program hiç vermeyebilir",
+      "Erken kabul indirimi: ilk yıl harcında %25 indirim (21 gün içinde bağlayıcı kabul + ödeme)",
+      "Design and Media'da portfolyo barajı yok - değerlendirme yeni üretilen ödevlere dayanıyor (orijinal iş üretimi avantajı)",
+      "QS 2026'da #114 (Finlandiya'da 1.); Art & Design #9"
+    ],
+    "risks_and_traps": [
+      "Gerçek SAT tabanları eşiğin çok üstünde: Data Science 1550, Computer Engineering 1500 (2026) - 1350 minimuma göre plan yapmak yetersiz; SAT hazırlığı üst banda hedeflemeli (özellikle Matematik bölümü eşitlik bozucu)",
+      "Son tarih çift katmanlı: başvuru 7-22 Ocak, SAT resmi sonuçları 29 Ocak'a kadar kuruluş koduyla ulaşmış olmalı + rapor kopyası başvuruda; yalnızca 1 Ocak 2025 sonrası testler geçerli (2027 girişi için)",
+      "Türk diplomasının 'ülkesinde yükseköğretim hakkı vermesi' kanıtı dosya değerlendirmesinde belirleyici - YKS yerleşmesi bu kanıtı destekliyor (SAT tek başına yetmiyor, diploma uygunluğu da şart)",
+      "AP'ler Aalto'da kullanılmıyor: L10 AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) ders yüküdür, puan değildir (sınavlar Mayıs 2027) - çalışma SAT (özellikle matematik) hazırlığına ayrılmalı",
+      "Burs garantisi yok: Excellence Scholarship sayısı program başına çok sınırlı, bazı programlar hiç vermeyebilir; yaşam giderleri burs kapsamında değil (Migri 800 €/ay + harç kanıtı ayrıca gerekli)",
+      "Design and Media seçimi her yıl değişen ödevlere dayanıyor; son dakika bırakılmamalı, portfolyo biriktirme stratejisi burada geçersiz",
+      "Yıllık 45 ECTS ilerleme şartı hem burs hem Migri oturum yenilemesi için bağlayıcı"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) SAT planı: L10-L11'de SAT hazırlığına başla; hedef Science & Technology için toplam 1450+ ve Matematik ≥700 (2026 tabanları 1410-1550 bandındaydı - Data Science 1550 için üst banda oynanmalı). Testleri 1 Ocak 2025 sonrası tarihlerden al (2029 girişinde geçerlilik penceresi ayrıca kontrol edilmeli - testler 2 yıl geçerli) ve sonuçların 29 Ocak'a kuruluş koduyla (SAT 1700) ulaşmasını sağla; superscoring yok, en iyi tek test tarihi sayılıyor. (2) Diploma uygunluğu: YKS'ye girip yerleşme belgesi almayı planla - Aalto'nun 'ülkesinde yükseköğretim hakkı' şartı bu kanıtla güçleniyor; AP/YKS Aalto'da puan olarak kullanılmıyor, AP çalışmasını Hollanda/İngiltere planına ayır (L10 AP Chemistry 5 sa/hafta ve AP Seminar 2 sa/hafta ders yüküdür, Mayıs 2027 sınavları Aalto'ya puan taşımıyor). (3) Design and Media ilgisi varsa her yıl Aralık ortasında yayımlanan ön ödevleri ciddiye al - portfolyo yerine özgün üretim (poster, model, metin) isteniyor; çizim/tasarım pratiği/maket becerilerini L11'den geliştir. (4) Takvim: Başvuru 7-22 Ocak (Studyinfo), SAT teslimi 29 Ocak - L12 güzüne hazırlığı bitir. (5) Maddi plan: Technology 12.000 EUR/yıl, Design and Media 15.000 EUR/yıl (2025 sonrası başlayanlarda) + Migri kanıtı (9.600 EUR yaşam + harç tutarı hesapta) + burs başvurusunu başvuru formunda işaretle (sonradan başvurulamıyor); ilk yıl %25 erken ödeme indirimini kaçırma."
+  },
+  "verification_gaps": [
+    "QS genel sırası: 2026 için #114 (Aalto Haziran 2025 basın açıklaması); 2027'de #126 olarak duyuruldu - bu dosyada istenen QS 2026 kullanıldı",
+    "Computational Engineering ile Mechanical and Civil Engineering arasındaki isimlendirme farkı (2026 istatistikleri Computational, 2027 kontenjan tablosu Mechanical and Civil) başvuru öncesi netleştirilmeli",
+    "Migri yaşam kanıtı tutarı 800 EUR/ay (9.600 EUR/yıl) resmi sayfadan alındı; Espoo/Helsinki güncel kira ortalaması çıkarılmadı",
+    "Excellence Scholarship'in (2025 sonrası %100'lük model) programa göre veriliş sayıları yayımlanmıyor - 'sınırlı sayıda' bilgisiyle yetinildi",
+    "Diploma uygunluğunda YKS yerleşmesinin Aalto tarafından nasıl belgelendirileceği (YKS sonuç belgesi yeterli mi) bu turda ayrıca teyit edilmedi",
+    "2027/28 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+    "https://www.aalto.fi/en/admission-services/delivering-sat-and-act-test-scores",
+    "https://www.aalto.fi/en/admission-services/bachelors-admissions-frequently-asked-questions",
+    "https://www.aalto.fi/en/admission-services/admission-statistics",
+    "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "https://www.aalto.fi/en/international-students/paying-the-tuition-fee",
+    "https://aalto.fi/en/international-students/scholarships-study-right-started-on-or-after-1-august-2025",
+    "https://www.aalto.fi/en/study-options/design-and-media-bachelor-of-arts-and-master-of-arts-art-and-design",
+    "https://www.aalto.fi/en/news/aalto-university-again-ranked-finlands-top-university-in-the-qs-world-university-rankings",
+    "https://migri.fi/en/information-for-students"
+  ],
+  "verified_date": "2026-12-17"
+}

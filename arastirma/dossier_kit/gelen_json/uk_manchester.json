@@ -1,0 +1,594 @@
+{
+  "id": "uk_manchester",
+  "university_name": "The University of Manchester",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "manchester.ac.uk",
+  "academic_year_checked": "2027 girişi (2026-12-16 tarihinde resmi sitedeki 2027 entry ders sayfaları; harçlar 2027/28; UCAS equal consideration son tarihi 13 Ocak 2027 18:00 GMT)",
+  "qs_2026_overall": "#35 dünya (QS World University Rankings 2026; Manchester'ın resmi haber sayfası 'The University was ranked 35th in the QS World University Rankings 2026' diyerek teyit ediyor; QS 2027'de de ilk 40 içinde)",
+  "qs_2026_engineering_or_subject": "QS World Rankings by Subject 2026 (MEng Mechanical Engineering ders sayfasından): Mechanical Engineering İngiltere #4. Diğer alanların QS Subject 2026 sıralaması bu turda resmi sayfalardan teyit edilmedi (UNVERIFIED).",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "BSc Computer Science",
+      "ucas_or_program_code": "G400",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; Mathematics'te A* + Computer Science, Further Mathematics, Biology, Chemistry veya Physics'ten en az bir fen dersi. Use of Mathematics / Core Mathematics Matematik şartını karşılamaz (contextual AAA)",
+        "IB: 37 puan, HL 7,6,6; HL Mathematics: Analysis and Approaches'te 7 + HL'de en az bir fen dersi (Computer Science, Physics, Chemistry, Biology)",
+        "GCSE: en az beş GCSE/IGCSE; Mathematics B/6, English Language C/4 + üç akademik ders C/4",
+        "Türkiye (Bölüm ülke şartları, Eylül 2027 girişi): onaylı özel liseler listesindeki okuldan Lise Diploması (MEB) ile 11-12. sınıf ortalaması %87, 12. sınıf Mathematics %87 ve 12. sınıf Physics, Chemistry veya Biology'den birinden %85. Onaylı listede olmayan okuldan gelenler doğrudan 1. sınıfa kabul edilmez (Integrated Foundation Year), ancak Lise Diploması %87 ile birlikte AP Calculus BC veya Calculus AB'den 5, AP Physics veya Computer Science'tan 5 ve üçüncü bir AP'den 5 getirenler hariç",
+        "ABD: US High School Graduation Diploma (10-12. sınıf GPA 3.2) + aynı 3 AP (Calculus AB'nin alt puanı/subscore kabul edilmez)",
+        "İngilizce yeterliliği için bölüm sayfası: ABD'de 10-12. sınıfı okuyanlarda 11. sınıf İngilizce'den B veya AP English Language and Composition'dan 3",
+        "Giriş sınavı yok ('At present, there is no requirement for an additional aptitude test for entry to the course'); mülakat yok; portfolyo yok",
+        "Computer Science bölümüne yılda yalnız bir başvuru yapılmalı ('It is only possible to hold an offer for one course in the Department of Computer Science')",
+        "İlgili yeterlilik normalde girişten önceki 2 yıl içinde alınmış olmalı",
+        "BCS akreditasyonu yenileniyor (2005'ten beri akredite)",
+        "İngilizce: IELTS 6.5 genel, hiçbir alt beceri 6.5'in altında değil; TOEFL iBT 90 / 22"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc Computer Science with Industrial Experience",
+      "ucas_or_program_code": "G405",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Akademik şartlar BSc Computer Science (G400) ile aynı: A*AA (Maths A* + fen), IB 37 (7,6,6), GCSE Maths B/6, English C/4",
+        "Türkiye/ABD ülke şartları da G400 ile aynı (Lise Diploması %87 + 12. sınıf Maths %87 + fen %85; veya 3 AP 5,5,5)",
+        "3. yıl sanayi yerleştirmesi (Industrial Experience)",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 (alt beceriler en az 6.5); TOEFL 90 / 22"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00559/bsc-computer-science-with-industrial-experience/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc Computer Science and Mathematics",
+      "ucas_or_program_code": "GG14",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Akademik şartlar BSc Computer Science (G400) ile aynı: A*AA (Maths A* + fen), IB 37 (7,6,6), GCSE Maths B/6, English C/4",
+        "DİKKAT: Üniversitenin Türkiye sayfası 'Türk Diploması tüm Mathematics kurslarında kabul edilmez' diyor; bu ortak programın kapsamda olup olmadığı sayfalarda açıkça belirtilmiyor (UNVERIFIED - Admissions'dan teyit edilmeli)",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 (alt beceriler en az 6.5); TOEFL 90 / 22"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00558/bsc-computer-science-and-mathematics/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "MEng Mechanical Engineering",
+      "ucas_or_program_code": "H303",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A (Mathematics, Physics + bir ders); Further Mathematics okuyanlar Physics olmadan da değerlendirilebiliyor; üçüncü ders olarak ilgili fen/teknoloji dersi tercih edilir (contextual A*AA)",
+        "IB: 38 puan, HL 7,7,6, Mathematics ve Physics dahil (Analysis and Approaches veya Applications and Interpretation)",
+        "GCSE: en az beş GCSE/IGCSE A*/8 - B/6, Mathematics ve bir fen dahil; English Language C/4",
+        "Türkiye (Bölüm ülke şartları): onaylı özel lise listesindeki okuldan Lise Diploması (MEB) ile 11-12. sınıf ortalaması %90 ve 12. sınıf Mathematics ile Grade 12 Physics'te %87; VEYA Lise Diploması %90 + üç AP ile 5,5,5: Calculus BC, Physics (Physics 2 veya Physics C: Mechanics kabul; Physics 1 hariç) ve bir diğer AP (Calculus AB hariç). Onaylı listede olmayan okuldan gelenler de aynı %90 + 3 AP (5,5,5) rotasıyla değerlendiriliyor",
+        "ABD: yalnız lise diploması foundation year gerektirir; diploma (GPA 3.2+) + AP 5,5,5 (Calculus BC, Physics (Physics 2 veya Physics C: Mechanics), bir diğer AP; Calculus AB ve Physics 1 hariç)",
+        "Giriş sınavı yok; mülakat yapılmıyor ('We do not hold interviews'); teklif alanlar webinar/offer holder day'e davet edilebiliyor",
+        "İlgili yeterlilik normalde girişten önceki 2 yıl içinde alınmış olmalı",
+        "IMechE akreditasyonu (MEng: Chartered Engineer akademik şartını tamamen karşılıyor); her yıl tasarım projesi, 1-2. sınıfta zorunlu atölye uygulaması, 3. yıl bireysel proje, 4. yıl büyük grup tasarım projesi; QS 2026'da Mechanical Engineering İngiltere #4",
+        "İngilizce: IELTS 6.5 genel, alt beceriler en az 6.5; TOEFL iBT 90 / 22; PTE 70 / 70"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03921/meng-mechanical-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Mechanical Engineering",
+      "ucas_or_program_code": "H300",
+      "degree_type": "BEng (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Şartlar MEng Mechanical Engineering (H303) ile aynı: A*A*A (Maths, Physics + bir ders); IB 38 (7,7,6); GCSE Maths + fen B/6, English C/4",
+        "Türkiye: Lise Diploması %90 + 12. sınıf Maths ve Physics %87; veya %90 + AP Calculus BC + Physics (Physics 2 veya Physics C: Mechanics) + bir AP, 5,5,5",
+        "Giriş sınavı yok; mülakat yok",
+        "IMechE akreditasyonu",
+        "İngilizce: IELTS 6.5 (alt beceriler en az 6.5); TOEFL 90 / 22; PTE 70 / 70"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03389/beng-mechanical-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "MEng Mechanical Engineering with Industrial Experience",
+      "ucas_or_program_code": "H301",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Şartlar MEng Mechanical Engineering (H303) ile aynı: A*A*A (Maths, Physics + bir ders); IB 38 (7,7,6); GCSE Maths + fen B/6, English C/4",
+        "Türkiye: Lise Diploması %90 + 12. sınıf Maths ve Physics %87; veya %90 + 3 AP (5,5,5: Calculus BC, Physics, bir AP)",
+        "Sanayi yerleştirme yılı ile 5 yıl",
+        "Giriş sınavı yok; mülakat yok; IMechE burslarına başvuru imkânı",
+        "İngilizce: IELTS 6.5 (alt beceriler en az 6.5); TOEFL 90 / 22; PTE 70 / 70"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03919/meng-mechanical-engineering-with-industrial-experience/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "MEng Electrical and Electronic Engineering",
+      "ucas_or_program_code": "H605",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; Mathematics A* + Physics, Electronics, Further Mathematics, Chemistry veya Computer Science'tan birinde A (contextual AAA)",
+        "IB: 37 puan, HL 7,6,6; HL Mathematics 7 ve HL Physics veya Chemistry 6",
+        "GCSE: beş GCSE/IGCSE; English Language B/6 ve Mathematics C/4 eşdeğerinde okuryazarlık/sayısallık",
+        "Türkiye (Bölüm ülke şartları, Eylül 2027 girişi): onaylı özel listeden Lise Diploması (MEB) 11-12. sınıf ortalaması %87, 12. sınıf Mathematics %87 ve 12. sınıf Physics veya Chemistry'den %85. Onaylı listede olmayanlar yalnız Integrated Foundation Year için değerlendirilir; ancak Lise Diploması %87 ile birlikte şu AP'leri getirenler hariç: AP Calculus AB (alt puan kabul edilmez) + AP Physics C + bir AP, 5,5,5; VEYA Calculus BC (alt puan kabul edilmez) + AP Physics C, Physics 1, Physics 2 veya Chemistry'den biri + bir AP, 5,5,5",
+        "ABD: High School Graduation Diploma (10-12. sınıf GPA 3.2) + aynı AP kombinasyonları; üçüncü AP yerine bir Honors sınıfında A notu kabul edilebilir",
+        "Giriş sınavı yok; mülakat yok",
+        "İlgili yeterlilik normalde girişten önceki 2 yıl içinde alınmış olmalı",
+        "IET akreditasyonu yenilenme sürecinde",
+        "İngilizce: IELTS 7.0 genel (Writing 7.0, diğer alt beceriler 6.5); TOEFL iBT 100 (Writing 25, diğerleri 22); GCSE English Language B/6"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03894/meng-electrical-and-electronic-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Electrical and Electronic Engineering",
+      "ucas_or_program_code": "H600",
+      "degree_type": "BEng (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Şartlar MEng Electrical and Electronic Engineering (H605) ile aynı: A*AA (Maths A* + Physics/Electronics/FM/Chemistry/CS'te A); IB 37 (7,6,6); GCSE English B/6, Maths C/4",
+        "Türkiye: Lise Diploması %87 + 12. sınıf Maths %87 + Physics veya Chemistry %85; veya %87 + 3 AP (5,5,5)",
+        "Giriş sınavı yok; mülakat yok; IET akreditasyonu yenilenme sürecinde",
+        "İngilizce: IELTS 7.0 (Writing 7.0, diğerleri 6.5); TOEFL 100 (Writing 25, diğerleri 22)"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03363/beng-electrical-and-electronic-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "MEng Mechatronic Engineering",
+      "ucas_or_program_code": "HHH6",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Şartlar MEng Electrical and Electronic Engineering (H605) ile aynı: A*AA (Maths A* + Physics/Electronics/FM/Chemistry/CS'te A); IB 37 (7,6,6); GCSE English B/6, Maths C/4",
+        "Türkiye: Lise Diploması %87 + 12. sınıf Maths %87 + Physics veya Chemistry %85; veya %87 + 3 AP (5,5,5: Calculus AB/BC + Physics C (veya BC ile Physics 1/2, Chemistry) + bir AP)",
+        "İçerik: mekanik mühendislik + akıllı elektronik; endüstriyel otomasyon ve robotik; sensörler, aktüatörler, geri beslemeli kontrol; son yılda sanayi tarafından finanse edilen ekip projesi (ör. haptik eldiven, enstrümanlı tekerlekli sandalye). Manchester'da 'robotik' adlı ayrı lisans yok, en yakın program bu",
+        "Giriş sınavı yok; mülakat yok; IET akreditasyonu yenilenme sürecinde",
+        "İngilizce: IELTS 7.0 (Writing 7.0, diğerleri 6.5); TOEFL 100 (Writing 25, diğerleri 22)"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03927/meng-mechatronic-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Mechatronic Engineering",
+      "ucas_or_program_code": "HH36",
+      "degree_type": "BEng (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Şartlar MEng Mechatronic Engineering (HHH6) ile aynı: A*AA (Maths A* + Physics/Electronics/FM/Chemistry/CS'te A); IB 37 (7,6,6); GCSE English B/6, Maths C/4",
+        "Türkiye: Lise Diploması %87 + 12. sınıf Maths %87 + Physics veya Chemistry %85; veya %87 + 3 AP (5,5,5)",
+        "Giriş sınavı yok; mülakat yok; IET akreditasyonu yenilenme sürecinde",
+        "İngilizce: IELTS 7.0 (Writing 7.0, diğerleri 6.5); TOEFL 100 (Writing 25, diğerleri 22)"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03394/beng-mechatronic-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "MEng Materials Science and Engineering",
+      "ucas_or_program_code": "J501",
+      "degree_type": "MEng (Hons)",
+      "duration_years": "4 (sanayi yılı ile 5)",
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA; Mathematics, Physics ve Chemistry'den ikisi dahil. A-level Mathematics alınmıyorsa GCSE/IGCSE Mathematics'te 7/A gerekli (contextual AAB)",
+        "IB: 36 puan, HL 6,6,6; Mathematics, Physics, Chemistry'den ikisi (HL Mathematics yalnız Analysis and approaches)",
+        "GCSE: English Language, Mathematics ve Science'da en az C/4 eşdeğerinde okuryazarlık/sayısal beceri",
+        "Türkiye (Bölüm ülke şartları sayfası, Eylül 2026 girişi için): onaylı özel listeden Lise Diploması (MEB) 11-12. sınıf ortalaması %80; 12. sınıf Maths, Physics ve Chemistry derslerinin ikisinde %85, birinde en az %80. Onaylı listede olmayanlar doğrudan 1. sınıfa kabul edilmez (Integrated Foundation Year); ancak Lise Diploması %80 + üç AP 5,5,4 (içinde Calculus BC, Physics veya Chemistry'den ikisi) ile değerlendirilebiliyor. Bu rotada MEng için ayrı satır yayımlanmamış (yalnız BSc satırı var)",
+        "ABD (AP): MEng için üç AP'de 5,5,5 (Calculus BC, Physics veya Chemistry'den ikisi dahil); Calculus BC ile Calculus AB birlikte kabul edilmez; AP'ler üç farklı alanda olmalı; US High School diploma GPA en az 3.2/4.0",
+        "Giriş sınavı yok. Mülakat: İngiltere ana karada yaşayan ve başvuru kriterlerini karşılayan adaylar Kasım-Mart arası Virtual Visit etkinliğine (informal mülakat dahil) davet ediliyor; yurtdışı adaylar için mülakat şartı belirtilmiyor",
+        "IOM3 (Institute of Materials, Minerals and Mining) akreditasyonu: Chartered Engineer (CEng) / Chartered Scientist (CSci) akademik şartlarını tamamen karşılıyor. ATAS clearance gerekebilir",
+        "İngilizce: IELTS 6.5 genel, her alt puan 6.0; TOEFL iBT 90 (her alt puan 20; Special Home Edition kabul edilmez); PTE 70 / 64"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/09895/meng-materials-science-and-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BSc Materials Science and Engineering",
+      "ucas_or_program_code": "J500",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAB; Mathematics, Physics ve Chemistry'den ikisi dahil (A-level Maths yoksa GCSE Maths 7/A) (contextual ABB)",
+        "IB: 35 puan, HL 6,6,5; Mathematics, Physics, Chemistry'den ikisi (HL Maths yalnız Analysis and approaches)",
+        "GCSE: English Language, Mathematics ve Science C/4",
+        "Türkiye: onaylı özel listeden Lise Diploması %80 (12. sınıf Maths/Physics/Chemistry'den ikisi %85, biri %80); veya %80 + üç AP 5,5,4 (Calculus BC, Physics veya Chemistry'den ikisi dahil)",
+        "ABD (AP): üç AP'de 5,5,4 (Calculus BC, Physics veya Chemistry'den ikisi dahil); Calculus AB+BC birlikte kabul edilmez; US High School diploma GPA en az 3.0/4.0",
+        "Giriş sınavı yok; İngiltere ana karada yaşayan uygun adaylar için informal mülakatlı Virtual Visit",
+        "Institute of Materials akreditasyonu (Chartered Engineer statüsüne doğru akademik eğitim sayılır)",
+        "İngilizce: IELTS 6.5 (her alt puan 6.0); TOEFL 90 (her alt puan 20); PTE 70 / 64"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/09894/bsc-materials-science-and-engineering/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "BSc Fashion Product Innovation",
+      "ucas_or_program_code": "3M93",
+      "degree_type": "BSc (Hons)",
+      "duration_years": "3 veya 4 (yerleştirme/yurtdışı yılı ile)",
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Manchester'da ürün/endüstriyel tasarım mühendisliği lisansı yok (2027 A-Z liste kontrol edildi); 'ürün inovasyonu' içeren en yakın program bu. Department of Materials bünyesinde; moda işletmesi + tekstil/ürün inovasyonu",
+        "A-level: üç akademik derste AAB (contextual ABB)",
+        "IB: 35 puan, HL 6,6,5 (Mathematics AA veya AI, SL veya HL)",
+        "GCSE: English Language, Mathematics ve Science'da en az C/4",
+        "Türkiye (Bölüm ülke şartları sayfası, Eylül 2026 girişi): onaylı özel listeden Lise Diploması (MEB) 11-12. sınıf ortalaması %80; 12. sınıf akademik derslerinden en az ikisinde %85 ve üçüncüsünde %80. Onaylı listede olmayanlar Integrated Foundation Year'a yönlendirilir; Lise Diploması %80 + üç farklı akademik derste AP 5,5,4 rotası hariç",
+        "ABD (AP): üç farklı akademik derste AP 5,5,4; Calculus AB / Calculus BC tek ders sayılır; US High School diploma GPA en az 3.0/4.0",
+        "Giriş sınavı yok; mülakat yok ('There are no interview requirements for applicants for 2027 entry'); portfolyo şartı belirtilmiyor",
+        "İçerik: kumaş ve giyim inovasyonu, sürdürülebilir ürün geliştirme, teknik tekstiller, body scanning, parametrik kalıp oluşturma, giyilebilir teknolojiler, sanal deneme; endüstriyel ölçekli dikiş/örme/dokuma/baskı ekipmanları, malzeme testi ve bilgisayar destekli tasarım (CAD) teknolojisi; 3. yılda sanayi yerleştirmesi veya yurtdışı değişim seçeneği",
+        "İngilizce: IELTS 6.0 genel, alt beceriler en az 6.0; TOEFL iBT 80 (alt beceriler en az 20; Special Home Edition kabul edilmez)"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/21522/bsc-fashion-product-innovation/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "BA Architecture",
+      "ucas_or_program_code": "K100",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA; fen/matematik ile edebiyat/sanat karışımı tercih edilir; Art veya Fine Art hoş karşılanır; üçü de sanat temelli olan ders kombinasyonları (ör. Art, Graphics and 3D Design) veya BTEC Extended Diploma in Art and Design giriş şartını karşılamaz (contextual ABB)",
+        "IB: 36 puan, HL 6,6,6",
+        "GCSE: English Language ve Mathematics C/4",
+        "Dijital portfolyo ZORUNLU: 450 kelimelik açıklama (Manchester School of Architecture'da okuma nedeni, son ziyaret edilen sergi/bina değerlendirmesi, favori mimar/binası, görmek istediği yapı) + kendi işlerinden 10-12 görsel (resim, eskiz, ölçekli çizim, grafik tasarım, üretilmiş nesnelerin fotoğrafları)",
+        "Türkiye: üniversite geneli eşdeğerlik tablosu uygulanır (A-level AAA = Lise Diploması %85, 11-12. sınıf ortalaması; onaylı okul şartı); Mimari için ayrı bölüm ülke şartı yayımlanmamış (UNVERIFIED). NOT: Global Futures Scholarship'ten Mimarlık hariç tutuluyor",
+        "RIBA (Royal Institute of British Architects) mesleki yeterlilik sunan akredite kurs",
+        "İngilizce: IELTS 6.5 genel (Writing 6.5, diğer alt bölümler en az 6.0)"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00178/ba-architecture/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "BSc Biomedical Sciences - biyomühendislik DEĞİL, en yakın alternatif",
+      "ucas_or_program_code": "B940",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "ÖNEMLİ: Manchester'ın 2027 giriş A-Z ders listesinde Biomedical Engineering / Bioengineering lisansı yok; bu program laboratuvar temelli biyomedikal bilimlerdir (fizyoloji, farmakoloji, nörobilim, hücre biyolojisi, mikrobiyoloji, anatomi, histoloji, genetik, biyokimya, immünoloji)",
+        "A-level: AAB; Biology, Chemistry, Physics ve Mathematics'ten (çekirdek fenler) ikisi dahil. Tek çekirdek fen + Geography, Psychology, Environmental Studies veya Physical Education ile AAA teklifi değerlendirilebiliyor (contextual tipik AAB - ABC)",
+        "IB: 35 puan, HL 6,6,5; iki fen dersi (normalde Biology ve Chemistry)",
+        "GCSE: English Language ve Mathematics C/4",
+        "Türkiye (Biosciences uluslararası sayfası, Eylül 2026 girişi için): normalde A-level veya IB beklenir; 'Devlet Lise Diplomasi veya Lise Bitirme Diplomasi ile başvuranlar değerlendirilebilir' (yüzde eşiği yayımlanmıyor; ug.biosciences@manchester.ac.uk'dan sorulmalı). Üniversite geneli tablo: onaylı okuldan Lise Diploması AAB = %80",
+        "ABD (AP): iki fen dersi dahil üç AP'de 5,5,4",
+        "Yeterlilik normalde girişten önceki 3 yıl içinde alınmış olmalı; IBMS akreditasyonu yok (bilinçli tercih)",
+        "Giriş sınavı yok; mülakat belirtilmiyor",
+        "İngilizce: IELTS 6.5, hiçbir bileşende 6.5'in altında değil"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00532/bsc-biomedical-sciences/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "MSci Biomedical Sciences - biyomühendislik DEĞİL, en yakın alternatif",
+      "ucas_or_program_code": "6A12",
+      "degree_type": "MSci (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Şartlar BSc Biomedical Sciences (B940) ile aynı: AAB (çekirdek fenlerden ikisi); IB 35 (6,6,5); GCSE English ve Maths C/4",
+        "Türkiye/ABD ülke şartları da B940 ile aynı (AP: 5,5,4, iki fen dahil)",
+        "4 yıllık entegre yüksek lisans; IBMS akreditasyonu yok",
+        "Giriş sınavı yok; mülakat belirtilmiyor",
+        "İngilizce: IELTS 6.5, hiçbir bileşende 6.5'in altında değil"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/10112/msci-biomedical-sciences/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Biochemistry",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAB; Chemistry ile Biology, Physics veya Mathematics'ten birinde AB. Yalnız Chemistry + ikinci çekirdek fen yerine Geography, Psychology, Environmental Studies veya Physical Education ile AAA teklifi değerlendirilebiliyor (contextual tipik AAB - ABC)",
+        "IB: 35 puan, HL 6,6,5; Chemistry + bir çekirdek fen (normalde Biology)",
+        "GCSE: English Language ve Mathematics C/4",
+        "Türkiye (Biosciences uluslararası sayfası, Eylül 2026 girişi): normalde A-level veya IB; Devlet Lise Diplomasi / Lise Bitirme Diplomasi 'değerlendirilebilir' (yüzde eşiği yayımlanmıyor). Üniversite geneli tablo: onaylı okuldan Lise Diploması AAB = %80 (11-12. sınıf)",
+        "ABD (AP): iki fen dersi dahil üç AP'de 5,5,4; Biochemistry/Molecular Biology başvurularında fenlerden biri Chemistry olmalı",
+        "İçerik: biyomoleküllerin yapısı ve etkileşimleri, enzimler, ilaç etki mekanizmaları, genetik mühendisliği ve moleküler biyoloji. Manchester'da 'Molecular Biology' adlı ayrı lisans yok (2027 A-Z listesi); bu içerik Biochemistry/Biology/Genetics programlarında",
+        "Yeterlilik normalde girişten önceki 3 yıl içinde alınmış olmalı; giriş sınavı yok; mülakat belirtilmiyor",
+        "İngilizce: IELTS 6.5, hiçbir bileşende 6.5'in altında değil"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00521/bsc-biochemistry/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "MSci Biochemistry",
+      "ucas_or_program_code": "2C13",
+      "degree_type": "MSci (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Şartlar BSc Biochemistry (C700) ile aynı: AAB (Chemistry + bir çekirdek fen AB); IB 35 (6,6,5); GCSE English ve Maths C/4",
+        "Türkiye/ABD ülke şartları da C700 ile aynı (AP: 5,5,4, iki fen dahil, biri Chemistry)",
+        "4 yıllık entegre yüksek lisans; Royal Society of Biology ileri düzey akreditasyonu (mezunlar 2 yıl uygulama sonrası MRSB'ye başvurabilir)",
+        "Giriş sınavı yok; mülakat belirtilmiyor",
+        "İngilizce: IELTS 6.5, hiçbir bileşende 6.5'in altında değil"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/10110/msci-biochemistry/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Genetics",
+      "ucas_or_program_code": "C400",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAB; Biology, Chemistry, Physics ve Mathematics'ten (çekirdek fenler) ikisi dahil (contextual tipik AAB - ABC)",
+        "IB: 35 puan, HL 6,6,5; iki fen dersi (normalde Biology ve Chemistry)",
+        "GCSE: English Language ve Mathematics C/4",
+        "Türkiye (Biosciences uluslararası sayfası, Eylül 2026 girişi): normalde A-level veya IB; Devlet Lise Diplomasi / Lise Bitirme Diplomasi 'değerlendirilebilir' (yüzde eşiği yayımlanmıyor). Üniversite geneli tablo: onaylı okuldan Lise Diploması AAB = %80 (11-12. sınıf)",
+        "ABD (AP): iki fen dersi dahil üç AP'de 5,5,4",
+        "Yeterlilik normalde girişten önceki 3 yıl içinde alınmış olmalı; giriş sınavı yok; mülakat belirtilmiyor",
+        "İngilizce: IELTS 6.5, hiçbir bileşende 6.5'in altında değil"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00571/bsc-genetics/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "MSci Genetics",
+      "ucas_or_program_code": "6V14",
+      "degree_type": "MSci (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Şartlar BSc Genetics (C400) ile aynı: AAB (çekirdek fenlerden ikisi); IB 35 (6,6,5); GCSE English ve Maths C/4",
+        "Türkiye/ABD ülke şartları da C400 ile aynı (AP: 5,5,4, iki fen dahil)",
+        "4 yıllık entegre yüksek lisans; Royal Society of Biology ileri düzey akreditasyonu",
+        "Giriş sınavı yok; mülakat belirtilmiyor",
+        "İngilizce: IELTS 6.5, hiçbir bileşende 6.5'in altında değil"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/10120/msci-genetics/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Biology",
+      "ucas_or_program_code": "C100",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAB; Biology, Chemistry, Physics ve Mathematics'ten (çekirdek fenler) ikisi dahil (contextual tipik AAB - ABC)",
+        "IB: 35 puan, HL 6,6,5; iki fen dersi (normalde Biology ve Chemistry)",
+        "GCSE: English Language ve Mathematics C/4",
+        "Türkiye (Biosciences uluslararası sayfası, Eylül 2026 girişi): normalde A-level veya IB; Devlet Lise Diplomasi / Lise Bitirme Diplomasi 'değerlendirilebilir' (yüzde eşiği yayımlanmıyor). Üniversite geneli tablo: onaylı okuldan Lise Diploması AAB = %80 (11-12. sınıf)",
+        "ABD (AP): iki fen dersi dahil üç AP'de 5,5,4",
+        "Yeterlilik normalde girişten önceki 3 yıl içinde alınmış olmalı; giriş sınavı yok; mülakat belirtilmiyor",
+        "İngilizce: IELTS 6.5, hiçbir bileşende 6.5'in altında değil"
+      ],
+      "official_program_url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00524/bsc-biology/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (koşullu: okul Manchester'ın onaylı özel liseler listesindeyse ve bölümün yüzde eşikleri karşılanıyorsa Lise Diploması tek başına doğrudan giriş için kabul edilir; listede değilse Integrated Foundation Year veya Lise Diploması + AP rotası)",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "Okul onaylı listede değilse ve AP rotası karşılanmıyorsa: Mühendislik/Fen için entegre foundation yılı, Biosciences için foundation (vaka bazında), INTO Manchester foundation programları (Lise Diploması %65+)",
+    "minimum_gpa_percent": "Onaylı okuldan Lise Diploması (yalnız 11-12. sınıf ortalaması): A*A*A* = %93, A*A*A = %90, A*AA = %87, AAA = %85, AAB = %80, ABB = %75; ders bazında A* = %87, A = %85, B = %80. Bölüm bazlı: Mechanical %90 (+12. sınıf Matematik ve Fizik %87); Aerospace %87 (+ Matematik %87, Fizik %85); CS ve EEE/Mechatronic %87 (+ Matematik %87, fen %85); Materials ve Fashion %80 (+ 12. sınıf derslerinde %85)",
+    "details": "Manchester'ın Türkiye sayfası: A-level, American Diploma (AP'ler) veya IB ile doğrudan 1. sınıf başvurusu yapılır. Türk Lise Diploması (MEB) için: 'Most students taking the Turkish Lise Diplomasi (MEB) will be required to take a foundation year, however, we will consider students for direct entry onto our undergraduate programmes where they are studying at one of our approved schools.' Onaylı okullardan gelenler için 11-12. sınıf ortalaması A-level eşdeğerine çevrilir (A*A*A* %93, A*A*A %90, A*AA %87, AAA %85, AAB %80, ABB %75; ders bazında A* %87, A %85, B %80). Türk Diploması Tıp, Diş Hekimliği, tüm Mathematics dersleri ve BSc Economics'te kabul edilmez. Okulun onaylı listede olup olmadığı ülke müdürü Jamie Vegad'dan (jamie.vegad@manchester.ac.uk) sorulmalı - Robert Kolej'in listede olup olmadığı bu turda doğrulanamadı (UNVERIFIED). Mühendislik ve CS bölümleri kendi ülke sayfalarında daha yüksek ve bölüm bazlı eşikler veriyor (Mechanical %90; CS/EEE %87) ve onaylı listede olmayan okuldan gelenleri AP rotası olmadan doğrudan girişte değerlendirmiyor. YKS yerleşme belgesi hiçbir sayfada şart koşulmuyor."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional (Türk Lise Diploması onaylı okuldan yeterli yüzdeyle tek başına kabul ediliyor; AP rotası alternatif ve okul onaylı listede değilse tek doğrudan giriş yolu). ABD lise diplomalılar için AP zorunlu: diploma tek başına yalnız foundation year için yeterli",
+    "min_ap_count": "Mühendislik (Mechanical, Aerospace, Civil, Chemical, EEE, Mechatronic) ve CS: 3 AP. Materials: MEng 3 AP, BSc 3 AP. Fashion: 3 AP. Biosciences: 3 AP. Üniversite geneli ABD sayfası: A*A*A*/A*A*A = 4 AP, A*AA/AAA = 3 AP, AAB = 3 AP, ABB = 3 AP",
+    "min_ap_scores": "Mühendislik ve CS: 5,5,5 (Lise Diploması ile). Materials: MEng 5,5,5 / BSc 5,5,4 (ABD diplomalılar için; Lise Diploması rotasında 5,5,4). Fashion: 5,5,4. Biosciences: 5,5,4 (iki fen dahil). Üniversite geneli ABD eşdeğerliği: A*A*A*/A*A*A = 5,5,5,5; A*AA/AAA = 5,5,5; AAB = 5,5,4; ABB = 5,4,4; Honors sınıfı kombinasyonları (ör. AAA = 5,5 AP + Honors A)",
+    "ap_calc_ab_accepted": "Bölüme göre değişir. CS: AP Calculus AB veya BC kabul (AB'nin alt puanı kabul edilmez). EEE/Mechatronic: Calculus AB yalnız AP Physics C ile birlikte; Calculus BC ise AP Physics C, Physics 1, Physics 2 veya Chemistry ile kabul edilir. Mechanical, Aerospace, Civil, Chemical ve Materials'ta yalnız Calculus BC (Calculus AB açıkça hariç). Calculus AB ile BC birlikte iki ders sayılmaz",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Lise Diploması %87 (onaylı okul) + 12. sınıf Matematik %87 + Physics/Chemistry/Biology'den birinde %85; VEYA Lise Diploması %87 + 3 AP 5,5,5",
+        "3 AP rotası: AP Calculus BC veya Calculus AB (5) + AP Physics veya Computer Science (5) + üçüncü bir AP (5)",
+        "ABD diplomalılar: GPA 3.2 (10-12. sınıf) + aynı 3 AP"
+      ],
+      "core_engineering": [
+        "Mechanical: Lise Diploması %90 + 12. sınıf Matematik ve Fizik %87; VEYA %90 + AP Calculus BC (5) + Physics (Physics 2 veya Physics C: Mechanics, 5) + bir diğer AP (5) - Calculus AB ve Physics 1 hariç",
+        "EEE/Mechatronic: Lise Diploması %87 + 12. sınıf Matematik %87 + Physics veya Chemistry %85; VEYA %87 + AP Calculus AB + AP Physics C + bir AP (5,5,5) veya Calculus BC + (AP Physics C, Physics 1, Physics 2 veya Chemistry) + bir AP (5,5,5)",
+        "Materials: Lise Diploması %80 (12. sınıf Maths/Physics/Chemistry'den ikisi %85) veya %80 + üç AP 5,5,4 (Calculus BC, Physics veya Chemistry'den ikisi dahil); ABD diplomalılar MEng 5,5,5 (GPA 3.2), BSc 5,5,4 (GPA 3.0)",
+        "Aerospace %87, Chemical %85 (MEng/BEng), Civil %85 eşikleri ilgili bölüm sayfalarında"
+      ],
+      "design_3d_modeling": [
+        "Fashion Product Innovation: Lise Diploması %80 (12. sınıf akademik derslerinden ikisi %85, biri %80) veya %80 + üç farklı akademik derste AP 5,5,4; ABD diplomalılar AP 5,5,4 + GPA 3.0; Calculus AB/BC tek ders sayılır",
+        "BA Architecture: ayrı bölüm AP şartı yayımlanmamış; üniversite geneli eşdeğerlik (AAA = 3 AP 5,5,5); portfolyo asıl belirleyici"
+      ],
+      "biomedical_bioeng": [
+        "Bu üniversitede Biomedical/Bioengineering lisans programı yok",
+        "En yakın alternatif Biomedical Sciences: iki fen dersi dahil üç AP'de 5,5,4; Lise Diploması için bölüm eşiği yayımlanmıyor (genel tablo AAB = %80)"
+      ],
+      "molecular_compbio": [
+        "Biochemistry, Genetics, Biology: iki fen dersi dahil üç AP'de 5,5,4; Biochemistry için fenlerden biri Chemistry olmalı",
+        "Lise Diploması: bölüm eşiği yayımlanmıyor (genel tablo AAB = %80, 11-12. sınıf); Biosciences ofisi teyidi gerekli",
+        "Ayrı biyoinformatik / hesaplamalı biyoloji lisansı yok"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Calculus AB: Mechanical, Aerospace, Civil, Chemical ve Materials rotalarında açıkça hariç (yalnız Calculus BC); Calculus AB + BC birlikte iki ders sayılmaz",
+      "AP Physics 1: Mechanical, Aerospace, Civil ve Chemical rotalarında açıkça hariç (Physics 2 veya Physics C: Mechanics kabul)",
+      "AP Calculus AB/BC alt puanları (subscore) ders yerine sayılmaz",
+      "AP Capstone (AP Seminar / AP Research): Manchester'ın incelediği sayfalarında AP Capstone kabulü veya hariç tutulması açıklanmıyor; 'bir diğer AP dersi' olarak sayılıp sayılmayacağı UNVERIFIED",
+      "Materials'ta AP'ler üç farklı alanda olmalı (iki benzer AP sayılmaz); Fashion'da üç farklı akademik ders"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED - Manchester'ın Türkiye, ABD ve bölüm ülke şartı sayfalarında AP Seminar / AP Research için açık bir kural yok",
+    "ap_credit_exemption_note": "AP puanlarıyla üniversite kredisi veya ders muafiyeti hakkında Manchester'ın incelediğim resmi sayfalarında bilgi bulunamadı (UNVERIFIED). AP'ler kabul amaçlı kullanılıyor; Biosciences foundation programı için ABD lise diplomasıyla CGPA 3.5/4.0 (veya %85) kabul ediliyor."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Manchester'ın incelediği bölüm ülke şartı sayfalarında SAT/ACT şartı yok; AP rotaları SAT/ACT istemiyor. Üniversite geneli ABD sayfası GCSE eşdeğerliği için SAT I 1290 veya ACT 27'yi alternatif olarak sayıyor (lise diploması + 12. sınıf notlarıyla da karşılanabiliyor).",
+    "subject_entrance_tests": [],
+    "interview_required": "Mechanical: 'We do not hold interviews' (teklif alanlar webinar veya kampüs etkinliğine davet edilebiliyor). CS: mülakat yok; 'At present, there is no requirement for an additional aptitude test'. Fashion Product Innovation: 'There are no interview requirements for applicants for 2027 entry'. EEE/Mechatronic, Biomedical Sciences, Biochemistry, Genetics, Biology: mülakat şartı belirtilmiyor. Materials: İngiltere ana karada yaşayan ve başvuru kriterlerini karşılayan adaylar Kasım-Mart arası Virtual Visit etkinliğine (informal mülakat dahil) davet ediliyor; yurtdışı adaylar için mülakat şartı belirtilmiyor. BA Architecture: dijital portfolyo."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Programa göre değişir. Computer Science: IELTS 6.5 genel, hiçbir alt beceri 6.5'in altında değil; TOEFL iBT 90 / 22. Mechanical: IELTS 6.5 (alt beceriler en az 6.5); TOEFL 90 / 22; PTE 70 / 70. EEE ve Mechatronic: IELTS 7.0 genel (Writing 7.0, diğer alt beceriler 6.5); TOEFL iBT 100 (Writing 25, diğerleri 22); GCSE English Language B/6. Materials: IELTS 6.5 genel, her alt puan 6.0; TOEFL 90 (her alt puan 20; Special Home Edition kabul edilmez); PTE 70 / 64. Fashion Product Innovation: IELTS 6.0 (alt beceriler en az 6.0); TOEFL 80 (alt beceriler en az 20). BA Architecture: IELTS 6.5 (Writing 6.5, diğer alt bölümler en az 6.0). Biomedical Sciences, Biochemistry, Genetics, Biology: IELTS 6.5, hiçbir bileşende 6.5'in altında değil. Üniversite geneli: IELTS One Skill Retake yalnız IELTS Academic/UKVI için kabul edilir; yalnız resmi sınav merkezlerinde yüz yüze alınan IELTS geçerli; IELTS Online, Indicator, Home ve General kabul edilmez; TOEFL iBT Special Home Edition kabul edilmez; 21 Ocak 2026 öncesi alınan TOEFL puanları 0-120 ölçeğindeki güncel şartları karşılamalı, bu tarihten sonra alınan puanlar ETS eşdeğerlik tablolarıyla vaka bazında değerlendirilir; test sonuçları 2 yıl geçerlidir.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Manchester'ın İngilizce yeterliliği sayfasında eğitim dilinin İngilizce olması (medium of instruction) için genel bir muafiyet yok; muafiyet yalnız çoğunluğu İngilizce konuşan ülkelerin vatandaşları için (Antigua and Barbuda, Australia, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Ireland, Jamaica, Malta, New Zealand, St Kitts and Nevis, St Lucia, St Vincent and the Grenadines, Trinidad and Tobago, UK, USA). Türkiye listede yok; Robert Kolej'in İngilizce öğretim dili otomatik muafiyet sağlamıyor. Bölüm ülke sayfaları ABD müfredatına AP English Language and Composition'ı alternatif olarak sayıyor: CS 3+, EEE 4+ (ABD'de 10-12. sınıfı okuyanlarda 11. sınıf İngilizce B notu da)."
+  },
+  "application_process": {
+    "portal": "UCAS (kurum kodu M20)",
+    "deadlines": [
+      { "round": "UCAS başvurularının açılması", "date": "1 Eylül 2026 (UCAS Hub'da başvuru 12 Mayıs 2026'dan itibaren başlatılabiliyor)", "note": "2027 girişi" },
+      { "round": "UCAS equal consideration son tarihi (çoğu ders)", "date": "13 Ocak 2027, 18:00 GMT", "note": "Tıp/diş hekimliği ve Oxford-Cambridge başvuruları: 15 Ekim 2026 18:00 GMT" },
+      { "round": "Son başvurular", "date": "30 Haziran 2027'ye kadar", "note": "Son tarihten sonra başvurular yalnız yer boşaldığında değerlendirilir; 30 Haziran'dan sonra Clearing" },
+      { "round": "Global Futures Scholarship başvurusu (lisans, Türkiye)", "date": "Form son tarihi 6 Nisan 2027; Manchester'ın UCAS'ta firm seçilmesi 24 Mayıs 2027", "note": "Form yalnız teklif alındıktan sonra e-postayla açılır; sonuçlar 10 Mayıs 2027" }
+    ],
+    "reference_letters_count": "1 akademik referans (UCAS başvurusu; 'your referee's report'). Üniversite sayfası sayıyı ayrıca belirtmiyor",
+    "essays_or_personal_statement": "UCAS kişisel ifadesi. Değerlendirmede ana faktör 'Strong examination results'; önceki ve öngörülen notlar, kişisel ifade ve referans birlikte değerlendirilir. EPQ (Extended Project Qualification) teklif koşuluna girmez ama kişisel ifadede belirtilmesi teşvik ediliyor. Mitigating circumstances (olumsuz koşullar) referans mektubunda belirtilmeli. Computer Science bölümüne yalnız bir ders için başvurulmalı.",
+    "portfolio_or_maker_supplement": "Yalnız BA Architecture için: dijital portfolyo zorunlu (450 kelimelik açıklama + kendi işlerinden 10-12 görsel; sorular: msa.portfolios@manchester.ac.uk). Diğer inceleme programlarında portfolyo/yazılı eser yok; Mechanical'te her yıl tasarım projesi ve atölye uygulaması eğitimin parçası (başvuru şartı değil).",
+    "required_documents_checklist": [
+      "UCAS başvurusu (son tarih 13 Ocak 2027 18:00 GMT) + 1 akademik referans + kişisel ifadesi",
+      "Türk Lise Diploması rotası: 11-12. sınıf transkripti (okulun Manchester'ın onaylı özel liseler listesinde olduğunu teyit edin: jamie.vegad@manchester.ac.uk)",
+      "AP rotası: College Board AP sonuçları (bölümün istediği kombinasyon; örn. mühendislikte Calculus BC + Physics + bir AP, 5,5,5)",
+      "ABD lise diplomalılar: diploma + GPA ve AP sonuçları",
+      "İngilizce yeterlilik kanıtı (IELTS 6.0-7.0 aralığı programa göre; geçerlilik 2 yıl)",
+      "BA Architecture için dijital portfolyo",
+      "Vize: Öğrenci vizesi (CAS); Materials gibi bazı programlarda ATAS clearance gerekebilir",
+      "Burs için: teklif sonrası çevrimiçi Global Futures başvuru formu (6 Nisan 2027'ye kadar)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/28 uluslararası ücretler: Computer Science (G400, G405, GG14) £39,700/yıl; Mechanical Engineering (H300, H303, H301), Electrical and Electronic Engineering (H600, H605), Mechatronic Engineering (HH36, HHH6) £37,500/yıl; Materials Science and Engineering (BSc, MEng) ve Fashion Product Innovation £41,900/yıl; BA Architecture £33,000/yıl; Biomedical Sciences, Biochemistry, Genetics, Biology £38,000/yıl. Sonraki akademik yıllarda üniversite öğrenim ücretini yılda en fazla %7 artırma hakkını saklı tutuyor.",
+    "annual_tuition_eu": "AB vatandaşları için ayrı ücret yok; uluslararası ücret geçerli. Karşılaştırma için Home (İngiltere) ücreti 2027/28'de £10,050.",
+    "estimated_annual_living_cost": "Manchester'ın resmi tahmini (lisans, 2026/7, 41 haftalık akademik yılı): toplam £14,840 (kendi yemeğini yapan yurtla £15,030); aylık £1,484 (£1,503). Dağılım: market £2,500; takeaway £510; ulaşım £700; sosyalleşme £1,100; telefon £350; kıyafet £420; sağlık ve iyi oluş £250; ders materyalleri £210; tatil/etkinlik £340; hediyeler £180; aileye maddi destek £180; kendi yemeğini yapan üniversite yurdu £8,100 (yıllık aralık £4,853 - £12,096).",
+    "visa_blocked_account_or_proof": "Manchester Student Immigration Team rehberi (Kasım 2026): ilk yıl öğrenim ücreti + bakım (maintenance) tutarı; Londra dışı (Manchester) için ayda £1,203, en fazla 9 ay = £10,827. Para en az 28 ardışık gün boyunca kendi veya ebeveyn hesabında tutulmalı; banka dekontu başvurudan en fazla 31 gün önce tarihli olmalı; üniversite yurdu için ödeme yapıldıysa bakım tutarından en fazla £1,570 düşülebiliyor. Ebeveyn hesabı kullanılırsa onam mektubu + doğum belgesi (veya resmi vasilik belgesi) gerekir. Aile üyeleri (dependant) için ayda £680 (9 ay £6,120).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Global Futures Scholarships 2027 (lisans, Türkiye)",
+        "coverage": "Liyakat esaslı kısmi burs: yılda £12,000, 3 yıl toplam £36,000; yayımlanan uluslararası öğrenim ücretinden indirim olarak verilir. 2027 girişi için toplam 350'den fazla ödül, toplam değer £6 milyon üzeri (lisans + yüksek lisans, tüm ülkeler).",
+        "criteria": "Türkiye'de ikamet eden (son üç yılda ağırlıklı olarak Türkiye'de yaşamış olmak; yalnız full-time eğitim için bulunulan ülke ikamet sayılmıyor) uluslararası ücret ödeyen, kendi finansmanıyla öğrenim gören (sponsorlu olmayan) öğrenciler; 2027'de doğrudan 1. sınıf girişi için tam zamanlı kampüs içi lisans teklifi; başvuru yeterliliği olarak A-level, IB veya AP (American Diploma) - Türk Lise Diploması tek başına bu listede yok. Seçim akademik mükemmellik, öngörülen ve alınan notlar ve çevrimiçi form yanıtlarına dayalı; devam şartı her yıl sınav ve değerlendirmelerde %60. Uygun olmayanlar: Tıp (MBChB), Diş (BDS), Mimarlık, entegre foundation yılı, daha önce İngiltere'de eğitim almışlar, sponsorlu öğrenciler.",
+        "deadline": "Başvuru formu akademik teklif verildikten sonra uygun adaylara Aralık 2026'dan kapanış tarihine kadar otomatik olarak e-postayla gönderilir; son tarihler başvuruda kullanılan yeterliliğe (A-level/IB/AP) göre değişir; form son tarihi 6 Nisan 2027; Manchester'ın UCAS'ta firm seçilmesi gereken tarih 24 Mayıs 2027; sonuç bildirimi 10 Mayıs 2027."
+      }
+    ],
+    "need_blind_for_internationals": "UNVERIFIED - Manchester'ın uluslararası başvurularda need-blind olup olmadığı resmi sayfalarda açıkça belirtilmedi",
+    "notes": "IMechE, akredite mühendislik derecesine başlayacak öğrenciler için burslar sunuyor. Global Futures her teklif sahibine otomatik verilmiyor; başvuru formu ve akademik liyakat şartı var. 4 yıllık MEng programlarında bursun 4. yıl için devam edip etmediği sayfada belirtilmiyor (3 yıl için tanımlı)."
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "Department of Computer Science (School of Engineering): BSc Computer Science (G400, 3 yıl), Computer Science with Industrial Experience (G405, 4 yıl), Computer Science and Mathematics (GG14). A*AA (Maths A* + fen); giriş sınavı ve mülakat yok; IELTS 6.5 (alt beceriler 6.5). QS Subject 2026 sıralaması bu turda teyit edilmedi. Lise Diploması rotası: %87 + 12. sınıf Matematik %87 + fen %85 (onaylı okul); AP rotası Calculus AB/BC + Physics veya CS + bir AP (5,5,5).",
+    "core_engineering": "Mechanical Engineering BEng/MEng (H300/H303; MEng with Industrial Experience H301), Electrical and Electronic Engineering BEng/MEng (H600/H605), Mechatronic Engineering BEng/MEng (HH36/HHH6 - robotik/otomasyon en yakın seçenek), Materials Science and Engineering BSc/MEng (J500/J501), ayrıca Aerospace, Chemical, Civil, Structural. Mechanical A*A*A, EEE/Mechatronic A*AA, Materials AAA; IMechE/IET/IOM3 akreditasyonları; £400m'lik Home of Engineering and Materials; Mechanical QS 2026 İngiltere #4. Lise Diploması eşikleri bölüm bazında %87-%90.",
+    "design_3d_modeling": "Manchester'da ürün/endüstriyel tasarım mühendisliği lisansı yok. En yakın programlar: BSc Fashion Product Innovation (3M93; kumaş/giyim inovasyonu, CAD, body scanning, parametrik kalıp, sanal deneme; AAB; IELTS 6.0) ve BA Architecture (K100; AAA; dijital portfolyo; RIBA). Mühendislik programlarında her yıl tasarım projeleri ve atölye çalışması var (Mechanical: Design 1, Introduction to Computer Aided Engineering dersleri).",
+    "biomedical_bioeng": "Manchester'da Biomedical Engineering / Bioengineering lisans programı 2027 listesinde YOK (A-Z ders listesi kontrol edildi). En yakın alternatif Biomedical Sciences BSc/MSci (B940/6A12; fizyoloji, farmakoloji, nörobilim, hücre biyolojisi, genetik, immünoloji) - tıbbi cihaz/biyomekanik mühendisliği değil, biyomedikal araştırma bilimi. Biyomühendislik hedefi için lisans sonrası yüksek lisans köprüsü düşünülebilir (bu turda incelenmedi).",
+    "molecular_compbio": "School of Biological Sciences: Biochemistry BSc/MSci (C700/2C13; genetik mühendisliği ve moleküler biyoloji içerikli), Genetics BSc/MSci (C400/6V14), Biology BSc (C100), ayrıca Biotechnology, Life Sciences, Microbiology, Neuroscience, Pharmacology, Zoology programları. AAB (çekirdek fenlerden ikisi; Biochemistry'de Chemistry + bir fen AB); IELTS 6.5/6.5. Ayrı 'Molecular Biology' veya biyoinformatik lisansı yok."
+  },
+  "general_notes": {
+    "advantages": [
+      "UCL ve Edinburgh'ın aksine Türk Lise Diploması'nı doğrudan kabul ediyor: onaylı özel liseler listesindeki okuldan 11-12. sınıf ortalaması ve 12. sınıf ders notlarıyla (AP'siz) giriş mümkün - Mechanical için %90 + Matematik/Fizik %87, CS/EEE için %87 + Matematik %87 + fen %85",
+      "Giriş sınavı yok (ESAT/TMUA/TARA kullanılmıyor), mülakat yok (Mechanical, CS, Fashion); seçim notlar + kişisel ifade + referans üzerinden",
+      "5 alanın 4'ünde güçlü programlar: CS, Makine/EEE/Mekatronik/Malzeme, Biyokimya/Genetik; ürün tasarımı için Fashion Product Innovation ve Mimarlık",
+      "Harçlar UCL'den düşük: mühendislik £37,500, CS £39,700 (2027/28); yaşam maliyeti tahmini £14,840 (41 hafta)",
+      "Global Futures Scholarships ile Türkiye'de ikamet eden öğrencilere yılda £12,000 (3 yıl £36,000) öğrenim ücreti indirimi; A-level/IB/AP ile başvuranlar uygun",
+      "Mühendislikte yerleştirme yılı seçenekleri (Mechanical/EEE/Mechatronic with Industrial Experience) ve ücretli staj; Materials'ta sanayi yılı",
+      "QS 2026 genel #35; Mechanical Engineering QS Subject 2026 İngiltere #4"
+    ],
+    "risks_and_traps": [
+      "Türk Lise Diploması rotası okulun Manchester'ın 'onaylı özel liseler listesinde' olmasına bağlı; Robert Kolej'in listede olup olmadığı resmi sayfada yayımlanmıyor (ülke müdürü Jamie Vegad'dan teyit edilmeli). Listede olmayan okuldan gelenler Mechanical/EEE/CS/Materials/Fashion'da AP olmadan doğrudan girişte değerlendirilmiyor (foundation year)",
+      "Bölüm bazlı Lise Diploması eşikleri genel tablodan yüksek ve 12. sınıf ders notlarına kota koyuyor: Mechanical %90 + 12. sınıf Matematik ve Fizik %87; CS/EEE %87 + Matematik %87 + fen %85. Ortalama yalnız 11-12. sınıflardan hesaplanıyor; L11-L12 notları belirleyici",
+      "AP rotasında bölüm farkları tuzak: Mechanical, Aerospace, Civil, Chemical ve Materials'ta AP Calculus BC zorunlu (AB hariç) ve Physics 1 hariç; EEE'de Calculus AB yalnız AP Physics C ile geçerli; CS'de AB veya BC kabul. AP Seminar / AP Research'ün 'bir diğer AP' olarak sayılıp sayılmayacağı resmi sayfalarda açıklanmıyor. Öğrencinin L10'da haftada 2 saat AP Seminar dersini alması ve henüz AP sınav puanı olmaması nedeniyle gerekiyorsa 3 AP'lik kota Seminar/Research'ten bağımsız planlanmalı. L10'da AP Chemistry haftada 5 saat ders olarak alınıyor; bunlar AP sınav puanı değil, sınavlar Mayıs 2027'de planlanıyor",
+      "Lise Diploması tek başına Global Futures Scholarship başvuru yeterliliği sağlamıyor (A-level, IB veya AP şartı); burs hedefleniyorsa AP'ler L11-L12'de eklenmeli",
+      "Biyosibilimler (Biomedical Sciences, Biochemistry, Genetics, Biology) bölüm ülke sayfası Eylül 2026 girişi için ve Lise Diploması için net yüzde vermiyor ('değerlendirilebilir'); AP rotası 5,5,4 (iki fen dahil). Güncel teyit gerekli",
+      "Bu üniversitede Biomedical Engineering, ürün/endüstriyel tasarım mühendisliği, Molecular Biology ve biyoinformatik lisansları yok; hedef alanlar için alternatif program veya başka üniversiteler gerekir",
+      "İngilizce eşikleri programa göre farklı ve bazıları yüksek: EEE/Mechatronic IELTS 7.0 (Writing 7.0); CS, Mechanical, Biyobilimler 6.5 (alt beceriler 6.5); Materials 6.5/6.0; Fashion 6.0. Robert Kolej'in İngilizce öğretim dili otomatik muafiyet sağlamıyor; IELTS Online/Home kabul edilmiyor",
+      "Computer Science bölümüne yılda yalnız bir başvuru; Türk Diploması tüm Mathematics dersleri ile Tıp, Diş ve BSc Economics'te kabul edilmiyor (Computer Science and Mathematics kapsamı teyit edilmeli)",
+      "Yeterliliklerin girişten önceki 2 yıl (mühendislik/CS) veya 3 yıl (biyobilimler) içinde alınmış olması bekleniyor",
+      "Harçlar sonraki yıllarda yılda en fazla %7 artabilir (UCL'deki cohort garantisi yok)",
+      "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döneminde (2029 civarı) tarihler, ücretler ve eşikler resmi siteden güncellenmeli"
+    ],
+    "rk_l11_l12_course_advice": "Beş alana eşit mesafede kalmak için: (1) L10'da AP Chemistry haftada 5 saat ve AP Seminar haftada 2 saat ders olarak alınıyor; bunlar AP sınav puanı değil, Mayıs 2027 sınavları hedeftir. (2) Manchester'de Lise Diploması rotası tamamen 11-12. sınıf notlarına dayanıyor: özellikle 12. sınıf Matematik ile bölümün istediği fen dersinde (Physics/Chemistry/Biology) %85-%87 bandını korumak en az AP kadar önemli; okulun onaylı listede olduğunu L11'de teyit et. (3) AP rotasını ve burs uygunluğunu açık tutmak için mühendislik hedefinde AP Calculus BC (AB değil) + AP Physics 2 veya Physics C: Mechanics + bir AP, hepsi 5; CS hedefinde AP Calculus (AB veya BC) + AP Physics veya Computer Science + bir AP, hepsi 5; biyobilimlerde iki fen dahil 3 AP 5,5,4. L10'daki AP Chemistry'den hedeflenen 5 'bir diğer AP' / fen AP'si olarak kullanılabilir; Seminar'ın sayılıp sayılmayacağı belirsiz olduğu için ona güvenme. (4) Yeterliliklerin girişten son 2 yıl içinde alınması kuralı AP'leri L11-L12'ye yerleştirmeyi gerektirir. (5) İngilizce: EEE/Mechatronic hedefi varsa IELTS 7.0 (Writing 7.0), diğerlerinde 6.5 hedefle. (6) Mühendislikte tasarım ilgisini Mechanical'in yıllık tasarım projeleri ve atölye uygulaması, Mechatronic'in robotik/otomasyon içeriği karşılar; ürün tasarımı içinse Fashion Product Innovation veya Mimarlık (portfolyo) seçenekleri sınırlı. (7) Biyomühendislik ve biyoinformatik Manchester'de lisans düzeyinde yok; bu ilgi için Biomedical Sciences / Biochemistry lisansı + yüksek lisans köprüsü ya da ilgili lisansı olan başka üniversiteler düşünülmeli."
+  },
+  "verification_gaps": [
+    "Robert Kolej'in Manchester'ın 'onaylı özel liseler listesi'nde olup olmadığı resmi sayfada yayımlanmıyor; Lise Diploması ile doğrudan giriş tamamen buna bağlı (ülke müdürü Jamie Vegad: jamie.vegad@manchester.ac.uk)",
+    "AP Seminar ve AP Research'ün (AP Capstone) Manchester'da AP kotasına sayılıp sayılmadığı resmi sayfalarda açıklanmıyor (UNVERIFIED)",
+    "Materials ve Fashion bölüm ülke şartları sayfası Eylül 2026 girişi için; Materials'ta Lise Diploması + AP rotasında yalnız BSc satırı yayımlanmış, MEng için ayrık satır yok (UNVERIFIED)",
+    "Biosciences (Biomedical Sciences, Biochemistry, Genetics, Biology) uluslararası sayfası Eylül 2026 girişi için ve Lise Diploması için net yüzde eşiği vermiyor ('değerlendirilebilir'); güncel 2027 kuralları ug.biosciences@manchester.ac.uk'dan teyit edilmeli",
+    "Chemical Engineering bölüm ülke şartları sayfası Eylül 2026 girişi için yayımlanmış",
+    "Bölüm ülke şartı sayfalarında okul tipi ve ABD dışında ABD müfredatıyla okuyan öğrencilerin durumu (ör. ABD lise diplomasi olmadan AP ile başvuru) açıkça belirtilmiyor",
+    "BA Architecture için Lise Diploması/AP bölüm bazlı şartı yayımlanmamış; portfolyo teslim tarihi bu turda incelenmedi",
+    "Computer Science and Mathematics (GG14) programının 'tüm Mathematics kursları' hariç tutma kuralı kapsamında olup olmadığı belirtilmiyor",
+    "AP puanlarıyla kredi/ders muafiyeti hakkında resmi bilgi bulunamadı (UNVERIFIED)",
+    "QS Subject 2026 sıralamaları yalnız Mechanical Engineering için teyit edildi; CS, Malzeme ve Biyobilimler için teyit edilmedi (UNVERIFIED)",
+    "Global Futures Scholarship'in 4 yıllık MEng/MSci programlarında 4. yıl için devam edip etmediği sayfada belirtilmiyor (3 yıl için tanımlı)",
+    "Manchester'ın uluslararası başvurularda need-blind olup olmadığı resmi sayfalarda belirtilmedi (UNVERIFIED)",
+    "Student visa başvuru ücreti ve Immigration Health Surcharge tutatları Manchester sayfalarında verilmiyor (resmi UKVI sayfasından kontrol edilmeli)",
+    "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru dönemi (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.manchester.ac.uk/study/international/country-specific-information/turkiye/",
+    "https://www.manchester.ac.uk/study/international/country-specific-information/usa/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/basic/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/json/",
+    "https://www.cs.manchester.ac.uk/study/international-students/country-specific-information/",
+    "https://www.se.manchester.ac.uk/study/undergraduate/mechanical-engineering/country-entry-requirements/",
+    "https://www.se.manchester.ac.uk/study/undergraduate/electrical-and-electronic-engineering/country-entry-requirements/",
+    "https://www.se.manchester.ac.uk/study/undergraduate/aerospace-engineering/country-entry-requirements/",
+    "https://www.se.manchester.ac.uk/study/undergraduate/chemical-engineering/country-entry-requirements/",
+    "https://www.se.manchester.ac.uk/study/undergraduate/civil-engineering/country-entry-requirements/",
+    "https://www.materials.manchester.ac.uk/study/international-students/country-specific-information/",
+    "https://www.materials.manchester.ac.uk/study/international-students/country-specific-information/?audience=fashion",
+    "https://www.bmh.manchester.ac.uk/study/biosciences/international/",
+    "https://www.manchester.ac.uk/study/international/admissions/language-requirements/",
+    "https://www.manchester.ac.uk/study/undergraduate/applying/how-to-apply/",
+    "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/global-futures-scholarship/",
+    "https://www.manchester.ac.uk/study/undergraduate/fees-and-funding/cost-of-living/",
+    "https://www.manchester.ac.uk/study/international/admissions/visa-guidance/",
+    "https://documents.manchester.ac.uk/display.aspx?DocID=28713",
+    "https://www.manchester.ac.uk/about/news/university-of-manchester-in-top-40-in-qs-world-university-rankings-2027/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00559/bsc-computer-science-with-industrial-experience/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00558/bsc-computer-science-and-mathematics/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03921/meng-mechanical-engineering/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03389/beng-mechanical-engineering/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03919/meng-mechanical-engineering-with-industrial-experience/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03894/meng-electrical-and-electronic-engineering/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03363/beng-electrical-and-electronic-engineering/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03927/meng-mechatronic-engineering/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03394/beng-mechatronic-engineering/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/09895/meng-materials-science-and-engineering/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/09894/bsc-materials-science-and-engineering/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/21522/bsc-fashion-product-innovation/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00178/ba-architecture/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00532/bsc-biomedical-sciences/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/10112/msci-biomedical-sciences/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00521/bsc-biochemistry/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/10110/msci-biochemistry/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00571/bsc-genetics/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/10120/msci-genetics/",
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00524/bsc-biology/"
+  ],
+  "verified_date": "2026-12-16"
+}

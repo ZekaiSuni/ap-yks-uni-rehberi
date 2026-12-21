@@ -1,0 +1,168 @@
+{
+  "id": "eu_karolinska",
+  "university_name": "Karolinska Institutet",
+  "country": "İsveç",
+  "region": "EU",
+  "official_domain": "ki.se",
+  "academic_year_checked": "2026/2027 (2027 güz başvurusu: 1. tur 16 Ekim 2026-15 Ocak 2027; kontrol tarihi 2026-12-17)",
+  "qs_2026_overall": "QS genel sıralamasında yer almıyor (tek fakülteli uzman tıp üniversitesi olduğu için QS genel tablosuna dahil edilmiyor - KI resmi açıklaması)",
+  "qs_2026_engineering_or_subject": "QS by Subject 2026 (KI resmi açıklaması): Life Sciences and Medicine (geniş alan) #11 dünya, Medicine #10, Pharmacy & Pharmacology #15, Dentistry #1, Nursing #16",
+  "programs": [
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Bachelor's Programme in Biomedicine",
+      "ucas_or_program_code": "KI-D7000 (1. tur) / KI-D8000 (2. tur)",
+      "degree_type": "Bachelor of Medical Science with a Major in Biomedicine (180 ECTS, 3 yıl)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "KI'nin İngilizce tek lisans programı (Solna kampüsü); öğretim dili İngilizce; klinik hasta bakımı değil araştırma odaklı biyotıp eğitimi: insan vücudunun biyolojisi/patolojisi, kanser-kalp-damar-alerji-enfeksiyon-demans gibi büyük hastalıkların moleküler mekanizmaları, tanı ve tedavi temelleri; ön cephe biyomedikal araştırmayla iç içe laboratuvar/seminer/proje eğitimi",
+        "Seçim 1. turda üst ortaöğretim yeterliliklerine (merit rating - grade tariff) göre yapılıyor; 2. turda notlar (%66) + Högskoleprovet (%34) oranıyla. Tasviye/motivasyon mektuplaı bu turda belirtilmiyor (seçim not temelli)",
+        "Program içeriği örneği (1. dönem): Introduction to Biomedical Science (6 kr), General and Organic Chemistry (12 kr), Cell/Stem Cell and Developmental Biology (12 kr) - moleküler/hücresel Ar-Ge ağırlıklı, klinik hasta teması yok"
+      ],
+      "official_program_url": "https://education.ki.se/bachelors-masters-studies/programmes-and-courses/bachelors-programme-in-biomedicine"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Bachelor's Programme in Biomedicine (moleküler/biyoinformatik içeriğiyle)",
+      "ucas_or_program_code": "KI-D7000 / KI-D8000",
+      "degree_type": "Bachelor of Medical Science with a Major in Biomedicine (180 ECTS, 3 yıl)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Aynı programın moleküler odağı: hücre/kök hücre/gelişimsel biyoloji, genel ve organik kimya, kanser ve diğer hastalıkların moleküler mekanizmaları; bağımsız biyoinformatik başlıklı lisans yok ancak biyomedikal master'lara (Biomedicine, Toxicology, Bioentrepreneurship) ve Karolinska'nın araştırma ekosistemine doğrudan kapı",
+        "Özel uygunluk şartları (1. ve 2. tur aynı): genel uygunluk (yabancı diplomada İsveççe şartından muaf) + Biology 2 + Chemistry 2 + Mathematics 4 veya Mathematics D (yeni adlarıyla Biology/Chemistry level 2, Mathematics Further level 2) + English 6/level 2 veya eşdeğerleri. Değerlendirmeyi KI değil University Admissions (UHR ülke el kitaplarına göre) yapıyor"
+      ],
+      "official_program_url": "https://education.ki.se/bachelors-masters-studies/programmes-and-courses/bachelors-programme-in-biomedicine"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_subject_equivalences (University Admissions Türkiye talimatı: Lise/Lisesi Diplomasi, Anadolu Lisesi Diplomasi vb. genel giriş şartını karşılıyor; diploma + final transkript sunulmalı ve eğitim verildiği ülkede yükseköğretime giriş hakkı vermeli. Programa özgü Biology 2/Chemistry 2/Mathematics 4 eşdeğerlikleri UHR ülke el kitaplarına göre University Admissions tarafından değerlendiriliyor)",
+    "requires_yks_placement": "hayır (University Admissions Türkiye sayfasında YKS şartı tanımlanmıyor; genel uygunluk diploma+transkript, özel uygunluk ders eşdeğerlikleri üzerinden)",
+    "requires_foundation_or_studienkolleg": "UNVERIFIED - eksik derslerin İsveç'te tamamlanması (Komvux yetişkin eğitimi) genel İsveç pratiğinde mümkün olmakla birlikte bu turda KI/UA sayfalarında Türkiye'ye özgü tamamlayıcı yol olarak belgelenmedi; Türkiye'de lise dersleriyle karşılamak esas yol",
+    "minimum_gpa_percent": null,
+    "details": "1. tur yalnızca tamamlanmış üst ortaöğretim sahiplerine açık (non-EU ve EU/EEA vatandaşları); oturum izni gerekiyorsa bu turdan başvurulmalı. 2. turda seçim not (%66) + Högskoleprovet (%34). Öğrenci bağlamı: RC yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) - başvuru Türkiye ülke talimatından yapılır; ders eşdeğerlikleri transkriptle kanıtlanmalı."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional_for_subject_equivalence_via_university_admissions (University Admissions ABD tablosu (2024 sonrası diplomalar, Autumn 2026+ başvuruları için): Biologi 2 = AP Biology; Kemi 2 = AP Chemistry + önceki yıllardan Biology ve Chemistry; Fysik 2 = AP Physics 2 veya AP Physics 1 + Physics C: E&M veya Physics C: E&M + Mechanics; Matematik 4 = AP Calculus AB veya BC veya Calculus+Pre-calculus; AP derslerinde minimum not 3. Bu tablo ABD diploması içindir; Türk diploması + AP kombinasyonunda AP derslerinin eşdeğerlik sayılıp sayılmayacağı ülke el kitabına göre vaka bazlı değerlendirilir - UNVERIFIED garanti yok)",
+    "min_ap_count": "AP kotası yok (ders bazlı eşdeğerlik)",
+    "min_ap_scores": "ABD tablosunda AP dersleri için minimum 3",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["Bağımsız CS lisansı yok (bkz. fit_by_field)"],
+      "core_engineering": ["Bağımsız mühendislik lisansı yok"],
+      "design_3d_modeling": ["Bağımsız tasarım lisansı yok"],
+      "biomedical_bioeng": ["Biology 2 eşdeğeri (AP Biology ≥3 ABD tablosunda), Chemistry 2 eşdeğeri (AP Chemistry ≥3 + önceki biyoloji/kimya), Mathematics 4 eşdeğeri (AP Calculus AB veya BC ≥3)"],
+      "molecular_compbio": ["Aynı ders eşdeğerlikleri (programın kendisi moleküler odaklı)"]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (haftada 2 saat ders yükü) bu eşdeğerlik tablosunda geçmiyor ve Biology/Chemistry/Mathematics şartlarını karşılamıyor. AP Chemistry (haftada 5 saat ders yükü) öğrencinin L10 dersidir, puan değildir (sınavlar Mayıs 2027): ≥3 alınırsa ABD tablosundaki Chemistry 2 eşdeğerliğine (önceki biyoloji/kimya şartıyla birlikte) Türk diploması yanında destekleyici kanıt olabilir ancak eşdeğerlik kararı University Admissions'ındır (UNVERIFIED). L9 sonrası Biyoloji açığını kapatmanın en güvenli yolu L11-L12'de RC'de biyoloji dersi almak (veya AP Biology sınavını ek kanıt olarak sunmak)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UNVERIFIED - KI sayfalarında AP ile kredi muafiyetine dair bu turda bilgi bulunamadı"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "KI lisans kabulünde SAT/ACT tanımlı yol değil (seçim üst ortaöğretim notlarına göre; 2. turda Högskoleprovet (İsveç Yetenek Sınavı) %34 ağırlıkla kullanılıyor ancak yabancı diploma sahipleri için pratikte 1. tur not seçiminden başvurmak esas)",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Högskoleprovet (Swedish Scholastic Aptitude Test) - yalnızca 2. tur seçiminde",
+        "modules_or_topics": "2. tur seçimi: üst ortaöğretim yeterlilikleri %66 + Högskoleprovet sonucu %34. 1. turda seçim yalnızca yeterlilik notlarına (grade tariff/merit rating) göre",
+        "test_dates": "Högskoleprovet yılda iki kez yapılıyor (kesin tarihler UHR/antagning.se üzerinden - UNVERIFIED)",
+        "applies_to_programs": "Bachelor's Programme in Biomedicine (2. tur)"
+      }
+    ],
+    "interview_required": "Hayır - seçim not temelli (1. turda yalnızca yeterlilik notları); mülakat şartı sayfalarda geçmiyor"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "English 6/Level 2 eşdeğeri: IELTS Academic overall ≥6.5 (bölüm başına min 5.5) VEYA TOEFL iBT ≥90 (yazma ≥20; 20 Ocak 2026 öncesi) / yeni ölçekte total 4.5 (bölüm min 4) (21 Ocak 2026 sonrası) VEYA University Admissions'ın kabul ettiği diğer testler/kanıtlar (TRF çevrimiçi doğrulama ile; MyBest kabul edilmiyor)",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "İngilizce programda İsveççe şartı yok (yabancı diploma sahipleri İsveççe genel uygunluk şartından muaf); ücret ödeyen öğrencilere ücretsiz İsveççe kursu sunuluyor",
+    "notes": "Türkiye ülke talimatı açık: 'Upper secondary studies completed in this country do not meet the English requirement... Even if you studied English at your upper secondary school, it is not enough' - RC İngilizce eğitimi İsveç'te muafiyet sağlamıyor, IELTS/TOEFL sertifikası zorunlu. Eşikler English 6 için IELTS 6.5/TOEFL 90'dır."
+  },
+  "application_process": {
+    "portal": "University Admissions (universityadmissions.se) - İsveç'in merkezi başvuru portalı; KI başvurusu da buradan yapılıyor",
+    "deadlines": [
+      { "round": "1. tur (Non-EU + EU/EEA, tamamlanmış üst ortaöğretim sahipleri için; oturum izni gerekiyorsa bu turdan başvurulmalı)", "date": "16 Ekim 2026-15 Ocak 2027 başvuru dönemi; destek belgeleri 1 Şubat 2027'ye kadar", "note": "2027 güz başlangıcı için; seçim yalnızca yeterlilik notlarına göre" },
+      { "round": "2. tur", "date": "15 Mart açıldı - 15 Nisan kapanış (2026 döngüsü örneği: 15 Nisan 2026); belgeler 21 Haziran (bazı sistemlerde 5 Temmuz); sonuçlar 9 Temmuz", "note": "Seçim not %66 + Högskoleprovet %34" },
+      { "round": "Başvuru ücreti", "date": "SEK 900 (Non-EU/EEA vatandaşları; EU/EEA/İsviçre vatandaşları muaf ancak vatandaşlık kanıtı sunuyor)", "note": "Tüm başvurular için tek ücret (başvurulan program sayısına göre değişmiyor - University Admissions genel ücreti)" }
+    ],
+    "reference_letters_count": "Yok - seçim not temelli; referans mektubu istenmiyor (1. turda yalnızca yeterlilik notları)",
+    "essays_or_personal_statement": "Yok - seçim not temelli",
+    "portfolio_or_maker_supplement": "Yok - portfolyo şartı tanımlı değil",
+    "required_documents_checklist": [
+      "University Admissions başvurusu (1. tur: 15 Ocak'a kadar; destek belgeleri 1 Şubat'a kadar ulaşmış olmalı)",
+      "Lise diploması (Lise/Lisesi/Anadolu Lisesi Diplomasi vb.) + final transkript - orijinal dilde + resmi İngilizce/İsveççe çeviri (okul İngilizce belge verirse genellikle kabul; isim/doğum tarihi tüm belgelerde aynı)",
+      "Ders eşdeğerlik kanıtları: Biology 2 / Chemistry 2 / Mathematics 4 veya Further 2 düzeyinde dersler (transkriptte ders içerikleri; eksik varsa AP belgeleri/ek ders kanıtları destekleyici olarak eklenebiliyor ancak eşdeğerlik kararı University Admissions'ın)",
+      "İngilizce test belgesi (IELTS 6.5/5.5 veya TOEFL 90/yazma 20) - Türkiye muafiyeti yok",
+      "Pasaport kimlik sayfası; başvuru ücreti SEK 900 dekontu",
+      "Üniversite dersleri varsa belgeleri (özel uygunluklara yardımcı olabiliyor - UA Türkiye talimatı tavsiye ediyor)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "Biomedicine lisansı (2026/27 girişi): toplam SEK 540.000 (3 yıl; yılda SEK 180.000), ilk taksit SEK 90.000 (dönem başına taksit). Başvuru ücreti ayrıca SEK 900. Harç; öğretim, süpervizyon, tesis erişimi ve sınavları kapsıyor; FASplus acil sağlık sigortası ve yeni öğrencilere İsveççe kursu avantajları ücret ödeyen öğrencilere dahil",
+    "annual_tuition_eu": "EU/EEA ve İsviçre vatandaşları için eğitim ücretsiz (0 SEK - vatandaşlık belgelendirilmeli). T.C. vatandaşı Non-EU tarifesine tabi",
+    "estimated_annual_living_cost": "UNVERIFIED - KI sayfalarında bu turda Solna/Stockholm aylık yaşam maliyeti aralığı çıkarılmadı; Migrationsverket aylık geçim şartı (aşağıya bakınız) resmi alt sınırdır. Stockholm kiraları İsveç'in en yükseği arasında",
+    "visa_blocked_account_or_proof": "Migrationsverket (İsveç Göçmenlik Ajansı): öğrenci, izin süresince kendini geçindirdiğini kanıtlamalı - 2026 başvurularında aylık en az SEK 10.656 (2025'te 10.584); aile üyeleri için ek tutarlar (eş +4.440 SEK/ay, çocuk başına +2.664 SEK/ay). Kaynaklar banka varlıkları, burs, ülkeden hibe/kredi veya sponsorluk olabilir (birleştirilebilir); harç önceden ödenmişse belgesi sunulmalı. Çalışma: 11 Haziran 2026 sonrası verilen izinlerde lisans/master öğrencileri haftada en fazla 15 saat çalışabiliyor",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "KI lisans bursu YOK",
+        "coverage": "KI resmi açıklaması: 'KI does not offer any scholarships for studies on bachelor's level or for EU-citizens/non-fee paying students.'",
+        "criteria": "-",
+        "deadline": "-"
+      },
+      {
+        "name": "Swedish Institute ve KI Global Master's Scholarship (yalnızca master düzeyi)",
+        "coverage": "SI Global Professionals: ücret ödeyen master öğrencilerine tam burs (harç + aylık ödenek + yol hibesi; 2026'da KI'ye 8 bursiyer geldi, 2027 girişinde tüm global master programları uygun - Erasmus Mundus hariç). KI Global Master's Scholarship master düzeyinde harç bursu. Lisans düzeyi için bu burslar geçerli değil",
+        "criteria": "Master kabulü + liyakat/ülke uygunluğu (program sayfalarında)",
+        "deadline": "Master başvuru takvimine bağlı (lisans için uygulanamaz)"
+      }
+    ],
+    "need_blind_for_internationals": "hayır (seçim not temelli; lisans bursu yok)"
+  },
+  "masters_bridge_note": "Biomedicine lisansı; KI master programlarına (Biomedicine, Toxicology, Bioentrepreneurship, Biostatistics and Data Science, Public Health vb.) doğrudan hazırlıyor. Master aşamasında Swedish Institute ve KI Global Master's Scholarship gibi tam/kısmi burslar mevcut. Lisans aşamasında burs yok; harç SEK 180.000/yıl (540.000 toplam) bütçelenmeli.",
+  "fit_by_field": {
+    "cs_software": "Bağımsız bilgisayar bilimi lisansı yok (KI tek fakülteli tıp üniversitesi); hesaplama tarafı 1. tur biyomedikal müfredatı ve master'daki Biostatistics and Data Science gibi programlarla takip ediliyor.",
+    "core_engineering": "Bağımsız mühendislik lisansı yok; biyomedikal mühendisliği kesişimi Biomedicine içindeki tıbbi cihaz/biyoteknoloji içerikleriyle (master'larda Medical Biotechnology hatları) temsil ediliyor.",
+    "design_3d_modeling": "Bu üniversitede bu alanda İngilizce lisans yok. Bağımsız tasarım lisansı yok; odak tamamen biyotıp araştırma eğitimi.",
+    "biomedical_bioeng": "KI'nin ana gücü: Biomedicine lisansı (İngilizce) klinik hasta teması olmadan moleküler mekanizmalar, tanı/tedavi temelleri ve laboratuvar araştırması odaklı - öğrencinin profilindeki 'klinik tıp değil, Ar-Ge/veri/laboratuvar' tanımına birebir uyuyor.",
+    "molecular_compbio": "Programın çekirdeği moleküler: genel/organik kimya, hücre-kök hücre-gelişimsel biyoloji, kanser/kalp-damar/alerji/enfeksiyon/demans moleküler mekanizmaları; araştırma ortamında ön cephe laboratuvar çalışmaları. Ayrı 'biyoinformatik' başlıklı lisans yok ancak moleküler biyoloji + veri tarafı master'larda (Biostatistics and Data Science) derinleşiyor."
+  },
+  "general_notes": {
+    "advantages": [
+      "Dünyanın önde gelen biyotıp araştırma üniversitesinde %100 İngilizce lisans: QS 2026'da Life Sciences & Medicine #11, Medicine #10 (genel sıralamada tek fakülteli olduğu için yer almıyor)",
+      "Klinik hasta bakımı olmadan moleküler Ar-Ge odağı: laboratuvar, seminer ve proje ağırlıklı eğitim, uluslararası partnerlerde dönem imkânı",
+      "Başvuru sade: seçim yalnızca lise notlarına göre (1. tur); motivasyon/tavsiye mektubu istenmiyor",
+      "Harç şeffaf: toplam SEK 540.000 (yılda 180.000 SEK); ücret ödeyenlere FASplus sigortası ve barınma desteği avantajları"
+    ],
+    "risks_and_traps": [
+      "Ders eşdeğerlikleri kritik: Biology 2 + Chemistry 2 + Mathematics 4 şartları RC transkriptiyle karşılanmalı. L9 sonrası biyoloji açığı varsa en güvenli yol L11-L12'de biyoloji dersi almak; AP Biology (≥3) ABD tablosunda Biologi 2 eşdeğeri sayılıyor ancak Türk diploması + AP kombinasyonunda University Admissions'ın kararı belirleyici (UNVERIFIED) - AP Chemistry (≥3) de Kemi 2 için önceki biyoloji/kimya şartıyla birlikte değerlendiriliyor",
+      "L10 AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) ders yüküdür, puan değildir (sınavlar Mayıs 2027): AP Seminar hiçbir eşdeğerlikte geçmiyor; AP Chemistry/Biology ancak ≥3 puanlarıyla ve transkript dersleriyle birlikte destekleyici kanıt olabilir",
+      "İngilizce muafiyeti yok: IELTS 6.5/TOEFL 90 sertifikası zorunlu (Türkiye, UA İngilizce muafiyet ülkeleri listesinde değil)",
+      "Lisans bursu yok: bütçe tamamen öğrenciye ait (yılda SEK 180.000 harç + Stockholm yaşamı); master bursları lisansa uygulanmıyor",
+      "1. turda tamamlanmış diploma şartı: son sınıf öğrencisi 1. turda tam başvuru sunamıyor (şartlı/tahmini not kabulü yok) - başvuru yılı mezuniyet sonrası 15 Ocak turuna denk getirilmeli; oturum izni için de 1. tur gerekli",
+      "Seçim not rekabeti: 1. tur yalnızca yeterlilik notlarına göre - RC ortalamasının İsveç merit tariff'ine çevrimi belirleyici olacak"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) Biyoloji açığını kapat: L11-L12'de biyoloji dersi almayı planla (seçmeli olarak) - Biology 2 eşdeğerliği için transkript kaydı en güvenli kanıt. AP Biology alıyorsan ≥3 hedefle ve sınav sonucunu dosyaya ek kanıt olarak sunmayı planla (eşdeğerlik University Admissions kararına bağlı). AP Chemistry (L10, 5 sa/hafta ders yükü; sınav Mayıs 2027) ≥3 ile Chemistry 2 desteği sağlayabilir ancak puan henüz yok - ders notlarıyla birlikte değerlendirilecek. AP Seminar (2 sa/hafta) bu eşdeğerliklerde sayılı değil. (2) Matematik: Mathematics 4 düzeyine karşılık gelen ileri matematik derslerini L11-L12'de önceliklendir (AP Calculus AB/BC içeriği hazırlık değeri taşır). (3) İngilizce: IELTS ≥6.5 (bölüm ≥5.5) veya TOEFL iBT ≥90 sertifikasını L11'de al; İsveç'te muafiyet görüşü yok. (4) Takvim: Başvuru 15 Ocak (1. tur, mezuniyet sonrası) - L12 mezuniyetini bu takvime göre planla; belgeler 1 Şubat'a kadar UA'ya ulaşmalı. (5) Maddi plan: SEK 180.000/yıl harç + Stockholm yaşam maliyeti (kira baskısı) + Migrationsverket geçim kanıtı (2026'da aylık SEK 10.656); lisans bursu olmadığını hesaba kat."
+  },
+  "verification_gaps": [
+    "QS genel sıralaması KI için yok (tek fakülteli): konu sıraları (Life Sciences & Medicine #11, Medicine #10) KI resmi sayfasından alındı",
+    "Türkiye'ye özgü Biology 2 / Chemistry 2 / Mathematics 4 eşdeğerlik tablosu University Admissions ülke el kitabında bu turda madde madde çıkarılamadı; ABD tablosundaki AP eşdeğerlikleri (AP Biology→Biologi 2, AP Chemistry→Kemi 2 + önceki dersler, AP Calculus AB/BC→Matematik 4) Türk diploması + AP kombinasyonuna uygulanabilirliği açısından UNVERIFIED",
+    "Migrationsverket 2027 tutarı henüz yayımlanmadı (2026: SEK 10.656/ay kullanıldı)",
+    "Stockholm/Solna güncel aylık yaşam maliyeti aralığı çıkarılmadı",
+    "Biomedicine 2. turda Högskoleprovet'in yabancı diploma sahipleri için fiili uygulanabilirliği (sinav dili İsveççe) ayrıca doğrulanmadı",
+    "2026/27 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://education.ki.se/bachelors-masters-studies/programmes-and-courses/bachelors-programme-in-biomedicine",
+    "https://education.ki.se/bachelors-masters-studies/apply/apply-for-a-bachelors-programme",
+    "https://education.ki.se/bachelors-masters-studies/tuition-fees",
+    "https://education.ki.se/bachelors-masters-studies/scholarships",
+    "https://ki.se/en/about/ranking-and-karolinska-institutet",
+    "https://universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/turkey",
+    "https://universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/united-states-of-america",
+    "https://www.migrationsverket.se/English/Private-individuals/Studying-in-Sweden/Higher-education/Residence-permit-for-studies-in-higher-education.html"
+  ],
+  "verified_date": "2026-12-17"
+}

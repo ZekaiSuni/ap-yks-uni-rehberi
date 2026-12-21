@@ -1,0 +1,250 @@
+{
+  "id": "eu_eth",
+  "university_name": "ETH Zurich",
+  "country": "İsviçre",
+  "region": "EU",
+  "official_domain": "ethz.ch",
+  "academic_year_checked": "2026/2027 (ETH Admission Requirements HS2026 ülke listesi + harç yönetmeliği 5 Aralık 2024; kontrol tarihi 2026-12-17). Yeni harç grupları HS 2025'ten itibaren geçerli.",
+  "qs_2026_overall": "#7 dünya (QS World University Rankings 2026; ETH basın açıklaması Haziran 2025 - üst üste üçüncü kez 7., kıta Avrupası'nda 1.)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED - QS by Subject 2026'da mühendislik/CS'e özgü sıralar bu turda resmi ETH sayfasından çıkarılmadı (ETH'nin 16 disiplinde ilk 10'da olduğu 2026 basın özetlerinde geçiyor ancak disiplin bazlı tam tablo çıkarılmadı)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science B.Sc. (Informatik)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (2. yıldan itibaren dersler giderek İngilizce)",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Öğretim dili başlangıçta Almanca; 2. yıldan itibaren dersler giderek artan oranda İngilizce (Department of Computer Science sayfası)",
+        "Kabul: İsviçre dışı diploma için ETH giriş sınavı yolu (bkz. turkish_diploma_policy); ayrıca Almanca C1 sertifikası 31 Mart'a kadar sunulmalı (pazarlık edilemez son tarih)",
+        "180 kredi; 1. yıl matematik ve elektrik mühendisliği temelleri + CS ana dersleri (sistemler/yazılım mühendisliği, bilgi işleme, teorik CS)"
+      ],
+      "official_program_url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes/engineering-sciences/computer-science.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering B.Sc. (Maschineningenieurwissenschaften)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (ilerleyen yıllarda bazı İngilizce dersler)",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "180 kredi; genel temel dersler: matematik, bilgisayar bilimi, kimya, fizik (program sayfası)",
+        "Giriş sınavı + Almanca C1 şartları tüm lisanslarda ortak (bkz. turkish_diploma_policy ve language_requirements)"
+      ],
+      "official_program_url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes/engineering-sciences/mechanical-engineering.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Science B.Sc. (Materialwissenschaft)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (ilerleyen yıllarda bazı İngilizce dersler)",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "ETH lisans kataloğunda Engineering Sciences altında listeleniyor (Materials Science); Almanca giriş şartı ortak",
+        "Program detayları (kredi/NC durumu) bu turda ayrıca çıkarılmadı (UNVERIFIED detay)"
+      ],
+      "official_program_url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering and Information Technology B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (ilerleyen yıllarda bazı İngilizce dersler)",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "ETH lisans kataloğunda Engineering Sciences altında listeleniyor; Almanca giriş şartı ortak"
+      ],
+      "official_program_url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes.html"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (ilerleyen yıllarda bazı İngilizce dersler)",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "ETH lisans kataloğunda Architecture and Civil Engineering alanında listeleniyor; mimari tasarım odaklı en yakın program - bağımsız endüstriyel ürün tasarımı lisansı yok (bkz. fit_by_field)",
+        "Giriş sınavı + Almanca C1 şartları ortak; D-ARCH öğrencilerinde gezi/model yapımı ek giderleri ETH yaşam maliyeti tablosunda ayrıca belirtiliyor (yıllık 4.800 CHF ek)"
+      ],
+      "official_program_url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes.html"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Health Sciences and Technology B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (ilerleyen yıllarda bazı İngilizce dersler)",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "ETH lisans kataloğunda System-oriented Natural Sciences altında; Almanca giriş şartı ortak",
+        "Bağımsız 'Biomedical Engineering' başlıklı lisans yok; biyomedikal kesişimi bu program ve ilgili yüksek lisanslarda takip ediliyor (bkz. masters_bridge_note)"
+      ],
+      "official_program_url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology B.Sc.",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (ilerleyen yıllarda bazı İngilizce dersler)",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "ETH lisans kataloğunda Natural Sciences and Mathematics altında; Almanca giriş şartı ortak",
+        "İlgili diğer moleküler seçenekler: Interdisciplinary Sciences B.Sc. (kimya/fizik/biyoloji odakları), Biochemistry - Chemical Biology, Computational Science and Engineering B.Sc."
+      ],
+      "official_program_url": "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes.html"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "false (ETH için Türkiye (L) satırı: üst ortaöğretim diploması + istenen alanda tanınmış bir Türk üniversitesinden üniversite kabul belgesi + Reduced Entrance Examination; aksi halde Comprehensive Entrance Examination)",
+    "requires_yks_placement": "kısmen - 'certificate of university admission in the desired academic subject provided by a recognised Turkish university' şartı reduced sınav yolunu açıyor; bu belge yoksa comprehensive sınav zorunlu. Pratikte YKS ile hedef bölüme yerleşmiş olmak reduced yolu için gereken kabul belgesini sağlar; ancak hiçbir durumda sınavsız doğrudan giriş yok (İsviçre Matura'sı dışındaki diplomalar için)",
+    "requires_foundation_or_studienkolleg": "hayır (ETH'de Studienkolleg eşdeğeri yok; telafi yolu giriş sınavının kendisidir - reduced/comprehensive ETH Entrance Examination)",
+    "minimum_gpa_percent": null,
+    "details": "ETH Admission Requirements 2026/27 ülke listesi Türkiye (L): kabul edilen üst ortaöğretim diploması türleri Anadolu Lisesi Diplomasi ve Fen Lisesi Diplomasi olarak listeleniyor (RC diplomasının bu kategorilerden hangisine girdiği okuldan teyit edilmeli - UNVERIFIED). Sınav kararı yalnızca tam eApply başvurusu alındıktan sonra veriliyor; sınava kabul kararı Ocak 2028'de (2027 başvuruları için) bildiriliyor, sınav kaydı 15 Eylül-15 Ekim, giriş Eylül 2028 (2027 başvuru döngüsü örneği). Sınav dili Almanca - Almanca konu terminolojisi ön şart. Başvuru ücreti İsviçre dışı diploma için 150 CHF (bir kez)."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional_for_us_diploma_only (ETH 2026/27 ülke listesi USA satırı: High School Diploma'ya en az üç AP testi eşlik ederse Reduced Entrance Examination'a girilebilir: (1) matematik, (2) biyoloji/fizik/kimya, (3) bir dil - her birinden minimum 3; ayrıca son 3 lise yılında fizik, kimya, biyoloji, bilgisayar bilimi, başka bir dil, coğrafya, tarih, ekonomi arasından dört ders alınmış olmalı. Aksi halde Comprehensive sınav. Bu yol ABD diplomasına bağlıdır; RC'de ABD diploması olmadığı için Türkiye rotasında AP'ler kullanılmıyor)",
+    "min_ap_count": "ABD diploması rotasında 3 AP (yukarıdaki kombinasyon); Türkiye rotasında AP şartı yok",
+    "min_ap_scores": "ABD rotasında her AP için minimum 3; Türkiye rotası için uygulanabilir değil",
+    "ap_calc_ab_accepted": "ABD rotasında 'mathematics' kategorisinde AP Calculus AB/BC ayrımı belirtilmemiş (kategori 'mathematics' olarak yazıyor) - UNVERIFIED; Türkiye rotasında AP kullanılmıyor",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["Türkiye rotası: AP şartı yok (Reduced/Comprehensive ETH sınavı + Almanca C1 esas)"],
+      "core_engineering": ["Türkiye rotası: AP şartı yok"],
+      "design_3d_modeling": ["Türkiye rotası: AP şartı yok"],
+      "biomedical_bioeng": ["Türkiye rotası: AP şartı yok"],
+      "molecular_compbio": ["Türkiye rotası: AP şartı yok"]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research, ABD rotasındaki üç zorunlu AP kategorisi (matematik / fen / dil) arasında sayılmıyor; öğrencinin L10 AP Seminar (haftada 2 saat) ve AP Chemistry (haftada 5 saat) dersleri ders yüküdür, puan değildir (sınavlar Mayıs 2027) ve Türkiye rotasında ETH kabulünde kullanılmıyor"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UNVERIFIED - ETH sayfalarında AP ile kredi muafiyetine dair bu turda bilgi bulunamadı. ABD rotasında bile AP'ler sınav muafiyeti sağlamıyor, yalnızca Reduced (4 ders) sınava giriş hakkı veriyor."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "ETH lisans kabulünde SAT/ACT kullanılmıyor; kabul ülke listesine göre diploma + (gerektiğinde) ETH giriş sınavı + Almanca C1 kanıtına dayanıyor",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Reduced Entrance Examination (ETH)",
+        "modules_or_topics": "4 sınav dersi: matematik, fizik, biyoloji, kimya - hiçbir ders muaf tutulamaz (ETH FAQ). İçerik İsviçre Matura yönetmeliğinin eğitim hedeflerine + ETH özel şartlarına göre; sınav dili Almanca (Almanca konu terminolojisi ön şart)",
+        "test_dates": "2027 başvuru döngüsü örneği: eApply başvurusu 1 Aralık-31 Mart; sınav ihtiyacı kararı Ocak 2028'de bildiriliyor; sınav kaydı 15 Eylül-15 Ekim 2027; sınavı geçince programa giriş Eylül 2028. Sınav ücreti CHF 550",
+        "applies_to_programs": "Türkiye'de hedef alanda üniversite kabul belgesi olan adaylar (bkz. turkish_diploma_policy)"
+      },
+      {
+        "exam_name": "Comprehensive Entrance Examination (ETH)",
+        "modules_or_topics": "Reduced'dan daha geniş ders seti (konu listeleri biyoloji, tarih, coğrafya, Almanca, İngilizce, Fransızca, İtalyanca için yayımlanıyor; matematik/fizik/kimya için konu listesi yok - içerik Matura yönetmeliğine göre). Tam ders listesi sınav yönetmeliğinde - bu turda madde madde çıkarılmadı (UNVERIFIED detay)",
+        "test_dates": "Reduced ile aynı takvim; sınav ücreti CHF 800",
+        "applies_to_programs": "Üniversite kabul belgesi olmayan veya diğer koşulları taşımayan adaylar"
+      }
+    ],
+    "interview_required": "Hayır - ETH lisans kabulünde mülakat şartı sayfalarda geçmiyor; kabul diploma + giriş sınavı (gerektiğinde) + Almanca sertifika temelli"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Lisansa girişte İngilizce sertifika şartı yok (öğretim dili Almanca; derslerin bir kısmı 2-3. yıllarda İngilizce). Yüksek lisansta programların çoğu İngilizce - program bazlı İngilizce kanıtı master başvurusunda isteniyor",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "Almanca C1 sertifikası zorunlu: başvuru son tarihi 31 Mart'a kadar sunulmalı, süre sabit ve pazarlık edilemez; geçersiz/yetersiz/eksik sertifikayla başvuru 31 Mart sonrası biçimsel gerekçeyle reddediliyor. ETH Almanca kursu/sınavı sunmuyor - hazırlık adayın sorumluluğunda. C1 sertifikası başvuru döneminin başında en fazla 2 yıllık; Goethe/ÖSD C2 en fazla 5 yıllık olabilir. Muafiyetler: Almanca ana dili, Almanca HZB, Almanya/Avusturya/Lihtenştayn/İsviçre'de Almanca tam zamanlı en az 3 yıllık lisans vb. RC'nin İngilizce eğitimi Almanca şartını karşılamıyor",
+    "notes": "Öğrencinin Almancası çok başlangıç (A1 altı) - ETH lisansı için C1 Almanca + Almanca yapılan giriş sınavı ikili bariyer oluşturuyor; bu, üç Alman üniversitesindeki İngilizce lisans kapılarına göre ETH'yi lisans aşamasında en zor rota yapıyor. ETH'de CMS (hazırlık yılı) uygulaması yok; hazırlık giriş sınavının kendisidir."
+  },
+  "application_process": {
+    "portal": "eApply (online başvuru) - İsviçre dışı diploma için 1 Aralık-31 Mart başvuru dönemi; yalnızca bir lisans programına başvurulabiliyor; lisansa yalnızca güz (Autumn) döneminde başlanıyor",
+    "deadlines": [
+      { "round": "eApply başvurusu (İsviçre dışı diploma)", "date": "1 Aralık-31 Mart (23:59 CET); Almanca C1 sertifikası da 31 Mart'a kadar", "note": "2027 döngüsü örneği: başvuru 31 Mart 2027'ye kadar; 2028 girişli" },
+      { "round": "Giriş sınavı kayıt dönemi", "date": "15 Eylül-15 Ekim (sınav ücreti kredi kartıyla eApply'de ödeniyor)", "note": "Sınava yalnızca ön başvurusu yapılmış ve kabul kararı almış adaylar girebiliyor; kayıt iptali son tarihi de 15 Ekim" },
+      { "round": "Program başlangıcı (sınavlı adaylar)", "date": "Eylül (sonraki yıl) - örn. Eylül 2028", "note": "Sınavsız giriş hakkına sahip adaylar başvurduğu güz döneminde başlayabiliyor" }
+    ],
+    "reference_letters_count": "UNVERIFIED - eApply başvuru belgeleri arasında referans mektubu şartı özetlerde geçmiyor (pasaport fotoğrafı, pasaport/ID kopyası, CV, diploma, son üç yılın raporları, gerekiyorsa üniversite kabul belgesi, transkriptler, dil sertifikaları listeleniyor)",
+    "essays_or_personal_statement": "UNVERIFIED - niyet mektubu şartı bu turda görülmedi",
+    "portfolio_or_maker_supplement": "UNVERIFIED - portfolyo şartı Architecture dahil bu turda görülmedi (program sayfalarından teyit edilmeli)",
+    "required_documents_checklist": [
+      "eApply başvurusu (yalnızca bir lisans programı) + uygulama ücreti 150 CHF (İsviçre dışı diploma)",
+      "Renkli pasaport fotoğrafı, pasaport/kimlik kopyası, CV",
+      "Üst ortaöğretim diploması (orijinali kayıt sırasında gösterilmek üzere saklanıyor) + son üç yılın okul raporları; Türkiye için Anadolu/Fen Lisesi Diplomasi kategorisi",
+      "Gerekiyorsa üniversite kabul belgesi (hedef alanda tanınmış Türk üniversitesinden - reduced sınav yolu için)",
+      "Almanca C1 sertifikası (31 Mart'a kadar; geçerlilik süreleri: C1 en fazla 2 yıl, C2 sertifikaları en fazla 5 yıl)",
+      "Giriş sınavı kaydı (karar sonrası) + sınav ücreti (Reduced 550 CHF / Comprehensive 800 CHF)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "HS 2025'ten itibaren iki gruplu harç sistemi: Grup 1 (basit harç) CHF 730/dönem - İsviçre/Lihtenştayn vatandaşları, eğitim yeterliliğini İsviçre'de elde edenler ve belirli EU/EFTA oturum statüsüne sahip yabancı öğrenciler. Grup 2 (üç katı harç) CHF 2.190/dönem - Grup 1 kriterlerini karşılamayan tüm diğer öğrenciler (T.C. vatandaşı Non-EU öğrenci: Grup 2; yıllık harç 4.380 CHF). Önceki dönemlerde kayıtlı öğrenciler eski tarifede kalıyor (geçiş düzenlemesi). Buna ek dönem ücretleri: ASVZ 35 CHF + Burs Fonu 7 CHF + VSETH 32 CHF/dönem (zorunlu toplam 74 CHF/dönem); Grup 2 toplam zorunlu çalışma ücreti yıllık 4.528 CHF (ETH maliyet tablosu)",
+    "annual_tuition_eu": "AB/EFTA öğrencileri de oturum statüsü şartlarına göre Grup 1'e girebiliyor (B/L/G oturumu + 'çalışma hakkı' kaydı veya C oturumu gibi); aksi halde Grup 2. T.C. vatandaşı için Grup 2 geçerli",
+    "estimated_annual_living_cost": "ETH resmi tahmini (Group 2, D-ARCH hariç): toplam yıllık yaşam+çalışma maliyeti CHF 28.100 (harç 4.380 + dönem ücretleri 148 + ders materyali 1.000 + geziler 500 + yaşam 22.100). Yaşam kalemleri: kira (Zürih kantonu oda ortalaması 2024) ~11.300 CHF/yıl, yemek 7.200, toplu taşıma 586, sağlık sigortası (Non-EU/EFTA ortalaması) ~1.320, kişisel gider 1.680 CHF/yıl. D-ARCH öğrencilerinde yıllık toplam 31.400 CHF (ek gezi/model giderleri 4.800 dahil)",
+    "visa_blocked_account_or_proof": "UNVERIFIED - ETH sayfalarında vize için gereken güncel finansal kanıt tutarı bu turda çıkarılmadı; İsviçre öğrenci vizesi için kanton göçmenlik makamı şartları (yıllık yaşam maliyeti tablosu esas alınarak) takip edilmeli",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Excellence Scholarship & Opportunity Programme (ESOP)",
+        "coverage": "Yüksek lisans süresince tam burs: dönemlik CHF 12.000 (HS27'den itibaren 13.500 CHF) yaşam+çalışma desteği + harç muafiyeti; normal süre (3-4 dönem) boyunca; ETH lisansından ardışık master'a geçişte de uygulanabiliyor",
+        "criteria": "Olağanüstü akademik başarı + ETH Foundation ağına erişim/mentorluk; master başvurusu sırasında değerlendiriliyor",
+        "deadline": "Master başvuru pencerelerine bağlı (program bazında - UNVERIFIED kesin takvim)"
+      },
+      {
+        "name": "İhtiyaç esaslı sosyal burslar (social scholarships)",
+        "coverage": "Yaşam+çalışma maliyetlerinin tamamını karşılamıyor; resmi belgelerle mali durum kanıtı şartına bağlı",
+        "criteria": "Finansal ihtiyaç kanıtı; ilk eğitim programında olmak şartı",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": "UNVERIFIED - ETH need-blind olduğunu belirtmiyor; harç grubu ataması başvuru bilgilerine göre yapılıyor ve yeniden değerlendirme talebi yolu var"
+  },
+  "masters_bridge_note": "ETH yüksek lisanslarının çoğu İngilizce öğretimli (%100 İngilizce M.Sc. köprüsü güçlü; bazıları Almanca+İngilizce istiyor, bazıları Almanca). Lisansa Almanca C1 + giriş sınavıyla giren öğrenci için master'da İngilizceye geçiş doğal yol; ESOP bursu master aşamasında tam destek (dönemlik 12.000/13.500 CHF + harç muafiyeti) sunuyor. M.Sc. köprüleri arasında Computer Science, Mechanical Engineering, Materials Science, Biomedical Engineering (Health Sciences alanı), Biology programları bulunuyor (program bazlı dil şartı master sayfalarından teyit edilmeli).",
+  "fit_by_field": {
+    "cs_software": "Computer Science B.Sc. var ancak Almanca başlıyor (2. yıldan itibaren artan İngilizce) ve giriş sınavı + Almanca C1 şartına tabi. ETH'nin CS araştırma gücü olağanüstü (QS 2026 genel #7) ancak lisans kapısı dil+sınav bariyeriyle en zor seçeneklerden.",
+    "core_engineering": "Mechanical Engineering, Materials Science ve Electrical Engineering & IT B.Sc. programları var; hepsi Almanca başlangıçlı ve aynı giriş şartlarına tabi. QS 2026'da ETH genel #7; mühendislik disiplin sıraları gaps'te UNVERIFIED.",
+    "design_3d_modeling": "Bağımsız endüstriyel ürün tasarımı lisansı yok; en yakın program Architecture B.Sc. (Almanca, giriş sınavı + C1 şartlarıyla). 3B/modelleme içerikleri mimarlık ve mühendislik müfredatlarında izlenebilir ancak İngilizce tasarım lisans kapısı yok.",
+    "biomedical_bioeng": "Bağımsız 'Biomedical Engineering' başlıklı lisans yok; Health Sciences and Technology B.Sc. (Almanca) biyomedikal kesişimin lisans kapısı. İngilizce köprü yüksek lisansta (program bazında).",
+    "molecular_compbio": "Biology B.Sc., Interdisciplinary Sciences B.Sc. ve Computational Science and Engineering B.Sc. (Almanca başlangıçlı) mevcut; giriş sınavı + Almanca C1 şartı ortak. Ayrı biyoinformatik B.Sc. yok; hesaplama tarafı Computational Sciences üzerinden."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS 2026'da dünya #7 (kıta Avrupası'nda 1.) - akademik prestij ve araştırma gücü en üst düzeyde",
+      "Türkiye rotası ülke listesinde açıkça tanımlı: diploma + hedef alanda Türk üniversitesi kabul belgesi ile Reduced sınav (4 ders) yolu, belgesiz Comprehensive yolu",
+      "Harç şeffaf: Grup 2 (üç katı) CHF 2.190/dönem (yıllık 4.380 CHF) HS 2025 düzenlemesiyle sabit ve duyurulmuş",
+      "ESOP master bursu çok güçlü: dönemlik 12.000 CHF (HS27'den itibaren 13.500 CHF) + harç muafiyeti, tam maliyet karşılama",
+      "M.Sc. programlarının çoğu İngilizce - lisans sonrası %100 İngilizce köprü mevcut"
+    ],
+    "risks_and_traps": [
+      "İki katmanlı bariyer: Almanca C1 sertifikası (31 Mart'a kadar, esnek olmayan son tarih; ETH kurs/sınav sunmuyor) + Almanca yapılan giriş sınavı. Öğrencinin Almancası A1 altında - C1'e hazırlık L10'dan itibaren yıllar alır",
+      "Sınavlı adaylar bir yıl kaybediyor: 2027 başvurusunda sınavı geçince giriş Eylül 2028 (başvuru döneminden ~1,5 yıl sonra) - zaman çizelgesi L11'de planlanmalı",
+      "YKS ile hedef bölüme yerleşmiş olmak bile sınavı kaldırmıyor (yalnızca Reduced'a indiriyor); AP'ler Türkiye rotasında geçerli değil (ABD diploması + 3 AP yolu RC'ye uygulanmıyor ve orada bile sınav muafiyeti vermiyor)",
+      "Harç Grup 2: yıllık 4.380 CHF harç + Zürih yaşam maliyetleri (toplam ~28.100 CHF/yıl) Almanya seçeneklerine göre belirgin yüksek",
+      "RC diplomasının ETH ülke listesindeki kategori karşılığı (Anadolu/Fen Lisesi) okuldan teyit edilmeli",
+      "Bağımsız İngilizce tasarım ve biyomedikal lisansı yok; tüm lisanslar Almanca başlıyor"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) ETH lisansı düşünülüyorsa Almanca'yı L10'dan itibaren C1 hedefiyle planla (sertifika 31 Mart'a kadar sunulmalı ve C1 en fazla 2 yıllık geçerli - zamanlamayı L12'ye denk getir) ve ETH giriş sınavı konularına (özellikle matematik/fizik/kimya/biyoloji Almanca terminolojisiyle) hazırlığı L11-L12'ye yay. (2) YKS: hedef alanda bir Türk üniversitesine yerleşme belgesi Reduced sınav yolunu açar; L12'de YKS'ye gir. (3) AP'ler ETH Türkiye rotasında kullanılmıyor: L10 AP Chemistry (5 saat/hafta) ve AP Seminar (2 saat/hafta) ders yüküdür, puan değildir (sınavlar Mayıs 2027); ABD rotasındaki 3 AP kombinasyonu için RC ABD diploması vermiyor. AP çalışmasını İngiltere/ABD planına ayır. (4) Takvim: eApply 1 Aralık-31 Mart; sınav kararı Ocak, kayıt 15 Eylül-15 Ekim, giriş ertesi Eylül - başvuru yılını bir yıl geriye planla. (5) Maddi plan: Grup 2 harç (4.380 CHF/yıl) + Zürih yaşam (~28.100 CHF/yıl toplam) hesabını Almanya senaryolarıyla karşılaştır; ESOP'un master için olduğunu lisans bütçesine karıştırma."
+  },
+  "verification_gaps": [
+    "QS by Subject 2026'da ETH'nin mühendislik/CS bireysel sıraları resmi sayfadan çıkarılmadı (UNVERIFIED)",
+    "Comprehensive Entrance Examination'ın tam ders listesi sınav yönetmeliğinden madde madde çıkarılmadı (Reduced'ın 4 dersi FAQ'dan doğrulandı)",
+    "RC diplomasının ETH ülke listesindeki 'Anadolu Lisesi Diplomasi / Fen Lisesi Diplomasi' kategorilerinden hangisine girdiği okuldan teyit edilmedi",
+    "İsviçre öğrenci vizesi için istenen güncel finansal kanıt tutarı çıkarılmadı",
+    "Materials/Electrical/Architecture programlarının NC durumu ve Architecture'da portfolyo şartı olup olmadığı çıkarılmadı",
+    "ABD rotasında 'mathematics' AP kategorisinde Calculus AB'nin sayılıp sayılmadığı belirtilmemiş (RC için uygulanabilir değil)",
+    "2026/27 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/eth-entrance-examination.html",
+    "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/language-requirements.html",
+    "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/how-to-apply.html",
+    "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/admission-prerequisites.html",
+    "https://ethz.ch/content/dam/ethz/main/education/admission/bachelor/andere-qual/ETH-ZulassungsbedingungenHS2026_EN.pdf",
+    "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes.html",
+    "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes/engineering-sciences/computer-science.html",
+    "https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes/engineering-sciences/mechanical-engineering.html",
+    "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+    "https://ethz.ch/content/dam/ethz/main/education/finanzielles/files-en/tuition-fees.pdf",
+    "https://ethz.ch/content/dam/ethz/main/education/finanzielles/files-en/cost-of-living.pdf",
+    "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "https://ethz.ch/en/news-and-events/eth-news/news/2025/06/qs-rankings-eth-zurich-secures-7th-place-once-again.html"
+  ],
+  "verified_date": "2026-12-17"
+}

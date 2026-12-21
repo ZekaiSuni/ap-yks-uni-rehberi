@@ -1,0 +1,228 @@
+{
+  "id": "us_cornell",
+  "university_name": "Cornell University",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "cornell.edu",
+  "academic_year_checked": "2026-2027 (resmi 2026-27 Cost of Attendance, 2027 güz girişi CSS Profile takvimi, Fall 2026+ zorunlu SAT/ACT politikası; kontrol: 2026-12-17).",
+  "qs_2026_overall": "#=16 (QS World University Rankings 2026)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED — QS by Subject 2026 disiplin sıralamaları bu turda resmi kaynaktan doğrulanmadı",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (B.S. — Duffield College of Engineering / B.A. — College of Arts & Sciences)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Engineering) veya B.A. (Arts & Sciences)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Cornell'de başvuru DOĞRUDAN fakülteye (College/School) yapılır: Mühendislik B.S. için Duffield College of Engineering, Liberal Arts B.A. için College of Arts & Sciences seçilir (fakülteler arası sonradan geçiş ayrı internal transfer başvurusu gerektirir)",
+        "Engineering öğrencileri 1. yılda ortak mühendislik çekirdeğini alıp 2. sınıfta CS major'ına affiliate olur; aynı CS çekirdeği Cornell Bowers CIS çatısı altında yürür",
+        "Engineering AP kredisi üst sınırı: lise öncesi AP/transfer kredilerinden en fazla 18 kredi dereceye sayılabilir (AP Calculus BC, AP Physics C, AP CS A yüksek skorla giriş derslerinden muafiyet/kredi verir)"
+      ],
+      "official_program_url": "https://www.duffield.cornell.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering (B.S.) — Sibley School of Mechanical & Aerospace Engineering (Duffield Engineering)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Duffield College of Engineering'e başvuru yapılır; 1. yıl ortak mühendislik temelinden sonra 2. sınıfta Mechanical Engineering affiliation yapılır",
+        "Lise hazırlığında ileri matematik (Calculus), Fizik ve Kimya beklentisi güçlüdür; AP Calculus BC (5 → MATH 1910) ve AP Physics C Mechanics (5 → PHYS 1112) giriş derslerinde kredi/placement sağlar (en fazla 18 AP/ön-kredi)"
+      ],
+      "official_program_url": "https://www.duffield.cornell.edu/mae/major/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Science and Engineering (B.S.) & Electrical and Computer Engineering (B.S.) — Duffield Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Duffield College of Engineering altında ortak 1. yıl müfredatı sonrası 2. sınıfta affiliation: Materials Science (metaller, polimerler, seramikler, yarı iletkenler, biyomalzemeler) ve ECE",
+        "Aynı Engineering başvuru havuzunda yer aldığından CS, ME, MSE, ECE ve BME arasında 1. yıl sonunda geçiş serbesttir"
+      ],
+      "official_program_url": "https://www.duffield.cornell.edu/mse/major/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Design + Environmental Analysis (DEA — B.S., STEM-certified) — Department of Human Centered Design, College of Human Ecology",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (STEM-certified)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "DİKKAT — FARKLI FAKÜLTE BAŞVURUSU: DEA, Duffield Engineering'de değil College of Human Ecology (Department of Human Centered Design) altındadır; Cornell'de tek bir fakülteye başvurulabildiğinden Engineering ile aynı anda başvurulamaz!",
+        "ZORUNLU PORTFOLYO: Tüm DEA adayları Common App'e ek olarak SlideRoom üzerinden 'DEA Design Challenge' (Process Board I-II, Creative Samples, Resume) göndermek ZORUNDADIR (ED 1 Kasım / RD 2 Ocak); eksik başvurular değerlendirilmez",
+        "İnsan odaklı tasarım, ergonomi, mekânsal/ürün tasarım sistemleri, yenilikçi malzemeler ve çevre psikolojisini birleştirir ve STEM-certified statüsündedir"
+      ],
+      "official_program_url": "https://www.human.cornell.edu/degrees/design-environmental-analysis"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (B.S.) — Meinig School of Biomedical Engineering & Biological Engineering (B.S.) — Duffield Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Meinig School of Biomedical Engineering, Duffield College of Engineering içindedir (Engineering başvurusuyla CS, ME, MSE, ECE ile aynı 1. yıl havuzundadır; 2. sınıfta affiliation)",
+        "Weill Cornell Medicine ile ortak klinik gözlem (Clinical Immersion Program) ve biyomalzeme/biyomekanik/görüntüleme araştırmaları; ayrıca Engineering + CALS ortak Biological Engineering B.S. mevcuttur"
+      ],
+      "official_program_url": "https://www.duffield.cornell.edu/bme/undergraduate-clinical-immersion-program/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences (B.A. Arts & Sciences / B.S. CALS) — Molecular & Cell Biology / Genetics, Genomics & Development / Biochemistry Concentrations",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. (A&S) veya B.S. (CALS)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "DİKKAT — FARKLI FAKÜLTE: Biological Sciences, College of Arts & Sciences (B.A.) veya College of Agriculture and Life Sciences — CALS (B.S.) üzerinden sunulur (Office of Undergraduate Biology)",
+        "Moleküler Biyoloji ayrı major başlığı değil, Biological Sciences içinde 'Molecular and Cell Biology', 'Genetics, Genomics and Development' veya 'Biochemistry' konsantrasyonlarıdır"
+      ],
+      "official_program_url": "https://cals.cornell.edu/biological-sciences"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": true,
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": false,
+    "minimum_gpa_percent": null,
+    "details": "12 yıllık Türk MEB Lise Diploması (Robert Kolej) ile doğrudan 1. sınıf başvurusu yapılır; YKS veya hazırlık yılı gerekmez. Kritik yapısal fark: Cornell'de üniversite geneline değil 8 lisans fakültesinden TEK BİRİNE (ör. Duffield Engineering, Arts & Sciences, Human Ecology veya CALS) başvurulur; fakülte seçimi başvurunun akademik hikâyesini ve portfolyo/ders gereksinimlerini doğrudan belirler."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional_for_credit_and_placement (kabul için AP kotası yok; SAT/ACT zorunlu; kabul sonrası yüksek AP skorları fakülte tablosuna göre kredi ve placement verir)",
+    "min_ap_count": "Kabulde AP kotası yok; Duffield Engineering'de lise öncesi toplam AP/transfer kredisi en fazla 18 kredi ile sınırlıdır",
+    "min_ap_scores": "Genellikle 4 veya 5 (ders bazında fakülte yıllık AP tablosu esas alınır; ör. AP Calculus BC 5 → MATH 1910, AP Physics C Mechanics 5 → PHYS 1112)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["Zorunlu AP yok; Duffield Engineering için lisede ileri Calculus + Fizik + Kimya güçlü rigor beklenir. AP Calculus BC ve AP CS A kredi/placement verebilir"],
+      "core_engineering": ["Zorunlu AP yok; AP Calculus BC (5 → MATH 1910) ve AP Physics C Mechanics (5 → PHYS 1112; bazı ilk yıl dersleri ayrı alınır) önemli kredi/placement sağlar"],
+      "design_3d_modeling": ["Zorunlu AP yok; DEA (Human Ecology) için asıl belirleyici zorunlu SlideRoom DEA Design Challenge portfolyosudur"],
+      "biomedical_bioeng": ["Zorunlu AP yok; Duffield Engineering için Calculus + Fizik + Kimya + Biyoloji temeli güçlü olmalıdır"],
+      "molecular_compbio": ["Zorunlu AP yok; CALS/A&S Biological Sciences için AP Chemistry ve AP Biology yüksek skorları placement/kredi açısından fakülte tablosuna tabidir"]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research: Duffield Engineering temel STEM/AP kredi eşdeğerliklerinde yer almaz",
+      "Öğrencinin L10 AP Chemistry (haftada 5 saat) ve AP Seminar (haftada 2 saat) kayıtları ders yüküdür, puan değildir (sınavlar Mayıs 2027); AP Chemistry 5 skoru fakülte tablosuna göre giriş kimya kredisi/placement verebilir, AP Seminar temel mühendislik kredisi sağlamaz"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Duffield Engineering'de lise öncesi AP/transfer kredileri en fazla 18 kredi ile sınırlıdır; yıllık ders bazlı skor eşikleri (4 vs 5) kayıt yılında Duffield Engineering AP Credit Table üzerinden kesinleşir (tam yıllık matris bu turda PDF/tablo olarak çekilemedi → verification_gaps)."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT veya ACT ZORUNLU (Fall 2026 girişi ve sonrası tüm 8 lisans fakültesi için yeniden zorunlu hale getirildi — öğrencimizin 2028-29 başvuru döngüsü dahil!). Superscore kabul edilir (SAT en yüksek bölüm skorları + Score Choice; ACT resmi superscore, ACT Science bölümü ZORUNLU DEĞİL). Başvuruda self-report kabul edilir, kayıt aşamasında resmi skor istenir. SAT kodu: 2098, ACT kodu: 2726.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Özel giriş sınavı yok (SAT/ACT zorunlu; DEA/Mimarlık/Sanat için zorunlu Design Supplement/Portfolyo)",
+        "modules_or_topics": "Engineering/A&S için SAT/ACT yeterli; Human Ecology DEA için SlideRoom üzerinden zorunlu DEA Design Challenge",
+        "test_dates": "ED: 1 Kasım; RD: 2 Ocak (SlideRoom DEA Design Challenge dahil aynı son tarih!)",
+        "applies_to_programs": "SAT/ACT tüm lisans fakülteleri; DEA Design Challenge yalnızca Human Ecology DEA adayları"
+      }
+    ],
+    "interview_required": "Hayır (mülakat kabul şartı değildir; opsiyonel CAAAN alumni görüşmesi bilgi amaçlıdır)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Muafiyet kapsamı dışındaki adaylar için rekabetçi minimumlar: IELTS Academic 7.5, TOEFL iBT (Ocak 2026+ yeni ölçek) 5.0 (önerilen 5.5; Ocak 2026 öncesi 100), Duolingo English Test 130, Cambridge C1/C2 191.",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": null,
+    "notes": "Tüm ortaöğretim boyunca eğitim dili İngilizce olan okullardan (Robert Kolej) gelen adaylar İngilizce yeterlilik sınavından muafiyet kapsamındadır; yine de başvuruda okul profiliyle İngilizce eğitim dili açıkça belgelenmelidir."
+  },
+  "application_process": {
+    "portal": "Common Application (tek bir Cornell fakültesi seçilerek) + Cornell Applicant Portal + (DEA/Art/Arch için) SlideRoom",
+    "deadlines": [
+      {
+        "round": "Early Decision (ED — BAĞLAYICI)",
+        "date": "1 Kasım (başvuru + zorunlu portfolyo/DEA supplement + uluslararası CSS Profile 1 Kasım; diğer okul belgeleri 13 Kasım; karar Aralık ortası)",
+        "note": "Bağlayıcıdır: kabul edilirse kayıt zorunlu ve diğer tüm üniversite başvuruları çekilmelidir. Uluslararası mali yardım CSS Profile son tarihi de 1 Kasım'dır (ABD'liler 15 Kasım)."
+      },
+      {
+        "round": "Regular Decision (RD)",
+        "date": "2 Ocak (başvuru + zorunlu portfolyo/DEA supplement + uluslararası CSS Profile 2 Ocak; karar Mart sonu; yanıt 1 Mayıs)",
+        "note": "Bağlayıcı değildir. Aralık 2026 itibarıyla College Board CSS/IDOC kesintisi nedeniyle gecikmelerin kabul veya burs kararını olumsuz etkilemeyeceği Cornell resmi sayfasında duyurulmuştur."
+      }
+    ],
+    "reference_letters_count": "1 Okul Danışmanı (Counselor) + 2 Öğretmen tavsiye mektubu (Duffield Engineering için biri matematik/fen öğretmeninden önerilir).",
+    "essays_or_personal_statement": "Common App kişisel essay + Cornell üniversite topluluğu sorusu + başvurulan spesifik fakülteye (Engineering / A&S / Human Ecology / CALS) özel 'Why this college?' ek essay.",
+    "portfolio_or_maker_supplement": "Human Ecology Design + Environmental Analysis (DEA) için SlideRoom üzerinden 'DEA Design Challenge' (Process Board I-II, Creative Samples, Resume) KESİNLİKLE ZORUNLUDUR (ED 1 Kas / RD 2 Oca — eksikse başvuru elenir!). Duffield Engineering için zorunlu portfolyo yoktur.",
+    "required_documents_checklist": [
+      "Common Application (tek fakülte seçimi + fakülteye özel essay) + başvuru ücreti/waiver",
+      "School Report + resmi lise transkripti + Midyear Report + 1 Counselor + 2 Öğretmen tavsiyesi",
+      "SAT veya ACT (ZORUNLU; self-report kabul, kayıtta resmi; SAT 2098 / ACT 2726)",
+      "Yalnızca DEA / Mimarlık / Sanat başvurularında: SlideRoom zorunlu tasarım/portfolyo eki (ED 1 Kas / RD 2 Oca)",
+      "Mali yardım (uluslararası — TEK ŞANS!): CSS Profile (kod 2098, ED 1 Kas / RD 2 Oca — uluslararasılara CSS ücret muafiyeti yok!) + talep edilen gelir/vergi belgeleri"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 Resmi Tahmini Maliyet (Endowed Colleges — Engineering, A&S — ve Non-NY Contract Colleges — Human Ecology, CALS — aynı!): Harç 73.946 USD + Zorunlu ücretler 1.024 USD (424 aktivite + 600 sağlık) + Yurt 13.744 USD + Yemek 7.604 USD = Doğrudan faturalanan 96.318 USD; Kitap 1.234 USD + Kişisel 2.182 USD ile Resmi Toplam COA 99.734 USD/yıl (ulaşım ve sağlık sigortası hariç).",
+    "annual_tuition_eu": "ABD/AB ayrımı yok (NY eyalet içi indirim yalnız Contract Colleges'ta NY sakinlerine uygulanır; uluslararası/AB adayları tüm fakültelerde 99.734 USD tarifesindedir).",
+    "estimated_annual_living_cost": "2026-27 harç dışı kalemler: ücretler 1.024 + yurt 13.744 + yemek 7.604 + kitap 1.234 + kişisel 2.182 = 25.788 USD/yıl (ulaşım ve sağlık sigortası hariç).",
+    "visa_blocked_account_or_proof": "UNVERIFIED — F-1/I-20 için sabit bloke hesap tutarı yayımlanmamış; kabul + finansal kaynak/burs beyanı istenir.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Cornell International Need-Based Financial Aid (NEED-AWARE — Tek Seferlik Başvuru!)",
+        "coverage": "Uluslararası adaylar için NEED-AWARE kabul (mali yardım ihtiyacı kabul kararında dikkate alınır!). Kabul edilen uluslararası öğrencilerin %100 demonstrated need'i karşılanır; ancak paketler yalnızca hibe değildir — aile gelirine bağlı olarak Cornell Grant + yıllık Work-Study + MAKUL ÖĞRENCİ KREDİSİ (reasonable student loans) içerebilir.",
+        "criteria": "TEK ŞANS KURALI (CRITICAL): Lisans eğitiminin herhangi bir yılında burs ihtimali varsa 1. sınıf başvurusunda CSS Profile (kod 2098) ile başvurmak ZORUNLUDUR; ilk yıl burssuz giren uluslararası öğrenciler sonraki yıllarda Cornell kurumsal bursuna başvuramaz! Uluslararasılara CSS Profile ücret muafiyeti verilmez; boşanmış/ayrı ebeveynlerde her iki ebeveyn ayrı CSS Profile doldurur.",
+        "deadline": "ED: 1 Kasım; RD: 2 Ocak."
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Cornell Engineering içinde 4+1 Master of Engineering (M.Eng.) hızlandırılmış geçiş seçeneği yaygındır (ayrı iç başvuru). Uluslararası burs ihtiyacının kabul olasılığını etkilediği (Need-Aware) göz önüne alındığında, Avrupa/TR lisans sonrası M.Eng./M.S./Ph.D. köprüsü de gerçekçi bir alternatiftir.",
+  "fit_by_field": {
+    "cs_software": "Computer Science hem Duffield Engineering (B.S.) hem Arts & Sciences (B.A.) altında (Bowers CIS çatısında) çok güçlüdür; Engineering başvurusuyla ME/MSE/ECE/BME ile aynı 1. yıl havuzunu paylaşır.",
+    "core_engineering": "Duffield College of Engineering: Sibley Mechanical Engineering B.S., Materials Science & Engineering B.S., Electrical & Computer Engineering B.S. — Ivy League içindeki en kapsamlı klasik mühendislik fakültelerinden biridir.",
+    "design_3d_modeling": "College of Human Ecology altında STEM-certified B.S. Design + Environmental Analysis (DEA — Human Centered Design); ancak Engineering'den FARKLI bir fakültedir ve SlideRoom'dan zorunlu DEA Design Challenge portfolyosu gerektirir.",
+    "biomedical_bioeng": "Meinig School of Biomedical Engineering (B.S., Duffield Engineering) + Weill Cornell Medicine klinik gözlem iş birliği + Biological Engineering B.S.",
+    "molecular_compbio": "Biological Sciences (A&S B.A. veya CALS B.S.) içinde Molecular & Cell Biology, Genetics, Genomics & Development ve Biochemistry konsantrasyonları (Engineering'den farklı fakülte başvurusu gerektirir)."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS 2026 #=16; Ivy League içinde klasik mühendislik yelpazesi (CS, ME, Materials, ECE, BME) en geniş ve laboratuvar altyapısı en güçlü kurumlardan biri (Duffield College of Engineering)",
+      "Kabul oranları diğer üst Ivy'lere göre görece biraz daha yüksektir (Class of 2030 genel ~%9,2; 65.514 başvuruda 6.040 kabul — ancak Need-Aware uluslararası burs havuzu çok daha seçicidir)",
+      "College of Human Ecology DEA (Design + Environmental Analysis) STEM-certified insan odaklı tasarım derecesi sunar; Engineering'de 1. yıl ortak çekirdek ile CS/ME/MSE/ECE/BME arası geçiş serbesttir",
+      "Robert Kolej İngilizce eğitim diliyle dil testi muafiyeti kapsamındadır; AP dersleri (en fazla 18 kredi) gerçek üniversite kredisi ve placement sağlayabilir"
+    ],
+    "risks_and_traps": [
+      "ULUSLARARASI NEED-AWARE + KREDİ İÇEREBİLİR: Mali yardım ihtiyacı kabul kararını etkiler; kabulde %100 ihtiyaç karşılansa da paketler MIT/Harvard/Yale/Princeton/Brown/Dartmouth gibi tam kredisiz (no-loan) değildir, makul öğrenci kredisi içerebilir",
+      "TEK ŞANS KURALI: İlk yıl başvurusunda CSS Profile (ED 1 Kas / RD 2 Oca; uluslararasılara ücret muafiyeti yok!) ile burs istenmezse 4 yıl boyunca Cornell kurumsal bursuna başvurma hakkı kalıcı olarak kapanır",
+      "FAKÜLTE KİLİDİ: Tek bir fakülteye başvurulur — Duffield Engineering (CS, ME, MSE, ECE, BME) ile Human Ecology (DEA Tasarım) veya A&S/CALS (Biological Sciences) aynı başvuruda birleştirilemez; DEA için zorunlu SlideRoom Design Challenge eksikse başvuru elenir",
+      "2026-27 resmi COA 99.734 USD/yıl (ulaşım/sağlık sigortası hariç — 4 yıl ~$400.000); Fall 2026+ itibarıyla SAT/ACT ZORUNLU; ED 1 Kasım bağlayıcıdır"
+    ],
+    "rk_l11_l12_course_advice": "5 alanı dengede tutarken Cornell'de kritik karar FAKÜLTE SEÇİMİDİR: (1) CS + Makine/Malzeme/ECE + Biyomedikal üçlüsünü tek çatıda açık tutan kapı Duffield College of Engineering'dir → L11 AP Calculus BC + L12 AP Physics C + AP CS A / AP Chemistry güçlü temel oluşturur. (2) Eğer 3B/insan odaklı tasarım ağır basarsa College of Human Ecology DEA hedeflenebilir; ancak SlideRoom DEA Design Challenge (ED 1 Kas / RD 2 Oca) erken hazırlanmalıdır. (3) SAT/ACT zorunlu (SAT 2098 / ACT 2726). (4) L10 AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) ders yüküdür (sınavlar Mayıs 2027); AP Chemistry 5 Engineering'de faydalı kredi/placement verebilir, AP Seminar kredi vermez. (5) Need-Aware olduğundan aile burs gereksinimini netleştirip başvuruda CSS Profile (2098) ile mutlaka belirtmelidir."
+  },
+  "verification_gaps": [
+    "2027-28 Cost of Attendance tablosu henüz yayımlanmamış; resmi 2026-27 COA (99.734 USD) kullanıldı",
+    "Duffield Engineering yıllık tam ders bazlı AP Credit Table PDF/matrisi (tüm derslerin 4 vs 5 eşikleri) bu turda indirilemedi; genel 18 kredi sınırı ve Calculus BC/Physics C örnekleri doğrulandı",
+    "QS by Subject 2026 disiplin sıralamaları bu turda doğrulanmadı",
+    "Uluslararası öğrencilere özel ayrı kabul oranı ve uluslararası burs alan öğrenci yüzdesi Cornell resmi sayfalarında ayrı yayımlanmadığından genel Class of 2029/2030 verileri verildi",
+    "F-1/I-20 vize finansal kanıt tutarı ve Cornell Student Health Plan (SHP) 2026-27 primi ayrıntılı doğrulanmadı"
+  ],
+  "source_urls": [
+    "https://admissions.cornell.edu/how-to-apply/first-year-applicants",
+    "https://finaid.cornell.edu/cost-to-attend",
+    "https://finaid.cornell.edu/apply-for-aid",
+    "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+    "https://www.duffield.cornell.edu/",
+    "https://www.duffield.cornell.edu/mae/major/",
+    "https://www.duffield.cornell.edu/mse/major/",
+    "https://www.duffield.cornell.edu/bme/undergraduate-clinical-immersion-program/",
+    "https://www.human.cornell.edu/hcd",
+    "https://www.human.cornell.edu/degrees/design-environmental-analysis",
+    "https://www.human.cornell.edu/admissions/design-supplements",
+    "https://cals.cornell.edu/biological-sciences",
+    "https://www.topuniversities.com/universities/cornell-university"
+  ],
+  "verified_date": "2026-12-17"
+}

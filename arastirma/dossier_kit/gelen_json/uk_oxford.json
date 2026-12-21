@@ -1,0 +1,259 @@
+{
+  "id": "uk_oxford",
+  "university_name": "University of Oxford",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "ox.ac.uk",
+  "academic_year_checked": "2027 girişi (2026-12-16 tarihinde resmi sitede yayımlı olan en güncel döngü; son başvuru 15 Ekim 2026)",
+  "qs_2026_overall": "#4 dünya (QS World University Rankings 2026; Oxford resmi sayfaları 'top 4' olarak teyit ediyor)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED - Oxford resmi sayfasında QS by Subject 2026 mühendislik/CS sıralaması teyit edilemedi. Oxford resmi sayfasına göre THE Subject Rankings 2026: Computer Science #1 dünya, Engineering #2; QS by Subject 2026'da Oxford 4 konuda dünya #1 (Anatomy, Anthropology, Geography, Modern Languages).",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (MCompSci or BA)",
+      "ucas_or_program_code": "G400",
+      "degree_type": "MCompSci (4 yıl) veya BA (3 yıl)",
+      "duration_years": "3 veya 4",
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: A*AA, Maths ve Further Maths'ten A*A (mevcutsa; herhangi bir sırayla)",
+        "IB: 39 (core dahil), HL 766 ve HL Mathematics 7",
+        "Admissions test: TMUA - Paper 1 (Applications of Mathematical Knowledge) VE Paper 2 (Mathematical Reasoning) zorunlu; tarih 12-16 Ekim 2026",
+        "Further Mathematics A-level şiddetle önerilir; okul sunuyorsa alınması beklenir",
+        "Yazılı eser (written work) istenmiyor; kısa listeye kalanlar Aralık'ta en az bir online mülakata çağrılır",
+        "2023-25 ortalaması: mülakata çağrılan %21, başarılı %7, kontenjan 55"
+      ],
+      "official_program_url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/computer-science"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Engineering Science MEng",
+      "ucas_or_program_code": "H100",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A; A*'lar Mathematics, Physics veya Further Mathematics'ten (Matematik ve Fizik dahil)",
+        "Admissions test: ESAT - Mathematics 1, Mathematics 2 ve Physics (3 modül); tarih 12-16 Ekim 2026",
+        "Yazılı eser yok; Aralık'ta online mülakat",
+        "3. ve 4. sınıfta 8 mühendislik dalından uzmanlaşma: Biomedical, Chemical and Process, Civil and Offshore, Control, Electrical and Opto-electronic, Information, Solid Materials and Mechanics, Thermofluids and Turbomachinery",
+        "Aynı Engineering Science programı içindeki UCAS kodları: H300 Mechanical Engineering, H620 Electrical Engineering, H630 Information Engineering, H811 Biomedical Engineering, H800 Chemical Engineering, H200 Civil Engineering",
+        "2023-25 ortalaması: mülakata çağrılan %37, başarılı %15, kontenjan 174"
+      ],
+      "official_program_url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/engineering-science"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Science MEng",
+      "ucas_or_program_code": "FJ22",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: A*AA, Mathematics ve Physics dahil, A* Mathematics/Physics/Chemistry'den birinde",
+        "GCSE seviyesinde Chemistry gerekli; Chemistry A-level yoksa AS seviyesinde alınması kuvvetle öneriliyor",
+        "Admissions test YOK ('You do not need to take a written test')",
+        "ATAS: 4 yıllık Materials (ve Physics) kursuna teklif alan uluslararası öğrenciler vize öncesi ATAS izni almak zorunda (aylar sürebilir)",
+        "2023-25: mülakata çağrılan %62, başarılı %22, kontenjan 43"
+      ],
+      "official_program_url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/materials-science"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (Engineering Science MEng - Biomedical branch)",
+      "ucas_or_program_code": "H811",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Oxford'da ayrı bir Biomedical Engineering fakültesi yok; Engineering Science MEng içinde 3-4. sınıfta Biomedical engineering dalı olarak sunuluyor (UCAS kodu H811)",
+        "A-level: A*A*A (A*'lar Maths, Physics veya Further Maths'ten; Mathematics ve Physics dahil)",
+        "Admissions test: ESAT - Mathematics 1, Mathematics 2, Physics",
+        "Yazılı eser yok; Aralık'ta online mülakat"
+      ],
+      "official_program_url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/engineering-science"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry (Molecular and Cellular) MBiochem",
+      "ucas_or_program_code": "C700",
+      "degree_type": "MBiochem",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: A*AA, Chemistry ve başka bir fen/matematik dersi dahil; A* Maths, Physics, Chemistry veya Biology'den birinde",
+        "Admissions test YOK ('You do not need to take a written test')",
+        "Mathematics A-level önerilir (zorunlu değil); yazılı eser yok; Aralık'ta online mülakat (normalde iki farklı kolejin öğretim üyeleriyle)",
+        "2023-25 ortalaması: mülakata çağrılan %41, başarılı %12, kontenjan 100"
+      ],
+      "official_program_url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/biochemistry-molecular-and-cellular"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biomedical Sciences (MBiomedSci or BA)",
+      "ucas_or_program_code": "BC98",
+      "degree_type": "MBiomedSci (4 yıl) veya BA (3 yıl)",
+      "duration_years": "3 veya 4",
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Not: Bu program klinik tıp değil, laboratuvar/araştırma ağırlıklı biyomedikal bilim lisansıdır",
+        "A-level: A*AA (Critical Thinking/Thinking Skills hariç); adayın Biology, Chemistry, Physics, Mathematics dörtlüsünden ikisini A-level'da alması zorunlu",
+        "Admissions test: ESAT - Mathematics 1 + Biology, Chemistry, Mathematics 2, Physics arasından iki modül (toplam 3 modül)",
+        "Yazılı eser yok; Aralık'ta online mülakat",
+        "2023-25 ortalaması: mülakata çağrılan %24, başarılı %8, kontenjan 45"
+      ],
+      "official_program_url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/biomedical-sciences"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": false,
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "hayır - kabul edilen başka bir yeterlilik (AP / A-level / IB) gerekiyor; foundation year önerilmiyor",
+    "minimum_gpa_percent": null,
+    "details": "Oxford 'International qualifications' sayfasında Türkiye satırı: 'Not accepted - All school leaving certificates including Devlet Lise Diplomasi (State High School Diploma) and Lise Bitirme Diplomasi (Private High School Diploma)'. Yani Robert Kolej Türk Lise Diploması tek başına kabul edilmiyor. Sayfa: kabul edilmeyen yeterlilik için adayın kabul edilen başka bir yeterlilik (AP, A-level, IB vb.) alması gerektiğini belirtiyor. YKS yerleşme belgesi istenmiyor."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "mandatory_for_tr_diploma",
+    "min_ap_count": "4 AP (tamamı 5) VEYA 3 AP (tamamı 5) + SAT/ACT (A*A*A kursları için SAT 1480+ / ACT 33+; A*AA kursları için SAT 1470+ / ACT 32+; AAA kursları için SAT 1460+ / ACT 31+)",
+    "min_ap_scores": "Alınan tüm AP'ler 5 olmalı; AP'ler kursun zorunlu derslerini kapsamalı",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Kurs Mathematics istiyor: AP Calculus BC alınması önerilir; BC alınamıyorsa AP Calculus AB kabul edilir (resmi metin)",
+        "A-level eşdeğeri Further Mathematics için AP muadili yok; resmi sayfa Additional Maths gibi bir muadil belirtmiyor (UNVERIFIED)"
+      ],
+      "core_engineering": [
+        "Engineering Science: Mathematics (Calculus BC öncelikli) + Physics (Physics C veya resmi izinli Physics 1/2 kombinasyonları)",
+        "Materials Science: Mathematics (Calculus BC öncelikli) + Physics; Chemistry A-level seviyesi kuvvetle önerilir"
+      ],
+      "design_3d_modeling": [
+        "Bu üniversitede bu alanda lisans programı yok (bkz. fit_by_field)"
+      ],
+      "biomedical_bioeng": [
+        "Biomedical Engineering (H811): Engineering Science ile aynı - Mathematics (Calculus BC öncelikli) + Physics",
+        "Biomedical Sciences (BC98): Mathematics 1 muadili Mathematics + Biology/Chemistry/Physics'ten en az biri (A-level'da dörtlüden ikisi)"
+      ],
+      "molecular_compbio": [
+        "Biochemistry: AP Chemistry + başka bir fen/matematik AP'si (A-level: Chemistry + another Science/Maths)"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research: AP Capstone kapsamında; hiçbir teklifin koşulu yapılmıyor / teklif koşuluna sayılmıyor",
+      "AP Calculus AB ve AP Calculus BC iki ayrı ders olarak sayılamaz (BC içindeki AB alt puanı da sayılmaz)",
+      "AP Pre-Calculus: Mathematics zorunluluğunu karşılamaz (diğer dersler için 4/3 AP 5 kotasına sayılabilir)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Resmi uluslararası yeterlilikler sayfasında AP ile üniversite kredisi/muafiyeti hakkında bilgi bulunamadı (UNVERIFIED). AP Capstone (Seminar/Research) teklif koşulu yapılmıyor ancak kişisel ifadede konu olarak kullanılabiliyor."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT/ACT tek başına yeterli değil; AP rotasında 3 AP (5,5,5) + SAT 1470/1480 veya ACT 32/33 (kursa göre) alternatifinde kullanılır. Superscoring yok; SAT Evidence-based Reading & Writing ve Math aynı oturumdan, ACT Highest Full Battery olmalı.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "TMUA (Test of Mathematics for University Admission)",
+        "modules_or_topics": "Paper 1 (Applications of Mathematical Knowledge) ve Paper 2 (Mathematical Reasoning) - her ikisi de zorunlu",
+        "test_dates": "2027 girişi: 12-16 Ekim 2026. Kayıt hesabı 1 Haziran 2026 (15:00 UK); rezervasyon 20 Temmuz - 28 Eylül 2026 (18:00 UK)",
+        "applies_to_programs": "Computer Science (G400) ve ortak Matematik/Bilgisayar kursları"
+      },
+      {
+        "exam_name": "ESAT (Engineering and Science Admissions Test)",
+        "modules_or_topics": "Engineering Science / Biomedical Engineering (H811): Mathematics 1 + Mathematics 2 + Physics. Biomedical Sciences (BC98): Mathematics 1 + (Biology, Chemistry, Mathematics 2, Physics) arasından 2 modül.",
+        "test_dates": "2027 girişi: 12-16 Ekim 2026. Kayıt 1 Haziran 2026; rezervasyon 20 Temmuz - 28 Eylül 2026",
+        "applies_to_programs": "Engineering Science (H100/H300/H620/H630/H811...), Biomedical Sciences (BC98)"
+      }
+    ],
+    "interview_required": "Kısa listeye kalan tüm adaylar Aralık ayında online mülakata çağrılır (en az bir mülakat). Written work istenmiyor. Materials Science ve Biochemistry'de giriş sınavı yok; seçim mülakat + başvuru dosyasıyla yapılır."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Tüm Oxford lisans kursları artık HIGHER seviye İngilizce istiyor: IELTS Academic 7.5 genel / her bileşenden en az 7.0 (IELTS Online kabul edilmiyor; tek oturumda, superscoring yok); TOEFL iBT 110 genel (L22, R24, S25, W24) ANCAK 21 Ocak 2026'dan itibaren alınan TOEFL sınavları kabul edilmiyor (yeni format incelemede); Pearson PTE Academic 76 / her bölümden 66; C1 Advanced 191 / bileşen 185; C2 Proficiency 191 / 185; Oxford Test of English Advanced 165 / bileşen 155.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null
+  },
+  "application_process": {
+    "portal": "UCAS (Oxford için ayrı kolej tercihi yapılır veya 'open' başvuru seçilir)",
+    "deadlines": [
+      { "round": "2027 girişi ana başvuru (Oxford erken tarih)", "date": "15 Ekim 2026, 18:00 (BST)", "note": "UCAS formu Mayıs'tan itibaren doldurulabilir; tüm Oxford lisans kursları için tek tarih" },
+      { "round": "TMUA / ESAT testi", "date": "12-16 Ekim 2026", "note": "Rezervasyon 20 Temmuz - 28 Eylül 2026" },
+      { "round": "Reach Oxford Scholarship başvurusu", "date": "26 Ocak 2027, 12:00 (UK saati)", "note": "Teklif alındıktan sonra; seçim Nisan 2027, sonuç Mayıs 2027 sonu" }
+    ],
+    "reference_letters_count": "1 (UCAS akademik referans; öğretmen/okul tarafından tahmini notlar dahil)",
+    "essays_or_personal_statement": "UCAS kişisel ifadesi (tek ifade; 3 soruluk yapı: neden bu kurs, çalışmaların nasıl hazırladı, eğitim dışı hazırlık). Oxford'a özel ayrı essay yok.",
+    "portfolio_or_maker_supplement": "Bu kurslar için yazılı eser veya portfolyo istenmiyor (Fine Art gibi kurslar hariç). 3B/tasarım içerikli mülakat sunumu şartı yok; Engineering Science yıl 3'te 'Engineering computation and design Project' dersi var.",
+    "required_documents_checklist": [
+      "UCAS başvurusu (15 Ekim 2026'a kadar) + kolej tercihi",
+      "Akademik referans ve tahmini notlar",
+      "AP puanları (4 AP 5 veya 3 AP 5 + SAT/ACT) - Türk Lise Diploması kabul edilmediği için",
+      "TMUA (Computer Science) veya ESAT (Engineering/Biomedical Sciences) kaydı ve sonucu",
+      "İngilizce yeterlilik kanıtı - teklif sonrası 31 Temmuz'a kadar; başvuru sırasında gerekmiyor"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027 girişi Overseas ücretler: Computer Science, Engineering Science, Materials Science £66,580/yıl; Biochemistry (Molecular and Cellular) ve Biomedical Sciences £58,280/yıl",
+    "annual_tuition_eu": "AB vatandaşları da Overseas ücreti ödüyor (Home £10,050 yalnızca UK/fee status uygunları için)",
+    "estimated_annual_living_cost": "2027-28 için Oxford tahmini aylık £1,475 - £2,175 (akademik yıl 3x8 hafta; 9 aylık bütçe öneriliyor)",
+    "visa_blocked_account_or_proof": "Öğrenci vizesi: CAS + İngilizce yeterlilik teyidi (Oxford CAS'ta beyan eder); UKVI mali yeterlilik kuralları (harç + 9 aya kadar yaşam gideri, 28 gün hesapta) geçerli. 4 yıllık Materials Science (ve Physics) için ek olarak ATAS izni zorunlu.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Reach Oxford Scholarship",
+        "coverage": "Kurs ücretlerinin tamamı + yıllık yaşam gideri bursu + yılda bir gidiş-dönüş uçak bileti (3-4 yıl); yılda yaklaşık 2-3 ödül",
+        "criteria": "Düşük gelirli ülkelerden öğrenciler - Türkiye resmi OECD DAC ODA listesinde sayılıyor; tıp hariç tüm kurslar; önce Oxford teklifi alınmış olmalı; yüksek akademik yetenek, finansal ihtiyaç ve eğitim için kendi ülkesinde imkân olmaması; mezuniyet sonrası ülkesine dönme niyeti; rekabet çok yüksek",
+        "deadline": "26 Ocak 2027, 12:00 (UK saati)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "Computer Science (MCompSci/BA, G400): matematik temelli güçlü program; TMUA (2 kağıt) zorunlu, Further Maths bekleniyor; mülakat Aralık'ta. Mülakat %21, başarı %7.",
+    "core_engineering": "Engineering Science MEng (H100) + aynı kurs içinde 8 dal (Mechanical H300, Electrical H620, Information H630, Biomedical H811 dahil); Materials Science MEng (FJ22) ayrı 4 yıllık MEng; ESAT Maths 1-2 + Physics (Materials'ta sınav yok).",
+    "design_3d_modeling": null,
+    "biomedical_bioeng": "Oxford'da ayrı Biyomedikal Mühendisliği bölümü yok; Engineering Science MEng içinde Biomedical engineering dalı (H811) mevcut. Ayrıca MBiomedSci/BA Biomedical Sciences (BC98) laboratuvar ağırlıklı biyomedikal bilim programı (ESAT ile).",
+    "molecular_compbio": "Biochemistry (Molecular and Cellular) MBiochem (C700): 4 yıllık, sınavsız, Chemistry + ikinci fen zorunlu. Biyoinformatik/hesaplamalı biyoloji adına ayrı lisans programı listede görülmedi; Computer Science yıl 4'te Computational biology seçeneği var."
+  },
+  "general_notes": {
+    "advantages": [
+      "Beş alandan dördünde (CS, çekirdek mühendislik, biyomedikal mühendislik dalı, moleküler biyokimya) güçlü lisans programları var",
+      "Materials Science ve Biochemistry'de giriş sınavı yok",
+      "AP rotası çok net tanımlanmış: 4 AP 5 VEYA 3 AP 5 + SAT/ACT; Calculus AB kabul ediliyor (BC tercih)",
+      "Türkiye vatandaşları Reach Oxford Scholarship'e (tam harç + yaşam bursu + uçak bileti) başvurabiliyor (Türkiye DAC ODA listesinde)"
+    ],
+    "risks_and_traps": [
+      "Bu üniversitede 3B Modelleme / Endüstriyel Ürün Tasarımı alanında ayrı lisans programı YOK (lisans kurs listesinde tasarım programı bulunmuyor; Fine Art kapsam dışı). 'design_3d_modeling' alanı için Oxford uygun değil.",
+      "Türk Lise Diploması (Robert Kolej dahil tüm Lise Bitirme Diplomaları) kabul edilmiyor - AP/A-level/IB rotası zorunlu",
+      "AP Capstone (Seminar/Research) teklif koşuluna sayılmıyor; Calculus AB+BC ayrı sayılmıyor",
+      "TOEFL iBT: 21 Ocak 2026'dan itibaren alınan sınavlar şu an kabul edilmiyor - IELTS Academic 7.5 / bileşen 7.0 hedeflenmeli",
+      "Son başvuru 15 Ekim 2026 (2027 girişi) - UK normal tarihinden çok erken; TMUA/ESAT 12-16 Ekim 2026",
+      "Materials Science MEng için ATAS izni gerekli (uluslararası öğrenci); gecikme riski",
+      "Overseas ücretler yüksek: £66,580 (CS/Mühendislik/Malzeme) ve £58,280 (Biyokimya/Biomedical Sciences); uluslararası lisans bursu çok sınırlı",
+      "2027 girişi verileri; öğrencinin gerçek başvuru döngüsünde güncelleme gerekir"
+    ],
+    "rk_l11_l12_course_advice": "Beş alana eşit mesafede kalarak Oxford'u açık tutmak için: (1) AP ders seçimini 'zorunlu ders' mantığıyla planla - CS/Mühendislik/Biomedical için AP Calculus BC + AP Physics C (Mechanics/E&M) + AP Chemistry (Biochemistry/Biomedical Sciences için); (2) AP Seminar/AP Research teklif kotasına sayılmadığı için 4 AP 5'i Seminar/Research dışında tamamla; (3) AP Calculus BC almak hem CS hem mühendislik için AB'ye göre avantaj (AB kabul edilse de BC öneriliyor); (4) 4 yıllık Materials/Physics düşünülürse ATAS ve GCSE-level Chemistry şartını L11-L12'de Chemistry AP ile karşıla; (5) IELTS 7.5/7.0 ve TMUA/ESAT Ekim 2026 benzeri takvim için L12 başında hazırlık."
+  },
+  "verification_gaps": [
+    "Oxford resmi sayfasında QS World University Rankings by Subject 2026 mühendislik/CS sıralaması bulunamadı (UNVERIFIED)",
+    "AP ile kredi/muafiyet uygulaması Oxford resmi sayfasında belirtilmiyor (UNVERIFIED)",
+    "CS için 'Further Mathematics' şartının AP karşılığı resmi sayfada tanımlı değil (UNVERIFIED)",
+    "Oxford lisans vize sayfasındaki mali yeterlilik tablosu (tutar) bu turda çekilemedi; UKVI genel kuralı not edildi",
+    "Biomedical Engineering (H811) ve Materials Science (FJ22) için ayrı ayrı ESAT/ATAS ifadeleri: ATAS metni 'Physics or Materials' diyor; H811'in ATAS durumu ayrıca teyit edilmeli (UNVERIFIED)",
+    "2027 girişi verileri kullanıldı; 2028+ döngüsü için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/computer-science",
+    "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/engineering-science",
+    "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/materials-science",
+    "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/biochemistry-molecular-and-cellular",
+    "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/biomedical-sciences",
+    "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+    "https://www.ox.ac.uk/admissions/undergraduate/courses/admissions-requirements/international-qualifications",
+    "https://www.ox.ac.uk/admissions/undergraduate/applying/for-international-students/english-language-requirements-visas",
+    "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships",
+    "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford",
+    "https://www.ox.ac.uk/admissions/graduate/why-oxford/why-choose-oxford"
+  ],
+  "verified_date": "2026-12-16"
+}

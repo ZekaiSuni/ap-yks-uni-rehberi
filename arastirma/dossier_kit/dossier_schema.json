@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AP-YKS Universite RehberiSingleUniversityDossier",
+  "description": "Tek bir üniversite için 5 eşit alana (CS/Yazılım, Çekirdek Mühendislik, 3B/Ürün Tasarımı, Biyomedikal/Biyomühendislik, Moleküler/Biyoinformatik) tarafsız yaklaşan resmi kayıt-kabul dosyası şeması.",
+  "type": "object",
+  "required": [
+    "id",
+    "university_name",
+    "country",
+    "region",
+    "official_domain",
+    "academic_year_checked",
+    "qs_2026_overall",
+    "programs",
+    "turkish_diploma_policy",
+    "ap_requirements",
+    "standardized_and_entrance_tests",
+    "language_requirements",
+    "application_process",
+    "costs_and_scholarships",
+    "fit_by_field",
+    "general_notes",
+    "verification_gaps",
+    "source_urls",
+    "verified_date"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "university_name": { "type": "string" },
+    "country": { "type": "string" },
+    "region": { "type": "string", "enum": ["EU", "UK", "US", "TR"] },
+    "official_domain": { "type": "string" },
+    "academic_year_checked": { "type": "string" },
+    "qs_2026_overall": { "type": ["string", "null"] },
+    "qs_2026_engineering_or_subject": { "type": ["string", "null"] },
+    "programs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["field_category", "name", "degree_type", "duration_years", "language", "subject_specific_prereqs", "official_program_url"],
+        "properties": {
+          "field_category": {
+            "type": "string",
+            "enum": ["cs_software", "core_engineering", "design_3d_modeling", "biomedical_bioeng", "molecular_compbio"]
+          },
+          "name": { "type": "string" },
+          "ucas_or_program_code": { "type": ["string", "null"] },
+          "degree_type": { "type": "string" },
+          "duration_years": { "type": ["number", "string"] },
+          "language": { "type": "string" },
+          "numerus_fixus_or_capped": { "type": ["boolean", "null"] },
+          "subject_specific_prereqs": { "type": "array", "items": { "type": "string" } },
+          "official_program_url": { "type": "string" }
+        }
+      }
+    },
+    "turkish_diploma_policy": { "type": "object" },
+    "ap_requirements": { "type": "object" },
+    "standardized_and_entrance_tests": { "type": "object" },
+    "language_requirements": { "type": "object" },
+    "application_process": { "type": "object" },
+    "costs_and_scholarships": { "type": "object" },
+    "masters_bridge_note": { "type": ["string", "null"] },
+    "fit_by_field": {
+      "type": "object",
+      "required": ["cs_software", "core_engineering", "design_3d_modeling", "biomedical_bioeng", "molecular_compbio"],
+      "properties": {
+        "cs_software": { "type": ["string", "null"] },
+        "core_engineering": { "type": ["string", "null"] },
+        "design_3d_modeling": { "type": ["string", "null"] },
+        "biomedical_bioeng": { "type": ["string", "null"] },
+        "molecular_compbio": { "type": ["string", "null"] }
+      }
+    },
+    "general_notes": {
+      "type": "object",
+      "required": ["advantages", "risks_and_traps", "rk_l11_l12_course_advice"],
+      "properties": {
+        "advantages": { "type": "array", "items": { "type": "string" } },
+        "risks_and_traps": { "type": "array", "items": { "type": "string" } },
+        "rk_l11_l12_course_advice": { "type": "string" }
+      }
+    },
+    "verification_gaps": { "type": "array", "items": { "type": "string" } },
+    "source_urls": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "verified_date": { "type": "string" }
+  }
+}

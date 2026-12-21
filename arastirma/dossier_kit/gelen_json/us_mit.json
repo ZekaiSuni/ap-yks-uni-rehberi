@@ -1,0 +1,294 @@
+{
+  "id": "us_mit",
+  "university_name": "Massachusetts Institute of Technology (MIT)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "mit.edu",
+  "academic_year_checked": "2026/2027 (Class of 2030 maliyet ve AP politikası + 2026-27 başvuru döngüsü tarihleri; kontrol tarihi 2026-12-17)",
+  "qs_2026_overall": "#1 dünya (QS World University Rankings 2026 baskısı; MIT News 18 Haziran 2025: üst üste 14. yıl dünya 1 numarası). Güncel: QS 2027 baskısında da #1 (MIT News 17 Haziran 2026: üst üste 15. yıl)",
+  "qs_2026_engineering_or_subject": "QS by Subject 2026 (MIT News 25 Mart 2026): 12 alanda #1 - Chemical Engineering; Chemistry; Civil and Structural Engineering; Computer Science and Information Systems; Data Science and Artificial Intelligence; Electrical and Electronic Engineering; Engineering and Technology; Linguistics; Materials Science; Mechanical, Aeronautical, and Manufacturing Engineering; Mathematics; Physics and Astronomy. #2 olduğu alanlar: Architecture/Built Environment; History of Art; Biological Sciences; Economics and Econometrics; Marketing; Natural Sciences; Statistics and Operational Research",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Course 6-3 Computer Science and Engineering (Bachelor of Science in Computer Science and Engineering)",
+      "ucas_or_program_code": "Course 6-3 (EECS lisans ailesi: 6-1 Electrical Science and Engineering, 6-2 Electrical Engineering and Computer Science, 6-3, 6-4 Artificial Intelligence and Decision Making, 6-5 Electrical Engineering with Computing, 6-7 Computer Science and Molecular Biology, 6-9 Computation and Cognition, 6-14 Computer Science, Economics, and Data Science)",
+      "degree_type": "S.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kuruma (Institute) geneline başvuruluyor: başvuru formunda alan yalnızca 'What field of study appeals to you the most right now?' açılır liste sorusuyla soruluyor; major bildirimi 1. yılın bahar döneminde yapılıyor (istenirse 'undesignated sophomore' olarak ertelenebiliyor). Bölüm bazlı ayrı kabul kuralı yayımlanmıyor",
+        "Zorunlu lise dersi yok; 'geniş ve rigoroz lise programı' bekleniyor (catalog). SAT veya ACT zorunlu; kesme skor yok",
+        "Derece çizelgesinde laboratuvar şartı 6.1010 ile karşılanıyor (catalog degree chart)"
+      ],
+      "official_program_url": "https://catalog.mit.edu/degree-charts/computer-science-engineering-course-6-3/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Course 6-4 Artificial Intelligence and Decision Making (Bachelor of Science in Artificial Intelligence and Decision Making)",
+      "ucas_or_program_code": "Course 6-4",
+      "degree_type": "S.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "EECS bölümünün yapay zekâ ve karar verme odaklı lisans derecesi; kabul şartları Institute geneliyle aynı (SAT/ACT zorunlu, bölüm bazlı ön koşul yayımlanmıyor)",
+        "Derece çizelgesinde laboratuvar şartı 6.1010 ile karşılanıyor (catalog degree chart)"
+      ],
+      "official_program_url": "https://catalog.mit.edu/degree-charts/artifical-intelligence-decision-making-course-6-4/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Course 2 Mechanical Engineering (Bachelor of Science in Mechanical Engineering); esnek seçenekler Course 2-A Engineering (Bachelor of Science in Engineering) ve Course 2-OE Mechanical and Ocean Engineering",
+      "ucas_or_program_code": "Course 2 / 2-A / 2-OE",
+      "degree_type": "S.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Çekirdek dersler (catalog degree chart): 2.001 Mechanics and Materials I, 2.002 Mechanics and Materials II, 2.003[J] Dynamics and Control I, 2.004 Dynamics and Control II, 2.005/2.006 Thermal-Fluids Engineering I-II, 2.007 Design and Manufacturing I (veya 2.017[J] Design of Electromechanical Robotic Systems), 2.008 Design and Manufacturing II, 2.086 Numerical Computation for Mechanical Engineers, 2.671 Measurement and Instrumentation, 18.03 Differential Equations",
+        "Kabul şartları Institute geneliyle aynı; bölüm bazlı lise ders ön koşulu yayımlanmıyor"
+      ],
+      "official_program_url": "https://catalog.mit.edu/degree-charts/mechanical-engineering-course-2/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Course 3 Materials Science and Engineering (Bachelor of Science in Materials Science and Engineering); esnek seçenek Course 3-A",
+      "ucas_or_program_code": "Course 3 / 3-A",
+      "degree_type": "S.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Course 3-A: 'Bachelor of Science as Recommended by the Department of Materials Science and Engineering' başlıklı esnek plan (catalog degree chart)",
+        "Kabul şartları Institute geneliyle aynı; bölüm bazlı lise ders ön koşulu yayımlanmıyor"
+      ],
+      "official_program_url": "https://catalog.mit.edu/degree-charts/materials-science-engineering-course-3/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Course 6-2 Electrical Engineering and Computer Science / Course 6-1 Electrical Science and Engineering / Course 6-5 Electrical Engineering with Computing",
+      "ucas_or_program_code": "Course 6-2 / 6-1 / 6-5",
+      "degree_type": "S.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "EECS lisans programları listesi (bölüm sayfası): 6-1, 6-2, 6-3, 6-4, 6-5, 6-7, 6-9, 11-6 Urban Science and Planning with Computer Science, 6-14 Computer Science, Economics, and Data Science",
+        "Kabul şartları Institute geneliyle aynı; bölüm bazlı lise ders ön koşulu yayımlanmıyor"
+      ],
+      "official_program_url": "https://www.eecs.mit.edu/academics/undergraduate-programs/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Course 4-B Art and Design (Bachelor of Science in Art and Design) ve Course 4 Architecture (Bachelor of Science in Architecture)",
+      "ucas_or_program_code": "Course 4-B / Course 4",
+      "degree_type": "S.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "'Industrial/Product Design' adlı bağımsız lisans yok; School of Engineering lisans listesinde tasarım başlıklı dereceler Course 4-B Art and Design ve Course 4 Architecture (catalog). Ürün/mühendislik tasarımı içeriği Course 2'nin 2.007/2.008 Design and Manufacturing, 2.009 The Product Engineering Process ve 2.013 Engineering Systems Design dersleriyle takip ediliyor",
+        "Kabul şartları Institute geneliyle aynı; bölüm bazlı lise ders ön koşulu yayımlanmıyor. Başvuruda isteğe bağlı Visual Art & Architecture Portfolio (en fazla 10 görsel) ve Maker Portfolio gönderilebiliyor"
+      ],
+      "official_program_url": "https://catalog.mit.edu/degree-charts/architecture-course-4-b/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Course 20 Biological Engineering (Bachelor of Science in Biological Engineering)",
+      "ucas_or_program_code": "Course 20",
+      "degree_type": "S.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "School of Engineering lisans listesinde 'Biomedical Engineering' adlı derece yok; biyomühendislik kapısı Course 20 Biological Engineering (catalog)",
+        "Çekirdek dersler (catalog degree chart): 20.109 Laboratory Fundamentals in Biological Engineering, 20.309[J] Instrumentation and Measurement for Biological Systems, 20.320 Analysis of Biomolecular and Cellular Systems, 20.330[J] Fields, Forces and Flows in Biological Systems, 20.380 Biological Engineering Design, 20.110[J] Thermodynamics of Biomolecular Systems",
+        "Kabul şartları Institute geneliyle aynı; AP Biology ve AP Chemistry MIT'de kredi vermiyor"
+      ],
+      "official_program_url": "https://catalog.mit.edu/degree-charts/biological-engineering-course-20/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Course 6-7 Computer Science and Molecular Biology (Bachelor of Science in Computer Science and Molecular Biology)",
+      "ucas_or_program_code": "Course 6-7",
+      "degree_type": "S.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Bilgisayar bilimi + moleküler biyoloji ortak derecesi; REST (Restricted Electives in Science and Technology) şartı 5.12 ve 6.C06[J]/18.06 ile, laboratuvar şartı 7.003[J] veya 20.109 ile karşılanabiliyor (catalog degree chart)",
+        "Kabul şartları Institute geneliyle aynı; bölüm bazlı lise ders ön koşulu yayımlanmıyor"
+      ],
+      "official_program_url": "https://catalog.mit.edu/degree-charts/computer-science-molecular-biology-course-6-7/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Course 7 Biology (Bachelor of Science in Biology)",
+      "ucas_or_program_code": "Course 7",
+      "degree_type": "S.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Biyoloji lisansı; laboratuvar şartı 7.002 ve 7.003[J] ile karşılanabiliyor (catalog degree chart). Hesaplamalı yön için Course 6-7 Computer Science and Molecular Biology ve Course 6-9 Computation and Cognition seçenekleri de School of Engineering listesinde",
+        "Kabul şartları Institute geneliyle aynı; bölüm bazlı lise ders ön koşulu yayımlanmıyor"
+      ],
+      "official_program_url": "https://catalog.mit.edu/degree-charts/biology-course-7/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (holistik; MIT'in zorunlu lise dersi listesi yok, ülke kotası yok, notlar ABD sistemine çevrilmiyor. RC öğrencisi ABD vatandaşı/daimi oturumcusu olmadığı için 'uluslararası aday' sayılıyor - okulun ABD okulu olması bu tanımı değiştirmiyor)",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "hayır",
+    "minimum_gpa_percent": null,
+    "details": "Secondary School Report (SSR) + transkript okul danışmanı (yoksa eşdeğer okul görevlisi) tarafından gönderiliyor; transkript üç yıllık notları ve varsa ülkenin üniversitelerine giriş için gerekli dış sınav sonuçlarını (IB, A Levels vb.) kapsamalı; kesin notlar yalnız kabul edilenlerden isteniyor. Self-reported coursework formu yalnız ABD okul sistemlerindeki öğrenciler için; uluslararası okuldan gelenlerin transkripti doğrudan kullanılıyor. Türk diploması için YKS yerleştirme şartı tanımlanmıyor; öğrenci YKS'ye girerse sonucun sayfadaki 'ülke giriş sınavı' ifadesi kapsamında paylaşılıp paylaşılmayacağı resmi sayfada Türkiye özelinde doğrulanmadı (UNVERIFIED). Catalog'un transfer bölümünde 'International students are only eligible for fall entry' kuralı var; birinci sınıf başvuru döngüsü de sonbahar girişi için (karar yanıtı 1 Mayıs)"
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional (kabulde AP zorunlu değil; alınan ya da alınması planlanan AP skorları başvuruda self-report ediliyor, resmi gönderim kayıtta doğrulanıyor. Kredi yalnızca bazı AP'lerde 5 puanla veriliyor - Class of 2030 politikası)",
+    "min_ap_count": "AP kotası yok",
+    "min_ap_scores": "Kabulde minimum yok; kredi için ilgili AP'de 5 (düşük puana kısmi kredi yok; aynı sınav tekrarlanırsa yalnız yüksek skor sayılıyor)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["AP zorunlu değil; AP Computer Science sınavları kredi vermiyor; Calculus BC 5 → 18.01 kredisi; Calculus AB 5 → kredi yok, hızlandırılmış 18.01A/18.02A dizisine kayıt hakkı"],
+      "core_engineering": ["AP zorunlu değil; Physics C Mechanics ve Electricity & Magnetism ikisinde de 5 → 8.01 kredisi; Physics 1 ve Physics 2 kredi vermiyor"],
+      "design_3d_modeling": ["AP zorunlu değil; College Board'ın Arts, English, History & Social Sciences, World Languages & Cultures kategorilerindeki AP'lerde 5 → sınav başına 9 birim kısıtsız seçmeli kredi"],
+      "biomedical_bioeng": ["AP zorunlu değil; AP Biology ve AP Chemistry kredi vermiyor"],
+      "molecular_compbio": ["AP zorunlu değil; AP Biology ve AP Chemistry kredi vermiyor; Capstone ikilisi (Seminar + Research) 5+5 → toplam 9 birim kısıtsız seçmeli kredi"]
+    },
+    "excluded_ap_subjects": [
+      "Kredi VERMEYEN AP'ler (Class of 2030): Biology, Chemistry, Computer Science (tümü), Physics 1, Physics 2, Environmental Science, Statistics; ayrıca 5'in altındaki puanlar ve lisede alınan AP müfredatlı derslerin kendisi kredi vermiyor",
+      "AP Seminar + AP Research: ikisinde de 5 alınırsa toplam 9 birim kısıtsız seçmeli kredi; tek başına kredi yok",
+      "Öğrencinin L10 AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) kayıtları ders yüküdür, puan değil (sınavlar Mayıs 2027): AP Chemistry puanı MIT'de kredi vermiyor; AP Seminar ancak AP Research ile birlikte 5+5 olursa kredi sağlıyor"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "AP kredisi College Board'dan skorlar gelince otomatik işleniyor. Arts, English, History & Social Sciences, World Languages & Cultures kategorilerindeki AP'lerde 5 → sınav başına 9 birim kısıtsız seçmeli kredi; AP kredisi HASS Requirement'ın hiçbir bölümünü karşılamıyor. English Language and Composition veya English Literature and Composition'da 5 → 9 birim seçmeli kredi + First Year Essay Evaluation (FEE) yapılmadan CI-H/CI-HW Required kategorisine yerleşme (ilk yıl CI-HW/CI-H dersi yine zorunlu). Politika Class of 2030 (2026 sonbahar girişi) için geçerli; sonraki giriş sınıfları için değişebilir"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT veya ACT ZORUNLU (tüm birinci sınıf ve transfer adayları; ACT writing/science bölümleri ve SAT essay istenmiyor; kağıt ve dijital SAT kabul). Kesme/önerilen skor yok, bağlam içinde değerlendiriliyor. Superscore: aynı sınavın oturumları arasında bölüm başına en yüksek skor esas alınıyor; başvuruda resmi tam oturumlar self-report ediliyor, kayıtta doğrulanıyor. Class of 2030 kabul edilenlerin orta %50 aralığı: SAT Math 780-800, SAT ERW 740-770, ACT Math 35-36, ACT Reading 34-36, ACT English 35-36, ACT Composite 34-36. Test tarihleri: EA için 30 Kasım'dan önce, RA için 31 Aralık'tan önce (RA'da İngilizce testleri Ocak oturumlarına kadar)",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "English proficiency exam (non-native speakers için güçlü tavsiye - zorunlu değil)",
+        "modules_or_topics": "İngilizceyi beş yıldan kısa süredir kullanan VEYA evde/okulda İngilizce konuşmayan adaylara strongly recommend. Kabul edilenler ve minimum/önerilen: TOEFL (21 Ocak 2026 öncesi) 90/100; TOEFL (21 Ocak 2026 sonrası, 1-6 ölçek) 5/5.5; IELTS 7/7.5; Pearson PTE Academic 65/70; Cambridge C1 Advanced veya C2 Proficiency 185/190; Duolingo English Test 120/125",
+        "test_dates": "EA: 30 Kasım'a kadar; RA: 31 Aralık'a kadar (İngilizce testleri RA'da Ocak oturumlarına kadar kabul)",
+        "applies_to_programs": "Tüm lisans başvuruları"
+      }
+    ],
+    "interview_required": "koşullu - başvuru sonrası Educational Counselor (MIT mezunu gönüllü) ile mülakat sunulabiliyor (EA mülakatları Kasım, RA Ocak); kapasiteye göre atanıyor, sunulamazsa waived ve başvuru olumsuz etkilenmiyor"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Zorunlu İngilizce testi yok. Sunulursa minimum/önerilen: TOEFL iBT (21 Ocak 2026 öncesi) 90/100; TOEFL (21 Ocak 2026 sonrası 1-6 ölçek) 5/5.5; IELTS 7.0/7.5; PTE Academic 65/70; Cambridge 185/190; DET 120/125. Skorlar başvuruda self-report ediliyor, resmi gönderim kayıtta doğrulanıyor",
+    "rc_english_medium_waiver_accepted": "false (resmi muafiyet mekanizması yok; İngilizce testi de zorunlu değil) - MIT, İngilizceyi beş yıldan kısa süredir kullanan veya evde/okulda İngilizce konuşmayan ana dili İngilizce olmayan adaylara test sunmayı sadece güçlü tavsiye ediyor. RC'de eğitim dili İngilizce olduğu için öğrenci bu tavsiye grubunun dışında kalıyor; okul diploması/İngilizce eğitim belgesiyle alınan bir 'waiver' süreci tanımlanmıyor",
+    "local_language_requirement": null,
+    "notes": "İlk yıl yazma değerlendirmesi (FEE): AP English Language and Composition veya English Literature and Composition'da 5 alanlar FEE'den muaf kalıyor"
+  },
+  "application_process": {
+    "portal": "MIT'in kendi başvurusu (catalog: 'MIT has its own application'; başvuru ortamı Ağustos ortasından Ocak'ın ilk haftasına kadar açık). Yılda tek başvuru: EA ya da RA; EA'da reddedilenler RA'ya başvuramıyor",
+    "deadlines": [
+      { "round": "Early Action (non-binding, kısıtlayıcı olmayan)", "date": "1 Kasım (testler 30 Kasım'a kadar); kararlar Aralık ortası", "note": "Yerli ve uluslararası tüm adaylara açık; single-choice/bağlayıcı değil; erken başvuruya üstünlük yok (catalog). Ancak başka bir okulun 'single-choice' erken planına erken dönemde başvuran MIT'e EA ile aynı anda başvuramıyor; başka okula bağlayıcı erken planda kabul edilirse oraya gitmek zorunda. Kararlar: kabul / ret / erteleme (ertelenenler RA'da önyargısız yeniden değerlendiriliyor)" },
+      { "round": "Regular Action", "date": "4 Ocak (testler 31 Aralık'a kadar; İngilizce testleri Ocak oturumlarına kadar); kararlar Mart ortası", "note": "Başvuru ücreti 75 USD (zorluk durumunda fee waiver); kararlar kabul / ret / bekleme listesi" },
+      { "round": "Mali yardım başvurusu (kabul başvurusundan ayrı)", "date": "EA: 30 Kasım; RA: 15 Şubat (admissions sayfaları). SFS sayfasında EA tarihi CSS Profile/IDOC kesintisi nedeniyle 'Extended' (süre uzatıldı) olarak gösteriliyor; teklifler EA'da Ocak ortası, RA'da Mart ortası", "note": "Geç başvuru cezası yok; yardım başvurusu akademik yıl bitmeden (yalnız sonbahar döneminde olacaklar için Aralık ortası) tamamlanmalı" },
+      { "round": "February Updates & Notes (FUN) Formu", "date": "Şubat ortası", "note": "Ertelenen EA, kabul edilen EA ve RA adayları için yıl ortası notlarıyla birlikte" },
+      { "round": "Kayıt yanıtı", "date": "1 Mayıs", "note": "Kabul edilen adaylar için enrollment decision reply form" }
+    ],
+    "reference_letters_count": "2 öğretmen tavsiye mektubu zorunlu (biri matematik/fen, biri beşeri/sosyal bilimler/dil öğretmeni öneriliyor; bu kombinasyon kesin şart değil) + Secondary School Report (okul danışmanı ya da eşdeğer okul görevlisi) + isteğe bağlı danışman tavsiye mektubu, okul profili ve ek tavsiye mektubu. Tavsiyeler MIT başvuru portalı üzerinden isteniyor; geç gelen materyaller kabul ediliyor",
+    "essays_or_personal_statement": "MIT formundaki ana essay'ler: ilgi alanı (açılır listeden seçim) ve ona götüren yol; beklenenin dışında yapılan farklı bir şey; kişisel/akademik deneyimlerin MIT'de çözmek istediğin sorunlara etkisi; beklenmedik bir zorluğun yönetimi (her biri yaklaşık 100-200 kelime) + açık uçlu ek bilgi kutusu + kısa yanıtlar (her biri 40-50 kelime: eğlence için yapılan şey, hayran olunan kişi, saatlerce konuşulabilecek konu, generalist/specialist) + aktiviteler (yalnız 4 etkinlik, özgeçmiş değil form)",
+    "portfolio_or_maker_supplement": "Tamamen isteğe bağlı ('Creative portfolios are truly optional'), SlideRoom üzerinden: Maker Portfolio (kendi tasarımın mühendislik/el işi projeleri; en fazla 25 medya eki, toplam video en fazla 2 dakika, hareketli parçalı projelerde video gösterimi zorunlu, kod projelerinde kod tabanı + çalışan demo; süreç fotoğrafları bekleniyor; her aday için tek Maker portfolyosu), Visual Art & Architecture Portfolio (en fazla 10 görsel; başlık/medya/tarih/açıklama; tek portfolyo), Research Supplement (soru formu + özet/poster PDF + araştırma danışmanı tavsiyesi), Music & Theater Arts Portfolio. Portfolyo başına ücret 10 USD (fee waiver mümkün)",
+    "required_documents_checklist": [
+      "MIT başvuru formu + 75 USD ücret (veya fee waiver)",
+      "Secondary School Report (SSR) + transkript (okul danışmanı/eşdeğer görevli üzerinden; üç yıllık notlar + varsa dış sınav sonuçları; yalnız kabul edilenler kesin not gönderiyor)",
+      "SAT veya ACT self-reported skorlar (EA: 30 Kasım; RA: 31 Aralık test tarihleri)",
+      "2 öğretmen tavsiye mektubu (matematik/fen + beşeri/sosyal/dil önerilen)",
+      "AP/IB vb. sınav skorları self-report (alınan ya da planlanan)",
+      "İngilizce test sonucu (self-report; ana dili İngilizce olmayanlar için güçlü tavsiye)",
+      "Mali yardım için: CSS Profile (MIT kodu 3514) + ebeveyn vergi/gelir belgeleri IDOC üzerinden (ABD dışı belgeler İngilizce çeviriyle; profesyonel çeviri şart değil; ayrı ebeveynler için her ikisi de)",
+      "İsteğe bağlı: SlideRoom portfolyoları (Maker / Visual Art & Architecture / Research / Music & Theater Arts)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 harç 66.720 USD/yıl (tüm öğrencilere aynı liste fiyatı; uluslararası farkı yok) + öğrenci yaşam ücreti 420 USD. Resmi toplam bütçe (Cost of Attendance) 92.760 USD: harç 66.720 + yaşam ücreti 420 + yurt 14.090 + yemek 8.104 + kitap/malzeme 930 + kişisel 2.496; seyahat ödeneği adrese göre ayrıca tahmin ediliyor ve toplamda yok. Tüm birinci sınıf öğrencileri kampüste oturmak zorunda",
+    "annual_tuition_eu": "ABD/AB ayrımı yok: aynı liste fiyatı (harç 66.720 USD; toplam bütçe 92.760 USD). 'Uluslararası' tanımı mali yardımda yalnızca federal yardım (FAFSA) uygunluğuna göre; MIT Scholarships süreci yerli/uluslararası tüm adaylarda aynı",
+    "estimated_annual_living_cost": "Mali yardım hesabında kullanılan resmi rakamlarla harç dışı kalemler: yurt 14.090 + yemek 8.104 + kitap 930 + kişisel 2.496 + yaşam ücreti 420 = 26.040 USD/yıl (seyahat hariç)",
+    "visa_blocked_account_or_proof": "UNVERIFIED - iso.mit.edu sayfaları otomatik erişime kapalı (HTTP 403); F-1/I-20 için gereken güncel mali kanıt tutarı bu turda okunamadı",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "MIT Scholarship (need-based, geri ödemesiz grant)",
+        "coverage": "MIT need-blind + full-need: ödeme gücü kabul sürecinde dikkate alınmıyor (need blind), gösterilen ihtiyacın %100'ü karşılanıyor (full need) - taahhüt 'yerli ve uluslararası tüm lisans öğrencileri' için. Uluslararası öğrenciler 'tüm başvuranlarla aynı süreçle' değerlendiriliyor ve %100 demonstrated need karşılanıyor. Eşikler: 2025-26'dan itibaren aile geliri 200.000 USD altındakiler tipik olarak harçsız okuyor (grant/burs en az harcı karşılıyor); 100.000 USD altında ebeveyn katkısı 0 (öğrencinin yaz birikimi ve dönem içi çalışma katkısı bekleniyor). 2025-26 medyan net fiyat tablosu (MIT Scholarship alanlar): gelir 0-100.000 → burs 85.236 USD, harcın %100'ü, net fiyat 0; 100.000-200.000 → 67.848 USD, %100, net 19.734 USD; 200.000 üstü → 37.750 USD, %59, net 49.083 USD. 2025-26'da lisans öğrencilerinin %58'i MIT Scholarship aldı; burs alanlarda medyan ödenen yıllık fiyat 11.432 USD; öğrencilerin %88'i borçsız mezun oluyor",
+        "criteria": "CSS Profile (kod 3514, MIT'e özel ek sorular dahil) + ebeveyn vergi/gelir belgeleri IDOC üzerinden (ABD dışı vergi belgesi + İngilizce çeviri; profesyonel çeviri şart değil; ayrılmış/ayrı ebeveynler için her ikisi de). Eşikler sayfada ABD ailelerinin gelir dağılımına göre ifade ediliyor; uluslararası aileler aynı formülle değerlendiriliyor (ayrı uluslararası eşik tablosu yayımlanmıyor)",
+        "deadline": "EA: 30 Kasım; RA: 15 Şubat (2026-27 döngüsünde EA tarihi CSS Profile/IDOC kesintisi nedeniyle uzatıldı). Geç başvuruda ceza yok; teklifler EA'da Ocak ortası, RA'da Mart ortası"
+      }
+    ],
+    "need_blind_for_internationals": true
+  },
+  "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Lisans maliyeti need-blind tam ihtiyaç bursuyla (MIT Scholarship) çözülüyor - SFS sayfalarında lisans düzeyinde başka burs tipi sıralanmıyor. MIT master/doktora başvuruları lisans sonrası ayrı süreç, lisans mezunlarına otomatik geçiş yok.",
+  "fit_by_field": {
+    "cs_software": "EECS Course 6 ailesi: 6-3 Computer Science and Engineering, 6-4 Artificial Intelligence and Decision Making, 6-5 Electrical Engineering with Computing, 6-9 Computation and Cognition, 6-14 Computer Science, Economics, and Data Science. QS by Subject 2026: Computer Science and Information Systems #1, Data Science and Artificial Intelligence #1. Kabul edilenlerde SAT Math orta %50: 780-800.",
+    "core_engineering": "Course 2 Mechanical Engineering (+2-A esnek, 2-OE Mechanical and Ocean Engineering), Course 3 Materials Science and Engineering (+3-A), Course 6-1/6-2 (Elektrik). QS by Subject 2026: Mechanical, Aeronautical, and Manufacturing Engineering #1; Materials Science #1; Electrical and Electronic Engineering #1; Engineering and Technology #1.",
+    "design_3d_modeling": "Bağımsız endüstriyel ürün tasarımı lisansı yok; kapılar Course 4-B Art and Design, Course 4 Architecture (QS by Subject 2026 Architecture/Built Environment #2) ve Course 2'nin tasarım dersleri (2.007/2.008 Design and Manufacturing, 2.009 The Product Engineering Process, 2.013 Engineering Systems Design, 2.750[J] Medical Device Design). Başvuruda isteğe bağlı Maker Portfolio ve Visual Art & Architecture Portfolio çizim/tasarım pratiği/3B/maker işlerini fakülte incelemesine taşıyor.",
+    "biomedical_bioeng": "'Biomedical Engineering' adlı lisans yok; karşılığı Course 20 Biological Engineering (20.109 Laboratuvar Temelleri, 20.309[J] Biyolojik Sistemler için Ölçüm ve Enstrümantasyon, 20.380 Biological Engineering Design) ve Course 2'deki 2.750[J] Medical Device Design seçeneği. QS by Subject 2026 Biological Sciences #2.",
+    "molecular_compbio": "Course 6-7 Computer Science and Molecular Biology (hesaplamalı biyoloji kesişimi) ve Course 7 Biology; ilgili ortak derece Course 5-7 Chemistry-Biology (catalog listesi). QS by Subject 2026 Biological Sciences #2, Chemistry #1."
+  },
+  "general_notes": {
+    "advantages": [
+      "Uluslararası öğrencilerde need-blind kabul + %100 demonstrated need (yerli ve uluslararası tüm lisans öğrencileri için); 200.000 USD altı gelirde tipik olarak harçsız, 100.000 USD altında ebeveyn katkısı 0 - 'tam ihtiyaç bursu' önceliğini doğrudan karşılayan az sayıda okuldan biri",
+      "EA non-binding ve single-choice değil; kabulde ülke kotası yok; portfolyolar tamamen isteğe bağlı ve Maker Portfolio mühendislik/el işi projelerini fakülte incelemesine taşıyor",
+      "Maliyet tablosu şeffaf: 2026-27 harç 66.720 USD, toplam bütçe 92.760 USD; burs alanlarda 2025-26 medyan ödenen fiyat 11.432 USD",
+      "Kabul istatistikleri şeffaf: Class of 2030'da 28.349 başvuru, 1.318 kabul (%4,6); uluslararası 6.469 başvuruda 122 kabul"
+    ],
+    "risks_and_traps": [
+      "Uluslararası kabul oranı çok düşük: Class of 2030'da 6.469 uluslararası başvuruda 122 kabul (yaklaşık %1,9); EA 11.883 başvuruda 655 kabul, 7.738 kişi RA'ya ertelendi",
+      "SAT/ACT zorunlu; kabul edilenlerde SAT Math 780-800, SAT ERW 740-770 (orta %50) - hazırlık en üst bandı hedeflemeli",
+      "EA'da reddedilen RA'ya başvuramıyor (yılda tek başvuru). MIT EA, başka bir okulun 'single-choice' erken planıyla (ör. Harvard Restrictive Early Action) aynı dönemde kullanılamaz - erken tur seçimi planlanırken bu çakışma dikkate alınmalı",
+      "AP kredisi sınırlı: Biology, Chemistry, Computer Science, Physics 1/2, Statistics, Environmental Science kredi vermiyor; Calculus AB 5 yalnızca hızlandırılmış ders dizisi hakkı veriyor; AP Seminar tek başına sayılmıyor. L10'daki AP Chemistry ve AP Seminar kayıtları ders yüküdür, puan değil (sınavlar Mayıs 2027)",
+      "Yardım olmaksızın dört yıllık maliyet 92.760 USD/yıl bütçesiyle yaklaşık 370.000 USD mertebesinde (seyahat hariç); burs CSS Profile + IDOC belgelerine göre belirleniyor, geç başvuru teklifi geciktiriyor",
+      "Zorunlu İngilizce testi yok ama resmi 'waiver' belgesi de yok; ana dili İngilizce olmayan adaylardan beş yıldan kısa süredir İngilizce kullananlara test güçlü tavsiye. İstenirse eşikler: IELTS 7.0 (önerilen 7.5), TOEFL 90 (önerilen 100; yeni ölçekte 5/5.5)"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) SAT/ACT: L10-L11'de hazırlan; SAT Math 780-800 bandı hedeflenmeli (EA için testler 30 Kasım, RA için 31 Aralık; superscore var, en iyi bölüm skorları birleşiyor). (2) AP planı: MIT'de kabul için AP kotası yok; kredi açısından anlamlı olanlar Calculus BC (5 → 18.01 kredisi) ve Physics C Mechanics + E&M ikilisi (5+5 → 8.01 kredisi). L10 AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) ders yüküdür, puan değil (sınavlar Mayıs 2027); AP Chemistry puanı MIT'de kredi vermez, AP Seminar yalnızca AP Research ile birlikte 5+5 olursa toplam 9 birim seçmeli kredi verir. CS, makine, malzeme, biyomühendislik ve moleküler biyoloji yolları için ortak zemin ileri matematik + fizik; alan seçimi başvuru anında bağlayıcı değil (major 1. yılın bahar döneminde bildiriliyor), bu yüzden L11-L12'de tek alana erken kilitlenmek yerine matematik-fizik-bilgisayar-biyoloji/kimya dengesi korunmalı. (3) İngilizce: RC'de eğitim dili İngilizce olduğu için MIT'in test tavsiye grubu dışında kalınıyor; yine de güçlü bir IELTS/TOEFL skoru dosyayı zorlamaz, istenirse IELTS 7.5 veya TOEFL 100 hedefi konforlu seviye. (4) Maker/El işi/Çizim: kendi tasarlayıp yapılan projeleri süreç fotoğraflarıyla belgeleyerek L11'den itibaren isteğe bağlı Maker Portfolio (en fazla 25 medya, 2 dakika video) ve Visual Art & Architecture Portfolio (en fazla 10 görsel) hazırlanabilir - portfolyo gerçekten 'truly optional'. (5) Finans: CSS Profile (kod 3514) + IDOC belgelerini erken topla (EA 30 Kasım, RA 15 Şubat); need-blind olduğu için yardım istemek kabul şansını etkilemiyor."
+  },
+  "verification_gaps": [
+    "F-1/I-20 için gereken güncel mali kanıt tutarı okunamadı (iso.mit.edu HTTP 403)",
+    "200.000/100.000 USD gelir eşiklerinin Türkiye'den gelen gelir ve kur farkıyla uluslararası ailelerde nasıl hesaplandığı resmi sayfada ayrıca yayımlanmıyor; 'aynı süreç' ifadesiyle kaydedildi",
+    "YKS sonucunun transkriptle paylaşılması beklenen 'ülke giriş sınavı' kapsamına girip girmediği MIT resmi sayfasında Türkiye özelinde doğrulanmadı (UNVERIFIED)",
+    "Bölüm bazlı kontenjan sınırları (varsa) bu turda incelenmedi; major bildirimi 1. yılın bahar döneminde yapılıyor",
+    "AP kredi politikası Class of 2030 (2026 sonbahar girişi) için geçerli; öğrencinin gerçek başvuru döngüsü için resmi güncelleme gerekli",
+    "EA mali yardım son tarihi 2026-27 döngüsünde CSS Profile/IDOC kesintisi nedeniyle 'Extended' gösteriliyor; sabit yeni tarih yayımlanmadı"
+  ],
+  "source_urls": [
+    "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+    "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/making-mit-affordable/",
+    "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+    "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+    "https://mitadmissions.org/apply/firstyear/tests-scores",
+    "https://mitadmissions.org/apply/firstyear/deadlines-requirements",
+    "https://mitadmissions.org/apply/firstyear/portfolios-additional-material",
+    "https://mitadmissions.org/apply/process/stats/",
+    "https://mitadmissions.org/apply/firstyear/international/",
+    "https://mitadmissions.org/apply/firstyear/early-vs-regular/",
+    "https://mitadmissions.org/apply/firstyear/interview/",
+    "https://mitadmissions.org/apply/firstyear/letters-of-recommendation/",
+    "https://mitadmissions.org/apply/firstyear/essays-activities-academics/",
+    "https://mitadmissions.org/apply/firstyear/first-year-eligibility/",
+    "https://mitadmissions.org/apply/firstyear/transcripts/",
+    "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/advanced-placement",
+    "https://firstyear.mit.edu/academics-exploration/major-exploration/",
+    "https://catalog.mit.edu/mit/undergraduate-education/admissions/admissions.pdf",
+    "https://catalog.mit.edu/schools-engineering/",
+    "https://catalog.mit.edu/degree-charts/computer-science-engineering-course-6-3/",
+    "https://catalog.mit.edu/degree-charts/artifical-intelligence-decision-making-course-6-4/",
+    "https://catalog.mit.edu/degree-charts/mechanical-engineering-course-2/",
+    "https://catalog.mit.edu/degree-charts/mechanical-engineering-course-2-a/",
+    "https://catalog.mit.edu/degree-charts/materials-science-engineering-course-3/",
+    "https://catalog.mit.edu/degree-charts/materials-science-engineering-course-3-a/",
+    "https://catalog.mit.edu/degree-charts/architecture-course-4-b/",
+    "https://catalog.mit.edu/degree-charts/architecture-course-4/",
+    "https://catalog.mit.edu/degree-charts/biological-engineering-course-20/",
+    "https://catalog.mit.edu/degree-charts/computer-science-molecular-biology-course-6-7/",
+    "https://catalog.mit.edu/degree-charts/biology-course-7/",
+    "https://www.eecs.mit.edu/academics/undergraduate-programs/",
+    "https://meche.mit.edu/education/undergraduate/course-2",
+    "https://news.mit.edu/2025/qs-ranks-mit-worlds-no-1-university-0618",
+    "https://news.mit.edu/2026/qs-world-university-rankings-rates-mit-no-1-12-subjects-0325",
+    "https://news.mit.edu/2026/qs-ranks-mit-worlds-no-1-university-0617"
+  ],
+  "verified_date": "2026-12-17"
+}

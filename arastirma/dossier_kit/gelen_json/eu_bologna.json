@@ -1,0 +1,271 @@
+{
+  "id": "eu_bologna",
+  "university_name": "University of Bologna",
+  "country": "İtalya",
+  "region": "EU",
+  "official_domain": "unibo.it",
+  "academic_year_checked": "2026/2027 giriş çağrıları (Genomics, Building Construction Engineering) ve 2026/2027 program sayfaları; kontrol tarihi 2026-12-17. Genomics için 2027/2028 ön duyurusu (preavviso) yayımlanmış ancak 2027/2028 çağrıları henüz kesinleşmedi.",
+  "qs_2026_overall": "UNVERIFIED (QS 2026 sayısı resmi Bologna sayfalarında bu turda bulunamadı). En güncel resmi bilgi: QS World University Rankings 2027'de #123 dünya, İtalya'da 3. (Unibo Magazine, 18 Haziran 2026; 15 sıra yükseldi).",
+  "qs_2026_engineering_or_subject": "UNVERIFIED - QS by Subject 2026'da mühendislik/CS'e özgü sıralamalar bu turda resmi sayfada çıkarılmadı. Bologna resmi sıralama sayfası genel olarak QS by Subject'te 25 disiplinde ilk 100'de, 16 disiplinde İtalya 1.'si olduğunu belirtiyor.",
+  "programs": [
+    {
+      "field_category": "molecular_compbio",
+      "name": "Genomics BSc",
+      "ucas_or_program_code": "6343; L-2 (Biotechnologies)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; 2026/2027 toplam 60 yer: 12'si İtalya dışında ikamet eden non-EU vatandaşlara, 48'i İtalyan/EU/eşdeğer adaylara (1. turda 24 + 2. turda 24; boş non-EU yerleri EU kontenjanına geçer)",
+        "Non-EU (yurt dışı) aday yalnız 1. tura (Mayıs) SAT ile başvurabilir: SAT General Test, 1 Oca 2025 sonrası alınmış; College Board kurum kodu 6993 ile skorların Bologna'ya 25 Mayıs 2026'ya kadar elektronik ulaşması şart",
+        "Eşik: SAT toplam ≥600/1600 (1. tur); 2. ve olağanüstü turlar (EU/eşdeğer) TOLC-I (İtalyanca) ≥12/50. Sıralama yalnız test skoruyla; eşitlikte Matematik bölümü puanı, sonra genç aday öncelikli",
+        "İngilizce B2: SAT yoluyla başvuranlarda şart karşılanmış sayılıyor; diğer yollarda B2 sertifikası (CLA listesi, 1 Oca 2022 sonrası düzenlenmiş) başvuru son tarihine kadar Studenti Online'a yüklenmeli; IB / Amerikan Lise Diploması / İngilizce alınmış GCE muafiyet sayılıyor",
+        "OFA: SAT <500 veya TOLC-I Matematik <10/20 puanlarında ek öğrenim yükümlülüğü (31 Mar 2028'e kadar tamamlanmalı) - çağrı metni bu eşikleri veriyor ancak SAT kabul eşiği 600 olduğu için pratik etkisi sınırlı",
+        "2026/2027 takvimi (1. tur): kayıt 22 Oca-25 May 2026 13:00; sıralama 5 Haz 2026; kayıt 5-11 Haz 2026; başvuru ücreti €20 (PagoPA)",
+        "Yabancı diploma en az 12 yıllık olmalı; diploma 31 Ara 2026'ya kadar alınmış olmalı (geç alınırsa kayıt geçersiz)"
+      ],
+      "official_program_url": "https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6343"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Building Construction Engineering BSc",
+      "ucas_or_program_code": "6623; L-23 (Building Sciences)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; Ravenna kampüsü; 2026/2027 toplam 250 yer: 1. seçimde non-EU yurt dışı 150 + İtalya/EU/eşdeğer 30; 2. seçimde non-EU yurt dışı 40 + İtalya/EU/eşdeğer 30 (toplam non-EU yurt dışı kontenjanı 190, EU/eşdeğer 60)",
+        "1. ve 2. seçimlerde zorunlu test CEnT-S: CEnT@UNI (27 Kas-31 Ara 2025 ve 2026'da 1 Oca sonrası) herkes için; CEnT@HOME yalnız non-EU yurt dışı kontenjanında yarışan adaylar için geçerli (27 Kas 2025 sonrası). Aynı CEnT-S birden çok seçimde kullanılabiliyor; her makro dönemde bir kez tekrar alınabiliyor, sıralamada son sonuç geçerli",
+        "Olağanüstü seçimde (varsa) SAT kabul ediliyor: 1 Oca 2025-12 Eyl 2026; yalnız EU/eşdeğer ve EU ile yarışan non-EU gruplarına açık (non-EU yurt dışı kontenjanı olağanüstü seçimde yok)",
+        "İngilizce B2 sertifikası zorunlu (çağrı anexindeki CLA listesi); sertifika Studenti Online'a seçim son tarihlerine kadar yüklenmeli, yüklenmezse eleme",
+        "OFA: CEnT-S Matematik bölümü <8/15 (veya olağanüstü seçimde SAT Matematik <320/800) alan ve yer bulan adaylara Matematik OFA'sı (31 Mar 2028'e kadar)",
+        "2026/2027 takvimi: 1. seçim başvurusu 3 Mar-3 Nis 2026 13:00 (CEnT-S 27 Kas 2025-31 Mar 2026); 2. seçim başvurusu 6 Nis-3 Tem 2026 13:00 (CEnT-S 30 Haz 2026'ya kadar); sıralamalar 21 Nis 2026 ve sonrası; Universitaly ön kaydı vize için zorunlu"
+      ],
+      "official_program_url": "https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6623"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science BSc",
+      "ucas_or_program_code": "6640; L-31 (Computer Science)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; Bologna kampüsü; 2026/2027: 150 yer; zorunlu giriş testi TOLC-I (CISIA)",
+        "Öğretim dili İtalyanca: İtalyanca öğretimli programlarda yabancı diploma ile başvuranlardan İtalyanca şartı (BOLOGNA uluslararası öğrenciler sayfasındaki dil doğrulama süreçleri) aranır - bu programda İtalyanca B2 fiilen gereklidir",
+        "İngilizce öğretimli CS lisansı Bologna'da yok; İngilizce yüksek lisanslarda Computer Science (LM-18) ve Computer Science and Engineering (LM-32) yolları var"
+      ],
+      "official_program_url": "https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6640"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science and Engineering BSc",
+      "ucas_or_program_code": "6673; L-8/L-31",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; Cesena kampüsü; 2026/2027: 244 yer; zorunlu giriş testi TOLC-I (CISIA)",
+        "Öğretim dili İtalyanca (İtalyanca B2 fiilen gerekli); Computer Engineering (6668, Bologna, L-8R, İtalyanca, TOLC-I, 229 yer) ve Electronics and Telecommunications Engineering (6672, L-8, TOLC-I, 120 yer) da İtalyanca mühendislik lisansları"
+      ],
+      "official_program_url": "https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6673"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Industrial Design BSc",
+      "ucas_or_program_code": "L-4 (Industrial Design)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program (Restricted access - TOLC-I); Bologna kampüsü; Mimarlık Bölümü (DA)",
+        "Öğretim dili İtalyanca: İtalyanca B2 fiilen gerekli; İngilizce öğretimli ürün tasarımı lisansı Bologna'da yok",
+        "2026/2027 kontenjan sayısı program sayfasında bu turda çıkarılmadı (UNVERIFIED); Architecture (LM-4 tek döngü, 6729) da İtalyanca ve ulusal kontenjanlı (yerel sınav) olarak listeleniyor"
+      ],
+      "official_program_url": "https://corsi.unibo.it/1cycle/IndustrialDesign"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering BSc",
+      "ucas_or_program_code": "6669; L-8R (Information Technology Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; Cesena kampüsü; zorunlu giriş testi TOLC-I (CISIA)",
+        "Öğretim dili İtalyanca (İtalyanca B2 fiilen gerekli); program sayfasında 150 yer bilgisi yer alıyor",
+        "İngilizce köprü: Biomedical Engineering yüksek lisansı (LM-21, Cesena) İngilizce öğretimli; lisans sonrası geçiş bu turda ayrıntılı incelenmedi (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6669"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (koşullu: en az 12 yıllık eğitim + YKS geçiş belgesi (TYT+AYT) + program giriş testi/seçimi + öğretim diline göre dil şartı)",
+    "requires_yks_placement": "true (Bologna ülke bazlı yeterlilik sayfası Türkiye için: nihai lise diploması (Lise Diplomasi) + yerel YKS giriş sınavlarını (TYT ve AYT bölümleri dahil) geçildiğini ve Türkiye'de üniversiteye erişim sağlayan puana ulaşıldığını gösteren belge; belgeler çevrilmeli ve orijinallik/değer onayı desteklenmeli). Bologna genel kuralı da üniversiteye girişin sınavla olduğu ülkelerde o sınavın geçilmesini istiyor",
+    "requires_foundation_or_studienkolleg": "hayır (12 yıl için gerekmez; 11/10 yıllık sistemlerde 1./2. yıl üniversite sınavları belgesi veya Foundation Year gibi telafi önlemleri var - Bologna Foundation Year sunmadığını belirtiyor; Robert Kolej 12 yıllık olduğu için gerekmez)",
+    "minimum_gpa_percent": null,
+    "details": "Yabancı diploma en az 12 yıllık öğrenim sonunda alınmış ve alındığı ülkede benzer bir lisans programına erişim sağlamalı. Kayıtta: orijinal diploma (çeviri + orijinallik onayı), değer belgesi (Dichiarazione di Valore veya CIMEA/ARDI eşdeğeri), giriş sınavı ülkeleri için sınavı geçme belgesi (Türkiye için YKS), 10-11 yıllık sistemlerde ek akademik belge istenir. Değerlendirme kabul aşamasında temel yeterlilik testiyle, kayıt (matriculation) aşamasında International Student Administration Office'in resmî (başlık/süre/seviye/kurum) değerlendirmesiyle yapılır."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission (Türk Lise Diploması ile başvuruda AP şartı yok; AP yalnız ABD Lise Diploması yolunda kullanılıyor)",
+    "min_ap_count": "Türkiye diploması için AP şartı yok; ABD Lise Diploması ile başvuruda en az 3 AP",
+    "min_ap_scores": "ABD diplomasında 3-5 puan arası, birbirinden farklı ve başvurulan programla ilgili derslerden en az 3 AP (College Board kodu 6993 ile resmi gönderim)",
+    "ap_calc_ab_accepted": "Türk diploması yolunda AP kullanılmadığı için uygulanabilir değil; ABD diploması yolunda Calculus AB/BC ayrımı ülke sayfasında belirtilmemiş (UNVERIFIED)",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["Türk Lise Diploması için AP dersi şartı yok"],
+      "core_engineering": ["Türk Lise Diploması için AP dersi şartı yok"],
+      "design_3d_modeling": ["Türk Lise Diploması için AP dersi şartı yok"],
+      "biomedical_bioeng": ["Türk Lise Diploması için AP dersi şartı yok"],
+      "molecular_compbio": ["Türk Lise Diploması için AP dersi şartı yok"]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research ülke sayfasındaki ilgili dersler arasında sayılmıyor; öğrencinin L10 AP Seminar dersi haftada 2 saat ders yüküdür, AP puanı değildir (sınav Mayıs 2027)",
+      "AP Chemistry de (L10; haftada 5 saat) Türkiye diploması yolunda puan olarak kullanılmıyor"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UNVERIFIED - AP ile ders muafiyetine dair Bologna sayfalarında bilgi bulunamadı."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT, Genomics'te 1. turda (non-EU yurt dışı adaylar için tek yol) ve Building Construction Engineering'de yalnız olağanüstü seçimde alternatif: Genomics College Board kodu 6993 ile skor gönderimi, 1 Oca 2025 sonrası SAT, eşik ≥600/1600. Building Construction'da 1./2. seçimler CEnT-S ile; SAT olağanüstü seçimde (12 Eyl 2026'ya kadar alınmış) geçerli. ACT çağrılarda geçmiyor (UNVERIFIED).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "SAT (College Board) - Genomics / Building Construction (olağanüstü)",
+        "modules_or_topics": "Reading and Writing (54 soru) + Math (44 soru), her bölüm 800 puan. Genomics'te eşitlikte Matematik puanı, sonra genç aday. Skor College Board'dan Bologna'ya (kod 6993) elektronik gönderilmeli",
+        "test_dates": "Genomics 1. tur: SAT sonuçları 25 Mayıs 2026'ya kadar üniversiteye ulaşmalı (kayıt 22 Oca-25 May 2026). Building Construction olağanüstü: SAT 1 Oca 2025-12 Eyl 2026, başvuru 2-18 Eyl 2026",
+        "applies_to_programs": "Genomics (non-EU için zorunlu yol); Building Construction Engineering (olağanüstü seçim alternatifi)"
+      },
+      {
+        "exam_name": "CEnT-S (CISIA English Test - Sciences)",
+        "modules_or_topics": "İngilizce fen testi (Matematik, Metin/Veri Akıl Yürütme, Biyoloji, Kimya, Fizik bölümleri); CEnT@UNI yüz yüze herkes için, CEnT@HOME yalnız non-EU yurt dışı kontenjanında yarışanlar için geçerli. Matematik <8/15 OFA getiriyor (Building Construction)",
+        "test_dates": "Building Construction: 1. seçim için 27 Kas 2025-31 Mar 2026; 2. seçim için 27 Kas 2025-30 Haz 2026",
+        "applies_to_programs": "Building Construction Engineering (1./2. seçimler)"
+      },
+      {
+        "exam_name": "TOLC-I (CISIA, İtalyanca)",
+        "modules_or_topics": "50 soru/110 dk: Matematik 20, Fen Bilimleri 10, Sözel Anlama 10, Mantık 10; üstüne sayılmayan ek İngilizce bölümü. Genomics 2./olağanüstü turlarında eşik ≥12/50 (Matematik <10/20 OFA). Bologna'da yalnız yüz yüze TOLC@UNI düzenleniyor (Genomics için @home yalnız non-EU yurt dışı kontenjanında geçerli)",
+        "test_dates": "Genomics 2. tur: TOLC-I 10 Tem 2026'ya kadar (kayıt 8 Haz-13 Tem 2026); olağanüstü tur 11 Eyl 2026'ya kadar",
+        "applies_to_programs": "Genomics (EU/eşdeğer turları), Computer Science, Computer Science and Engineering, Computer Engineering, Biomedical Engineering, Industrial Design (İtalyanca lisanslar)"
+      }
+    ],
+    "interview_required": "Yok - İngilizce lisans çağrılarında (Genomics, Building Construction) mülakat şartı yer almıyor; kabul test puanı ve sıralamayla. Portfolyo da istenmiyor (Industrial Design'da dahil TOLC-I temelli)."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce programlarda B2 (CEFR) sertifikası İsteniyor: Genomics'te SAT yolunda B2 karşılanmış sayılıyor; diğer yollarda CLA tanınan sertifika listesi (1 Oca 2022 sonrası düzenlenmiş) ile B2 belgesi son tarihe kadar Studenti Online'a yüklenmeli. Building Construction'da B2 sertifikası çağrı annex'indeki CLA listesine göre zorunlu. Somut IELTS/TOEFL puan karşılıkları bu turda CLA tablosundan çıkarılmadı (UNVERIFIED) - başvuru öncesi CLA 'riconoscimento idoneità linguistica' tablosundan kontrol edilmeli",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "İtalyanca öğretimli lisanslarda İtalyanca yeterlilik şartı (üniversitenin uluslararası öğrenciler dil doğrulama süreci); İtalyanca B2 fiilen gerekli",
+    "notes": "İngilizce muafiyetleri: IB Diploması, Amerikan Lise Diploması (sisteminde en az 2 yıl okumuş) veya İngilizce alınmış GCE (Genomics çağrısı). Robert Kolej yalnızca 12 yıllık Türk MEB Lise Diploması verdiği (ayrı ABD lise diploması vermediği) için bu muafiyetler uygulanmıyor; Genomics'te SAT yolu B2'yi karşılıyor, diğer yollarda B2 sertifikası gerekir. TOLC-I'deki ek İngilizce bölümü B2 kanıtı sayılmıyor."
+  },
+  "application_process": {
+    "portal": "Studenti Online (Bologna öğrenci portalı; seçim başvurusu ve €20 ücret PagoPA) + CISIA (TOLC/CEnT-S kayıt) / College Board (SAT, kod 6993) + Universitaly ön kayıt (vize) + ER.GO portalı (ISEE belgeleri, burs ve indirim başvuruları)",
+    "deadlines": [
+      { "round": "Genomics 1. tur (non-EU yurt dışı, SAT)", "date": "Kayıt 22 Oca-25 May 2026 13:00; SAT skorları 25 May 2026'ya kadar ulaşmalı; sıralama 5 Haz 2026; kayıt 5-11 Haz 2026", "note": "€20 seçim ücreti; aynı ücret sonraki turlara da geçerli ancak her turda yeniden başvuru gerekir" },
+      { "round": "Genomics 2. tur (EU/eşdeğer, TOLC-I)", "date": "Kayıt 8 Haz-13 Tem 2026 13:00; TOLC-I 10 Tem 2026'ya kadar; sıralama 23 Tem 2026; kayıt 24-29 Tem 2026", "note": "Olağanüstü tur: kayıt 7-14 Eyl 2026, TOLC-I 11 Eyl 2026'ya kadar" },
+      { "round": "Building Construction Engineering 1. seçim", "date": "Başvuru 3 Mar-3 Nis 2026 13:00; CEnT-S 27 Kas 2025-31 Mar 2026; sıralama 21 Nis 2026", "note": "1. seçimde non-EU yurt dışı 150 + EU/eşdeğer 30 yer" },
+      { "round": "Building Construction Engineering 2. seçim", "date": "Başvuru 6 Nis-3 Tem 2026 13:00; CEnT-S 30 Haz 2026'ya kadar", "note": "2. seçimde non-EU yurt dışı 40 + EU/eşdeğer 30 yer" },
+      { "round": "Building Construction olağanüstü seçim (SAT)", "date": "Başvuru 2-18 Eyl 2026 13:00; SAT 1 Oca 2025-12 Eyl 2026; sıralama 15 Eki 2026", "note": "Yalnız EU/eşdeğer ve EU ile yarışan non-EU gruplarına açık" },
+      { "round": "ER.GO burs başvurusu (2026/2027)", "date": "Çevrimiçi başvuru 24 Ağu 2026 16:00'ya kadar", "note": "ER.GO burs başvurusu aynı zamanda tam harç muafiyeti (No Tax Area) başvurusunu da otomatik açar" },
+      { "round": "ISEE / yabancı gelir belgeleri (harç indirimi)", "date": "30 Eki 2026 18:00 (geç başvuruda 16 Kas 2026 18:00 + €100 mora); belgeler 20 Kas 2026'ya kadar yüklenebilir", "note": "ER.GO portalı üzerinden; belge sunulmazsa programın azami harcı uygulanır" },
+      { "round": "Universitaly ön kayıt ve vize", "date": "Program çağrılarına göre; MUR vize son tarihi 30 Kasım 2026 (2026/27) / 31 Ekim 2027 (2027/28)", "note": "Ön kayıt kabul/kontenjan garantisi değildir; Bologna akademik uygunluk mektubu (letter of academic eligibility) düzenlemiyor" }
+    ],
+    "reference_letters_count": "Yok - referans mektubu istenmiyor",
+    "essays_or_personal_statement": "Yok - kişisel ifade/niyet mektubu şartı çağrılarda yer almıyor (kabul test + sıralama temelli)",
+    "portfolio_or_maker_supplement": "Yok - portfolyo şartı yer almıyor (Industrial Design dahil kabul TOLC-I puanı ve sıralamayla)",
+    "required_documents_checklist": [
+      "Studenti Online hesabı + seçim başvurusu (€20 PagoPA; ARCHED/program bazlı ücretler ayrıca kontrol edilmeli)",
+      "Giriş testi: SAT resmi skor gönderimi (College Board kodu 6993) veya CEnT-S/TOLC-I sonucu (CISIA üzerinden; kimlik bilgileri Studenti Online ile birebir eşleşmeli)",
+      "İngilizce programlarda B2 sertifikası (CLA listesi) veya muafiyet belgesi (IB/Amerikan diploması/GCE); İtalyanca programlarda İtalyanca yeterlilik süreci",
+      "Nihai lise diploması (en az 12 yıl) + Türkiye için YKS geçiş belgesi (TYT+AYT, üniversite erişimine yeterli puan); belgeler çeviri + orijinallik onayı + değer belgesi ile",
+      "Pasaport, Universitaly ön kaydı, öğrenci vizesi ('study/university enrolment'); İtalya'ya varıştan itibaren 8 gün içinde oturum izni başvurusu ve sağlık güvencesi (SSN kaydı veya özel sigorta)",
+      "ER.GO başvurusu için: aile gelir/varlık belgeleri (yabancı gelir için ER.GO'nun istediği formatta, konsolosluk/onaylı belgeler ve çeviriler) + ISEE/ISEEUP bilgileri"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "Bologna'da harç iki parçalı: her yıl herkes için sabit €157,04 (€140 bölge vergisi + €16 pul + €1,04 sigorta) + ISEE'ye göre değişken kısım. Değişken kısımda tam muafiyet ISEE ≤€27.000 için (yalnız €157,04 ödenir). Yabancı gelirli aileler için ISEE karşılığı belgeler ER.GO üzerinden sunulur; belge sunulmazsa programın azami harcı uygulanır (örn. Genomics azami değişken kısım €2.805/yıl + €157,04). Türkiye 'özellikle yoksul/gelişmekte olan ülkeler' ve 'non-OECD ülkeler' listelerinde yok (2026 listeleri kontrol edildi) - bu yüzden €500/€1.000'lik flat-tax indirimi Türk vatandaşlarına uygulanmıyor",
+    "annual_tuition_eu": "AB vatandaşları da aynı ISEE sistemine tabi: sabit €157,04 + değişken kısım. ISEE ≤€27.000 tam muafiyet; üstünde kademeli artış (2026/27 hesaplama tablosu: €27.000-33.000 arası (ISEE-23.000)*%9 vb., CFU şartına göre +€700 eklenebiliyor); azami harç program bazlı tabloda (Genomics €2.805 değişken kısım)",
+    "estimated_annual_living_cost": "Bologna resmi yıllık yaşam tahmini bu turda çıkarılmadı. Gösterge: vize için istenen minimum geçim kaynağı 2025 yılı için €7.000,97 (2026 tutarı belirlenmekte olarak belirtiliyor - Genomics çağrısı sayfası). ER.GO yurt/burs tutarları yaşam gideri göstergesi olarak aşağıda verildi",
+    "visa_blocked_account_or_proof": "Öğrenci vizesi için yeterli geçim kaynağı kanıtı: 2025 için minimum €7.000,97 (2026 tutarı henüz tanımlanırken olarak sayfada belirtiliyor - güncel tutar konsolosluktan teyit edilmeli, UNVERIFIED) + sağlık sigortası (SSN kaydı yıllık en az €700 veya özel sigorta) + Universitaly ön kaydı",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "ER.GO bursu (Bando Benefici DSU 2026/2027; Emilia-Romagna bölgesi)",
+        "coverage": "Tutarlar ISEE dilimi ve öğrenci tipine göre: 'fuori sede' (evden uzak): ISEE ≤€16.666,67 ise €7.171,11; €16.666,68-18.333,34 arası €4.661,22; €18.333,35-20.818,46 arası €3.872,40; €20.818,47-25.000 arası €3.585,56. 'Pendolare': €4.190,71 / €2.723,96 / €2.262,98 / €2.095,36. 'In sede': €2.890,16 / €1.878,61 / €1.560,69 / €1.445,08. ISEE ≤€12.500 ise +%15 (fuori sede €8.246,78). Kadın STEM öğrencilerinde +%20 artış (kaynaklar elverirse, uygun sıralamalar sonrası). Burs tutarları yemek hizmetine çevrilebilen kısmı da kapsar; bölge vergisi (€140) ayrıca iade edilir",
+        "criteria": "ISEE en fazla €25.000 ve ISPE en fazla €50.000; yeterli liyakat (CFU) şartları ve ER.GO'nun yabancı gelir belgeleri şartı. Burs 'eligible/winner' statüsü Bologna'da tam harç muafiyeti (yalnız €157,04) getirir. Kaynaklar 2026/27'de sıralamadaki uygun öğrencilerin %75'i üst sınıflara, %25'i birinci sınıflara ayrılacak şekilde kullanılıyor",
+        "deadline": "2026/2027: çevrimiçi başvuru 24 Ağu 2026 16:00'ya kadar (ER.GO Scadenze sayfası)"
+      }
+    ],
+    "need_blind_for_internationals": "UNVERIFIED - Bologna'nın uluslararası başvurularda need-blind olduğu resmi sayfalarda belirtilmedi; kabul test/sıralama temelli olduğundan maddi durum kabulde kullanılmıyor",
+    "notes": "Türkiye OECD üyesi ve Bologna'nın 2026 flat-tax listelerinde (özellikle yoksul ülkeler / non-OECD) yer almıyor; bu indirim yoluna başvurulamaz. Türk öğrenci için harç yolu: (1) ER.GO üzerinden yabancı gelir ISEE karşılığı belgeleri sunup ISEE'ye göre indirim + burs ihtimali, veya (2) belge sunmadan program azami harcını ödemek (örn. Genomics değişken kısım azami €2.805 + €157,04). ER.GO bursuna uygun bulunmak harcı tamamen kaldırır (yalnız €157,04)."
+  },
+  "masters_bridge_note": "İngilizce lisanslar (Genomics, Building Construction Engineering) sonrası Bologna'da İngilizce yüksek lisanslara geçiş mümkün; Computer Science (LM-18), Computer Science and Engineering (LM-32), Biomedical Engineering (LM-21, Cesena) ve Industrial/Product Design alanındaki yüksek lisans yolları İngilizce seçenekler sunuyor - ayrıntıları bu turda incelenmedi (UNVERIFIED). İtalyanca lisanslar (CS, Computer Engineering, Biomedical, Industrial Design) İtalyanca B2 gerektiriyor.",
+  "fit_by_field": {
+    "cs_software": "İngilizce CS lisansı yok: Computer Science (6640, Bologna, L-31, İtalyanca, TOLC-I, 150 yer) ve Computer Science and Engineering (6673, Cesena, L-8/L-31, İtalyanca, TOLC-I, 244 yer) ile Computer Engineering (6668, Bologna, L-8R, İtalyanca, 229 yer) İtalyanca. İngilizce yol yalnız yüksek lisans düzeyinde (Computer Science LM-18 / Computer Science and Engineering LM-32) - lisans düzeyinde CS için Bologna İtalyanca bilmeyen aday için kapalı.",
+    "core_engineering": "İngilizce çekirdek mühendislik lisansı: Building Construction Engineering (6623, Ravenna, L-23, tamamen İngilizce, 250 yer; non-EU yurt dışı kontenjanı 190 - toplam kontenjanın %76'sı; CEnT-S + B2 sertifikası şart, SAT yalnız olağanüstü seçimde). Diğer mühendislik lisansları (Mechanical, Civil, Electrical, Chemical vb.) İtalyanca ve TOLC-I'li. Automation ayrı bir İngilizce lisans olarak bulunamadı; Automation & Control yüksek lisans düzeyinde.",
+    "design_3d_modeling": "Industrial Design (L-4, Bologna) İtalyanca ve TOLC-I'li kontenjanlı lisans; İngilizce ürün tasarımı lisansı yok. Architecture (LM-4 tek döngü) İtalyanca, ulusal kontenjanlı. Portfolyo şartı yok. Yapılı çevre tasarımına İngilizce yoldan en yakın kapı Building Construction Engineering (Ravenna).",
+    "biomedical_bioeng": "Biomedical Engineering lisansı (6669, Cesena, L-8R) İtalyanca ve TOLC-I'li (150 yer bilgisi program sayfasında). İngilizce köprü aynı alanda yüksek lisansta (Biomedical Engineering LM-21, Cesena, İngilizce). Lisans düzeyinde İngilizce biyomedikal mühendisliği yok.",
+    "molecular_compbio": "Genomics (6343, L-2, Bologna, tamamen İngilizce, 60 yer; non-EU yurt dışı 12 yer yalnız 1. tur SAT ile, eşik ≥600/1600, kod 6993). Moleküler biyoloji/genetik/biyoteknoloji içeriği güçlü; biyoinformatik ayrı lisans olarak listelenmiyor ancak Genomics müfredatı hesaplamalı/genomik odaklı. QS 2027 #123."
+  },
+  "general_notes": {
+    "advantages": [
+      "Building Construction Engineering'de non-EU yurt dışı kontenjanı çok geniş (250 yerin 190'ı) ve program tamamen İngilizce; CEnT@HOME sınavı non-EU kontenjanı adayları için evden alınabiliyor",
+      "Genomics tamamen İngilizce; non-EU adaylar için SAT yolu net (eşik 600/1600, B2 şartı SAT ile karşılanmış sayılıyor)",
+      "Harç sistemi ISEE'ye göre kademeli ve öngörülebilir: sabit €157,04 herkes için; ISEE ≤€27.000 tam değişken muafiyet; ER.GO bursu uygunluğu harcı tamamen kaldırıyor (yalnız €157,04)",
+      "ER.GO bursu kapsamlı: fuori sede için yıllık €3.586-8.247 (ISEE dilimine göre) + yemek/yurt imkânları; kadın STEM öğrencilerinde +%20 artış var",
+      "Türkiye için YKS şartı açık ve standart (TYT+AYT geçiş belgesi); AP kullanılmıyor, kabul test temelli ve şeffaf",
+      "QS 2027 #123 (resmi Bologna haberi, Haziran 2026)"
+    ],
+    "risks_and_traps": [
+      "YKS şartı kesin: Lise Diploması + YKS TYT/AYT geçiş belgesi olmadan kayıt (matriculation) tamamlanamaz; belgeler çeviri + orijinallik/değer onayı ile sunulmalı",
+      "CS lisansları (Computer Science, Computer Science and Engineering, Computer Engineering) yalnız İtalyanca - İngilizce CS lisansı arayan aday için Bologna lisans düzeyi kapalı; İngilizce köprü yüksek lisans düzeyinde",
+      "Industrial Design ve Biomedical Engineering lisansları da İtalyanca (TOLC-I); İtalyanca B2 olmadan bu kapılar kapalı",
+      "Genomics non-EU kontenjanı dar: 60 yerin yalnız 12'si non-EU yurt dışına ayrılı ve yalnız 1. turda SAT ile başvurulabiliyor; SAT skorunun 25 Mayıs 2026'ya kadar (sonraki döngülerde benzer erken tarih) ulaşması gerekiyor",
+      "Building Construction'da SAT yalnız olağanüstü seçimde ve orada non-EU yurt dışı kontenjanı yok; olağan yollarda CEnT-S zorunlu ve B2 sertifikası son tarihe kadar yüklenmezse eleme",
+      "Türkiye Bologna flat-tax listelerinde yok (özellikle yoksul / non-OECD listeleri 2026 kontrol edildi): €500/€1.000 sabit harç indirimi uygulanamaz; ya ISEE belgeleriyle indirim/burs ya da azami harç (örn. Genomics €2.805 değişken + €157,04) yolu var",
+      "ER.GO bursu için ISEE en fazla €25.000 ve ISPE en fazla €50.000 sınırı var; yabancı gelir belgelerinin eksik/hatalı olması hem bursu hem harç indirimini kaybettiriyor",
+      "AP'ler Türkiye diploması yolunda kullanılmıyor: öğrencinin L10 AP Chemistry (haftada 5 saat) ve AP Seminar (haftada 2 saat) ders yükleridir, AP puanı değildir (Mayıs 2027 sınavları); Bologna hazırlığı CEnT-S/TOLC-I/SAT'a göre yapılmalı; AP Seminar/Research ABD diploması yolunda da ilgili dersler arasında sayılmıyor",
+      "İngilizce B2 muafiyetleri dar: SAT yolu (Genomics) hariç IB/Amerikan diploması/GCE gerekir; RC'nin İngilizce öğretimi/ABD diploması durumu muafiyet için ayrıca teyit edilmeli",
+      "2026/27 döngüsünün çoğu son tarihleri geçmiş durumda; 2027/28 çağrıları (Genomics ön duyurusu hariç) bu turda yayımlanmamıştı - eşikler ve kontenjanlar değişebilir"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) Bologna kabulü AP'ye değil teste bağlı: Genomics hedefliyorsan SAT (≥600, 1 Oca 2025 sonrası, kod 6993 gönderimi) ve Matematik ağırlıklı çalışma; Building Construction hedefliyorsan CEnT-S (Matematik <8/15 OFA getiriyor) + B2 sertifikası. (2) CS/Biyomedikal/Endüstriyel Tasarım lisansları İtalyanca: bu alanları açık tutmak için L11'den itibaren İtalyanca B2 hedefle ve TOLC-I formatına (Matematik 20, Fen 10, Sözel 10, Mantık 10) hazırlık yap. (3) L10'daki AP Chemistry (5 saat/hafta) ve AP Seminar (2 saat/hafta) dersleri Bologna için puan değil; Mayıs 2027 AP sınavları İngiltere/ABD rotası için anlamlı - İtalya planına CEnT-S/SAT hazırlığını ayrıca ekle. (4) YKS: L12'de TYT+AYT'ye girip üniversite erişim puanı almak ve belgeyi saklamak zorunlu; diploma belgelerini (çeviri/onay) L12 yazında tamamla. (5) İngilizce: CLA listesinde tanınan bir B2 sertifikasını (IELTS/TOEFL vb. - tabloyu L11'de kontrol et) L11-L12'de al; Genomics'te SAT yolu B2'yi karşılıyor ama Building Construction'da sertifika ayrıca şart. (6) Maddi plan: ER.GO için ailenin gelir/varlık belgelerini (konsolosluk onaylı + çevirili) ve ISEE hazırlığını L12 yazında başlat; burs başvurusu 2026/27'de 24 Ağustos'taydı - öğrenci döngüsünde benzer yaz sonu takvimi beklenir, erken hazırlık şart."
+  },
+  "verification_gaps": [
+    "QS 2026 genel sıralamasındaki kesin sıra Bologna resmi sayfalarında bu turda bulunamadı (en güncel resmi bilgi QS 2027 #123, 18 Haz 2026 haberi)",
+    "QS by Subject 2026'da CS/mühendislik özel sıralamaları resmi sayfada çıkarılmadı (UNVERIFIED)",
+    "CLA B2 sertifika tablosunun somut IELTS/TOEFL puan karşılıkları çıkarılmadı",
+    "Industrial Design 2026/27 kontenjan sayısı ve Biomedical Engineering yer sayısı program sayfalarında bu turda tam doğrulanamadı (Biomedical için 150 yer bilgisi arama sonucunda görüldü, çağrıdan teyit edilmedi)",
+    "2027/2028 çağrıları (Genomics ön duyurusu dışında) yayımlanmadı; eşikler/kontenjanlar/takvim değişebilir",
+    "Robert Kolej yalnızca 12 yıllık Türk MEB Lise Diploması verir (ayrı ABD lise diploması vermez); bu nedenle ABD diploması muafiyet yolları uygulanmaz",
+    "Vize geçim kaynağı 2026 güncel tutarı (2025: €7.000,97) ve Bologna resmi yıllık yaşam gideri tahmini bu turda bulunamadı",
+    "AP ile kredi muafiyeti ve Bologna'nın need-blind olup olmadığı resmi sayfalarda belirtilmedi (UNVERIFIED)",
+    "Automation'ın lisans düzeyinde ayrı program olup olmadığı tam taranmadı (yüksek lisans düzeyinde var)",
+    "2026/27 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6343",
+    "https://corsi.unibo.it/1cycle/Genomics/how-to-enrol",
+    "https://corsi.unibo.it/s/3390/p/en/programme-enrolment-new-genomics/call-for-applications_genomics_a-y-2024-25.pdf/@@download/file/Call%20for%20Applications_GENOMICS__A.Y.%202026-27.pdf",
+    "https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6623",
+    "https://corsi.unibo.it/s/3441/p/en/programme-enrolment-requirements-deadlines-and-methods-1/bce_bandocent-s_2026-27-en.pdf/@@download/file/BCE_BandoCenT-S_2026-27-EN.pdf",
+    "https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6640",
+    "https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6673",
+    "https://www.unibo.it/en/study/first-and-single-cycle-degree/programme/2026/6669",
+    "https://corsi.unibo.it/1cycle/IndustrialDesign",
+    "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/enrolling-in-first-or-single-cycle-degree-programme-foreign-qualification",
+    "https://unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/foreign-qualifications-for-enrolment-in-first-and-single-cycle-degree-programmes-special-cases-and-information-by-country-1",
+    "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions",
+    "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries",
+    "https://www.unibo.it/en/attachments/nonOECDcountries.pdf/@@download/file/Elenco%20Paesi%20NON%20OCSE%202026.pdf",
+    "https://www.unibo.it/en/attachments/particularlypoorordevelopingcountries.pdf/@@download/file/Elenco%20Paesi%20Particolarmente%20Poveri%202026.pdf",
+    "https://www.unibo.it/en/attachments/Tabellaimportimassimi2627.pdf/@@download/file/Tabella%20importi%20massimi%202026-2027.pdf",
+    "https://www.unibo.it/en/university/who-we-are/rankings-what-they-are-and-how-the-university-of-bologna-fares",
+    "https://magazine.unibo.it/en/articles/qs-rankings-the-university-of-bologna-moves-up-fifteen-places-and-is-123rd-in-the-world",
+    "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/importi-pagamenti-e-revoche/importi",
+    "https://er-go.it/cosa-fare-per/bandi-di-concorso/scadenze/scadenze-per-richiedere-i-benefici",
+    "https://www.universitaly.it/en/studenti-stranieri"
+  ],
+  "verified_date": "2026-12-17"
+}

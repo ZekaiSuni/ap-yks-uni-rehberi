@@ -1,0 +1,454 @@
+{
+  "id": "eu_polimi",
+  "university_name": "Politecnico di Milano",
+  "country": "İtalya",
+  "region": "EU",
+  "official_domain": "polimi.it",
+  "academic_year_checked": "Mühendislik ve Tasarım için 2027/28 girişi çağrıları (yayımlı); Mimarlık çağrısı ve kontenjan tablosu için en son yayımlanan 2026/27 döngüsü (2026-12-16'da resmi sitede kontrol edildi)",
+  "qs_2026_overall": "QS World University Rankings 2026: #98 dünya / İtalya #1 (PoliMi'nin QS 2027 resmi haberinde '2026 baskısında 98.' olarak teyit ediliyor). En güncel: QS World University Rankings 2027 #87 dünya / İtalya #1 (PoliMi resmi haberi).",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (PoliMi resmi haberi): Engineering and Technology #20; Mechanical, Aeronautical and Manufacturing Engineering #14; Civil and Structural Engineering #14; Architecture and the Built Environment #6; Design #7. Data Science and AI, Chemical Engineering, Electrical and Electronic Engineering, Materials Engineering ve Mathematics ilk 50 içinde (tam sıraları haberde verilmiyor).",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Engineering of Computing Systems (Ingegneria Informatica) BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 (CLIQ sertifikası) zorunlu",
+        "Giriş sınavı: TOL veya alternatif TOLC-I / CEnT-S / SAT; puan 100 puanlık TOL ölçeğine çevrilir, minimum 30/100",
+        "İngilizce giriş şartı değil: TOL/TOLC-I İngilizce bölümünde 30 sorudan en az 24 doğru, ya da dönüşümlü puanı 30/100 olan CEnT-S/SAT, ya da İngilizce öğretim yapılan lise diploması yoksa ders planını kısıtlayan İngilizce OFA'sı verilir",
+        "2026/27 kontenjanları: Milano Leonardo 735 yer (AB-dışı ayrı statülü öğrencilere 15), Cremona 125 yer (AB-dışı 5)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/engineering-of-computing-systems"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Mathematical Engineering (Ingegneria Matematica) BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Uygulamalı matematik odaklı program; CS alanına komşu (hesaplamalı modelleme) - müfredat bu turda incelenmedi",
+        "Kayıt öncesi İtalyanca B2 (CLIQ); giriş sınavı TOL veya TOLC-I / CEnT-S / SAT (dönüşümlü minimum 30/100)",
+        "2026/27 kontenjanı: Milano Leonardo 345 yer (AB-dışı 5)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/mathematical-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Engineering Science BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eylül 2026'da açılan yeni uluslararası lisans; Milano Leonardo ve Milano Bovisa yerleşkeleri",
+        "İlk iki yıl ortak çekirdek: Mathematics (Engineering Corners), Computer Science, Mechanical Physics and Engineering, Thermal Physics and Engineering, Fundamental and Applied Electromagnetism, Chemistry and Materials Science, Machine Learning, Management; sonra seçmeli yön dersleri, 3. sınıfta mühendislik alanları arasından odak alanı, bitirme interdisipliner proje",
+        "Giriş sınavı: TOL, TOLC-I, CEnT-S veya SAT (dönüşümlü minimum 30/100); bu üç İngilizce program için sıralamasız erken kayıt yok, yerleştirme yalnız sıralama listeleriyle",
+        "İngilizce yeterliliği kayıt öncesi şart (sertifika veya İngilizce öğretim yapılan lise diploması)",
+        "2026/27 kontenjanı: 180 yer (AB-dışı ayrı statülü öğrencilere 35)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/engineering-science"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Industrial Engineering BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eylül 2026'da açılan yeni uluslararası lisans; Piacenza yerleşkesi (üretim, otomasyon, lojistik, sürdürülebilirlik, dijital inovasyon; dönemlik sistem ve sektör katılımı)",
+        "Giriş sınavı: TOL, TOLC-I, CEnT-S veya SAT (dönüşümlü minimum 30/100); sıralama listeleriyle yerleştirme (erken kayıt yok)",
+        "İngilizce yeterliliği kayıt öncesi şart; uluslararası öğrencilere yönelik burs imkânı (bkz. burslar)",
+        "2026/27 kontenjanı: 80 yer (AB-dışı ayrı statülü öğrencilere 25)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/industrial-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Process Engineering BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Eylül 2026'da açılan yeni uluslararası lisans; Cremona yerleşkesi (kimya, otomasyon, veri analitiği ve yapay zekâ araçlarıyla endüstriyel süreçler: kimyasallar, enerji, gıda, ilaç)",
+        "Giriş sınavı: TOL, TOLC-I, CEnT-S veya SAT (dönüşümlü minimum 30/100); sıralama listeleriyle yerleştirme (erken kayıt yok)",
+        "İngilizce yeterliliği kayıt öncesi şart; uluslararası öğrencilere yönelik burs imkânı (bkz. burslar)",
+        "2026/27 kontenjanı: 80 yer (AB-dışı ayrı statülü öğrencilere 25)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/process-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil Engineering (Ingegneria Civile) BSc - English track",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca veya İngilizce (track seçimi)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ENG track İngilizce öğretimli; giriş sınavı TOL, TOLC-I, CEnT-S veya SAT (dönüşümlü minimum 30/100)",
+        "SAT sayfası: son sınıftan bir önceki yılda test alıp 31 Ağustos 2026'ya kadar puanını kaydeden adaylar, İtalyanca programlar ve Civil Engineering için ilk aşamada sıralamasız kayıt hakkı kazanır (Engineering Science, Industrial Engineering ve Process Engineering bu kapsamda değil)",
+        "İtalyanca B2 (CLIQ) yalnız İtalyanca track için kayıt öncesi şart",
+        "2026/27 kontenjanları: ENG track Milano Leonardo 110 yer (AB-dışı ayrı statülü öğrencilere 60); İtalyanca track 170 yer (AB-dışı 5, 2'si Marco Polo)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/civil-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering (Ingegneria Meccanica) BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 (CLIQ); giriş sınavı TOL veya TOLC-I / CEnT-S / SAT (dönüşümlü minimum 30/100)",
+        "İtalyanca programlarda erken kayıt (sıralamasız ilk aşama) için test puanı en az 75/100 olmalı",
+        "2026/27 kontenjanları: Milano Bovisa 645 yer (AB-dışı 15), Piacenza 120 yer (AB-dışı 10)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/mechanical-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electronic Engineering (Ingegneria Elettronica) BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 (CLIQ); giriş sınavı TOL veya TOLC-I / CEnT-S / SAT (dönüşümlü minimum 30/100); erken kayıt için 75/100",
+        "2026/27 kontenjanı: Milano Leonardo 230 yer (AB-dışı 10)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/electronic-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials and Nanotechnology Engineering (Ingegneria dei Materiali e delle Nanotecnologie) BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 (CLIQ); giriş sınavı TOL veya TOLC-I / CEnT-S / SAT (dönüşümlü minimum 30/100); erken kayıt için 75/100",
+        "2026/27 kontenjanı: Milano Leonardo 240 yer (AB-dışı 10)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/materials-and-nanotechnology-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Automation Engineering (Ingegneria dell'Automazione) BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 (CLIQ); giriş sınavı TOL veya TOLC-I / CEnT-S / SAT (dönüşümlü minimum 30/100); erken kayıt için 75/100",
+        "İçerik: mekanik, elektronik, bilgisayar ve kontrol teknolojilerinin bütünleştiği karmaşık sistemler",
+        "2026/27 kontenjanı: Milano Leonardo 310 yer (AB-dışı 10; 3'ü Marco Polo)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/automation-engineering"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Product Design (Design del Prodotto Industriale) BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 (CLIQ); giriş sınavı TOLD (İtalyanca); 2027'de iki oturum aralığı: 1 Mart-10 Nisan 2027 ve 11 Nisan-30 Mayıs 2027",
+        "TOLD İtalyanca: 90 çoktan seçmeli, 1 saat 25 dakika; genel kültür, geometri ve temsil, tasarım ve sanat tarihi, mantık, sözel anlama + İngilizce testi (TENG)",
+        "TOLD İtalyanca minimum toplam puan: AB/eşdeğer öğrenciler için 30,00/100; AB-dışı 'contingente riservato' için 20,00/100",
+        "2026/27 kontenjanı: Milano Bovisa 300 yer (AB-dışı 20)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/product-design"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Interaction Design BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea, sınıf L-4)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Lecco yerleşkesi; dijital ve fizik bileşenleri birleştiren ürün, hizmet ve etkileşimli sistemler tasarımı",
+        "Giriş sınavı TOLD İngilizce: 60 çoktan seçmeli, 1 saat 10 dakika; tek oturum aralığı 13 Mart-15 Mayıs 2027 (yılda bir kez); İngilizce yeterliliği kayıt öncesi şart",
+        "TOLD İngilizce minimum toplam puan: AB/eşdeğer öğrenciler için 27,00/90; AB-dışı 'contingente riservato' için 18,00/90",
+        "2026/27 kontenjanı: 50 yer (AB-dışı 10)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/interaction-design"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architectural Design (Progettazione dell'Architettura) BSc - English track",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca veya İngilizce (track seçimi)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Giriş sınavı ARCHED, programın öğretim diliyle: ENG track için İngilizce ARCHED, İtalyanca track için İtalyanca ARCHED; iki track için de başvurmak isteyen her iki teste girmeli",
+        "İtalyanca track'e başvuran AB-dışı (yurtdışında ikamet eden) adaylar testten önce İtalyanca B2 kanıtlamalı (2026/27'de 16 Temmuz 2026'ya kadar CLIQ B2 sertifika veya 14 Temmuz 2026'da uzaktan CISIA dil testi); İngilizce testi alanlar için İtalyanca şartı yok",
+        "ARCHED 2026/27: İngilizce 23 Temmuz 2026, İtalyanca 24 Temmuz 2026; kayıt 17 Haziran 2026 14:00 - 16 Temmuz 2026 23:59:59 (CEST); 2027/28 takvimi yayımlanmadı",
+        "2026/27 kontenjanları: ENG track Milano Leonardo 100 yer (AB-dışı 50), ENG track Piacenza 50 yer (AB-dışı 40); İtalyanca track Milano Leonardo 750 yer (AB-dışı 5), Mantova 92 yer (AB-dışı 2), Piacenza 52 yer (AB-dışı 12)"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/architectural-design"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (Ingegneria Biomedica) BSc",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 (CLIQ); giriş sınavı TOL veya TOLC-I / CEnT-S / SAT (dönüşümlü minimum 30/100); erken kayıt için 75/100",
+        "2026/27 kontenjanı: 540 yer (AB-dışı 10); 1. yıl Milano Bovisa, 2.-3. yıl Milano Leonardo"
+      ],
+      "official_program_url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/biomedical-engineering"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (koşullu: en az 12 yıllık lise diploması + giriş sınavı (Mühendislik'te TOL/TOLC-I/CEnT-S/SAT, Tasarım'da TOLD, Mimarlık'ta ARCHED) ve öğretim diline göre dil şartı; İtalyanca programlarda kayıt öncesi İtalyanca B2)",
+    "requires_yks_placement": "UNVERIFIED - İtalyan Bakanlığı (MUR) genel kuralı: adayın kendi ülkesinde üniversiteye giriş için akademik yeterlilik sınavı (Türkiye'de YKS) öngörülüyorsa bu sınavı geçme belgesi gerekir; PoliMi'nin sayfalarında ve Bakanlık Ek 1'in PoliMi üzerindeki 2025/26 sürümünde Türkiye için ayrı bir satır yok",
+    "requires_foundation_or_studienkolleg": "hayır (12 yıldan kısa öğrenim, eksik AP veya akademik yeterlilik sınavı belgesi gibi açıklar foundation course ya da üniversite sınavlarıyla telafi edilebiliyor)",
+    "minimum_gpa_percent": null,
+    "details": "PoliMi'nin İtalyan olmayan diplomalar sayfası: lisans başvuru prosedürü herkes için aynıdır (giriş sınavı + kayıt); ayrıca öğrenim süresi ve 'akademik yeterlilik sınavı' yönünden Bakanlık (MUR) şartları aranır ve şartları her yıl Bakanlık belirler (Universitaly ve Bakanlık belgesi/ekleri). Toplam öğrenim en az 12 (veya 13) yıl olmalı. ABD lise diploması için Bakanlık Ek 1: en az 3 AP, 3-5 puan, üç farklı ve başvurulan programla ilgili dersten. Robert Kolej Lise Diploması 12 yıllık öğrenime dayanır; İngilizce öğretim yapıldığı için İngilizce programlarda İngilizce şartı, okul belgelerinde öğretim dilinin açıkça belirtilmesi koşuluyla karşılanıyor. İtalya'da oturum izni olmayan T.C. vatandaşı 'reserved places' (AB-dışı ayrı kontenjan) kategorisindedir; AB-dışı adaylar AB/eşdeğer adaylarla aynı terim ve takvimle başvurur (Mühendislik 2027/28 çağrısı Madde 7; Tasarım 2027/28 çağrısı), yerleştirme 'contingente riservato' için ayrı sıralama listeleriyle yapılır. YKS yerleştirme belgesinin Robert Kolej diploması için istenip istenmediği International Students Office'dan yazılı teyit edilmeli."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission (Türk Lise Diploması ile başvuruda AP şartı yok; AP yalnızca ABD lise diploması sahipleri için Bakanlık geçerlilik şartı)",
+    "min_ap_count": "Türk Lise Diploması için AP şartı yok; ABD lise diplomasiyle başvuruda Bakanlık şartı en az 3 AP",
+    "min_ap_scores": "ABD lise diplomasi için AP puanları 3-5 ('The three APs with a mandatory score between 3 and 5 required for enrolment may be in any subject'); Türk Lise Diploması için puan şartı yok",
+    "ap_calc_ab_accepted": "UNVERIFIED - PoliMi'de AP dersi bazlı şart yok; Bakanlık kuralı AP'lerin üç farklı ve programla ilgili dersten olmasını söyler (hangi AP'lerin ilgili sayılacağı belirtilmemiş)",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Yok - PoliMi'de AP dersi şartı yok; kabul giriş sınavı puanına (TOL/TOLC-I/CEnT-S/SAT) dayanır"
+      ],
+      "core_engineering": [
+        "Yok - PoliMi'de AP dersi şartı yok; kabul giriş sınavı puanına (TOL/TOLC-I/CEnT-S/SAT) dayanır"
+      ],
+      "design_3d_modeling": [
+        "Yok - PoliMi'de AP dersi şartı yok; kabul TOLD (Tasarım) veya ARCHED (Mimarlık) puanına dayanır"
+      ],
+      "biomedical_bioeng": [
+        "Yok - PoliMi'de AP dersi şartı yok; kabul giriş sınavı puanına dayanır"
+      ],
+      "molecular_compbio": [
+        "Yok - PoliMi'de bu alanda lisans programı yok"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research (AP Capstone) için PoliMi veya Bakanlık sayfalarında kural yok (UNVERIFIED). Öğrencinin L10'daki AP Seminar dersi haftada 2 saat ders yüküdür, AP sınav puanı değildir (sınav Mayıs 2027); AP Chemistry dersi de haftada 5 saat ders yüküdür, sınav puanı henüz yoktur."
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED - PoliMi ve Bakanlık sayfalarında AP Seminar/AP Research için kural yok; kabul test temelli olduğu için AP'ler süreçte kullanılmıyor",
+    "ap_credit_exemption_note": "UNVERIFIED - AP ile kredi veya ders muafiyetine dair resmi bilgi bulunamadı. Bakanlık Ek 1: giriş şartını telafi etmek için kullanılan sınavlar ders tanıma/kurs kısaltma amacıyla kullanılamaz."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT, Mühendislik lisanslarında TOL'a alternatif olarak kabul edilir (PoliMi kurum kodu 7364); puan 100 puanlık TOL ölçeğine çevrilir, minimum 30/100, erken kayıt için 75/100. CEnT-S veya SAT ile dönüşümlü puanı en az 30/100 olanlar İtalyanca programlarda İngilizce OFA'sından muaf. ACT resmi sayfalarda geçmiyor (UNVERIFIED).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "TOL (Test On Line) - Engineering",
+        "modules_or_topics": "Online; 1 saat 40 dakika; 65 çoktan seçmeli: İngilizce (TENG, 30 soru), mantık/matematik/istatistik (25), sözel anlama (5), fizik (5). Doğru +1, yanlış -0,25; bölüm ağırlıkları İngilizce 1/3, matematik 2,6, sözel 3, fizik 2; toplam en fazla 100 puan. Test dili İtalyanca.",
+        "test_dates": "2027: Erken TOL (son sınıftan bir önceki yıldaki öğrenciler) 10 Mart-29 Mayıs 2027 ve 30 Mayıs-15 Temmuz 2027; Standart TOL (son sınıf öğrencileri ve mezunlar) 1 Şubat-9 Mart 2027 ve 10 Mart-29 Mayıs 2027; her oturumda bir kez; kayıt ücreti 35 euro.",
+        "applies_to_programs": "Tüm mühendislik lisansları (İtalyanca ve İngilizce)"
+      },
+      {
+        "exam_name": "TOLC-I / CEnT-S (CISIA) - Engineering",
+        "modules_or_topics": "TOLC-I: CISIA konsorsiyumu, online, İtalyanca. CEnT-S: CISIA, online, İngilizce; 55 soru, 5 bölüm (Mathematics, Reasoning on texts and data, Biology, Chemistry, Physics); dönüşümde Biology ve Chemistry bölümleri sayılmaz; Polimi Online Services üzerinden basitleştirilmiş kayıt yoksa puanın kaydedilmesi gerekir.",
+        "test_dates": "Erken kayıt dönemi için 1 Eylül 2025-31 Ağustos 2026 arasında alınan puanların 31 Ağustos 2026 11:59:59'a kadar kaydedilmesi gerekir (geçti); sıralama aşamaları için 2027 takvimi çağrıda. TOLC-I/CEnT-S'nin kendi oturum takvimi ve ücreti bu turda incelenmedi (UNVERIFIED).",
+        "applies_to_programs": "Tüm mühendislik lisansları (TOL alternatifi)"
+      },
+      {
+        "exam_name": "SAT (College Board) - Engineering",
+        "modules_or_topics": "İki bölüm (Reading and Writing, Math), 98 soru, 134 dakika, yetkili test merkezlerinde ve İngilizce; puan Polimi Online Services üzerinden kaydedilir ve 100 puanlık TOL ölçeğine çevrilir.",
+        "test_dates": "2027/28 girişi: 2025/26'da son sınıftan bir önceki yılda test alanlar için puan kaydı 31 Ağustos 2026 11:59 (geçti; İtalyanca programlar ve Civil Engineering için sıralamasız ilk aşamaya hak kazandırır); son sınıftakiler ve mezunlar için 3 Haziran 2027 11:59; 2028/29 girişi için son sınıftan bir önceki yılda test alanların puan kaydı 31 Ağustos 2027. Birden çok denemeden en yüksek dönüşümlü puan geçerli.",
+        "applies_to_programs": "Tüm mühendislik lisansları (TOL alternatifi); İngilizce programlarda yerleştirme yalnız sıralama listeleriyle"
+      },
+      {
+        "exam_name": "TOLD (Test of Design) - Design",
+        "modules_or_topics": "Yüz yüze, Polimi bilgisayar laboratuvarlarında. İtalyanca: 90 çoktan seçmeli, 1 saat 25 dakika (genel kültür, geometri ve temsil, tasarım ve sanat tarihi, mantık, sözel anlama + TENG İngilizce testi). İngilizce: 60 çoktan seçmeli, 1 saat 10 dakika, yalnız TEST bölümü.",
+        "test_dates": "2027: İtalyanca oturumlar 1 Mart-10 Nisan 2027 ve 11 Nisan-30 Mayıs 2027 (her oturumda bir tarih); İngilizce tek oturum 13 Mart-15 Mayıs 2027 (yılda bir kez). Kayıt ücreti 35 euro.",
+        "applies_to_programs": "Product Design (İtalyanca TOLD); Interaction Design (İngilizce TOLD)"
+      },
+      {
+        "exam_name": "ARCHED - Architecture",
+        "modules_or_topics": "Programın öğretim diliyle yapılır: İngilizce programlar için İngilizce ARCHED, İtalyanca programlar için İtalyanca ARCHED; iki track için de başvurmak isteyen her iki teste girmeli. Test içeriği bu turda incelenmedi (UNVERIFIED).",
+        "test_dates": "2026/27 döngüsü (en son yayımlanan): İngilizce ARCHED 23 Temmuz 2026, İtalyanca ARCHED 24 Temmuz 2026; kayıt 17 Haziran 2026 14:00 - 16 Temmuz 2026 23:59:59 (CEST). 2027/28 takvimi yayımlanmadı (UNVERIFIED).",
+        "applies_to_programs": "Architectural Design BSc (İtalyanca ve İngilizce track); Building Engineering/Architecture tek aşamalı YL"
+      }
+    ],
+    "interview_required": "Yok - kabul test temelli; mülakat gerekmiyor. Portfolyo şartı bu turda incelenen resmi sayfalarda yer almıyor."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce öğretimli lisans programlarında İngilizce kayıt öncesi şarttır (Mühendislik ve Tasarım okullarında kanıtlanmadıysa kayıt yapılamaz). Kabul edilen sertifikalar (2026/27): IELTS (Academic veya General Training+) en az 5; TOEFL iBT ve Home Edition 20 Ocak 2026'ya kadar yapılanlarda en az 59, 21 Ocak 2026'dan itibaren en az 3,5; TOEIC 1 Mart 2026'dan itibaren Listening & Reading en az 650 + Speaking & Writing en az 280 (28 Şubat 2026'ya kadar kayıtlarda Listening & Reading en az 600); Cambridge B2 First en az C; Trinity ISE II; British Institutes BI level B2; Oxford Test of English / OTE Advanced en az 111. Süresi dolmuş sertifikalar kabul edilmez. İtalyanca programlarda İngilizce giriş şartı değil: TOL/TOLC-I İngilizce bölümünde 30 sorudan en az 24 doğrusu olanlar, dönüşümlü puanı en az 30/100 olan CEnT-S/SAT sahipleri, İngilizcenin resmi dil olduğu ülke vatandaşları ve İngilizce öğretim yapılan lise diploması olanlar muaf; diğerlerine ders planını kısıtlayan İngilizce OFA'sı verilir.",
+    "rc_english_medium_waiver_accepted": "true (koşullu: İngilizce öğretim yapılan lise diploması İngilizce şartını karşılar; resmi sayfaya göre öğretim dilinin okul belgelerinde açıkça belirtilmesi gerekir)",
+    "local_language_requirement": "İtalyanca öğretimli programlarda kayıt öncesi İtalyanca B2 (CLIQ kalite sistemli sertifika) zorunlu (Mimarlık İtalyanca track'inde yurtdışında ikamet eden AB-dışı adaylar ARCHED testine girebilmek için 2026/27'de 16 Temmuz 2026'ya kadar B2 sertifika yüklemeli veya 14 Temmuz 2026'daki uzaktan CISIA dil testinde başarılı olmalı). İngilizce öğretimli programlarda İtalyanca giriş şartı değil; ama mezuniyet/lisans sınavından önce B2 düzeyi şart (OFA di Italiano): İtalyanca TOL/TOLC-I/TOLD ile en az 30/100 puan, İtalyanca lise diploması, CLIQ B2 sertifika ya da Polimi'nin ücretsiz İtalyanca kursu (en az %75 devam + final test) ile karşılanır.",
+    "notes": "Sınava girebilmek için testin yapıldığı dili anlamak zorunlu; anlamayan aday sınava alınmaz. Uzaktan TOL'de oda ve çalışma istasyonu talimatlara göre hazırlanır."
+  },
+  "application_process": {
+    "portal": "Politecnico di Milano Online Services (test kaydı, sınav sonucu kaydı, tercihler, kayıt) + öğrenci vizesi için Universitaly portalında ön kayıt",
+    "deadlines": [
+      { "round": "Mühendislik 2027/28 - SAT/TOLC-I/CEnT-S puan kaydı (son sınıf öğrencileri ve mezunlar)", "date": "3 Haziran 2027, 11:59 (CEST)", "note": "1 Eylül 2026-3 Haziran 2027 arasında yapılan testler; sıralamasız ilk aşama için son sınıftan bir önceki yılda test alanların kayıt tarihi 31 Ağustos 2026 (geçti)" },
+      { "round": "Mühendislik 2027/28 - 1. aşama erken kayıt (sıralamasız)", "date": "3 Mayıs 2027 10:30 - 10 Haziran 2027 23:59:59", "note": "Yalnız İtalyanca programlar ve Civil Engineering; Engineering Science, Industrial Engineering ve Process Engineering için erken kayıt yok" },
+      { "round": "Mühendislik 2027/28 - 2. aşama (standart kayıt, sıralamalı)", "date": "Kontenjanlar 14 Haziran 2027; ilk sıralama için tercihler 17 Haziran 2027 11:59:59", "note": "Sıralama listeleri 21 Haziran, 28 Haziran, 5 Temmuz ve 12 Temmuz 2027; kayıt ve ilgi bildirimi tarihleri çağrıda" },
+      { "round": "Mühendislik 2027/28 - 3. aşama (kalan yerler)", "date": "Kontenjanlar 19 Temmuz 2027; tercih son tarihi 22 Temmuz 2027 11:59:59", "note": "Sıralamalar 26 Temmuz ve 2 Ağustos 2027" },
+      { "round": "Mühendislik 2027/28 - 4. aşama (diğer kalan yerler)", "date": "Kontenjanlar 23 Ağustos 2027; tercih son tarihi 26 Ağustos 2027 11:59:59", "note": "Sıralamalar 30 Ağustos ve 6 Eylül 2027; son kayıt 8 Eylül 2027 23:59:59" },
+      { "round": "Tasarım 2027/28 - TOLD (İngilizce: Interaction Design; İtalyanca: diğer Design programları)", "date": "İngilizce tek oturum 13 Mart-15 Mayıs 2027; İtalyanca 1 Mart-10 Nisan ve 11 Nisan-30 Mayıs 2027", "note": "İngilizce test yılda bir kez; kayıt 35 euro" },
+      { "round": "Tasarım 2027/28 - kayıt aşamaları", "date": "1. aşama 7 Haziran 2027 10:30 - 9 Haziran 2027; 2. aşama sıralama 6 Eylül 2027", "note": "1. aşamada beş sıralama (7 Haziran-5 Temmuz 2027); 2. aşama tercihler 2 Eylül 2027 11:59:59'a kadar, kayıt 6-8 Eylül 2027" },
+      { "round": "Mimarlık 2026/27 döngüsü (en son yayımlanan)", "date": "ARCHED kayıt 17 Haziran-16 Temmuz 2026; testler 23-24 Temmuz 2026", "note": "Sıralamalar 3, 24 ve 31 Ağustos 2026; 2027/28 takvimi yayımlanmadı (UNVERIFIED)" },
+      { "round": "DSU bursu başvurusu (2026/27 döngüsü)", "date": "5 Ağustos 2026, 12:00 (İtalya saati) - birinci yıl öğrencileri", "note": "Kayıttan veya giriş sınavından önce de mutlaka başvurulmalı; sonraki yıl öğrencileri için 21 Temmuz 2026; 2027/28 tarihi yayımlanmadı" },
+      { "round": "Öğrenci vizesi", "date": "Universitaly ön kaydı ve vize başvurusu: 2027/28 için Bakanlık son tarihi 31 Ekim 2027", "note": "PoliMi 2026/27 için Universitaly başvurusunu 31 Ağustos 2026'ya, konsolosluğa resmi başvuruyu 30 Kasım 2026'ya kadar istemişti; 2027/28 için Polimi'nin kendi tarihi yayımlanmadı" }
+    ],
+    "reference_letters_count": "Yok - referans mektubu istenmiyor (başvuru test kaydı ve belge yüklemeye dayanıyor; resmi sayfalarda referans maddesi yok)",
+    "essays_or_personal_statement": "Yok - kişisel ifade veya essay şartı bu turda incelenen resmi sayfalarda yer almıyor (kabul test temelli)",
+    "portfolio_or_maker_supplement": "Yok - portfolyo şartı bu turda incelenen resmi sayfalarda yer almıyor (Design ve Mimarlık lisanslarında kabul test temelli)",
+    "required_documents_checklist": [
+      "Online Services hesabı + giriş sınavı kaydı (35 euro) ve sınav sonucu kaydı (tercihler en fazla 5 program)",
+      "Lise diploması ve transkript (en az 12 yıllık öğrenim; geçerlilik ve gerçeklik Polimi tarafından kontrol edilir)",
+      "Akademik yeterlilik sınavı belgesi (ülkenin kendi sistemi öngörüyorsa; Türkiye için UNVERIFIED)",
+      "Öğretim dili yeterliliği kanıtı (İngilizce sertifika veya İngilizce öğretim yapılan lise diploması; İtalyanca programlarda İtalyanca B2 CLIQ)",
+      "Harç indirimi ve DSU bursu için ISEE 'university use' / yurt dışı gelir için ISEEU parificato (kayıttan en az 10 iş günü önce beyan)",
+      "Universitaly üzerinden vize ön kaydı (Polimi onayı için sınavı geçmiş olmak, kayıt belgelerini yüklemiş olmak ve dil şartının International Students Office tarafından doğrulanması gerekir)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026/27 tarifesi: iki taksit; kayıtta ilk taksit 880,04 euro; ISEE 2026 değeri 27.740 eurodan düşükse (kayıttan en az 10 iş günü önce beyan edilirse) ilk taksit düşer. 46-74 AKTS'lik standart ders planı için yıllık tutar ISEE 22.000 euroya kadar 157,04 eurodan başlar, 22.001-30.000 euro arasında formülle, üzerinde dilimlerle artarak en fazla 3.943,04 euro. Mayısta ödenen ikinci taksit 0-3.003 euro (46-74 AKTS). Yurt dışı gelir/varlık için 'ISEEU parificato' gerekir; ISEE verilmezse en yüksek tutar uygulanır. Maksimum tutarın otomatik uygulandığı kural (Polimi ya da başka kurum bursu almayan, yurt dışı lisans diplomasıyla İngilizce yüksek lisansına kaydolan AB-dışı öğrenciler) lisans öğrencilerini kapsamıyor; AB-dışı lisans öğrencileri ISEE/ISEEU parificato ile indirim alabiliyor. 2027/28 tutarları henüz yayımlanmadı.",
+    "annual_tuition_eu": "AB vatandaşlarıyla aynı ISEE tabanlı tarife; ayrı AB-dışı harç yok.",
+    "estimated_annual_living_cost": "Polimi'nin resmi yaşam gideri tahmini bu turda bulunamadı. Bakanlık vize şartı: öğrenim yılı süresince ayda 534,41 euro, yıllık 6.947,33 euro (13 ay) geçim kaynağı (PoliMi üzerindeki 2025/26 sürümü; güncel tutar teyit edilmeli).",
+    "visa_blocked_account_or_proof": "Öğrenci vizesi (tip D, ulusal): öğrenim yılı süresince ayda 534,41 euro (yıllık 6.947,33 euro, 13 ay) geçim kaynağı; kendi, ebeveyn veya güvenilir kurum/kuruluş garantileriyle kanıtlanır. Ön kayıt yalnız Universitaly portalından yapılır; Polimi onayı için sınavı geçmek, belgeleri yüklemek ve dil şartını doğrulatmak gerekir; ardından başvuru yetkili İtalyan diplomatik temsilciliğe resmi olarak sunulur. 2027/28 için vize başvuru son tarihi 31 Ekim 2027 (Bakanlık; üniversiteler daha erken tarih belirleyebilir). Vize reddedilir veya süresinde çıkmazsa öğrenime devam edilemez; ödenen harç iade edilir.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "DSU - Diritto allo Studio Universitario bursu (needs-based)",
+        "coverage": "Nakit + günde bir ücretsiz yemek; evden uzak öğrencide ayrıca indirimli yurt. 2026/27 tutarları (brüt toplam): yerelde 3.430 / 2.991 / 2.143 euro (gelir dilimine göre); günübirlik gelen 4.820 / 4.191 / 3.299 euro; Polimi yurdunda kalan evden uzak öğrenci 8.248 / 7.172 / 5.857 euro (nakit 4.620 / 3.544 / 2.229 euro + yurt); başka yerde kalan evden uzak öğrenci 8.248 / 7.172 / 5.857 euro (nakit 7.419 / 6.343 / 5.028 euro). 2026/27'de toplam 1.700 burs (lisans birinci yıl ve tek aşamalı YL birinci yıl için 250).",
+        "criteria": "ISEE/ISEEU parificato en fazla 26.887,93 euro ve ISPE/ISPEU en fazla 58.452,06 euro; gelir dilimleri 0-13.443,97 / 13.443,98-17.925,29 / 17.925,30-26.887,93 euro. Yabancı öğrencilerin beyan edilen yurtdışı geliri öğrenci vizesi için gereken asgari geçim tutarının altında olamaz. Birinci yılda yalnız gelir; sonraki yıllarda AKTS şartı. AB-dışı öğrenciler de başvurabilir.",
+        "deadline": "2026/27: birinci yıl öğrencileri için 5 Ağustos 2026 12:00 (İtalya saati); sonraki yıl öğrencileri için 21 Temmuz 2026; kayıt veya giriş sınavından önce başvurulmalı. 2027/28 çağrısı Haziran 2027'de yayımlanır (tarih UNVERIFIED)."
+      },
+      {
+        "name": "Polimi uluslararası BSc bursları (Process Engineering - Cremona; Industrial Engineering - Piacenza)",
+        "coverage": "UNVERIFIED - 2026/27 çağrı PDF'i sitede 404 veriyor; tutar ve kapsamı teyit edilemedi (sadece bursun bu iki programa başvuran uluslararası öğrencilere açık olduğu resmi sayfada belirtiliyor)",
+        "criteria": "Process Engineering (Cremona) veya Industrial Engineering (Piacenza) birinci sınıfına başvuran uluslararası öğrenciler",
+        "deadline": "2026/27 döngüsü kapandı (çağrı PDF'i 404); 2027/28 döngüsü UNVERIFIED"
+      },
+      {
+        "name": "Invest your Talent in Italy (İtalya Dışişleri Bakanlığı / ITA) ve MAECI bursları",
+        "coverage": "UNVERIFIED - Polimi burs sayfasında Türkiye 'Invest your Talent in Italy' programının uygun ülkeleri arasında listeleniyor; programın lisans düzeyinde uygunluğu bu turda teyit edilmedi",
+        "criteria": "Yükseköğrenim başvuruları; ayrıntılar resmi program sayfasında",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": "UNVERIFIED - Polimi'nin uluslararası başvurularda need-blind olup olmadığı resmi sayfalarda belirtilmedi",
+    "notes": "Polimi'nin merit-based uluslararası bursları (tam harç indirimi + yıllık 10.000 euroya kadar burs) yalnız yüksek lisans (MSc) için; lisans düzeyinde DSU (ihtiyaç temelli) ve iki yeni İngilizce programın bursu var. Burs alan öğrenciler tescil ücreti gibi küçük bir idari ücret ödemeye devam edebilir (MSc bursları için yaklaşık 170 euro; BSc için UNVERIFIED)."
+  },
+  "masters_bridge_note": "Polimi'de İtalyanca öğretimli lisanslar (Engineering of Computing Systems, Mechanical, Electronic, Materials and Nanotechnology, Automation, Mathematical Engineering, Biomedical Engineering, Product Design ve Architectural Design İtalyanca track'i) kayıt öncesi İtalyanca B2 şartı nedeniyle İtalyanca bilmeyen bir aday için pratikte kapalı; İngilizce öğretimli lisanslar (Engineering Science, Industrial Engineering, Process Engineering, Civil Engineering ENG track, Interaction Design, Architectural Design ENG track) sonrası Polimi'nin İngilizce yüksek lisans (MSc) programlarına geçiş mümkün (Engineering Science sayfası: 'wide range of English-taught MSc programmes').",
+  "fit_by_field": {
+    "cs_software": "İngilizce öğretimli ayrı bir CS lisansı yok: Engineering of Computing Systems (Ingegneria Informatica) İtalyanca (Milano Leonardo 735 yer, AB-dışı 15; Cremona 125/5). İngilizce yol olarak çekirdeğinde Computer Science ve Machine Learning dersleri bulunan Engineering Science (180 yer, AB-dışı 35) var; İtalyanca programa girmek için kayıt öncesi İtalyanca B2 gerekir. QS by Subject 2026: Engineering and Technology #20; Data Science and AI ilk 50 içinde.",
+    "core_engineering": "İngilizce: Engineering Science (genel; Leonardo/Bovisa; 180/35), Industrial Engineering (Piacenza; 80/25), Process Engineering (Cremona; 80/25), Civil Engineering ENG track (Leonardo; 110/60). İtalyanca: Mechanical (Bovisa 645/15, Piacenza 120/10), Electronic (230/10), Materials and Nanotechnology (240/10), Automation (310/10); ayrıca Electrical, Energy, Aerospace, Chemical, Physics, Management and Production, Industrial Production, Building and Construction, Environmental and Land Planning (bu turda program sayfaları incelenmedi). QS by Subject 2026: Mechanical, Aeronautical and Manufacturing #14; Civil and Structural #14.",
+    "design_3d_modeling": "Product Design (Design del Prodotto Industriale) İtalyanca (Bovisa; 300 yer, AB-dışı 20; TOLD İtalyanca); Interaction Design İngilizce (Lecco; 50 yer, AB-dışı 10; TOLD İngilizce; dijital ve fizik bileşenleri birleştiren ürün, hizmet ve etkileşimli sistem tasarımı); Architectural Design ENG track (Milano Leonardo 100/50, Piacenza 50/40; ARCHED İngilizce). QS by Subject 2026: Design #7, Architecture and the Built Environment #6. İngilizce öğretimli klasik 3B CAD / ürün tasarımı mühendisliği lisansı yok.",
+    "biomedical_bioeng": "Biomedical Engineering (Ingegneria Biomedica) lisansı yalnız İtalyanca (540 yer, AB-dışı 10; 1. yıl Bovisa, 2.-3. yıl Leonardo). MEDTEC School: Humanitas University ile ortak, 6 yıllık tek aşamalı Tıp + Biyomedikal Mühendislik (İngilizce) - klinik tıp eğitimi içerir, öğrencinin ilgi alanı dışında. İngilizce öğretimli biyomühendislik lisansı yok.",
+    "molecular_compbio": "Bu üniversitede bu alanda (moleküler biyoloji, genetik, biyoinformatik) lisans yok: Polimi bir teknik üniversitedir; 29 lisans programının tümü mimarlık, tasarım, şehir planlama ve mühendislik alanlarında. En yakın içerik Process Engineering (kimya/farma endüstriyel süreçleri) ve Biomedical Engineering (İtalyanca)."
+  },
+  "general_notes": {
+    "advantages": [
+      "Harçlar ISEE/ISEEU'ya göre: düşük gelirli ailede yıllık toplam 157 eurodan başlar; AB-dışı lisans öğrencileri de ISEEU parificato ile indirim alabilir",
+      "DSU bursu kapsamlı: 2026/27'de 1.700 burs (lisans birinci yıl dahil 250); evden uzak öğrenci için yurt + günde bir ücretsiz yemek + nakit (brüt toplam 5.857-8.248 euro)",
+      "İngilizce öğretim yapılan lise diploması İngilizce dil şartını karşılar; kabul test temelli, mülakat ve portfolyo şartı görülmüyor",
+      "Eylül 2026'dan itibaren üç yeni İngilizce mühendislik lisansı (Engineering Science, Industrial Engineering, Process Engineering) ve AB-dışılara ayrılmış geniş kontenjanlar (ör. Civil ENG 60, Engineering Science 35, Industrial ve Process 25'er)",
+      "AB-dışı adaylar için ayrı başvuru penceresi yok: aynı takvimde, ayrı sıralama listeleriyle değerlendirilirler",
+      "QS by Subject 2026: Design #7, Architecture and the Built Environment #6, Engineering and Technology #20"
+    ],
+    "risks_and_traps": [
+      "İtalyanca öğretimli programlar (CS, Mechanical, Biomedical, Electronic, Materials, Automation, Mathematical Engineering, Product Design) için kayıt öncesi İtalyanca B2 şartı; İtalyanca bilmeyen aday için pratikte kapalı",
+      "İngilizce öğretimli lisans sayısı az (Engineering Science, Industrial Engineering, Process Engineering, Interaction Design, Civil ENG track, Architectural Design ENG track) ve bir kısmı Milano dışı yerleşkelerde (Piacenza, Cremona, Lecco)",
+      "İngilizce programlarda yerleştirme yalnız sıralama listeleriyle; AB-dışı kontenjanları sınırlı (ör. Interaction Design 10, Engineering Science 35); sıralamasız erken kayıt yalnız İtalyanca programlar ve Civil Engineering için",
+      "İngilizce öğretimli programlarda bile mezuniyet öncesi İtalyanca B2 (OFA di Italiano) şartı",
+      "Kabul tamamen test puanına bağlı (TOL/SAT/TOLD/ARCHED); lise not ortalaması ve AP'ler yerleştirmede kullanılmıyor",
+      "T.C. vatandaşı olarak YKS yerleştirme belgesinin istenip istenmediği resmi sayfalarda net değil; Bakanlık genel kuralı akademik yeterlilik sınavı belgesi istiyor",
+      "Vize süreci uzun: Universitaly ön kaydı, Polimi onayı, konsoloslukta başvuru; vize çıkmazsa öğrenime devam edilemiyor (ödenen harç iade edilir)",
+      "DSU bursu başvuru son tarihi kayıttan çok önce (2026/27'de 5 Ağustos 2026); ISEEU parificato için CAF prosedürü ve yurtdışı gelir belgeleri gerekir",
+      "Kontenjan tablosu ve Mimarlık çağrısı için 2026/27 verileri kullanıldı; 2027/28 sayıları değişebilir",
+      "2027/28 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) Polimi'de kabul AP'ye değil giriş sınavına bağlıdır - L11-L12'de matematik (mantık, matematik, istatistik), fizik ve İngilizce ağırlıklı TOL/SAT hazırlığı yürüt; İtalyanca programları da seçenek tutmak istersen kayıt öncesi İtalyanca B2 için L11'den itibaren İtalyanca çalış; (2) AP Chemistry (L10; haftada 5 saat ders yükü, sınavı Mayıs 2027) ve AP Seminar (haftada 2 saat ders yükü, sınavı Mayıs 2027) Polimi'de kabul için kullanılmaz - bunlar İngiltere/ABD rotası içindir; ancak üniversiteye giriş yeterlilik belgesi (YKS) sorusunu okul danışmanıyla netleştir; (3) İngilizce programlarda okul belgelerinde öğretim dilinin İngilizce olduğu açıkça yazılmalı (IELTS 5 gibi düşük eşikler yine de var); (4) beş alanın İngilizce karşılığı: CS için Engineering Science, çekirdek mühendislik için Engineering Science / Industrial / Process / Civil ENG, tasarım için Interaction Design veya Architectural Design ENG track (ARCHED hazırlığı), biyomühendislik için İtalyanca Biomedical Engineering (İtalyanca şartı) - moleküler biyoloji/biyoinformatik lisansı yok; (5) erken dönemde planla: SAT puanını son sınıftan bir önceki yılda alıp 31 Ağustos'a kadar kaydetmek erken kayıt hakkı doğurabilir (yalnız İtalyanca programlar ve Civil Engineering için); (6) DSU bursu için ISEE/ISEEU belgelerini aileyle ilkbaharda hazırla."
+  },
+  "verification_gaps": [
+    "Türk Lise Diploması için YKS/ÖSYM yerleştirme belgesi istenip istenmediği resmi sayfalarda açık değil (Bakanlık genel kuralı: akademik yeterlilik sınavı belgesi); International Students Office'dan yazılı teyit gerekli",
+    "AP Seminar / AP Research'ün kabulde herhangi bir rolü olduğu varsayılmıyor; resmi kural yok (UNVERIFIED)",
+    "2027/28 kontenjan tablosu yayımlanmadı; dosyadaki yer sayıları ve AB-dışı payları 2026/27 tablosundan",
+    "Mimarlık 2027/28 çağrısı ve ARCHED 2027 takvimi yayımlanmadı; 2026/27 döngüsü kullanıldı; ARCHED test içeriği incelenmedi",
+    "Cremona ve Piacenza burslarının 2026/27 çağrı PDF'i sitede 404 veriyor; tutar ve koşullar teyit edilemedi",
+    "Bakanlık genelgesi ve Ek 1'in Polimi üzerindeki kopyası 2025/26 sürümü; 2026/27-2027/28 için geçerli güncel sürüm Universitaly'den indirilemedi (vize geçim tutarı ve ülke şartları güncellenmiş olabilir)",
+    "Polimi'nin resmi yaşam gideri tahmini ve yurt ücretleri bu turda bulunamadı",
+    "TOLC-I ve CEnT-S'nin kendi oturum takvimleri ve ücretleri incelenmedi",
+    "Harç indirimi için AB-dışı lisans öğrencilerinin ISEEU parificato prosedür sayfası ayrıntılı incelenmedi",
+    "'Invest your Talent in Italy' programının lisans düzeyinde uygunluğu teyit edilmedi",
+    "Polimi'nin uluslararası başvurularda need-blind olup olmadığı resmi sayfalarda belirtilmedi (UNVERIFIED)",
+    "Kayıt için gereken belgelerin ayrıntılı listesi (çeviri, apostil, DoV/CIMEA) bu turda incelenmedi",
+    "Mechanical Engineering program sayfasında yerleşke olarak yalnız Piacenza listeleniyor; kontenjan tablosu Milano Bovisa'yı da gösteriyor (program sayfası ayrıntısı teyit edilmedi)",
+    "2027/28 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.polimi.it/en/education/laurea-programmes",
+    "https://www.polimi.it/en/prospective-students/politecnico-programmes/new-undergraduate-programmes",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/sat",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/tol-test-on-line",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification/student-visa",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/language-requirements",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/available-places",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/told",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/architecture",
+    "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/architecture/who-can-take-the-test-arched",
+    "https://www.polimi.it/en/prospective-students/how-much-does-it-cost",
+    "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+    "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+    "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships/cremona-and-piacenza-scholarships",
+    "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/university-financial-aid-diritto-allo-studio-universitario-dsu",
+    "https://www.polimi.it/studenti/requisiti-linguistici/studenti-dei-corsi-di-laurea-triennale-in-inglese",
+    "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Ingegneria_LT/BandoLaureaIngegneria27-28.pdf",
+    "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+    "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Architettura_LT/Bando_Architettura_a.a_2026_2027.pdf",
+    "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/International_students/Allegato_1_Circolare.pdf",
+    "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/International_students/Requisiti_specifici_ENG.pdf",
+    "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/International_students/Circolare_a.a._2025-26.pdf",
+    "https://www.polimi.it/fileadmin/user_upload/studenti/tasse-borse-agevolazioni-economiche/dsu/bando_2026-2027/DSU_Call_a.y._2026-2027.pdf",
+    "https://www.polimi.it/fileadmin/user_upload/studenti/tasse-borse-agevolazioni-economiche/dsu/bando_2026-2027/Supplementation_to_the_DSU_call_a.y._26-27.pdf",
+    "https://www.universitaly.it/studenti-stranieri",
+    "https://www.polimi.it/en/the-politecnico/news/news-detail/qs-world-university-rankings-2027-polimi-ranked-87th-in-the-world-and-first-in-italy",
+    "https://www.polimi.it/en/the-politecnico/news/news-detail/qs-world-university-rankings-by-subject-polimi-tra-i-migliori-atenei-al-mondo",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/engineering-of-computing-systems",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/mathematical-engineering",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/engineering-science",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/industrial-engineering",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/process-engineering",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/civil-engineering",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/mechanical-engineering",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/electronic-engineering",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/materials-and-nanotechnology-engineering",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/automation-engineering",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/product-design",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/interaction-design",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/architectural-design",
+    "https://www.polimi.it/en/education/laurea-programmes/programme-detail/biomedical-engineering"
+  ],
+  "verified_date": "2026-12-16"
+}

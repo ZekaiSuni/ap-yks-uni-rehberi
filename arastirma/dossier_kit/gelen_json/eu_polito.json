@@ -1,0 +1,466 @@
+{
+  "id": "eu_polito",
+  "university_name": "Politecnico di Torino",
+  "country": "İtalya",
+  "region": "EU",
+  "official_domain": "polito.it",
+  "academic_year_checked": "Program sayfaları 2027/28 için güncellenmiş durumda; 2027/28 giriş çağrıları henüz yayımlanmadığı için kabul koşulları, kontenjanlar ve takvim en son yayımlanan 2026/27 çağrılarından (Mühendislik, Mimarlık, Design and Communication); harçlar 2026/27 Harç Yönetmeliği'nden; burslar polito.it üzerinde barındırılan EDISU Piemonte 2025/26 çağrısından (2026-12-16'da resmi sitede kontrol edildi)",
+  "qs_2026_overall": "PoliTo'nun resmi sıralama sayfası: QS World University Rankings 2027'de #206 dünya (dünyanın en iyi üniversitelerinin %14'lük diliminde) ve İtalya'da 5.; QS by Broad Subject 2026 Engineering and Technology #53. PoliTo'nun 18 Haziran 2026 tarihli resmi haberine göre bir yılda 36 sıra yükselindi (haber önceki genel sıralamayı 242 olarak veriyor).",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (PoliTo resmi sıralama sayfası): Mechanical, Aeronautical & Manufacturing Engineering #30; Civil and Structural Engineering #38; Electrical & Electronic Engineering #46; Chemical Engineering #65; Material Science #72; Computer Science & Information Systems #124; Data Science and Artificial Intelligence #101-200; Mathematics #104; Architecture / Built Environment #18; Art & Design #69; History of Art #25; Physics & Astronomy #147.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Engineering BSc (L-8)",
+      "ucas_or_program_code": "L-8 (Information Technology Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca veya tamamen İngilizce (program sayfası: Italian, English)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I (İngilizce ya da İtalyanca; yüz yüze) ya da alternatif SAT (iki bölümde de en az 650 puan)",
+        "TIL-I: sıralama için minimum 30/100, garantili kabul eşiği 60/100; SAT'ta garantili eşik yok",
+        "İngilizce öğretim seçeneğinde kayıt için İngilizce B2 sertifikası (IELTS 5,5; PTE Academic 59; TOEFL iBT 72 ya da 21 Ocak 2026 sonrası sınavlarda Total 4; Cambridge 160); İtalyanca öğretim seçeneğinde İtalyanca B2",
+        "İngilizce öğretim yapılan lise diploması İngilizce sertifika muafiyeti sağlamıyor (Türkiye, çağrıdaki muafiyet ülkeleri listesinde yok)",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 659 yer (AB-dışı, vize gerektiren öğrencilere 85); program listesi sayfasında 674 yer gösteriliyor",
+        "Department of Control and Computer Engineering; Main Campus"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Mathematics for Engineering (Matematica per l'Ingegneria) BSc (L-35)",
+      "ucas_or_program_code": "L-35 (Mathematics)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Uygulamalı matematik ve hesaplamalı araçlar odaklı program; CS alanına komşu (müfredat bu turda incelenmedi)",
+        "Kayıt öncesi İtalyanca B2 (CELI 3, CILS Due, cert.it B2, PLIDA B2); 1. yıl İtalyanca Mondovì yerleşkesinde de alınabiliyor",
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I ya da SAT (minimum 30/100; garantili eşik 60/100)",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 190 yer (AB-dışı 2)"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/mathematics-for-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering BSc (L-9)",
+      "ucas_or_program_code": "L-9 (Industrial Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca veya tamamen İngilizce (program sayfası: Italian, English)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I ya da SAT (minimum 30/100; garantili eşik 60/100)",
+        "İngilizce öğretim için İngilizce B2 sertifikası; İtalyanca öğretim için İtalyanca B2",
+        "İçerik: endüstriyel mühendislik bilgi alanlarının teknik temeli ve mekanik alanın özel yetkinlikleri; tasarımdan üretim ve yönetime, otomasyondan uzaya",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 710 yer (AB-dışı 110)",
+        "Department of Mechanical and Aerospace Engineering; Main Campus"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/mechanical-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Automotive Engineering BSc (L-9)",
+      "ucas_or_program_code": "L-9 (Industrial Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "Çok dilli (1. ve 2. yıl İtalyanca, 3. yıl İngilizce) ya da tamamen İngilizce (Mühendislik çağrısı Ek A)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I ya da SAT (minimum 30/100; garantili eşik 60/100)",
+        "Tamamen İngilizce öğretim için İngilizce B2 sertifikası; çok dilli seçenek için çağrıda ayrı kural verilmemiş, ilk iki yıl İtalyanca olduğundan İtalyanca B2 beklenir (UNVERIFIED)",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 214 yer (AB-dışı 40)",
+        "Department of Mechanical and Aerospace Engineering; Main Campus"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/automotive-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil and Environmental Engineering BSc (L-7)",
+      "ucas_or_program_code": "L-7 (Civil and Environmental Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Geleceğin inşaat mühendislerini hazırlamak amacıyla açılan yeni lisans programı (program sayfası)",
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I ya da SAT (minimum 30/100; garantili eşik 60/100)",
+        "Kayıt için İngilizce B2 sertifikası (IELTS 5,5; PTE Academic 59; TOEFL iBT 72 ya da 21 Ocak 2026 sonrası sınavlarda Total 4; Cambridge 160); İngilizce öğretim yapılan lise diploması muafiyet sağlamıyor",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 100 yer (AB ve eşdeğer öğrencilere 35, AB-dışı vize gerektiren öğrencilere 65)",
+        "Department of Environment, Land and Infrastructure Engineering; Main Campus"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/civil-and-environmental-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electronic and Communications Engineering BSc (L-8)",
+      "ucas_or_program_code": "L-8 (Information Technology Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce (tüm dersler İngilizce)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "İçerik: Haberleşme, elektronik ve bilgisayar bilimlerini birleştiren ICT programı; 1. yıl matematik, fizik, bilgisayar bilimi, bilgisayar ağları ve elektronik temelleri (CS alanına komşu)",
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I ya da SAT (minimum 30/100; garantili eşik 60/100)",
+        "Kayıt için İngilizce B2 sertifikası (IELTS 5,5; PTE Academic 59; TOEFL iBT 72 ya da 21 Ocak 2026 sonrası sınavlarda Total 4; Cambridge 160); İngilizce öğretim yapılan lise diploması muafiyet sağlamıyor",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 120 yer (AB ve eşdeğer öğrencilere 40, AB-dışı vize gerektiren öğrencilere 80); program listesi sayfasında 125 yer gösteriliyor",
+        "Department of Electronics and Telecommunications; Main Campus"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/electronic-and-communications-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electronic Engineering BSc (L-8)",
+      "ucas_or_program_code": "L-8 (Information Technology Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 zorunlu; 1. yıl İtalyanca Mondovì yerleşkesinde de alınabiliyor",
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I ya da SAT (minimum 30/100; garantili eşik 60/100)",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 230 yer (AB-dışı 5)",
+        "Department of Electronics and Telecommunications"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/electronic-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Engineering (Ingegneria dei Materiali) BSc (L-9)",
+      "ucas_or_program_code": "L-9 (Industrial Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 zorunlu; 1. yıl İtalyanca Mondovì yerleşkesinde de alınabiliyor",
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I ya da SAT (minimum 30/100; garantili eşik 60/100)",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 110 yer (AB-dışı 5)",
+        "Department of Applied Science and Technology"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/materials-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace Engineering BSc (L-9)",
+      "ucas_or_program_code": "L-9 (Industrial Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 zorunlu; 1. yıl İtalyanca Mondovì yerleşkesinde de alınabiliyor",
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I ya da SAT (minimum 30/100; garantili eşik 60/100)",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 419 yer (AB-dışı 5)",
+        "Department of Mechanical and Aerospace Engineering"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/aerospace-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Physical Engineering (Ingegneria Fisica) BSc (L-8)",
+      "ucas_or_program_code": "L-8 (Information Technology Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Fiziğin yasaları ve bunların teknolojik uygulamalarına odaklanan program (program sayfası)",
+        "Kayıt öncesi İtalyanca B2 zorunlu; 1. yıl İtalyanca Mondovì yerleşkesinde de alınabiliyor",
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I ya da SAT (minimum 30/100; garantili eşik 60/100)",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 180 yer (AB-dışı 5)",
+        "Department of Electronics and Telecommunications"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/physical-engineering"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture (Architettura) BSc (L-17)",
+      "ucas_or_program_code": "L-17 (Architecture)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca veya İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; zorunlu giriş sınavı TIL-A (İtalyanca ya da İngilizce; yüz yüze; 2026/27'de 21 ve 22 Temmuz'da iki tarih); SAT alternatifi yok",
+        "2026/27 kontenjanı (Mimarlık çağrısı): 500 yer; AB ve eşdeğer öğrencilere 415 (en fazla 40'ı İngilizce öğretim için ayrılmış), AB-dışı vize gerektiren öğrencilere 85",
+        "Öğretim dili kayıt sırasında seçilir ve bağlayıcıdır (15 Temmuz 2026 14:00'ye kadar değiştirilebilir); İngilizce öğretimin AB-dışı adaylara açıklığı çağrıda ayrıca belirtilmemiş (UNVERIFIED)",
+        "İngilizce öğretim için İngilizce B2, İtalyanca öğretim için İtalyanca B2 sertifikası (İtalyan olmayan diploma ile 15 Temmuz 2026 14:00'ye kadar)",
+        "Portfolyo ve mülakat şartı çağrıda yer almıyor; kabul TIL-A puanı ve sıralamayla",
+        "Department of Architecture and Design"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/architecture"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Design and Communication BSc (L-4)",
+      "ucas_or_program_code": "L-4 (Industrial Design)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Uzmanlık dalları: Communication Design ve Product Design (program listesi sayfası); Mirafiori yerleşkesi",
+        "Kayıt öncesi İtalyanca B2 zorunlu; TIL-D sınavı da yalnız İtalyanca yapılıyor",
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-D (42 soru, 90 dk; minimum 30/100, garantili eşik 70/100) ya da SAT (iki bölümde de en az 650)",
+        "2026/27 kontenjanı (Tasarım çağrısı): 250 yer (AB ve eşdeğer öğrencilere 235, AB-dışı vize gerektiren öğrencilere 15)",
+        "Portfolyo ve mülakat şartı çağrıda yer almıyor",
+        "Department of Architecture and Design"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/design-and-communication"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (Ingegneria Biomedica) BSc (L-9)",
+      "ucas_or_program_code": "L-9 (Industrial Engineering)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kayıt öncesi İtalyanca B2 zorunlu; 1. yıl İtalyanca Mondovì yerleşkesinde de alınabiliyor",
+        "Kontenjanlı program; zorunlu giriş sınavı: TIL-I ya da SAT (minimum 30/100; garantili eşik 60/100)",
+        "İçerik: sağlık personeliyle etkileşim ve daha etkili, daha güvenli tedaviler için teknolojik çözümler (program sayfası)",
+        "2026/27 kontenjanı (Mühendislik çağrısı Ek A): 399 yer (AB-dışı 5)",
+        "İngilizce öğretimli biyomühendislik lisansı yok",
+        "Department of Mechanical and Aerospace Engineering"
+      ],
+      "official_program_url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/biomedical-engineering"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (koşullu: en az 12 yıllık lise diploması + giriş sınavı (Mühendislik'te TIL-I/SAT, Mimarlık'ta TIL-A, Tasarım'da TIL-D/SAT) ve sıralamada yer kazanma + ülkelerin ulusal giriş sınavına ilişkin belge şartı (Türkiye için YKS) + öğretim diline göre dil sertifikası)",
+    "requires_yks_placement": "true (Mühendislik, Mimarlık ve Design and Communication çağrılarının kayıt şartları ekinde, İtalyan olmayan diploma sahipleri için: üniversiteye giriş özel bir giriş sınavıyla düzenlenen ülkelerde ulusal giriş sınavını geçtiğini gösteren belge; örnek olarak 'YKS in Turkey' veriliyor). Çağrı ifadesi 'passed the national admission test'; yerleştirme (placement) belgesi mi yoksa sınavı geçme belgesi mi olduğu ve Robert Kolej Lise Diplomasıyla başvuruda nasıl uygulandığı Admissions and Tuition Fees Unit'ten yazılı teyit edilmeli.",
+    "requires_foundation_or_studienkolleg": "hayır (12 yıldan kısa öğrenimle verilen diplomalar için: 11 yıllık diploma + üniversite 1. yıl sınavlarının tümü, ya da 10-11 yıllık diploma + başvurulan programla ilgili alanda üniversite dışı kurumdan ortaöğretim sonrası yeterlilik, ya da 10-11 yıllık diploma + tanınmış bir yükseköğretim kurumunda Foundation course; geçerliliği PoliTo belirler)",
+    "minimum_gpa_percent": null,
+    "details": "İtalyan olmayan diplomalar için kayıt şartı: en az 12 yıllık öğrenim sonunda alınmış lise diploması; ABD lise diploması sahipleri için ek olarak en az 3 AP, İtalyan olmayan diploma ile kayıt için dil sertifikası ve yukarıdaki ulusal giriş sınavı belgesi. Diploma İtalyancaya resmi çeviriyle sunulmalı (İngilizce, Fransızca ya da İspanyolca yazılı resmi diplomaların çevirisi gerekmiyor); ayrıca Diploma Değeri Beyanı (Dichiarazione di Valore) ya da CIMEA Karşılaştırabilirlik Belgesi (ARDI platformundaki Attestato di Corrispondenza ikincisinin yerine geçiyor) isteniyor; PoliTo ek belge (CIMEA Doğrulama Belgesi) isteyebilir. Robert Kolej Lise Diploması 12 yıllık öğrenime dayanır; öğretim dili İngilizce olsa da bu, İngilizce öğretimli programlarda sertifika şartını ortadan kaldırmıyor (muafiyet listesi ABD, Kanada, BK, İrlanda, Avustralya, Yeni Zelanda tarafından verilen diplomalar ile belirli ülkelerde İngilizce öğrenimi kapsıyor; Türkiye listede yok). İtalya'da oturum izni olmayan T.C. vatandaşı 'non-EU applicants residing abroad and requiring visa' (PoliTo'nun sınıflandırmasıyla 'Quota students') kategorisindedir; bu adaylar AB/eşdeğer adaylarla aynı çağrı ve platformu (Apply@polito) kullanır, oturum takviminde kendilerine ayrı son oturum tarihi (22 Mayıs 2026) ve ayrı sıralama listeleri vardır; Mimarlık'ta AB-dışılara 85 yer, İngilizce öğretimli mühendislik programlarında geniş AB-dışı payı (ör. Electronic and Communications 80, Civil and Environmental 65, Computer 85, Mechanical 110) ayrılmış. Vize gerektiren AB-dışı adayın vize aldığında 17 yaşında olması gerekiyor (okul sistemi nedeniyle 18 yaşından önce diploma verilen ülkelerden gelenler için). İtalyan olmayan diploma sahiplerine yönelik 2027/28 sayfası 'güncelleniyor' durumunda."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission (Türk Lise Diploması ile başvuruda AP şartı yok; AP yalnızca ABD lise diploması sahipleri için geçerlilik şartı)",
+    "min_ap_count": "Türk Lise Diploması için AP şartı yok; ABD lise diplomasıyla başvuruda en az 3 AP",
+    "min_ap_scores": "ABD lise diploması için 3 AP, 3-5 puan arası, üç farklı ve başvurulan programla ilgili dersten; Türk Lise Diploması için puan şartı yok",
+    "ap_calc_ab_accepted": "true (yalnız ABD lise diploması sahipleri için anlamlı: Mühendislik alanının ilgili AP dersleri listesinde AP Calculus AB ve AP Calculus BC ikisi de sayılıyor; Türk Lise Diploması ile başvuruda AP dersi şartı yok, kabul TIL-I/SAT puanına dayanıyor)",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Türk Lise Diploması için AP dersi şartı yok",
+        "ABD lise diplomasıyla başvuruda Mühendislik alanı için Math and Computer Science/Sciences (STEM) ile History & Social Sciences bölümlerinden 3 ders: AP Macroeconomics, AP Microeconomics, AP Biology, AP Calculus AB, AP Calculus BC, AP Chemistry, AP Computer Science A, AP Computer Science Principles, AP Environmental Science, AP Physics 1, AP Physics 2, AP Physics C: Electricity and Magnetism, AP Physics C: Mechanics, AP Precalculus, AP Statistics"
+      ],
+      "core_engineering": [
+        "Türk Lise Diploması için AP dersi şartı yok",
+        "ABD lise diplomasıyla başvuruda Mühendislik alanı için yukarıdaki aynı liste (Math and Computer Science/Sciences (STEM) + History & Social Sciences)'den üç farklı dersten 3 AP"
+      ],
+      "design_3d_modeling": [
+        "Türk Lise Diploması için AP dersi şartı yok",
+        "ABD lise diplomasıyla başvuruda Mimarlık, Şehir/Bölge/Çevre/Peyzaj Planlaması ve Design and Communication için: Arts bölümünden 1 ders (AP Art History, AP 2-D Art and Design, AP 3-D Art and Design, AP Drawing) + Math and Computer Science/Sciences (STEM) bölümünden 1 ders + STEM ya da Arts bölümünden 1 ders daha"
+      ],
+      "biomedical_bioeng": [
+        "Türk Lise Diploması için AP dersi şartı yok",
+        "ABD lise diplomasıyla başvuruda Mühendislik alanı listesi (AP Biology, AP Chemistry, AP Physics dersleri dahil)"
+      ],
+      "molecular_compbio": [
+        "Bu üniversitede bu alanda lisans programı yok"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Italian Language ilgili ders olarak sayılmıyor (İngiltere ve İskoçya diplomalarındaki A-level / Advanced Higher Italian dili gibi)",
+      "AP Seminar ve AP Research çağrılardaki ilgili AP dersleri listelerinde yer almıyor. Öğrencinin L10'daki AP Seminar dersi haftada 2 saat ders yüküdür, AP sınav puanı değildir (sınav Mayıs 2027); AP Chemistry dersi de haftada 5 saat ders yüküdür, sınav puanı henüz yoktur."
+    ],
+    "ap_seminar_research_counted": "false (AP Seminar ve AP Research, çağrıların 'ilgili dersler' listelerinde yok; kabul de test temelli olduğu için AP'ler süreçte kullanılmıyor)",
+    "ap_credit_exemption_note": "UNVERIFIED - AP ile kredi ya da ders muafiyetine dair PoliTo sayfalarında resmi bilgi bulunamadı."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT, Mühendislik lisanslarında TIL-I'ye, Design and Communication'da TIL-D'ye alternatif: Evidence-Based Reading and Writing ve Math bölümlerinin her birinde en az 650 puan; bu puan yalnız sıralama listesine girmeyi sağlar, kabul garantisi yok (SAT için garantili eşik belirtilmemiş). College Board'dan PoliTo'ya (kurum kodu 7679) resmi puan gönderimi ve Apply@polito'da SAT SCORE bölümünün 2026/27 döngüsünde 30 Nisan 2026'ya kadar doldurulması gerekir. Mimarlık'ta SAT alternatifi yok (yalnız TIL-A). ACT resmi sayfalarda geçmiyor (UNVERIFIED). 2027/28'den itibaren PoliTo CISIA testlerine geçiyor; SAT'in 2027/28'de kabul edilip edilmeyeceği yayımlanmadı (UNVERIFIED).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "TIL-I (Test in Laib - Ingegneria) - Engineering",
+        "modules_or_topics": "Yüz yüze, PoliTo bilgisayar laboratuvarlarında (Torino ya da Mondovì yerleşkesi); İngilizce ya da İtalyanca; her adaya farklı sorulan, eşit zorlukta 42 çoktan seçmeli soru, 4 bölüm: Matematik 16 soru / 36 dk, Okuma Anlama ve Mantıksal Akıl Yürütme 10 soru / 20 dk, Fizik 10 soru / 22 dk, Temel Teknik Bilgi 6 soru / 12 dk; toplam 90 dk; doğru +1, boş 0, yanlış -0,25; puan 100 üzerinden. Matematik bölümünde 4,8/16 altında puan alanlara (kabul edilmiş olsalar da) ek eğitim yükümlülüğü (OFA).",
+        "test_dates": "2026/27 döngüsü (en son yayımlanan): kayıt 27 Ocak 2026'dan oturum bazlı son tarihe kadar Apply@polito üzerinden; AB-dışı (vize gerektiren) adayların oturumları 19 Şubat, 10 Mart, 14 Mart, 26 Mart, 8 Nisan, 17 Nisan, 5 Mayıs ve 22 Mayıs 2026 (son oturuma kayıt 15 Mayıs 2026 14:00'ye kadar); AB ve eşdeğer adaylar için ek son oturum 15 ve 17 Temmuz 2026 (yalnız AB/eşdeğer). En fazla 3 deneme, oturum başına bir; en yüksek puan sayılır; kayıt ücreti 50 euro. 2027/28: PoliTo CISIA konsorsiyumuna katılıyor; tarihler yayımlanmadı (UNVERIFIED).",
+        "applies_to_programs": "Mühendislik alanındaki tüm lisanslar (Computer, Mechanical, Automotive, Civil and Environmental, Electronic and Communications, Electronic, Materials, Aerospace, Physical, Mathematics for Engineering, Biomedical)"
+      },
+      {
+        "exam_name": "SAT (College Board) - Engineering ve Design and Communication",
+        "modules_or_topics": "TIL-I ya da TIL-D'ye alternatif; Evidence-Based Reading and Writing ve Math bölümlerinin her birinde en az 650 puan; sıralama listesine girmeyi sağlar, kabul garantisi yok; College Board'dan PoliTo'ya resmi puan gönderimi (kurum kodu 7679); Apply@polito'da SAT SCORE bölümünün doldurulup başvurunun SAVE AND SUBMIT ile gönderilmesi.",
+        "test_dates": "2026/27 döngüsü (en son yayımlanan): Apply@polito üzerinden SAT puan girişi ve başvuru son tarihi 30 Nisan 2026. 2027/28'de SAT'in kabul edilip edilmeyeceği yayımlanmadı (UNVERIFIED).",
+        "applies_to_programs": "Mühendislik alanındaki tüm lisanslar; Design and Communication (Mimarlık'ta SAT alternatifi yok)"
+      },
+      {
+        "exam_name": "TIL-A (Test in Laib - Architettura) - Architecture",
+        "modules_or_topics": "Yüz yüze, PoliTo Torino; İtalyanca ya da İngilizce (kayıtta seçilir); 50 çoktan seçmeli soru, 5 bölüm: okuma anlama 10; okul önbilgisi - tarih (sanat tarihi dahil) ve genel kültür 10; mantıksal akıl yürütme 10; çizim ve temsil 10; fizik ve matematik 10; her bölüm 20 dk, toplam 100 dk; doğru +1, boş 0, yanlış -0,25. Fizik ve Matematik bölümünde en yüksek puanın %30'unun altında kalan başarılı adaylara OFA.",
+        "test_dates": "2026/27 döngüsü (en son yayımlanan): kayıt 12 Haziran - 15 Temmuz 2026 14:00; test 21 ve 22 Temmuz 2026; AB-dışı ve AB adaylar için tek takvim; kayıt ücreti 50 euro. 2027/28 takvimi yayımlanmadı (UNVERIFIED).",
+        "applies_to_programs": "Architecture (Architettura) BSc (İtalyanca ve İngilizce öğretim)"
+      },
+      {
+        "exam_name": "TIL-D (Test in Laib - Design) - Design and Communication",
+        "modules_or_topics": "Yüz yüze; yalnız İtalyanca; 42 çoktan seçmeli soru, 4 bölüm: Tasarım Bilgisi 12 soru / 24 dk, Mantıksal Akıl Yürütme ve Matematik 12 soru / 30 dk, Okuma Anlama 6 soru / 12 dk, Genel Kültür 12 soru / 24 dk; toplam 90 dk; doğru +1, yanlış -0,25; sıralama için minimum 30/100, garantili kabul eşiği 70/100.",
+        "test_dates": "2026/27 döngüsü: oturum takvimi TIL-I ile aynı (AB-dışı için son oturum 22 Mayıs 2026; AB/eşdeğer için 15 ve 17 Temmuz 2026); en fazla 3 deneme; kayıt ücreti 50 euro. 2027/28 takvimi yayımlanmadı (UNVERIFIED).",
+        "applies_to_programs": "Design and Communication BSc"
+      },
+      {
+        "exam_name": "CISIA testleri (TOLC@UNI / CEnT@UNI) - 2027/28'den itibaren lisans programları",
+        "modules_or_topics": "UNVERIFIED - PoliTo'nun 'Admission test' sayfası: 2027/28 akademik yılından itibaren CISIA konsorsiyumuna katılıp lisans programlarına kabul için CISIA'nın testlerini benimsiyor; yalnız yüz yüze (PoliTo'da ya da başka üniversitelerde) yapılan TOLC@UNI ve CEnT@UNI kabul ediliyor, uzaktan TOLC@CASA ve CEnT@CASA kabul edilmiyor. İçerik, eşikler ve program bazlı test ataması yayımlanacak çağrılarla netleşecek.",
+        "test_dates": "UNVERIFIED - çağrılar hazırlanıyor",
+        "applies_to_programs": "2027/28 girişinden itibaren lisans programları (sayfa genel olarak 'degree programmes' diyor; hangi programın hangi testi kullanacağı çağrıyla belirlenecek)"
+      }
+    ],
+    "interview_required": "Yok - kabul test temelli; mülakat şartı çağrılarda ve kayıt yönetmeliğinde yer almıyor. Portfolyo şartı da Mimarlık ve Tasarım dahil çağrılarda yer almıyor."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce öğretimli lisanslarda kayıt için İngilizce B2 sertifikası zorunlu; İtalyanca öğretimli lisanslarda İngilizce giriş şartı değil. Kabul edilen B2 tablosu (23/09/2019'da kabul edilen, 22/12/2022'de güncellenen tablo): IELTS Academic ve General Training 5,5; Pearson Test of English Academic 59; TOEFL iBT 21 Ocak 2026'dan önce alınanlarda 72, 21 Ocak 2026'dan sonra alınanlarda Total 4; TOEIC Listening 400, Reading 385, Speaking 160, Writing 150; Cambridge English 160. Sertifika, çağrıdaki son tarihe kadar Apply@polito'nun LANGUAGE SKILLS bölümüne yüklenmezse kayıt hakkı kalıcı olarak kaybedilir.",
+    "rc_english_medium_waiver_accepted": "false (Türk Lise Diploması ile: İngilizce öğretim yapılan lise diploması tek başına İngilizce sertifika muafiyeti sağlamıyor. Muafiyet yalnız: tüm öğrenimi İngilizce yapılan IB Diploması; ilk dili (L1) İngilizce olan European Schools diploması; ABD, Kanada, BK, İrlanda, Avustralya ya da Yeni Zelanda tarafından verilen ve İtalyan Bakanlığınca maturitaya eşdeğer tanınan diploma (okul hangi ülkede olursa olsun); çağrıda listelenen ülkelerdeki bir okulda İngilizce öğrenim görülerek alınan diploma - Türkiye bu listede yok)",
+    "local_language_requirement": "İtalyanca öğretimli lisanslarda kayıt için İtalyanca B2 sertifikası zorunlu: CELI 3 (Università per Stranieri di Perugia), CILS Due (Università per Stranieri di Siena), cert.it B2 (Università Roma Tre), PLIDA B2 (Società Dante Alighieri). Muafiyet: İtalya, San Marino ya da Vatikan'da ikamet eden İtalyan vatandaşları ve San Marino lisesi diplomaları; en az bir lise yılını İtalyanca öğretim yapan bir okulda geçirdiğini okulun antetli kağıdında belgeleyenler; İtalyanca bir yeterlilik (ilkokul bitirme, ortaöğretim lisansı, Diploma di maturità ya da üzeri) sahipleri; İtalyanca kursunu final sınavıyla bitirdiğini ve CEFR düzeyini gösteren belge (Büyükelcelik, İtalyan Kültür Enstitüsü, üniversite, CPIA) sahipleri. İngilizce öğretimli programlarda İtalyanca giriş şartı aranmıyor.",
+    "notes": "Dil sertifikası yükleme son tarihi (İtalyan olmayan diploma ile): Mühendislik ve Tasarım'ta AB-dışı (vize gerektiren) ve AB adaylar için 22 Mayıs 2026; Mimarlık'ta 15 Temmuz 2026 14:00; İtalyan diploma ile 30 Eylül 2026. İtalya'da mülteci statüsündeki öğrenciler dil sertifikasından muaf (mezuniyet öncesi sertifikayı sunmaları gerekiyor). TIL-I ve TIL-A İngilizce ya da İtalyanca yapılıyor; TIL-D yalnız İtalyanca."
+  },
+  "application_process": {
+    "portal": "Apply@polito (sınav kaydı, SAT puanı girişi, en fazla 5 program tercihi, dil sertifikası, yer ayırtma ve kayıt) + EDISU Piemonte çevrimiçi başvurusu (burs; İtalya'da oturumu olmayanlar için Temporary Access Code) + öğrenci vizesi (tip D)",
+    "deadlines": [
+      { "round": "Mühendislik 2026/27 - SAT puanı girişi", "date": "30 Nisan 2026", "note": "Apply@polito'da SAT SCORE bölümü ve başvuru; College Board'dan kurum kodu 7679 ile resmi puan gönderimi" },
+      { "round": "Mühendislik 2026/27 - TIL-I oturumları (yüz yüze, Torino/Mondovì)", "date": "AB-dışı için 19 Şubat - 22 Mayıs 2026 (son oturuma kayıt 15 Mayıs 2026 14:00); AB/eşdeğer için ek oturum 15 ve 17 Temmuz 2026", "note": "Kayıt 27 Ocak 2026'dan itibaren; 50 euro; en fazla 3 deneme; en yüksek puan sayılır; son sınıf öğrencileri ya da mezunlar başvurabilir" },
+      { "round": "Mühendislik 2026/27 - AB-dışı garantili grup ve sıralama listeleri", "date": "Garantili eşik (60/100) üzerindekiler için yer ayırtma/kayıt 14 Nisan - 4 Haziran 2026 14:00; sıralama 28 Mayıs 2026, güncellemeler 5, 9, 12 ve 16 Haziran 2026 (son kayıt 18 Haziran 2026 14:00)", "note": "AB-dışı sıralama listeleri 7 Temmuz 2026'da kapanıyor; AB/eşdeğer listeleri 6 Ekim 2026'da; tercih değişikliği son tarihi AB-dışı için 22 Mayıs 2026" },
+      { "round": "Mühendislik 2026/27 - dil sertifikası ve kayıt", "date": "AB-dışı dil sertifikası 22 Mayıs 2026; son kayıt 30 Eylül 2026 14:00", "note": "Yer ayırtma sırasında ilk taksit 161 euro; şartları sağlamayanların kayıt hakkı kalıcı olarak kaybolur ve ilk taksit iade edilmez" },
+      { "round": "Design and Communication 2026/27 - TIL-D / SAT ve kayıt", "date": "SAT girişi 30 Nisan 2026; TIL-D oturumları TIL-I takviminde (AB-dışı son oturum 22 Mayıs 2026); dil sertifikası 22 Mayıs 2026; sıralama 28 Mayıs 2026; son kayıt 30 Eylül 2026", "note": "Garantili eşik 70/100; ücret 50 euro" },
+      { "round": "Mimarlık 2026/27 - TIL-A ve kayıt", "date": "Kayıt 12 Haziran - 15 Temmuz 2026 14:00; test 21-22 Temmuz 2026; dil sertifikası 15 Temmuz 2026 14:00; sıralama 24 Temmuz 2026; yer ayırtma/kayıt 29 Temmuz 2026 14:00; son kayıt 30 Eylül 2026", "note": "Güncel sıralamalar 30 Temmuz, 1 ve 4 Eylül 2026; ilk taksit 161 euro" },
+      { "round": "2027/28 girişi", "date": "UNVERIFIED - çağrılar hazırlanıyor", "note": "CISIA TOLC@UNI / CEnT@UNI benimseniyor; İtalyan olmayan diploma sahiplerine yönelik sayfa güncelleniyor" },
+      { "round": "EDISU bursu başvurusu (2025/26 döngüsü, en son yayımlanan)", "date": "Çevrimiçi başvuru 25 Temmuz - 9 Eylül 2025 12:00 (birinci yıl lisans öğrencileri); konsüler belgelerin EDISU'ya ulaşması burs + yurt için 9 Eylül 2025, yalnız burs için 25 Eylül 2025", "note": "Belgeleri 22 Eylül 2025'e kadar teslim edenler son yurt sıralamasına, 12 Kasım 2025'e kadar teslim edenler kesin burs sıralamasına yeniren girebiliyor; vizesi geciken öğrenciler belgeleri 12 Kasım 2025'e kadar teslim eder ve 30 Kasım 2025'e kadar kayıt olursa 16 Aralık 2025 kesin sıralamalarına girebiliyor" },
+      { "round": "Öğrenci vizesi (tip D) ve oturum izni", "date": "Kayıt yönetmeliği 2026/27: vize 30 Kasım 2026'ye kadar yüklenmezse öğrenci portalına erişim kısıtlanır; 1 Şubat 2027'ye kadar sunulmazsa kayıt iptal edilir", "note": "Tip D vizeyle girenler varıştan sonraki 8 iş günü içinde öğrenim amaçlı oturum izni başvurusu yapmalı (PoliTo uluslararası öğrenciler sayfası)" }
+    ],
+    "reference_letters_count": "Yok - referans mektubu istenmiyor (çağrılarda ve kayıt yönetmeliğinde referans maddesi yok)",
+    "essays_or_personal_statement": "Yok - kişisel ifade ya da essay şartı çağrılarda ve kayıt yönetmeliğinde yer almıyor (kabul test temelli)",
+    "portfolio_or_maker_supplement": "Yok - portfolyo şartı Mimarlık ve Tasarım dahil çağrılarda yer almıyor (kabul TIL-A / TIL-D puanı ve sıralamayla)",
+    "required_documents_checklist": [
+      "Apply@polito hesabı + giriş sınavı kaydı (50 euro) ya da SAT puan girişi (en fazla 5 program tercihi)",
+      "Pasaport (AB-dışı için zorunlu); sınav gününde geçerli kimlik belgesi",
+      "Lise diploması ve İtalyanca resmi çevirisi (İngilizce, Fransızca ya da İspanyolca yazılı resmi diplomaların çevirisi gerekmiyor)",
+      "Diploma Değeri Beyanı (Dichiarazione di Valore) ya da CIMEA Karşılaştırabilirlik Belgesi (ARDI Attestato di Corrispondenza kabul ediliyor)",
+      "Üniversite girişi ulusal sınavla düzenlenen ülkeler için ulusal giriş sınavını geçme belgesi (Türkiye için YKS)",
+      "Öğretim diline göre dil sertifikası (İngilizce öğretimli programda İngilizce B2; İtalyanca öğretimli programda İtalyanca B2)",
+      "Öğrenci vizesi - tip D (İtalya'da ikamet etmeyen AB-dışı için); İtalyan vergi kodu (Agenzia delle Entrate ya da büyükelçilik/konsolosluk tarafından verilen)",
+      "18 yaşından küçük adaylar için ebeveyn ya da vasinin imzaladığı beyan",
+      "EDISU bursu için: hane bileşimi, gelir ve varlıklara ilişkin orijinal konsüler belgeler + İtalyanca çevirisi (posta/kurye ile EDISU Piemonte'ye), vergi kodu belgesinin kopyası"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026/27 Harç Yönetmeliği (Rektör Kararı 701/2026): ailesinin gelir ve varlıkları İtalya dışında olan AB-dışı öğrenciler yıllık 'all-inclusive contribution'ı uyruğa göre sabit tutar olarak öder (alt sınır 600 euro, üst sınır 3.600 euro); Ek 2'de 'Türkiye Cumhuriyeti' için 1.709 euro (ABD 3.761 euro). Buna ek üniversite dışı paylar: EDISU bölge vergisi 140 euro + kayıt pul damgası 16 euro + kaza sigortası 5 euro (toplam 161 euro). Yer ayırtma/kayıt sırasında ilk taksit olarak 161 euro ödenir; yıllık harç üç taksitle ödenebiliyor (2. taksit 4 Aralık 2026, 3. taksit 16 Nisan 2027). Bu kategoride ISEE'ye göre indirim uygulanmıyor (Madde 5(8) bu öğrencileri indirim başvurusunun dışında tutuyor; burs geri alınırsa ücret yine uyruk bazlı sabit sistemle hesaplanıyor); EDISU bursuna hak kazanan ya da 'eligible' olan öğrenciler ise tüm harçtan ve bölge vergisinden muaf (yalnız 16 + 5 euro). 2025/26 yönetmeliğinde Türkiye için tutar 1.544 euro idi; 2027/28 tutarı yayımlanmadı.",
+    "annual_tuition_eu": "AB ve eşdeğer öğrenciler ile ailesinin gelir/varlıkları İtalya'da olan öğrenciler ISEE'ye göre: 2026/27'de ilk kayıtta ISEE 30.000 euroya kadar olanlar tüm harçtan muaf (yalnız 161 euro üniversite dışı pay); ISEE 100.000 euroyu ve ISPE 210.000 euroyu aşmamak koşuluyla ISEE'ye göre indirim uygulanıyor (indirim tablosu bu turda ayrıntılı incelenmedi); indirim başvurusu son tarihi 27 Kasım 2026.",
+    "estimated_annual_living_cost": "PoliTo'nun resmi yaşam gideri tahmini bu turda bulunamadı. Gösterge: EDISU Piemonte 2025/26 burs çağrısındaki evden uzak (kendi barınmasını sağlayan) öğrenci bursları yıllık 3.800,00 - 7.982,92 euro (ISEE dilimine göre nakit tutar); bu bir yaşam gideri tahmini değil, burs tutarıdır.",
+    "visa_blocked_account_or_proof": "UNVERIFIED - PoliTo sayfalarında lisans öğrencisi vizesi için gereken geçim kaynağı tutarı bu turda bulunamadı. Kayıt için 'Student Visa - type D' (Immatricolazione Università) gerekiyor; tip D vizeyle İtalya'ya girenlerin varıştan sonraki 8 iş günü içinde öğrenim amaçlı oturum izni başvurusu yapması gerekiyor (PoliTo uluslararası öğrenciler sayfası). Bakanlık (MUR) genelgesinin PoliMi üzerindeki 2025/26 kopyasında geçim tutarı ayda 534,41 euro (yıllık 6.947,33 euro) geçiyor (bkz. eu_polimi dosyası); PoliTo için güncel tutar ve ön kayıt (Universitaly) prosedürü teyit edilmeli.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "EDISU Piemonte bursu (Diritto allo Studio Universitario; needs-based)",
+        "coverage": "2025/26 tutarları (150 euro yemek katkısı düşülmüş nakit): evden uzak, kendi barınmasını sağlayan öğrenci 7.982,92 / 6.922,10 / 5.507,68 / 3.800,00 euro (ISEE dilimine göre); EDISU yurdunda kalan evden uzak öğrenci 5.282,92 / 4.222,10 / 2.807,68 / 1.100,00 euro + 11 aylık yurt yeri (değeri 2.700 euro); günübirlik gelen (commuter) öğrenci 4.602,78 / 3.982,85 / 3.156,28 / 1.916,43 euro; yerelde ikamet eden 3.127,80 / 2.700,26 / 2.130,21 / 1.275,13 euro. Bursiyerler EDISU yemekhanelerinde tam öğünü 1. dilim tarifesiyle (3,00 euro) alır. EDISU bursuna hak kazananlar PoliTo'da ayrıca yıllık harçtan ve bölge vergisinden muaf.",
+        "criteria": "ISEE Universitario / ISEE Parificato en fazla 26.306,25 euro ve ISPE (varlık göstergesi) en fazla 57.187,53 euro; ISEE dilimleri 13.153,12 euroya kadar / 13.153,12-17.537,50 / 17.537,50-23.626,00 / 23.626,00-26.306,25 euro (son dilimde tutarlar %50 azaltılmış). AB-dışı öğrenciler de başvurabilir; ailesi yurt dışında olan AB-dışı birinci yıl öğrencileri hane bileşimi, gelir ve menkul/gayrimenkul varlıklarına ilişkin orijinal konsüler belgeleri (İtalyanca çevirili) posta/kurye ile EDISU'ya göndermek zorunda; 2025/26'da AB-dışı belgeler 2024 vergi yılı gelirini ve 31 Aralık 2024 itibarıyla varlıkları göstermeli.",
+        "deadline": "2025/26 döngüsü (en son yayımlanan): çevrimiçi başvuru 25 Temmuz - 9 Eylül 2025 12:00 (birinci yıl lisans); konsüler belgelerin EDISU'ya ulaşması burs + yurt için 9 Eylül 2025 (22 Eylül 2025'e kadar teslim edenler son yurt sıralamasına girebiliyor), yalnız burs için 25 Eylül 2025 (12 Kasım 2025'e kadar teslim edenler kesin burs sıralamasına yeniren girebiliyor). 2026/27 ve sonraki yılların tarihleri yayımlanmadı (UNVERIFIED)."
+      },
+      {
+        "name": "PoliTo liyakat bursu (merit-based financial benefit)",
+        "coverage": "2026/27'de 200 euro (yalnız burs olarak ödeniyor); akademik performans şartına bağlı",
+        "criteria": "Yalnız 2025/26 ya da sonrasında lisans programına ilk kez kayıtolan tam zamanlı öğrenciler (Madde 6); performans ölçütlerinin ayrıntısı bu turda incelenmedi",
+        "deadline": "UNVERIFIED"
+      },
+      {
+        "name": "PoliTo burs ve ödülleri (Scholarships and Awards sayfası)",
+        "coverage": "UNVERIFIED - bu turda sayfada lisans öğrencilerine açık güncel burs listesi görünmüyordu ('No results'); yabancı lisans öğrencilerine özel merit bursu bulunup bulunmadığı teyit edilmedi",
+        "criteria": "Sayfa periyodik olarak burs, mezuniyet ödülü ve fikir yarışması çağrılarını yayımlıyor",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": "UNVERIFIED - PoliTo'nun uluslararası başvurularda need-blind olup olmadığı resmi sayfalarda belirtilmedi; kabul çağrılara göre giriş sınavı puanı ve sıralama ile yapıldığından maddi durum kabul sürecinde kullanılmıyor",
+    "notes": "PoliTo'da AB-dışı öğrencinin harcı uyruğa göre sabit bir tutar (Türkiye 2026/27: 1.709 euro + 161 euro) ve ISEE'ye göre indirim bu kategoride yok; anlamlı maddi destek EDISU bursu (hem nakit burs hem PoliTo'da harç ve bölge vergisi muafiyeti). Harç üç taksitle ödenebiliyor. Yurt: EDISU yurtları burs çağrısı kapsamında, ISEE sıralamasıyla tahsis ediliyor."
+  },
+  "masters_bridge_note": "PoliTo'da İtalyanca öğretimli lisanslar (Biomedical, Electronic, Materials, Aerospace, Physical, Mathematics for Engineering, Design and Communication) kayıt öncesi İtalyanca B2 şartı nedeniyle İtalyanca bilmeyen bir aday için pratikte kapalı. İngilizce öğretimli lisanslar (Computer Engineering, Mechanical Engineering, Automotive Engineering, Civil and Environmental Engineering, Electronic and Communications Engineering, Architecture'ın İngilizce öğretimi) sonrası İngilizce yüksek lisans (MSc) programlarına geçiş seçeneği bu turda incelenmedi (UNVERIFIED).",
+  "fit_by_field": {
+    "cs_software": "Computer Engineering İtalyanca ya da tamamen İngilizce (2026/27: 659 yer, AB-dışı 85; TIL-I/SAT; İngilizce B2). Komşu İngilizce program: Electronic and Communications Engineering (tamamen İngilizce; 120 yer, AB-dışı 80; 1. yıl bilgisayar bilimi ve bilgisayar ağları temelleri). İtalyanca yol: Mathematics for Engineering (190 yer, AB-dışı 2; hesaplamalı araçlar). Ayrıca listede Cinema and Digital Media Engineering (İtalyanca; program sayfası incelenmedi). Kabul AP'ye değil TIL-I (16/42 soru matematik) ya da SAT puanına bağlı. QS by Subject 2026: Computer Science & Information Systems #124; Data Science and AI #101-200.",
+    "core_engineering": "İngilizce: Mechanical Engineering (710 yer, AB-dışı 110), Automotive Engineering (214/40; tamamen İngilizce seçeneği), Civil and Environmental Engineering (100/65; tamamen İngilizce), Electronic and Communications Engineering (120/80; tamamen İngilizce). İtalyanca (kayıt öncesi İtalyanca B2; AB-dışı payı çok az): Electronic (230/5), Materials (110/5), Aerospace (419/5), Physical (180/5); ayrıca listede Electrical, Energy, Engineering and Management, Environmental and Land, Building, Chemical and Food (yalnız AB/eşdeğer), Industrial Production (çok dilli) ve İngilizce 'Food Tech for Ecological Transition' (Torino/Pollenzo) programları var (bu turda program sayfaları incelenmedi). QS by Subject 2026: Mechanical, Aeronautical & Manufacturing #30; Civil & Structural #38; Electrical & Electronic #46; Material Science #72.",
+    "design_3d_modeling": "Architecture (Architettura) İtalyanca ya da İngilizce (500 yer: AB/eşdeğere 415, en fazla 40'ı İngilizce öğretim için ayrılmış; AB-dışı 85; TIL-A, SAT yok; İngilizce öğretim için İngilizce B2). Design and Communication yalnız İtalyanca (Mirafiori; 250 yer, AB-dışı 15; Communication Design ve Product Design dalları; TIL-D yalnız İtalyanca ya da SAT). QS by Subject 2026: Architecture / Built Environment #18; Art & Design #69. Portfolyo şartı yok. 3B modelleme odaklı ayrı bir İngilizce ürün tasarımı lisansı yok.",
+    "biomedical_bioeng": "Biomedical Engineering (Ingegneria Biomedica) lisansı yalnız İtalyanca (399 yer, AB-dışı 5; kayıt öncesi İtalyanca B2). İngilizce öğretimli biyomühendislik lisansı yok.",
+    "molecular_compbio": "Bu üniversitede bu alanda (moleküler biyoloji, genetik, biyoinformatik) lisans programı yok: PoliTo bir teknik üniversitedir; lisans programları mimarlık, tasarım, şehir/bölge planlaması ve mühendislik alanlarında. En yakın içerik Materials Engineering ve Chemical and Food Engineering (İtalyanca; Chemical and Food yalnız AB/eşdeğer adaylara açık)."
+  },
+  "general_notes": {
+    "advantages": [
+      "Beş alanın üçünde İngilizce öğretimli lisans seçeneği var (CS, çekirdek mühendislik, tasarım): Computer Engineering, Mechanical Engineering, Automotive Engineering, Civil and Environmental Engineering, Electronic and Communications Engineering, Architecture; AB-dışı öğrencilere ayrılmış geniş paylar (ör. Electronic and Communications 80, Mechanical 110, Computer 85, Architecture 85)",
+      "Harç AB-dışı için uyruğa göre sabit ve öngörülebilir (Türkiye 2026/27: 1.709 euro + 161 euro; ISEE işlemleri gerekmiyor); EDISU bursu kazanılırsa harç ve bölge vergisi tamamen muaf",
+      "Kabul test temelli: TIL-I minimum 30/100, garantili eşik 60/100; lise notu, AP, mülakat ve portfolyo kullanılmıyor",
+      "TIL-I İngilizce de yapılıyor; AB-dışı adaylar için Şubat-Mayıs arasında 8 oturum, en fazla 3 deneme ve en yüksek puan sayılıyor",
+      "İngilizce B2 eşiği düşük (IELTS 5,5; PTE Academic 59; TOEFL iBT 72 ya da yeni ölçekte Total 4)",
+      "EDISU bursu kapsamlı: evden uzak öğrenci için 3.800,00 - 7.982,92 euro nakit + yemekhane indirimi + yurt olanağı",
+      "QS by Subject 2026: Mechanical, Aeronautical & Manufacturing #30; Architecture / Built Environment #18; Electrical & Electronic #46; Civil & Structural #38"
+    ],
+    "risks_and_traps": [
+      "YKS: üç çağrının da kayıt şartlarında Türkiye için ulusal giriş sınavını geçme belgesi isteniyor; bu belge olmadan kayıt yapılamaz",
+      "İngilizce öğretim yapılan lise diploması İngilizce sertifika muafiyeti sağlamıyor (Türkiye muafiyet listesinde yok); İngilizce programlarda B2 sertifikası şart",
+      "İtalyanca öğretimli programlar (Biomedical, Electronic, Materials, Aerospace, Physical, Mathematics for Engineering, Design and Communication) için kayıt öncesi İtalyanca B2 ve AB-dışı kontenjanları çok sınırlı (2-5 yer; Design and Communication 15)",
+      "Design and Communication yalnız İtalyanca (TIL-D de yalnız İtalyanca); Biomedical Engineering İngilizce öğretimli değil; moleküler biyoloji/biyoinformatik lisansı yok",
+      "2027/28'den itibaren sınav sistemi değişiyor (CISIA TOLC@UNI / CEnT@UNI; uzaktan testler kabul edilmiyor); 2027/28 çağrıları ve İtalyan olmayan diploma talimatları yayımlanmadı, bu dosyadaki eşik ve takvim 2026/27 döngüsünden",
+      "AB-dışı takvimi erken: son TIL-I/TIL-D oturumu, tercih değişikliği ve dil sertifikası 22 Mayıs 2026; SAT girişi 30 Nisan 2026; AB-dışı sıralama listeleri 7 Temmuz 2026'da kapanıyor; Mimarlık'ta yılda tek uygulama (2026/27'de TIL-A 21-22 Temmuz 2026) ve dil sertifikası 15 Temmuz 2026",
+      "SAT minimumu (iki bölümde 650) yalnız sıralamaya girişi sağlar; garantili eşik yok",
+      "Sınavlar yüz yüze (Torino ya da Mondovì); Türkiye'den sınav için gitmek gerekiyor",
+      "EDISU bursu için orijinal konsüler belgelerin İtalyanca çevirisiyle posta/kurye ile belirli tarihlere kadar EDISU'ya ulaşması gerekiyor; geç kalanlar yurt sıralamasından düşüyor",
+      "Harç AB-dışı için uyruğa göre sabit; ISEE'ye göre indirim yalnız EDISU bursu yoluyla (harç muafiyeti) mümkün",
+      "Kayıt belgeleri arasında Diploma Değeri Beyanı ya da CIMEA belgesi ve tip D vize; vize 1 Şubat 2027'ye kadar sunulmazsa kayıt iptal ediliyor",
+      "Vize geçim tutarı ve ön kayıt (Universitaly) prosedürü PoliTo sayfalarında bu turda teyit edilmedi",
+      "2026/27 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) PoliTo'da kabul AP'ye değil giriş sınavına bağlıdır - L11-L12'de TIL-I tarzı hazırlık yürüt (42 sorunun 16'sı matematik, 10'u fizik, 10'u okuma+mantık, 6'sı temel teknik bilgi; yanlış -0,25); garantili eşik 60/100 hedefle; sınav İngilizce yapılabiliyor ve yüz yüze (Torino/Mondovì) - aynı döngüde en fazla 3 deneme yapılabilir; 2026/27 döngüsünde AB-dışı adayların son oturumu 22 Mayıs 2026 idi (sonraki yılların takvimi UNVERIFIED); (2) SAT alternatifi: her iki bölümde en az 650 (2026/27'de giriş 30 Nisan'a kadar), kabul garantisi yok; hangi yolun daha güçlü olduğunu L11'de deneme sınavlarıyla karşılaştır; (3) YKS: çağrıda Türkiye için açıkça ulusal giriş sınavını geçme belgesi isteniyor - L12'de YKS'ye girip geçmek gerekebilir, RK danışmanıyla netleştir; (4) İngilizce: RK'nın İngilizce öğretimi İngilizce sertifika muafiyeti sağlamıyor - IELTS 5,5 / PTE 59 / TOEFL iBT 72 düzeyinde bir B2 sertifikasını L11-L12'de al (eşik düşük); İtalyanca programları da seçenek tutmak istersen İtalyanca B2 için L11'den itibaren İtalyanca çalış; (5) AP Chemistry (L10; haftada 5 saat ders yükü, sınavı Mayıs 2027) ve AP Seminar (haftada 2 saat ders yükü, sınavı Mayıs 2027) PoliTo'da kabul için kullanılmıyor - bunlar İngiltere/ABD rotası içindir; (6) beş alanın İngilizce karşılığı: CS için Computer Engineering (İngilizce seçenek; AB-dışı 85 yer) ve Electronic and Communications Engineering (tamamen İngilizce; AB-dışı 80), çekirdek mühendislik için Mechanical (AB-dışı 110) / Automotive (40) / Civil and Environmental (65), tasarım için Architecture (İngilizce öğretim; AB-dışı 85; TIL-A: tarih ve sanat tarihi, çizim, fizik-matematik), biyomühendislik için İtalyanca Biomedical Engineering (AB-dışı yalnız 5 yer) - moleküler biyoloji/biyoinformatik lisansı yok; (7) 2027/28'den itibaren CISIA testlerine geçiliyor: L11-L12'de CISIA TOLC@UNI / CEnT@UNI örneklerini takip et, uzaktan TOLC@CASA kabul edilmiyor; (8) maddi plan: EDISU bursu için ailenin gelir ve varlık belgelerinin (konsüler onaylı, İtalyanca çevirili orijinal) L12 yazının başında hazır olması gerekir; EDISU bursu çıkmazsa yıllık harç Türkiye için sabit (2026/27: 1.709 euro + 161 euro)."
+  },
+  "verification_gaps": [
+    "2027/28 giriş çağrıları (Mühendislik, Mimarlık, Tasarım) yayımlanmadı; eşikler, kontenjanlar, SAT kabulü ve takvim 2026/27 döngüsünden alındı",
+    "2027/28'den itibaren benimsenen CISIA testlerinin (TOLC@UNI / CEnT@UNI) içeriği, eşikleri ve program bazlı ataması yayımlanmadı; İtalyan olmayan diploma sahiplerine yönelik 2027/28 sayfası güncelleniyor",
+    "Türkiye için istenen 'ulusal giriş sınavını geçme belgesi'nin Robert Kolej Lise Diplomasıyla başvuruda nasıl uygulandığı (YKS yerleştirme mi, sınav sonucu mu) Admissions and Tuition Fees Unit'ten yazılı teyit edilmeli",
+    "Automotive Engineering'in çok dilli seçeneği (ilk iki yıl İtalyanca) için hangi dil sertifikasının istendiği çağrıda ayrıca belirtilmemiş",
+    "Mimarlıkta İngilizce öğretimin AB-dışı adaylara açık olup olmadığı çağrıda açıkça belirtilmemiş (en fazla 40 İngilizce öğretim yeri AB/eşdeğer kotası içinde gösteriliyor)",
+    "Robert Kolej'in ABD lise diploması da verip vermediği; veriyorsa ABD diploması kategorisindeki 3 AP şartının ve İngilizce sertifika muafiyetinin uygulanıp uygulanmayacağı teyit edilmedi",
+    "Program listesi sayfasındaki yer sayıları (Computer Engineering 674, Electronic and Communications 125) ile Mühendislik çağrısı Ek A'daki sayılar (659 ve 120) arasında fark var; Ek A esas alındı",
+    "EDISU burs çağrısının en son yayımlanan sürümü 2025/26; 2026/27 ve sonraki yılların tutarları ve tarihleri yayımlanmadı",
+    "Vize için gereken geçim kaynağı tutarı ve Universitaly ön kayıt prosedürü PoliTo sayfalarında bu turda teyit edilmedi",
+    "PoliTo'nun resmi yaşam gideri tahmini ve EDISU yurt ücretleri bu turda bulunamadı",
+    "İngilizce öğretimli programlarda mezuniyet öncesi İtalyanca şartı (OFA) olup olmadığı incelenmedi",
+    "AP ile kredi ya da ders muafiyetine dair resmi bilgi bulunamadı (UNVERIFIED)",
+    "PoliTo'nun uluslararası başvurularda need-blind olup olmadığı resmi sayfalarda belirtilmedi (UNVERIFIED)",
+    "Liyakat bursunun (200 euro) performans koşulları incelenmedi; lisans düzeyinde yabancı öğrencilere açık diğer burslar teyit edilmedi",
+    "English-taught lisanslardan sonra İngilizce MSc programlarına geçiş bu turda incelenmedi (UNVERIFIED)",
+    "Elektrik, Enerji, Engineering and Management, Chemical and Food, Industrial Production, Food Tech for Ecological Transition ve Cinema and Digital Media Engineering program sayfaları incelenmedi",
+    "2026/27 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes",
+    "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes",
+    "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/calls-for-application-regulations-and-ranking-lists",
+    "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/calls-for-application-regulations-and-ranking-lists/calls-regulations-26-27",
+    "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification",
+    "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/admission-test",
+    "https://www.polito.it/en/education/applying-studying-graduating/academic-year-202627",
+    "https://www.polito.it/en/education/applying-studying-graduating/academic-experience/diritto-allo-studio-e-contribuzione-studentesca/regulations-bachelor-s-from-2526-and-master-s",
+    "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees",
+    "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/tuition-fees",
+    "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards",
+    "https://www.polito.it/en/education/services-and-life-at-politecnico/polito-language-centre-cla/certificates",
+    "https://www.polito.it/en/education/international-students",
+    "https://www.polito.it/en/education/international-students/prospective-students",
+    "https://www.polito.it/en/education/international-students/practical-information/residence-permits-and-stay-requirements",
+    "https://www.polito.it/en/polito/politecnico-at-a-glance/rankings",
+    "https://www.polito.it/en/polito/communication-and-press-office/poliflash/qs-world-university-rankings-2027-the-university-jumps-to",
+    "https://www.polito.it/sites/default/files/2025-12/Call%20for%20applications%20for%20admissions%20Engineering%20_%20LP%202026-27.pdf",
+    "https://www.polito.it/sites/default/files/2026-06/def_ENG_Call%20for%20applications%20Architecture%20a.y.%202026-27.pdf",
+    "https://www.polito.it/sites/default/files/2025-12/Call%20for%20applications%20for%20admissions_Design%20and%20communication%202026-27.pdf",
+    "https://www.polito.it/sites/default/files/2026-04/ENG%20_Enrolment%20regulations%2026_27_new.pdf",
+    "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20%2B%20LM_LS.pdf",
+    "https://www.polito.it/sites/default/files/2025-10/ENG_Regolamento%20contribuz_immatricolati_post%20CDA_from25-26.pdf",
+    "https://www.polito.it/sites/default/files/2026-09/Notice_of_competition_scholarship_accommodation_and_degree_award_a.y.2025.26.pdf",
+    "https://www.polito.it/sites/default/files/2026-01/Tabella_23_09_2019_agg_gen26_eng_0.pdf",
+    "https://www.polito.it/sites/default/files/2026-01/ultimo_tab_italiano%20ENG_20241218%20_1.pdf",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/mathematics-for-engineering",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/mechanical-engineering",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/automotive-engineering",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/civil-and-environmental-engineering",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/electronic-and-communications-engineering",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/electronic-engineering",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/materials-engineering",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/aerospace-engineering",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/physical-engineering",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/architecture",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/design-and-communication",
+    "https://www.polito.it/en/education/bachelor-s-degree-programmes/biomedical-engineering"
+  ],
+  "verified_date": "2026-12-16"
+}

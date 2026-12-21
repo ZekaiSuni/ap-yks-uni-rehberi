@@ -1,0 +1,15 @@
+# Bağımlılıklar ve geçici derleme çıktıları
+app/node_modules/
+app/dist/
+app/dist-standalone/
+
+# Kurumsal / üçüncü taraf PDF kaynakları asla repoya yüklenmez
+kaynaklar/*.pdf
+*.pdf
+
+# Ortam, log ve sistem dosyaları
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

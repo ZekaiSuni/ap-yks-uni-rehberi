@@ -1,0 +1,274 @@
+{
+  "id": "uk_imperial",
+  "university_name": "Imperial College London",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "imperial.ac.uk",
+  "academic_year_checked": "2027 girişi (2026-12-16 tarihinde resmi sitede yayımlı olan en güncel döngü; başlangıç Ekim 2027)",
+  "qs_2026_overall": "#2 dünya (QS World University Rankings 2026; Imperial resmi league tables sayfası). Güncel QS 2027 sıralaması da #2.",
+  "qs_2026_engineering_or_subject": "QS by Subject 2026: Mechanical Engineering #9, Chemical Engineering #4, Biological Sciences #7 dünya. THE by Subject 2026: Computer Science #9, Engineering #12 dünya.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computing MEng",
+      "ucas_or_program_code": "G401",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A - A*AAA, A* in Mathematics dahil; Further Mathematics tercih edilir; ICT, Business Studies, General Studies, Critical Thinking kabul edilmez",
+        "IB: 41 puan, HL Mathematics 7 ve başka bir ilgili dersten HL 7",
+        "Admissions test: TMUA zorunlu (MAT artık Imperial tarafından kullanılmıyor)",
+        "Tipik teklif: A*A*A* (3 A-level) / A*A*AA (4 A-level)"
+      ],
+      "official_program_url": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/computing-meng/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computing BEng",
+      "ucas_or_program_code": "G400",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıllık BEng varyantı; aynı bölüm (Department of Computing). Kabul koşulları için MEng sayfasıyla birlikte kontrol edilmeli (BEng sayfası bu araştırmada ayrıca açılmadı)",
+        "Aynı alanda uzmanlaşmış MEng seçenekleri: Computing (Artificial Intelligence), Computing (Software Engineering), Computing (Visual Computing and Robotics), Computing (Security and Reliability)"
+      ],
+      "official_program_url": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/computing-beng/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering MEng",
+      "ucas_or_program_code": "H301",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A veya A*AAA; A* in Mathematics; Physics A/A* (3 A-level ile A* zorunlu, 4 A-level ile en az A)",
+        "IB: 40 puan",
+        "Admissions test: ESAT - Mathematics 1, Mathematics 2 ve Physics modülleri zorunlu (her modül 27 soru / 40 dk)",
+        "Tipik teklif: A*A*A* (3 A-level) / A*A*AA (4 A-level)",
+        "Mülakat: 25-30 dk, akademik personelle online, Kasım-Mart arası Çarşamba öğleden sonraları"
+      ],
+      "official_program_url": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/mechanical-engineering/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Design Engineering MEng",
+      "ucas_or_program_code": "28G3",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; A* in Mathematics; A, A iki diğer dersten",
+        "IB: 39 puan",
+        "Admissions test: ESAT - yalnızca Mathematics 1 ve Mathematics 2 modülleri zorunlu (Physics modülü bu program için istenmiyor)",
+        "Mülakat: online, Kasım-Mart arası; mülakat sonunda kendi çalışma/projelerinden örnek sunmak teşvik ediliyor (en fazla 2 dakika)",
+        "Resmi başvuru portfolyosu şartı sayfada yer almıyor; 3. sınıfta 6 aylık ücretli endüstriyel yerleştirme"
+      ],
+      "official_program_url": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/design-engineering/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering MEng",
+      "ucas_or_program_code": "BH9C",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; A* in Mathematics, A in Physics, A üçüncü dersten",
+        "IB: 39 puan",
+        "Giriş sınavı YOK (bölüm seçim sürecinde test kullanmıyor)",
+        "Mülakat: davet üzerine online mülakat olabilir",
+        "İngilizce: HIGHER seviye şart (IELTS 7.0 / alt beceri 6.5 veya TOEFL 100 / alt 22)"
+      ],
+      "official_program_url": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/biomedical-engineering/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Molecular Bioengineering MEng",
+      "ucas_or_program_code": "H160",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; A* in Mathematics, A in Chemistry, A üçüncü dersten",
+        "IB: 39 puan; HL Mathematics 6, HL Chemistry 6, üçüncü HL dersten 6",
+        "Giriş sınavı YOK (bölüm seçim sürecinde test kullanmıyor); mülakat davet üzerine online olabilir",
+        "İngilizce: HIGHER seviye şart (IELTS 7.0 / alt 6.5)",
+        "Year Abroad ve Year in Industry varyantları da H160 koduyla sunuluyor"
+      ],
+      "official_program_url": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/molecular-bioengineering/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry BSc",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: AAA; A in Chemistry, A in Biology/Mathematics/Physics, A üçüncü dersten",
+        "Giriş sınavı YOK (Admissions test and interview sekmesi: test kullanılmıyor)",
+        "İngilizce: HIGHER seviye şart (IELTS 7.0 / alt 6.5)"
+      ],
+      "official_program_url": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/biochemistry-bsc/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences BSc",
+      "ucas_or_program_code": "C100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level: AAA; A in Biology, A in Chemistry/Mathematics/Physics, A üçüncü dersten",
+        "Giriş sınavı YOK",
+        "İngilizce: HIGHER seviye şart (IELTS 7.0 / alt 6.5)"
+      ],
+      "official_program_url": "https://www.imperial.ac.uk/study/courses/undergraduate/2027/biological-sciences/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_AP_or_YKS",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_no_ap",
+    "minimum_gpa_percent": null,
+    "details": "Imperial'in resmi 'Accepted qualifications' tablosunda Türk Lise Diploması / Türkiye (Turkey) HİÇ YER ALMIYOR (sayfa metni taranarak doğrulandı; tabloda Turkey/Türkiye kaydı yok). İlgili sayfada 'Imperial does not accept school leaving qualifications from all countries' uyarısı var. Bu nedenle Robert Kolej Türk Lise Diploması tek başına kabul edilmiş bir ulusal okul bitirme belgesi değildir. Adayın 'Worldwide Advanced Placement' rotasıyla (5 AP: 5,5,5,4,4) veya kabul edilen başka bir diploma (A-level/IB vb.) ile başvurması gerekir. 3 AP (5,5,4) + okul diploması + SAT 1460/ACT 31 alternatifi, 'kabul edilen okul bitirme belgesi' şartına bağlı olduğundan Türk Lise Diplomasıyla güvenli görünmüyor (resmi teyit için Admissions'a yazılı soru önerilir; bu bir yorumdur). YKS yerleşme belgesi istenmiyor."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "mandatory_for_tr_diploma",
+    "min_ap_count": "5 AP (veya kabul edilen okul bitirme belgesiyle 3 AP + SAT 1460 / ACT 31)",
+    "min_ap_scores": "5,5,5,4,4 (5 AP rotası) veya 5,5,4 + SAT 1460 / ACT 31 (3 AP rotası)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["UNVERIFIED - resmi sayfada AP ders eşlemesi yayımlanmamış; A-level eşdeğeri: Mathematics (A*) + iki ilgili ders. AP Calculus BC güçlü önerilir ancak resmi zorunluluk metni bulunamadı"],
+      "core_engineering": ["UNVERIFIED - A-level eşdeğeri: Mathematics (A*) + Physics (A/A*) + üçüncü ders. AP Calculus BC + AP Physics C önerilir, resmi zorunluluk metni bulunamadı"],
+      "design_3d_modeling": ["UNVERIFIED - A-level eşdeğeri: Mathematics (A*) + iki ders"],
+      "biomedical_bioeng": ["UNVERIFIED - Biomedical Eng. A-level eşdeğeri: Mathematics (A*) + Physics (A); Molecular Bioeng.: Mathematics (A*) + Chemistry (A)"],
+      "molecular_compbio": ["UNVERIFIED - A-level eşdeğeri: Chemistry (A) + Biology/Mathematics/Physics (A) + üçüncü ders"]
+    },
+    "excluded_ap_subjects": ["UNVERIFIED - AP Seminar/AP Research hariç tutuluyor mu resmi sayfada belirtilmiyor"],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "Resmi sayfada AP ile üniversite kredisi/muafiyeti hakkında bilgi bulunamadı (UNVERIFIED). AP yalnızca giriş yeterliliği olarak listeleniyor."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT 1460 veya ACT 31 yalnızca '3 AP (5,5,4) + kabul edilen okul bitirme belgesi' alternatif rotasında gereklidir. 5 AP rotasında SAT/ACT istenmiyor. Türk Lise Diploması kabul edilen okul belgesi listesinde olmadığından bu rota Türk diplomasıyla güvenli değil.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "TMUA (Test of Mathematics for University Admission)",
+        "modules_or_topics": "Matematiksel düşünme ve akıl yürütme; bilgisayar tabanlı çoktan seçmeli. MAT artık kullanılmıyor.",
+        "test_dates": "2027 girişi: Pencere 1: 12-16 Ekim 2026 (başvuru 28 Eylül 2026'da kapandı); Pencere 2: 4-8 Ocak 2027. Çin/HK/Makao için farklı tarihler.",
+        "applies_to_programs": "MEng Computing (G401) ve Department of Computing programları"
+      },
+      {
+        "exam_name": "ESAT (Engineering and Science Admissions Test)",
+        "modules_or_topics": "Mechanical Eng.: Mathematics 1 + Mathematics 2 + Physics (3 modül). Design Eng.: yalnızca Mathematics 1 + Mathematics 2 (2 modül). Her modül 27 çoktan seçmeli soru / 40 dk, bilgisayar tabanlı.",
+        "test_dates": "2027 girişi: Pencere 1: 12-16 Ekim 2026; Pencere 2: 4-8 Ocak 2027 (Çin/HK/Makao farklı günler).",
+        "applies_to_programs": "MEng Mechanical Engineering (H301), MEng Design Engineering (28G3)"
+      }
+    ],
+    "interview_required": "Computing, Mechanical ve Design Engineering'de mülakat seçim sürecinin parçası (davet üzerine, online). Mechanical: 25-30 dk, Çarşamba öğleden sonraları Kasım-Mart. Design: online mülakat + 2 dk iş/proje örneği sunumu teşvik ediliyor. Biomedical Engineering ve Molecular Bioengineering: bölüm test kullanmıyor; uygun adaylara online mülakat daveti olabilir."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Standart seviye (Computing, Mechanical, Design): IELTS Academic 6.5 genel / her bölümde en az 6.0; TOEFL iBT 92 genel / her bölümde en az 20 (21 Ocak 2026 sonrası yeni bant sistemi: 4.5 / her bölümde 4.5); Duolingo 115 (alt puan en az 105). Yüksek seviye (Biomedical Eng., Molecular Bioeng., Biochemistry, Biological Sciences): IELTS 7.0 / her bölümde 6.5; TOEFL 100 / her bölümde 22 (yeni bant: 5.0 / her bölümde 5.0); Duolingo 125 (alt puan en az 115). Testler kurs başlangıcından itibaren 2 yıl içinde alınmış olmalı; IELTS tek oturumda karşılanmalı.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null
+  },
+  "application_process": {
+    "portal": "UCAS (Imperial institution code: I50)",
+    "deadlines": [
+      { "round": "2027 girişi ana başvuru (eşit değerlendirme)", "date": "13 Ocak 2027, 18:00 (UK saati)", "note": "Tüm lisans programları; MBBS için 15 Ekim 2026" },
+      { "round": "TMUA/ESAT 2. pencere", "date": "4-8 Ocak 2027", "note": "2026 Ekim penceresi kaçırıldıysa son fırsat (test başvurusu ayrı takvimde)" },
+      { "round": "Imperial Inspires Scholarship başvuru son tarihi", "date": "5 Şubat 2027", "note": "UCAS başvurusundan sonra davet gelirse" }
+    ],
+    "reference_letters_count": "1 (UCAS tek referans; okul/refere tarafından 3 bölümlü yapıda yazılır: okul hakkında genel ifade, istisnai durumlar, adaya özel destekleyici bilgi)",
+    "essays_or_personal_statement": "UCAS kişisel ifadesi (tek ifade, 5 tercih için ortak; alternatif ifade kabul edilmiyor). 2027 girişi için 3 bölümlü yapı: (1) Bu dersi/alanı neden okumak istiyorsunuz? (2) Nitelikleriniz ve çalışmalarınız sizi bu alana nasıl hazırladı? (3) Eğitim dışında bu alana hazırlanmak için neler yaptınız?",
+    "portfolio_or_maker_supplement": "Resmi başvuru portfolyosu şartı yok. Design Engineering mülakatında kendi çalışma/projelerinden örnekleri 2 dakika ile sınırlı sunum teşvik ediliyor. Program bünyesinde CAD/CAE, hızlı prototipleme, hackspace ve atölye imkânları ile grup projeleri var.",
+    "required_documents_checklist": [
+      "UCAS başvurusu (1 kişisel ifade, 1 referans)",
+      "Okul not dökümü / tahmini notlar (predicted grades)",
+      "AP puanları (Türk Lisesi diploması sahibi için 5 AP rotası) veya kabul edilen alternatif yeterlilik",
+      "TMUA veya ESAT test kaydı ve sonucu (ilgili programlara göre)",
+      "İngilizce yeterlilik belgesi (Robert Kolej muafiyet sağlamıyor; test gerekli)",
+      "Mülakat daveti (seçilen adaylar için online)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "£47,800 / yıl (2027 girişi Overseas fee; incelenen tüm programlarda aynı)",
+    "annual_tuition_eu": "£47,800 / yıl - AB vatandaşları da Overseas fee ödüyor (Home fee yalnızca £10,050; UK/fee status uygunluğu)",
+    "estimated_annual_living_cost": "Imperial resmi tahmini: 9 ay için £16,392-£17,042 (ortalama haftalık £424-£441); üst aralık yaklaşık £22,722 (9 ay). Başlangıç maliyetleri için uluslararası öğrenciler £1,500'e kadar ek bütçe ayırmalı.",
+    "visa_blocked_account_or_proof": "Öğrenci vizesi (12 aydan uzun kurslar) için UKVI kuralları gereği: 1 akademik yıl (9 aya kadar) harç + 9 aya kadar yaşam gideri tutarında fon; parayı başvurudan önce en az 28 gün üst üste hesapta tutma. Tutar CAS'ta belirtilir; UKVI belirler.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Imperial Inspires Scholarships (Undergraduate)",
+        "coverage": "Her yıl için £15,000 (bölüm bazlı değil; tüm lisans boyunca yıllık)",
+        "criteria": "Overseas fee status ödeyen uluslararası öğrenci; tam zamanlı lisans; 150 ödül (2027/2028); başvuruda minimum giriş koşulları ve uygunluk sağlanırsa davet ile ayrı başvuru",
+        "deadline": "5 Şubat 2027 (UCAS başvurusu 13 Ocak 2027'den önce)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "Department of Computing: MEng Computing (G401) + AI, Software Engineering, Visual Computing and Robotics, Security and Reliability MEng uzmanlıkları; 3. sınıfta endüstriyel yerleştirme; TMUA zorunlu.",
+    "core_engineering": "Mechanical Engineering MEng (H301) + Nuclear varyantı; ayrıca Aeronautical, Electrical-Electronic, Chemical, Civil, Materials programları mevcut (Imperial Faculty of Engineering). ESAT (Maths 1-2 + Physics).",
+    "design_3d_modeling": "Design Engineering MEng (28G3): CAD/CAE, hızlı prototipleme, insan-merkezli tasarım, hackspace/atölyeler; 3. sınıfta 6 aylık ücretli endüstriyel staj (Dyson, JLR, Apple örnekleri); 3B modelleme/tasarım için doğrudan hedef program. ESAT yalnızca Maths 1-2.",
+    "biomedical_bioeng": "Department of Bioengineering: MEng Biomedical Engineering (BH9C) ve MEng Molecular Bioengineering (H160) + Biomaterials and Tissue Engineering MEng; giriş sınavı yok, mülakat; Higher İngilizce.",
+    "molecular_compbio": "MEng Molecular Bioengineering (H160) mühendislik+biyoloji kesişimi; BSc Biochemistry (C700), BSc Biological Sciences (C100), BSc Biotechnology, BSc Microbiology, BSc Medical Biosciences. Saf biyoinformatik/hesaplamalı biyoloji adında ayrı lisans programı bu taramada görülmedi."
+  },
+  "general_notes": {
+    "advantages": [
+      "Beş alanın tamamında somut, üst sıralı lisans programları var (Computing, Mechanical, Design Engineering, Biomedical/Molecular Bioengineering, Biochemistry/Biological Sciences)",
+      "Design Engineering MEng 3B modelleme/tasarım ve maker profili için doğrudan program; portfolyo şartı yok",
+      "Bioengineering bölümünde iki ayrı MEng (BH9C ve H160) ve giriş sınavı yok",
+      "QS 2026 dünya #2; Mechanical ve Chemical Engineering QS by Subject 2026'da ilk 10"
+    ],
+    "risks_and_traps": [
+      "Türk Lise Diploması Imperial'in kabul edilen okul bitirme belgeleri tablosunda YOK; 5 AP (5,5,5,4,4) rotası zorunlu görünüyor",
+      "AP ders eşlemesi (hangi AP'lerin hangi alana sayılacağı, AP Seminar/Research muafiyeti, AP Calculus AB/BC ayrımı) resmi sayfalarda yazılı değil; Admissions'a yazılı teyit şart",
+      "İngilizce muafiyeti Robert Kolej için geçerli değil (muafiyet yalnızca İngilizce ülkede UK derecesi eşdeğeri tamamlama vb.); Biomedical/Molecular Bioeng. ve Life Sciences programları HIGHER seviye istiyor (IELTS 7.0 / 6.5)",
+      "TMUA/ESAT test takvimi başvuru yılından önceki Ekim ve Ocak pencereleriyle sınırlı; Ekim penceresi kaçarsa Ocak son fırsat",
+      "Kontenjan sabit; resmi sayfalarda bölüm başına kesin kişi sayısı değil yalnızca başvuru/yer oranı yayımlanıyor (ör. Computing 13:1, Molecular Bioengineering 7:1 - 2025)",
+      "2026-12 itibarıyla sitede yayımlı olan veriler 2027 girişine aittir; öğrencinin gerçek başvuru döngüsünde (L10 2026-27 → yaklaşık 2029 girişi) koşullar değişebilir"
+    ],
+    "rk_l11_l12_course_advice": "Beş alana eşit mesafede kalmak için: (1) AP ders seçiminde ortak çekirdek AP Calculus BC + AP Physics C/AP Chemistry'i dengelemek; (2) AP Seminar L10'da alındı; AP Research veya ek AP'lerin çekirdek AP kotasına sayılıp sayılmadığı Imperial tarafından yayımlanmadığından 5 AP'yi Seminar/Research hariç planlamak; (3) tasarım/3B alanı için Design Engineering'e resmi portfolyo gerekmiyor ancak mülakatta 2 dk'lık iş örneği sunumu için atölye/CAD projeleri biriktirmek; (4) İngilizce için IELTS 7.0/6.5 (Higher) hedefi tüm alanları kapsar."
+  },
+  "verification_gaps": [
+    "AP ders eşlemesi: Imperial resmi sayfalarında hangi AP derslerinin hangi program için zorunlu olduğu, AP Calculus AB'nin kabul durumu, AP Seminar/AP Research'ün sayılıp sayılmadığı yazılı değil (UNVERIFIED)",
+    "AP ile kredi/muafiyet verilip verilmediği resmi lisans sayfasında yazılı değil (UNVERIFIED)",
+    "Türk Lise Diploması'nın 3 AP + SAT/ACT rotasında 'kabul edilen okul bitirme belgesi' sayılıp sayılmayacağı sayfada açık değil; tabloda Türkiye yok (Admissions'a yazılı teyit önerilir)",
+    "Bölüm başına kesin kontenjan sayıları yayımlanmıyor (yalnız başvuru/yer oranı)",
+    "Computing MEng için mülakat detayları (süre/içerik) tam metin olarak çekilemedi; sayfa mülakatlı seçim sürecine işaret ediyor",
+    "2027 girişi verileri kullanıldı; 2028+ döngüsü için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.imperial.ac.uk/study/courses/undergraduate/2027/computing-meng/",
+    "https://www.imperial.ac.uk/study/courses/undergraduate/2027/computing-beng/",
+    "https://www.imperial.ac.uk/study/courses/undergraduate/2027/mechanical-engineering/",
+    "https://www.imperial.ac.uk/study/courses/undergraduate/2027/design-engineering/",
+    "https://www.imperial.ac.uk/study/courses/undergraduate/2027/biomedical-engineering/",
+    "https://www.imperial.ac.uk/study/courses/undergraduate/2027/molecular-bioengineering/",
+    "https://www.imperial.ac.uk/study/courses/undergraduate/2027/biochemistry-bsc/",
+    "https://www.imperial.ac.uk/study/courses/undergraduate/2027/biological-sciences/",
+    "https://www.imperial.ac.uk/study/apply/undergraduate/process/entry-requirements/accepted-qualifications/",
+    "https://www.imperial.ac.uk/study/apply/english-language/",
+    "https://www.imperial.ac.uk/study/apply/english-language/english-language-exemption/",
+    "https://www.imperial.ac.uk/study/apply/undergraduate/process/personal-statement/",
+    "https://www.imperial.ac.uk/study/apply/undergraduate/process/reference/",
+    "https://www.imperial.ac.uk/study/fees-and-funding/living-costs/",
+    "https://www.imperial.ac.uk/study/fees-and-funding/tuition-fees/student-visa-money/",
+    "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/imperial-inspires-scholarships-undergraduate-20272028.php",
+    "https://www.imperial.ac.uk/about/introducing-imperial/league-tables/",
+    "https://www.imperial.ac.uk/admin-services/strategic-planning/statistics/league-tables"
+  ],
+  "verified_date": "2026-12-16"
+}

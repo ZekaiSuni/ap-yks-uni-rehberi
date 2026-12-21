@@ -1,0 +1,255 @@
+{
+  "id": "us_dartmouth",
+  "university_name": "Dartmouth College (Thayer School of Engineering)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "dartmouth.edu",
+  "academic_year_checked": "2026-2027 (2026-27 resmi Cost of Attendance, Mart 2026 AP/Kredi tablosu ve güncel test politikası; kontrol: 2026-12-17). 2027-28 COA tablosu henüz yayımlanmadı.",
+  "qs_2026_overall": "#247 (QS World University Rankings 2026; QS 2027 #=270 — not: Dartmouth küçük lisans odaklı araştırma üniversitesi olduğundan QS araştırma hacmi ağırlığı sıralamasını diğer Ivy okullarına göre aşağı çeker)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED — QS by Subject 2026 (CS/mühendislik/yaşam bilimi) bu turda resmi kaynaktan doğrulanmadı",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (A.B.) & Modified Majors (CS + Engineering / Digital Arts) — Department of Computer Science",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. (Bachelor of Arts)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Dartmouth College'a genel başvuru yapılır; başvuruda major/fakülte seçimi bağlayıcı değildir, major beyanı ikinci sınıfta yapılır",
+        "CS Major + Modified Major (ör. CS modified with Engineering veya Digital Arts) + Digital Arts Minor ve DALI Lab proje ekosistemi",
+        "AP Computer Science A (4 veya 5) → COSC 1 credit-on-entrance ve COSC 10 veya 30 placement sağlar; AP Calculus BC (4 veya 5) → Math 3 & Math 8 credit-on-entrance ve Math 9/11 placement"
+      ],
+      "official_program_url": "https://web.cs.dartmouth.edu/undergraduate/undergraduate-programs"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Engineering Sciences (A.B.) + Bachelor of Engineering (B.E., ABET akredite 4 veya 5 yıl) — Thayer School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. + opsiyonel B.E. (ABET akredite profesyonel mühendislik)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Dartmouth'ta tüm lisans öğrencileri önce Dartmouth College'a kabul edilir; Thayer'da Engineering Sciences A.B. (4 yıl) üzerine en az 9 ek mühendislik dersi (en az 6'sı yoğun mühendislik tasarımı) ile ABET akredite B.E. alınır (genellikle 1–3 ek dönem / 5. yıl; 5. yıl B.E. için mali yardım mevcuttur; ileri giriş placement ile 4 yılda tamamlayanlar da vardır)",
+        "Program odak alanları: Mechanical / Operations / Systems, Materials Science, Electrical / Computer, Biological / Chemical, Energy; disiplinlerarası sistem yaklaşımı",
+        "AP credit-on-entrance (mezuniyet kredisinden düşmez, placement ve B.E. hızlandırmasında yararlı): AP Calc BC 4/5 → Math 3 & 8; AP Physics C Mechanics 4/5 → Physics 3; AP Physics C E&M 4/5 → Physics 4; AP Chemistry 4/5 → Chem 5 (Chem 11 placement)"
+      ],
+      "official_program_url": "https://engineering.dartmouth.edu/undergraduate/ab/majors"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Bachelor of Engineering (B.E., ABET Accredited Professional Degree) — Thayer School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.E. (Bachelor of Engineering — ABET EAC)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Engineering Sciences A.B. gereksinimlerinin üzerine en az 9 ek ders (en az 6'sı önemli mühendislik tasarım içeriğine sahip); ABET Engineering Accreditation Commission tarafından Genel Kriterler kapsamında akreditedir",
+        "B.E. kapsamında alınan lisansüstü seviye dersler Thayer M.Eng./M.S. programlarına saydırılarak hızlandırılmış yüksek lisans köprüsü kurabilir",
+        "Genellikle 1–3 ek çeyrek dönem (5. yıl) sürer; 5. yıl için finansal yardım/burs imkânı sağlanır"
+      ],
+      "official_program_url": "https://engineering.dartmouth.edu/undergraduate/be"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Human-Centered Design Minor & Engineering Sciences Modified with Studio Art / Digital Arts — Thayer & Studio Art",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. Modified Major / Minor",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Thayer'ın tasarım omurgası Human-Centered Design (ENGS 12 Design Thinking, kullanıcı araştırması, hızlı prototipleme); bağımsız Minor olarak alınabilir veya başka bir major ile birleştirilebilir",
+        "Engineering Sciences Modified with Studio Art (mühendislik + stüdyo sanat/çizim/heykel) ve CS bünyesindeki Digital Arts Minor (3B dijital tasarım, animasyon, DALI Lab) güçlü 3B/ürün tasarımı rotalarıdır",
+        "Bağımsız 4 yıllık B.Des. Industrial Design derecesi yoktur; ürün tasarımı Thayer Engineering Design + HCD + Studio Art birleşimiyle yürür"
+      ],
+      "official_program_url": "https://engineering.dartmouth.edu/design"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Studio Art (A.B.) — Department of Studio Art (Architecture, Drawing, Sculpture, Visual Arts Digital Lab)",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. (Bachelor of Arts)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "10 derslik major: SART 16, 20, 25, 76, 77 (Senior Seminar), 1 Art History + 3 ileri stüdyo seçmelisi; alanlar: Architecture, Drawing, Painting, Photography, Printmaking, Sculpture + Visual Arts Digital Lab",
+        "Drawing I önkoşulsuz girilebiliyor ancak üst düzey çizim/heykel/resim için erken alınması öneriliyor; başvuruda isteğe bağlı Studio Art supplement/portfolyo gönderilebilir"
+      ],
+      "official_program_url": "https://studioart.dartmouth.edu/undergraduate/major"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering Sciences (A.B. + opsiyonel ABET B.E.) — Thayer School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. (+ opsiyonel B.E.)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Thayer altında ayrı Biomedical Engineering Sciences A.B. major'ı; tıbbi cihaz tasarımı, biyomalzeme, biyomekanik ve biyomedikal görüntüleme odaklıdır (Geisel Tıp Fakültesi ile araştırma iş birlikleri)",
+        "Engineering Sciences Modified with Biology veya Biyomedikal odaklı ABET B.E. ile birleştirilebilir; AP Chemistry 4/5 → Chem 5 credit-on-entrance ve Chem 11 placement"
+      ],
+      "official_program_url": "https://engineering.dartmouth.edu/areas/biomedical"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences (A.B.) — Cell and Molecular Biology Concentration — Department of Biological Sciences",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. (Bachelor of Arts)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Ayrı 'Molecular Biology' adlı lisans major'ı yoktur; Biological Sciences A.B. içinde 'Cell and Molecular Biology' Area of Concentration olarak okunur (genetik, biyokimya, hücre ve moleküler mekanizmalar)",
+        "Önkoşullar: CHEM 5 veya CHEM 11 + 1 nicel ders (BIOL 10, COSC 1, ENGS 20, MATH 8+ vb.); AP Chemistry 4/5 → Chem 5 muafiyeti; AP Biology credit-on-entrance vermez (oryantasyonda Canvas Biology Placement/Advisory Testi kullanılır)",
+        "Thayer tarafında Biotechnology & Biochemical Engineering (ENGS 35), Protein Engineering ve Synthetic Biology dersleriyle birleştirilebilir"
+      ],
+      "official_program_url": "https://biology.dartmouth.edu/undergraduate/major-minor"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": true,
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": false,
+    "minimum_gpa_percent": null,
+    "details": "12 yıllık Türk MEB Lise Diploması (Robert Kolej) ile ABD'deki lise mezunlarıyla aynı holistik süreçte doğrudan 1. sınıf başvurusu yapılır; YKS yerleştirmesi veya hazırlık yılı gerekmez. Başvurular Common Application üzerinden alınır; Dartmouth'a özgü olarak akran tavsiye mektubu (Peer Recommendation) önemli bir değerlendirme unsurudur."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_for_testing_pathway_and_placement (ABD dışındaki liseler için 5 kabul edilen test yolundan biri: 3 farklı AP sınav sonucu SAT/ACT yerine geçebiliyor! Ancak ABD/Avrupa ortak stratejisi için SAT/ACT + AP birlikte sunulması daha yaygındır)",
+    "min_ap_count": "SAT/ACT yerine AP test yolu kullanılırsa en az 3 farklı AP sınavı (tercihen ≥1 Matematik/Fen + ≥1 Tarih/Sosyal Bilimler/İngilizce); SAT/ACT sunulursa AP kotası yok",
+    "min_ap_scores": "Credit-on-entrance ve placement için tablodaki derslerde 4 veya 5 (Mart 2026 Registrar tablosu)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["Zorunlu AP yok. AP Computer Science A (4/5) → COSC 1 credit-on-entrance (placement COSC 10/30); AP Calculus BC (4/5) → Math 3 & 8 (placement Math 9/11); AP Calculus AB (4/5) → Math 3 (placement Math 8)"],
+      "core_engineering": ["Zorunlu AP yok. AP Calculus BC (4/5) → Math 3 & 8; AP Physics C Mechanics (4/5) → Physics 3; AP Physics C E&M (4/5) → Physics 4; AP Chemistry (4/5) → Chem 5 (Chem 11 placement). İleri giriş 5. yıl B.E. süresini kısaltmaya yardımcı olabilir"],
+      "design_3d_modeling": ["Zorunlu AP yok. AP Studio Art/Drawing Registrar kredi tablosunda yer almaz; sanat yetkinliği isteğe bağlı Arts Supplement portfolyosu ile sunulur"],
+      "biomedical_bioeng": ["Zorunlu AP yok. AP Chemistry (4/5) → Chem 5 credit-on-entrance (Chem 11 placement); AP Calculus BC & Physics C 4/5 → Math/Physics placement; AP Biology kredi tablosunda yok"],
+      "molecular_compbio": ["Zorunlu AP yok. AP Chemistry (4/5) → Biological Sciences major önkoşulu olan Chem 5'i karşılar (Chem 11 placement); AP Biology kredi vermez, oryantasyonda Canvas Biology Placement Testi yapılır"]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research: Dartmouth Mart 2026 Credit-on-Entrance tablosunda yer almaz, kredi/muafiyet sağlamaz",
+      "AP Biology: Credit-on-entrance tablosunda yok (bölüm Canvas yerleşim sınavı kullanır)",
+      "AP Physics 1 ve 2: kredi tablosunda yok (yalnızca AP Physics C Mechanics ve E&M 4/5 kredi verir)",
+      "Öğrencinin L10 AP Chemistry (haftada 5 saat) ve AP Seminar (haftada 2 saat) kayıtları ders yüküdür, puan değildir (sınavlar Mayıs 2027): AP Chemistry'den 4/5 alınırsa Chem 5 credit-on-entrance + Chem 11 placement sağlar; AP Seminar kredi vermez"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Dartmouth Registrar (27 Mart 2026 güncel tablo): AP skorları 'credit on entrance' ve ders yerleştirmesi/önkoşul muafiyeti sağlar ancak mezuniyet için gereken 35 ders kredisinden DÜŞMEZ. Yalnızca üst seviye derslere yerleşme ve (mühendislikte) 4 yılda AB+BE bitirmeyi kolaylaştırma işlevi görür."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Standardize test ZORUNLU (Class of 2029'dan itibaren geri getirildi). ABD içi liselerde yalnız SAT veya ACT; ABD DIŞINDAKİ liselerde (Robert Kolej dahil!) 5 geçerli yoldan BİRİ seçilebilir: (1) SAT veya ACT (otomatik superscore; self-report kabul, kayıtta resmi), (2) 3 farklı AP sınav sonucu (self-report kabul; ≥1 mat/fen + ≥1 tarih/sosyal/İngilizce önerilir), (3) IB Diploma predicted/final, (4) ≥3 British A-Level, (5) eşdeğer ulusal sınav. Not: Diğer Ivy okulları SAT/ACT'yi zorunlu tuttuğundan ortak başvuru stratejisinde SAT/ACT sunulması yine standarttır.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Özel giriş sınavı yok (SAT/ACT veya uluslararası adaylarda 3 AP yolu)",
+        "modules_or_topics": "Dartmouth kendi giriş sınavını uygulamaz; SAT/ACT otomatik superscore edilir",
+        "test_dates": "ED için Ekim/Kasım test tarihleri; RD için Aralık test tarihleri önerilir",
+        "applies_to_programs": "Tüm lisans başvuruları"
+      }
+    ],
+    "interview_required": "Hayır (opsiyonel alumni interview; kapasiteye göre sunulur, olmaması olumsuz etki yapmaz)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Anadili İngilizce olmayan ve başvurudan önceki en az 2 ardışık yıl boyunca eğitim dili İngilizce olan bir lisede okumamış adaylar için TOEFL, IELTS, Duolingo English Test (DET) veya Cambridge English zorunludur (resmi katı taban skor yayımlanmamış — UNVERIFIED).",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": "Dartmouth A.B. genel eğitim/dağılım kuralları kapsamında üniversitede yabancı dil yeterliliği şartı vardır (lise diploması ek yerel dil şartı getirmez; AP German 4/5 muafiyet/placement sağlayabilir).",
+    "notes": "Robert Kolej'de eğitim dili İngilizce olduğu (≥2 ardışık yıl) için RC öğrencisi İngilizce yeterlilik sınavından MUAFTIR; muafiyet standardize test (SAT/ACT veya 3 AP) şartını kaldırmaz."
+  },
+  "application_process": {
+    "portal": "Common Application (Dartmouth Writing Supplement dahil) + Dartmouth Applicant Portal",
+    "deadlines": [
+      {
+        "round": "Early Decision (ED — BAĞLAYICI)",
+        "date": "1 Kasım (mali yardım CSS Profile 1 Kasım; karar Aralık ortası)",
+        "note": "Bağlayıcıdır: kabul edilirse kayıt zorunlu ve diğer tüm başvurular geri çekilmelidir. Başka bir okulun ED/REA/SCEA programıyla aynı yıl çakışır."
+      },
+      {
+        "round": "Regular Decision (RD)",
+        "date": "1 Ocak (23:59 yerel saat; mali yardım CSS Profile 1 Şubat; karar Mart sonu; yanıt 1 Mayıs)",
+        "note": "Bağlayıcı değildir; diğer okullarla eşzamanlı başvurulabilir."
+      }
+    ],
+    "reference_letters_count": "1 Okul Danışmanı (Counselor) + 2 Öğretmen tavsiyesi + Dartmouth'a özgü 1 Akran Tavsiye Mektubu (Peer Recommendation — sınıf arkadaşı, takım/laboratuvar arkadaşı veya yakın dost; öğretmen/koç olmamalı, başvurudan ~10 gün sonraya kadar ulaşabilir).",
+    "essays_or_personal_statement": "Common App kişisel essay + Dartmouth'a özgü kısa ek sorular (Why Dartmouth + topluluk/entelektüel merak soruları; yıllık güncellenebilir).",
+    "portfolio_or_maker_supplement": "İsteğe bağlı Arts Supplement (Studio Art, Music, Theater, Dance) — Common App'te niyet belirtilince Dartmouth Applicant Portal'dan yüklenir. Ayrı bir 'Maker Portfolio' kanalı yoktur; mühendislik/tasarım projeleri ana başvuru ve ek bilgilerde sunulur.",
+    "required_documents_checklist": [
+      "Common Application + Dartmouth Supplement + başvuru ücreti (veya fee waiver)",
+      "School Report + resmi lise transkripti + Midyear Report",
+      "1 Counselor Recommendation + 2 Öğretmen tavsiye mektubu + 1 Peer Recommendation (akran mektubu)",
+      "Standardize test (SAT/ACT veya uluslararası 3 AP yolu — self-report, kayıtta resmi)",
+      "İsteğe bağlı Arts Supplement (Studio Art vb.)",
+      "Mali yardım (uluslararası): CSS Profile (kod 3351) veya ücret güçlüğünde ISFAA + veli resmi gelir/vergi belgeleri doğrudan Dartmouth Financial Aid Office'e (ABD dışı veliler için IDOC kullanılmaz)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 (D-Plan, standart 3 dönemlik akademik yıl): Harç 71.697 USD + Zorunlu ücretler 2.157 USD + Yurt 13.032 USD + Yemek 8.496 USD = doğrudan faturalanan 95.382 USD; Kitap/malzeme 1.005 USD + Kişisel gider 2.040 USD ile Resmi Toplam Bütçe (COA) 98.427 USD/yıl (ulaşım ve sağlık sigortası hariç). 2027-28 COA henüz yayımlanmadı.",
+    "annual_tuition_eu": "ABD/AB ayrımı yok: aynı liste fiyatı ve aynı uluslararası Need-Blind burs havuzu.",
+    "estimated_annual_living_cost": "2026-27 harç dışı kalemler: ücretler 2.157 + yurt 13.032 + yemek 8.496 + kitap 1.005 + kişisel 2.040 = 26.730 USD/yıl (ulaşım ve sağlık sigortası hariç).",
+    "visa_blocked_account_or_proof": "UNVERIFIED — F-1/I-20 için sabit bloke hesap tutarı yayımlanmamış; kabul + Dartmouth mali yardım paketi vize finansal kanıtı olarak kullanılır.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Dartmouth Need-Based Scholarship (Uluslararası Dahil Need-Blind + No-Loan)",
+        "coverage": "Class of 2026'dan itibaren TÜM uluslararası vatandaşlar için Need-Blind kabul + %100 demonstrated need + KREDİSİZ (no-loan) paket! Yıllık aile geliri ≤125.000 USD (tipik varlıklar) → 0 USD ebeveyn katkısı; 125.000–175.000 USD (tipik varlıklar) → en az tam harç bursu. Uluslararası burs paketine ABD'ye ulaşım ödeneği dahildir. İlk yıl öncesi yaz çalışma beklentisi yok; sonraki yıllarda 1.500 USD yaz/leave-term + 2.450 USD dönem içi kampüs çalışması paket içinde yer alır.",
+        "criteria": "Tamamen ihtiyaç temelli (merit/spor bursu yok): CSS Profile (kod 3351) veya ücret zorluğunda ISFAA + veli resmi gelir/vergi belgeleri doğrudan Financial Aid Office'e (IDOC kullanılmaz).",
+        "deadline": "ED: 1 Kasım; RD: 1 Şubat."
+      }
+    ],
+    "need_blind_for_internationals": true
+  },
+  "masters_bridge_note": "Dartmouth'un benzersiz köprüsü 4 yıllık Engineering Sciences A.B. üzerine 1–3 ek dönemle alınan ABET akredite B.E. (5. yıl için finansal yardım mevcut!) ve B.E. içinde alınan lisansüstü derslerin Thayer M.Eng./M.S. programlarına saydırılarak hızlandırılmış yüksek lisans yapılabilmesidir.",
+  "fit_by_field": {
+    "cs_software": "Computer Science A.B. + Modified Majors (CS+Engineering, CS+Digital Arts) + Digital Arts Minor + DALI Lab (uygulamalı yazılım/tasarım laboratuvarı). AP CS A 4/5 → COSC 1 muafiyeti ve COSC 10/30 placement.",
+    "core_engineering": "Thayer School of Engineering: Engineering Sciences A.B. + ABET akredite B.E. (Mechanical/Systems, Materials Science, Electrical/Computer, Energy, Biological/Chemical odakları). Disiplinlerarası tasarım kültürü güçlü; B.E. için 5. yıl mali yardımı var.",
+    "design_3d_modeling": "Human-Centered Design (HCD) Minor (ENGS 12 Design Thinking + prototipleme), Engineering Sciences Modified with Studio Art, Studio Art A.B. (Drawing/Sculpture/Architecture/Digital Lab) ve CS Digital Arts Minor. Mühendislik + çizim/tasarım pratiği/3B tasarım profili için çok uyumlu.",
+    "biomedical_bioeng": "Biomedical Engineering Sciences A.B. (+ opsiyonel ABET B.E.) — tıbbi cihaz tasarımı, biyomalzeme, biyomekanik ve Geisel Tıp Fakültesi araştırma iş birlikleri.",
+    "molecular_compbio": "Biological Sciences A.B. — Cell and Molecular Biology Area of Concentration + Thayer Biotechnology / Protein Engineering / Synthetic Biology dersleri ve laboratuvarları."
+  },
+  "general_notes": {
+    "advantages": [
+      "Uluslararası öğrenciler (T.C. vatandaşları) için Need-Blind kabul + %100 demonstrated need + No-Loan (kredisiz): ≤125.000 USD gelirde 0 USD ebeveyn katkısı, 125.000–175.000 USD'de tam harç bursu + seyahat ödeneği",
+      "ABD dışı liseler (Robert Kolej) için esnek test politikası: SAT/ACT yanında 3 farklı AP sınav sonucu da resmi test şartını karşılıyor; RC İngilizce eğitim dili olduğundan İngilizce testi MUAF",
+      "Thayer School of Engineering'in esnek A.B. + ABET B.E. + Human-Centered Design + Studio Art/Digital Arts kombinasyonu çizim/tasarım pratiği, 3B tasarım, yazılım, mühendislik ve biyomedikali tek çatıda birleştirir",
+      "D-Plan (4 dönemlik esnek takvim) ile staj, araştırma ve yurt dışı dönemleri kolayca planlanır; CSS Profile ücreti zorlarsa ISFAA alternatifi kabul edilir"
+    ],
+    "risks_and_traps": [
+      "Genel kabul oranı çok düşük (~%5,8–%6,0; Class of 2030: 28.863 başvuruda 1.685 kabul); uluslararası oran daha da düşüktür",
+      "ED (1 Kasım) BAĞLAYICIDIR — kabul edilirse diğer tüm başvurular çekilmek zorunda ve Harvard REA/Princeton SCEA/Yale SCEA/Brown ED ile çakışır",
+      "ABET akredite profesyonel mühendislik derecesi (B.E.) genellikle 4 yıllık A.B. üzerine 1–3 ek dönem (5. yıl) gerektirir (5. yıl burslu olsa da ek süre planlanmalıdır)",
+      "AP dersleri 35 derslik mezuniyet kredisinden düşmez (yalnızca placement ve B.E. hızlandırması); AP Biology ve AP Seminar/Research kredi tablosunda yoktur",
+      "Kırsal/küçük kasaba kampüsü (Hanover, New Hampshire) — büyük şehir/metropol ortamı arayan öğrenciler için iklim ve konum değerlendirilmelidir"
+    ],
+    "rk_l11_l12_course_advice": "5 alanı eşit açık tutmak için: (1) L11 AP Calculus BC + L12 AP Physics C + AP CS A (üçü de Dartmouth Mart 2026 tablosunda 4/5 ile doğrudan credit-on-entrance + placement verir). (2) L10 AP Chemistry (haftada 5 saat, sınav Mayıs 2027) 4/5 alınırsa Chem 5 muafiyeti + Chem 11 placement sağlar; L10 AP Seminar (haftada 2 saat) kredi vermez ama araştırma/yazma olgunluğu kazandırır. (3) SAT/ACT zaten diğer ABD okulları için alınacağından Dartmouth'a da gönderilebilir (alternatif olarak 3 farklı AP yolu da açıktır). (4) çizim/tasarım pratiği/3B işler için L11–L12 Studio Art/Drawing çalışması + isteğe bağlı Arts Supplement portfolyosu ve samimi bir Peer Recommendation (akran mektubu) hazırlanmalıdır."
+  },
+  "verification_gaps": [
+    "2027-28 Cost of Attendance tablosu henüz yayımlanmamış; resmi 2026-27 COA (98.427 USD) kullanıldı",
+    "QS by Subject 2026 mühendislik/CS/yaşam bilimi sıralamaları doğrulanmadı",
+    "İngilizce yeterlilik testleri (TOEFL/IELTS/DET) için resmi katı minimum skor tablosu bulunamadı (RC öğrencisi ≥2 yıl İngilizce eğitimle zaten muaf)",
+    "F-1/I-20 vizesi için sabit mali kanıt/bloke hesap tutarı ve Dartmouth Health Insurance 2026-27 primi ayrıntılı olarak doğrulanmadı",
+    "Class of 2029/2030 uluslararası ayrı kabul oranı Dartmouth resmi sayfasında yayımlanmadığından genel kabul oranı (~%5,8–%6,0) verildi"
+  ],
+  "source_urls": [
+    "https://admissions.dartmouth.edu/apply/apply-dartmouth",
+    "https://admissions.dartmouth.edu/apply/testing-policy",
+    "https://admissions.dartmouth.edu/apply-dartmouth/universal-need-blind-policy",
+    "https://admissions.dartmouth.edu/apply/class-profile-testing",
+    "https://financialaid.dartmouth.edu/cost-attendance/cost-attendance-2026-2027",
+    "https://financialaid.dartmouth.edu/apply-aid/international-students",
+    "https://financialaid.dartmouth.edu/apply-aid/prospective-transfer-students/how-apply-aid/international-students",
+    "https://financialaid.dartmouth.edu/how-aid-works/introduction-financial-aid",
+    "https://financialaid.dartmouth.edu/how-aid-works/how-much-help-will-i-get",
+    "https://engineering.dartmouth.edu/undergraduate/ab/majors",
+    "https://engineering.dartmouth.edu/undergraduate/ab/minors",
+    "https://engineering.dartmouth.edu/undergraduate/be",
+    "https://engineering.dartmouth.edu/design",
+    "https://engineering.dartmouth.edu/areas/biomedical",
+    "https://web.cs.dartmouth.edu/undergraduate/undergraduate-programs",
+    "https://biology.dartmouth.edu/undergraduate/major-minor",
+    "https://studioart.dartmouth.edu/undergraduate/major",
+    "https://www.dartmouth.edu/reg/enrollment/credit_on_entrance_exemption_charts.html",
+    "https://www.topuniversities.com/universities/dartmouth-college"
+  ],
+  "verified_date": "2026-12-17"
+}

@@ -1,0 +1,453 @@
+{
+  "id": "uk_ucl",
+  "university_name": "University College London (UCL)",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "ucl.ac.uk",
+  "academic_year_checked": "2027 girişi (2026-12-16 tarihinde resmi sitede yayımlı olan en güncel döngü; kurs sayfaları 'Course starts September 2027', ücretler 2027/28; UCAS son başvuru 13 Ocak 2027)",
+  "qs_2026_overall": "#9 dünya (QS World University Rankings 2026; UCL resmi haber sayfası teyit ediyor: 'ninth best university in the 2026 QS World University Rankings')",
+  "qs_2026_engineering_or_subject": "QS by Subject 2026 mühendislik/CS sıralaması UCL resmi sayfalarında teyit edilmedi (UNVERIFIED). Aynı UCL haber sayfasındaki QS by Subject 2025 verileri: Architecture and the Built Environment #1 (üst üste 3. yıl) ve Education #1 (12. yıl); Archaeology, Pharmacy & Pharmacology, Geography ve Anthropology'de ilk 5.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science BSc",
+      "ucas_or_program_code": "G400",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A; A* Mathematics veya Further Mathematics'ten birinde zorunlu; en az iki A-level UCL'in preferred A-level listesinden olmalı",
+        "IB: 40 puan; HL'de üç derste toplam 20 puan, Mathematics HL 7 dahil (Analysis and Approaches veya Applications and Interpretation; Analysis and Approaches tercih edilir); contextual 38/18 HL7",
+        "GCSE: English Language ve Mathematics en az C/4",
+        "Admissions test: TARA (Test of Academic Reasoning for Admissions) tüm başvuranlar için zorunlu (2027/28 girişi); Critical Thinking + Problem Solving + Writing Task",
+        "AP (USA sayfası): A*A*A eşdeğeri AP-only rotada 5,5,5,5,5 (beş ayrı AP) VEYA AP+SAT/ACT rotasında 5,5 AP + SAT 1500 / ACT 34 + High School Graduation Diploma. Mathematics için AP Calculus BC zorunlu (Calculus AB kabul edilmez)",
+        "Giriş mülakatı yok; yazılı eser/portfolyo yok",
+        "İngilizce: Level 1 (IELTS 6.5 genel / 6.0 her bileşen)"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/computer-science-bsc"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science MEng",
+      "ucas_or_program_code": "G402",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A; A* Mathematics veya Further Mathematics'ten biri zorunlu; en az iki A-level UCL'in preferred listesinden",
+        "IB: 40 puan; HL'de toplam 20, Mathematics HL 7 dahil; contextual 38/18 HL7",
+        "GCSE: English Language ve Mathematics en az C/4",
+        "Admissions test: TARA zorunlu (Critical Thinking + Problem Solving + Writing Task)",
+        "AP (USA sayfası): A*A*A eşdeğeri 5 AP'de 5,5,5,5,5 VEYA 2 AP 5,5 + SAT 1500 / ACT 34 + High School Graduation Diploma; Mathematics için AP Calculus BC zorunlu (AB kabul edilmez)",
+        "Giriş mülakatı yok; yazılı eser/portfolyo yok",
+        "İngilizce: Level 1"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/computer-science-meng"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Robotics and Artificial Intelligence MEng",
+      "ucas_or_program_code": "H700",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A; A* Mathematics veya Further Mathematics'ten biri zorunlu; en az iki A-level UCL'in preferred listesinden",
+        "IB: 40 puan; HL'de toplam 20, Mathematics HL 7 dahil; contextual 38/18 HL7",
+        "GCSE: English Language ve Mathematics en az C/4",
+        "Admissions test: TARA zorunlu (2027/28 girişi)",
+        "AP (USA sayfası): A*A*A eşdeğeri 5 AP'de 5,5,5,5,5 VEYA 2 AP 5,5 + SAT 1500 / ACT 34 + High School Graduation Diploma; Computer Science bölümü programı olduğundan Mathematics için AP Calculus BC güvenli/ilgili gereklilik (AB kabulü Admissions'dan teyit edilmeli - UNVERIFIED)",
+        "UCL East (Stratford) kampüsü; Computer Science bölümü",
+        "Giriş mülakatı yok; yazılı eser/portfolyo yok",
+        "İngilizce: Level 1"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/robotics-and-artificial-intelligence-meng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering BEng",
+      "ucas_or_program_code": "H300",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; Mathematics ve Physics zorunlu, A* bu iki dersten birinde olmalı. Üçüncü ders için Design and Technology, Engineering, Economics, Geography, Chemistry ve Biology tercih sırasıyla önerilir (zorunlu değil)",
+        "IB: 39 puan; HL'de üç derste toplam 19 puan, Mathematics ve Physics'ten 7 ve 6 (herhangi bir sırayla), HL'de hiçbir not 5'in altında değil; contextual A*AB / 19 puan",
+        "GCSE: English Language ve Mathematics en az C/4",
+        "Admissions test: TARA zorunlu (2027 girişi)",
+        "AP (USA sayfası): A*AA eşdeğeri AP-only rotada beş ayrı AP'de 5,5,5,5,4 VEYA 2 AP 5,5 + SAT 1470 / ACT 33 + High School Graduation Diploma. Zorunlu Mathematics ve Physics AP olarak sunulmalı; Mathematics için Engineering fakültesinde AP Calculus AB veya BC kabul edilir; Physics için AP Physics 2 veya AP Physics C: Mechanics / Electricity and Magnetism kabul edilir",
+        "Giriş mülakatı yok; yazılı eser/portfolyo yok",
+        "İngilizce: Level 1"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/mechanical-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering MEng",
+      "ucas_or_program_code": "H301",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; Mathematics ve Physics zorunlu, A* bu iki dersten birinde",
+        "IB: 39 puan; HL'de toplam 19, Mathematics ve Physics'ten 7 ve 6 (herhangi bir sırayla), hiçbir HL notu 5 altı değil",
+        "GCSE: English Language ve Mathematics en az C/4",
+        "Admissions test: TARA zorunlu (2027 girişi)",
+        "AP (USA sayfası): A*AA eşdeğeri beş ayrı AP'de 5,5,5,5,4 VEYA 2 AP 5,5 + SAT 1470 / ACT 33 + High School Graduation Diploma; Mathematics için Calculus AB veya BC (Engineering fakültesi), Physics için AP Physics 2 veya Physics C (Mechanics veya E&M)",
+        "Giriş mülakatı yok; yazılı eser/portfolyo yok",
+        "İngilizce: Level 1"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/mechanical-engineering-meng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electronic and Electrical Engineering MEng",
+      "ucas_or_program_code": "H601",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; A* Mathematics zorunlu; ikinci ders olarak Physics veya Further Mathematics tercih edilir. Further Mathematics olup Physics yoksa üçüncü ders için Biology, Chemistry, Design and Technology veya Electronics tercih edilir",
+        "IB: 39 puan; HL'de toplam 19, Mathematics HL 7 dahil, hiçbir HL notu 5 altı değil; Physics, Further Mathematics, Biology, Chemistry, Design and Technology ve Electronics HL'de tercih edilir",
+        "GCSE: English Language ve Mathematics en az C/4",
+        "Admissions test: ESAT (Engineering and Science Admissions Test) ZORUNLU - 2027 girişi için tüm başvuranlar. UCL Engineering sayfası H600 BEng ve H601 MEng için 'Maths 1 and any two out of Physics, Maths 2, Chemistry and Biology' istiyor (3 modül; her biri 40 dk / 27 çoktan seçmeli; hesap makinesi ve sözlük yok; her modül 1.0-9.0 arası puanlanır). Ekim 2026 veya Ocak 2027 oturumundan biri; UCAS döngüsü başına tek oturum; önceki döngü sonuçları kullanılamaz; UCL Engineering Foundation Programme / UPC'den geçenler muaf",
+        "AP (USA sayfası): A*AA eşdeğeri beş ayrı AP'de 5,5,5,5,4 VEYA 2 AP 5,5 + SAT 1470 / ACT 33 + High School Graduation Diploma; Mathematics için AP Calculus AB veya BC kabul edilir. Physics tercih edilen ikinci dersse AP Physics 2 veya Physics C kabul edilir",
+        "Giriş mülakatı yapılmıyor (kurs sayfası: 'We do not hold further interviews'); yazılı eser/portfolyo yok. Kurs tekrar (resit) sonuçlarını kabul etmiyor: 'This course does not accept resits'",
+        "MEng, Institution of Engineering and Technology (IET) tarafından Engineering Council adına CEng kaydı için akademik şartı tam karşılayacak şekilde akredite",
+        "İngilizce: Level 2 (IELTS 7.0 genel / 6.5 her bileşen)"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/electronic-and-electrical-engineering-meng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electronic and Electrical Engineering BEng",
+      "ucas_or_program_code": "H600",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; A* Mathematics zorunlu; ikinci ders olarak Physics veya Further Mathematics tercih edilir. Further Mathematics alınıp Physics alınmıyorsa üçüncü ders için Biology, Chemistry, Design and Technology veya Electronics tercih edilir (contextual AAB)",
+        "IB: 39 puan; HL'de üç derste toplam 19, Mathematics HL 7 dahil, hiçbir HL notu 5 altı değil (Analysis and Approaches tercih edilir; contextual 36 puan / Maths 6)",
+        "GCSE: English Language ve Mathematics en az C/4",
+        "Admissions test: ESAT (Engineering and Science Admissions Test) ZORUNLU - 2027 girişi için tüm başvuranlar; UCL kurs sayfası: 'Maths 1 and any two out of Physics, Maths 2, Chemistry and Biology paper from ESAT' (3 modül; her biri 40 dk / 27 çoktan seçmeli; hesap makinesi ve sözlük yok)",
+        "AP (USA sayfası): A*AA eşdeğeri beş ayrı AP'de 5,5,5,5,4 VEYA 2 AP 5,5 + SAT 1470 / ACT 33 + High School Graduation Diploma; zorunlu Mathematics (A-level) için karşılık olan AP Calculus AB veya BC sunulmalı (Engineering fakültesi AB ve BC kabul eder; AB/BC iki AP sayılmaz)",
+        "Giriş mülakatı yapılmıyor ('We do not hold further interviews'); yazılı eser/portfolyo yok. Kurs tekrar (resit) sonuçlarını kabul etmiyor: 'This course does not accept resits'",
+        "Opsiyonel Year in Industry ile 4 yıl",
+        "IET akreditasyonu: Engineering Council adına CEng kaydının akademik şartını kısmen karşılıyor (BEng düzeyi); MEng (H601) tam karşılıyor",
+        "İngilizce: Level 2 (IELTS 7.0 genel / 6.5 her bileşen)"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/electronic-and-electrical-engineering-beng"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Engineering and Architecture MEngArch",
+      "ucas_or_program_code": "KH11",
+      "degree_type": "MEngArch (entegre yüksek lisans)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA; özel bir A-level dersi zorunlu değil. A-level'da alınmıyorsa GCSE Mathematics ve Physics (veya Double Award) en az A/7 olmalı; GCSE English Language en az C/4. Contextual offer ABB",
+        "IB: 38 puan; HL'de üç derste toplam 18, hiçbir HL notu 5 altı değil; Physics ve Mathematics (Analysis and Approaches veya Applications and Interpretation) HL veya SL'de sunulmalı. Contextual 34/16",
+        "Portfolyo ve seçim: UCL giriş şartlarını karşıladığınıza kanaat getirince dijital tasarım/yaratıcı çalışma portfolyosu ister ve hazırlama talimatlarını gönderir; portfolyo ilk başvuruya eklenmez, istenmeden gönderilmez. Ardından online (Zoom) mülakatına davet edilebilirsiniz",
+        "Admissions test: TARA yok (bu program UCL TARA listesinde değil)",
+        "İçerik: Bartlett School of Architecture öncülüğünde; tasarım stüdyoları/innovation labs, çizim ve modellemeden yapım, prototipleme, kodlama, test ve analize kadar tüm tasarım süreci; mimarlık + yapısal + çevresel mühendislik",
+        "2027'de yeni 5 yıllık program; 4 yıllık Engineering and Architectural Design MEng'in yerini alıyor. Yeni 5 yıllık programın akreditasyonu ARB, RIBA, JBM ve CIBSE için aranıyor ancak henüz teyitli değil. İlk 4 yıl sonunda ara ödül olarak Engineering and Architectural Design MEng alınabiliyor; bu ara ödülün akreditasyon durumu da henüz teyitli değil",
+        "AP (USA sayfası): AAA eşdeğeri AP-only rotada 5,5,5,5 (dört ayrı AP) VEYA 2 AP 5,5 + SAT 1440 / ACT 32 + High School Graduation Diploma. AP ders eşlemesi ve GCSE Maths/Physics A/7 şartının AP karşılığı resmi sayfada ayrıntılı değil (UNVERIFIED)",
+        "İngilizce: Level 1"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/engineering-and-architecture-mengarch"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering MEng",
+      "ucas_or_program_code": "H160",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; Mathematics ve Physics'ten A*A (herhangi bir sırayla). Physics yerine Biology kabul edilebilir ancak GCSE Physics en az A/7 olmalı. Üçüncü ders için Biology, Chemistry, Computer Science ve Engineering tercih sırasıyla önerilir",
+        "IB: 39 puan; HL'de toplam 19, Mathematics ve Physics'ten 7 ve 6 (herhangi bir sırayla), hiçbir HL notu 5 altı değil. HL Biology, Physics SL alınmışsa Physics yerine kabul edilebilir",
+        "GCSE: English Language ve Mathematics en az C/4",
+        "Admissions test: TARA gerekmiyor (UCL TARA listesinde Biomedical Engineering yok)",
+        "AP (USA sayfası): A*AA eşdeğeri beş ayrı AP'de 5,5,5,5,4 VEYA 2 AP 5,5 + SAT 1470 / ACT 33 + High School Graduation Diploma. Mathematics için Engineering fakültesinde AP Calculus AB veya BC; Physics için AP Physics 2 veya Physics C (Mechanics veya E&M). Biology'in Physics yerine kullanılması GCSE Physics A/7 şartına bağlı",
+        "Giriş mülakatı yok; yazılı eser/portfolyo yok (Year in Industry yerleştirmesi şirket mülakatı içerebilir)",
+        "Bölüm: Medical Physics and Biomedical Engineering; UCL Integrated Engineering Programme (IEP) kapsamında. Resmi tanımda protez, yapay kalp, diyaliz, lazer/robotik cerrahi aletleri, kalp pili, giyilebilir sağlık teknolojileri ve AI destekli teşhis yazılımları örnekleri veriliyor",
+        "İngilizce: Level 1"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/biomedical-engineering-meng"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering BEng",
+      "ucas_or_program_code": "HC60",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*AA; Mathematics ve Physics'ten A*A (herhangi bir sırayla); Physics yerine Biology kabul edilebilir (GCSE Physics A/7 şartıyla). Üçüncü ders için Biology, Chemistry, Computer Science ve Engineering tercih sırasıyla önerilir",
+        "IB: 39 puan; HL'de toplam 19, Mathematics ve Physics'ten 7 ve 6 (herhangi bir sırayla), hiçbir HL notu 5 altı değil. HL Biology, Physics SL alınmışsa Physics yerine kabul edilebilir",
+        "GCSE: English Language ve Mathematics en az C/4",
+        "Admissions test: TARA yok; giriş mülakatı yok",
+        "AP (USA sayfası): A*AA eşdeğeri beş ayrı AP'de 5,5,5,5,4 VEYA 2 AP 5,5 + SAT 1470 / ACT 33 + High School Graduation Diploma; Mathematics için AP Calculus AB veya BC (Engineering), Physics için AP Physics 2 veya Physics C",
+        "Opsiyonel Year in Industry: Ana BEng 3 yıldır; 'Biomedical Engineering (with Year in Industry) BEng' seçeneği sonradan/ana kurs üzerinden seçilir, 4 yıla uzar ve bölüm onayı ile yerleştirme bulmayı gerektirir; yerleştirme rekabetçi olabilir ve şirket mülakatı içerebilir",
+        "Not: BEng kurs sayfasında 2027/28 uluslararası ücret 'N/A' olarak görünüyor (MEng sayfasında £44,400). BEng ücreti resmi kurs sayfasında teyit edilemedi (UNVERIFIED)",
+        "İngilizce: Level 1"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/biomedical-engineering-beng"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry BSc",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA; Biology, Chemistry ve Mathematics zorunlu",
+        "IB: 38 puan; HL'de üç derste toplam 18, Biology, Chemistry ve Mathematics dahil, hiçbir HL notu 5 altı değil. Mathematics için Analysis and Approaches veya Applications and Interpretation kabul edilir",
+        "GCSE: English Language ve Mathematics en az B/6",
+        "Admissions test: TARA yok; mülakat yok",
+        "AP (USA sayfası): AAA eşdeğeri AP-only rotada 5,5,5,5 (dört ayrı AP) VEYA üç zorunlu ders için özel kural: Biology, Chemistry ve Mathematics AP'leri (üç zorunlu AP) + SAT 1440 / ACT 32 + High School Graduation Diploma. Zorunlu Mathematics için AP Calculus BC gerekli (AB kabul edilmez)",
+        "Yazılı eser/portfolyo yok; resmi sayfa mülakat olmadığı için başvuruda derse ilginin güçlü gösterilmesini öneriyor",
+        "İngilizce: Level 4 (IELTS 7.5 genel / 7.0 her bileşen)"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/biochemistry-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry MSci",
+      "ucas_or_program_code": "CC70",
+      "degree_type": "MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA; Biology, Chemistry ve Mathematics zorunlu",
+        "IB: 38 puan; HL'de toplam 18, Biology, Chemistry ve Mathematics dahil, hiçbir HL notu 5 altı değil",
+        "GCSE: English Language ve Mathematics en az B/6",
+        "Admissions test: TARA yok; mülakat yok",
+        "AP (USA sayfası): AAA eşdeğeri 5,5,5,5 (dört ayrı AP) VEYA üç zorunlu AP (Biology, Chemistry, Mathematics) + SAT 1440 / ACT 32 + High School Graduation Diploma; Mathematics için AP Calculus BC gerekli",
+        "İngilizce: Level 4"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/biochemistry-msci"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences BSc",
+      "ucas_or_program_code": "C900",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA; Biology zorunlu + Chemistry, Life and Health Sciences, Mathematics veya Physics'ten biri",
+        "IB: 38 puan; HL'de toplam 18, Biology HL 6 dahil + Chemistry, Mathematics veya Physics'ten biri, hiçbir HL notu 5 altı değil; Mathematics için Analysis and Approaches veya Applications and Interpretation kabul edilir",
+        "GCSE: English Language ve Mathematics en az B/6",
+        "Admissions test: TARA yok; mülakat yok",
+        "AP (USA sayfası): AAA eşdeğeri dört ayrı AP'de 5,5,5,5 VEYA 2 AP 5,5 + SAT 1440 / ACT 32 + High School Graduation Diploma; Biology + Chemistry/Mathematics/Physics'ten biri AP olarak sunulmalı. Mathematics seçilirse AP Calculus BC gerekli",
+        "Bölüm: Division of Biosciences (UCL Faculty of Life Sciences). Birinci yıl sonunda Biodiversity and Conservation, Cell and Developmental Biology, Genetics, Human Genetics veya Zoology uzmanlaşmasına geçiş seçeneği; ikinci yıl sonuna kadar BSc/MSci yolları arasında transfer imkânı; MSci'ta yurt dışı yılı imkânı",
+        "İngilizce: Level 4"
+      ],
+      "official_program_url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/biological-sciences-bsc"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": false,
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "hayır (resmi Türkiye sayfası 1 yıl Lisans rotasını gösteriyor; zorunlu foundation/Studienkolleg belirtilmiyor)",
+    "minimum_gpa_percent": "UNVERIFIED - Türk lise diploması için lise GPA şartı belirtilmiyor; Türkiye sayfası 1 yıl Lisans rotasında CGPA 3.3/4.0 veya %80 istiyor",
+    "details": "UCL Türkiye sayfası (2027 girişi) lisans için minimum A-level ABB eşdeğeri olarak 'Successful completion of one year of a Lisans Diplomasi (Bachelor Degree) at a Turkish university recognised by UCL, with the CGPA of at least 3.3/4.0 or the average of 80%' gösteriyor; Türk Lise Diploması tek başına bu sayfada kabul edilmiyor. Ancak UCL 'Guidance for international applicants' sayfası AP alan adaylara açıkça 'if you are studying Advanced Placements, please select United States of America from the drop-down menu' diyor. USA sayfası AP rotasını tanımlıyor (A-level eşdeğerine göre 4-5 AP veya 2 AP 5,5 + SAT/ACT + High School Graduation Diploma) ve 'We do NOT require that the High School Graduation Diploma must be a US high school diploma offered by an accredited school... applicants with a high school diploma from other countries can also be considered' diyor. Buna rağmen Türk Lise Diploması + AP kombinasyonunun Türkiye dropdown'ında açıkça yazılmaması nedeniyle doğrudan kabul eşlemesi UNVERIFIED'dir; başvuru öncesi UCL Undergraduate Admissions'dan yazılı teyit alınmalıdır. YKS yerleşme belgesi istenmiyor."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "conditional_with_AP_or_YKS (AP rotası USA sayfası üzerinden değerlendiriliyor; Türk Lise Diploması tek başına kabul edilmiyor; Türk Lise Diploması + AP kombinasyonu için Admissions teyidi gerekli - UNVERIFIED)",
+    "min_ap_count": "Programın A-level eşdeğerine göre: A*A*A -> 5 AP (5,5,5,5,5); A*AA -> 5 AP (5,5,5,5,4); AAA -> 4 AP (5,5,5,5). Alternatif AP+SAT/ACT rotası: 2 AP (5,5) + SAT/ACT + High School Graduation Diploma; üç zorunlu ders içeren Biochemistry'de (Biology, Chemistry, Mathematics) 3 zorunlu AP + SAT/ACT + diploma alternatifi de var",
+    "min_ap_scores": "A*A*A: 5,5,5,5,5; A*AA: 5,5,5,5,4; AAA: 5,5,5,5 (dört AP). AP+SAT/ACT rotası: 5,5 AP + SAT 1500 / ACT 34 (A*A*A), SAT 1470 / ACT 33 (A*AA), SAT 1440 / ACT 32 (AAA) + High School Graduation Diploma. Tüm AP/SAT/ACT sonuçları son üç lise yılında alınmış olmalı",
+    "ap_calc_ab_accepted": "Kısmen - Department of Economics ve Faculty of Engineering programlarında (Mechanical, EEE, Biomedical) AP Calculus AB veya BC kabul edilir; Computer Sciences ve A-level Mathematics zorunlu diğer tüm programlarda (ör. Biochemistry) yalnız AP Calculus BC kabul edilir. Calculus AB ve BC iki ayrı AP sayılmaz",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "A*A*A eşdeğeri: 5 AP'de 5,5,5,5,5 veya 2 AP 5,5 + SAT 1500 / ACT 34 + diploma",
+        "Mathematics: AP Calculus BC zorunlu (Calculus AB kabul edilmez; Computer Sciences)",
+        "TARA ayrıca zorunlu (CS BSc/MEng, Robotics & AI MEng)"
+      ],
+      "core_engineering": [
+        "A*AA eşdeğeri: beş ayrı AP'de 5,5,5,5,4 veya 2 AP 5,5 + SAT 1470 / ACT 33 + diploma",
+        "Mechanical: Mathematics (Engineering fakültesi: AP Calculus AB veya BC) ve Physics (AP Physics 2 veya AP Physics C: Mechanics / E&M) zorunlu A-level dersleri olarak AP ile sunulmalı",
+        "EEE: Mathematics (AP Calculus AB veya BC) zorunlu; Physics tercih edilen ikinci dersse AP Physics 2 veya Physics C kabul edilir",
+        "Mechanical BEng/MEng TARA zorunlu; EEE BEng/MEng için TARA değil ESAT zorunlu (Maths 1 + Physics/Maths 2/Chemistry/Biology'den iki modül)"
+      ],
+      "design_3d_modeling": [
+        "A-level AAA eşdeğeri: 4 AP'de 5,5,5,5 veya 2 AP 5,5 + SAT 1440 / ACT 32 + diploma",
+        "Engineering and Architecture MEngArch: özel A-level dersi zorunlu değil; GCSE Mathematics ve Physics A/7 şartı var. AP ders eşlemesi ve GCSE Maths/Physics şartının AP karşılığı resmi sayfada ayrıntılı değil (UNVERIFIED); portfolyo ve online mülakat belirleyici"
+      ],
+      "biomedical_bioeng": [
+        "A*AA eşdeğeri: beş ayrı AP'de 5,5,5,5,4 veya 2 AP 5,5 + SAT 1470 / ACT 33 + diploma",
+        "Mathematics: Engineering fakültesinde AP Calculus AB veya BC; Physics: AP Physics 2 veya Physics C (Mechanics veya E&M). Physics yerine Biology kullanılacaksa GCSE Physics A/7 şartı",
+        "TARA yok; giriş mülakatı yok"
+      ],
+      "molecular_compbio": [
+        "Biochemistry (AAA): 4 AP'de 5,5,5,5 veya 3 zorunlu AP (Biology, Chemistry, Mathematics) + SAT 1440 / ACT 32 + diploma; Mathematics için AP Calculus BC zorunlu",
+        "Biological Sciences (AAA): 4 AP'de 5,5,5,5 veya 2 AP 5,5 + SAT 1440 / ACT 32 + diploma; Biology + Chemistry/Mathematics/Physics'ten biri AP olarak sunulmalı; Mathematics seçilirse AP Calculus BC gerekli"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Capstone (AP Research ve AP Seminar) kabul edilmiyor; AP kotasına sayılmaz",
+      "AP Calculus AB ve BC ayrı iki ders sayılmaz (yalnız biri sayılır)",
+      "UCL USA sayfası son üç yılda alınan en fazla iki Physics AP'sini ayrı ders sayıyor"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UCL sayfasında AP ile üniversite kredisi/muafiyeti hakkında bilgi bulunamadı (UNVERIFIED). AP/SAT/ACT sonuçları College Board/ACT tarafından doğrudan UCL'e gönderilmeli; okul onaylı kopya kabul edilmiyor. High School Graduation Diploma'nın ABD dışı bir okuldan olması zorunlu değil (UCL USA sayfası)."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT/ACT tek başına yeterli değil; AP+SAT/ACT rotasında 2 AP (5,5) + SAT/ACT eşiği (A*A*A için SAT 1500 / ACT 34; A*AA için SAT 1470 / ACT 33; AAA için SAT 1440 / ACT 32) + High School Graduation Diploma gerekir. AP-only rotasında SAT/ACT gerekmez. Biochemistry'de üç zorunlu ders için 3 zorunlu AP + SAT/ACT + diploma alternatifi vardır.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "ESAT (Engineering and Science Admissions Test) - UAT-UK",
+        "modules_or_topics": "UCL için 3 modül: Maths 1 (tüm adaylar için zorunlu) + Physics, Maths 2, Chemistry ve Biology'den herhangi iki (UCL seçimi serbest bırakıyor). Her modül 40 dakika ve 27 çoktan seçmeli (toplam 120 dk); hesap makinesi ve sözlük kullanılamaz; her modül 1.0 (düşük) - 9.0 (yüksek) arasında ondalıklı puanlanır; yanlış cezalandırma yok (yalnız doğru cevaplar sayılır). İçerik okul düzeyindeki matematik ve fen konularına dayanır; ayrıntılı modül içerikleri UAT-UK test specification dokümanındadır (bu turda incelenmedi). Sonuçlar 'ek bilgi' olarak transkript/öngörülen notlar, kişisel ifade ve referansla birlikte değerlendirilir; alternatif sınav kabul edilmiyor.",
+        "test_dates": "2027 girişi: Oturum 1 12-16 Ekim 2026 (kayıt 28 Eylül 2026 18:00 BST'de kapandı; sonuç 16 Kasım 2026) VEYA Oturum 2 4-8 Ocak 2027 (kayıt 28 Ekim 2026 15:00 GMT'de açıldı; son kayıt 21 Aralık 2026 18:00 GMT; sonuç 8 Şubat 2027). UCL EEE için iki oturumdan biri kabul edilir; UCAS döngüsü başına yalnızca bir oturuma girilebilir; önceki döngü sonuçları kullanılamaz. Ücret: £78 (UK/İrlanda) / £133 (diğer ülkeler). Çin/Hong Kong/Makao'da ESAT yalnız 12-13 Ekim 2026 veya 6 Ocak 2027'de. Sınav Pearson VUE merkezlerinde bilgisayar ortamında.",
+        "applies_to_programs": "Electronic and Electrical Engineering BEng (H600) ve MEng (H601). DİKKAT: UCL 'How we assess your application' sayfasındaki TARA listesi EEE'yi içermiyor ve 'listede olmayan kurslarda ek seçim görevi/test/mülakat yok' diyor; ancak EEE kurs sayfaları ile UCL Engineering fakültesi sayfası 2027 girişi için ESAT'ı açıkça zorunlu tutuyor. İki resmi sayfa tutarsız; başvuru öncesi UCL Undergraduate Admissions'dan yazılı teyit edilmeli."
+      },
+      {
+        "exam_name": "TARA (Test of Academic Reasoning for Admissions) - UAT-UK",
+        "modules_or_topics": "Critical Thinking (22 çoktan seçmeli, 40 dk) + Problem Solving (22 çoktan seçmeli, 40 dk) + Writing Task (üç sorudan birini seçme, 750 kelime, 40 dk). Critical Thinking ve Problem Solving 1-9 arası puanlanır; Writing Task UAT-UK tarafından puanlanmaz, başvurulan üniversitelere gönderilir. Ders bilgisi gerektirmez.",
+        "test_dates": "2027 girişi: Ekim oturumu 12-16 Ekim 2026 (kayıt 28 Eylül 2026 18:00 BST'de kapandı; sonuç 16 Kasım 2026) VEYA Ocak oturumu 4-8 Ocak 2027 (kayıt 28 Ekim 2026 15:00 GMT'de açıldı; son kayıt 21 Aralık 2026 18:00 GMT; sonuç 8 Şubat 2027). UCL/Oxford dışındaki adaylar için iki oturum arasında avantaj yok; bir döngüde yalnızca bir kez girilebilir. Ücret: £78 (UK/İrlanda) / £133 (diğer ülkeler). Çin/Hong Kong/Makao'da TARA yalnız 14 Ekim 2026 veya 7 Ocak 2027'de.",
+        "applies_to_programs": "BSc Computer Science (G400), MEng Computer Science (G402), MEng Computer Science and Mathematics (G430), MEng Robotics and Artificial Intelligence (H700), BEng Mechanical Engineering (H300), MEng Mechanical Engineering (H301)"
+      }
+    ],
+    "interview_required": "EEE BEng/MEng sayfaları 'We do not hold further interviews' diye açıkça belirtiyor; CS, Robotics & AI, Mechanical, Biomedical Engineering (MEng/BEng), Biochemistry ve Biological Sciences kurs sayfalarında giriş mülakatı şartı belirtilmiyor; UCL 'How we assess' sayfası listelenmeyen kurslarda ek seçim görevi/test/mülakat olmadığını söylüyor. Engineering and Architecture MEngArch: başvuru değerlendirmesinden sonra dijital portfolyo istenir; ardından online (Zoom) mülakatına davet edilebilir. Year in Industry yerleştirmesi ayrı şirket mülakatı içerebilir."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "UCL seviyeleri: Level 1 (CS, Robotics & AI, Mechanical, MEngArch, Biomedical Engineering): IELTS Academic 6.5 genel, her bileşen en az 6.0; TOEFL iBT (21 Ocak 2026'dan itibaren geçerli yeni puanlar) 4.5 genel, reading/writing/speaking/listening 4.0. Level 2 (EEE): IELTS 7.0 genel, her bileşen 6.5; TOEFL iBT 5.0 genel, her bileşen 4.5. Level 4 (Biochemistry, Biological Sciences): IELTS 7.5 genel, her bileşen 7.0; TOEFL iBT 5.5 genel, her bileşen 5.0. IELTS Academic Online kabul ediliyor; IELTS One Skill Retake kabul edilmiyor. Eylül 2027 girişi için test 1 Eylül 2025 veya sonrasında alınmış olmalı; koşulları tamamlama son tarihi 1 Eylül 2027 17:00 UK. 21 Ocak 2026 öncesi TOEFL iBT için eski puan şartları geçerli.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "UCL İngilizce muafiyeti yalnız belirli ülkelerin vatandaşları için (Antigua and Barbuda, Australia, Bahamas, Barbados, Belize, British overseas territories, Canada, Dominica, Grenada, Guyana, Ireland, Jamaica, Malta, New Zealand, St Kitts and Nevis, St Lucia, St Vincent and the Grenadines, Trinidad and Tobago, UK, USA). Türkiye listede yok. Alternatif '12 months education taught fully in English in an approved country' rotasındaki ülke listesinde de Türkiye yok; Robert Kolej İngilizce eğitimi otomatik muafiyet sağlamıyor. UCL seviyesi programa göre değişiyor (Level 1/2/4)."
+  },
+  "application_process": {
+    "portal": "UCAS (UCL'in kendi ayrı ek formu yok; TARA ve MEngArch portfolyosu ayrı yürütülür)",
+    "deadlines": [
+      { "round": "2027 girişi UCAS başvurusu (Equal Consideration)", "date": "13 Ocak 2027, 18:00 (UK saati)", "note": "UCL bu programlar için ortak son tarih; bazı kurslarda sonrasında da başvuru açık kalabilir; UCAS 2027 başvuruları 12 Mayıs 2026'da açıldı" },
+      { "round": "TARA ve ESAT Ocak 2027 oturumu kayıt son tarihi", "date": "21 Aralık 2026, 18:00 GMT", "note": "Test penceresi 4-8 Ocak 2027; sonuç 8 Şubat 2027. Ekim 2026 oturumu kaçırıldıysa 2027 girişi için son fırsat; kayıt 28 Ekim 2026'da açıldı. TARA (CS, Robotics & AI, Mechanical) ve ESAT (EEE) aynı oturum penceresini kullanır" },
+      { "round": "TARA Ekim 2026 oturumu", "date": "Test 12-16 Ekim 2026; kayıt 28 Eylül 2026 18:00 BST'de kapandı", "note": "2027 girişi için ilk oturum; sonuç 16 Kasım 2026" },
+      { "round": "MEngArch portfolyo ve mülakat", "date": "Başvuru ön değerlendirmesinden sonra UCL davetiyle belirlenir", "note": "Dijital portfolyo istenince hazırlama talimatlarıyla birlikte yüklenir; online Zoom mülakatı olabilir" },
+      { "round": "İngilizce koşulu son tarihi", "date": "1 Eylül 2027, 17:00 UK", "note": "2027 Eylül girişi için test 1 Eylül 2025 veya sonrasında alınmış olmalı" }
+    ],
+    "reference_letters_count": "1 (UCAS academic reference)",
+    "essays_or_personal_statement": "UCAS kişisel ifadesi zorunlu; UCL'e özel ayrı essay yok. UCL kişisel ifadenin akademik potansiyel, motivasyon ve derse ilgiyi değerlendirmede önemli olduğunu belirtiyor; UCL doğrudan veya yerine geçen Personal Statement kabul etmiyor.",
+    "portfolio_or_maker_supplement": "Yalnız Engineering and Architecture MEngArch için: UCL başvuru ön değerlendirmesinden sonra dijital tasarım/yaratıcı çalışma portfolyosu talep eder ve hazırlama talimatlarını gönderir; portfolyo ilk başvuruya eklenmez, istenmeden gönderilmez. Ardından online Zoom mülakatına davet edilebilir. Diğer programlarda portfolyo/yazılı eser yok.",
+    "required_documents_checklist": [
+      "UCAS başvurusu (13 Ocak 2027 18:00 UK)",
+      "1 akademik referans + UCAS Personal Statement",
+      "AP sonuçları (programa göre 4-5 AP veya 2 AP 5,5 + SAT/ACT + diploma) - College Board/ACT'den doğrudan UCL'e gönderim; henüz sınavlar alınmadıysa okulun tahmini/planlanan AP bildirimi",
+      "Gerekliyse TARA kaydı ve sonucu (CS, CS & Mathematics, Robotics & AI, Mechanical)",
+      "Gerekliyse ESAT kaydı ve sonucu (EEE BEng/MEng: Maths 1 + iki modül; Ocak 2027 oturumu kayıt son tarihi 21 Aralık 2026 18:00 GMT)",
+      "MEngArch için davet üzerine dijital portfolyo (online Zoom mülakatı olabilir)",
+      "İngilizce test sonucu (Level 1/2/4; 1 Eylül 2025 sonrası)",
+      "Türk Lise Diploması ve transkript; AP rotasının Türk Lise Diploması ile kabulü UCL Admissions'dan teyit edilmeli"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/28 uluslararası ücretler: Computer Science BSc/MEng, Robotics and AI MEng £48,600/yıl; Mechanical Engineering BEng/MEng, EEE MEng, Biomedical Engineering MEng, Biochemistry BSc/MSci, Biological Sciences BSc £44,400/yıl; Engineering and Architecture MEngArch £40,800/yıl. Biomedical Engineering BEng (HC60) kurs sayfasında 2027/28 uluslararası ücret 'N/A' görünüyor (UNVERIFIED; MEng £44,400). Uluslararası lisans öğrencileri için cohort guarantee (kurs boyunca ücret artışından koruma) geçerli; UK 2027/28 £10,050/yıl (parlamento onayına tabi, ilk yıl).",
+    "annual_tuition_eu": "AB vatandaşları da overseas (uluslararası) ücret ödüyor; Home ücreti 2027/28'de £10,050/yıl (UK fee status uygunları için, parlamento onayına tabi).",
+    "estimated_annual_living_cost": "UCL 'How much does it cost to study at UCL?' sayfası (2026/27 kira verileri): UCL self-catered halls ortalama kira £320/hafta (39 hafta £12,480; aralık £153.86-£455.71/hafta). Diğer temel giderler £102.20/hafta (39 hafta £3,985: yemek £2,067, ders materyali £234, telefon £234, sağlık £234, ulaşım £1,216). Bu ikisinin toplamı yaklaşık £16,465/39 hafta (2026/27 verisi; 2027/28 için güncel tablo teyit edilmeli). Özel kiralık paylaşımlı ev £150-300/hafta (faturalar hariç).",
+    "visa_blocked_account_or_proof": "UCL resmi rehberi: UKVI ilk/ilerleyen yılın öğrenim ücretine ek olarak Londra'da yaşam gideri kanıtı ister. 30 Kasım 2026 veya sonrası yapılan başvurularda Londra için ayda £1,570 (en fazla 9 ay = £14,130); bu tarihten önceki başvurularda geçerli tutar ayda £1,529 (9 ay = £13,761). Para adayın kendi adına olmalı (ortak hesap kabul edilir), en az 28 gün hesapta kalmalı ve hesap özeti başvurudan en fazla 30 gün önce tarihli olmalı; yalnızca nakit kabul edilir (hisse, bono, kripto, gayrimenkul sayılmaz). Ebeveyn hesabı kullanılırsa doğum belgesi ve ebeveyn onay mektubu gerekir. Ayrıca Student visa ücreti ve Immigration Health Surcharge ödenir (tutarlar UCL sayfasında verilmiyor).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "UCL Global Undergraduate Scholarship",
+        "coverage": "2026/27 döngüsünde 33 burs: 10'u tam öğrenim ücreti + yaşam gideri bursu + sabit ek gider katkısı (IHS/vize vb.), 20'si tam öğrenim ücreti, 3'ü Hindistan öğrencilerine özel tam ücret. Burs standard lisans süresi boyunca geçerli. 2027/28 için tutar/kontenjan resmi sayfada henüz kesinleşmedi (2026/27 bilgisi referans).",
+        "criteria": "UK dışından her ülke (Türkiye dahil); overseas ücret statüsü; düşük gelirli aile (UCL £42,875 veya altını genel kılavuz kabul ediyor, üstü de değerlendirilebiliyor); UCL'e tam zamanlı lisans başvurusu yapmış olmak (teklif şart değil, ücret statüsü UCL Admissions tarafından teyitli olmalı). Finansal ihtiyaç esaslı; kısa listedekiler mali belge sunar. Birden fazla programa başvuruda her program için ayrı burs başvurusu gerekir.",
+        "deadline": "2027/28 başvuruları Ocak 2027'de açılması bekleniyor; başvuru rehberi ve son tarih Ocak 2027'de yayımlanacak. 2026/27 referans son tarihi 27 Nisan 2026 17:00 BST idi"
+      }
+    ],
+    "need_blind_for_internationals": "UNVERIFIED - UCL'in uluslararası başvurularda need-blind olup olmadığı resmi sayfada açıkça belirtilmedi",
+    "notes": "UCL Türkiye sayfasındaki Türkish Embassy Fee Partnership yalnızca yüksek lisans (Master's) öğrencileri için %10 ücret katkısı; Chevening yüksek lisans bursu. Lisans için doğrulanmış ana kaynak UCL Global Undergraduate Scholarship. Denys Holland Scholarship sayfası erişim/oturum açma gerektirdiği için bu turda teyit edilemedi; UCL Scholarships Finder'dan kontrol edilmeli (UNVERIFIED). UCL'in uluslararası başvurularda need-blind olup olmadığı resmi sayfada açıkça belirtilmedi (UNVERIFIED)."
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "Computer Science BSc (G400, 3 yıl) ve MEng (G402, 4 yıl), Robotics and Artificial Intelligence MEng (H700, 4 yıl, UCL East/Stratford). A*A*A, Maths/Further Maths A*, TARA zorunlu. Computer Sciences için AP Calculus BC zorunlu; güçlü CS + AI/robotik yelpazesi.",
+    "core_engineering": "Mechanical Engineering BEng (H300) / MEng (H301): A*AA Maths+Physics, TARA zorunlu, £44,400. Electronic and Electrical Engineering BEng (H600, 3 yıl) / MEng (H601, 4 yıl): A*AA A* Maths + Physics/Further Maths tercihli, ESAT zorunlu (Maths 1 + iki modül; TARA değil), giriş mülakatı yok ve resit kabul edilmiyor, Level 2 İngilizce, £44,400, IET akreditasyonu (MEng CEng akademik şartını tamamen, BEng kısmen karşılıyor). UCL Integrated Engineering Programme (IEP) disiplinler arası mühendislik çerçevesi sunuyor.",
+    "design_3d_modeling": "Engineering and Architecture MEngArch (KH11, 5 yıl, £40,800): Bartlett School of Architecture öncülüğünde mimarlık + yapısal/çevresel mühendislik; tasarım stüdyolarında çizim ve modellemeden yapım, prototipleme, kodlama, test ve analize kadar tüm tasarım süreci. Klasik endüstriyel ürün tasarımı değil, yapılı çevre tasarımı; portfolyo + online mülakat gerekli; yeni 5 yıllık programın akreditasyonu henüz kesinleşmedi. Ürün/endüstriyel tasarım lisansı UCL'de teyit edilmedi.",
+    "biomedical_bioeng": "Biomedical Engineering MEng (H160, 4 yıl, £44,400) ve BEng (HC60, 3 yıl; isteğe bağlı Year in Industry 4 yıla uzar). Medical Physics and Biomedical Engineering bölümü; protez, tıbbi cihazlar, görüntüleme/teşhis, giyilebilir sağlık teknolojileri ve AI destekli teşhis yazılımları; IEP kapsamında mühendislik eğitimi. A*AA A*A Maths/Physics; TARA yok, mülakat yok. Biyoloji'yle Physics değişimi GCSE Physics A/7 şartına bağlı.",
+    "molecular_compbio": "Biochemistry BSc (C700, 3 yıl) / MSci (CC70, 4 yıl) ve Biological Sciences BSc (C900, 3 yıl), Division of Biosciences. AAA; Biochemistry'de Biology+Chemistry+Mathematics zorunlu ve AP rotasında Calculus BC gerekli; Biological Sciences'ta birinci yıl sonunda Genetics, Human Genetics, Cell and Developmental Biology gibi uzmanlaşmalar ve BSc/MSci transfer seçeneği var. Level 4 İngilizce (IELTS 7.5/7.0); TARA ve mülakat yok. Ayrı biyoinformatik lisansı UCL sayfalarında teyit edilmedi."
+  },
+  "general_notes": {
+    "advantages": [
+      "Beş alanın tamamında resmi lisans programı var: CS/AI-Robotik, Mechanical/EEE, mimarlık-mühendislik tasarımı (MEngArch), Biomedical Engineering ve Biochemistry/Biological Sciences",
+      "CS, Robotics & AI ve Mechanical'de TARA ders bilgisi değil genel akıl yürütme/yazma ölçüyor; Ekim 2026 veya Ocak 2027 oturumu seçilebiliyor",
+      "Biomedical Engineering ve Biosciences programlarında TARA/ESAT yok; Biomedical, Biosciences ve EEE programlarında giriş mülakatı yapılmıyor",
+      "AP rotası A-level eşdeğerine göre net: A*A*A için 5 AP 5,5,5,5,5; A*AA için 5 AP 5,5,5,5,4; AAA için 4 AP 5,5,5,5; veya 2 AP 5,5 + SAT/ACT + diploma. Engineering'de Calculus AB veya BC kabul ediliyor (CS hariç); AP Capstone kabul edilmiyor",
+      "Londra merkezli, QS 2026 #9; UCL Global Undergraduate Scholarship Türkiye dahil tüm overseas öğrencilere açık (finansal ihtiyaç esaslı)"
+    ],
+    "risks_and_traps": [
+      "UCL Türkiye sayfası Türk Lise Diploması'nı tek başına kabul etmiyor; minimum ABB eşdeğeri için 1 yıl Lisans (CGPA 3.3/4.0 veya %80) yazıyor. AP alanların USA sayfasına bakması söyleniyor; USA sayfası ABD dışı lise diplomalarının da değerlendirilebileceğini söylüyor ancak Türk Lise Diploması + AP kombinasyonunun doğrudan kabulü Türkiye sayfasında açık değil - başvuru öncesi Admissions yazılı teyidi alınmalı",
+      "AP Capstone (AP Seminar ve AP Research) UCL tarafından kabul EDİLMİYOR; AP kotasına sayılmaz. Öğrencinin L10'da haftada 2 saat AP Seminar alması ve henüz AP sınav puanı olmaması nedeniyle gerekli AP kotası (programa göre 4 veya 5 AP) Seminar/Research dışındaki AP'lerden oluşturulmalı. L10'da AP Chemistry haftada 5 saat ve AP Seminar haftada 2 saat ders olarak alınıyor; bunlar AP sınav puanı değildir, sınavlar Mayıs 2027'de planlanıyor",
+      "AP kotası programın A-level eşdeğerine göre değişiyor: her yerde '5 AP 5' gerekmiyor. A*AA programlarda (Mechanical, EEE, Biomedical) AP-only rotada beş AP'de 5,5,5,5,4 yeterli; AAA programlarda (MEngArch, Biochemistry, Biological Sciences) dört AP'de 5,5,5,5 yeterli. AP+SAT/ACT rotasında SAT/ACT eşiği de programın A-level eşdeğerine göre 1500/1470/1440 ve ACT 34/33/32",
+      "Computer Science (BSc/MEng) ve Biochemistry için AP Calculus BC zorunlu; Calculus AB yeterli değil. AB ve BC iki ayrı AP sayılmıyor. Engineering (Mechanical, EEE, Biomedical) programlarında AB veya BC kabul ediliyor",
+      "CS, Robotics & AI ve Mechanical başvuranları TARA zorunlu; 2027 girişi için Ocak oturumu kaydı 21 Aralık 2026 18:00 GMT'de kapanıyor (çok yakın; Ekim 2026 kaçırıldıysa son fırsat). TARA ücreti uluslararası merkezde £133. UCL bir döngüde yalnızca bir kez girilebiliyor",
+      "Electronic and Electrical Engineering BEng/MEng (H600/H601) için TARA değil ESAT zorunlu (Maths 1 + Physics/Maths 2/Chemistry/Biology'den iki modül). UCL 'How we assess' sayfası EEE'yi TARA listesinde saymadığı için yalnız o sayfaya bakılırsa ESAT gözden kaçabilir; 2027 girişi için Ocak oturumu kayıt son tarihi 21 Aralık 2026 18:00 GMT ve kurs tekrar (resit) sonuçlarını kabul etmiyor",
+      "Biomedical Engineering BEng (HC60) sayfasında 2027/28 uluslararası ücret 'N/A' görünüyor; BEng ücreti teyit edilmeli (MEng £44,400). BEng'de optional Year in Industry 4 yıla uzar ve bölüm onayı + rekabetçi yerleştirme gerektirir",
+      "Biomedical Engineering'de Physics yerine Biology kullanmak GCSE Physics A/7 şartına bağlı; L10-L12'de Physics AP'si almak bu riski ortadan kaldırır",
+      "İngilizce seviyesi programa göre değişiyor: mühendislik/CS'de Level 1 (IELTS 6.5/6.0) iken Biosciences'ta Level 4 (IELTS 7.5/7.0). Robert Kolej için muafiyet yok",
+      "MEngArch yeni 5 yıllık program; akreditasyonu henüz onaylanmadı ve portfolyo + online mülakat gerektirir. Klasik ürün/3B tasarım değil, mimarlık-yapı mühendisliği ağırlıklı",
+      "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döneminde (L12/YKS dönemi) tarihler, ücretler ve AP/SAT eşikleri resmi siteden güncellenmeli"
+    ],
+    "rk_l11_l12_course_advice": "Beş alana eşit mesafede kalmak için: (1) L10'da AP Chemistry haftada 5 saat ve AP Seminar haftada 2 saat ders olarak alınıyor; bunlar AP sınav puanı değil, Mayıs 2027 sınavları hedeftir. AP Seminar ve ileride AP Research UCL'de AP kotasına sayılmadığı için gerekli AP kotasını (programa göre 4 veya 5 AP) Seminar/Research dışından planla; AP Chemistry'den hedeflenen 5 puan hem mühendislik hem biyokimya/biological sciences için kullanılabilir. (2) CS ve Biochemistry AP rotasında AP Calculus BC zorunlu; Mechanical/EEE/Biomedical'de Calculus AB veya BC kabul edilse de BC daha geniş kapı açar. (3) Mechanical/Biomedical için AP Physics C: Mechanics ve/veya E&M (veya Physics 2) hedefle; Biomedical'de Physics yerine Biology kullanma riskini böylece azaltırsın. (4) Biochemistry için AP Biology + AP Chemistry + AP Calculus BC güçlü kombinasyon; Biological Sciences için AP Biology + Chemistry yeterli olabilir, Maths seçilirse BC gerekir. (5) SAT 1500 / ACT 34 hedefi AP+SAT/ACT rotasını da açık tutar; A*A*A dışındaki programlarda SAT eşiği 1470/1440'a düşer. (6) TARA için L12 sonbaharında kritik düşünme/problem çözme ve yazma pratiği yap; 2027 döngüsünde Ekim veya Ocak oturumu var, öğrencinin başvuru döneminde tarihler güncellenecek. (7) MEngArch'ı açık tutmak için çizim/tasarım portfolyosu biriktir; portfolyo davet üzerine isteniyor ve online Zoom mülakatı olabilir. (8) Biosciences dahil her kapıyı açık tutmak için IELTS'te Level 4 hedefi olan 7.5 genel / 7.0 her bileşen hedeflenebilir. (9) EEE (H600/H601) hedefleniyorsa TARA yerine ESAT'a hazırlan: Maths 1 zorunlu, ayrıca Physics, Maths 2, Chemistry ve Biology'den iki modül seçiliyor (UCL seçimi serbest bırakıyor); 2027 döngüsünde Ekim veya Ocak oturumu var (Ocak kayıt son tarihi 21 Aralık 2026). Kurs resit kabul etmediği için L11-L12'de sınavları ilk denemede tamamlamak önemli."
+  },
+  "verification_gaps": [
+    "Türk Lise Diploması + AP kombinasyonunun UCL'de doğrudan kabulü Türkiye sayfasında açıkça yazmıyor; Türkiye sayfası yalnız 1 yıl Lisans rotasını gösteriyor, AP için USA sayfasına yönlendiriyor (UNVERIFIED - Admissions teyidi gerekli)",
+    "QS by Subject 2026 mühendislik/CS sıralaması UCL resmi sayfalarında teyit edilmedi (UNVERIFIED)",
+      "UCL 'How we assess your application' sayfası TARA'yı yalnız 6 kursa (CS, CS & Mathematics, Robotics & AI, Mechanical BEng/MEng) şart koşuyor ve 'listede olmayan kurslarda ek test/mülakat yok' diyor; buna karşın EEE BEng/MEng kurs sayfaları ve UCL Engineering fakültesi sayfası 2027 girişi için ESAT'ı zorunlu tutuyor. İki resmi sayfa tutarsız; UCL Undergraduate Admissions'dan yazılı teyit önerilir",
+      "ESAT modül içerikleri (UAT-UK test specification dokümanı) bu turda incelenmedi; yalnız format (modül başına 40 dk, 27 soru, hesap makinesiz, 1.0-9.0 puan) teyit edildi",
+      "UCL 2027/28 undergraduate fee schedule sayfasındaki kurs bazlı tablo dinamik filtreli olduğu için bu turda okunamadı; harçlar bireysel kurs sayfalarından teyit edildi",
+      "Student visa başvuru ücreti ve Immigration Health Surcharge tutarları UCL sayfalarında verilmiyor; resmi gov.uk/UKVI sayfasından kontrol edilmeli (UNVERIFIED)",
+    "Biomedical Engineering BEng (HC60) 2027/28 uluslararası ücreti kurs sayfasında N/A görünüyor; dinamik 2027/28 fee schedule sayfasından bu turda teyit edilemedi (UNVERIFIED; MEng H160 £44,400)",
+    "Engineering and Architecture MEngArch için AP ders eşlemesi ve GCSE Maths/Physics A/7 şartının AP karşılığı kurs sayfasında ayrıntılı değil; portfolyo sayfa sınırı/süresi resmi kurs sayfasında yazmıyor, talimatlar davetle gönderiliyor (UNVERIFIED)",
+    "Engineering and Architecture MEngArch 5 yıllık yeni programın akreditasyonu henüz onaylanmadı; 4 yıl sonunda alınan ara ödülün akreditasyonu da teyitli değil (resmi sayfa açıkça belirtiyor)",
+    "Robotics and AI MEng'in UCL USA sayfasındaki 'Computer Sciences' ifadesi kapsamında mı değerlendirildiği ve AP Calculus AB/BC kabulü dolaylı; Admissions teyidi önerilir (UNVERIFIED)",
+    "UCL'de ayrı biyoinformatik lisans programı ve ayrı moleküler biyoloji lisansı olup olmadığı tam taranmadı; Biological Sciences içindeki Genetics/Cell and Developmental Biology/Human Genetics uzmanlaşmaları ve hesaplamalı modüller üzerinden ilerlendi (UNVERIFIED)",
+    "UCL Denys Holland Scholarship sayfası erişim/oturum açma gerektirdiği için teyit edilemedi; 2027/28 UCL Global Undergraduate Scholarship son tarihi ve kontenjanı henüz açıklanmadı (Ocak 2027'de yayımlanacak)",
+    "UCL'in uluslararası başvurularda need-blind olup olmadığı resmi sayfada açıkça belirtilmedi (UNVERIFIED)",
+    "2027/28 yaşam gideri resmi tablosu bu turda 2026/27 kira verileriyle sınırlı; 2027/28 güncel tablo teyit edilmeli",
+    "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru dönemi (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/computer-science-bsc",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/computer-science-meng",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/robotics-and-artificial-intelligence-meng",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/mechanical-engineering-beng",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/mechanical-engineering-meng",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/electronic-and-electrical-engineering-meng",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/electronic-and-electrical-engineering-beng",
+    "https://www.ucl.ac.uk/engineering/esat-ucl-electronic-engineering-bengmeng-applicants-0",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/engineering-and-architecture-mengarch",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/biomedical-engineering-meng",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/biomedical-engineering-beng",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/biochemistry-bsc",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/biochemistry-msci",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/biological-sciences-bsc",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/guidance-international-applicants",
+    "https://www.ucl.ac.uk/study/prospective-students/school-teachers-and-counsellors/applying-ucl",
+    "https://www.ucl.ac.uk/study/international/region/north-america/united-states-america",
+    "https://www.ucl.ac.uk/study/international/region/europe/turkiye",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/english-language-requirements",
+    "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/how-we-assess-your-application",
+    "https://www.ucl.ac.uk/study/student-finances/cost-study/how-much-does-it-cost-study-ucl",
+    "https://www.ucl.ac.uk/study/international/immigration-and-visas/student-visas/money/financial-evidence",
+    "https://www.ucl.ac.uk/scholarships/ucl-global-undergraduate-scholarship",
+    "https://www.ucl.ac.uk/study/student-finances/tuition-fees/fee-schedules/fee-schedules-2027-2028/undergraduate-fees-2027-2028",
+    "https://www.ucl.ac.uk/news/2025/jun/ucl-ranked-among-top-10-universities-two-major-global-rankings",
+    "https://esat-tmua.ac.uk/deadlines/",
+    "https://esat-tmua.ac.uk/about-the-tests/tara/",
+    "https://esat-tmua.ac.uk/about-the-tests/esat-test/"
+  ],
+  "verified_date": "2026-12-16"
+}

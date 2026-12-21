@@ -1,0 +1,390 @@
+{
+  "id": "us_brown",
+  "university_name": "Brown University",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "brown.edu",
+  "academic_year_checked": "2026-27 başvuru döngüsü (2027 güz girişi) ve 2026-27 mali yıl; 2027-28 ücret/COA tablosu henüz yayımlanmadı; uluslararası mali yardımda 2027 güz girişliler için IDOC talep edilirse 2025 gelir belgeleri isteniyor (kontrol: 2026-12-17).",
+  "qs_2026_overall": "#69 (QS World University Rankings 2026). Not: topuniversities.com Brown profil sayfası Aralık 2026 itibarıyla güncel QS 2027 sıralamasını #66 gösteriyor; 2026 sırası #69.",
+  "qs_2026_engineering_or_subject": "UNVERIFIED — QS by Subject 2026 (CS/mühendislik/yaşam bilimi) bu turda doğrulanmadı",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (A.B.) — Department of Computer Science",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. (Bachelor of Arts)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Brown College'a başvuruluyor: başvuruda major seçilmiyor; concentration en geç 4. dönem ortasına (genellikle 2. sınıf baharı) ASK üzerinden beyan ediliyor; her yıl danışman toplantısı yapılıyor",
+        "A.B. toplam 9 ders (sayfanın genel bakış özeti); 2024 güz ve sonrası için pathway'ler kaldırıldı; Systems, Artificial Intelligence, Theory/Algorithms ve Mathematics temel dersleri zorunlu",
+        "Sc.B. ile fark: Sc.B. 15 ders + capstone; A.B.'de capstone zorunlu değil. Çok sayıda ortak konsantrasyon mümkün (CS-Economics, CS-Applied Math, Mathematics-CS vb.)",
+        "Önkoşul dersler üniversitede tamamlanıyor (CSCI 0150/0170, CSCI 0200, matematik); AP Computer Science A/Principles kredi veya notasyon vermiyor — CSCI 0190 placement'ı yaz kursu dizisiyle (Haziran sonu) yapılıyor"
+      ],
+      "official_program_url": "https://cs.brown.edu/degrees/undergrad/concentrating-in-cs"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (Sc.B.) — Department of Computer Science",
+      "ucas_or_program_code": null,
+      "degree_type": "Sc.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Sc.B. toplam 15 ders + capstone (sayfanın genel bakış özeti; 2024 güncellemesiyle pathway'ler kaldırıldı ve Systems, AI, Theory/Algorithms, Mathematics temel dersleri eklendi — güncel toplam ders sayısı ayrıca doğrulanmadı)",
+        "Sc.B.'de capstone zorunlu; isteğe bağlı Professional Track (CPT) uluslararası öğrenciler için mevcut",
+        "Concentration beyanı ASK üzerinden elektronik başvuru + program planı ile yapılıyor; her yıl danışman toplantısı; en geç 4. dönem ortası",
+        "Ortak konsantrasyonlar (Applied Math-CS, CS-Economics vb.) mümkün; bu Sc.B. için ABET akreditasyonu yok (ABET kapsamı School of Engineering Sc.B. programlarında)"
+      ],
+      "official_program_url": "https://cs.brown.edu/degrees/undergrad/concentrating-in-cs"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering (Sc.B.) — School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "Sc.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ABET akredite Sc.B.; yapı: ilk 2 yıl disiplinlerarası mühendislik çekirdeği (ENGN 0030/0032, ENGN 0040, ENGN 0410, ENGN 0510, ENGN 0520, ENGN 0720; MATH 0190/0200; CSCI 0150/0170 + CSCI 0200; APMA 0350, APMA 1650)",
+        "3 ileri EE dersi: ENGN 1570 Linear Systems, ENGN 1620 Design of Electronic Circuits, ENGN 1630 Digital System Design + 1 ileri EE foundation (gateway) dersi + 2 üst seviye EE seçmeli (öğrenci tasarımı uzmanlaşma) + capstone design (ENGN 1000 veya ENGN 1650) + advanced science (PHYS 0790 veya PHYS 1410) + 4 onaylı H&SS dersi",
+        "6 uzmanlaşma alanı: Bioelectrical Engineering, Communication Systems, Computer Engineering, Multimedia Signal Processing, Microelectronic Systems, Solid State Electronics and Photonics; alanlar arası geçiş senior yılına kadar mümkün",
+        "Örnek planda MATH 0520 veya APMA 0360, PHYS 0790 veya PHYS 1410 yer alıyor; AP ile ders kredisi yok, yalnızca placement notasyonu var"
+      ],
+      "official_program_url": "https://engineering.brown.edu/undergraduate/concentrations/electrical-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering (Sc.B.) — School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "Sc.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ABET akredite Sc.B.; ilk 5 dönem disiplinlerarası mühendislik çekirdeği + uzmanlaşmış üst seviye ME Systems dersi + Fluid/Thermal Systems dersi + 3 üst seviye seçmeli + capstone design + advanced science + 4 H&SS dersi",
+        "Capstone seçenekleri: ENGN 1000 Projects in Engineering Design, ENGN 1930M Industrial Design, ENGN 1931D Design of Mechanical Assemblies",
+        "Odak alanları: Aerospace Applications, Biomechanics, Energy Conversion & Fluid/Thermal, Engineering Mechanics, Mechanical Systems: Dynamics/Materials/Design, Structures"
+      ],
+      "official_program_url": "https://engineering.brown.edu/undergraduate/concentrations/mechanical-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Engineering (Sc.B.) — School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "Sc.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ABET akredite Sc.B.; ilk 2 yıl ortak mühendislik çekirdeği + 7 üst seviye mühendislik dersi: termodinamik, kinetik, mekanik özellikler + 5 konu başlığından 3'ü (electronic materials, soft/polymeric materials, ceramics and composites, biomaterials, metallic materials)",
+        "+ capstone + advanced science (genellikle solid-state physics) + 4 H&SS dersi",
+        "Malzeme konuları: yarı iletkenler, polimerler, seramikler, alaşımlar, kompozitler; biyomedikal cihazlar vb.; lisans araştırma katılımı mevcut"
+      ],
+      "official_program_url": "https://engineering.brown.edu/undergraduate/concentrations/materials-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Engineering (A.B.) — School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. (Bachelor of Arts)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A.B. Engineering: 10 zorunlu ders; en az 2 ders uzmanlaşma alanından; capstone isteğe bağlı",
+        "Sc.B. programlarının aksine ABET kapsamı dışında (ABET akreditasyonu BME, Chemical, Computer, Electrical, Environmental, Materials, Mechanical Sc.B. içindir)",
+        "Concentration 2. sınıf sonunda (en geç 4. dönem ortası) seçiliyor; Engineering A.B. + RISD B.F.A. kombinasyonu endüstriyel tasarım veya mimarlık için güçlü bir hazırlık olarak resmi sayfada anılıyor"
+      ],
+      "official_program_url": "https://engineering.brown.edu/undergraduate/concentrations"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Design Engineering (Sc.B.) — School of Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "Sc.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Sc.B. in Design Engineering (A.B. yolu yok); toplam 19 zorunlu ders: 12 çekirdek ders (introduction to engineering design; 3 matematik; 1 mühendislik gateway; 1 doğa bilimi; 1 bilgisayar bilimi; ENGN 610 Systems Thinking; ENGN 620 Design Brief; 3 bilişsel/psikoloji/sosyal bilim dersi)",
+        "+ 6 derslik üst seviye pathway (en az 4'ü mühendislik) + 1 capstone/design/bağımsız çalışma",
+        "Örnek pathway'ler: Energy and Environment, Energy and Electricity, Sustainable Design, Industrial Design; disiplinler: Mechanical Engineering, Engineering Design, EE, CS/HCI, UX/UI, Product Design, Graphic Design, Organizational Psychology, Data Science"
+      ],
+      "official_program_url": "https://engineering.brown.edu/undergraduate/concentrations/design-engineering"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Brown|RISD Dual Degree (A.B./Sc.B. + B.F.A.) — Brown University & Rhode Island School of Design",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. veya Sc.B. (Brown) + B.F.A. (RISD)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Yalnızca first-year başvurusu; transfer yok; Brown ve RISD'ye ayrı ayrı başvuru + aynı 650 kelimelik BRDD denemesi her iki okula + her iki başvuruda BRDD ilgisi belirtilmeli",
+        "~15 öğrenci/yıl; Class of 2030'da 25 BRDD kabulü (Brown news); RISD portfolyosu RISD başvurusuyla zorunlu (BRDD adaylarına Visual Art supplement tavsiye ediliyor, zorunlu değil)",
+        "ED 1 Kasım (her iki okula; ED'de biri kabul ederse diğerinin sonucundan bağımsız kayıt taahhüdü; diğer okula RD başvurusu yapılabilir); RD Brown 5 Ocak, RISD 20 Ocak; kararlar Mart sonu/Nisan başı Brown RD mektubuyla; commitment 1 Mayıs",
+        "10 dönem boyunca tüm ücret ve mali yardım Brown tarifelerinden (en az 10 dönem Brown harcı); derslerin yaklaşık yarısı her iki okulda; AP/IB mezuniyeti hızlandırmıyor, RISD dağılım/placement kredisine veya Brown concentration'a sayılabiliyor",
+        "PLME ile birleştirilemiyor; RISD Architecture major'ı BRDD için uygun değil; dereceler: Brown A.B. veya Sc.B. + RISD B.F.A.; uluslararası öğrenciler başvurabiliyor (ISS vize desteği)"
+      ],
+      "official_program_url": "https://admission.brown.edu/brown-risd"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Visual Art (A.B.) — Department of Visual Art",
+      "ucas_or_program_code": null,
+      "degree_type": "A.B. (Bachelor of Arts)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Toplam 11 ders: 3 foundation dersi (Analog 2D: VISA0100 veya 0160; Digital & 4D: VISA0120, 0140 veya 0150; Spatial & 3D: VISA0130 veya 0170) + 5 üst seviye stüdyo dersi (1000+) + 3 HIAA sanat tarihi dersi (biri 20./21. yy, biri Non-Western, biri HIAA seminar; Architectural Practice HIAA sayılmıyor)",
+        "8 stüdyo dersinin 6'sı Brown VA'dan olmalı; en az 3 üst seviye stüdyo dersi Brown VA'da; en fazla 1 ISP/GISP sayılıyor; seçili RISD stüdyo/sanat tarihi dersleri bazı gereksinimlere sayılabiliyor",
+        "Senior thesis sergisi/capstone (kredi dışı, genellikle 7. veya 8. dönem); concentration beyanı 4. dönem sonuna kadar; tüm VISA dersleri S/NC değerlendiriliyor; medya: resim, heykel, baskı, çizim, fotoğraf, dijital görüntüleme"
+      ],
+      "official_program_url": "https://visualart.brown.edu/undergraduate-program/concentration-requirements"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (Sc.B.) — School of Engineering & Division of Biology and Medicine",
+      "ucas_or_program_code": null,
+      "degree_type": "Sc.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ABET akredite Sc.B.; Division of Biology and Medicine + School of Engineering ortak yönetimi (Center for Biomedical Engineering); ilk 4 dönem disiplinlerarası BME çekirdeği (daha fazla biyoloji/kimya, farklı matematik odağı)",
+        "4 zorunlu üst seviye mühendislik dersi + 3 BME seçmeli + 2 dönemlik capstone ENGN 1930L Biomedical Engineering Design and Innovation + 4 onaylı H&SS dersi",
+        "Örnek dersler: ENGN 0030/0032, ENGN 0040, ENGN 0510 (veya PHP 2510), CHEM 0330/0350, MATH 0190/0200, APMA 0350, APMA 1650 (veya ENGN 0520), ENGN 1490 Biomaterials, ENGN 0720, BIOL 0800, ENGN 0810, ENGN 1230, ENGN 1110, ENGN 1210 Biomechanics"
+      ],
+      "official_program_url": "https://engineering.brown.edu/undergraduate/concentrations/biomedical-engineering"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry and Molecular Biology (Sc.B.) — Departments of Chemistry and Molecular Biology, Cell Biology & Biochemistry",
+      "ucas_or_program_code": null,
+      "degree_type": "Sc.B. (Bachelor of Science)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Sc.B. (CIP 26.0202); Kimya Bölümü ve MCB Bölümü ortak; eğitim matematik, fizik, kimya ve biyoloji temeliyle başlıyor",
+        "Programın ana bileşeni: Chemistry ve Division of Biology and Medicine fakültelerinden bir sponsorla fakülte laboratuvarında bir yıl uygulamalı araştırma",
+        "Nörobilim, gelişim biyolojisi, immünoloji, farmakoloji ve sentetik biyoloji gibi alanlara açılan biyokimya araştırma yolları; mühendislik, jeoloji ve bilgisayar bilimi dersleri de faydalı",
+        "MCB bölümünün diğer lisans yolu: Biology A.B./Sc.B. (Sc.B.'de Cell and Molecular Biology tematik track)"
+      ],
+      "official_program_url": "https://www.brown.edu/undergraduate-programs/biochemistry-and-molecular-biology-scb"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": true,
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": false,
+    "minimum_gpa_percent": "Resmi sayfalarda sayısal bir GPA/taban not yüzdesi yayımlanmıyor; başvuru bütünsel değerlendiriliyor. Kabul edilen sınıfın %97'si lise sınıfının ilk %10'unda (admission by the numbers).",
+    "details": "Türkiye'deki Robert Kolej dahil tüm liselerden mezun öğrenciler aynı first-year başvuru sürecini izliyor; ayrı ülke kotası yok. Uluslararası öğrenciler öğrenci topluluğunun yaklaşık %14-15'i (resmi sayfalar %14 ve ~%15 diyor). Uluslararası diploma/A-level/IB dersleri kabul sonrası yerleştirme kredisi sağlayabiliyor; ilk yıldan sonra advanced standing vaka bazında mümkün; AS/O-level kredi yok. Değerlendirmede okulun gönderdiği tahmini notlar (predicted grades) dikkate alınıyor; nihai sonuçlar tahminlerle uyuşmazsa kabul geri alınabilir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional — Brown kabul için AP istemiyor; SAT/ACT zorunlu. AP skorları ders kredisi değil, yalnızca placement notation (0.0 kredi) sağlıyor",
+    "min_ap_count": "Kabulde AP kotası yok. AP kredisi mezuniyet kredisine sayılmıyor: mezuniyet için en az 30 ders kredisi + 8 dönem tam zamanlı kayıt + 2 WRIT onaylı ders + en az 1 concentration şartı var; AP bunları azaltmıyor.",
+    "min_ap_scores": "Tablo (2026): Biyoloji 4/5 → BIOL 0200 notation; Calculus AB 4/5 → MATH 0090; BC 4/5 → MATH 0090 + 0100; BC 3 → MATH 0090; Kimya 4/5 → CHEM 0330'a placement (placement sınavı olmadan; CHEM 0330 tamamlanınca AP Kimya ≥3 ile geriye dönük CHEM 0100 notation); Fizik: Physics 1 ve 2'den 5 veya Physics C Mechanics'ten 5 veya C Mechanics 4 + C E&M 5 + Brown'da bir fizik dersi tamamlama → geriye dönük PHYS 0030 notation; Ekonomi: Micro ve Macro'nun ikisinden 4/5 → ECON 0110 notation; Fransızca 4 → FREN 0400, 5 → FREN 0500; Almanca 4/5 → GRMN 0400; İtalyanca 4 → ITAL 0300, 5 → ITAL 0400; Latin 4/5 + bir 1000 seviye LATN (B veya üstü) → unassigned LATN notation; İspanyolca 4/5 + HISP 0500/0600/0650/0700 → unassigned HISP notation; Çevre Bilimi 5 → ENVS 0490; Art History 5 + bir 1000 seviye HIAA → unassigned HIST notation; US/European/World History 5 + bir 1000 seviye HIST → unassigned HIST notation (History concentration için değil). Bilgisayar Bilimi: kredi/placement/notation yok.",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu AP yok. Faydalı notasyonlar: Calculus BC 4/5 → MATH 0090 + 0100 (BC 3 → MATH 0090); Calculus AB 4/5 → MATH 0090. Bilgisayar Bilimi AP'leri (CS A, CS Principles) kredi, placement veya notation vermiyor; CSCI 0190 placement yaz kursu dizisiyle (Haziran sonu) yapılıyor",
+        "Fizik notasyonu için Physics 1 ve 2'den 5 veya Physics C Mechanics 5 veya C Mechanics 4 + C E&M 5 + Brown'da bir fizik dersi tamamlama şartı; Kimya 4/5 → CHEM 0330 placement; İngilizce AP notasyonu yok"
+      ],
+      "core_engineering": [
+        "Zorunlu AP yok. En değerli: Calculus BC 4/5 → MATH 0090 + 0100; AB 4/5 → MATH 0090; Kimya 4/5 → CHEM 0330 placement (placement sınavı olmadan; ders kredisi değil); Physics 1+2 5 veya Physics C Mechanics 5 (veya C Mech 4 + C E&M 5) + Brown'da bir fizik dersi → PHYS 0030 notasyonu",
+        "Bilgisayar Bilimi AP'leri notasyon vermiyor; örnek program CSCI 0150/0170 ve CSCI 0200 ile başlıyor — CS'de AP ile ders atlamak yok; İngilizce/İstatistik AP notasyonu yok; Mechanical/Materials/EE için advanced science dersleri (PHYS 0790/1410 vb.) üniversitede alınır"
+      ],
+      "design_3d_modeling": [
+        "Zorunlu AP yok. Sanat/notasyon: AP Art & Design / Drawing notasyon vermiyor; Visual Art A.B. portfolyo işi değil, 11 derslik stüdyo + HIAA müfredatı (SlideRoom portfolyosu isteğe bağlı ek). Calculus BC 4/5 → MATH 0090 + 0100 Design Engineering'in 3 matematik dersinden biri için faydalı",
+        "Fizik 0030 notasyonu koşullu (yukarıdaki Physics kombinasyonları + Brown'da bir fizik dersi); Kimya 4/5 → CHEM 0330 placement; Psikoloji AP'si notasyon vermiyor — Design Engineering'in 3 bilişsel/psikoloji/sosyal bilim dersi üniversitede alınır"
+      ],
+      "biomedical_bioeng": [
+        "Zorunlu AP yok. Kimya 4/5 → CHEM 0330 placement (placement sınavı olmadan; BME çekirdeğinin kimya dersi için kritik notasyon; ders kredisi değil); Biyoloji 4/5 → BIOL 0200 notasyonu; Calculus BC 4/5 → MATH 0090 + 0100; Physics 0030 koşullu notasyon",
+        "BME programında AP ile ders kredisi yok; BIOL 0800, ENGN 1490, ENGN 1230 gibi dersler üniversitede alınır; İstatistik AP'si notasyon vermiyor (APMA 1650 üniversitede)"
+      ],
+      "molecular_compbio": [
+        "Zorunlu AP yok. Kimya 4/5 → CHEM 0330 placement (placement sınavı olmadan); Biyoloji 4/5 → BIOL 0200 notasyonu; Calculus BC 4/5 → MATH 0090 + 0100; Physics 0030 koşullu notasyon",
+        "AP kredisi mezuniyet kredisine sayılmıyor; Biyokimya-Moleküler Biyoloji araştırma yılı ve ileri kimya/biyoloji dersleri üniversitede; İstatistik AP notasyonu yok"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research: tabloda yok, sayılmıyor",
+      "AP Precalculus: kredi/placement/notation yok",
+      "AP Computer Science A ve AP Computer Science Principles: kredi, placement veya notation yok (CSCI 0190 yaz kursu dizisi)",
+      "AP English (Language/Literature): notasyon yok",
+      "AP Statistics, AP Psychology, AP Music Theory: notasyon yok",
+      "AP Chinese, Japanese, Government/Politics, Human Geography: notasyon yok",
+      "AP Art & Design / Drawing, AP African American Studies: notasyon yok"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Resmi sayfa: “Brown University does not award course credit for AP scores.” Nitelikli skorlar 0.0 kredili placement credit/notation sağlıyor — ders yerleştirme ve bazı concentration gereksinimlerine sayılabiliyor, ancak 30 ders kredilik mezuniyet kredisine sayılmıyor. Departmanlar karar veriyor; öğrenci ilk dönemin add deadline'ına kadar Registrar üzerinden notation'dan vazgeçebiliyor; notation eşdeğer derse kaydı engelliyor; alt seviye ders alınır veya ders kalınırsa kaybediliyor."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT veya ACT ZORUNLU — 2024-25 başvuru döngüsünden itibaren first-year adayları için (uluslararasılar dahil); minimum skor yok; superscore SAT veya ACT kabul ediliyor; SAT Essay ve ACT Writing tamamen opsiyonel; ACT Science ilkbahar 2025'ten itibaren opsiyonel; self-report Common App/Applicant Portal üzerinden kabul ediliyor; kabul edilip kayıt yapanlar resmi skor göndermeli; SAT kodu 3094, ACT kodu 3800, TOEFL kodu 3094; İngilizce yeterlilik sınavları SAT/ACT yerine geçmiyor.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Özel giriş sınavı yok — SAT veya ACT zorunlu; AP/IB opsiyonel ek skor",
+        "modules_or_topics": "Brown kendi giriş sınavını uygulamıyor; SAT (dijital; Math + Evidence-Based Reading and Writing) veya ACT (composite with or without Science) dışında subject test şartı yok. Kabul edilen sınıfın middle 50% aralığı: SAT 1470-1550, ACT 34-36. Superscore kabul ediliyor.",
+        "test_dates": "First-year: ED için son Ekim test tarihi, RD için son Aralık test tarihi; destekleyici materyaller takip eden hafta içinde ulaşabilir (application checklist).",
+        "applies_to_programs": "Tüm first-year adayları (uluslararasılar dahil); transfer adayları için de benzer SAT/ACT şartı geçerli (checklist)."
+      }
+    ],
+    "interview_required": "Hayır; mülakat zorunlu değil. Brown'un resmi first-year gereksinim listesinde mülakat yok. İsteğe bağlı 90 saniyelik video tanıtımı (Applicant Portal, Glimpse veya uluslararasılar için InitialView) ve isteğe bağlı tek ek öneri mektubu var."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Anadili İngilizce olmayan, evde İngilizce konuşulmayan veya ortaokul/lise boyunca İngilizce öğretim dili görmeyen uluslararası adaylara EPT 'highly recommended': TOEFL iBT (Ocak 2026 öncesi 105; Ocak 2026 ve sonrası 5.5), IELTS 8.0, Duolingo İngilizce 130, PTE 75, Cambridge C1 Advanced/C2 Proficiency 191. MyBest skorları kabul edilmiyor; süresi dolmuş raporlar kabul edilmiyor/muafiyet yok (yeni test gerekli). EPT, SAT/ACT yerine geçmiyor; resmi skor raporları kabul edilip kayıt yapanlar için gerekli (2027 güz girişliler için Mayıs 2027'ye kadar).",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": "Yerel dil şartı yok; Brown'da İngilizce dışında bir ders alma zorunluluğu yok (Open Curriculum; dağılım/genel eğitim çekirdeği yok).",
+    "notes": "Robert Kolej: İngilizce, öğrencinin ana dili olmasa bile tüm ortaöğretim boyunca eğitim dili olduğundan Brown'un EPT 'highly recommended' koşulu karşılanmıyor → İngilizce sınavı şart değil/beklenmiyor. Yine de skor göndermek isteyenler için TOEFL kodu 3094. Brown lisans öğrencilerine ESL veya provisional admission sunmuyor; İngilizce yeterliliği kabulden önce sağlanmalı."
+  },
+  "application_process": {
+    "portal": "Common Application (Brown Member section dahil); QuestBridge Application kabul ediliyor (QuestBridge üzerinden başvuranlar).",
+    "deadlines": [
+      {
+        "round": "Early Decision (ED) — binding",
+        "date": "1 Kasım 2026 23:59 (yerel saat)",
+        "note": "Karar Aralık ortası. Bağlayıcı: kabul edilirse mutlaka kayıt; ED Agreement (Common App; aday + veli + okul danışmanı imzalı). ED adayı başka bir okula ED/REA/SCEA başvuramaz; kabul edilirse diğer tüm başvuruları (açık EA/rolling dahil) geri çekmeli. ED'liler ilk çeyrek/trimester notlarını göndermeli. Red → aynı yıl RD başvurusu yapılamaz; defer → RD havuzuna geçer. Test: ED için son Ekim test tarihi. Uluslararası mali yardım için CSS Profile son tarihi 2 Kasım 2026."
+      },
+      {
+        "round": "Regular Decision (RD)",
+        "date": "5 Ocak 2027 23:59 (yerel saat)",
+        "note": "Karar Mart sonu/Nisan başı (Class of 2030 kararları 26 Mart 2026'da açıklandı); yanıt/commitment 1 Mayıs. Test: RD için son Aralık test tarihi. Uluslararası mali yardım için CSS Profile son tarihi 1 Şubat 2027."
+      },
+      {
+        "round": "Midyear Report",
+        "date": "27 Şubat 2027 (veya en kısa sürede)",
+        "note": "Ara dönem notlarını içeren Midyear Report; destekleyici belgeler başvuru son tarihinden sonraki hafta içinde ulaşabilir."
+      },
+      {
+        "round": "Final Report",
+        "date": "30 Haziran 2027 (kayıt yapanlar için)",
+        "note": "Kayıt yapan öğrencilerin final transkripti/Final Report'u 30 Haziran'a kadar gönderilmeli."
+      }
+    ],
+    "reference_letters_count": "1 okul danışmanı değerlendirmesi (School Report'tan ayrı) + 2 öğretmen değerlendirmesi (fen, sosyal bilimler, matematik, dünya dili veya İngilizce gibi temel akademik derslerden). B.S. ve PLME adayları için önerilerden en az biri matematik veya fen öğretmeninden olmalı. İsteğe bağlı 1 ek öneri (Common App üzerinden veya doğrudan documents@brown.edu'a PDF olarak).",
+    "essays_or_personal_statement": "Common App kişisel makalesi + Brown'a özel 4 deneme (2026-27): (1) Paxson'ın 2025 Convocation konuşmasındaki karakterlerden yola çıkarak Open Curriculum'a yaklaşımın (150-250 kelime); (2) büyümenin bir yönü seni nasıl ilham etti/zorladı ve bu Brown topluluğuna nasıl bir katkı sağlayabilir (150-250); (3) herhangi bir konuda ders verecek olsan neyi öğretirdin (100-150); (4) sana neşe veren bir şey (100-150). PLME: 3 ek deneme (Neden tıp? 250; Neden PLME? 250; tıp dışında kendinle ilgili bir şey 250). BRDD: 1 ek deneme (650 kelime sınırı; aynı deneme Brown ve RISD'ye).",
+    "portfolio_or_maker_supplement": "Sanat/müzik portfolyosu isteğe bağlı: Common App içindeki SlideRoom üzerinden; son tarih ED ve QuestBridge için 4 Kasım 23:59 EST, RD için 7 Ocak 23:59 EST (SlideRoom hesabı bu tarihe kadar açılmış ve portfolyo başlatılmış olmalı). Dans ve Tiyatro için portfolyo/audition gerekmiyor ve değerlendirilmiyor. İleri düzey akademik makale/araştırma Applicant Portal'da Academic Paper/Research kategorisine yüklenebiliyor. İsteğe bağlı 90 saniyelik video tanıtımı (Portal, Glimpse veya InitialView; ED/QuestBridge 4 Kasım, RD 7 Ocak). YouTube linki/çevrimiçi varlık Common App Brown bölümünde paylaşılabiliyor. Ödül sertifikası koleksiyonu gönderilmemeli.",
+    "required_documents_checklist": [
+      "Common Application + Brown University Questions (Brown Member section)",
+      "Okul resmi tarafından gönderilen transkript (school official)",
+      "School Report",
+      "Counselor Recommendation (School Report'tan ayrı)",
+      "2 öğretmen değerlendirmesi (temel akademik dersler; B.S. ve PLME için en az biri matematik/fen öğretmeni)",
+      "ED Agreement (yalnızca ED adayları; aday, veli ve okul danışmanı imzalı)",
+      "Midyear Report (27 Şubat veya en kısa sürede)",
+      "Final Report (kayıt yapanlar için 30 Haziran)",
+      "Resmi SAT veya ACT skorları (kabul edilip kayıt olanlar; başvuruda self-report yeterli)",
+      "Resmi İngilizce yeterlilik skoru (şart olanlar için; 2027 güz kayıtları için Mayıs 2027'ye kadar)",
+      "Uluslararası mali yardım için CSS Profile (ED 2 Kasım 2026 / RD 1 Şubat 2027) + yalnızca talep edilirse IDOC belgeleri",
+      "PLME için 3 ek deneme; BRDD için hem Brown hem RISD başvurusu + 650 kelimelik BRDD denemesi; sanat/müzik için opsiyonel SlideRoom portfolyosu",
+      "Başvuru ücreti 80 USD (non-refundable) veya ücret muafiyeti (FRPL/TRIO/toplum kuruluşu/STARS@Brown için otomatik Brown muafiyeti; College Board/NACAC muafiyeti veya danışman mektubu documents@brown.edu)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-27: harç 74.568 USD + ücretler 3.084 USD (ilk defa gelenler için 100 USD academic record fee dahil); yurt 10.710 USD; yemek 8.754 USD; doğrudan giderler 97.116 USD; kişisel/çeşitli giderler 2.878 USD; toplam doğrudan + dolaylı 99.994 USD (ulaşım ödeneği ev adresine göre ayrıca ekleniyor). 2027-28 ücret/COA henüz yayımlanmadı.",
+    "annual_tuition_eu": "ABD/AB ayrımı yok: aynı liste fiyatı ve aynı need-based yardım havuzu.",
+    "estimated_annual_living_cost": "Yurt 10.710 + yemek 8.754 + kişisel 2.878 = 22.342 USD (2026-27, ulaşım hariç). Kitap/ders materyali resmi COA'da yok: BCMS (Book/Course Materials Support) yardım alan öğrencilerin zorunlu tüm kitaplarını/ders materyallerini karşılıyor; BCMS dışı öğrenciler için standart 1.300 USD ödenek. Sağlık sigortası COA'ya dahil değil; muafiyet yoksa ekleniyor (Health Insurance Scholarship var). Kampüs içi/dışı konut için aynı ödenek.",
+    "visa_blocked_account_or_proof": "UNVERIFIED — Brown'un I-20 için sabit bloke hesap veya sayısal kanıt tutarı resmi sayfalarda doğrulanmadı; uluslararası adaylardan kabul sonrası I-20 için finansal kanıt isteniyor (tutar bu turda açılmadı).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Brown Financial Aid — need-based (need-blind uluslararası first-year kabul; Brown Promise)",
+        "coverage": "Need-blind kabul (Class of 2029'dan itibaren uluslararası first-year adaylar dahil; transferler ve Ekim 2024 öncesi kabul alanlar need-aware) ve %100 demonstrated need karşılığı; Brown Promise: tüm lisans yardım paketlerinde kredi (loan) yok. Yıllık geliri 125.000 USD veya altında ve tipik varlıklara sahip aileler için yalnızca harç karşılığı burs; geliri 60.000 USD altında ve varlıkları 100.000 USD altında aileler için harç + ücret + yurt + yemek karşılığı burs; geliri 60.000 USD altındaki ailelerin çoğu için veli katkısı 0 USD (yaz kazancı beklentisi 1.000 USD azaltılarak bursla telafi ediliyor). Yardım burs + Work-Study/Campus Employment içeriyor.",
+        "criteria": "Mali ihtiyaç: CSS Profile (uluslararasılar için zorunlu), IDOC talep edilirse vergi belgeleri; ana ikametgah ev öz sermayesi 2022-23'ten beri varlık hesabında değil, emeklilik varlıkları hariç. Incoming Class of 2030'un %51'i need-based burs/hibe aldı. Merit aid duyurulmuyor.",
+        "deadline": "ED: CSS Profile 2 Kasım 2026; RD: CSS Profile 1 Şubat 2027. CSS Profile ücret muafiyeti Brown tarafından sağlanmıyor; ISFAA ve kağıt CSS kabul edilmiyor. 2027 güz girişi için IDOC istenirse 2025 vergi beyannamesi (veya non-filer statement) + vergi beyanı yoksa 2024 işveren gelir yazısı."
+      }
+    ],
+    "need_blind_for_internationals": true
+  },
+  "masters_bridge_note": "Lisans İngilizce; yerel dil köprüsü gerekmiyor. Brown lisansüstü köprüleri: Brown Graduate School (Sc.M./Ph.D.), Warren Alpert Medical School (PLME üzerinden 8 yıllık lisans + tıp; PLME dışındaki 3+4 vb. hızlandırılmış yol bu turda doğrulanmadı), School of Engineering yüksek lisans programları ve diğer profesyonel okullar. Brown içi ortak lisansüstü rotalar bu turda açılmadı. BRDD: Brown A.B./Sc.B. + RISD B.F.A. 5 yıllık ortak derece; Engineering A.B. + RISD B.F.A. kombinasyonu endüstriyel tasarım veya mimarlık için güçlü hazırlık olarak resmi sayfada anılıyor. Lisansüstü kabuller bu dosyanın kapsamı dışında.",
+  "fit_by_field": {
+    "cs_software": "Computer Science A.B. (9 ders) ve Sc.B. (15 ders + capstone); 2024'ten itibaren pathway yok, Systems + AI + Theory/Algorithms + Mathematics temel dersleri zorunlu. Sc.B. için capstone; isteğe bağlı Professional Track (CPT) uluslararasılar için. Başvuruda major seçilmiyor; concentration 4. dönem ortasına kadar ASK üzerinden beyan ediliyor. Komşu seçenekler: Computer Engineering Sc.B. (ABET), Applied Math-CS, CS-Economics ortak konsantrasyonları; 2024 güncellemesi sonrası CS güçlü.",
+    "core_engineering": "ABET Sc.B.: Biomedical, Chemical, Computer, Electrical, Environmental, Materials, Mechanical. Electrical Engineering Sc.B.: 2 yıl ortak mühendislik çekirdeği + ENGN 1570, 1620, 1630 + 1 gateway + 2 üst seçmeli + capstone + advanced science + 4 H&SS; 6 uzmanlaşma alanı. Mechanical Engineering Sc.B.: 5 dönem ortak çekirdek + ME Systems + Fluid/Thermal Systems + 3 üst seçmeli + capstone (ENGN 1000/1930M/1931D) + advanced science + 4 H&SS. Materials Engineering Sc.B.: 7 üst ders (termodinamik, kinetik, mekanik özellikler + 5 konudan 3'ü) + capstone + solid-state fiziği + 4 H&SS. Engineering A.B. (10 ders, en az 2 özel, opsiyonel capstone) mühendislikte liberal arts esnekliği.",
+    "design_3d_modeling": "Design Engineering Sc.B. (19 ders: 12 çekirdek — 3 matematik, 1 mühendislik gateway, 1 fen, 1 CS, ENGN 610 Systems Thinking, ENGN 620 Design Brief, 3 bilişsel/psikoloji/sosyal bilim — + 6 derslik üst pathway (4'ü mühendislik) + 1 capstone/design/bağımsız çalışma; Industrial Design, Sustainable Design, Energy and Environment gibi pathway'ler). Brown|RISD Dual Degree: 5 yıl, A.B./Sc.B. + B.F.A., ~15 öğrenci/yıl; Brown ve RISD'ye ayrı başvuru + aynı 650 kelimelik deneme; Class of 2030'da 25 BRDD kabulü. Visual Art A.B. (11 ders: 3 foundation + 5 üst stüdyo + 3 HIAA; RISD dersleri saydırılabilir; senior thesis sergisi). Engineering A.B. + RISD B.F.A. endüstriyel tasarım/mimarlık için güçlü.",
+    "biomedical_bioeng": "Biomedical Engineering Sc.B. (ABET; Division of Biology and Medicine + School of Engineering ortak, Center for Biomedical Engineering): ilk 4 dönem disiplinlerarası BME çekirdeği (fen/kimya ağırlıklı, farklı matematik), 4 zorunlu üst mühendislik dersi, 3 BME seçmeli, 2 dönemlik capstone ENGN 1930L Biomedical Engineering Design and Innovation, 4 H&SS; örnek dersler ENGN 1490 Biomaterials, ENGN 1230, ENGN 1210 Biomechanics, BIOL 0800. PLME 8 yıllık tıp programı (Class of 2030'da 64 kabul; 3 ek deneme) ve Biyokimya-Moleküler Biyoloji komşu rota.",
+    "molecular_compbio": "Biochemistry and Molecular Biology Sc.B. (Kimya + MCB ortak; CIP 26.0202): matematik, fizik, kimya, biyoloji temeli + fakülte sponsorluğunda bir yıl uygulamalı araştırma (Chemistry ve Division of Biology and Medicine fakülteleri). MCB bölümü ayrıca Biology A.B./Sc.B. (Sc.B.'de Cell and Molecular Biology tematik track) sunuyor. Biyomedikal BME Sc.B. ve PLME (8 yıl) tıp/biyoteknoloji rotaları."
+  },
+  "general_notes": {
+    "advantages": [
+      "Need-blind kabul + uluslararasılar dahil %100 demonstrated need (Class of 2029'dan itibaren uluslararası first-year adaylar; transferler need-aware) ve Brown Promise: kredi yok",
+      "Gelir 125.000 USD ve altı + tipik varlıklarla yalnızca harç bursu; gelir 60.000 USD altı ve varlık 100.000 USD altı için harç + ücret + yurt + yemek bursu; 60.000 USD altı gelirli ailelerin çoğu için veli katkısı 0",
+      "Open Curriculum: genel eğitim/dağılım çekirdeği yok; öğrenci kendi concentration'ını ve ders planını tasarlıyor; 30 ders kredisi + 8 dönem + 2 WRIT dersi + en az 1 concentration",
+      "SAT/ACT zorunlu ve test skorları güçlü (kabul edilen sınıf middle 50%: SAT 1470-1550, ACT 34-36); İngilizce öğretim dili tüm ortaöğretim boyunca İngilizce olan Robert Kolej öğrencileri EPT şartından muaf tutuluyor",
+      "Mühendislikte ABET Sc.B. (BME, Chemical, Computer, Electrical, Environmental, Materials, Mechanical) + Design Engineering Sc.B. (19 ders) + Engineering A.B. (10 ders) ve Brown|RISD 5 yıllık ortak derece (A.B./Sc.B. + B.F.A.)",
+      "Visual Art A.B. RISD'den seçmeli ders saydırabiliyor; Biochemistry and Molecular Biology Sc.B. bir yıl fakülte laboratuvarı araştırması içeriyor; PLME 8 yıllık tıp köprüsü (Class of 2030'da 64 PLME, 25 BRDD kabulü)",
+      "2026-27 doğrudan maliyet 97.116 USD; BCMS yardım alan öğrencilerin tüm zorunlu kitap/ders materyallerini karşılıyor (COA'da kitap kalemi yok)"
+    ],
+    "risks_and_traps": [
+      "Brown'da AP ders kredisi vermiyor: yalnızca 0.0 kredili placement notation; 30 ders kredisi/mezuniyet veya erken mezuniyet için AP kullanılamıyor; Bilgisayar Bilimi, İngilizce, İstatistik, Psikoloji, Müzik Teorisi, AP Seminar/Research için notasyon yok. Kimya 4/5 yalnızca CHEM 0330'a placement sağlıyor; ders kredisi değil.",
+      "ED bağlayıcı: kabul edilirse mutlaka kayıt; başka okula ED/REA/SCEA başvurusu yasak (Yale SCEA, Princeton SCEA, Harvard REA dahil); kabul alan diğer tüm başvuruları geri çekmeli (açık EA/rolling dahil); red alan aynı yıl RD'ye başvuramaz",
+      "CSS Profile uluslararası mali yardım için zorunlu ve Brown ücret muafiyeti sağlamıyor; ISFAA ve kağıt CSS kabul edilmiyor; IDOC her aileden istenmiyor, istenirse 2025 vergi beyannamesi/non-filer + gerekirse 2024 işveren gelir yazısı; ED'de CSS 2 Kasım 2026, RD 1 Şubat 2027",
+      "Mülakat yok; isteğe bağlı 90 saniyelik video ve sanat/müzik SlideRoom portfolyosu ED/QuestBridge 4 Kasım, RD 7 Ocak — bu tarihler başvuru tarihlerinden (ED 1 Kasım, RD 5 Ocak) farklı; SlideRoom hesabı son tarihe kadar açılmış ve portfolyo başlatılmış olmalı",
+      "Robert Kolej için İngilizce sınavı şart değil (İngilizce tüm ortaöğretim boyunca öğretim dili); ancak bu koşul sağlanmazsa minimumlar yüksek: TOEFL 105 (Ocak 2026 sonrası yeni format 5.5), IELTS 8.0, Duolingo 130, PTE 75, Cambridge 191",
+      "BRDD: Brown ve RISD'ye ayrı ayrı başvuru + aynı 650 kelimelik BRDD denemesi her iki okula; yalnızca first-year; PLME ile birleştirilemiyor; RISD Architecture major'ı yok; transfer yok; ücret 10 dönem Brown tarifesinden; AP/IB mezuniyeti hızlandırmıyor",
+      "COA'da kitap/ders materyali yok (BCMS yardım alan öğrenciler için karşılıyor); sağlık sigortası dahil değil (muafiyet yoksa eklenir); ulaşım ev adresine göre ekleniyor; 2027-28 rakamları henüz yayımlanmadı",
+      "Uluslararası diploma/A-level/IB tahmini notlarla değerlendirme: sonuçlar tahminle uyuşmazsa kabul geri alınabilir; advanced standing ilk yıldan sonra ve vaka bazında; AS/O-level kredi yok",
+      "Mali yardımda IDOC her aileye istenmiyor: eksik belge göndermek yerine portal bildirimi takip edilmeli. CSS Profile başvurusu ED'de başvurudan bir gün sonra (2 Kasım), RD'de bir ay sonra (1 Şubat) kapanıyor",
+      "Kabul istatistikleri kaynaklara göre farklı: Brown news Class of 2030 için 47.937 başvuru, 2.564 kabul (%5,35; 890 ED + 1.674 RD) veriyor; admission by the numbers sayfası 47.944 başvuru, 2.688 kabul, %5,6, 890 ED, 1.742 first-year gösteriyor (sayfada yıl belirtsiz; muhtemelen farklı veri seti). RK için hedef aralık SAT 1470-1550 / ACT 34-36."
+    ],
+    "rk_l11_l12_course_advice": "5 alan dengesi: (1) SAT veya ACT Brown'da ZORUNLU (2024-25'ten beri); hedef SAT 1470-1550 / ACT 34-36 bandı; SAT kodu 3094, ACT kodu 3800. (2) AP notasyonları: Calculus BC 5 → MATH 0090 + 0100; AB 5 → 0090; Chemistry 5 → CHEM 0330 placement (kredi yok); Biology 5 → BIOL 0200; Physics C ile 0030 notasyonu koşullu (Brown'da bir fizik dersi tamamlama şartı; Physics 1+2'den 5 veya C Mechanics 5 veya C Mech 4 + C E&M 5). AP Bilgisayar Bilimi, İstatistik, İngilizce, Psikoloji notasyon vermiyor; Ekonomi yalnızca Micro + Macro 4/5 → ECON 0110; AP Seminar/Research sayılmıyor. (3) L10-L11 AP Chemistry (haftada 5 saat) ve AP Seminar (haftada 2 saat) ders yükü: AP Chemistry'den 5, CHEM 0330'a placement ve kimya ağırlıklı BME/Biokimya için ileri kanıt; AP Seminar araştırma/akademik yazma kanıtı ama Brown'da kredisi yok; asıl odak 4 zorunlu deneme + PLME/BRDD ek denemeleri. (4) CS/mühendislik için Calculus BC + Physics C + Kimya; Design Engineering için portfolyo yerine ENGN 610 Systems Thinking / ENGN 620 Design Brief'e hazırlık ve tasarım odaklı projeler; görsel sanat için SlideRoom (ED 4 Kasım / RD 7 Ocak) ve isteğe bağlı 90 saniyelik video. (5) Tutarlı hikaye: Open Curriculum'da kendi yolunu çizen, CS veya BME + tasarım/sanat kesişimi (CS + Visual Art komşu ikili; BRDD için Brown ve RISD'ye ayrı başvuru + 650 kelimelik aynı deneme)."
+  },
+  "verification_gaps": [
+    "2027-28 (2027 güz girişi) tuition/COA tablosu Brown tarafından henüz yayımlanmadı; 2026-27 rakamları kullanıldı (harç 74.568 + ücret 3.084 + yurt 10.710 + yemek 8.754 = doğrudan 97.116; + kişisel 2.878 = 99.994 USD, ulaşım hariç). admission.brown.edu/tuition-aid sayfası hâlâ 2025-2026 ücret bağlantısı gösteriyor (güncellenmemiş).",
+    "Brown'ın ABD vatandaşı/PR adaylar için mali yardım formları (FAFSA + CSS Profile kombinasyonu) ve son tarihleri bu turda açılmadı; uluslararası adaylar için CSS Profile zorunlu, FAFSA'nın uluslararasılar için geçersiz olduğu ayrıca doğrulanmadı.",
+    "Open Curriculum'ın 'Explore the Open Curriculum' alt sayfası bu turda yüklenemedi (fetch hatası); genel çerçeve college.brown.edu/design-your-education ana sayfası ve concentration beyanı sayfasıyla doğrulandı (dağılım/genel eğitim çekirdeği yok; en az bir concentration; 30 ders kredisi, 8 dönem, 2 WRIT dersi).",
+    "Brown'da mülakat politikası (alumni interview vb.) resmi sayfalarda doğrulanmadı; yalnızca isteğe bağlı 90 saniyelik video tanıtımı (Portal/Glimpse/InitialView) doğrulandı.",
+    "Brown'ın 2024 sonrası (Fall 2024+) CS konsantrasyonu toplam ders sayısı: sayfanın genel bakış bölümü A.B. 9 / Sc.B. 15 ders + Sc.B. capstone diyor; 2024 güncellemesiyle pathway'ler kaldırılıp Systems, AI, Theory/Algorithms ve Mathematics temel dersleri eklendi — güncel toplam ders sayısı ayrıca doğrulanmadı.",
+    "PLME (Program in Liberal Medical Education, 8 yıl) dışındaki Chemical/Environmental/Computer Engineering ve Engineering Physics gibi konsantrasyonların ayrıntılı müfredat sayfaları bu turda açılmadı; yalnızca konsantrasyon listesi ve ABET kapsamı doğrulandı.",
+    "Brown'ın QS by Subject 2026 (CS/mühendislik/yaşam bilimi) sıralaması doğrulanmadı; QS 2026 genel sıra #69 üçüncü taraf QS 2026 listesinden, QS 2027 #66 topuniversities profilinden alındı.",
+    "IB/A-level/ulusal diploma ile advanced standing (ileri sınıf) kuralları yalnızca uluslararası SSS genel ifadesiyle doğrulandı (kabul sonrası, ilk yıldan sonra vaka bazında; AS/O-level kredi yok); ders bazlı IB/A-level kredi tablosu açılmadı.",
+    "Brown-RISD Dual Degree: RISD'nin BRDD için ayrı başvuru ücreti/portfolyo gereklilikleri ve 2027-28 tarihleri bu turda RISD sayfasından doğrulandı; ~15 öğrenci/yıl bilgisi resmi bilgi sayfası kaynaklı; Class of 2030'da 25 BRDD kabulü (Brown news) ve 856 başvuru/20 kayıt (admission numbers) farklı yıllara ait olabilir — tablodaki '856 applicants, 20 enrolled' yılı sayfada belirtilmemiş.",
+    "AP notasyon tablosu 2026 tablosudur; her ders için departman onayı ve dönemlik değişiklik olabileceği resmi sayfada belirtiliyor; AP Precalculus, AP Computer Science, AP Statistics vb. için notasyon yok.",
+    "CSS Profile/IDOC servis kesintisi: Aralık 2026 itibarıyla Brown finaid sayfalarında erişim sorunları görüldü (bazı sayfalar fetch ile yüklenemedi, tarayıcıyla açıldı); resmi sistem kesintisi teyit edilmedi.",
+    "Brown'ın 2027-28 başvuru döngüsü essay soruları ve son tarihleri how-apply sayfasında 2026-27 döngüsü için doğrulandı; 2027-28 için değişiklik olup olmadığı doğrulanmadı.",
+    "PLME (8 yıllık tıp) başvuru tarihleri ve ders gereksinimleri bu turda ayrıntılı açılmadı; yalnızca how-apply sayfasındaki 3 ek deneme (250 kelime) ve Class of 2030 kabul sayısı (64) doğrulandı."
+  ],
+  "source_urls": [
+    "https://admission.brown.edu/first-year",
+    "https://admission.brown.edu/first-year/application-checklist",
+    "https://admission.brown.edu/first-year/early-decision",
+    "https://admission.brown.edu/first-year/standardized-tests",
+    "https://admission.brown.edu/first-year/supplementary-materials",
+    "https://admission.brown.edu/first-year/video-introduction",
+    "https://admission.brown.edu/apply/how-apply",
+    "https://admission.brown.edu/international/english-proficiency",
+    "https://admission.brown.edu/ask/international-applicants",
+    "https://admission.brown.edu/tuition-aid",
+    "https://admission.brown.edu/brown-risd",
+    "https://admission.brown.edu/explore/brown-admission-numbers",
+    "https://finaid.brown.edu/apply/first-year-international",
+    "https://finaid.brown.edu/estimate-cost-aid/cost",
+    "https://finaid.brown.edu/basics/financial-need-eligibility/need-blind",
+    "https://finaid.brown.edu/basics/brown-promise",
+    "https://finaid.brown.edu/basics/brown-promise/unique-initiatives",
+    "https://college.brown.edu/design-your-education",
+    "https://college.brown.edu/design-your-education/choose-focus/declaring-concentration",
+    "https://college.brown.edu/design-your-education/academic-policies/test-scores/advanced-placement-exams",
+    "https://engineering.brown.edu/undergraduate/concentrations",
+    "https://engineering.brown.edu/undergraduate/concentrations/biomedical-engineering",
+    "https://engineering.brown.edu/undergraduate/concentrations/design-engineering",
+    "https://engineering.brown.edu/undergraduate/concentrations/electrical-engineering",
+    "https://engineering.brown.edu/undergraduate/concentrations/mechanical-engineering",
+    "https://engineering.brown.edu/undergraduate/concentrations/materials-engineering",
+    "https://cs.brown.edu/degrees/undergrad/concentrating-in-cs",
+    "https://www.brown.edu/undergraduate-programs/biochemistry-and-molecular-biology-scb",
+    "https://www.brown.edu/undergraduate-programs/visual-art-ab",
+    "https://visualart.brown.edu/undergraduate-program",
+    "https://visualart.brown.edu/undergraduate-program/concentration-requirements",
+    "https://mcb.brown.edu/academics/undergraduate",
+    "https://risd.brown.edu/admissions/apply",
+    "https://www.brown.edu/news/2026-03-26/admitted-students-class-2030",
+    "https://www.topuniversities.com/universities/brown-university"
+  ],
+  "verified_date": "2026-12-17"
+}

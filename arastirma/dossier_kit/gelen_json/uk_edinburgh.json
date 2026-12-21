@@ -1,0 +1,571 @@
+{
+  "id": "uk_edinburgh",
+  "university_name": "University of Edinburgh",
+  "country": "İngiltere (İskoçya)",
+  "region": "UK",
+  "official_domain": "ed.ac.uk",
+  "academic_year_checked": "2027 girişi (2026-12-16 tarihinde Edinburgh Degree Finder'da yayımlı 2027 entry program sayfaları; harçlar 2027/8; UCAS equal consideration son tarihi 13 Ocak 2027 18:00 GMT)",
+  "qs_2026_overall": "#34 dünya (QS World University Rankings 2026; Edinburgh Social and Political Science haber sayfası 15 Nisan 2026'da üniversitenin genel sıralamada 34. sırada olduğunu teyit ediyor)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (resmi program sayfalarından): Computer Science dünya #22 / İngiltere #5; Biological Sciences dünya ilk 20 / İngiltere ilk 5; School of Engineering İngiltere ilk 10 (QS 2026 ve THE 2026). Üniversite QS 2026 Sürdürülebilirlik kategorisinde dünya #4.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science BSc (Hons)",
+      "ucas_or_program_code": "G400",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A* - AAB aralığı (tek oturumda); Mathematics A zorunlu ve Matematik yeterliliği girişten en fazla 2 akademik yıl önce alınmış olmalı; diğer A-level'lar onaylı listeden herhangi bir dersten olabilir",
+        "IB: 43 puan (HL 777) - 34 puan (HL 665) aralığı; HL Mathematics (yalnız Analysis and approaches) 6 zorunlu; SL English 5",
+        "GCSE: English C/4",
+        "ABD/AP (USA sayfası + Science & Engineering ABD şartları sayfası): Profil 1 = birbirinden farklı 3 AP (her biri 4+) veya Profil 2 = 2 AP (4+) + SAT 1290 (Reading & Writing 650, Math 620) veya ACT 27. Informatics için zorunlu A-level Mathematics karşılığı AP Calculus (CSE sayfası: 4+); AB ve BC tek ders sayılır; AB'ye ek olarak BC puanı olan adaylar tercih edilebilir",
+        "Giriş sınavı yok; mülakat yok; portfolyo/yazılı eser yok. (Kabul sonrası Ağustos ortasında alınan tanılayıcı matematik testi ders yerleştirmesi içindir, giriş şartı değildir)",
+        "İkinci sınıfa doğrudan giriş yok (Second year entry is not available)",
+        "School of Informatics; College of Science and Engineering. Computer Science alanına (CS, Software Engineering, AI vb.) yılda yalnız bir başvuru değerlendiriliyor",
+        "İngilizce: IELTS Academic 6.5 genel / 5.5 her bileşen"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/57-computer-science"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science BEng (Hons)",
+      "ucas_or_program_code": "G401",
+      "degree_type": "BEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A* - AAB aralığı; Mathematics A zorunlu (girişten en fazla 2 akademik yıl önce); IB: 43 (HL 777) - 34 (HL 665), HL Mathematics (AA) 6, SL English 5; GCSE English C/4",
+        "ABD/AP: Profil 1 (3 farklı AP 4+) veya Profil 2 (2 AP 4+ + SAT 1290 / ACT 27); zorunlu AP Calculus (CSE sayfası: Informatics 4+)",
+        "BSc ile BEng arasında içerik farkı neredeyse yok; BEng daha sıkı ders seçimi ve tüm honour derslerini geçme şartı koyar; iki program arasında geçiş mümkün. BEng, BCS (The Chartered Institute for IT) tarafından akredite",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/58-computer-science"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Software Engineering BEng (Hons)",
+      "ucas_or_program_code": "G600",
+      "degree_type": "BEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A* - AAB aralığı; Mathematics A zorunlu (girişten en fazla 2 akademik yıl önce); IB: 43 (HL 777) - 34 (HL 665), HL Mathematics (AA) 6, SL English 5; GCSE English C/4",
+        "ABD/AP: Profil 1 (3 farklı AP 4+) veya Profil 2 (2 AP 4+ + SAT 1290 / ACT 27); zorunlu AP Calculus (CSE sayfası: Informatics 4+)",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/59-software-engineering"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Informatics (5-year undergraduate Masters Programme) MInf",
+      "ucas_or_program_code": "G500",
+      "degree_type": "MInf",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A* - AAB aralığı; Mathematics A zorunlu (girişten en fazla 2 akademik yıl önce); IB: 43 (HL 777) - 34 (HL 665), HL Mathematics (AA) 6, SL English 5; GCSE English C/4",
+        "ABD/AP: Profil 1 (3 farklı AP 4+) veya Profil 2 (2 AP 4+ + SAT 1290 / ACT 27); zorunlu AP Calculus (CSE sayfası: Informatics 4+)",
+        "5 yıllık entegre yüksek lisans; 3. sınıfta yurtdışı değişim seçeneği",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/430-informatics-5-year-undergraduate-masters-programme"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Artificial Intelligence and Computer Science BSc (Hons)",
+      "ucas_or_program_code": "GG47",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: A*A*A* - AAB aralığı; Mathematics A zorunlu (girişten en fazla 2 akademik yıl önce); IB: 43 (HL 777) - 34 (HL 665), HL Mathematics (AA) 6, SL English 5; GCSE English C/4",
+        "ABD/AP: Profil 1 (3 farklı AP 4+) veya Profil 2 (2 AP 4+ + SAT 1290 / ACT 27); zorunlu AP Calculus (CSE sayfası: Informatics 4+)",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/66-artificial-intelligence-and-computer-science"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering BEng (Hons)",
+      "ucas_or_program_code": "H300",
+      "degree_type": "BEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA - ABB aralığı; Mathematics B + Physics, Biology, Chemistry, Computer Science/Computing, Design and Technology (Food Technology hariç) veya Engineering'den biri B (Physics tercih edilir)",
+        "IB: 37 puan (HL 666) - 32 puan (HL 655); HL Mathematics (yalnız Analysis and approaches) 5; HL'de Physics, Biology, Chemistry, Computer Science veya Design Technology'den biri 5 (Physics tercih); SL Physics 5 (HL'de yoksa); SL English 5",
+        "GCSE: English C/4; Physics veya Science B/6",
+        "İkinci sınıf girişi (yer varsa): A*AA (Mathematics + Physics/Engineering/Design & Technology) veya AAA (Mathematics, Further Mathematics + Physics/Engineering/Design & Technology)",
+        "ABD/AP: Profil 1 (3 farklı AP 4+) veya Profil 2 (2 AP 4+ + SAT 1290 / ACT 27); School of Engineering zorunlu dersler (CSE sayfası): AP Calculus 4+ + fen dersi (Physics tercih edilir; 11./12. sınıf Physics B+ veya AP Physics 3+)",
+        "Giriş sınavı yok; mülakat yok",
+        "IMechE akreditasyonu (BEng: Incorporated Engineer şartını tamamen, Chartered Engineer şartını kısmen karşılıyor); School of Engineering'de Engineering Makerspace var",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering MEng (Hons)",
+      "ucas_or_program_code": "H303",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA - ABB; Mathematics B + Physics, Biology, Chemistry, Computer Science/Computing, Design and Technology (Food Technology hariç) veya Engineering'den biri B (Physics tercih edilir)",
+        "IB: 37 (HL 666) - 32 (HL 655); HL Mathematics (AA) 5; HL fen 5; SL Physics 5 (HL'de yoksa); SL English 5",
+        "GCSE: English C/4; Physics veya Science B/6",
+        "Standart süre 5 yıl; 2. sınıftan girenler 4 yılda bitirir. İkinci sınıf girişi: A*AA veya AAA (yukarıdaki BEng ile aynı); IB 38 puan (HL 766)",
+        "ABD/AP: Profil 1 veya 2; School of Engineering zorunlu dersler: AP Calculus 4+ + fen (Physics tercih)",
+        "Giriş sınavı yok; mülakat yok",
+        "IMechE akreditasyonu (Chartered Engineer akademik şartını tamamen karşılıyor). 4. yılda opsiyonel ücretli dönem yerleştirmesi (dönem notlarının %50'si); okulun duyurduğu tüm sanayi yerleştirmeleri ücretli; 2025-26'da uygun öğrencilerin %77'si yerleştirme buldu; 3. yılda yurtdışı değişim",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/83-mechanical-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical and Mechanical Engineering MEng (Hons)",
+      "ucas_or_program_code": "HHH6",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA - ABB; Mathematics B + Physics, Biology, Chemistry, Computer Science/Computing, Design and Technology (Food Technology hariç) veya Engineering'den biri B (Physics tercih edilir)",
+        "IB: 37 (HL 666) - 32 (HL 655); HL Mathematics (AA) 5; HL fen 5; SL Physics 5 (HL'de yoksa); SL English 5",
+        "GCSE: English C/4; Physics veya Science B/6",
+        "ABD/AP: Profil 1 veya 2; School of Engineering zorunlu dersler: AP Calculus 4+ + fen (Physics tercih)",
+        "Giriş sınavı yok; mülakat yok",
+        "Edinburgh'da 'mekatronik/robotik' adlı lisans yok; elektrik + mekanik mühendisliği birleştiren en yakın program. IMechE ve IET akreditasyonu (Chartered Engineer şartını tamamen karşılıyor)",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/109-electrical-and-mechanical-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electronics and Electrical Engineering MEng (Hons)",
+      "ucas_or_program_code": "H601",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA - ABB; Mathematics B + Physics, Biology, Chemistry, Computer Science/Computing, Design and Technology (Food Technology hariç) veya Engineering'den biri B (Physics tercih edilir)",
+        "IB: 37 (HL 666) - 32 (HL 655); HL Mathematics (AA) 5; HL fen 5; SL Physics 5 (HL'de yoksa); SL English 5",
+        "GCSE: English C/4; Physics veya Science B/6",
+        "ABD/AP: Profil 1 veya 2; School of Engineering zorunlu dersler: AP Calculus 4+ + fen (Physics tercih). Not: ayrı 'Electronics and Computer Science' programında (GH60/GHK6) CSE sayfası AP Calculus 5 + Physics istiyor",
+        "Giriş sınavı yok; mülakat yok",
+        "IET akreditasyonu (Chartered Engineer şartını tamamen karşılıyor)",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/89-electronics-and-electrical-engineering"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Engineering BEng/MEng (Hons) - genel giriş rotası",
+      "ucas_or_program_code": "H100",
+      "degree_type": "BEng/MEng (Hons) (2. sınıftan itibaren belirli mühendislik programına geçilir)",
+      "duration_years": "4 veya 5",
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA - ABB; Mathematics B + Physics, Biology, Chemistry, Computer Science/Computing, Design and Technology (Food Technology hariç) veya Engineering'den biri B (Physics tercih edilir)",
+        "IB: 37 (HL 666) - 34 (HL 655); HL Mathematics (AA) 5; HL fen 5; SL Physics 5 (HL'de yoksa); SL English 5",
+        "GCSE: English C/4; Physics veya Science B/6",
+        "Genel mühendislik derecesi vermez: 1. sınıfta tüm mühendislik disiplinleri keşfedilir, 2. sınıf başında Chemical, Civil, Electrical and Mechanical, Electronics and Electrical, Mechanical veya Structural and Fire Safety Engineering'den birine geçilir. Structural Engineering with Architecture'a 2. sınıftan geçilemez (doğrudan 1. sınıftan başvurulmalı); Electronics and Computer Science'e geçiş garanti değil ve çok sınırlı",
+        "ABD/AP: Profil 1 veya 2; School of Engineering zorunlu dersler: AP Calculus 4+ + fen (Physics tercih)",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/75-engineering"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Product Design BA (Hons)",
+      "ucas_or_program_code": "W240",
+      "degree_type": "BA (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: ABB; belirli A-level dersi zorunluluğu yok (onaylı dersler listesinden). IB: 34 puan (HL 655); belirli HL dersi yok; SL English 5. GCSE: English C/4",
+        "ABD/AP (CAHSS ABD şartları sayfası + üniversite geneli USA sayfası): Profil 1 (birbirinden farklı 3 AP, her biri 4+) veya Profil 2 (2 AP 4+ + SAT 1290 / ACT 27). ABD dışında ABD tarzı müfredatla okuyanlar yalnız Profil 1 veya 2 ile değerlendirilir. Belirli AP dersi zorunluluğu yok; A-level B = AP 4. AP Art and Design (2-D, 3-D, Drawing) Art & Design lisanslarında kabul edilir; AP Seminar CAHSS lisanslarında (Product Design dahil) kabul edilir, AP Research hiçbir programda sayılmaz",
+        "Dijital portfolyo ZORUNLU: 1 PDF (en fazla 20 sayfa; 4 değerlendirme ölçütünün her biri için en fazla 5 sayfa; en fazla 50 MB) + en fazla 2 dakikalık 1 video. UCAS başvurusundan sonra ayrı sistemle yüklenir; gönderim penceresi 1 Aralık 2026 - 27 Ocak 2027 12:00 (öğle) GMT; portfolyo süre içinde gönderilmezse başvuru başarısız sayılır",
+        "Giriş sınavı yok; mülakat yok; portfolyo akademik personel tarafından değerlendirilir; kararlar Nisan sonunda, en geç 7 Mayıs 2027",
+        "Edinburgh College of Art (College of Arts, Humanities and Social Sciences); Lauriston kampüsü. Standart 4 yıl (2. sınıftan girişle 3 yıl). Stüdyo temelli: 2B ve 3B çizim, malzeme, computer-aided design, katmanlı üretim (additive manufacturing), atölye prototipleme, elektronik ve etkileşim, döngüsel ekonomi, spekülatif tasarım; 3. yılda gerçek müşteri projeleri, 4. yılda kendi projesi ve yazılı tez. 3. yılda opsiyonel yurtdışı değişim; yerleştirme (placement) yılı yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/505-product-design"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Structural Engineering with Architecture MEng (Hons)",
+      "ucas_or_program_code": "H2KC",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Mühendislik giriş şartlarıyla aynı: A-level AAA - ABB; Mathematics B + Physics, Biology, Chemistry, Computer Science/Computing, Design and Technology (Food Technology hariç) veya Engineering'den biri B (Physics tercih edilir)",
+        "IB: 37 (HL 666) - 32 (HL 655); HL Mathematics (AA) 5; HL fen 5; SL Physics 5 (HL'de yoksa); SL English 5",
+        "GCSE: English C/4; Physics veya Science B/6",
+        "ABD/AP: Profil 1 veya 2; AP Calculus 4+ + fen (Physics tercih). Portfolyo şartı bu program sayfasında belirtilmiyor",
+        "Mühendislik + mimarlık kesişimi (yapı mühendisliği ağırlıklı); JBM (Joint Board of Moderators) akreditasyonu. H100 genel mühendislik rotasından 2. sınıfta bu programa geçilemez",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/81-structural-engineering-with-architecture"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Sciences BSc (Hons) - biyomühendislik DEĞİL, en yakın alternatif",
+      "ucas_or_program_code": "C190",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "ÖNEMLİ: Edinburgh'un 2027 giriş lisans listesinde Biomedical Engineering / Bioengineering lisans programı yok (Engineering ve Biomedical Sciences konu listeleri ile A-Z liste kontrol edildi). Bu program laboratuvar temelli biyomedikal bilimler lisansıdır",
+        "A-level: AAB; Biology ve Chemistry (biri A biri B); Mathematics veya Physics önerilir",
+        "IB: 34 puan (HL 655); HL Biology ve Chemistry (biri 5 biri 6); SL English 5; SL Mathematics (AA veya AI) 5 (IB diplomasında yoksa GCSE Mathematics B/6 ve GCSE English C/4 kabul edilir)",
+        "GCSE: Mathematics B/6; English C/4",
+        "ABD/AP: Profil 1-3 normalde kabul edilir; Profil 4-5 yalnız AP sınavları okul politikası/ders programı nedeniyle alınamadıysa. Zorunlu dersler Biology ve Chemistry (CSE sayfası Biological Sciences kuralı)",
+        "İkinci sınıf girişi sınırlı sayıda; resit (tekrar) yeterliliklerle, son sınavları birden fazla akademik yılı yayarak veya lise sonrası ara vererek başvuranlar ikinci sınıf girişi için değerlendirilmez",
+        "İçerik: sağlıklı ve hastalıklı insan vücudu (molekülden organ ve sistemlere); araştırma ve laboratuvar çalışması; 3. sınıfta uzman dersleri, 4. sınıfta anatomi ve gelişim, üreme biyolojisi, farmakoloji gibi uzmanlıklar",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/383-biomedical-sciences"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences BSc (Hons)",
+      "ucas_or_program_code": "C100",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "A-level: AAA - ABB aralığı; Biology B ve Chemistry B zorunlu; Biology, Chemistry, Mathematics veya Physics'ten birinde A",
+        "IB: 37 puan (HL 666) - 32 puan (HL 655); HL Biology 5, HL Chemistry 5; SL Mathematics (Analysis and approaches veya Applications and interpretation) veya Physics 6; SL English 5",
+        "GCSE: Mathematics veya Physics B/6; English C/4",
+        "İkinci sınıf girişi (yer varsa): A*AA (Biology, Chemistry + Mathematics veya Physics); IB 38 puan (HL 766)",
+        "ABD/AP: Profil 1 (3 farklı AP 4+) veya Profil 2 (2 AP 4+ + SAT 1290 / ACT 27); CSE sayfası zorunlu dersler: Biology ve Chemistry + 11./12. sınıf Physics B+ veya AP Physics 3+, ya da sınıf düzeyi Math B+ / AP Pre-Calculus 4 / AP Calculus 3",
+        "12 biyolojik bilimler alanı; başlangıç başvurusu ne olursa olsun ilk yıllarda tüm programlar keşfedilip sonra uzmanlaşılır; veri analizi ve programlama becerileri; son sınıfta araştırma laboratuvarında bağımsız proje. Standart 4 yıl (2. sınıftan girişle 3)",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/4-biological-sciences"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences (Molecular Biology) BSc (Hons)",
+      "ucas_or_program_code": "C720",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Biological Sciences BSc (C100) ile aynı giriş şartları: A-level AAA - ABB; Biology B, Chemistry B; Biology/Chemistry/Mathematics/Physics'ten birinde A",
+        "IB: 37 (HL 666) - 32 (HL 655); HL Biology 5, HL Chemistry 5; SL Mathematics veya Physics 6; SL English 5; GCSE Mathematics veya Physics B/6, English C/4",
+        "ABD/AP: Profil 1 veya 2; zorunlu dersler Biology ve Chemistry (+ Physics/Maths kuralı)",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/14-biological-sciences-molecular-biology"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences (Genetics) BSc (Hons)",
+      "ucas_or_program_code": "C400",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Biological Sciences BSc (C100) ile aynı giriş şartları: A-level AAA - ABB; Biology B, Chemistry B; Biology/Chemistry/Mathematics/Physics'ten birinde A",
+        "IB: 37 (HL 666) - 32 (HL 655); HL Biology 5, HL Chemistry 5; SL Mathematics veya Physics 6; SL English 5; GCSE Mathematics veya Physics B/6, English C/4",
+        "ABD/AP: Profil 1 veya 2; zorunlu dersler Biology ve Chemistry (+ Physics/Maths kuralı)",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/10-biological-sciences-genetics"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences (Molecular Genetics) BSc (Hons)",
+      "ucas_or_program_code": "C440",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Biological Sciences BSc (C100) ile aynı giriş şartları: A-level AAA - ABB; Biology B, Chemistry B; Biology/Chemistry/Mathematics/Physics'ten birinde A",
+        "IB: 37 (HL 666) - 32 (HL 655); HL Biology 5, HL Chemistry 5; SL Mathematics veya Physics 6; SL English 5; GCSE Mathematics veya Physics B/6, English C/4",
+        "ABD/AP: Profil 1 veya 2; zorunlu dersler Biology ve Chemistry (+ Physics/Maths kuralı)",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/480-biological-sciences-molecular-genetics"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences (Biochemistry) BSc (Hons)",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Biological Sciences BSc (C100) ile aynı giriş şartları: A-level AAA - ABB; Biology B, Chemistry B; Biology/Chemistry/Mathematics/Physics'ten birinde A",
+        "IB: 37 (HL 666) - 32 (HL 655); HL Biology 5, HL Chemistry 5; SL Mathematics veya Physics 6; SL English 5; GCSE Mathematics veya Physics B/6, English C/4",
+        "ABD/AP: Profil 1 veya 2; zorunlu dersler Biology ve Chemistry (+ Physics/Maths kuralı)",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/13-biological-sciences-biochemistry"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences MBiol",
+      "ucas_or_program_code": "C900",
+      "degree_type": "MBiol",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "Biological Sciences BSc (C100) ile aynı giriş şartları: A-level AAA - ABB; Biology B, Chemistry B; Biology/Chemistry/Mathematics/Physics'ten birinde A",
+        "IB: 37 (HL 666) - 32 (HL 655); HL Biology 5, HL Chemistry 5; SL Mathematics veya Physics 6; SL English 5; GCSE Mathematics veya Physics B/6, English C/4",
+        "ABD/AP: Profil 1 veya 2; zorunlu dersler Biology ve Chemistry (+ Physics/Maths kuralı)",
+        "5 yıllık entegre yüksek lisans; yıl boyu araştırma projesi veya sanayi yerleştirmesi fırsatı",
+        "Giriş sınavı yok; mülakat yok",
+        "İngilizce: IELTS 6.5 / 5.5"
+      ],
+      "official_program_url": "https://study.ed.ac.uk/programmes/undergraduate/673-biological-sciences"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": false,
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "Türk Lise Diploması ile doğrudan giriş yok; alternatif yollar: A Levels, IB veya ABD (AP/SAT/ACT) yeterlilikleri; ya da International Foundation Programme (IFP). College of Science & Engineering Internal Admissions Test seçeneği sınırlı sayıda öğrenciye açık ve önümüzdeki yıllarda kaldırılıyor",
+    "minimum_gpa_percent": "Türk Lise Diploması için GPA şartı tanımlı değil (diploma kabul edilmiyor). ABD rotasında CGPA 3.3/4.0 şartı yalnız ABD lise diplomalı Profil 3-5'te geçerli; AP tabanlı Profil 1 ve 2 için GPA şartı yazılmıyor",
+    "details": "Edinburgh'un Türkiye sayfası Türk ulusal yeterliliğini (Lise Diploması) doğrudan lisans girişi için kabul etmiyor: 'The University of Edinburgh does not currently accept the above national qualification for direct entry to undergraduate study.' Adayların A Levels, IB veya ABD yeterlilikleriyle başvurması ya da International Foundation Programme'ı tamamlaması bekleniyor. Sayfada YKS/ÖSS yerleşme şartı geçmiyor. AP rotası üniversite geneli ABD sayfasında tanımlanıyor: ABD dışında ABD tarzı müfredatla okuyan öğrenciler 'qualification profile 1 or 2 with AP test scores' ile değerlendirilebiliyor (Profil 1: birbirinden farklı 3 AP, her biri 4+; Profil 2: 2 AP 4+ + SAT 1290 veya ACT 27). Profil 1-2 için ABD lise diploması şartı yazılmıyor. Bu nedenle Robert Kolej öğrencisi için gerçekçi rota 3 AP (4+) veya 2 AP + SAT/ACT; ancak Türk Lise Diploması + AP kombinasyonunun 'US qualifications' kapsamında kabulü sayfada açıkça yazmadığı için başvuru öncesi Edinburgh Admissions'dan yazılı teyit alınmalı."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "mandatory_for_tr_diploma (Türk Lise Diploması kabul edilmediği için AP, A-level/IB/IFP'e alternatif ana rota)",
+    "min_ap_count": "Profil 1: birbirinden farklı 3 AP; veya Profil 2: 2 AP + SAT 1290 / ACT 27. (ABD lise diplomalılar için ek Profil 3-5: 2 AP + diploma CGPA 3.3/4.0 + ileri sınıflar; ABD dışı ABD müfredatı için yalnız Profil 1-2)",
+    "min_ap_scores": "Profil 1 ve 2'de her AP en az 4. A-level eşdeğerliği: A* = AP 5 (sınıf notu A+), A = AP 5 (A), B = AP 4 (B+); GCSE A/7 = AP 4, B/6 = AP 3 (AP Pre-Calculus ise 4), C/4 = AP 3. SAT: toplam 1290, Reading & Writing 650, Math 620 (superscore kabul edilir); ACT: 27, tek oturum (superscore kabul edilmez)",
+    "ap_calc_ab_accepted": "Evet - zorunlu Calculus için hem AB hem BC kabul edilir ('Where AP Calculus is required, both AB and BC are accepted for entry'); AB + BC tek ders sayılır; Informatics (CS) ve Mathematics alanlarında AB'ye ek olarak BC puanı olan adaylar tercih edilebilir; AP Statistics Calculus yerine sayılmaz",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Profil 1: birbirinden farklı 3 AP (her biri 4+) veya Profil 2: 2 AP (4+) + SAT 1290 / ACT 27",
+        "Zorunlu A-level Mathematics karşılığı AP Calculus gerekli (CSE sayfası: Informatics 4+, Computer Science and Mathematics 5+); AB ve BC tek ders sayılır; AB'ye ek olarak BC tercih edilebilir",
+        "Tüm AP Computer Science seçenekleri tek ders sayılır; benzer AP'ler (Calculus ailesi, Physics ailesi, CS ailesi) birbirinin yerine ikinci ders olarak sayılmaz"
+      ],
+      "core_engineering": [
+        "Profil 1 veya 2 (yukarıdaki gibi)",
+        "School of Engineering zorunlu dersler (CSE sayfası): AP Calculus 4+ + fen dersi (Physics tercih edilir; 11./12. sınıf Physics B+ veya AP Physics 3+); Chemical Engineering için Chemistry",
+        "AP Physics 1 / Physics 2 / Physics C: Mechanics / Physics C: Electricity and Magnetism'den yalnız biri sayılır; AP Calculus AB, BC ve Pre-Calculus tek sayılır"
+      ],
+      "design_3d_modeling": [
+        "Profil 1 veya 2; Product Design'ta belirli AP dersi zorunluluğu yok (A-level ABB; B = AP 4)",
+        "AP Art and Design (2-D, 3-D, Drawing) Art & Design lisanslarında (Product Design dahil) ve Architecture'da kabul edilir; portfolyo asıl belirleyici",
+        "AP Seminar CAHSS lisanslarında kabul edilir (Product Design Edinburgh College of Art / CAHSS programı); AP Research hiçbir programda sayılmaz",
+        "Structural Engineering with Architecture mühendislik kurallarını izler: AP Calculus 4+ + fen"
+      ],
+      "biomedical_bioeng": [
+        "Bu üniversitede Biomedical/Bioengineering lisans programı yok",
+        "En yakın alternatif Biomedical Sciences BSc: normalde Profil 1-3; zorunlu dersler Biology ve Chemistry, Mathematics veya Physics önerilir",
+        "Biomedical Sciences Medicine & Veterinary Medicine fakültesinde olduğundan AP Seminar sayılmaz; hedef AP Biology ve AP Chemistry 4+"
+      ],
+      "molecular_compbio": [
+        "Biological Sciences (tüm uzmanlıklar): zorunlu dersler Biology ve Chemistry (CSE sayfası) + 11./12. sınıf Physics B+ veya AP Physics 3+, ya da sınıf düzeyi Math B+ / AP Pre-Calculus 4 / AP Calculus 3",
+        "A-level eşdeğeri: Biology B ve Chemistry B (B = AP 4) + Biology/Chemistry/Mathematics/Physics'ten birinde A (A = AP 5)",
+        "AP Seminar ve AP Research Science & Engineering'de sayılmaz; ayrı biyoinformatik lisansı yok"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Research: hiçbir programda kabul edilmiyor",
+      "AP Seminar: yalnız College of Arts, Humanities and Social Sciences lisanslarında kabul ediliyor (ör. Product Design); Science & Engineering (CS, mühendislik, biyoloji) ve Medicine programlarında sayılmıyor",
+      "AP Studio Art / AP Art and Design (2-D, 3-D, Drawing): Art & Design dereceleri ve Architecture dışında kabul edilmiyor",
+      "AP Networking kabul edilmiyor; AP Cybersecurity yalnız Science & Engineering ile Medicine & Veterinary Medicine programlarında",
+      "AP Statistics Calculus yerine sayılmaz; AP Pre-Calculus yalnız GCSE düzeyi Maths şartında açıkça belirtilmişse sayılır",
+      "Benzer AP'ler tek ders sayılır: Calculus AB + BC + Pre-Calculus; dört Physics AP'si; tüm Computer Science AP'leri"
+    ],
+    "ap_seminar_research_counted": "Kısmen - AP Research hiçbir programda sayılmaz; AP Seminar yalnız CAHSS lisanslarında (ör. Product Design) kabul edilir, CS/mühendislik/biyoloji programlarında sayılmaz",
+    "ap_credit_exemption_note": "AP puanları yalnız kabul amaçlı kullanılır: 'AP scores are used for admissions purposes only, and no advanced credit is awarded as there is no core curriculum in Scotland.' AP sınavına erişilemeyen okullarda (ör. okul AP müfredatı uygulamıyorsa) ilgili ders seçme testiyle birlikte B+ AP sınıf notları değerlendirilebiliyor; sınav alınabilirse sınıf notu sınav puanının yerine geçmez. College Board kurum kodu 0917, ACT kodu 5390."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT/ACT tek başına yeterli değil. Profil 2'de 2 AP (4+) ile birlikte SAT 1290 (Reading & Writing en az 650, Math en az 620) veya ACT 27; SAT superscore kabul edilir, ACT superscore kabul edilmez (tek oturum). Profil 1 (3 AP 4+) ile SAT/ACT gerekmez. AP tabanlı bu iki profilde ABD lise diploması şartı yazılmıyor; ABD dışında ABD tarzı müfredatla okuyanlar yalnız Profil 1 veya 2 ile değerlendirilir.",
+    "subject_entrance_tests": [],
+    "interview_required": "CS, mühendislik, biyoloji, Biomedical Sciences ve Product Design dahil diğer tüm lisans programlarında mülakat yapılmıyor ('We do not interview for entry to any other degree programmes'); mülakat yalnız Tıp, Hemşirelik, Öğretmen Eğitimi ve Veteriner programlarında. Giriş sınavı yok (UCAT yalnız Tıp); 'Interviews and admissions tests do not normally form part of our admissions process'. Sanat ve tasarım programlarında (Product Design dahil) dijital portfolyo isteniyor."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Bu dosyadaki tüm programlarda aynı: IELTS Academic toplam 6.5, her bileşende en az 5.5 (tek oturumda karşılanmalı; IELTS One Skill Retake kabul edilmez; IELTS Academic Online kabul edilir). TOEFL-iBT (Home Edition dahil) 21 Ocak 2026 öncesi: toplam 92, her bileşende 20; 21 Ocak 2026'dan itibaren (yeni puan ölçeği): toplam 4.5, her bileşende 4.0 (MyBest Score kabul edilmez). C1 Advanced (CAE) / C2 Proficiency (CPE): toplam 176, her bileşende 162. Oxford ELLT: toplam 7, her bileşende 5 (Skill Retake kabul edilmez). Oxford Test of English Advanced: toplam 145, her bileşende 125. Okul yeterlilikleri: IB SL English 5 (veya HL 4; ab initio sayılmaz), GCSE English C/4, AP English Language and Composition veya English Literature and Composition 3. IELTS/TOEFL/Oxford testleri programın başladığı ayın ilk gününden geriye en fazla 2 yıl eski olmalı; diğer yeterlilikler en fazla 3,5 yıl.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Edinburgh: 'Regardless of your nationality or where you live, you must demonstrate a level of English language competency' - eğitim dili İngilizce olan lise (Robert Kolej) için genel bir 'medium of instruction' muafiyeti yayımlanmamış; İngilizce öğretim kanıtı muafiyeti yalnız çoğunluğu İngilizce konuşan ülkelerin vatandaşlarına özgü kurallarda geçiyor. AP English (3+) veya IELTS 6.5/5.5 ile karşılanır. Programın akademik ders şartı için İngilizce notu daha yüksek gerekebilir (ör. CS'te GCSE English C/4 eşdeğeri)."
+  },
+  "application_process": {
+    "portal": "UCAS (Tüm uluslararası başvurular dahil)",
+    "deadlines": [
+      { "round": "UCAS başvurularının açılması", "date": "1 Eylül 2026", "note": "2027 girişi başvuruları" },
+      { "round": "UCAS equal consideration son tarihi", "date": "13 Ocak 2027, 18:00 GMT", "note": "İngiltere, AB ve uluslararası tüm başvuranlar için ortak son tarih (Tıp ve Veteriner hariç: 15 Ekim 2026). Çoğu program bu tarihte kapanır; sonrası başvurular takdire bağlı" },
+      { "round": "Product Design dijital portfolyo gönderim penceresi", "date": "1 Aralık 2026 - 27 Ocak 2027, 12:00 (öğle) GMT", "note": "UCAS başvurusundan sonra ayrı sistemle yüklenir; süre kaçırılırsa başvuru başarısız olur" },
+      { "round": "Karar bildirimi", "date": "Nisan sonu (en geç 7 Mayıs 2027)", "note": "Product Design'da portfolyo değerlendirmesi sonrası; UCAS reject-by-default tarihi Mayıs" }
+    ],
+    "reference_letters_count": "1 akademik referans (UCAS başvurusunun parçası)",
+    "essays_or_personal_statement": "UCAS kişisel ifadesi (Edinburgh'a özel ayrı essay yok). Kişisel ifade ve akademik referans, başarılan/öngörülen notlarla birlikte değerlendirmenin parçası; eğitimini olumsuz etkileyen koşullar (challenging circumstances) kişisel ifadede veya referansta belirtilmeli ya da son tarihten önce e-postayla bildirilmeli. UCUStan dışarıdan ek belge (CV, ekstra sertifika vb.) gönderilmiyor.",
+    "portfolio_or_maker_supplement": "Yalnız sanat ve tasarım programları için: Product Design BA'da dijital portfolyo zorunlu (1 PDF en fazla 20 sayfa, 4 değerlendirme ölçütünün her biri için en fazla 5 sayfa, en fazla 50 MB; 1 video en fazla 2 dakika; araştırma, fikir geliştirme ve bitmiş çalışmalar; çizim defteri/sketchbook görüntüleri). Portfolyo ilk başvuruya eklenmez; UCAS başvurusundan sonra ayrı sistemle 1 Aralık 2026 - 27 Ocak 2027 12:00 GMT arasında yüklenir. CS, mühendislik ve biyoloji programlarında portfolyo/yazılı eser yok.",
+    "required_documents_checklist": [
+      "UCAS başvurusu (13 Ocak 2027 18:00 GMT'ye kadar)",
+      "Akademik yeterlilikler: AP sınav sonuçları (Profil 1: 3 AP 4+; veya Profil 2: 2 AP 4+ + SAT 1290 / ACT 27) ve öngörülen notlar",
+      "1 akademik referans + UCAS kişisel ifadesi",
+      "İngilizce yeterlilik kanıtı (ör. IELTS 6.5 / 5.5 veya AP English 3+)",
+      "Product Design için: dijital portfolyo (ayrı sistem, 27 Ocak 2027 12:00 GMT'ye kadar)",
+      "Türk Lise Diploması ve transkript (diploma tek başına kabul edilmiyor; AP kombinasyonunun kabulü Admissions'dan teyit edilmeli)",
+      "Vize: Öğrenci vizesi (CAS); mühendislik program sayfaları ATAS (Academic Technology Approval Scheme) sayfasına link veriyor, hangi programlarda gerektiği bu turda incelenmedi"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/8 International/EU ücreti bu dosyadaki tüm programlarda (CS, Software Engineering, MInf, AI & CS, Mechanical, Electrical and Mechanical, EEE, Engineering genel, Product Design, Structural Engineering with Architecture, Biomedical Sciences, Biological Sciences, MBiol) yıllık £40,900. Uluslararası öğrenciler yıllık ücret artışından etkilenmez; başlangıç tarihine göre sabit yıllık ücret ödenir.",
+    "annual_tuition_eu": "AB vatandaşları da aynı 'International/EU fee rate' kapsamında yıllık £40,900 ödüyor. Karşılaştırma için 2027/8 Rest of UK ücreti £10,050 (Kasım 2026'da hükümet tavanı doğrultusunda arttı, her yıl enflasyona göre artacak) ve İskoçya ücreti £1,820.",
+    "estimated_annual_living_cost": "Edinburgh resmi tahmini (2026-2027, Mart 2026'da hesaplandı): ortalama £1,546/ay; 39 haftalık akademik yıl için £13,914; 52 hafta için £18,552. Konut ve faturalar £980/ay (aralık £752 - £1,249: üniversite yemekli yurt ortalama £1,169/ay kira (aralık £842 - £1,518, faturalar dahil), üniversite kendi yemeğini yapan yurt ortalama £925/ay (aralık £414 - £1,348), özel kira £688 + faturalar ~£64, özel öğrenci rezidansı ortalama £1,227/ay (aralık £659 - £1,781)); gıda ve market alışverişi £248/ay; cep telefonu £12/ay; sosyalleşme £248/ay; yerel otobüs £58/ay (22 yaş altı Young Scot kartıyla ücretsiz).",
+    "visa_blocked_account_or_proof": "Öğrenci vizesi finansal kanıtı (Edinburgh Student Immigration Service): 30 Kasım 2026 veya sonrasında yapılan başvurularda yaşam gideri için ayda en az £1,203 (herhangi bir kısmı olan ay tam ay sayılır), en fazla 9 ay = £10,827; buna ek olarak ilk yıl öğrenim ücreti (CAS'taki tutar) gösterilmeli. Üniversite konutunda kalan ve ödemesini yapanlar yaşam gideri toplamından en fazla £1,570 düşebiliyor. Kabul edilen fon türleri: kendi birikimi/ebeveyn, eğitim kredisi, burs; döviz OANDA kuruna çevrilir.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "The Defne-Muhtar Kent Education Foundation Scholarship at the University of Edinburgh",
+        "coverage": "Yılda £25,000, toplam £100,000 (4 yıllık lisans) yalnız öğrenim ücretine katkı; yaşam gideri yok. 2026'da 1 burs verilecek.",
+        "criteria": "'Türkiye vatandaşı ve Türkiye'de ikamet eden' ('a Turkish national domiciled in Turkey') öğrenciler; Eylül 2026'da başlayan kampüs içi lisans programı için teklif; güçlü akademik potansiyel; tercih nedenleri: maddi sıkıntı kanıtı, daha önce burs desteğine ihtiyaç duymuş olmak, aileden üniversiteye/yurtdışına ilk giden olmak, eğitim kesintisi veya yerinden edilmişlik. Herhangi bir lisans programı başvurabilir.",
+        "deadline": "2026 döngüsü başvuru dönemi kapandı (kesin tarih sayfada yazmıyor); sonuçlar Temmuz 2026 başında bildirildi. 2027/28 için finansman henüz teyit edilmedi (sayfa 4 Mart 2026'da yayımlandı). İletişim: Chris Crame, International Recruitment Manager."
+      }
+    ],
+    "need_blind_for_internationals": "UNVERIFIED - Edinburgh'un uluslararası başvurularda need-blind olup olmadığı resmi sayfalarda açıkça belirtilmedi",
+    "notes": "Lisans düzeyinde uluslararası öğrencilere açık burslar sınırlı: Edinburgh Global Undergraduate Mathematics Scholarships (yıllık £5,000 yaşam gideri; yalnız School of Mathematics lisans programları - bu dosyadaki 5 alan için geçerli DEĞİL; son tarih 31 Mart 2027), Global Talent Fund BIG Scholarships (IMO/IOI/IPhO/RMM/EGMO madalyası + yalnız School of Mathematics lisansı - bu alanlar için geçerli DEĞİL; son tarih 31 Mart 2027), Asylum Seeker Scholarship, Rosedale OSSD Scholarships ve Veteriner bursu bu profil için uygun değil. Üniversite, bursların değiştirilebileceğini veya geri çekilebileceğini belirtiyor."
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "School of Informatics: Computer Science BSc (G400) / BEng (G401, BCS akrediteli), Software Engineering BEng (G600), Artificial Intelligence and Computer Science BSc (GG47), 5 yıllık Informatics MInf (G500); QS Subject 2026'da CS dünya #22. A*A*A* - AAB + Maths A (ABD/AP: 3 AP 4+ veya 2 AP + SAT/ACT, AP Calculus zorunlu); giriş sınavı ve mülakat yok; 3. yılda robotik, makine öğrenmesi, bilgisayar güvenliği dersleri; Informatics Makerspace (3B yazıcılar, lazer kesim, robotlar). Computer Science alanına yılda tek başvuru.",
+    "core_engineering": "School of Engineering: Mechanical Engineering BEng (H300) / MEng (H303, IMechE CEng), Electrical and Mechanical Engineering MEng (HHH6, IMechE + IET; 'mekatronik' adlı program yok, en yakın bu), Electronics and Electrical Engineering MEng (H601, IET CEng), genel giriş rotası Engineering BEng/MEng (H100; 2. sınıfta disiplin seçimi). AAA - ABB + Maths B + fen B (Physics tercih); İngiltere ilk 10 mühendislik okulu; Engineering Makerspace; MEng'de ücretli yerleştirme dönemi ve yurtdışı değişim. Malzeme bilimi lisansı yok.",
+    "design_3d_modeling": "Edinburgh College of Art: Product Design BA (W240, 4 yıl) - stüdyo temelli ürün tasarımı: 2B/3B çizim, CAD, katmanlı üretim, atölye prototipleme, elektronik ve etkileşim, gerçek müşteri projeleri; dijital portfolyo zorunlu (27 Ocak 2027 12:00 GMT). ABB, ders şartı yok (ABD/AP: 3 AP 4+ veya 2 AP + SAT/ACT; AP Seminar ve AP Art & Design bu programda sayılır). Ayrıca Structural Engineering with Architecture MEng (H2KC, JBM akrediteli, mühendislik şartlarıyla). Endüstriyel tasarım mühendisliği (Design Engineering) lisansı yok.",
+    "biomedical_bioeng": "Edinburgh'da Biomedical Engineering / Bioengineering lisans programı 2027 listesinde YOK (Engineering ve Biomedical Sciences konu listeleri kontrol edildi). En yakın alternatif laboratuvar temelli Biomedical Sciences BSc (C190, 4 yıl, AAB Biology + Chemistry) - tıbbi cihaz/biyomekanik/toku mühendisliği değil, biyomedikal araştırma bilimi. Biyomühendislik hedefi için lisans sonrası yüksek lisans (MSc) köprüsü düşünülebilir (bu turda incelenmedi).",
+    "molecular_compbio": "Biological Sciences BSc (C100) ve uzmanlıkları: Molecular Biology (C720), Molecular Genetics (C440), Genetics (C400), Biochemistry (C700), Biotechnology (J700), Cell Biology, Immunology, Development Regeneration and Stem Cells; 5 yıllık MBiol (C900, yıl boyu araştırma/sanayi projesi). AAA - ABB + Biology B + Chemistry B + biri A (ABD/AP: Biology + Chemistry AP'leri); ilk yıllarda alan keşfi, veri analizi ve programlama becerileri; QS Subject 2026'da dünya ilk 20. Ayrı biyoinformatik / hesaplamalı biyoloji lisansı 2027 listesinde yok; bu içerik program içi derslerle (bu turda ayrıntısı incelenmedi) takip edilebilir."
+  },
+  "general_notes": {
+    "advantages": [
+      "Bu dosyadaki tüm programlarda (CS, mühendislik, Product Design, biyoloji) giriş sınavı ve mülakat yok: seçim UCAS başvurusu üzerinden (notlar, kişisel ifade, referans)",
+      "AP rotası net: birbirinden farklı 3 AP (4+) veya 2 AP (4+) + SAT 1290 / ACT 27; zorunlu Calculus için AP Calculus AB ve BC kabul ediliyor",
+      "5 alanın 4'ünde (CS, mühendislik, ürün tasarımı, moleküler biyoloji) güçlü programlar var; Biomedical Engineering lisansı yok ama Biomedical Sciences alternatifi bulunuyor",
+      "QS 2026 genel #34; alan sıralamalarında CS dünya #22, biyolojik bilimler dünya ilk 20, mühendislik İngiltere ilk 10 (QS Subject 2026); REF 2021 mühendislik başvurusu (Heriot-Watt ile ortak) İskoçya 1., İngiltere 3.",
+      "2027/8 uluslararası harç yıllık £40,900 ve program boyunca sabit (yıllık artıştan etkilenmez); İngiltere'deki rakip okullara göre daha düşük",
+      "Türkiye'de ikamet eden T.C. vatandaşlarına özel burs: Defne-Muhtar Kent Education Foundation Scholarship (yıllık £25,000 öğrenim ücreti katkısı; 2026'da 1 burs)",
+      "Mühendislik ve tasarımda uygulamalı olanaklar: Engineering Makerspace, Informatics Makerspace (3B yazıcı, lazer kesim, robot kolları), Product Design atölyeleri; MEng'de ücretli yerleştirme dönemi"
+    ],
+    "risks_and_traps": [
+      "Edinburgh Türkiye sayfası Türk Lise Diploması'nı doğrudan lisans girişi için kabul etmiyor; A-level, IB veya ABD (AP) yeterlilikleri ya da IFP gerekiyor. YKS yerleşme belgesi bir alternatif olarak tanımlanmıyor",
+      "ABD dışında ABD tarzı müfredatla okuyanlar yalnız Profil 1 (3 farklı AP 4+) veya Profil 2 (2 AP + SAT 1290 / ACT 27) ile değerlendirilebiliyor; ABD lise diplomalıların CGPA 3.3 tabanlı Profil 3-5'i bu öğrenciye kapalı. Türk Lise Diploması + AP kombinasyonunun 'US qualifications' kapsamında kabulü için Admissions'dan yazılı teyit şart",
+      "AP Research hiçbir programda, AP Seminar ise yalnız CAHSS (sanat/sosyal) lisanslarında sayılıyor: CS, mühendislik ve biyoloji başvurularında AP Seminar AP kotasına girmiyor. Öğrencinin L10'da haftada 2 saat AP Seminar dersini alması ve henüz AP sınav puanı olmaması nedeniyle STEM alanları için gereken 3 AP Seminar/Research dışındaki AP'lerden oluşturulmalı. L10'da AP Chemistry haftada 5 saat ders olarak alınıyor; bunlar AP sınav puanı değil, sınavlar Mayıs 2027'de planlanıyor",
+      "AP Chemistry tek başına yetmez: en az 3 farklı AP'te 4+ gerekir; Calculus AB+BC, tüm Physics AP'leri ve tüm CS AP'leri tek ders sayılır",
+      "CS (Informatics) ve mühendislikte zorunlu Calculus şartı: AP Calculus (CSE sayfasına göre Informatics 4+, mühendislik 4+); AP Statistics Calculus yerine geçmez",
+      "Matematik yeterliliği girişten en fazla 2 akademik yıl önce alınmış olmalı (CS ve mühendislik sayfaları): yorumuma göre AP Calculus'un L11 veya L12'de (Mayıs 2028/2029) alınması güvenli; L10'da (Mayıs 2027) alınan bir puan 2029 girişi için bu kurala göre eski kalabilir - Edinburgh Admissions'dan teyit edilmeli",
+      "İngilizce: tüm programlarda IELTS 6.5 / 5.5; Robert Kolej'in İngilizce öğretim dili için genel bir muafiyet yok; AP English (3+) veya IELTS/TOEFL gerekir",
+      "Product Design'da portfolyo süreci zorunlu ve zamanı kritik: 1 Aralık 2026 - 27 Ocak 2027 12:00 GMT; süreyi kaçıran başvuru başarısız olur",
+      "Computer Science alanına yılda yalnızca bir başvuru kabul ediliyor",
+      "Biomedical Engineering lisansı yok; Biomedical Sciences biyomühendislik değildir. Ayrıca malzeme bilimi ve biyoinformatik lisansları da yok",
+      "Uluslararası lisans bursları sınırlı: Türkiye'ye özel Kent bursu 2026'da tek kontenjandı ve 2027/28 için devamı teyit edilmedi",
+      "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döneminde (2029 civarı) tarihler, ücretler ve AP eşikleri resmi siteden güncellenmeli"
+    ],
+    "rk_l11_l12_course_advice": "Beş alana eşit mesafede kalmak için: (1) L10'da AP Chemistry haftada 5 saat ve AP Seminar haftada 2 saat ders olarak alınıyor; bunlar AP sınav puanı değil, Mayıs 2027 sınavları hedeftir. Edinburgh'da AP Research hiç sayılmaz, AP Seminar da yalnız CAHSS (ör. Product Design) programlarında sayılır; bu yüzden CS/mühendislik/biyoloji için gereken 3 AP'lik kotayı Seminar/Research dışından planla: AP Chemistry'den hedeflenen 4+ ilk taşı döşer. (2) AP Calculus BC'yi L11 veya L12'de al (hem CS/mühendislik zorunlu ders şartı hem 'girişten en fazla 2 akademik yıl önce' kuralı için); AB de kabul edilir ama BC tek başına yeterli ve tercih edilir. (3) Mühendislik için AP Physics C: Mechanics (veya en az bir Physics AP'i; birden fazla Physics AP'i tek sayılır) hedefle; biyoloji için AP Biology. (4) Üçüncü/dördüncü AP olarak alanına göre AP Biology, AP Computer Science A veya AP Physics seç; benzer AP'ler (iki CS AP'si, iki Physics AP'si) tek ders sayılır. (5) SAT 1290+ (R&W 650, Math 620) veya ACT 27 hedefi 2 AP ile Profil 2'yi açık tutar. (6) Her program için IELTS 6.5 / 5.5 hedefle (alternatif: AP English 3+). (7) Product Design'ı açık tutmak için çizim/3B/prototip portfolyosunu L11-L12'de biriktir; portfolyo 20 sayfa + 2 dakikalık video ile sınırlı ve ocak sonunda gönderilir. (8) Biyomühendislik Edinburgh'da lisans düzeyinde yok; bu ilgi için Biomedical Sciences lisansı + yüksek lisans köprüsü ya da Biomedical Engineering lisansı olan başka üniversiteler düşünülmeli."
+  },
+  "verification_gaps": [
+    "Türk Lise Diploması + AP (Profil 1/2) başvurusunun 'US qualifications' kapsamında kabulü resmi sayfada açıkça yazmıyor; Türkiye sayfası ABD yeterliliklerini alternatif olarak listeliyor ve USA sayfası ABD dışı ABD müfredatı için yalnız Profil 1-2'yi tanımlıyor - Edinburgh Admissions'dan yazılı teyit edilmeli",
+    "Science & Engineering ABD yeterlilikleri sayfası 20 Mayıs 2024, üniversite geneli USA sayfası 12 Kasım 2024 ve CAHSS sayfası 11 Kasım 2026 tarihli; program bazlı AP dersi şartları en eski sayfadan alındı ve güncel CSE sayfasıyla teyit edilmedi",
+    "Edinburgh'da Biomedical/Bioengineering lisans programı 2027 listesinde bulunamadı (Engineering ve Biomedical Sciences konu listeleri ile A-Z liste kontrol edildi); yalnız Biomedical Sciences BSc incelendi",
+    "Biyoinformatik / hesaplamalı biyoloji lisansı 2027 listesinde bulunamadı; Biological Sciences programı içindeki hesaplamalı derslerin kapsamı bu turda incelenmedi",
+    "Matematik yeterliliğinin 'girişten en fazla 2 akademik yıl önce' kuralının AP Calculus'un L11-L12 zamanlamasına etkisi yorumuma dayalı; Edinburgh Admissions'dan teyit önerilir",
+    "Defne-Muhtar Kent Education Foundation Scholarship'in 2027/28 döngüsü için devam edip etmeyeceği, başvuru tarihi ve yaşam gideri desteği resmi sayfada yok (2026 döngüsü için 1 burs, £25,000/yıl)",
+    "Edinburgh'un uluslararası başvurularda need-blind olup olmadığı resmi sayfalarda belirtilmedi (UNVERIFIED)",
+    "Program sayfalarında kontenjan (number of places) bilgisi yayımlanmıyor",
+    "ATAS (Academic Technology Approval Scheme) şartının hangi mühendislik/CS programlarında gerektiği bu turda incelenmedi",
+    "Student visa vize harcı ve Immigration Health Surcharge tutarları Edinburgh sayfalarında verilmiyor; resmi UKVI sayfasından kontrol edilmeli (UNVERIFIED)",
+    "İngilizce testlerinin tam listesi (PTE, Duolingo vb.) bu turda ayrıntılı incelenmedi; IELTS/TOEFL/Cambridge/Oxford testleri teyit edildi",
+    "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru dönemi (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.ed.ac.uk/studying/international/country/middle-east/turkey",
+    "https://www.ed.ac.uk/studying/international/country/americas/united-states-of-america",
+    "https://cahss.ed.ac.uk/international-eu/entry-requirements/usa",
+    "https://science-engineering.ed.ac.uk/studying/undergraduate/applying/entrancerequirements/entry-requirements-for-usa-qualifications",
+    "https://study.ed.ac.uk/undergraduate/entry-requirements/english-language",
+    "https://study.ed.ac.uk/undergraduate/applying/making-application/when-apply",
+    "https://study.ed.ac.uk/undergraduate/applying/selection/how-select",
+    "https://study.ed.ac.uk/undergraduate/applying/selection/interviews-tests-portfolios",
+    "https://study.ed.ac.uk/undergraduate/fees-funding/living-costs",
+    "https://study.ed.ac.uk/programmes/undergraduate-a-z",
+    "https://study.ed.ac.uk/programmes/undergraduate-subjects",
+    "https://study.ed.ac.uk/programmes/undergraduate-subjects/computer-science-informatics",
+    "https://study.ed.ac.uk/programmes/undergraduate-subjects/engineering",
+    "https://study.ed.ac.uk/programmes/undergraduate-subjects/design",
+    "https://study.ed.ac.uk/programmes/undergraduate-subjects/biological-sciences",
+    "https://study.ed.ac.uk/programmes/undergraduate-subjects/biomedical-sciences",
+    "https://study.ed.ac.uk/programmes/undergraduate-fees?programme_code=UTCMPSI&year=2027",
+    "https://www.uwp.is.ed.ac.uk/edweb2-proxies/tuition-fees-single/index.php?env=live&level=ug&year=2027&programme_code=UTCMPSI",
+    "https://registryservices.ed.ac.uk/student-funding/undergraduate/international",
+    "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-undergraduates/international-and-eu-students/the-defne",
+    "https://registryservices.ed.ac.uk/student-funding/undergraduate/international/mathematics",
+    "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-undergraduates/international-and-eu-students/global",
+    "https://registryservices.ed.ac.uk/immigration/applying-for-visa/student-visa/requirements/financial-requirements/how-much-money",
+    "https://www.sps.ed.ac.uk/news-events/news/sps-subject-areas-climb-2026-qs-world-subject-rankings",
+    "https://study.ed.ac.uk/programmes/undergraduate/57-computer-science",
+    "https://study.ed.ac.uk/programmes/undergraduate/57-computer-science/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/58-computer-science",
+    "https://study.ed.ac.uk/programmes/undergraduate/58-computer-science/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/59-software-engineering",
+    "https://study.ed.ac.uk/programmes/undergraduate/59-software-engineering/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/430-informatics-5-year-undergraduate-masters-programme",
+    "https://study.ed.ac.uk/programmes/undergraduate/430-informatics-5-year-undergraduate-masters-programme/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/66-artificial-intelligence-and-computer-science",
+    "https://study.ed.ac.uk/programmes/undergraduate/66-artificial-intelligence-and-computer-science/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering",
+    "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/83-mechanical-engineering",
+    "https://study.ed.ac.uk/programmes/undergraduate/83-mechanical-engineering/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/109-electrical-and-mechanical-engineering",
+    "https://study.ed.ac.uk/programmes/undergraduate/109-electrical-and-mechanical-engineering/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/89-electronics-and-electrical-engineering",
+    "https://study.ed.ac.uk/programmes/undergraduate/89-electronics-and-electrical-engineering/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/75-engineering",
+    "https://study.ed.ac.uk/programmes/undergraduate/75-engineering/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/505-product-design",
+    "https://study.ed.ac.uk/programmes/undergraduate/505-product-design/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/81-structural-engineering-with-architecture",
+    "https://study.ed.ac.uk/programmes/undergraduate/81-structural-engineering-with-architecture/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/383-biomedical-sciences",
+    "https://study.ed.ac.uk/programmes/undergraduate/383-biomedical-sciences/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/4-biological-sciences",
+    "https://study.ed.ac.uk/programmes/undergraduate/4-biological-sciences/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/14-biological-sciences-molecular-biology",
+    "https://study.ed.ac.uk/programmes/undergraduate/14-biological-sciences-molecular-biology/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/10-biological-sciences-genetics",
+    "https://study.ed.ac.uk/programmes/undergraduate/10-biological-sciences-genetics/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/480-biological-sciences-molecular-genetics",
+    "https://study.ed.ac.uk/programmes/undergraduate/480-biological-sciences-molecular-genetics/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/13-biological-sciences-biochemistry",
+    "https://study.ed.ac.uk/programmes/undergraduate/13-biological-sciences-biochemistry/entry-requirements",
+    "https://study.ed.ac.uk/programmes/undergraduate/673-biological-sciences",
+    "https://study.ed.ac.uk/programmes/undergraduate/673-biological-sciences/entry-requirements"
+  ],
+  "verified_date": "2026-12-16"
+}

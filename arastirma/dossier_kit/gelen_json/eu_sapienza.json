@@ -1,0 +1,306 @@
+{
+  "id": "eu_sapienza",
+  "university_name": "Sapienza University of Rome",
+  "country": "İtalya",
+  "region": "EU",
+  "official_domain": "uniroma1.it",
+  "academic_year_checked": "2026/2027 giriş çağrıları (ACSAI, Bioinformatics, Molecular Biology/Medicinal Chemistry/CS for Pharmaceutical Applications, Sustainable Building Engineering) + MoveIN önseçim için 2026/2027 ve 2027/2028 Academic Requirements belgeleri; kontrol tarihi 2026-12-17. 2027/2028 program çağrıları bu tarihte henüz yayımlanmadığı için eşikler/kontenjanlar en son yayımlanan 2026/2027 çağrılarından alındı.",
+  "qs_2026_overall": "#128 (QS World University Rankings 2026; Sapienza resmi haberi: İtalya'da genelci üniversiteler arasında 1., Politecnico di Milano'nun ardından İtalya'da 2.)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED - Sapienza resmi QS by Subject 2026 haberi ilk 50'deki Pharmacy & Pharmacology #48 ve Physics & Astronomy #38'i veriyor; CS/mühendislik subject sıralamaları bu turda resmi Sapienza sayfasında teyit edilmedi.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Applied Computer Science and Artificial Intelligence BSc",
+      "ucas_or_program_code": "L-31; programme code 33502; test code 14824",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı (restricted access) program; 2026/2027: toplam 180 yer (EU/eşdeğer 120, AB-dışında ikamet edip vize gerektiren non-EU 60; bunlardan 5'i Marco Polo projesine ayrılı)",
+        "Non-EU aday yalnız 1. seçim turuna katılabilir; test: English TOLC-I (1 Tem 2024-Kas 2025 arası), CEnT-S (Kas 2025'ten itibaren; Matematik-R-Mantık/Veri Üzerinde Akıl Yürütme-Physics bölümleri) veya SAT (1 Oca 2024 sonrası); SAT skoru College Board kurum kodu 9038 ile Sapienza'ya gönderilmeli",
+        "Sıralamaya girmek ve kabul için dönüştürülmüş test puanında en az 36/100; puan 40/100 altında ise 1. yılda OFA (ek eğitim yükümlülüğü) verilir",
+        "MoveIN önseçimi: non-EU için SAT >960/1600 (1 Oca 2024 sonrası) veya CEnT-S dönüştürülmüş skor >0; minimum GPA 75/100",
+        "Değerlendirme komisyonu isterse online mülakat yapabilir; mülakat başarısızlığı test puanından bağımsız olarak kayıt hakkını düşürebilir",
+        "İngilizce B2 zorunlu: IELTS Academic 5.5, TOEFL iBT 72, FCE/CAE/CPE, PTE General Level 3 (B2) veya PTE Academic 42; English TOLC-I/CEnT-S/SAT almış olmak alternatif sayılıyor. IB/GCE veya EU-EEA-Schengen/Avustralya/Kanada/Yeni Zelanda/BK/ABD'de İngilizce verilmiş derece muafiyetleri var",
+        "2026/2027 takvimi: seçim ücreti 8 Mayıs-18 Haziran 2026, test 18 Haziran 2026'ya kadar; liyakat sıralaması 29 Temmuz 2026; kayıt harcı 1-7 Eylül 2026; non-EU boş kontenjanları için Eylül 2026'da ek listeler"
+      ],
+      "official_program_url": "https://acsai.di.uniroma1.it"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Sustainable Building Engineering BSc (Rieti Campus)",
+      "ucas_or_program_code": "L-23; programme code 33482 (test code 33482)",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Program katalogda 'Entrance test to verify knowledge' (bilgi doğrulama amaçlı giriş testi) olarak sınıflanıyor; 2026/2027 çağrısında ayrı non-EU kontenjan tablosu yayımlanmamış (sıralama/kontenjan yerine test + kayıt + OFA modeli)",
+        "Zorunlu giriş testi: CEnT-S (@CASA dahil; Kasım 2025-29 Ekim 2026) veya SAT (1 Oca 2023-29 Ekim 2026; skor College Board 9038 ile Sapienza'ya, en geç 29 Ekim 2026)",
+        "OFA eşiği: CEnT-S normalize skorda 18 altı veya SAT 800/1600 altı ise Matematik OFA'sı verilir; OFA ilk yıl içinde tamamlanmalı",
+        "MoveIN önseçim şartı (non-EU, yurt dışında ikamet): minimum GPA 80/100; SAT dönüştürülmüş skor >0 (MoveIN belgesi) / CEnT-S dönüştürülmüş skor >0; ön kabul mektubu (pre-acceptance) gerekli",
+        "İngilizce B2: IELTS 5.5, TOEFL iBT 80, Cambridge B2 First veya üzeri, Trinity ISE II veya üzeri. Muafiyetler arasında 'eğitim dili ağırlıklı olarak İngilizce olan akredite kurum diploması' da sayılıyor - Robert Kolej belgesinin bu maddeye girip girmediği okuldan alınacak resmî öğretim-dili belgesiyle teyit edilmeli (UNVERIFIED)",
+        "Program Rieti kampüsünde (Palazzo Aluffi); Sapienza'nın İngilizce mühendislik alanındaki ilk uluslararası lisans programı olarak tanıtılıyor; geleneksel inşaat mühendisliği profiline sürdürülebilirlik ekliyor",
+        "2026/2027 takvimi: MoveIN non-EU son tarih 15 Mayıs 2026; Universitaly ön kayıt 30 Haziran 2026; Infostud kaydı + 10 euro seçim ücreti 2 Temmuz-29 Ekim 2026; ilk taksit 1 Eylül-5 Kasım 2026"
+      ],
+      "official_program_url": "https://corsidilaurea.uniroma1.it/en/course/33482"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architectural Sciences (Scienze dell'Architettura) BSc",
+      "ucas_or_program_code": "L-17; programme code 33427; test code 14614",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; zorunlu giriş sınavı ARCHED (CISIA; @casa sınavı): 50 soru/100 dk (Metin Anlama 10, Çalışmalardan Edinilen Bilgi/Tarih ve Genel Kültür 10, Mantıksal Akıl Yürütme 10, Çizim ve Temsil 10, Fizik ve Matematik 10); doğru +1, yanlış -0,25",
+        "ARCHED puanı 50 üzerinden sıralamaya girer; eşitlikte bölüm puanları ve yaş sırası uygulanır; başvuru ücreti 45 euro (2025/2026 çağrısı)",
+        "İtalyanca öğretim olduğu için İtalyanca B2 şartı (yabancı diploma ile başvuran non-EU vize adayları için sınav/sertifika)",
+        "Fizik-Matematik bölümünde 1 puanın altı OFA getiriyor (Matematik; 2025/2026 çağrısı)",
+        "Sapienza'da İngilizce öğretimli ürün/endüstriyel tasarım lisansı yok; Design, Multivariate and Visual Communication ve Product and Service Design yalnız yüksek lisans (LM-12) düzeyinde, Product and Service Design İngilizce",
+        "2026/2027 kontenjanı bu turda ayrıntılı çıkarılmadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://corsidilaurea.uniroma1.it/en/course/33427"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Design BSc (Design)",
+      "ucas_or_program_code": "L-4; programme code 33426",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Katalogda 'Admission test' (giriş sınavı) prosedürüyle listeleniyor; İtalyanca öğretim için İtalyanca B2 beklenir",
+        "2026/2027 kontenjanı ve sınav ayrıntısı bu turda çıkarılmadı (UNVERIFIED); İngilizce öğretimli tasarım lisansı Sapienza'da yok"
+      ],
+      "official_program_url": "https://corsidilaurea.uniroma1.it/it/course/33426"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Clinical Engineering (Ingegneria Clinica) BSc",
+      "ucas_or_program_code": "L-9; programme code 33476",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İtalyanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Sapienza'da biyomedikal alanındaki lisans üç yıllık öğretim yalnız İtalyanca: 'Clinical Engineering' (Ingegneria Clinica) lisansı 33476",
+        "Katalogda erişim prosedürü 'Admission test' (giriş sınavı); İtalyanca öğretim için İtalyanca B2 (yabancı diploma + vize isteyen non-EU adaylar için sınav veya sertifika)",
+        "Biomedical Engineering (Ingegneria Biomedica) yalnız yüksek lisans (LM-21, kod 33485, İtalyanca) olarak sunuluyor; ayrıca LM-9 'Clinical Engineering Advanced' gibi yüksek lisans yolları var",
+        "2026/2027 non-EU kontenjanı ve test ayrıntısı bu turda çıkarılmadı (UNVERIFIED); İngilizce öğretimli biyomühendislik lisansı yok"
+      ],
+      "official_program_url": "https://corsidilaurea.uniroma1.it/it/course/33476"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Bioinformatics BSc",
+      "ucas_or_program_code": "L-2; programme code 33455; test code 12952",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı (restricted access) program; 2026/2027: EU/eşdeğer 45 yer, AB dışında ikamet eden non-EU (vize gerekli) 5 yer",
+        "Zorunlu giriş testi yalnız CEnT-S (@CASA dahil): Matematik 15 soru/30dk, Metin ve Veri Üzerinde Akıl Yürütme 15/30dk, Biyoloji 10/20dk, Kimya 10/20dk, Fizik 5/10dk; sıralamaya girmek için toplam skor 18'in üzerinde olmalı",
+        "English TOLC artık kabul edilmiyor (MoveIN ve çağrı); SAT bu programda alternatif olarak listelenmiyor",
+        "MoveIN önseçimi: CEnT-S dönüştürülmüş skor >0; minimum GPA 75/100; 12 yıllık lise diploması; Matematik-Fizik-Biyoloji-Kimya temel bilgisi öneriliyor",
+        "İngilizce B2 gerekli (CEnT-S İngilizce yapıldığı için çağrı B2 düzeyi şart koşuyor); MoveIN belgesinde sertifika zorunlu değil, IELTS/TOEFL/Cambridge B2 First/Trinity ISE öneriliyor; IB/GCE veya EU-EEA-Schengen/Avustralya/Kanada/Yeni Zelanda/BK/ABD'de İngilizce diploma muafiyeti var",
+        "İçerik: 1. yıl kimya-biyoloji-matematik-istatistik-fizik-BT temelleri; 2. yıl biyomedikal/biyomoleküler + kimya ve bilgisayar bilimi; 3. yıl hesaplamalı biyoloji ve makine öğrenmesi, biyokimya-patoloji-immünoloji-tıbbi kimya-farmasötik teknoloji + zorunlu staj",
+        "Giriş mülakatı şartı çağrıda yok (yalnız OFA telafi sınavında mülakat olabilir)",
+        "2026/2027 takvimi: non-EU için CEnT-S 18 Haziran 2026'ya kadar; Universitaly 30 Haziran 2026"
+      ],
+      "official_program_url": "https://corsidilaurea.uniroma1.it/en/course/33455"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Molecular Biology, Medicinal Chemistry and Computer Science for Pharmaceutical Applications BSc (Latina Campus)",
+      "ucas_or_program_code": "L-29; programme code 33457; test code 14229",
+      "degree_type": "BSc (Laurea)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kontenjanlı program; 2026/2027: EU/eşdeğer 20 yer, AB dışında ikamet eden non-EU (vize gerekli) 30 yer",
+        "Giriş testi: CEnT-S (tüm bölümler: Matematik 15/30dk, Metin ve Veri Üzerinde Akıl Yürütme 15/30dk, Biyoloji 10/20dk, Kimya 10/20dk, Fizik 5/10dk; @CASA dahil) veya SAT (College Board kodu 9038); sıralama için dönüştürülmüş toplam skor >0 gerekli",
+        "SAT/CEnT-S dönüşümü: CEnT-S ham skor 0-55, SAT 600-1600 referans alınarak 0-100 ölçeğine çevriliyor; SAT 600 ve altı ile CEnT-S 0'a denk gelen skorlar 0 sayılıyor",
+        "MoveIN önseçimi: minimum GPA 60/100; SAT 1 Oca 2025 sonrası / CEnT-S dönüştürülmüş >0; English TOLC kabul edilmiyor",
+        "İngilizce B2: IELTS 5.5+, TOEFL iBT 80+, Cambridge B2 First+, Trinity ISE II+; muafiyetler arasında EU-EEA-Schengen/Avustralya/Kanada/Yeni Zelanda/BK/ABD'de İngilizce diploma ve IB/GCSE var",
+        "3. yılda Klinik Biyokimya, Patoloji, İmmünoloji, Tıbbi Kimya, Farmasötik Teknoloji + hesaplamalı biyoloji/makine öğrenmesi ve zorunlu staj; mezuniyet için C1 İngilizce uygunluk sınavı da müfredatta var (MoveIN açıklaması)",
+        "2026/2027 takvimi: non-EU başvuru dönemi 22 Haziran-6 Temmuz 2026; sıralama 21 Temmuz 2026; harç ödemesi 1-7 Eylül 2026"
+      ],
+      "official_program_url": "https://corsidilaurea.uniroma1.it/en/course/33457"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (koşullu: 12 yıllık Lise Diploması + YKS başarı belgesi + programın giriş testi/seçimi + öğretim diline göre dil şartı)",
+    "requires_yks_placement": "true (Sapienza 'Accepted qualifications by Country' belgesi Türkiye için: Lise Diploması [2009'dan beri 12 yıl; 2008'e kadar 11 yıl] veya Mesleki ve Teknik Lise Diploması, hepsine ek olarak Türk uyruklular için YKS - Yükseköğretim Kurumları Sınavı başarı belgesi; TYT ve AYT'de minimum skor 0,5 (belgede yazan ifade); YTD alınmışsa aynı şart). Ayrıca diploma/transkript + Mezun Belgesi'nin e-Devlet Belge Doğrulama üzerinden elektronik doğrulanabilir olması + YKS belgesinin ÖSYM Sonuç Belgesi Kontrol Sistemi üzerinden doğrulanabilir olması + ARDI Statement of Correspondence isteniyor.",
+    "requires_foundation_or_studienkolleg": "hayır (12 yıl için gerekmez). 11 yıllık diploma + YKS alınmışsa MUR Procedure'ları md. 2.1 telafi önlemleri veya Sapienza Foundation Year ile 1 yıllık fark kapatılabilir; 11 yıllık diploma + YKS yoksa md. 2.2 önlemleri geçerli - Robert Kolej 12 yıllık olduğu için bu yol gerekmez",
+    "minimum_gpa_percent": "Program bazlı MoveIN önseçim eşikleri: ACSAI 75/100, Bioinformatics 75/100, Molecular Biology (Latina) 60/100, Sustainable Building Engineering 80/100. Çağrıların kendisinde ACSAI non-EU için diploma GPA'sı en az 75/100 şartı da var",
+    "details": "Non-EU ve İtalya dışında ikamet eden T.C. vatandaşı aday MoveIN önseçimi (2026/27: 22 Ara 2025-15 May 2026; EU/eşdeğer için 31 Tem 2026) + Universitaly ön kayıt (30 Haz 2026'ya kadar) + program çağrısına Infostud üzerinden başvuru adımlarını izler. Ön kabul mektubu (pre-acceptance) vize için zorunlu ön koşuldur ama ne vize ne de kontenjan garantisi vermez. 30 Kasım 2026 (2026/27) / 31 Ekim 2027 (2027/28) MUR vize başvuru son tarihleri Universitaly Procedure'larında sabit; Sapienza program çağrıları daha erken iç son tarihler koyabilir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission (Türk Lise Diploması ile başvuruda AP şartı yok; kabul giriş testine (CEnT-S/SAT/TOLC/ARCHED) ve sıralamaya dayanıyor. MoveIN ACSAI bölümünde AP testleri önseçimde 'ilgi uyandıran belgeler' arasında örnek olarak anılıyor ancak puan/quota şartı verilmiyor)",
+    "min_ap_count": "Türkiye diploması için AP şartı yok",
+    "min_ap_scores": "Türkiye diploması için AP puan şartı yok",
+    "ap_calc_ab_accepted": "AP hesabı kabulde kullanılmadığı için uygulanabilir değil (UNVERIFIED karşılığı yok; AB/BC ayrımı Sapienza Çağrılarında yer almıyor)",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["Türk Lise Diploması için AP dersi şartı yok"],
+      "core_engineering": ["Türk Lise Diploması için AP dersi şartı yok"],
+      "design_3d_modeling": ["Türk Lise Diploması için AP dersi şartı yok"],
+      "biomedical_bioeng": ["Türk Lise Diploması için AP dersi şartı yok"],
+      "molecular_compbio": ["Türk Lise Diploması için AP dersi şartı yok"]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research Sapienza giriş testleri listesinde yer almıyor; kota hesabı yapılmıyor (öğrencinin L10 AP Seminar dersi haftada 2 saat ders yüküdür, AP puanı değildir; sınavlar Mayıs 2027)",
+      "AP Chemistry de (L10; haftada 5 saat ders yükü) kabulde puan olarak kullanılmıyor; Mayıs 2027 sınavıdır"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UNVERIFIED - AP ile kredi/ders muafiyetine dair Sapienza çağrılarında bilgi bulunamadı."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT, Sapienza İngilizce lisanslarında CEnT-S/TOLC'a alternatif olarak kabul ediliyor: MoveIN önseçiminde ACSAI için SAT >960/1600 (1 Oca 2024 sonrası) şartı var; çağrıda SAT skoru College Board'dan kurum kodu 9038 ile Sapienza'ya gönderilmeli ve dönüştürülmüş puanla sıralamaya girilir (ACSAI'de minimum 36/100 dönüşümü; Molecular Biology'de dönüştürülmüş >0; Sustainable Building'de SAT 800 altı OFA). Bioinformatics çağrısında SAT alternatifi listelenmiyor (yalnız CEnT-S). ACT resmi çağrılarda geçmiyor (UNVERIFIED).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "CEnT-S (CISIA English Test - Sciences)",
+        "modules_or_topics": "Program bazlı bölümler: Bioinformatics ve Molecular Biology'de Matematik 15 soru/30dk + Metin ve Veri Üzerinde Akıl Yürütme 15/30dk + Biyoloji 10/20dk + Kimya 10/20dk + Fizik 5/10dk. ACSAI'de sayılan bölümler Matematik, Metin/Veri Akıl Yürütme ve Physics. @CASA (evden çevrimiçi) veya üniversite merkezinde; yanlış -0,25",
+        "test_dates": "2026/2027: ACSAI/Bioinformatics/Molecular Biology için non-EU test son tarihi 18 Haziran 2026; Sustainable Building için CEnT-S Kasım 2025-29 Ekim 2026. Kayıt testten yaklaşık 1 hafta önce 14:00'te kapanır",
+        "applies_to_programs": "ACSAI (L-31), Bioinformatics (L-2), Molecular Biology/Medicinal Chemistry/CS for Pharmaceutical Applications (L-29, Latina), Sustainable Building Engineering (L-23, Rieti)"
+      },
+      {
+        "exam_name": "SAT (College Board)",
+        "modules_or_topics": "Evidence-Based Reading and Writing + Math (toplam 400-1600). Sapienza'ya College Board kurum kodu 9038 ile resmi gönderim. Dönüşüm: SAT 600 taban alınarak 0-100 ölçeğine çevrilir; ACSAI'de en az 36/100 dönüşümü sıralama şartı, Molecular Biology'de >0, Sustainable Building'de 800 altı OFA",
+        "test_dates": "ACSAI/Molecular Biology: 18 Haziran 2026'ya kadar alınmış ve gönderilmiş olmalı (SAT 1 Oca 2024 / Molecular MoveIN 1 Oca 2025 sonrası). Sustainable Building: 1 Oca 2023-29 Ekim 2026 arası SAT, skorların 29 Ekim 2026'ya kadar Sapienza'ya ulaşması",
+        "applies_to_programs": "ACSAI, Molecular Biology (Latina), Sustainable Building Engineering (Bioinformatics'te SAT alternatifi yok)"
+      },
+      {
+        "exam_name": "TOLC-I / English TOLC-I / TOLC-S (CISIA)",
+        "modules_or_topics": "ACSAI'de EU/eşdeğer adaylar için TOLC-I (İtalyanca + ek İngilizce bölüm 24/30 şartıyla kısmi İngilizce muafiyeti) veya TOLC-S; non-EU vize adayları için English TOLC-I (1 Tem 2024-Kas 2025 arası alınmış olanlar). 2026/27 çağrısı ACSAI için TOLC-I ham skorunda minimum -12,5 (TOLC-S -13,75) sınırını da veriyor",
+        "test_dates": "ACSAI 1. seçim: test 18 Haziran 2026'ya kadar; 2. seçim (yalnız EU/eşdeğer): 24 Ağustos 2026'ya kadar",
+        "applies_to_programs": "ACSAI (Bioinformatics ve Molecular Biology'de English TOLC artık kabul edilmiyor - 'English TOLC test is no longer accepted')"
+      },
+      {
+        "exam_name": "ARCHED (CISIA) - Mimarlık/Tasarım",
+        "modules_or_topics": "50 soru/100dk: Metin Anlama 10, Tarih ve Genel Kültür 10, Mantıksal Akıl Yürütme 10, Çizim ve Temsil 10, Fizik ve Matematik 10; doğru +1, yanlış -0,25; Sapienza'da @casa uygulanıyor (2025/2026 çağrısı)",
+        "test_dates": "2025/2026: 24 Temmuz 2025; 2026/2027 çağrısı 16 Haziran 2026'da yayımlandı ancak tarih/kontenjan ayrıntısı bu turda çıkarılmadı (UNVERIFIED)",
+        "applies_to_programs": "Architectural Sciences (L-17), Architecture (LM-4 tek döngü), Building Engineering and Architecture (LM-4 tek döngü)"
+      }
+    ],
+    "interview_required": "ACSAI çağrısı: değerlendirme komisyonu adayları online mülakata davet edebilir; başarısız mülakat, test puanından bağımsız kayıt hakkını düşürebilir. Diğer İngilizce programların çağrılarında (Bioinformatics, Molecular Biology, Sustainable Building) giriş mülakatı şartı yer almıyor (yalnız OFA tamamlama sınavlarında/raporlarında mülakat olabilir)."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce programlarda B2 şartı. Örnek eşikler: ACSAI Annex 2: IELTS Academic 5.5+, TOEFL iBT 72+, FCE/CAE/CPE, PTE General Level 3 (B2)+, PTE Academic 42+; Sustainable Building/Bioinformatics/Molecular Biology çağrılarında genel şablon: IELTS 5.5+, TOEFL iBT 80+, Cambridge B2 First+, Trinity ISE II+. English TOLC-I/CEnT-S/SAT alınmış olması ACSAI'de alternatif sayılıyor. Bioinformatics MoveIN belgesinde sertifika zorunlu değil, IELTS/TOEFL/Cambridge/Trinity öneriliyor ve muafiyetler sayılıyor",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "İtalyanca öğretimli programlarda (Architectural Sciences, Design, Clinical Engineering ve diğer mühendislik lisansları) İtalyanca B2 sınavı/sertifikası şartı (yabancı diploma ile başvuran non-EU vize adayları için Sapienza'nın çevrimiçi düzenlediği İtalyanca sınavı veya tanınan B2 sertifikası - CELI/CILS/cert.it/PLIDA)",
+    "notes": "İngilizce muafiyetleri program bazlı değişiyor: IB Diploması, GCE, ve EU-EEA-Schengen/Avustralya/Kanada/Yeni Zelanda/BK/ABD'de akredite kurumdan İngilizce diploma/derece genel muafiyet kalıbı. Türkiye bu listelerde yok; Robert Kolej'in İngilizce öğretimi tek başına muafiyet sağlamıyor. Sustainable Building çağrısındaki Annex 5'teki 'eğitim dili ağırlıklı İngilizce olan akredite kurumdan diploma/derece' ifadesi daha geniş yazılmış - RC durumunun bu maddeye uyup uymadığı okulun öğretim dili belgesiyle teyit edilmeli (UNVERIFIED). Latinaca programında 3. yıl C1 İngilizce uygunluk sınavı müfredat şartı olarak belirtiliyor (MoveIN açıklaması)."
+  },
+  "application_process": {
+    "portal": "MoveIN önseçim (non-EU yurt dışı adaylar için sapienza.gomovein.com) + Infostud (Sapienza öğrenci sistemi; seçim başvurusu, 10 euro ücreti, harçlar) + Universitaly ön kayıt (vize) + DiSCo Lazio burs başvurusu (burs için ayrı)",
+    "deadlines": [
+      { "round": "MoveIN önseçim - yurt dışında ikamet eden non-EU (vize adayları)", "date": "22 Aralık 2025 - 15 Mayıs 2026", "note": "30 euro önseçim ücreti; aynı e-posta tüm platformlarda (MoveIN, CISIA/College Board, Infostud) kullanılmalı" },
+      { "round": "MoveIN önseçim - EU/eşdeğer adaylar", "date": "31 Temmuz 2026", "note": "Program çağrısındaki iç son tarihler daha erken olabilir" },
+      { "round": "Universitaly ön kayıt (vize için Letter of Eligibility)", "date": "30 Haziran 2026", "note": "Ön kabul mektubu alındıktan sonra; MUR vize son tarihi 30 Kasım 2026 (2026/27) / 31 Ekim 2027 (2027/28)" },
+      { "round": "ACSAI 1. seçim (non-EU dahil)", "date": "Başvuru/test ücreti 8 Mayıs-18 Haziran 2026; sıralama 29 Temmuz 2026; kayıt harcı 1-7 Eylül 2026", "note": "EU için 2. seçim: 22 Haziran-24 Ağustos 2026, test 24 Ağustos 2026'ya kadar" },
+      { "round": "Bioinformatics non-EU seçimi", "date": "CEnT-S 18 Haziran 2026'ya kadar; başvuru ücreti 10 euro", "note": "Universitaly 30 Haziran 2026" },
+      { "round": "Molecular Biology (Latina) non-EU seçimi", "date": "Başvuru 22 Haziran-6 Temmuz 2026; sıralama 21 Temmuz 2026; harç 1-7 Eylül 2026", "note": "Test 18 Haziran 2026'ya kadar alınmalı" },
+      { "round": "Sustainable Building Engineering (Rieti)", "date": "CEnT-S Kasım 2025-29 Ekim 2026 / SAT 1 Oca 2023-29 Ekim 2026; Infostud kaydı ve 10 euro 2 Temmuz-29 Ekim 2026; ilk taksit 1 Eylül-5 Kasım 2026", "note": "Kontenjan/sıralama modeli yok; test + kayıt + OFA" },
+      { "round": "DiSCo Lazio burs başvurusu (2026/2027)", "date": "22 Temmuz 2026 12:00", "note": "Bando güncellemesinde bu tarihte yalnız mezuniyet ödülü başvurusu açık bırakılmıştı; burs+ yurt başvuruları için aynı döngüde daha önce kapanan pencereler geçerliydi - sonraki döngüler için bando takip edilmeli" }
+    ],
+    "reference_letters_count": "Yok - referans mektubu şartı çağrılarda yer almıyor",
+    "essays_or_personal_statement": "Yok - kişisel ifade/niyet mektubu şartı İngilizce lisans çağrılarında yer almıyor (kabul test + sıralama temelli; ACSAI'de komisyon isterse online mülakat)",
+    "portfolio_or_maker_supplement": "Yok - portfolyo şartı çağrılarda yer almıyor; ARCHED sınavında 'Çizim ve Temsil' bölümü var ancak portfolyo dosyası istenmiyor",
+    "required_documents_checklist": [
+      "MoveIN önseçim başvurusu (non-EU yurt dışı için zorunlu) + 30 euro önseçim ücreti + ön kabul mektubu (pre-acceptance)",
+      "Infostud kaydı (aynı e-posta) + program seçim ücreti 10 euro (ACSAI/Bioinformatics/Molecular/Sustainable) veya 45 euro (ARCHED programları)",
+      "Giriş testi sonucu: CEnT-S (@CASA/@University) sertifikası veya SAT'in College Board'dan (kod 9038) Sapienza'ya gönderimi",
+      "Lise diploması (12 yıl) + transkript; Türkiye için YKS başarı belgesi (TYT ve AYT min 0,5); Mezun Belgesi e-Devlet Belge Doğrulama + YKS belgesi ÖSYM Sonuç Belgesi Kontrol Sistemi üzerinden doğrulanabilir kopyalar",
+      "ARDI Statement of Correspondence (Diploma Değeri Beyanı yerine geçen karşılaştırılabilirlik belgesi)",
+      "İngilizce B2 sertifikası (programa göre IELTS 5.5/TOEFL 72-80 vb.) veya muafiyet belgesi; İtalyanca programlar için İtalyanca B2 sınavı/sertifikası",
+      "Universitaly ön kaydı + öğrenci vizesi (tip 'Immatricolazione università') + pasaport; İtalya'ya vardıktan sonra 8 iş günü içinde oturum izni başvurusu",
+      "DiSCo bursu için: ISEEUP (CAF üzerinden parificato) + DSU belgeleri (LazioDiSCo portalı), Sapienza Infostud'da Borsista Disco beyanı"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "Yabancı gelir beyan eden öğrenciler için Sapienza Yönetmeliği Art. 38(2): ülke bandına göre sabit katkı - Band A €300, Band B €700, Band C €1.500/yıl. Türkiye Band B listesinde: €700 katkı + bölge vergisi €140 + pul damgası €16 = €856/yıl. Harç üç taksitte (Band B ilk taksit €210). Yabancı gelir için ISEE parificato ile harç indirimi bu maddede uygulanmıyor ('ISEE parificato' sunulamaz ifadesi var)",
+    "annual_tuition_eu": "İtalya'da gelir beyan edenler için ISEE'ye göre değişken harç; standart üst sınırlar: 1. katkı grubu fakülteler (Ekonomi, Hukuk, Edebiyat-Felsefe, Siyaset, Sosyoloji, İletişim) toplam €2.821/yıl; 2. grup (Mimarlık, Eczacılık ve Tıp, İnşaat ve Endüstri Mühendisliği, Bilgi Mühendisliği/Bilgisayar/İstatistik, Tıp ve Psikoloji, Tıp ve Diş Hekimliği, Matematik-Fizik-Doğa Bilimleri) toplam €2.924/yıl. Düşük ISEE için muafiyet/indirimler var (ayrıntı Art. 41 ve istisnalar sayfasında; bu turda dilim tablosu çıkarılmadı)",
+    "estimated_annual_living_cost": "Sapienza onaylı yurt listesinde Roma'da paylaşımlı daire odası aylık yaklaşık €500-850 (DoveVivo/Residenza Conti vb. güncel liste); Sapienza International Student Guide'da öğrencilerin Roma'da aylık en az €800-900 ile yaşaması gerektiği yazıyor (eski rehber, gösterge). Yıllık kabaca €9.600-10.800 yaşam + €856 harç (Band B) - gösterge hesap, Sapienza'nın güncel yıllık yaşam tahmini yok (UNVERIFIED)",
+    "visa_blocked_account_or_proof": "Sapienza harç sayfası, vize/oturma izni için INPS 17 Oca 2017 genelgesi uyarınca yeterli geçim kaynağı gösterilmesini şart koşuyor; Sapienza sayfalarında güncel aylık tutar bu turda bulunamadı (UNVERIFIED). 2026/27 MUR Procedure'larına göre vize başvuruları 30 Kasım 2026'ya kadar (2027/28: 31 Ekim 2027) diplomatik temsilciklere sunulmalı; Universitaly ön kaydı zorunlu, ön kabul tek başına vize hakkı vermez",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "LazioDiSCo bursu (Bando Diritto allo Studio 2026/2027; needs-based + merit)",
+        "coverage": "2026/2027 tutarları: ISEE dilimine göre - 'fuori sede' (evden uzak, 10+ ay kira sözleşmesi): €6.571,11 (ISEE ≤€14.169,94 ise €7.556,78) + günde 2 öğün yemek (€600 değerinde); 'pendolare': €3.590,71 (€4.129,32); 'in sede': €2.290,16 (€2.633,68). ISEE €18.893,25 ve üzerinde tutar kademeli olarak yarıya kadar (-en az €3.285,60 fuori sede) azalır. Kadın STEM öğrencilerinde +%20 artış var (bando art. 8). Kabul hâlinde DiSCo yurt yerleri de sıralamayla tahsis edilir",
+        "criteria": "ISEE/ISEEUP en fazla €28.339,88 ve ISPE/ISPEUP en fazla €61.608,48 (bkz. bando art. 12); yabancı öğrenciler için CAF üzerinden ISEEUP (parificato) ve DSU belgeleri gerekiyor; öğrencinin Sapienza'da 'Borsista Disco' statüsünde beyanı ile harç €30 + €140 + €16 = €186/yıla iner (sadece DiSCo sıralamasında Winner/Eligible olanlar). Uluslararası öğrenciler, aile çekirdeğinin en az %50'si yurt dışında ise 'fuori sede' sayılıyor (art. 10)",
+        "deadline": "2026/2027 bando: başvuru 22 Temmuz 2026 12:00'a kadar (güncelleme sonrası tarihte yalnız mezuniyet ödülü başvurusu açık kaldı) - sonraki döngüler için laziodisco.it bando sayfası takip edilmeli"
+      }
+    ],
+    "need_blind_for_internationals": "UNVERIFIED - Sapienza'nın uluslararası başvurularda need-blind olduğu resmi sayfalarda belirtilmedi; kabul test/sıralama temelli olduğundan maddi durum kabul aşamasında kullanılmıyor",
+    "notes": "İtalya dışında gelir elde eden Türk öğrenci için harç Band B €700 + €156 ek = €856/yıl (ISEE indirimine kapalı sabit sistem). LazioDiSCo bursu alınırsa Sapienza'da harç €186'ya düşer ve nakit burs + yemek + olası yurt hakkı doğar. DiSCo başvurusu için gereken ISEEUP (parificato) ile Sapienza Art. 38'deki 'yabancı gelir için ISEE parificato sunulamaz' ifadesi farklı amaçlıdır (harç indirimi vs burs); DiSCo için CAF parificato şartı Laziodisco bandosundadır - iki belgenin farkı DiSCo/Sapienza öğrenci işlerinden yazılı teyit edilmeli."
+  },
+  "masters_bridge_note": "İngilizce lisanslardan (ACSAI, Bioinformatics, Molecular Biology-Latina, Sustainable Building) sonra Sapienza'da çok sayıda İngilizce yüksek lisans (LM) programı var; İtalyanca lisanslar (çoğu mühendislik, Clinical Engineering, mimarlık/tasarım) İtalyanca B2 gerektiriyor. Ürün Tasarımı yalnızca yüksek lisans düzeyinde İngilizce (Product and Service Design LM-12, 16249 çağrısı). Biyomedikal mühendisliği lisansı İtalyanca (Clinical Engineering L-9); Biomedical Engineering yüksek lisansı (LM-21) İtalyanca.",
+  "fit_by_field": {
+    "cs_software": "Applied Computer Science and Artificial Intelligence BSc (L-31, tamamen İngilizce, Roma; 180 yer: non-EU 60; SAT >960 MoveIN eşiği, kabul için dönüştürülmüş 36/100, komisyon isterse online mülakat). İtalyanca Computer Science (L-31) ve Information Engineering (L-8) lisansları da var ancak İngilizce olan ACSAI CS alanındaki tek İngilizce lisans kapısı.",
+    "core_engineering": "İngilizce çekirdek mühendislik lisansı yalnız Sustainable Building Engineering (L-23, Rieti; bilgi doğrulama testi CEnT-S/SAT, GPA 80 MoveIN, OFA eşikleri). Diğer mühendislik lisansları (Mechanical, Civil, Electrical, Chemical, Aerospace, Management vb.) İtalyanca ve giriş testli (çoğu TOLC-I); non-EU kontenjanları bu turda program bazlı çıkarılmadı.",
+    "design_3d_modeling": "İngilizce ürün/endüstriyel tasarım lisansı yok. Architectural Sciences (L-17, İtalyanca, ARCHED) ve Design (L-4, İtalyanca) lisansları; Sustainable Building Engineering'de bina tasarımı/planlama içeriği var. Product and Service Design İngilizce yüksek lisans (LM-12) olarak ayrıca mevcut. Portfolyo şartı yok, ARCHED'ta çizim-temsil bölümü var.",
+    "biomedical_bioeng": "İngilizce biyomühendislik lisansı yok. En yakın lisans Clinical Engineering (L-9, İtalyanca, giriş testli). Biomedical Engineering yalnız İtalyanca yüksek lisans (LM-21). Biyomedikal içeriğe İngilizce yoldan en yakın kapılar Bioinformatics ve Molecular Biology (Latina) programları.",
+    "molecular_compbio": "İki İngilizce lisans: Bioinformatics (L-2; 45 EU + 5 non-EU yer; CEnT-S >18 toplam skor; biyokimya-genetik-moleküler biyoloji + bilgisayar bilimi entegrasyonu, 3. yıl hesaplamalı biyoloji/ML ve staj) ve Molecular Biology, Medicinal Chemistry and Computer Science for Pharmaceutical Applications (L-29, Latina; 20 EU + 30 non-EU yer; CEnT-S/SAT, dönüştürülmüş >0; ilaç keşfi odaklı, 3. yılda klinik biyokimya/patoloji/immünoloji/tıbbi kimya). Genetik/moleküler biyoloji yüksek lisansı (LM-6) ayrıca İngilizce."
+  },
+  "general_notes": {
+    "advantages": [
+      "İngilizce lisans portföyü 5 alanın 4'üne dokunuyor: ACSAI (CS/AI), Sustainable Building Engineering (çekirdek mühendislik + yapılı çevre tasarımı), Bioinformatics ve Molecular Biology-Latina (moleküler/hesaplamalı biyoloji); tasarım için ARCHED'li İtalyanca Architectural Sciences/Design yolları var",
+      "Non-EU harcı Türkiye için Band B ile öngörülebilir ve düşük: €700 katkı + €140 bölge vergisi + €16 pul = €856/yıl (standart üst sınır €2.924'ün çok altında)",
+      "Kabul test temelli ve şeffaf eşiklerle: ACSAI'de dönüştürülmüş 36/100 (MoveIN SAT >960), Bioinformatics'te CEnT-S >18, Molecular Biology'de >0; mülakat yalnız ACSAI'de komisyon isterse",
+      "LazioDiSCo bursu hem nakit (€6.571-7.557 fuori sede) hem harç indirimi (€186) hem yemek/yurt imkânı sağlıyor; STEM kadın öğrencilerinde +%20 artış var",
+      "CEnT-S @CASA ile evden sınav yapılabiliyor; SAT College Board kodu 9038 ile gönderiliyor; İngilizce TOLC'a gerek kalmıyor (CEnT-S/SAT yolları)",
+      "QS 2026 #128; Roma'da yaşam maliyeti Londra/ABD'ye göre belirgin düşük (onaylı yurtlarda oda €500-850/ay)"
+    ],
+    "risks_and_traps": [
+      "YKS şartı kesin: Türkiye diploması için YKS başarı belgesi (TYT ve AYT'de min 0,5) + e-Devlet/ÖSYM üzerinden doğrulanabilir Mezun Belgesi ve YKS belgesi + transkript + ARDI belgesi gerekiyor; eksik belgeyle kayıt yapılmıyor",
+      "AP'ler kabulde kullanılmıyor: Öğrencinin L10'daki AP Chemistry (haftada 5 saat) ve AP Seminar (haftada 2 saat) ders yükleridir, AP puanı değildir (sınavlar Mayıs 2027); Sapienza'da AP Seminar/Research kota hesabına girmiyor - çalışma planı CEnT-S (Matematik, Mantık, Biyoloji, Kimya, Fizik bölümleri) ve/veya SAT'a göre yapılmalı",
+      "Bioinformatics non-EU kontenjanı yalnız 5 yer (45 EU karşılığı) - en dar kapı; Molecular Biology-Latina'da non-EU 30 yer ile daha geniş",
+      "ACSAI'de komisyon online mülakat isteyebilir ve başarısız mülakat puandan bağımsız eleme getirir; MoveIN ön kabulü kontenjan/vize garantisi değildir",
+      "Sustainable Building Rieti'dedir (Roma dışı, küçük kampüs); MoveIN GPA eşiği 80/100 ile diğerlerinden yüksek",
+      "İngilizce muafiyetleri ülke listeli: Türkiye listelerde yok; Robert Kolej İngilizce öğretimi tek başına sertifikayı kaldırmıyor (Sustainable Annex 5'teki geniş ifadede okul belgesi gerekebilir - UNVERIFIED)",
+      "Yabancı gelir için harç indirimi kapalı (Band B sabit); DiSCo için ayrı ISEEUP parificato süreci var - iki belgenin farklı amaçlı olduğu karıştırılmamalı",
+      "Aralık 2026 itibarıyla 2026/2027 döngüsünün çoğu son tarihleri geçmiş durumda; 2027/2028 çağrıları henüz yayımlanmadı, sayılardaki eşikler/kontenjanlar değişebilir",
+      "Biomedical/clinical engineering ve ürün tasarımı lisansları İngilizce değil; İtalyanca B2 olmadan bu kapılar kapalı"
+    ],
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) Sapienza kabulü AP'ye değil CEnT-S/SAT'a bağlı: L11-L12'de CEnT-S bölümlerine hazırlık yürüt (Matematik, Metin ve Veri Üzerinde Akıl Yürütme, Biyoloji, Kimya, Fizik); ACSAI hedefliyorsan dönüşümde 36/100 (MoveIN'de SAT >960) ve komisyon mülakatına hazırlık, Bioinformatics hedefliyorsan >18 toplam skor hedefle. (2) L10 AP Chemistry (5 saat/hafta) ve AP Seminar (2 saat/hafta) dersleri Sapienza için puan değil; Mayıs 2027 AP sınavları İngiltere/ABD rotası için anlamlı, İtalya planında L11-L12 programına CEnT-S hazırlığı ekle. (3) YKS: Türkiye diplomasıyla başvuruda TYT+AYT'de en az 0,5 ve doğrulanabilir YKS belgesi şartı var - L12'de YKS'ye girip belgeyi ÖSYM sistemi üzerinden doğrulanabilir şekilde sakla; Mezun Belgesi'ni e-Devlet'ten al. (4) İngilizce: IELTS 5.5 / TOEFL 80 düzeyinde B2 sertifikasını L11-L12'de al; RC İngilizce öğretimi muafiyet sayılmıyor (Sustainable için okulun öğretim-dili belgesini ayrıca iste). (5) GPA: MoveIN eşikleri programa göre 60-80; Sustainable 80 en yükseği - not ortalamasını 80+ bandında tut. (6) Tasarımı açık tutmak istersen ARCHED hazırlığı (çizim-temsil, tarih, fizik-matematik) ve İtalyanca B2 için L11'den itibaren İtalyanca çalış; biyomedikal için Clinical Engineering İtalyanca yolunu ancak İtalyanca ile açabilirsin. (7) Borsa: DiSCo için ailenin gelir/varlık belgelerini (tercüme + CAF ISEEUP) L12 yazında hazırla; başvuru penceresi her yıl yaz aylarında (2026/27: 22 Temmuz)."
+  },
+  "verification_gaps": [
+    "2027/2028 program çağrıları henüz yayımlanmadı; kontenjanlar, eşikler ve takvim 2026/2027 çağrılarından alındı (MoveIN 2027/2028 belgesi önseçim eşiklerini veriyor ancak çağrı hükümleri öncelikli)",
+    "QS by Subject 2026'da CS/mühendislik sıralamaları Sapienza resmi sayfasında bu turda bulunamadı (UNVERIFIED)",
+    "Sustainable Building Engineering için 2026/2027 çağrısında non-EU kontenjan tablosu yok; program 'bilgi doğrulama testi' kategorisinde - kontenjan sayılıp sayılmadığı bu turda teyit edilemedi",
+    "Architectural Sciences/Design/Clinical Engineering 2026/2027 non-EU kontenjanları ve sınav ayrıntıları bu turda çıkarılmadı (ARCHED ayrıntıları 2025/2026 çağrısından)",
+    "Robert Kolej İngilizce öğretiminin Sustainable Building Annex 5 muafiyet maddesine (eğitim dili ağırlıklı İngilizce akredite kurum) girip girmeyeceği okul belgesi + Sapienza teyidi gerektirir (UNVERIFIED)",
+    "DiSCo Lazio bursunun 2026/2027 başvuru penceresi ve son tarihleri bando güncellemeleriyle değişken; Sapienza harç politikasındaki 'yabancı gelirde ISEE parificato yok' ifadesi ile DiSCo ISEEUP şartının birlikte nasıl işlediği yazılı teyit edilmeli",
+    "Vize geçim kaynağı güncel aylık tutarı ve Sapienza'nın güncel yıllık yaşam gideri tahmini bu turda resmi sayfada bulunamadı (UNVERIFIED)",
+    "ISEE'ye göre harç indirim dilim tablosu (İtalya'da gelir beyanı durumunda) ayrıntılı çıkarılmadı",
+    "AP ile kredi muafiyeti ve Sapienza'nın uluslararası başvurularda need-blind olup olmadığı resmi sayfalarda belirtilmedi (UNVERIFIED)",
+    "2026/2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.uniroma1.it/en/pagina/call-applications-english-taught-programmes",
+    "https://www.uniroma1.it/sites/default/files/field_file_allegati/14824_en_1.pdf",
+    "https://www.uniroma1.it/sites/default/files/field_file_allegati/12952_bioinformatics_en_0.pdf",
+    "https://www.uniroma1.it/sites/default/files/field_file_allegati/14229_molecular_biology_en_0.pdf",
+    "https://www.uniroma1.it/sites/default/files/field_file_allegati/33482_e.pdf",
+    "https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web.pdf",
+    "https://www.uniroma1.it/sites/default/files/field_file_allegati/admission_requirements_movein_2027-2028.pdf",
+    "https://www.uniroma1.it/sites/default/files/field_file_allegati/entry_requirements_for_qualifications_awarded_by_non-italian_education_systems.pdf.pdf",
+    "https://www.uniroma1.it/en/content/standard-registration-fee-amounts",
+    "https://www.uniroma1.it/en/pagina/tuition-fees-and-benefits",
+    "https://www.uniroma1.it/en/content/disco-lazio-regional-scholarships-university-degree-programmes",
+    "https://www.uniroma1.it/en/pagina/scholarships",
+    "https://www.uniroma1.it/en/pagina/register-affiliated-housing-facilities",
+    "https://acsai.di.uniroma1.it",
+    "https://corsidilaurea.uniroma1.it/en/course/33482",
+    "https://corsidilaurea.uniroma1.it/en/course/33427",
+    "https://www.universitaly.it/en/studenti-stranieri",
+    "https://www.universitaly.it/en/borse-studio",
+    "https://laziodisco.it/wp-content/uploads/2026/06/BANDO-DIRITTO-ALLO-STUDIO-26-27-1.pdf",
+    "https://laziodisco.it/bandi/bando-diritto-allo-studio-2026-2027/"
+  ],
+  "verified_date": "2026-12-17"
+}
