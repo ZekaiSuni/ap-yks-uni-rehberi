@@ -1,0 +1,430 @@
+{
+  "id": "us_bu",
+  "university_name": "Boston University (BU)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "bu.edu",
+  "academic_year_checked": "2026-2027 akademik yılı (Fall 2027 ilk yıl başvuru döngüsü; 2026-2027 öğrenim ücretleri/COA ve Class of 2029 / CDS verileriyle)",
+  "qs_2026_overall": "#88 dünya (QS World University Rankings 2026; ABD içinde #25 — bu.edu resmî duyurusu; önceki yıl #108)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (QS World University Rankings by Subject 2026 BU alan sıralamaları bu turda bu.edu üzerinden doğrudan teyit edilmedi)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (CAS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (CAS) bünyesindedir; güçlü matematik ve programlama hazırlığı önerilir.",
+        "AP Computer Science A (4/5 → 4 kredi, CAS CS 111) ve AP Calculus BC (4/5 → 8 kredi, CAS MA 123 & MA 124) giriş avantajı sağlar.",
+        "BU Hub genel eğitim çekirdeği tüm lisans okullarında ortaktır."
+      ],
+      "official_program_url": "https://www.bu.edu/cs/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Data Science (CDS — Faculty of Computing & Data Sciences)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Bağımsız ve disiplinlerarası Faculty of Computing & Data Sciences (CDS) fakültesi tarafından sunulur.",
+        "Algoritmalar, istatistiksel modelleme, makine öğrenimi ve hesaplamalı problem çözme odaklıdır.",
+        "AP Computer Science Principles (4/5 → CS 101 veya CDS DS 100) ve AP Calculus BC (4/5 → MA 123+124) kredi kazandırabilir."
+      ],
+      "official_program_url": "https://www.bu.edu/cds-faculty/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Engineering (ENG)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering (ENG) — Electrical & Computer Engineering bölümü.",
+        "Donanım ve yazılım mühendisliği birleşimi; AP Calculus BC (4/5) ve AP Physics C: Mechanics & E&M (4/5 → CAS PY 211/251 ve PY 212/252) önerilir."
+      ],
+      "official_program_url": "https://www.bu.edu/eng/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering (ENG)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering (ENG) çekirdek mühendislik programı.",
+        "Calculus tabanlı fizik ve yüksek matematik hazırlığı beklenir; AP Calculus BC (4/5) ve AP Physics C (4/5) güçlü başlangıç sağlar."
+      ],
+      "official_program_url": "https://www.bu.edu/eng/academics/departments-and-divisions/mechanical-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering (ENG)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering (ENG) — Electrical & Computer Engineering bölümü.",
+        "AP Calculus BC (4/5) ve AP Physics C: Mechanics / E&M (4/5) önerilir."
+      ],
+      "official_program_url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (BME — ENG)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "BU'nun en güçlü ve bilinen mühendislik programlarından biridir (College of Engineering — BME).",
+        "AP Calculus BC (4/5), AP Physics C (4/5), AP Chemistry (4/5 → CAS CH 131) ve AP Biology (4/5) güçlü temel sağlar."
+      ],
+      "official_program_url": "https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology / Biochemistry & Molecular Biology / Mathematics (CAS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (CAS) bünyesinde temel bilim ve yaşam bilimleri programları.",
+        "AP Biology (4 → 4 cr; 5 → 8 cr, ör. CAS BI 107 & BI 108) ve AP Chemistry (4/5 → 4 cr, CAS CH 131; bölüm danışmanlığına göre pre-health için BU kimya dizisi önerilebilir)."
+      ],
+      "official_program_url": "https://www.bu.edu/cas/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Health Sciences / Human Physiology / Behavior & Health (Sargent College)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Sargent College of Health & Rehabilitation Sciences bünyesinde sunulur (ayrıca Nutritional Science ve Speech, Language & Hearing Sciences mevcuttur).",
+        "Not: ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir; lisansta doğrudan MD yoktur, Sargent güçlü bir pre-med/sağlık tabanı sunar."
+      ],
+      "official_program_url": "https://www.bu.edu/sargent/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Administration (Questrom School of Business)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. in Business Administration",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Questrom School of Business — doğrudan 1. sınıf girişi mevcuttur; temel yönetim, finans, analitik ve deneyimsel öğrenim odaklıdır.",
+        "Güçlü matematik (AP Calculus AB/BC) ve ekonomi (AP Micro/Macro 4/5 → CAS EC 101/102) hazırlığı avantaj sağlar."
+      ],
+      "official_program_url": "https://www.bu.edu/questrom/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics (CAS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (CAS) — Ekonomi bölümü (ayrıca Mathematics & Economics çift alan seçenekleri mevcuttur).",
+        "AP Microeconomics (4/5 → 4 cr CAS EC 101) ve AP Macroeconomics (4/5 → 4 cr CAS EC 102) doğrudan giriş ders eşdeğerliği verir."
+      ],
+      "official_program_url": "https://www.bu.edu/econ/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "International Relations (Frederick S. Pardee School of Global Studies)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Pardee School of Global Studies — uluslararası ilişkiler, küresel kalkınma ve bölgesel çalışmalar (Avrupa, Asya, Afrika vb.).",
+        "ABD sisteminde hukuk (JD) lisansüstü olduğundan pre-law rotası olarak da sıklıkla tercih edilir."
+      ],
+      "official_program_url": "https://www.bu.edu/pardee/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science (CAS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (CAS) — klasik lisans hukuku (LLB) yoktur; siyaset bilimi pre-law için temel lisans programıdır."
+      ],
+      "official_program_url": "https://www.bu.edu/polisci/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology & Neuroscience (CAS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (CAS) — Psychology ve disiplinlerarası Neuroscience lisans programları.",
+        "AP Psychology (4/5 → 4 cr CAS PS 101) doğrudan giriş dersi kredisi sağlar."
+      ],
+      "official_program_url": "https://www.bu.edu/psych/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film & Television / Journalism / Media Science / Advertising & PR (COM)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Communication (COM) — ABD'nin köklü iletişim fakültelerinden biridir; liberal arts temeli ile uygulamalı medya/prodüksiyon eğitimini birleştirir."
+      ],
+      "official_program_url": "https://www.bu.edu/com/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Graphic Design, Painting, Sculpture (BFA — CFA School of Visual Arts)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.F.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ZORUNLU PORTFOLYO (SlideRoom — bucfa.slideroom.com): 15–20 güncel eser (doğrudan gözleme dayalı çizim, su temsili ve bağımsız/eskiz defteri çalışmaları dahil).",
+        "College of Fine Arts (CFA) bünyesinde yoğun stüdyo eğitimi."
+      ],
+      "official_program_url": "https://www.bu.edu/cfa/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Music & Theatre Arts (BM / BFA — CFA)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.M. / B.F.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ZORUNLU SEÇME / ÖN ELEME (Acceptd): Music ve Theatre programlarında Acceptd portalı üzerinden ön eleme (prescreening), canlı/kayıt audition veya tasarım/prodüksiyon portfolyosu gerekir.",
+        "KRİTİK TAKVİM: ED 2 ve RD için pek çok Music enstrüman/ses ve Theatre prescreening materyali 1 Aralık son tarihine tabidir (Common App 5 Ocak)."
+      ],
+      "official_program_url": "https://www.bu.edu/cfa/admissions/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History & English (CAS) / Kilachand Honors College / CGS / Wheelock",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "CAS History ve English programları. AP English Language (4/5 → 4 seçmeli kredi) ve AP English Literature (4/5 → 4 cr CAS EN 100) BU'nun zorunlu ilk yıl yazma dersi WR 120'den muafiyet SAĞLAMAZ.",
+        "BU'daki toplam 10 lisans okulu/koleji arasında ayrıca: Kilachand Honors College (üniversite geneli disiplinlerarası onur programı), College of General Studies (CGS — 2 yıllık temel çekirdek sonrası diğer okullara geçiş) ve Wheelock College of Education & Human Development yer alır."
+      ],
+      "official_program_url": "https://www.bu.edu/academics/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no",
+    "minimum_gpa_percent": null,
+    "details": "Boston University, Türkiye'de 12 yıllık lise eğitimi sonunda alınan Türk MEB Lise Diploması'nı doğrudan lisans başvurusu için tanır; YKS (TYT/AYT) yerleştirmesi veya hazırlık/foundation yılı zorunlu değildir. Bütüncül (holistic) değerlendirme uygulanır; sabit bir % not ortalaması barajı yoktur ancak lise ders zorluğu (rigor) ve akademik başarı temel ölçütlerdir. İngilizce dışındaki resmî transkript/belgelere onaylı İngilizce çeviri eklenmelidir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_but_strongly_recommended_for_rigor_and_credit",
+    "min_ap_count": "Zorunlu asgari sayı yok (ders zorluğu bütüncül değerlendirmede kritiktir)",
+    "min_ap_scores": "4–5 (BU Advanced Credit Guide'da ders kredisi/eşdeğerliği için standart olarak 4 veya 5 puan istenir)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu değil; AP Calculus BC (4/5 → CAS MA 123+124), AP Computer Science A (4/5 → CAS CS 111) ve CS Principles (4/5 → CS 101 / CDS DS 100) önerilir."
+      ],
+      "core_engineering": [
+        "Zorunlu değil; AP Calculus BC (4/5) ve AP Physics C: Mechanics & E&M (4/5 → CAS PY 211/251 & 212/252) önerilir."
+      ],
+      "design_3d_modeling": [
+        "BU'da akredite B.Arch mimarlık programı yoktur; CFA Visual Arts için SlideRoom portfolyosu (15–20 eser) belirleyicidir."
+      ],
+      "biomedical_bioeng": [
+        "AP Calculus BC (4/5), AP Physics C (4/5), AP Chemistry (4/5 → CAS CH 131) ve AP Biology (4/5) önerilir."
+      ],
+      "molecular_compbio": [
+        "AP Biology (4 → 4 cr; 5 → 8 cr BI 107+108) ve AP Chemistry (4/5 → CAS CH 131) önerilir."
+      ],
+      "medicine_health": [
+        "Sargent sağlık bilimleri için AP Biology, AP Chemistry ve AP Statistics/Calculus faydalıdır."
+      ],
+      "econ_business_finance": [
+        "AP Calculus AB/BC, AP Microeconomics (4/5 → CAS EC 101) ve AP Macroeconomics (4/5 → CAS EC 102) önerilir."
+      ],
+      "law_ir_politics": [
+        "Zorunlu AP yok; güçlü tarih, ekonomi, hükümet ve yazma ağırlıklı AP dersleri avantaj sağlar."
+      ],
+      "psychology_cogsci": [
+        "AP Psychology (4/5 → CAS PS 101) ve AP Statistics/Biology önerilir."
+      ],
+      "humanities_arts_media": [
+        "AP English Lang/Lit (4/5) WR 120'den muafiyet sağlamaz; CFA için portfolyo/audition asıl belirleyicidir."
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (BU Advanced Credit Guide'da otomatik doğrudan ders eşdeğerliği / kredi tablosu yer almaz)",
+      "AP Research (BU Advanced Credit Guide'da otomatik doğrudan ders eşdeğerliği / kredi tablosu yer almaz)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Resmî College Board kurum kodu: 3087. BU Advanced Credit Guide kapsamında genel olarak 4 veya 5 puanlara kredi verilir (okula/bölüme göre uygulama değişebilir): Calculus AB (4/5 → 4 cr CAS MA 123); Calculus BC (4/5 → 8 cr CAS MA 123 & MA 124); Physics 1 (4/5 → 4 cr CAS PY 105); Physics 2 (4/5 → 4 cr CAS PY 106); Physics C: Mechanics (4/5 → 4 cr CAS PY 211 veya PY 251); Physics C: E&M (4/5 → 4 cr CAS PY 212 veya PY 252); Chemistry (4/5 → 4 cr CAS CH 131); Biology (4 → 4 cr BI 105/107/108 veya CGS NS 201; 5 → 8 cr BI 107 & BI 108); Computer Science A (4/5 → 4 cr CAS CS 111); CS Principles (4/5 → 4 cr CS 101 veya CDS DS 100); Microeconomics (4/5 → 4 cr CAS EC 101); Macroeconomics (4/5 → 4 cr CAS EC 102); Psychology (4/5 → 4 cr CAS PS 101); English Language & Comp. (4/5 → 4 seçmeli kredi); English Literature & Comp. (4/5 → 4 cr CAS EN 100). KRİTİK: Ne AP English Lang ne de AP English Lit BU'nun zorunlu ilk yıl yazma dersi WR 120'den muafiyet SAĞLAMAZ. AP Seminar ve AP Research için resmî tabloda otomatik doğrudan ders eşdeğerliği bulunmamaktadır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-OPTIONAL (Fall 2028 ve Spring 2029 kabul döngüleri dahil!). Tüm lisans okulları/kolejleri ve tüm merit burs programları için SAT/ACT isteğe bağlıdır; göndermeyen adaylar dezavantajlı sayılmaz. Gönderen adaylarda hem SAT hem ACT için SUPERSCORING uygulanır. Resmî veriler (Class of 2029 / CDS): 76.776 başvuru, ~9.853 kabul (~%12,83 kabul oranı; gelen sınıfın ~%59'u Early Decision havuzundan!). Test gönderenler arasında SAT orta %50: 1420–1510 (ERW 700–750, Math 720–780; medyan ~1470, ortalama ~1466; gönderim ~%36); ACT orta %50: 33–34 (gönderim ~%10; Class of 2029 ortalama ~32).",
+    "subject_entrance_tests": [],
+    "interview_required": "Standart lisans programlarında mülakat zorunlu değildir. İstisna: College of Fine Arts (CFA) Music ve Theatre programlarında Acceptd üzerinden audition/portfolyo değerlendirmesi ve bazı tasarım/prodüksiyon alanlarında mülakat uygulanır."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Ana dili İngilizce olmayan adaylar için kabul edilen resmî sınavlar: TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği: rekabetçi adaylarda genel 5.0+ ve tutarlı alt skorlar; 20 Ocak 2026 öncesi eski ölçek: 90–100+ ve her bölüm min 20; Home Edition kabul edilir) | IELTS Academic 7.0+ genel | Duolingo English Test (DET) 125–135+ (tüm alt skorlarla birlikte gönderilmeli). KABUL EDİLMEYENLER: IELTS Indicator, TOEFL ITP Plus, TOEFL Essentials, IELTS One Skill Retake.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezuniyet otomatik İngilizce yeterlik muafiyeti sağlamaz; ana dili İngilizce olmayan tüm adaylar kural olarak TOEFL/IELTS/DET göndermelidir. Özel durumlarda resmî 'English Proficiency Waiver Request Form' başvuru son tarihine kadar tam başvuru paketiyle (transkriptler dahil) iletilerek Board of Admissions onayına sunulabilir (onay tamamen kurul takdirindedir)."
+  },
+  "application_process": {
+    "portal": "Common Application (veya QuestBridge) — $80 iade edilmeyen başvuru ücreti (uygun adaylara Common App fee waiver). CFA Visual Arts için SlideRoom (bucfa.slideroom.com); CFA Music & Theatre için Acceptd.",
+    "deadlines": [
+      { "round": "Early Decision 1 (ED 1 — BAĞLAYICI!)", "date": "2 Kasım 2026", "note": "Fall 2027 giriş döngüsü resmî tarihi. Karar: 14 Aralık 2026. (Uluslararasılar için need-based CSS Profile/FAFSA geçerli değildir.)" },
+      { "round": "Merit Scholarship Son Tarihi (Trustee & Presidential!)", "date": "1 Aralık 2026", "note": "KRİTİK: Uluslararası öğrencilere de açık olan Trustee Scholarship (ayrı Common App denemesi ZORUNLU!) ve Presidential Scholarship (ek deneme yok, otomatik değerlendirme) için tüm başvurunun en geç 1 Aralık'a kadar teslim edilmesi şarttır!" },
+      { "round": "CFA Music & Theatre Prescreening (ED 2 / RD)", "date": "1 Aralık 2026", "note": "Theatre ve seçili Music enstrüman/ses alanlarında (cello, double bass, flute, viola, piano, trumpet, violin, voice vb.) ön eleme kayıtları." },
+      { "round": "Early Decision 2 (ED 2 — BAĞLAYICI!)", "date": "5 Ocak 2027", "note": "Karar: 8 Şubat 2027. (Burs değerlendirmesi için 1 Aralık tarihine uyulmuş olması gerekir.)" },
+      { "round": "Regular Decision (RD — Bağlayıcı Değil)", "date": "5 Ocak 2027", "note": "Tüm lisans okulları/kolejleri için standart RD son tarihi (CFA Music canlı audition planlama ~8 Ocak, kayıt/kompozisyon portfolyosu ~15 Ocak)." }
+    ],
+    "reference_letters_count": "Common App School Report + Rehber Danışman Tavsiye Mektubu + 1 zorunlu akademik öğretmen değerlendirmesi (Teacher Evaluation).",
+    "essays_or_personal_statement": "Common App Personal Essay + 1 zorunlu BU ek denemesi ('What about being a student at BU most excites you?' — 300 kelime veya daha az; döngüye göre kampüse katkı sorusu eşlik edebilir). Trustee Scholarship başvurusu için ek olarak 2 seçenekten 1 deneme (≤600 kelime; Elie Wiesel veya Ralph Waldo Emerson alıntılı sorular, 1 Aralık son tarih!).",
+    "portfolio_or_maker_supplement": "CFA School of Visual Arts: SlideRoom (bucfa.slideroom.com) üzerinden 15–20 güncel eserlik zorunlu portfolyo. CFA School of Music & Theatre: Acceptd portalı üzerinden prescreening/audition veya tasarım/prodüksiyon portfolyosu (ED 2/RD pek çok prescreen 1 Aralık!).",
+    "required_documents_checklist": [
+      "Common Application (hedef BU okulu/koleji seçili ve BU ek denemesi dahil)",
+      "$80 iade edilmeyen başvuru ücreti (veya Common App fee waiver)",
+      "Resmî lise transkriptleri (Türkçe ise onaylı İngilizce çevirisiyle) + final mezuniyet belgesi/Türk MEB Lise Diploması",
+      "Common App School Report + Counselor Recommendation",
+      "1 zorunlu akademik öğretmen değerlendirmesi",
+      "İngilizce yeterlik skoru (TOEFL iBT / IELTS Academic / Duolingo — veya 1 Aralık/son tarihe kadar Waiver Request Form)",
+      "İsteğe bağlı SAT/ACT skorları (test-optional; Fall 2028/Spring 2029 dahil; superscoring uygulanır)",
+      "Trustee Scholarship için ek deneme (≤600 kelime, Common App üzerinden — 1 Aralık son tarih!)",
+      "CFA Visual Arts için SlideRoom portfolyosu (15–20 eser) / CFA Music & Theatre için Acceptd prescreening & audition",
+      "Kayıt sonrası F-1 vizesi (Form I-20) için 'Confidential Statement for Financing Studies' ve banka/sponsorluk dökümleri (ilk yılın tam maliyetini kanıtlayan likit fon)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 Resmî Öğrenim Ücreti ve Zorunlu Harçlar: Tuition $73,024/yıl + Mandatory Fees $1,570/yıl = $74,594/yıl (özel üniversite; eyalet-içi/dışı ayrımı yoktur).",
+    "annual_tuition_eu": "Geçerli değil (ABD özel üniversitesi: T.C., AB ve ABD vatandaşları aynı öğrenim ücretini öder).",
+    "estimated_annual_living_cost": "2026-2027 Resmî Cost of Attendance (COA — kampüste yaşayan lisans öğrencisi): Barınma (Housing, standart ortalama) $13,170 + Yemek (Food/Dining Plan) $7,570 → Toplam Doğrudan Fatura (Total Billed Expenses: Tuition+Fees+Housing+Food) = $95,334/yıl. Dolaylı/Tahmini Diğer Giderler: Kitap & Materyal $1,000 + Kişisel Giderler $1,455 + Yerel Ulaşım $630 = $3,085/yıl. TOPLAM RESMÎ COA: $98,419/yıl. ZORUNLU SAĞLIK SİGORTASI (SHIP — 2026-2027 Basic Plan, öğrenci): $4,054/yıl (Massachusetts yasası ve BU kuralı gereği uluslararası öğrencilere otomatik faturalanır; yalnızca ABD standartlarında eşdeğer başka bir poliçe varsa feragat/waiver edilebilir). SHIP dahil efektif yıllık bütçe ~$102,473/yıl seviyesindedir!",
+    "visa_blocked_account_or_proof": "BU uluslararası öğrencilere need-based yardım vermediğinden, Form I-20 (F-1 vizesi) düzenlenebilmesi için 'Confidential Statement for Financing Studies' formu ve ilk akademik yılın tam maliyetini (~$98,419 COA + varsa SHIP $4,054) kapsayan likit banka mektubu/sponsorluk belgesi sunulması zorunludur.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Trustee Scholarship (Uluslararası öğrencilere AÇIK — Merit)",
+        "coverage": "Tam lisans öğrenim ücreti (Full Tuition, 2026-27 değeri ~$73,024/yıl) + zorunlu öğrenci harçları ($1,570/yıl). 4 yıla kadar yenilenebilir (min 3.00 GPA ve ikamet şartı).",
+        "criteria": "BU'nun en prestijli liyakat bursudur; dünya çapında yılda yalnızca ~20 öğrenci seçilir. Common App üzerinden ayrı Trustee Scholarship denemesi (≤600 kelime) ZORUNLUDUR.",
+        "deadline": "1 Aralık 2026 (Common App + Trustee denemesi eksiksiz teslim)"
+      },
+      {
+        "name": "Presidential Scholarship (Uluslararası öğrencilere AÇIK — Merit)",
+        "coverage": "Önemli güncelleme: Fall 2026 girişlilerinden itibaren SABİT $25,000/yıl yerine YARI ÖĞRENİM ÜCRETİ (Half-Tuition; 2026-27 değeri ~$36,512/yıl!) olarak güncellenmiştir. 4 yıla kadar yenilenebilir.",
+        "criteria": "Olağanüstü akademik başarı, yaratıcılık, liderlik ve toplumsal etki gösteren yeni lisans öğrencileri (uluslararasılar dahil). Ayrı başvuru veya ek deneme GEREKMEZ; otomatik değerlendirilir.",
+        "deadline": "1 Aralık 2026 (tüm kabul başvurusunun eksiksiz teslimi)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir. BU'da bu alanları hedefleyen lisans öğrencileri CAS (Biology, Biochemistry, Political Science, Economics), Pardee (IR) veya Sargent College (Health Sciences, Human Physiology) üzerinden pre-med / pre-law rotalarını izler. Ayrıca BU'da akredite bir lisans Mimarlık (B.Arch) programı bulunmamaktadır.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü: CAS Computer Science (B.A.), bağımsız Faculty of Computing & Data Sciences (CDS) bünyesinde Data Science (B.S.) ve ENG Computer Engineering (B.S.) modern ve esnek seçeneklerdir.",
+    "core_engineering": "Sağlam ve şehir kampüsüne entegre: College of Engineering (ENG) Mechanical Engineering ve Electrical Engineering (B.S.) programları sunar.",
+    "design_3d_modeling": "SINIRLI: BU'da akredite lisans Mimarlık (B.Arch) programı YOKTUR. Görsel sanatlar ve grafik tasarım ilgisi olanlar CFA School of Visual Arts (BFA — SlideRoom 15–20 eser portfolyo) programını değerlendirebilir.",
+    "biomedical_bioeng": "BU'nun amiral gemisi mühendislik alanı: College of Engineering BME (Biomedical Engineering) ulusal ölçekte yüksek itibarlı ve araştırma odaklıdır.",
+    "molecular_compbio": "CAS bünyesinde Biology, Biochemistry & Molecular Biology ve Mathematics programları güçlü laboratuvar ve Boston biyoteknoloji ekosistemi erişimi sunar.",
+    "medicine_health": "ABD sisteminde MD lisansüstüdür (lisansta doğrudan Tıp yoktur). Sargent College (Health Sciences, Human Physiology, Behavior & Health, Nutritional Science) güçlü sağlık bilimleri lisans programları sunar.",
+    "econ_business_finance": "Çok güçlü: Questrom School of Business (doğrudan giriş BBA/B.S.) ve CAS Economics (AP Micro/Macro doğrudan EC 101/102 sayılır!) Boston finans merkezine yakınlığıyla öne çıkar.",
+    "law_ir_politics": "Klasik lisans hukuku (LLB) yoktur (JD lisansüstüdür). Frederick S. Pardee School of Global Studies (International Relations) ve CAS Political Science uluslararası ilişkiler/pre-law için çok güçlüdür.",
+    "psychology_cogsci": "CAS Psychology ve Neuroscience programları güçlü araştırma altyapısına sahiptir (AP Psychology 4/5 → CAS PS 101).",
+    "humanities_arts_media": "BU'nun en güçlü olduğu alanlardan: College of Communication (COM — Film & TV, Journalism, Media Science, Advertising/PR), CFA (Visual Arts, Music, Theatre — portfolyo/audition) ve CAS History/English."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS World University Rankings 2026'da #88 dünya (ABD #25; önceki yıl #108'den 20 sıra yükseliş!).",
+      "Uluslararası öğrencilere de AÇIK 2 prestijli merit burs (1 Aralık son tarih!): Trustee Scholarship (tam öğrenim + harçlar, ~20 kişi/yıl) ve Fall 2026'dan itibaren HALF-TUITION'a yükseltilen Presidential Scholarship!",
+      "10 lisans okulu/koleji ve BU Hub ile olağanüstü disiplinlerarası genişlik: CAS, ENG (güçlü BME!), Questrom, COM, CFA, Sargent, Pardee, Kilachand Honors College, CDS (Data Science) ve CGS.",
+      "Fall 2028 / Spring 2029'a kadar TEST-OPTIONAL (merit burslar dahil; gönderimde superscoring) ve Duolingo English Test (125–135+) kabulü.",
+      "Yüksek uygulanabilirlikte AP kredi tablosu: Calc BC (4/5 → 8 cr), Bio (5 → 8 cr), Physics C (4/5 → 4'er cr), CS A (4/5 → CS 111), Micro/Macro (4/5 → EC 101/102), Psych (4/5 → PS 101)."
+    ],
+    "risks_and_traps": [
+      "ULUSLARARASI İHTİYAÇ BURSU (NEED-BASED AID) KESİNLİKLE YOK: BU'nun need-based bursları ve 'BU Promise' yalnızca ABD vatandaşları ve daimi ikamet sahiplerine açıktır. Yıllık fatura ~$95,334, resmî COA $98,419 ve zorunlu SHIP sağlık sigortasıyla ($4,054) efektif bütçe ~$102,473/yıl'a ulaşır!",
+      "1 ARALIK BURS & CFA PRESCREEN TUZAĞI: ED 2 ve RD son tarihi 5 Ocak olsa da, Trustee ve Presidential merit burslarından yararlanmak (ve pek çok CFA Music/Theatre ön elemesini tamamlamak) için 1 ARALIK tarihini kaçırmak geri dönüşsüzdür!",
+      "YÜKSEK EARLY DECISION AĞIRLIĞI: Class of 2029 gelen sınıfının yaklaşık %59'u Early Decision (bağlayıcı!) havuzundan kabul edilmiştir; toplam kabul oranı ~%12,83'tür.",
+      "AP ENGLISH & CAPSTONE SINIRLARI: AP English Lang/Lit BU'nun zorunlu ilk yıl yazma dersi WR 120'den muafiyet SAĞLAMAZ. AP Seminar ve AP Research için resmî tabloda otomatik ders eşdeğerliği yoktur.",
+      "İNGİLİZCE MUAFİYETİ OTOMATİK DEĞİL: İngilizce eğitim veren özel Türk liselerinden mezuniyet otomatik muafiyet sağlamaz (yalnızca Waiver Request Form ile kurul takdirine sunulabilir). Ayrıca IELTS Indicator, TOEFL Essentials ve IELTS One Skill Retake kabul edilmez.",
+      "EKSİK LİSANS ALANLARI: Akredite B.Arch mimarlık, lisans hukuku (LLB) ve lisans tıp (MD) yoktur."
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre BU hedefleyen adaylar için L11–L12 stratejisi: (1) Öncelik bütçe ve 1 Aralık takvimidir: need-based yardım olmadığından 4 yıllık ~$390K–$410K+ (SHIP dahil) bütçe veya Trustee/Presidential merit burs hedefi netleştirilmelidir; merit burs düşünüyorsanız ED 2/RD (5 Ocak) yerine mutlaka 1 ARALIK'a kadar başvuruyu (ve Trustee seçiyorsanız ≤600 kelimelik denemeyi) tamamlayın. (2) ENG/BME/CS/CDS için AP Calculus BC (4/5), AP Physics C: Mechanics & E&M (4/5), AP Chemistry (4/5) ve AP Computer Science A (4/5) en yüksek kredi getirisini sağlar. (3) Questrom/Economics için AP Micro/Macro (4/5 → doğrudan EC 101/102!) ve AP Calculus BC avantajlıdır. (4) CFA Visual Arts için SlideRoom portfolyosuna (15–20 eser) L11'de başlayın; Music/Theatre için Acceptd 1 Aralık ön eleme takvimini takip edin. (5) İngilizce yeterlik için L11 sonunda TOEFL iBT (21 Ocak 2026 sonrası yeni 1–6 ölçeğinde 5.0+), IELTS Academic 7.0+ veya Duolingo 125–135+ hazırlayın. (6) AP English Lang/Lit'in WR 120'den muafiyet vermediğini ve AP Seminar/Research'ün otomatik kredi tablosunda olmadığını bilerek çekirdek AP dengenizi koruyun."
+  },
+  "verification_gaps": [
+    "QS World University Rankings by Subject 2026 alan bazlı BU sıralamaları bu turda bu.edu üzerinden doğrudan doğrulanmamıştır.",
+    "Class of 2030 (2025-2026 CDS final) kabul oranı ve kesin SAT/ACT gönderim oranları henüz ayrıntılı olarak teyit edilmediğinden Class of 2029 / güncel BU CDS verileri (76.776 başvuru, ~%12,83 kabul; SAT 1420–1510, ACT 33–34) esas alınmıştır.",
+    "2026-2027 akademik yılı için özel uluslararası öğrenci tekil ücret kalemi veya ek yurt oda tipleri (apartment vs dorm) bu.edu/housing güncel tablosundan kayıt öncesinde son kez kontrol edilmelidir.",
+    "AP Seminar ve AP Research için BU Advanced Credit Guide'da otomatik eşdeğerlik bulunmamakla birlikte bireysel fakültelerin (CAS/ENG/Questrom) seçmeli kredi takdiri kayıt sonrası danışman onayıyla teyit edilmelidir.",
+    "BU Admissions sayfasında 21 Ocak 2026 sonrası TOEFL iBT yeni 1–6 ölçeğinde rekabetçi hedef (5.0+) belirtilmiş olup fakülte bazında (ör. COM/CFA) alt skor detayları başvuru öncesi kontrol edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.bu.edu/",
+    "https://www.bu.edu/articles/2025/bu-jumps-20-spots-in-qs-world-university-rankings/",
+    "https://www.bu.edu/admissions/apply/first-year/deadlines/",
+    "https://www.bu.edu/admissions/apply/first-year/requirements/",
+    "https://www.bu.edu/admissions/apply/first-year/standardized-tests/",
+    "https://www.bu.edu/admissions/apply/first-year/international/",
+    "https://www.bu.edu/admissions/apply/first-year/credit/",
+    "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/trustee/",
+    "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/presidential/",
+    "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/international/",
+    "https://www.bu.edu/admissions/tuition-aid/tuition/",
+    "https://www.bu.edu/finaid/aid-basics/cost-of-attendance/undergraduate/",
+    "https://www.bu.edu/shs/getting-started/student-health-insurance-plan/",
+    "https://www.bu.edu/reg/academics/advanced-credit-guide/",
+    "https://www.bu.edu/writingprogram/the-curriculum/placement/",
+    "https://www.bu.edu/academics/",
+    "https://www.bu.edu/cas/",
+    "https://www.bu.edu/cs/",
+    "https://www.bu.edu/cds-faculty/",
+    "https://www.bu.edu/eng/",
+    "https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/",
+    "https://www.bu.edu/questrom/",
+    "https://www.bu.edu/com/",
+    "https://www.bu.edu/cfa/",
+    "https://www.bu.edu/cfa/admissions/",
+    "https://www.bu.edu/sargent/",
+    "https://www.bu.edu/pardee/",
+    "https://www.bu.edu/kilachand/",
+    "https://www.bu.edu/cgs/",
+    "https://www.bu.edu/wheelock/",
+    "https://apstudents.collegeboard.org/getting-credit-placement/search-policies/college/3087"
+  ],
+  "verified_date": "2026-12-21"
+}

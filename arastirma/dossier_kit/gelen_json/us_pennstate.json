@@ -1,0 +1,509 @@
+{
+  "id": "us_pennstate",
+  "university_name": "The Pennsylvania State University, University Park (Penn State)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "psu.edu",
+  "academic_year_checked": "2026-2027 akademik yılı (Fall 2026 / Fall 2027 ilk yıl başvuru döngüsü; 2025-2026 CDS verileriyle)",
+  "qs_2026_overall": "#82 dünya (tied — QS World University Rankings 2026; ABD genel #24, ABD devlet #8, Big Ten #6; resmî psu.edu duyurusu)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (resmî psu.edu haberi): Mineral & Mining Engineering #6, Hospitality & Leisure Management #20, Petroleum Engineering #21, Materials Science #24; QS Sustainability #21 dünya (#4 ABD).",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (CMPSC — College of Engineering)",
+      "ucas_or_program_code": "CMPSC_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ENTRANCE-TO-MAJOR (ETM) — KONTENJAN KONTROLLÜ (Enrollment-Controlled): 1. sınıfa pre-major (ENGR_PMAJ) olarak girilir; 29–55 notlu Penn State kredisi aralığında (AP/transfer bu pencereye SAYILMAZ) başvuru yapılır.",
+        "University Park asgari kümülatif GPA eşiği: 3.20 (C veya üzeri zorunlu ön-koşullar: MATH 140, MATH 141, PHYS 211, CMPSC 121/131, CMPSC 122/132).",
+        "DİKKAT: AP Computer Science A (4/5) yalnızca 3 genel CS kredisi verir; ana dalın temel programlama derslerini otomatik olarak ikame etmeyebilir."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-science-bs/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Data Sciences (Computational / Statistical / Applied — IST, Engineering & Science)",
+      "ucas_or_program_code": "DTSCE_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of IST, College of Engineering ve Eberly College of Science iş birliğiyle üç alt opsiyon halinde sunulur.",
+        "ETM süreci uygulanır; güçlü kalkülüs (MATH 140/141) ve programlama hazırlığı gerekir."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/data-sciences-bs/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Cybersecurity Analytics and Operations (College of IST)",
+      "ucas_or_program_code": "CYAOP_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Information Sciences and Technology (IST) bünyesinde; siber savunma, ağ güvenliği ve güvenlik politikası odaklıdır.",
+        "1. sınıf pre-major giriş sonrası ETM şartlarını tamamlayarak ana dala geçilir."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/cybersecurity-analytics-operations-bs/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Human-Centered Design and Development (HCDD — College of IST)",
+      "ucas_or_program_code": "HCDD_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of IST — UX tasarımı, insan-bilgisayar etkileşimi ve yazılım geliştirme kesişimi; doğrudan yazılım + tasarım kariyeri hedefleyen adaylar için güçlü alternatiftir."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/human-centered-design-development-bs/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering (ME — College of Engineering)",
+      "ucas_or_program_code": "M E_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ETM (University Park, Enrollment-Controlled): 29–55 notlu Penn State kredisi aralığında asgari 3.20 GPA.",
+        "Çekirdek ETM dersleri (C veya üzeri): MATH 140, MATH 141, CHEM 110, PHYS 211, EDSGN 100 (güncel katalog yılı kontrol edilmeli).",
+        "AP Calculus BC (4/5 → MATH 140+141) ve AP Physics C: Mechanics/E&M (4/5 → PHYS 211/212) büyük avantaj sağlar."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace Engineering (AERSP — College of Engineering)",
+      "ucas_or_program_code": "AERSP_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ETM (University Park, Enrollment-Controlled): 29–55 notlu Penn State kredisi aralığında asgari 3.20 GPA.",
+        "Çekirdek ETM dersleri: MATH 140, MATH 141, CHEM 110, PHYS 211, EDSGN 100 (her biri C veya üzeri)."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/aerospace-engineering-bs/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering (EE — College of Engineering)",
+      "ucas_or_program_code": "E E_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ETM (University Park): 29–55 notlu Penn State kredisi aralığında asgari 2.60 GPA (CS/ME/Aero kadar sıkı kontrollü değildir)."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-bs/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Industrial Engineering (IE — College of Engineering)",
+      "ucas_or_program_code": "I E_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ETM (University Park): 29–55 notlu Penn State kredisi aralığında asgari 2.60 GPA."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture (B.Arch. — 5-Year NAAB, Stuckeman School)",
+      "ucas_or_program_code": "ARCH_BARCH",
+      "degree_type": "B.Arch.",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "DOĞRUDAN 1. SINIF GİRİŞİ (Direct Entry) — 162 kredilik NAAB akrediteli 5 yıllık profesyonel mimarlık derecesi (mimarlık lisansı için doğrudan eğitim şartını karşılar).",
+        "KRİTİK AVANTAJ: İlk yıl (first-year) doğrudan başvurularda PORTFOLYO GEREKMEZ! (Yalnızca sonradan bölüm değiştirme / kampüs transferi başvurularında portfolyo ve ~15 Şubat son tarihi uygulanır.)",
+        "Öncelikli son başvuru tarihi: 30 Kasım (sonrasında yer kalması hâlinde değerlendirme sürer)."
+      ],
+      "official_program_url": "https://stuckeman.psu.edu/arch"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Landscape Architecture (B.L.A. — Stuckeman School)",
+      "ucas_or_program_code": "LARCH_BLA",
+      "degree_type": "B.L.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Stuckeman School bünyesinde mimarlık ve grafik tasarımla ortak stüdyo/dijital fabrikasyon ekosistemini paylaşır.",
+        "İlk yıl doğrudan giriş vs portfolyo detayı başvuru öncesi stuckeman.psu.edu üzerinden teyit edilmelidir."
+      ],
+      "official_program_url": "https://stuckeman.psu.edu/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Graphic Design (B.Des. — Stuckeman School)",
+      "ucas_or_program_code": "GD_BDES",
+      "degree_type": "B.Des.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Stuckeman School bünyesinde görsel iletişim, dijital tasarım ve stüdyo odaklı profesyonel derece.",
+        "Transfer/değişim yollarında SlideRoom üzerinden portfolyo incelemesi uygulanabilir; güncel ilk yıl koşulları teyit edilmelidir."
+      ],
+      "official_program_url": "https://stuckeman.psu.edu/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (BME — College of Engineering)",
+      "ucas_or_program_code": "BME_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ETM (University Park): 29–55 notlu Penn State kredisi aralığında asgari 2.60 GPA.",
+        "AP Calculus BC (4/5), AP Chemistry (4/5 → CHEM 110/111; 5 → 110–113), AP Physics C (4/5) ve AP Biology (4/5) önerilir."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry and Molecular Biology (BMB — Eberly College of Science)",
+      "ucas_or_program_code": "BMB_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Eberly College of Science bünyesinde moleküler biyoloji, gen ifadesi ve hücresel biyokimya odaklıdır.",
+        "AP Biology (5 → BIOL 110, 4 kredi; 4 → BIOL 011+012, 4 kredi) ve AP Chemistry (5 → CHEM 110–113, 8 kredi) güçlü avantaj sağlar."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/eberly-science/biochemistry-molecular-biology-bs/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biotechnology (BIOTC — Eberly College of Science)",
+      "ucas_or_program_code": "BIOTC_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Eberly College of Science — genetik mühendisliği, uygulamalı moleküler biyoloji ve laboratuvar odaklı lisans programı."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/eberly-science/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology / Chemistry / Physics / Mathematics (Eberly College of Science)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Temel bilimlerde geniş araştırma olanakları; AP Calc BC (4/5), AP Chem (4/5), AP Bio (4/5) ve AP Physics C (4/5) doğrudan giriş kredisi sağlar."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/eberly-science/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Nursing (BSN — Ross and Carol Nese College of Nursing)",
+      "ucas_or_program_code": "NURS_BSN",
+      "degree_type": "B.S.N.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "DOĞRUDAN 1. SINIF GİRİŞİ (Direct Entry Only — yalnızca Fall dönemi): University Park BSN kontenjanı kural olarak yalnızca ilk yıl doğrudan başvurulara açıktır.",
+        "Sıkı sıralı kohort yapısı nedeniyle kabul edilen kampüste başlayıp o kampüste devam edilir (2+2 uygulanmaz).",
+        "Not: ABD sisteminde Tıp (MD) lisansüstüdür; lisansta doğrudan MD yoktur (pre-med için Biobehavioral Health, Biology, BMB veya Biochemistry izlenir)."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/nursing/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Biobehavioral Health / Kinesiology / Nutritional Sciences (HHD)",
+      "ucas_or_program_code": "BBH_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Health and Human Development (HHD) — biyolojik, davranışsal ve toplumsal sağlık bilimleri, egzersiz fizyolojisi ve beslenme bilimleri.",
+        "Tıp öncesi (pre-med), fizyoterapi, halk sağlığı ve klinik araştırma rotaları için yaygın olarak tercih edilir."
+      ],
+      "official_program_url": "https://hhd.psu.edu/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Finance / Accounting / Marketing / Supply Chain & IS / MIS (Smeal College of Business)",
+      "ucas_or_program_code": "FIN_BS / ACCTG_BS / MKTG_BS / SCIS_BS / MIS_BS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SMEAL DIRECT + ETM SİSTEMİ: Lise son sınıfta doğrudan 'Smeal Direct' ile girilse bile tüm öğrenciler önce Business Administration pre-major (BA_PMAJ) olarak başlar; 2. sınıf baharında 36.0–59.0 kredi penceresinde ETM ile asıl bölüme geçer.",
+        "Summer/Fall 2026 & Spring 2027 girişli kohortlar için asgari kümülatif GPA eşikleri: Finance 3.50 (en rekabetçi!), Accounting 3.10, Marketing 3.10, Supply Chain & Information Systems 3.10, Business Analytics & Information Systems (MIS) 3.10.",
+        "(Karşılaştırma — 2025/2026 kohortu: Finance 3.50, Marketing 3.25, Accounting 3.20, SCIS 3.20, MIS 3.00.)",
+        "Penn State'te C veya üzeri alınması zorunlu gateway dersleri: ACCTG 211 (veya 201/202), FIN 301, MGMT 301, MKTG 301; ayrıca ECON 102, MATH 110/140, SCM/STAT 200 ve İngilizce kompozisyon."
+      ],
+      "official_program_url": "https://www.smeal.psu.edu/majors"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics (B.A. / B.S. — College of the Liberal Arts)",
+      "ucas_or_program_code": "ECON_BS / ECON_BA",
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Smeal'den bağımsız olarak College of the Liberal Arts bünyesindedir. B.S. nicel/matematiksel analiz ve veri odaklı, B.A. ise yabancı dil ve geniş beşeri bilimler tabanlıdır.",
+        "AP Microeconomics (4/5 → ECON 102, 3 kredi) ve AP Macroeconomics (4/5 → ECON 104, 3 kredi) doğrudan kredi verir."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/economics-bs/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science (B.A. / B.S. — College of the Liberal Arts)",
+      "ucas_or_program_code": "PLSC_BA / PLSC_BS",
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ABD sisteminde Hukuk (JD) lisansüstüdür; klasik LLB yoktur. Siyaset bilimi en yaygın pre-law rotalarından biridir."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/political-science-ba/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "International Politics (B.A. — College of the Liberal Arts)",
+      "ucas_or_program_code": "INTPL_BA",
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Üç odak alanı: International Relations, International Political Economy, National Security Studies.",
+        "DİKKAT: Ders örtüşmesi nedeniyle Political Science B.A. ile çift anadal yapılamaz."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/international-politics-ba/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology (B.A. / B.S. — College of the Liberal Arts)",
+      "ucas_or_program_code": "PSY_BS / PSY_BA",
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "B.S. programında 4 yapılandırılmış uzmanlık opsiyonu bulunur: Life Sciences, Neuroscience, Business veya Quantitative Skills.",
+        "AP Psychology (puan şartı dönemsel olarak 4–5 bandında güncellenebilir → PSYC 100, 3 kredi)."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/psychology-bs/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film Production and Media Studies / Journalism / Advertising & PR (Bellisario College)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Donald P. Bellisario College of Communications bünyesinde Film Production & Media Studies, Journalism, Advertising/PR ve Telecommunications programları sunulur."
+      ],
+      "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/bellisario-communications/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no",
+    "minimum_gpa_percent": null,
+    "details": "Penn State, Türkiye'den gelen adaylarda 12 yıllık Türk MEB Lise Diploması'nı tanır; YKS yerleştirmesi veya foundation/hazırlık yılı gerekmez. Standart Common App transkript yüklemesi yerine tüm ilk yıl başvuru sahipleri STARS (Self-reported Transcript and Academic Record System — eski adıyla SRAR) sistemine son 3 yılın ders ve notlarını eksiksiz girmelidir. Sistemde gerçek bir ABD lisesi müfredatı izlenmiyorsa 'American High School Diploma' yerine uygun ulusal/uluslararası müfredat seçilmelidir. University Park ilk tercih orta %50 ağırlıksız GPA aralığı: 3.61–3.93 / 4.0."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_but_valuable_for_rigor_and_credit",
+    "min_ap_count": "Zorunlu asgari sayı yok (ders zorluğu ve GPA birincil değerlendirme ölçütüdür)",
+    "min_ap_scores": "3–5 (çoğu çekirdek fen/matematik/ekonomi AP'sinde 4 veya 5 gerekir; AP Seminar ve AP Research 3+ ile GENED kredisi verir)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu değil; AP Calculus BC (4/5 → MATH 140+141), AP Physics C: Mechanics (4/5 → PHYS 211) önerilir. AP CS A (4/5) yalnızca 3 genel CS kredisi verir."
+      ],
+      "core_engineering": [
+        "AP Calculus BC (4/5), AP Physics C: Mechanics & E&M (4/5 → PHYS 211/212) ve AP Chemistry (4/5 → CHEM 110–113) önerilir."
+      ],
+      "design_3d_modeling": [
+        "Zorunlu AP yok; B.Arch 5-yr doğrudan girişte ilk yıl portfolyo da gerekmez."
+      ],
+      "biomedical_bioeng": [
+        "AP Calculus BC (4/5), AP Chemistry (4/5), AP Physics C (4/5) ve AP Biology (4/5) önerilir."
+      ],
+      "molecular_compbio": [
+        "AP Biology (5 → BIOL 110) ve AP Chemistry (5 → CHEM 110–113) doğrudan 1. sınıf temel bilim kredisi sağlar."
+      ],
+      "medicine_health": [
+        "Nursing BSN için güçlü lise fen/matematik hazırlığı (AP Biology/Chemistry/Calculus) kritiktir."
+      ],
+      "econ_business_finance": [
+        "AP Microeconomics (4/5 → ECON 102) ve AP Macroeconomics (4/5 → ECON 104) doğrudan kredi verir. AP Calculus AB/BC (4/5 → MATH 140) faydalıdır; ancak Smeal gateway dersleri (ACCTG, FIN, MGMT, MKTG) Penn State'te alınmalıdır."
+      ],
+      "law_ir_politics": [
+        "Güçlü beşeri bilimler ve sosyal bilimler AP dersleri önerilir."
+      ],
+      "psychology_cogsci": [
+        "AP Psychology (PSYC 100 için genellikle 5; güncel tablo kontrol edilmeli) ve AP Statistics önerilir."
+      ],
+      "humanities_arts_media": [
+        "AP English Literature (4/5 → 3 kredi ENGL 101/genel İngilizce); AP English Language için doğrudan kredi verilmemesi/yalnızca yerleştirme riski vardır."
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP English Language & Composition (genel kural olarak doğrudan ders kredisi verilmez; 4–5 puanla honors kompozisyon yerleşimi mümkün olabilir — kayıt öncesi güncel tablo teyit edilmelidir)",
+      "AP/transfer kredileri Engineering (29–55) ve Smeal (36–59) ETM notlu kredi pencerelerine sayılmaz"
+    ],
+    "ap_seminar_research_counted": true,
+    "ap_credit_exemption_note": "Penn State genel AP tablosu (admissions.psu.edu/academics/credit/ap/): Calculus AB (4/5 → 4 cr MATH 140); Calculus BC (3 → 4 cr MATH 140; 4/5 → 8 cr MATH 140+141); Physics 1 (4/5 → 4 cr PHYS 250); Physics 2 (4/5 → 4 cr PHYS 251); Physics C Mechanics (4/5 → 4 cr PHYS 211); Physics C E&M (4/5 → 4 cr PHYS 212); Chemistry (4 → 4 cr CHEM 110+111; 5 → 8 cr CHEM 110–113); Biology (4 → 4 cr BIOL 011+012; 5 → 4 cr BIOL 110); CS A & CS Principles (4/5 → 3 genel CS kredisi); Microeconomics (4/5 → 3 cr ECON 102); Macroeconomics (4/5 → 3 cr ECON 104); Psychology (5 → 3 cr PSYC 100; yıllık revizyonlara dikkat); English Literature (4/5 → 3 cr ENGL 101/genel kredi); English Language (genellikle 0 doğrudan kredi); AP Seminar (3+ → 3 cr GENED 97N, Integrative Studies/Inter-domain); AP Research (3+ → 3 cr GENED 197, genel eğitim seçmelisi). KRİTİK UYARI: AP kredileri toplam kredi sayısına eklenir ve 59.1 kredi eşiğini erken aşmanıza yol açarak UPPER DIVISION (daha yüksek!) öğrenim ücretine erken geçmenize sebep olabilir (ör. Nonresident $44,574 → Eng/Smeal $52,656/yıl!)."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-OPTIONAL (SAT veya ACT göndermek zorunlu değildir; göndermeyen adaylar dezavantajlı sayılmaz; istisna: özel accelerated BS/MD gibi programlar). 2025-2026 Common Data Set / University Park ilk yıl verileri: 106.547 başvuru, 58.952 kabul (%55,3 kabul oranı); ilk tercih University Park SAT orta %50: 1320–1460 (CDS kayıtlı öğrenci profilinde 1280–1410); ACT orta %50: 29–34 (kayıtlı: 28–32); ağırlıksız GPA orta %50: 3.61–3.93.",
+    "subject_entrance_tests": [],
+    "interview_required": "Genel lisans kabullerinde mülakat yoktur. (Schreyer Honors College başvurusunda isteğe bağlı/dönemsel mülakat ve ayrı zorunlu yazılı değerlendirme uygulanabilir.)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Resmî ETS kodu: 2660. Lisans kabul minimumları: TOEFL iBT (21 Ocak 2026 öncesi eski ölçek) 80 (MyBest KABUL EDİLMEZ; lisansüstü/özel programlarda Speaking 19+ şartı) | TOEFL iBT (21 Ocak 2026 ve sonrası yeni 1–6 ölçeği) 4.5 (lisansüstü referansında Speaking 3.5+; lisans güncel sayfası teyit edilmelidir) | IELTS Academic 6.5 (composite) | Duolingo English Test (DET) 120 | Alternatif SAT Evidenced-Based Reading & Writing ≥570.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Türkiye'de İngilizce eğitim veren özel Türk liselerinden mezuniyet tek başına otomatik muafiyet garantisi sağlamaz (muafiyet esas olarak İngilizcenin resmî/baskın eğitim dili olduğu ülkelerde alınan eğitim veya ABD akrediteli lisede en az 2 yıl tam zamanlı öğrenime yöneliktir). Uluslararası adayların TOEFL, IELTS, Duolingo (120+) veya SAT ERW (570+) skoru sunması gerekir."
+  },
+  "application_process": {
+    "portal": "Common Application (commonapp.org) VEYA MyPennState (admissions.psu.edu/apply) — Başvuru ücreti: uluslararası adaylar için $75 (yerli adaylar $65). Schreyer Honors College başvurusu ayrıca ücretsiz ek portal üzerinden yapılır.",
+    "deadlines": [
+      { "round": "Early Action (EA — Bağlayıcı Değil)", "date": "1 Kasım", "note": "Karar: 24 Aralık'a kadar. University Park ve rekabetçi bölümler (Nursing, Smeal, Engineering) için en güçlü dönem." },
+      { "round": "Schreyer Honors College", "date": "15 Kasım", "note": "Ana Penn State başvurusunun portal erişimi için 1 Kasım'a kadar tamamlanması kuvvetle önerilir." },
+      { "round": "B.Arch. Priority (Stuckeman School)", "date": "30 Kasım", "note": "5 yıllık NAAB mimarlık için öncelikli tarih (sonrasında yer kalması hâlinde değerlendirme sürer)." },
+      { "round": "Priority / Recommended Rolling", "date": "1 Aralık", "note": "1 Kasım sonrası başvurular rolling (sürekli) değerlendirilir; yerler doldukça University Park zorlaşır." }
+    ],
+    "reference_letters_count": "Genel lisans kabulünde tavsiye mektubu İSTENMEZ ve standart değerlendirmeye dahil edilmez. İSTİSNA: Schreyer Honors College başvurusu için 2 tavsiye mektubu ZORUNLUDUR.",
+    "essays_or_personal_statement": "Genel ilk yıl başvurusunda kişisel deneme İSTEĞE BAĞLIDIR (optional). İSTİSNA: Schreyer Honors College ek portalında 1 uzun politika/analiz denemesi (800 kelimeye kadar) + ~8 kısa yanıt (her biri 200 kelimeye kadar) ZORUNLUDUR.",
+    "portfolio_or_maker_supplement": "B.Arch. (5 yıllık NAAB Mimarlık) ilk yıl doğrudan girişte PORTFOLYO GEREKMEZ! (Yalnızca sonradan bölüm değiştirme/kampüs transferinde ve bazı tasarım geçişlerinde portfolyo uygulanır.)",
+    "required_documents_checklist": [
+      "Common Application veya MyPennState başvurusu",
+      "Uluslararası başvuru ücreti ($75)",
+      "STARS (Self-reported Transcript and Academic Record System — son 3 yılın ders ve notları; Türk MEB transkripti temel alınır)",
+      "İngilizce yeterlik belgesi: TOEFL iBT (80 eski / 4.5 yeni ölçek), IELTS 6.5, Duolingo 120 veya SAT ERW 570+",
+      "İsteğe bağlı SAT/ACT skorları (test-optional)",
+      "Varsa AP skorları (kayıt/kredi için; 59.1 kredi upper-division ücret etkisine dikkat)",
+      "Schreyer Honors College başvurusunda: ücretsiz ek portal + 1 ana deneme (800 kelime) + ~8 kısa yanıt + 2 tavsiye mektubu",
+      "Kabul sonrası F-1/J-1 vizesi (I-20) için tam yıllık mali yeterlik kanıtı (banka mektubu / sponsorluk)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 University Park Eyalet-dışı / Uluslararası (Nonresident) öğrenim ücreti (12–19 kredi tam zamanlı sabit): Lower Division (0–59.0 kredi) $44,574/yıl. Upper Division (59.1+ kredi — College of Engineering ve Smeal College of Business): $52,656/yıl ($26,328/dönem; part-time $2,194/kredi). EK ZORUNLU ÜCRETLER: Student-Initiated Fee $640/yıl + International Student Fee $1,500/yıl.",
+    "annual_tuition_eu": "Geçerli değil (ABD devlet üniversitesi: Pennsylvania eyalet-içi vs eyalet-dışı/uluslararası ayrımı vardır; T.C. ve AB vatandaşları aynı nonresident ücretini öder).",
+    "estimated_annual_living_cost": "2026-2027 University Park kampüs içi yurt ve yemek (HFS): $13,608 – $18,516/yıl (yemek planları: Level 1 $5,474, varsayılan Level 2 $5,976, Level 3 $6,436/yıl). ZORUNLU SAĞLIK SİGORTASI (SHIP — UnitedHealthcare StudentResources, F-1/J-1 uluslararası öğrenciler için zorunlu): $4,365/yıl (Fall $1,686 + Spring/Summer $2,679). TAHMİNÎ TOPLAM YILLIK MALİYET (Lower Division, tüm zorunlu ücret+sigorta+barınma/yemek): ~$64,687 – $69,595/yıl (kitap/kişisel giderler hariç); Upper Division Engineering/Smeal'de ~$72,769 – $77,677/yıl (+ kitap/ulaşım/kişisel).",
+    "visa_blocked_account_or_proof": "F-1/J-1 vizesi (Form I-20) düzenlenebilmesi için ilk akademik yılın toplam öğrenim ücreti, zorunlu harçlar, sigorta ve yaşam giderlerini kapsayan banka/sponsorluk kanıtı zorunludur.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Schreyer Honors College — Academic Excellence Scholarship (AES)",
+        "coverage": "$5,300/yıl (8 döneme / 4 yıla kadar yenilenebilir)",
+        "criteria": "TAMAMEN BAŞARI BURSU (merit-based): Schreyer Honors College'a ilk yıl doğrudan kabul edilen tüm öğrenciler (uluslararası öğrenciler DAHİL) finansal ihtiyaçtan bağımsız olarak bu bursu alır; ayrıca Schreyer Experience/Travel Grants erişimi sağlar.",
+        "deadline": "15 Kasım (Schreyer başvuru son tarihi)"
+      },
+      {
+        "name": "PSTAG / SIGIA (Penn State Global — Acil/Zorluk Destekleri)",
+        "coverage": "Dönemlik sınırlı harç desteği (çok yıllık giriş bursu DEĞİLDİR)",
+        "criteria": "En az 1 yıl Penn State'te okumuş ve beklenmedik mali zorluk yaşayan, asgari 2.0 GPA'li F-1/J-1 uluslararası öğrenciler.",
+        "deadline": "Dönemlik iStart başvurusu"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "ABD sisteminde Tıp (MD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir. Penn State'te pre-med hedefleyenler Biobehavioral Health (HHD), BMB/Biotechnology/Biology (Eberly), pre-law hedefleyenler Political Science veya International Politics (Liberal Arts) programlarını seçebilir.",
+  "fit_by_field": {
+    "cs_software": "Güçlü seçenekler: Engineering CMPSC (ETM 3.20 GPA, enrollment-controlled), Data Sciences (3 fakülte ortak), IST Cybersecurity Analytics & Operations ve HCDD (UX/yazılım). AP CS A'nın temel programlama derslerini doğrudan ikame etmediğine dikkat.",
+    "core_engineering": "Penn State'in amiral gemisi (QS Subject 2026 Mining #6, Petroleum #21, Materials #24). ME ve Aerospace ETM 3.20 GPA (kontrollü), EE ve IE ETM 2.60 GPA.",
+    "design_3d_modeling": "BÜYÜK AVANTAJ: Stuckeman School 5 yıllık NAAB akrediteli B.Arch. programına ilk yıl DOĞRUDAN giriş vardır ve PORTFOLYO İSTENMEZ (öncelik 30 Kasım). Ayrıca B.L.A. ve B.Des. Graphic Design mevcuttur.",
+    "biomedical_bioeng": "College of Engineering BME programı (University Park ETM 2.60 GPA); güçlü mühendislik ve yaşam bilimleri altyapısı.",
+    "molecular_compbio": "Eberly College of Science bünyesinde BMB (Biochemistry & Molecular Biology), Biotechnology, Biology, Chemistry, Physics ve Math.",
+    "medicine_health": "Doğrudan lisans Tıp (MD) yoktur (lisansüstü). Lisansta doğrudan 1. sınıf girişli Nursing BSN (yalnızca Fall, kampüs sabit) ve HHD (Biobehavioral Health, Kinesiology, Nutritional Sciences) güçlüdür.",
+    "econ_business_finance": "Smeal College of Business: 'Smeal Direct' ile girilse bile 2. sınıf ETM şartı uygulanır (2026/27 kohortu: Finance 3.50 GPA, Accounting/Marketing/SCIS/MIS 3.10 GPA). Ayrıca Liberal Arts Economics B.A./B.S. (AP Micro/Macro doğrudan kredi!).",
+    "law_ir_politics": "Klasik LLB yoktur (JD lisansüstü). Liberal Arts Political Science (B.A./B.S.) ve International Politics (B.A. — IR, IPE, National Security) güçlüdür.",
+    "psychology_cogsci": "Liberal Arts Psychology (B.A. ve 4 opsiyonlu B.S.: Life Sciences, Neuroscience, Business, Quantitative Skills).",
+    "humanities_arts_media": "Donald P. Bellisario College of Communications: Film Production & Media Studies, Journalism, Advertising/PR ve Telecommunications."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS 2026 #82 dünya (#8 ABD devlet üniversitesi) ve 59.1 kredi altı $44,574/yıl nonresident öğrenim ücretiyle diğer ilk-50/100 ABD devlet üniversitelerine (ör. U-M $67K+) göre görece daha erişilebilir başlangıç ücreti.",
+      "B.Arch. (5 yıllık NAAB Mimarlık) ilk yıl doğrudan girişte PORTFOLYO İSTENMEMESİ mimarlık adayları için büyük kolaylıktır.",
+      "AP Seminar (GENED 97N) ve AP Research (GENED 197) 3+ puanla 3'er kredi genel eğitim kredisi verir; Duolingo English Test (120+) kabul edilir.",
+      "Genel lisans başvurusunda tavsiye mektubu ve kişisel deneme zorunlu değildir (STARS kendi transkript girişiyle sade süreç).",
+      "Schreyer Honors College'a kabul edilen uluslararası öğrenciler yıllık $5,300 (4 yıla kadar yenilenebilir) AES başarı bursu alır.",
+      "2+2 Plan esnekliği ve 10 alanın tamamında güçlü fakülte genişliği."
+    ],
+    "risks_and_traps": [
+      "ULUSLARARASI NEED-BASED FİNANSAL YARDIM YOK: FAFSA yalnızca ABD vatandaşları/uygun daimi ikamet sahipleri içindir; Penn State uluslararası lisans öğrencilerine merkezî ihtiyaç bursu VERMEZ (yalnızca $5,300/yıl Schreyer AES gibi sınırlı başarı bursları vardır).",
+      "ENTRANCE-TO-MAJOR (ETM) RİSKİ: CS, Mechanical ve Aerospace (3.20 GPA) ile Smeal Finance (3.50 GPA) kontenjan kontrollüdür! İlk 2 yılda istenen GPA tutmazsa hedef bölüme geçilemez (Smeal Direct ile girilmiş olsa bile ETM şartı kalkmaz).",
+      "59.1 KREDİ UPPER-DIVISION HARÇ SIÇRAMASI & AP TUZAĞI: AP kredileri toplam krediye eklendiğinden 59.1 barajını erken geçmenize ve Engineering/Smeal upper-division ($52,656/yıl!) ücretine erken girmenize yol açabilir.",
+      "EK ZORUNLU ÜCRETLER: Nonresident ücreti dışında yıllık $1,500 International Fee, $640 Student-Initiated Fee ve zorunlu $4,365 SHIP sağlık sigortası eklenir.",
+      "TOEFL MyBest KABUL EDİLMEZ; Nursing BSN yalnızca Fall döneminde doğrudan 1. sınıf girişiyle ve sabit kampüste sunulur.",
+      "Genel kabulde tavsiye mektubu/deneme gerekmemesi yanıltıcı olmamalı: Schreyer Honors College (15 Kasım) için 1 uzun + ~8 kısa deneme ve 2 tavsiye mektubu şarttır."
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Penn State hedefleyen adaylar için L11–L12 stratejisi: (1) Bütçe planında need-based yardım olmadığını unutmayın; 4 yıllık toplam maliyet (harç + $1,500 uluslararası ücret + $4,365 sigorta + yurt/yemek + upper-division sıçraması) ~$270K–$300K bandında planlanmalıdır. (2) Mühendislik/CS/BME için AP Calculus BC (4/5), AP Physics C: Mechanics & E&M (4/5) ve AP Chemistry (4/5) doğrudan gateway ders yükünü hafifletir; ancak 59.1 kredi upper-division ücret eşiğini erken tetikleyebileceğini hesaba katın. (3) Smeal işletme/finans hedefleyenler AP Micro/Macro (4/5 → ECON 102/104) ve AP Calculus (4/5 → MATH 140) alabilir; ancak üniversitede Finance için 3.50 ETM GPA gerekeceğinden sağlam akademik temel kurun. (4) Mimarlık için 30 Kasım öncelik tarihini kaçırmayın (ilk yıl portfolyo yok). (5) 1 Kasım Early Action en avantajlı dönemdir; Schreyer Honors ($5,300/yıl AES) düşünüyorsanız 15 Kasım tarihine ve ayrı deneme/referans gereksinimlerine erken hazırlanın. (6) İngilizce eğitim veren özel Türk liselerinden otomatik muafiyet garantisi olmadığından IELTS 6.5, TOEFL (80 eski / 4.5 yeni), Duolingo 120+ veya SAT ERW 570+ hazırlayın."
+  },
+  "verification_gaps": [
+    "2026–2027 upper-division nonresident öğrenim ücreti Engineering ve Smeal ($52,656/yıl) için doğrulanmıştır; diğer fakültelerin (IST, Eberly Science, Liberal Arts, Stuckeman, Bellisario, Nursing) tekil 2026–2027 upper-division tarifeleri dinamik tuition.psu.edu hesaplayıcısından teyit edilmelidir.",
+    "2025–2026 CDS'te University Park genel kabul oranı (%55,3; 106.547 başvuru / 58.952 kabul) bulunmuştur; uluslararası öğrencilere özel kabul oranı ayrı olarak yayımlanmamaktadır.",
+    "21 Ocak 2026 sonrası yeni TOEFL 1–6 ölçeğinde (4.5 toplam; lisansüstü referansında Speaking 3.5+) lisans (undergraduate) için özel bir alt skor (Speaking vb.) olup olmadığı admissions.psu.edu uluslararası kabul sayfasından başvuru öncesi teyit edilmelidir.",
+    "Stuckeman School B.L.A. (Landscape Architecture) ve B.Des. (Graphic Design) için ilk yıl doğrudan girişte portfolyo istenip istenmediği (B.Arch.'ta istenmediği doğrulanmıştır) resmi sayfalardan son kez kontrol edilmelidir.",
+    "AP English Language & Composition güncel kredi durumu (genellikle doğrudan kredi verilmez) ve AP Psychology için güncel 4 vs 5 puan eşiği admissions.psu.edu/academics/credit/ap/ tablosundan kayıt öncesinde doğrulanmalıdır."
+  ],
+  "source_urls": [
+    "https://admissions.psu.edu/",
+    "https://admissions.psu.edu/apply/",
+    "https://admissions.psu.edu/academics/credit/ap/",
+    "https://admissions.psu.edu/info/future/international/",
+    "https://tuition.psu.edu/",
+    "https://bursar.psu.edu/",
+    "https://studentaid.psu.edu/",
+    "https://bulletins.psu.edu/undergraduate/",
+    "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-science-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/engineering/aerospace-engineering-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/data-sciences-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/cybersecurity-analytics-operations-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/human-centered-design-development-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/eberly-science/biochemistry-molecular-biology-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/economics-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/psychology-bs/",
+    "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/political-science-ba/",
+    "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/international-politics-ba/",
+    "https://bulletins.psu.edu/undergraduate/colleges/bellisario-communications/",
+    "https://bulletins.psu.edu/undergraduate/colleges/nursing/",
+    "https://stuckeman.psu.edu/arch",
+    "https://www.smeal.psu.edu/majors",
+    "https://hhd.psu.edu/",
+    "https://www.shc.psu.edu/",
+    "https://gradschool.psu.edu/"
+  ],
+  "verified_date": "2026-12-21"
+}

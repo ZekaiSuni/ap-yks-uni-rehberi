@@ -2477,5 +2477,137 @@
       "CS hedefliyorsanız ilk tercihe doğrudan CS/CS+X yazın ve 2×150 kelimelik bölüm motivasyonunu özenle hazırlayın.",
       "Industrial/Graphic Design için ~10 eserlik çevrim içi portfolyoyu EA (1 Kas) / RD (5 Oca) öncesi tamamlayın."
     ]
+  },
+  {
+    "id": "comm_us_uw_seattle",
+    "dossierId": "us_uw",
+    "region": "US",
+    "country": "ABD",
+    "university": "University of Washington, Seattle (UW)",
+    "program": "Allen CS (DTM) / CoE ENGRUD / Foster / iSchool / Bioeng. / Design",
+    "qsRankLabel": "QS 2026 #81",
+    "qsRankNumeric": 81,
+    "title": "UW Seattle — Test-Blind, Tek Tarih 15 Kas, Allen CS DTM (~%2–4) & ENGRUD",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 NR harç ~$45.6k–$45.8k • COA ~$70.7k–$71.2k (ISHIP dahil) • Need-based yardım yok",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "biomed_medtech", "molbio_compbio", "econ_business_finance", "design_3d_industrial", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "Allen School CS & CE (Direct-to-Major; uluslararası ~%2–%4!) • iSchool Informatics DTM (~%28–30)",
+      "CoE ENGRUD Direct-to-College (MechE, ECE, Aero, BioE, Civil, ChemE, IE, MSE, HCDE — ~%37 OOS)",
+      "Foster Business DTC • Architectural Design & BDes (kampüs içi portfolyo)"
+    ],
+    "requiredExams": [
+      "TEST-BLIND: SAT/ACT değerlendirmeye alınmaz • Tavsiye mektubu kabul edilmez • Common App ($95)",
+      "Tek son tarih: 15 Kasım (son döngülerde 1 Aralık'a uzatıldı; EA/ED/RD yok)",
+      "TOEFL 76 (yeni 4.0) / IELTS 6.0–6.5 / DET 110 — PTE ve MyBest yok; TR muafiyet yok"
+    ],
+    "deadlineNote": "Tek son tarih: 15 Kasım (rutin uzatma 1 Ara; yalnız Güz)",
+    "sourceNote": "Resmî washington.edu (21 canlı URL, CDS 2025-26, 2026-27 COA) doğrulandı; QS 2026 #81 dizin.",
+    "rules": {
+      "minGpa": 88,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Test-blind; görece dengeli kamu COA (~$71k) ve geniş AP quarter kredisi (AP Seminar/Research 5'er cr!).",
+      "Teknoloji merkezi Seattle'da güçlü ENGRUD, Bioengineering ve iSchool seçenekleri."
+    ],
+    "risks": [
+      "Allen School CS uluslararası Direct-to-Major kabulü son derece dar (~%2–%4).",
+      "Uluslararasılara need-based yardım yok; Purple & Gold yalnız ABD yerli eyalet-dışı adaylara."
+    ],
+    "bridgeActions": [
+      "CS hedefliyorsanız Allen DTM'i ilk tercih yazıp ENGRUD veya Informatics alternatiflerini değerlendirin.",
+      "İngilizce test skorunuzu 31 Aralık öncesi tamamlayın."
+    ]
+  },
+  {
+    "id": "comm_us_pennstate_up",
+    "dossierId": "us_pennstate",
+    "region": "US",
+    "country": "ABD",
+    "university": "Penn State University (University Park)",
+    "program": "Engineering (ETM) / Smeal Business / B.Arch (NAAB) / IST / Eberly / Bellisario",
+    "qsRankLabel": "QS 2026 #82",
+    "qsRankNumeric": 82,
+    "title": "Penn State — ETM Sistemi, Portfolyosuz B.Arch (5 Yıl) & Schreyer Honors",
+    "degreeDuration": "4–5 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 NR lower-div $44.574 → upper-div $52.656 (+SHIP $4.365 + yurt) • Need-based yardım yok",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["core_engineering_cad", "cs_software_modeling", "econ_business_finance", "design_3d_industrial", "biomed_medtech", "molbio_compbio", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "Engineering (ETM: CS/ME/Aero 3.20 GPA; EE/BME/IE 2.60) • IST (Data/Cyber/HCDD)",
+      "Smeal Business (Finance 3.50 GPA, Acct/Mktg/MIS 3.10) • Stuckeman B.Arch (5 yıl NAAB, portfolyosuz!)",
+      "Eberly Science (Bio/Biochem/Physics/Math) • Bellisario Comm. • Liberal Arts • Nursing BSN"
+    ],
+    "requiredExams": [
+      "Test-optional • Common App / MyPennState + STARS ($75); genel kabulde tavsiye/deneme opsiyonel",
+      "TOEFL 80 (yeni 4.5, MyBest yok) / IELTS 6.5 / DET 120 / SAT ERW 570+",
+      "AP: Calc AB/BC, Physics C, Chem, Bio, Macro/Micro, AP Seminar/Research (3+ → 3'er cr)"
+    ],
+    "deadlineNote": "EA: 1 Kas • Schreyer Honors: 15 Kas • B.Arch öncelik: 30 Kas • Priority Rolling: 1 Ara",
+    "sourceNote": "Resmî psu.edu (29 canlı URL, CDS 2025-26 %55,3 kabul, QS 2026 #82) doğrulandı.",
+    "rules": {
+      "minGpa": 84,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Görece erişilebilir kabul (%55,3 University Park) ve ilk yıl portfolyosuz 5 yıllık NAAB B.Arch.",
+      "Schreyer Honors College öğrencilerine $5.300/yıl yenilenebilir AES başarı bursu."
+    ],
+    "risks": [
+      "AP kredileri 59.1 kredi barajını erken aşarak upper-division harcını ($52.656) öne çekebilir!",
+      "Uluslararasılara need-based yardım yok; TR özel lise otomatik dil muafiyeti yok."
+    ],
+    "bridgeActions": [
+      "B.Arch için 30 Kasım, Schreyer Honors için 15 Kasım tarihlerini kaçırmayın.",
+      "Üniversiteye geçerken AP kredilerinin upper-division harç geçişine etkisini planlayın."
+    ]
+  },
+  {
+    "id": "comm_us_bu_all",
+    "dossierId": "us_bu",
+    "region": "US",
+    "country": "ABD",
+    "university": "Boston University (BU)",
+    "program": "CAS / ENG (BME/ME/ECE) / Questrom / COM / CFA / Pardee / CDS / Kilachand",
+    "qsRankLabel": "QS 2026 #88",
+    "qsRankNumeric": 88,
+    "title": "Boston University — 1 Ara Trustee/Presidential (Yarım Harç!) & 10 Fakülte",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 COA $98.419 (+SHIP $4.054) • Need-based yok; Trustee / Presidential (½ harç)",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["econ_business_finance", "humanities_arts_media", "biomed_medtech", "cs_software_modeling", "core_engineering_cad", "molbio_compbio", "law_ir_politics", "psychology_cogsci", "design_3d_industrial"],
+    "examplePrograms": [
+      "CAS: CS, Econ, Math, Bio/Biochem/MolBio, Psych, Neuroscience • CDS Data Science • Pardee IR",
+      "ENG: BME, MechE, ECE, Computer Eng. • Questrom Business • Sargent Health Sciences",
+      "COM: Film & TV, Journalism, Media • CFA: Visual Arts (15–20 eser), Music/Theatre (Acceptd)"
+    ],
+    "requiredExams": [
+      "Test-optional (Fall 2028 dahil; superscore) • Common App ($80)",
+      "MERİT BURS SON TARİHİ: 1 Aralık (Trustee tam harç, Presidential ½ harç — uluslararasılara açık!)",
+      "TOEFL yeni 5.0+ (eski 90–100+) / IELTS 7.0+ / DET 125+; TR otomatik muafiyet yok"
+    ],
+    "deadlineNote": "ED1: 2 Kas • Burs (Trustee/Pres.) & CFA: 1 Ara • ED2 & RD: 5 Oca",
+    "sourceNote": "Resmî bu.edu (31 canlı URL, 2026/27 COA, QS 2026 #88) doğrulandı.",
+    "rules": {
+      "minGpa": 88,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Uluslararasılara açık büyük merit burslar: Trustee (tam harç) ve Presidential (Fall 2026+: yarı öğrenim ücreti!).",
+      "Boston merkezinde COM İletişim, Questrom, Pardee, CDS Veri Bilimi ve ENG BME ile geniş 10 fakülte."
+    ],
+    "risks": [
+      "Uluslararası lisanslara need-based finansal yardım YOK; tam COA sağlık sigortasıyla ~$102.5k/yıl.",
+      "Akredite B.Arch mimarlık, lisans hukuk (LLB) ve tıp (MD) yoktur; AP Seminar/Research tabloda yok."
+    ],
+    "bridgeActions": [
+      "Trustee/Presidential bursu düşünüyorsanız başvuruyu 1 Aralık öncesi tamamlayın (Trustee için ek ≤600 kelime deneme).",
+      "AP English Lang/Lit WR 120 muafiyeti sağlamaz; CFA için SlideRoom/Acceptd tarihlerini takip edin."
+    ]
   }
 ]

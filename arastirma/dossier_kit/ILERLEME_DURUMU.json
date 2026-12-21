@@ -1618,7 +1618,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "washington.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1627,8 +1627,8 @@
         "econ_business_finance",
         "design_3d_modeling"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #81): Paul G. Allen CS (Direct to Major), Foster Business, Bioengineering & ücret"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #81 (dizin). 23 program, 21 canlı URL, 6 doğrulama boşluğu. Allen School CS/CE Direct-to-Major (uluslararası ~%2–%4!); CoE ENGRUD Direct-to-College (eyalet-dışı ~%37); Foster Business DTC; iSchool Informatics DTM; Architecture/BDes kampüs içi portfolyolu. Common App ($95), tek son tarih 15 Kas (son döngülerde 1 Ara'ya uzatıldı; EA/ED/RD yok), test-blind, tavsiye mektubu kabul edilmez. CDS 2025-26: genel ~%41,7, uluslararası ~%35–36. Uluslararasılara need-based yardım YOK. 2026-27 NR harç ~$45.6k–$45.8k, COA ~$70.7k–$71.2k (ISHIP dahil). TOEFL 76 (yeni 4.0) / IELTS 6.0–6.5 / DET 110; TR muafiyet yok. AP Seminar/Research 5'er quarter cr."
     },
     {
       "order": 93,
@@ -1637,7 +1637,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "psu.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "core_engineering",
         "cs_software",
@@ -1646,8 +1646,8 @@
         "biomedical_bioeng",
         "psychology_cogsci"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #82): Smeal Business, Mühendislik, Mimarlık, EA/Rolling & uluslararası ücret"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #82 (resmî psu.edu; Mining #6, Materials #24). 23 program, 29 resmî URL, 5 doğrulama boşluğu. ETM (Entrance-to-Major) GPA eşikleri: CS/ME/Aero 3.20, EE/BME/IE 2.60, Smeal Finance 3.50; B.Arch 5 yıl NAAB ilk yıl portfolyosuz (öncelik 30 Kas). Common App + STARS ($75), EA 1 Kas, Schreyer 15 Kas, Priority Rolling 1 Ara; test-optional. CDS 2025-26 UP: %55,3 kabul, SAT 1320–1460. Uluslararasılara need-based yardım YOK (Schreyer AES $5.300/yıl). 2026-27 NR lower-div $44.574, upper-div (59.1+ kr!) $52.656 (+$640/$1.500+$4.365 SHIP+yurt/yemek). TOEFL 80 (yeni 4.5) / IELTS 6.5 / DET 120; TR muafiyet yok. AP Seminar/Research 3+ → 3'er cr."
     },
     {
       "order": 94,
@@ -1656,7 +1656,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "bu.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "humanities_arts_media",
@@ -1666,8 +1666,8 @@
         "law_ir_politics",
         "psychology_cogsci"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #88): Questrom, COM İletişim, BME, ED1/ED2/RD & Trustee/Presidential bursları"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #88 (ABD #25). 17 program, 31 resmî URL, 5 doğrulama boşluğu. 10 okul/kolej (CAS, ENG, Questrom, COM, CFA, Sargent, Pardee, Kilachand, CDS, CGS). B.Arch/LLB/MD yok. ED1 2 Kas, ED2/RD 5 Oca, MERİT BURS SON TARİHİ 1 Ara! Test-optional (Fall 2028 dahil). Class of 2029: ~%12,83 kabul, SAT 1420–1510. Uluslararasılara need-based yardım YOK; 1 Ara son tarihli Trustee (tam harç) ve Presidential (Fall 2026'dan itibaren HALF-TUITION!) merit bursları açık. 2026-27 COA $98.419 (+$4.054 SHIP = ~$102.473). TOEFL yeni 5.0+ (eski 90–100+) / IELTS 7.0+ / DET 125+; TR otomatik muafiyet yok. AP Seminar/Research tabloda yok."
     },
     {
       "order": 95,

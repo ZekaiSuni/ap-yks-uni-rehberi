@@ -43138,6 +43138,1493 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://catalog.illinois.edu/undergraduate/ugradmajors/"
     ],
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_uw",
+    "university_name": "University of Washington, Seattle (UW)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "washington.edu",
+    "academic_year_checked": "2026-2027 akademik yılı (Autumn 2026 / Autumn 2027 ilk yıl başvuru döngüsü; 2025-2026 CDS verileriyle; Çeyrek/Quarter sistemi)",
+    "qs_2026_overall": "#81 dünya (QS World University Rankings 2026 — ikincil sıralama özeti üzerinden; resmî washington.edu duyurusu doğrulaması verification_gaps içinde not edilmiştir)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (QS Subject 2026 alan sıralamaları bu turda resmî washington.edu duyurusundan doğrudan teyit edilemedi; verification_gaps içinde not edilmiştir)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (Paul G. Allen School of Computer Science & Engineering)",
+        "ucas_or_program_code": "CS-DTM",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "KRİTİK: Direct-to-Major (DTM) kabul sistemi uygulanır; birinci tercih olarak Computer Science seçen ilk yıl adayları doğrudan Allen School için değerlendirilir.",
+          "Eyalet-dışı ve uluslararası öğrenciler için kabul oranı son derece düşüktür: resmî Allen School verilerine göre WA eyalet-içi ~%30–%41, yurtiçi eyalet-dışı (OOS) ~%2–%8, ULUSLARARASI öğrenciler için ~%2–%4!",
+          "College of Engineering'in Direct-to-College (ENGRUD) havuzuna DAHİL DEĞİLDİR; CS/CE için sonradan geçiş çok rekabetçidir.",
+          "AP Computer Science A (3–5 → 4 quarter cr CSE 121) ve AP Calculus BC (4–5 → 10 cr MATH 124+125) güçlü hazırlık sağlar."
+        ],
+        "official_program_url": "https://www.cs.washington.edu/academics/ugrad/admissions/direct-to-major"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Engineering (Paul G. Allen School of Computer Science & Engineering)",
+        "ucas_or_program_code": "CompE-DTM",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Paul G. Allen School bünyesinde Direct-to-Major (DTM) kabulüne tabidir; College of Engineering'in ENGRUD garantisi kapsamında DEĞİLDİR.",
+          "Donanım + yazılım odaklı mühendislik çekirdeği; uluslararası DTM kabul oranı CS ile birlikte ~%2–%4 bandındadır.",
+          "AP Calculus BC (4–5) ve AP Physics C: Mechanics & E&M (4–5 → PHYS 121/122) güçlü temel oluşturur."
+        ],
+        "official_program_url": "https://www.cs.washington.edu/academics/ugrad/admissions/direct-to-major"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Informatics (Information School — iSchool)",
+        "ucas_or_program_code": "INFO-DTM",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Kapasite kısıtlı (capacity-constrained) bölüm; Autumn çeyreğinde birinci tercih olarak Informatics seçen ilk yıl adayları otomatik olarak Direct-to-Major (DTM) için değerlendirilir.",
+          "Son döngülerde iSchool DTM kabul oranı ~%28–%30 civarındadır (ör. 680 başvuruda 191 kabul, ~%28).",
+          "İlk yıl DTM başvurusu, mevcut UW öğrencilerinin tabi olduğu 'en fazla 2 başvuru' sınırından düşmez."
+        ],
+        "official_program_url": "https://ischool.uw.edu/programs/informatics/admissions/direct-admission"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Mathematics / Statistics / Data Science Odaklı Seçenekler (College of Arts & Sciences)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (Natural Sciences bölümü) bünyesinde; popüler nicel ana dallarda ön-koşul dersleri ve kapasite kısıtlı bölüm başvurusu uygulanabilir.",
+          "AP Calculus BC (4–5 → MATH 124+125) ve AP CS A (3–5 → CSE 121) giriş avantajı sağlar."
+        ],
+        "official_program_url": "https://artsci.washington.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering (ENGRUD — Direct to College)",
+        "ucas_or_program_code": "ENGRUD-ME",
+        "degree_type": "B.S.M.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering Direct-to-College (DTC) yoluyla 'Engineering Undeclared (ENGRUD)' olarak girilir; yalnızca Autumn çeyreği için açıktır.",
+          "İlk yıl yerleştirme şartlarını sağlayan ENGRUD öğrencilerine 10 mühendislik bölümünden birine kesin yerleştirme garantisi verilir.",
+          "3 yıllık ortalama ENGRUD kabul oranı: WA eyalet-içi ~%43, eyalet-dışı ~%37."
+        ],
+        "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Electrical and Computer Engineering (ENGRUD — Direct to College)",
+        "ucas_or_program_code": "ENGRUD-ECE",
+        "degree_type": "B.S.E.C.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering Direct-to-College (ENGRUD) havuzuna dahildir.",
+          "AP Calculus BC (4–5 → MATH 124+125) ve AP Physics C: Mechanics & E&M (4–5 → PHYS 121+122) güçlü avantaj sağlar."
+        ],
+        "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Aeronautical and Astronautical Engineering (ENGRUD — Direct to College)",
+        "ucas_or_program_code": "ENGRUD-AA",
+        "degree_type": "B.S.A.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering Direct-to-College (ENGRUD) kapsamında 1. yıl sonrası yerleştirme ile girilir.",
+          "Seattle havacılık/uzay ekosistemiyle yakın araştırma ve staj bağlantıları mevcuttur."
+        ],
+        "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Civil Engineering / Environmental Engineering (ENGRUD — Direct to College)",
+        "ucas_or_program_code": "ENGRUD-CEE",
+        "degree_type": "B.S.C.E. / B.S.Env.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering Direct-to-College (ENGRUD) kapsamında sunulur."
+        ],
+        "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Chemical Engineering / Industrial Engineering / Materials Science & Engineering (ENGRUD)",
+        "ucas_or_program_code": "ENGRUD-OTHER",
+        "degree_type": "B.S.Ch.E. / B.S.I.E. / B.S.M.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering Direct-to-College (ENGRUD) 10 bölümlük yerleştirme havuzuna dahildir.",
+          "Chemical Engineering ve MSE için AP Chemistry (4 → 10 cr CHEM 142+152; 5 → 15 cr CHEM 142+152+162) büyük avantaj sağlar."
+        ],
+        "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Human Centered Design and Engineering (HCDE — ENGRUD)",
+        "ucas_or_program_code": "ENGRUD-HCDE",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering Direct-to-College (ENGRUD) havuzuna dahildir; kullanıcı araştırması, etkileşim tasarımı ve mühendislik kesişiminde disiplinlerarası bir bölümdür."
+        ],
+        "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Bioengineering (ENGRUD — Direct to College)",
+        "ucas_or_program_code": "ENGRUD-BIOE",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Engineering Direct-to-College (ENGRUD) kapsamında 1. yıl sonrası yerleştirme ile girilir.",
+          "UW Medicine ve Seattle biyoteknoloji ekosistemiyle güçlü klinik araştırma olanakları sunar; AP Chemistry (4/5), AP Biology (4/5) ve AP Calculus BC (4/5) önerilir."
+        ],
+        "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architectural Design (College of Built Environments — Department of Architecture)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "DİKKAT: Doğrudan 1. sınıf girişi YOKTUR; 3. sınıf (junior-level) rekabetçi stüdyo programıdır (genellikle 2. sınıfta başvurulur).",
+          "Ön-koşullar: ARCH 200, 201, 350, 351 ve 352 derslerinin bahar çeyreği sonuna kadar tamamlanması gerekir.",
+          "ZORUNLU PORTFOLYO (bölüm başvurusunda): Dijital PDF (max 30 MB; max 24 sayfa 8.5×11\" veya 12 sayfa 11×17\"), 10–12 çalışma örneği + ~500 kelime kişisel niyet mektubu + özgeçmiş."
+        ],
+        "official_program_url": "https://arch.be.uw.edu/programs/undergraduate/ba-in-architectural-design/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architectural Studies (College of Built Environments — Department of Architecture)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Stüdyo dışı (non-studio) liberal mimarlık programı; 1./2. sınıf veya 3. sınıf seviyesinde giriş seçenekleri vardır.",
+          "3 odak alanı: History & Theory, Materials & Making, Sustainable Development. Tasarım portfolyosu ZORUNLU DEĞİLDİR (isteğe bağlı çizim örneği gönderilebilir).",
+          "750–1000 kelime kişisel makale, yazı örneği, transkript ve özgeçmiş istenir."
+        ],
+        "official_program_url": "https://arch.be.uw.edu/programs/undergraduate/ba-in-architectural-studies/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Design — Industrial / Interaction / Visual Communication Design (BDes — School of Art + Art History + Design)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Des.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "DİKKAT: Lise son sınıf öğrencileri için doğrudan 1. sınıf girişli değildir; bahar çeyreğinde rekabetçi kohort başvurusu yapılır (DESIGN 166 dersi alınması gerekir).",
+          "Bölüm başvurusunda ZORUNLU PORTFOLYO: 5–10 tasarım çalışması (web sitesi, Google Slides veya 8.5×11\" PDF) + özgeçmiş + programa özel yazılı yanıtlar + transkript."
+        ],
+        "official_program_url": "https://art.washington.edu/design/admissions-bdes"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology (Molecular, Cellular & Developmental / Physiology / Ecology — College of Arts & Sciences)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S. / B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (Natural Sciences bölümü) — kapasite kısıtlı (capacity-constrained) bölüm; ön-koşul dersleri ve GPA sonrası bölüm başvurusu yapılır.",
+          "AP Biology: 3 → 5 cr BIOL 161; 4–5 → 10 cr BIOL 161+162."
+        ],
+        "official_program_url": "https://artsci.washington.edu/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biochemistry (College of Arts & Sciences)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S. / B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences — kapasite kısıtlı bölüm; tıp öncesi (pre-med) ve moleküler araştırma için en güçlü temel bilim dallarından biridir.",
+          "AP Chemistry: 3 → 5 cr CHEM 142; 4 → 10 cr CHEM 142+152; 5 → 15 cr CHEM 142+152+162."
+        ],
+        "official_program_url": "https://artsci.washington.edu/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Nursing (BSN — School of Nursing)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.N.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Rekabetçi 2 yıllık üst-düzey (upper-division, pre-licensure) klinik hemşirelik programıdır; UW'de ilk 2 yıl ön-koşul dersleri tamamlandıktan sonra ayrı başvuru yapılır.",
+          "Harborview Medical Center ve UW Medical Center dahil 600+ saat klinik uygulama içerir.",
+          "Not: ABD sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir."
+        ],
+        "official_program_url": "https://nursing.uw.edu/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Public Health-Global Health (School of Public Health)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Kapasite kısıtlı lisans programı; epidemiyoloji, küresel sağlık sorunları, sağlık eşitsizlikleri ve sağlık sistemleri odaklıdır."
+        ],
+        "official_program_url": "https://sph.washington.edu/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business Administration (Michael G. Foster School of Business — Direct to College)",
+        "ucas_or_program_code": "FOSTER-DTC",
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Direct-to-College (first-year) yoluyla başvuruda birinci tercih olarak Business Administration seçilerek Autumn çeyreği için doğrudan değerlendirilir.",
+          "Foster School, Direct-to-College için ayrı ve sabit bir kabul oranı YAYIMLAMAZ; çok rekabetçi ve sınırlı kontenjanlıdır. Alternatif olarak 1./2. sınıfta ön-koşullar sonrası üst-düzey başvuru (standard admission) mümkündür.",
+          "AP Microeconomics (4–5 → 5 cr ECON 200) ve AP Macroeconomics (4–5 → 5 cr ECON 201) güçlü temel sağlar."
+        ],
+        "official_program_url": "https://foster.uw.edu/academics/degree-programs/undergraduate-programs/direct-to-college/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (College of Arts & Sciences)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (Social Sciences bölümü) — kapasite kısıtlı bölüm.",
+          "AP Microeconomics: 3 → 5 cr ECON 190; 4–5 → 5 cr ECON 200. AP Macroeconomics: 3 → 5 cr ECON 191; 4–5 → 5 cr ECON 201."
+        ],
+        "official_program_url": "https://artsci.washington.edu/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (College of Arts & Sciences)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (Social Sciences bölümü). ABD'de Hukuk (JD) lisansüstü olduğundan pre-law için en yaygın lisans bölümlerinden biridir."
+        ],
+        "official_program_url": "https://artsci.washington.edu/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (College of Arts & Sciences)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (Natural Sciences bölümü) — kapasite kısıtlı bölüm.",
+          "AP Psychology (3–5 → 5 quarter cr PSYCH 101; Individuals and Societies / SSc şartını karşılar)."
+        ],
+        "official_program_url": "https://artsci.washington.edu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Communication / Drama / Music / Art & Art History (College of Arts & Sciences)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.M.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (Social Sciences & Arts bölümleri) altında Communication, School of Drama, School of Music ve Art/Art History sunulur.",
+          "Müzik/Drama performans odaklı alt dallarda seçme/mülakat (audition) veya portfolyo değerlendirmesi uygulanabilir."
+        ],
+        "official_program_url": "https://artsci.washington.edu/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": null,
+      "details": "University of Washington (Seattle), Türkiye'de tamamlanan 12 yıllık lise eğitiminde Türk MEB Lise Diploması'nı tanır; YKS (TYT/AYT) yerleştirmesi veya hazırlık/foundation yılı gerekmez. College Academic Distribution Requirements (CADRs) beklenir: 4 yıl İngilizce, 3 yıl Matematik + son sınıfta nicel/matematik tabanlı ders, 3 yıl Sosyal Bilimler, 3 yıl Laboratuvarlı Fen, 2 yıl Yabancı Dil, 0.5 yıl Güzel/Sahne Sanatları ve 0.5 yıl Akademik Seçmeli. Kabul edilenlerin orta %50 lise GPA aralığı 3.75–3.98 (4.0 ölçeği) civarındadır. Resmî onaylı İngilizce çevirili transkript gereklidir."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_but_strongly_recommended_for_rigor_and_credit",
+      "min_ap_count": "Zorunlu asgari sayı yok (ders zorluğu / rigor bütüncül değerlendirmede önemlidir)",
+      "min_ap_scores": "3–5 (UW'de çoğu AP sınavında 3+ puan çeyrek kredi/yerleşim verir; Physics C için mühendislik fiziği PHYS 121/122 ve Econ için ECON 200/201 karşılığında 4–5 gerekir)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu değil ancak Allen School DTM ve Informatics için AP Calculus BC (4–5 → MATH 124+125) ve AP CS A (3–5 → CSE 121) şiddetle önerilir."
+        ],
+        "core_engineering": [
+          "Zorunlu değil; ENGRUD hazırlığı için AP Calculus BC (4–5), AP Physics C: Mechanics & E&M (4–5 → PHYS 121/122) ve AP Chemistry (4–5) önerilir."
+        ],
+        "design_3d_modeling": [
+          "Zorunlu AP yok; Mimarlık (Architectural Design) ve BDes başvuruları 2./3. sınıf öncesi bölüm portfolyosuyla değerlendirilir."
+        ],
+        "biomedical_bioeng": [
+          "AP Calculus BC (4–5), AP Chemistry (4–5), AP Biology (4–5) ve AP Physics C (4–5) önerilir."
+        ],
+        "molecular_compbio": [
+          "AP Chemistry (4 → 10 cr, 5 → 15 cr CHEM 142/152/162) ve AP Biology (4–5 → 10 cr BIOL 161/162) önerilir."
+        ],
+        "medicine_health": [
+          "AP Biology (4–5), AP Chemistry (4–5) ve AP Psychology (3–5) ön-koşul yükünü hafifletir."
+        ],
+        "econ_business_finance": [
+          "AP Microeconomics (4–5 → ECON 200) ve AP Macroeconomics (4–5 → ECON 201) ile AP Calculus AB/BC önerilir."
+        ],
+        "law_ir_politics": [
+          "AP tarih/sosyal bilim ve güçlü yazım ağırlıklı AP dersleri önerilir."
+        ],
+        "psychology_cogsci": [
+          "AP Psychology (3–5 → 5 cr PSYCH 101) ve istatistik/matematik AP dersleri önerilir."
+        ],
+        "humanities_arts_media": [
+          "AP English Language/Literature (3–5 → 5 cr ENGL 106, seçmeli/alt düzey) ve beşeri bilimler AP dersleri faydalıdır."
+        ]
+      },
+      "excluded_ap_subjects": [
+        "Genel not: AP sınav skorları temel kabul şartlarını (CADRs) MUAF ETMEZ; yalnızca kabul ve kayıt sonrası kredi/yerleşim sağlar.",
+        "Çift/tekrarlanan kredi (AP + IB veya eşdeğer üniversite dersi) için yalnızca tek kredi verilir.",
+        "AP/IB/transfer alt-düzey krediler toplam en fazla 90 quarter (çeyrek) kredi ile sınırlıdır."
+      ],
+      "ap_seminar_research_counted": true,
+      "ap_credit_exemption_note": "Resmî College Board kurum kodu: 4854. UW ÇEYREK (QUARTER) sistemi kullandığından krediler çeyrek kredisidir (lower-division max 90 quarter kredi sınırı). Resmî/dizinli eşdeğerlikler: Calculus AB (2 → MATH 124'e yerleşim, kredisiz; 3–5 → 5 cr MATH 124); Calculus BC (2–3 → 5 cr MATH 124; 4–5 → 10 cr MATH 124+125); Physics C: Mechanics (3 → 5 cr PHYS 101; 4–5 → 5 cr PHYS 121); Physics C: E&M (3 → 5 cr PHYS 102; 4–5 → 5 cr PHYS 122); Chemistry (3 → 5 cr CHEM 142; 4 → 10 cr CHEM 142+152; 5 → 15 cr CHEM 142+152+162; 3–5 Honors CHEM 145 için placement waiver); Biology (3 → 5 cr BIOL 161; 4–5 → 10 cr BIOL 161+162); Computer Science A (3–5 → 4 cr CSE 121); Microeconomics (3 → 5 cr ECON 190; 4–5 → 5 cr ECON 200); Macroeconomics (3 → 5 cr ECON 191; 4–5 → 5 cr ECON 201); Psychology (3–5 → 5 cr PSYCH 101); English Lang/Lit (3–5 → 5 cr ENGL 106, genellikle genel seçmeli/alt düzey olup üniversite kompozisyon şartından muaf etmeyebilir); AP Seminar (3–5 → 5 cr UW 116 genel seçmeli/Capstone); AP Research (3–5 → 5 cr UW 115 genel seçmeli/Capstone). Not: Güncel katalog yılı için MyUW/admit.washington.edu AP tablosundan kayıt öncesi teyit önerilir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-FREE / TEST-BLIND (SAT/ACT şartı kalıcı olarak kaldırılmıştır; başvuru değerlendiricileri SAT/ACT skorlarını GÖRMEZ ve kullanmaz). İstisnalar: evde eğitim (homeschool) adayları veya İngilizce yeterlik şartını alternatif SAT/ACT kombinasyonuyla (SAT ERW ≥580 veya ACT English ≥22 + 10.–12. sınıf İngilizce derslerinde min B ortalaması) sağlamak isteyen uluslararası öğrenciler. 2025-2026 CDS verileri: ~72.933 başvuru, ~30.446 kabul (~%41,7–%42 genel kabul oranı); uluslararası aday kabul oranı tarihsel olarak ~%35–%36 bandındadır (ancak CS/CE DTM uluslararası için ~%2–%4!).",
+      "subject_entrance_tests": [],
+      "interview_required": "Standart lisans başvurularında mülakat yoktur. Müzik/Drama performans odaklı alt dallarda kabul sonrası veya bölüm girişinde seçme/mülakat (audition) gerekebilir."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Ana dili İngilizce olmayan uluslararası lisans adayları için resmî minimumlar (Seattle kampüsü): TOEFL iBT (21 Ocak 2026 öncesi eski ölçek) 76 | TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği) 4.0 | IELTS Academic 6.0 (bazı özetlerde 6.5 referans verildiğinden verification_gaps'te not edilmiştir) | Duolingo English Test (DET) 110. TOEFL MyBest skorları ve PTE Academic lisans kabullerinde KABUL EDİLMEZ. Alternatif yol: 10.–12. sınıf İngilizce yazım/edebiyat derslerinde en az B ortalaması + SAT ERW ≥580 veya ACT English ≥22. Sınav tarihi son sınırı: başvuru yılının 31 Aralık günü.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezuniyet UW'de İngilizce yeterlik muafiyeti SAĞLAMAZ. Muafiyet yalnızca ilk ve ortaöğretimin tamamı şu onaylı ülkelerden birinde tamamlandıysa verilir: Avustralya, Kanada (İngilizce konuşulan eyaletler), Birleşik Krallık, İrlanda, Yeni Zelanda veya ABD. Türkiye bu listede DEĞİLDİR."
+    },
+    "application_process": {
+      "portal": "Common Application (commonapp.org) — uluslararası öğrenciler için $95 başvuru ücreti (ABD vatandaşları $85; mali yetersizlik varsa Common App fee waiver). DİKKAT: TEK SON TARİH sistemi (EA, ED veya RD ayrımı YOKTUR).",
+      "deadlines": [
+        {
+          "round": "Tek İlk Yıl Son Tarihi (Autumn Quarter — EA/ED/RD YOK)",
+          "date": "15 Kasım (son döngülerde rutin olarak 1 Aralık'a uzatıldı)",
+          "note": "Başvuru açılışı: 15 Ağustos. Geleneksel son tarih 15 Kasım'dır ancak UW son döngülerde öğrencilere ek esneklik için 1 Aralık'a uzatma uygulamıştır (her döngüde resmî siteden teyit edilmelidir). İngilizce yeterlik sınavı son tarihi: 31 Aralık. Karar dönemi: 1–15 Mart. Winter çeyreği uluslararası ilk yıl adaylarına genellikle kapalıdır."
+        }
+      ],
+      "reference_letters_count": "0 — KABUL EDİLMEZ! UW lisans kabullerinde tavsiye mektubu (letters of recommendation), sanat portfolyosu, çizim, web sitesi bağlantısı veya ek materyal GÖRMEZ ve gönderilmemesini açıkça ister.",
+      "essays_or_personal_statement": "Common App Personal Essay (250–650 kelime; herhangi bir prompt seçilebilir) + isteğe bağlı Additional Information (olağanüstü koşullar/bağlam için). Interdisciplinary Honors Program seçen adaylar için ek bir disiplinlerarası öğrenme denemesi zorunludur.",
+      "portfolio_or_maker_supplement": "İlk yıl (Common App) lisans başvurusunda portfolyo veya ek çalışma GÖNDERİLMEZ (değerlendirilmez). Portfolyo yalnızca UW'de okurken 2./3. sınıf öncesi bölüm başvurularında istenir: Architectural Design (PDF max 30 MB, 10–12 eser) ve BDes Industrial/Interaction/Visual Communication Design (5–10 tasarım örneği).",
+      "required_documents_checklist": [
+        "Common Application (UW soruları ve Personal Essay 250–650 kelime dahil)",
+        "$95 uluslararası başvuru ücreti (veya Common App fee waiver)",
+        "Resmî lise transkriptleri (Türkçe ise onaylı İngilizce çevirisiyle) + mezuniyet sonrası final transkript ve Türk MEB Lise Diploması",
+        "İngilizce yeterlik skoru (TOEFL iBT eski 76 / 21 Ocak 2026 sonrası yeni ölçek 4.0, IELTS Academic 6.0+, veya Duolingo 110+; son sınav tarihi 31 Aralık)",
+        "Tavsiye mektubu GÖNDERİLMEZ (UW kabul etmez ve değerlendirmez)",
+        "İlk yıl başvurusunda portfolyo GÖNDERİLMEZ",
+        "SAT/ACT gerekmez (test-blind; yalnızca İngilizce yeterlik alternatifi olarak kullanılacaksa gönderilir)",
+        "Varsa AP skorları (kayıt/kredi için College Board kodu 4854)",
+        "Honors Program düşünülüyorsa ek Honors denemesi",
+        "Kabul sonrası F-1 vizesi (Form I-20) için tam yıllık mali yeterlik kanıtı (banka dökümü / sponsorluk belgesi)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 Eyalet-dışı / Uluslararası lisans öğrenim ücreti ve zorunlu harçlar (3 çeyrek / 9 ay): ~$45,580–$45,789/yıl (diğer seçkin ABD devlet üniversitelerine göre görece daha erişilebilir seviyededir).",
+      "annual_tuition_eu": "Geçerli değil (ABD devlet üniversitesi: Washington eyalet-içi 'resident' vs eyalet-dışı/uluslararası 'nonresident' ayrımı uygulanır; T.C. ve AB vatandaşları aynı nonresident ücretini öder).",
+      "estimated_annual_living_cost": "2026-2027 UW ISS & Admissions tahmini 9 aylık (3 çeyrek) yaşam giderleri: Barınma ve yemek ~$18,858 + Kitap/materyal ~$900 + Ulaşım ~$1,074 + Kişisel gider ~$2,508 (toplam yaşam ~$23,340). ZORUNLU SAĞLIK SİGORTASI (ISHIP): $537/çeyrek → $1,611 (3 çeyrek) veya $2,148 (4 çeyrek/yaz dahil). TOPLAM TAHMİNÎ BÜTÇE (Nonresident Undergraduate, 3 çeyrek): ~$69,129–$69,596 (ISHIP hariç) → ISHIP dahil ~$70,740–$71,207/yıl.",
+      "visa_blocked_account_or_proof": "F-1 vizesi (Form I-20) düzenlenebilmesi için ilk akademik yılın tam maliyetini (~$70,740–$71,207/yıl, ISHIP dahil; bağımlı varsa ek tutar) kapsayan kişisel/aile banka dökümü veya resmî sponsorluk belgesi zorunludur.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Merkezî / Kurumsal İhtiyaç Bursu (YOK)",
+          "coverage": "Yok ($0)",
+          "criteria": "UW Office of Student Financial Aid, uluslararası lisans öğrencilerine kurumsal hibe, ihtiyaç bazlı finansal yardım (need-based aid) veya genel burs VERMEZ. 'Purple and Gold Scholarship' YALNIZCA ABD vatandaşı/daimi ikamet sahibi eyalet-dışı yerli öğrencilere açıktır; uluslararası öğrenciler BAŞVURAMAZ.",
+          "deadline": "Uygulanamaz"
+        },
+        {
+          "name": "Bölüm İçi Sınırlı Burslar (Kayıt Sonrası) & Dış Burslar",
+          "coverage": "Değişken / sınırlı",
+          "criteria": "Kayıt sonrası bazı bölümlerde akademik başarıya bağlı küçük ödüller veya ev ülkesi/dış kurum bursları değerlendirilebilir; ancak I-20 için tam bütçe planlaması şarttır.",
+          "deadline": "UNVERIFIED (bölüme göre değişir)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir. UW'de bu alanları hedefleyen lisans öğrencileri Biology, Biochemistry, Bioengineering, Public Health-Global Health veya Political Science/Economics üzerinden pre-med / pre-law rotası izler.",
+    "fit_by_field": {
+      "cs_software": "Çok güçlü ancak ULUSLARARASI DTM TUZAĞI VAR: Paul G. Allen School (CS & Computer Engineering) dünya çapında elit bir programdır, fakat uluslararası Direct-to-Major kabul oranı yalnızca ~%2–%4'tür! Alternatif olarak iSchool Informatics DTM (~%28–%30) çok değerli bir seçenektir.",
+      "core_engineering": "Çok güçlü ve ulaşılabilir: College of Engineering Direct-to-College (ENGRUD) sistemiyle 10 bölüme (MechE, ECE, Aero, BioE, Civil, EnvE, ChemE, IE, MSE, HCDE) kesin yerleştirme garantisi sunulur (eyalet-dışı 3 yıllık ortalama kabul ~%37). CS/CE bu havuza dahil değildir.",
+      "design_3d_modeling": "Architectural Design (stüdyolu, portfolyolu) ve BDes (Industrial/Interaction/Visual Comm Design, portfolyolu) programları doğrudan 1. sınıf girişli DEĞİLDİR; UW içinde 1./2. yıl sonrası rekabetçi bölüm başvurusu yapılır. Architectural Studies ise stüdyo dışı/portfolyosuz alternatiftir.",
+      "biomedical_bioeng": "College of Engineering ENGRUD havuzundaki Bioengineering programı, UW Medicine ve Seattle biyoteknoloji ekosistemi sayesinde güçlüdür.",
+      "molecular_compbio": "College of Arts & Sciences Biology ve Biochemistry bölümleri güçlü araştırma tabanı sunar (AP Chem 5 → 15 quarter cr, AP Bio 4/5 → 10 quarter cr). Kapasite kısıtlı bölüm başvurusu yapısına dikkat edilmelidir.",
+      "medicine_health": "ABD sisteminde MD/DDS lisansüstüdür. Lisansta doğrudan 1. sınıf girişi olmayan ancak UW içinde 2 yıl sonra geçilen Nursing (BSN) ve Public Health-Global Health (BA/BS) mevcuttur.",
+      "econ_business_finance": "Foster School of Business (Direct-to-College) güçlü ancak ayrı kabul oranı yayımlanmayan rekabetçi bir programdır. Alternatif olarak Arts & Sciences Economics (AP Micro/Macro 4–5 → ECON 200/201!) mevcuttur.",
+      "law_ir_politics": "Klasik LLB yoktur (JD lisansüstüdür). Arts & Sciences Political Science iyi bir pre-law tabanı sunar.",
+      "psychology_cogsci": "Arts & Sciences Psychology (kapasite kısıtlı; AP Psych 3–5 → PSYCH 101) güçlü araştırma olanaklarıyla öne çıkar.",
+      "humanities_arts_media": "Arts & Sciences altında Communication, Drama, Music ve Art/Art History geniştir; performans odaklı dallarda audition gerekebilir."
+    },
+    "general_notes": {
+      "advantages": [
+        "Görece daha erişilebilir ABD devlet üniversitesi toplam maliyeti: 2026-2027'de ~$70.7K–$71.2K/yıl (ISHIP dahil; $90K–$100K+ seviyesindeki pek çok rakibe göre daha düşük).",
+        "Test-blind (SAT/ACT görmeyen) politika ve tavsiye mektubu istemeyen sade başvuru süreci.",
+        "College of Engineering Direct-to-College (ENGRUD): 10 mühendislik bölümüne ilk yıl sonrası kesin yerleştirme garantisi (eyalet-dışı ~%37 kabul oranı).",
+        "Cömert AP kredi tablosu (3+ puanlarda çoğu derste kredi; Calc BC 4–5 → 10 cr, Chem 5 → 15 cr, Bio 4–5 → 10 cr, AP Micro/Macro 4–5 → ECON 200/201, AP Seminar/Research 3+ → UW 116/115!).",
+        "Duolingo English Test (110+) kabul edilmesi ve TOEFL yeni 1–6 ölçeğinde 4.0 gibi ulaşılabilir minimum skor.",
+        "Seattle teknoloji ve havacılık/biyoteknoloji ekosistemi (Microsoft, Amazon, Boeing, Fred Hutch vb. yakınlığı)."
+      ],
+      "risks_and_traps": [
+        "ULUSLARARASI CS/CE DTM ŞOK ORANI: Allen School Computer Science & Computer Engineering uluslararası Direct-to-Major kabul oranı yalnızca ~%2–%4'tür! CS/CE ENGRUD havuzuna dahil DEĞİLDİR.",
+        "ULUSLARARASI İHTİYAÇ BURSU YOK: Purple and Gold Scholarship yalnızca ABD yerli eyalet-dışı öğrencilere açıktır; uluslararası lisans öğrencilerine need-based yardım verilmez (~$71K/yıl tam bütçe gerekir).",
+        "TEK SON TARİH (EA/ED/RD YOK): 15 Kasım (son döngülerde rutin olarak 1 Aralık'a uzatılan) tek son tarihi kaçırırsanız o yıl için başvuru şansınız kalmaz.",
+        "KAPASİTE KISITLI (CAPACITY-CONSTRAINED) BÖLÜMLER: Birçok Arts & Sciences bölümü (Bio, Biochem, Econ, Psych), Architectural Design ve BDes ilk yılda doğrudan değil, kampüste ön-koşul sonrası ayrı rekabetçi başvuruyla girilen programlardır.",
+        "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liselerinden mezuniyet muafiyet sağlamaz (Türkiye onaylı ülke listesinde değildir). Ayrıca TOEFL MyBest ve PTE kabul edilmez.",
+        "ÇEYREK (QUARTER) SİSTEMİ & HIZLI TEMPO: 10 haftalık 3 çeyrek (Autumn/Winter/Spring) yüksek tempo gerektirir; Winter çeyreği uluslararası ilk yıl adaylarına genellikle kapalıdır."
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre UW hedefleyen adaylar için L11–L12 stratejisi: (1) Öncelikle ~$71K/yıl (~$285K+ 4 yıl, yıllık artışlar dahil) aile bütçesini doğrulayın; uluslararası öğrencilere Purple & Gold dahil kurumsal burs yoktur. (2) CS hedefliyorsanız Allen School DTM'nin uluslararası için ~%2–%4 olduğunu bilerek başvuruyu 'yüksek riskli / reach' kategorisine koyun ve iSchool Informatics veya ENGRUD (ECE/HCDE) gibi güçlü alternatifleri değerlendirin. (3) Mühendislik/Biyomüh/Fen için AP Calculus BC (4–5), AP Physics C: Mechanics & E&M (4–5), AP Chemistry (4–5) ve AP Biology (4–5) UW'de çok yüksek çeyrek kredisi kazandırır. (4) Ekonomi/İşletme için AP Micro/Macro (4–5 → ECON 200/201) doğrudan eşdeğerlik sağlar. (5) UW tavsiye mektubu ve ilk yıl portfolyosu KABUL ETMEDİĞİNDEN tüm enerjinizi Common App Personal Essay (250–650 kelime), güçlü not ortalaması ve ders zorluğuna verin. (6) İngilizce eğitim veren özel Türk liselerinden muafiyet olmadığı için 31 Aralık'tan önce TOEFL iBT (yeni 1–6 ölçeğinde 4.0+), IELTS Academic (6.0+, tercihen 6.5+) veya Duolingo (110+) skorunu tamamlayın. (7) AP Seminar/Research UW'de genel seçmeli (UW 116/115) kredisi verse de çekirdek akademik AP derslerinin yerini tutmamalıdır."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 genel sırası (#81) ikincil sıralama özetinden alınmıştır; resmî washington.edu duyurusu ve QS Subject 2026 alan sıralamaları bu turda doğrudan teyit edilememiştir.",
+      "IELTS Academic lisans minimum skoru farklı arama özetlerinde 6.0 ve 6.5 olarak görünmektedir; başvuru öncesinde admit.washington.edu uluslararası İngilizce yeterlik sayfasından kesin taban puan teyit edilmelidir.",
+      "2026-2027 Autumn sonrası yeni döngüde 15 Kasım geleneksel son tarihinin tekrar 1 Aralık'a uzatılıp uzatılmayacağı başvuru yılı başında admit.washington.edu üzerinden kontrol edilmelidir.",
+      "Foster School of Business Direct-to-College kabul oranı UW tarafından resmî olarak yayımlanmamaktadır.",
+      "College Board dışındaki güncel UW AP tablosunda AP Seminar (UW 116), AP Research (UW 115), AP Microeconomics (ECON 190/200), AP Macroeconomics (ECON 191/201) ve AP English (ENGL 106) karşılıkları kayıt öncesinde MyUW / admit.washington.edu/apply/transfer/exams-for-credit/ap/ sayfasından son kez teyit edilmelidir.",
+      "2025-2026 CDS uluslararası kabul oranı (~%35–%36) ve genel kabul oranı (~%41,7–%42) ikincil CDS derlemelerinden doğrulanmış olup resmî UW CDS PDF tablosu ile son kez karşılaştırılması önerilir."
+    ],
+    "source_urls": [
+      "https://admit.washington.edu/apply/freshman/",
+      "https://admit.washington.edu/apply/freshman/by-the-numbers/",
+      "https://admit.washington.edu/apply/freshman/how-to-apply/",
+      "https://admit.washington.edu/apply/freshman/how-to-apply/writing-section/",
+      "https://admit.washington.edu/apply/international/",
+      "https://admit.washington.edu/apply/international/english-proficiency/",
+      "https://admit.washington.edu/apply/transfer/exams-for-credit/ap/",
+      "https://admit.washington.edu/costs/",
+      "https://www.washington.edu/students/osfa/",
+      "https://iss.washington.edu/money-matters/estimated-expenses/",
+      "https://www.cs.washington.edu/academics/ugrad/admissions/direct-to-major",
+      "https://www.engr.washington.edu/current/placement/majors",
+      "https://www.engr.washington.edu/admission/freshman",
+      "https://foster.uw.edu/academics/degree-programs/undergraduate-programs/direct-to-college/",
+      "https://ischool.uw.edu/programs/informatics/admissions/direct-admission",
+      "https://arch.be.uw.edu/programs/undergraduate/ba-in-architectural-design/",
+      "https://arch.be.uw.edu/programs/undergraduate/ba-in-architectural-studies/",
+      "https://art.washington.edu/design/admissions-bdes",
+      "https://artsci.washington.edu/",
+      "https://nursing.uw.edu/",
+      "https://sph.washington.edu/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_pennstate",
+    "university_name": "The Pennsylvania State University, University Park (Penn State)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "psu.edu",
+    "academic_year_checked": "2026-2027 akademik yılı (Fall 2026 / Fall 2027 ilk yıl başvuru döngüsü; 2025-2026 CDS verileriyle)",
+    "qs_2026_overall": "#82 dünya (tied — QS World University Rankings 2026; ABD genel #24, ABD devlet #8, Big Ten #6; resmî psu.edu duyurusu)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (resmî psu.edu haberi): Mineral & Mining Engineering #6, Hospitality & Leisure Management #20, Petroleum Engineering #21, Materials Science #24; QS Sustainability #21 dünya (#4 ABD).",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (CMPSC — College of Engineering)",
+        "ucas_or_program_code": "CMPSC_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "ENTRANCE-TO-MAJOR (ETM) — KONTENJAN KONTROLLÜ (Enrollment-Controlled): 1. sınıfa pre-major (ENGR_PMAJ) olarak girilir; 29–55 notlu Penn State kredisi aralığında (AP/transfer bu pencereye SAYILMAZ) başvuru yapılır.",
+          "University Park asgari kümülatif GPA eşiği: 3.20 (C veya üzeri zorunlu ön-koşullar: MATH 140, MATH 141, PHYS 211, CMPSC 121/131, CMPSC 122/132).",
+          "DİKKAT: AP Computer Science A (4/5) yalnızca 3 genel CS kredisi verir; ana dalın temel programlama derslerini otomatik olarak ikame etmeyebilir."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-science-bs/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Data Sciences (Computational / Statistical / Applied — IST, Engineering & Science)",
+        "ucas_or_program_code": "DTSCE_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of IST, College of Engineering ve Eberly College of Science iş birliğiyle üç alt opsiyon halinde sunulur.",
+          "ETM süreci uygulanır; güçlü kalkülüs (MATH 140/141) ve programlama hazırlığı gerekir."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/data-sciences-bs/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Cybersecurity Analytics and Operations (College of IST)",
+        "ucas_or_program_code": "CYAOP_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Information Sciences and Technology (IST) bünyesinde; siber savunma, ağ güvenliği ve güvenlik politikası odaklıdır.",
+          "1. sınıf pre-major giriş sonrası ETM şartlarını tamamlayarak ana dala geçilir."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/cybersecurity-analytics-operations-bs/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Human-Centered Design and Development (HCDD — College of IST)",
+        "ucas_or_program_code": "HCDD_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of IST — UX tasarımı, insan-bilgisayar etkileşimi ve yazılım geliştirme kesişimi; doğrudan yazılım + tasarım kariyeri hedefleyen adaylar için güçlü alternatiftir."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/human-centered-design-development-bs/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering (ME — College of Engineering)",
+        "ucas_or_program_code": "M E_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "ETM (University Park, Enrollment-Controlled): 29–55 notlu Penn State kredisi aralığında asgari 3.20 GPA.",
+          "Çekirdek ETM dersleri (C veya üzeri): MATH 140, MATH 141, CHEM 110, PHYS 211, EDSGN 100 (güncel katalog yılı kontrol edilmeli).",
+          "AP Calculus BC (4/5 → MATH 140+141) ve AP Physics C: Mechanics/E&M (4/5 → PHYS 211/212) büyük avantaj sağlar."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Aerospace Engineering (AERSP — College of Engineering)",
+        "ucas_or_program_code": "AERSP_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "ETM (University Park, Enrollment-Controlled): 29–55 notlu Penn State kredisi aralığında asgari 3.20 GPA.",
+          "Çekirdek ETM dersleri: MATH 140, MATH 141, CHEM 110, PHYS 211, EDSGN 100 (her biri C veya üzeri)."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/aerospace-engineering-bs/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Electrical Engineering (EE — College of Engineering)",
+        "ucas_or_program_code": "E E_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "ETM (University Park): 29–55 notlu Penn State kredisi aralığında asgari 2.60 GPA (CS/ME/Aero kadar sıkı kontrollü değildir)."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-bs/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Industrial Engineering (IE — College of Engineering)",
+        "ucas_or_program_code": "I E_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "ETM (University Park): 29–55 notlu Penn State kredisi aralığında asgari 2.60 GPA."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architecture (B.Arch. — 5-Year NAAB, Stuckeman School)",
+        "ucas_or_program_code": "ARCH_BARCH",
+        "degree_type": "B.Arch.",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "DOĞRUDAN 1. SINIF GİRİŞİ (Direct Entry) — 162 kredilik NAAB akrediteli 5 yıllık profesyonel mimarlık derecesi (mimarlık lisansı için doğrudan eğitim şartını karşılar).",
+          "KRİTİK AVANTAJ: İlk yıl (first-year) doğrudan başvurularda PORTFOLYO GEREKMEZ! (Yalnızca sonradan bölüm değiştirme / kampüs transferi başvurularında portfolyo ve ~15 Şubat son tarihi uygulanır.)",
+          "Öncelikli son başvuru tarihi: 30 Kasım (sonrasında yer kalması hâlinde değerlendirme sürer)."
+        ],
+        "official_program_url": "https://stuckeman.psu.edu/arch"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Landscape Architecture (B.L.A. — Stuckeman School)",
+        "ucas_or_program_code": "LARCH_BLA",
+        "degree_type": "B.L.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Stuckeman School bünyesinde mimarlık ve grafik tasarımla ortak stüdyo/dijital fabrikasyon ekosistemini paylaşır.",
+          "İlk yıl doğrudan giriş vs portfolyo detayı başvuru öncesi stuckeman.psu.edu üzerinden teyit edilmelidir."
+        ],
+        "official_program_url": "https://stuckeman.psu.edu/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Graphic Design (B.Des. — Stuckeman School)",
+        "ucas_or_program_code": "GD_BDES",
+        "degree_type": "B.Des.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Stuckeman School bünyesinde görsel iletişim, dijital tasarım ve stüdyo odaklı profesyonel derece.",
+          "Transfer/değişim yollarında SlideRoom üzerinden portfolyo incelemesi uygulanabilir; güncel ilk yıl koşulları teyit edilmelidir."
+        ],
+        "official_program_url": "https://stuckeman.psu.edu/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedical Engineering (BME — College of Engineering)",
+        "ucas_or_program_code": "BME_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "ETM (University Park): 29–55 notlu Penn State kredisi aralığında asgari 2.60 GPA.",
+          "AP Calculus BC (4/5), AP Chemistry (4/5 → CHEM 110/111; 5 → 110–113), AP Physics C (4/5) ve AP Biology (4/5) önerilir."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biochemistry and Molecular Biology (BMB — Eberly College of Science)",
+        "ucas_or_program_code": "BMB_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Eberly College of Science bünyesinde moleküler biyoloji, gen ifadesi ve hücresel biyokimya odaklıdır.",
+          "AP Biology (5 → BIOL 110, 4 kredi; 4 → BIOL 011+012, 4 kredi) ve AP Chemistry (5 → CHEM 110–113, 8 kredi) güçlü avantaj sağlar."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/eberly-science/biochemistry-molecular-biology-bs/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biotechnology (BIOTC — Eberly College of Science)",
+        "ucas_or_program_code": "BIOTC_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Eberly College of Science — genetik mühendisliği, uygulamalı moleküler biyoloji ve laboratuvar odaklı lisans programı."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/eberly-science/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology / Chemistry / Physics / Mathematics (Eberly College of Science)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Temel bilimlerde geniş araştırma olanakları; AP Calc BC (4/5), AP Chem (4/5), AP Bio (4/5) ve AP Physics C (4/5) doğrudan giriş kredisi sağlar."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/eberly-science/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Nursing (BSN — Ross and Carol Nese College of Nursing)",
+        "ucas_or_program_code": "NURS_BSN",
+        "degree_type": "B.S.N.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "DOĞRUDAN 1. SINIF GİRİŞİ (Direct Entry Only — yalnızca Fall dönemi): University Park BSN kontenjanı kural olarak yalnızca ilk yıl doğrudan başvurulara açıktır.",
+          "Sıkı sıralı kohort yapısı nedeniyle kabul edilen kampüste başlayıp o kampüste devam edilir (2+2 uygulanmaz).",
+          "Not: ABD sisteminde Tıp (MD) lisansüstüdür; lisansta doğrudan MD yoktur (pre-med için Biobehavioral Health, Biology, BMB veya Biochemistry izlenir)."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/nursing/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Biobehavioral Health / Kinesiology / Nutritional Sciences (HHD)",
+        "ucas_or_program_code": "BBH_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Health and Human Development (HHD) — biyolojik, davranışsal ve toplumsal sağlık bilimleri, egzersiz fizyolojisi ve beslenme bilimleri.",
+          "Tıp öncesi (pre-med), fizyoterapi, halk sağlığı ve klinik araştırma rotaları için yaygın olarak tercih edilir."
+        ],
+        "official_program_url": "https://hhd.psu.edu/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Finance / Accounting / Marketing / Supply Chain & IS / MIS (Smeal College of Business)",
+        "ucas_or_program_code": "FIN_BS / ACCTG_BS / MKTG_BS / SCIS_BS / MIS_BS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "SMEAL DIRECT + ETM SİSTEMİ: Lise son sınıfta doğrudan 'Smeal Direct' ile girilse bile tüm öğrenciler önce Business Administration pre-major (BA_PMAJ) olarak başlar; 2. sınıf baharında 36.0–59.0 kredi penceresinde ETM ile asıl bölüme geçer.",
+          "Summer/Fall 2026 & Spring 2027 girişli kohortlar için asgari kümülatif GPA eşikleri: Finance 3.50 (en rekabetçi!), Accounting 3.10, Marketing 3.10, Supply Chain & Information Systems 3.10, Business Analytics & Information Systems (MIS) 3.10.",
+          "(Karşılaştırma — 2025/2026 kohortu: Finance 3.50, Marketing 3.25, Accounting 3.20, SCIS 3.20, MIS 3.00.)",
+          "Penn State'te C veya üzeri alınması zorunlu gateway dersleri: ACCTG 211 (veya 201/202), FIN 301, MGMT 301, MKTG 301; ayrıca ECON 102, MATH 110/140, SCM/STAT 200 ve İngilizce kompozisyon."
+        ],
+        "official_program_url": "https://www.smeal.psu.edu/majors"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (B.A. / B.S. — College of the Liberal Arts)",
+        "ucas_or_program_code": "ECON_BS / ECON_BA",
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Smeal'den bağımsız olarak College of the Liberal Arts bünyesindedir. B.S. nicel/matematiksel analiz ve veri odaklı, B.A. ise yabancı dil ve geniş beşeri bilimler tabanlıdır.",
+          "AP Microeconomics (4/5 → ECON 102, 3 kredi) ve AP Macroeconomics (4/5 → ECON 104, 3 kredi) doğrudan kredi verir."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/economics-bs/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (B.A. / B.S. — College of the Liberal Arts)",
+        "ucas_or_program_code": "PLSC_BA / PLSC_BS",
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "ABD sisteminde Hukuk (JD) lisansüstüdür; klasik LLB yoktur. Siyaset bilimi en yaygın pre-law rotalarından biridir."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/political-science-ba/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "International Politics (B.A. — College of the Liberal Arts)",
+        "ucas_or_program_code": "INTPL_BA",
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Üç odak alanı: International Relations, International Political Economy, National Security Studies.",
+          "DİKKAT: Ders örtüşmesi nedeniyle Political Science B.A. ile çift anadal yapılamaz."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/international-politics-ba/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (B.A. / B.S. — College of the Liberal Arts)",
+        "ucas_or_program_code": "PSY_BS / PSY_BA",
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "B.S. programında 4 yapılandırılmış uzmanlık opsiyonu bulunur: Life Sciences, Neuroscience, Business veya Quantitative Skills.",
+          "AP Psychology (puan şartı dönemsel olarak 4–5 bandında güncellenebilir → PSYC 100, 3 kredi)."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/psychology-bs/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Film Production and Media Studies / Journalism / Advertising & PR (Bellisario College)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Donald P. Bellisario College of Communications bünyesinde Film Production & Media Studies, Journalism, Advertising/PR ve Telecommunications programları sunulur."
+        ],
+        "official_program_url": "https://bulletins.psu.edu/undergraduate/colleges/bellisario-communications/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": null,
+      "details": "Penn State, Türkiye'den gelen adaylarda 12 yıllık Türk MEB Lise Diploması'nı tanır; YKS yerleştirmesi veya foundation/hazırlık yılı gerekmez. Standart Common App transkript yüklemesi yerine tüm ilk yıl başvuru sahipleri STARS (Self-reported Transcript and Academic Record System — eski adıyla SRAR) sistemine son 3 yılın ders ve notlarını eksiksiz girmelidir. Sistemde gerçek bir ABD lisesi müfredatı izlenmiyorsa 'American High School Diploma' yerine uygun ulusal/uluslararası müfredat seçilmelidir. University Park ilk tercih orta %50 ağırlıksız GPA aralığı: 3.61–3.93 / 4.0."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_but_valuable_for_rigor_and_credit",
+      "min_ap_count": "Zorunlu asgari sayı yok (ders zorluğu ve GPA birincil değerlendirme ölçütüdür)",
+      "min_ap_scores": "3–5 (çoğu çekirdek fen/matematik/ekonomi AP'sinde 4 veya 5 gerekir; AP Seminar ve AP Research 3+ ile GENED kredisi verir)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu değil; AP Calculus BC (4/5 → MATH 140+141), AP Physics C: Mechanics (4/5 → PHYS 211) önerilir. AP CS A (4/5) yalnızca 3 genel CS kredisi verir."
+        ],
+        "core_engineering": [
+          "AP Calculus BC (4/5), AP Physics C: Mechanics & E&M (4/5 → PHYS 211/212) ve AP Chemistry (4/5 → CHEM 110–113) önerilir."
+        ],
+        "design_3d_modeling": [
+          "Zorunlu AP yok; B.Arch 5-yr doğrudan girişte ilk yıl portfolyo da gerekmez."
+        ],
+        "biomedical_bioeng": [
+          "AP Calculus BC (4/5), AP Chemistry (4/5), AP Physics C (4/5) ve AP Biology (4/5) önerilir."
+        ],
+        "molecular_compbio": [
+          "AP Biology (5 → BIOL 110) ve AP Chemistry (5 → CHEM 110–113) doğrudan 1. sınıf temel bilim kredisi sağlar."
+        ],
+        "medicine_health": [
+          "Nursing BSN için güçlü lise fen/matematik hazırlığı (AP Biology/Chemistry/Calculus) kritiktir."
+        ],
+        "econ_business_finance": [
+          "AP Microeconomics (4/5 → ECON 102) ve AP Macroeconomics (4/5 → ECON 104) doğrudan kredi verir. AP Calculus AB/BC (4/5 → MATH 140) faydalıdır; ancak Smeal gateway dersleri (ACCTG, FIN, MGMT, MKTG) Penn State'te alınmalıdır."
+        ],
+        "law_ir_politics": [
+          "Güçlü beşeri bilimler ve sosyal bilimler AP dersleri önerilir."
+        ],
+        "psychology_cogsci": [
+          "AP Psychology (PSYC 100 için genellikle 5; güncel tablo kontrol edilmeli) ve AP Statistics önerilir."
+        ],
+        "humanities_arts_media": [
+          "AP English Literature (4/5 → 3 kredi ENGL 101/genel İngilizce); AP English Language için doğrudan kredi verilmemesi/yalnızca yerleştirme riski vardır."
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP English Language & Composition (genel kural olarak doğrudan ders kredisi verilmez; 4–5 puanla honors kompozisyon yerleşimi mümkün olabilir — kayıt öncesi güncel tablo teyit edilmelidir)",
+        "AP/transfer kredileri Engineering (29–55) ve Smeal (36–59) ETM notlu kredi pencerelerine sayılmaz"
+      ],
+      "ap_seminar_research_counted": true,
+      "ap_credit_exemption_note": "Penn State genel AP tablosu (admissions.psu.edu/academics/credit/ap/): Calculus AB (4/5 → 4 cr MATH 140); Calculus BC (3 → 4 cr MATH 140; 4/5 → 8 cr MATH 140+141); Physics 1 (4/5 → 4 cr PHYS 250); Physics 2 (4/5 → 4 cr PHYS 251); Physics C Mechanics (4/5 → 4 cr PHYS 211); Physics C E&M (4/5 → 4 cr PHYS 212); Chemistry (4 → 4 cr CHEM 110+111; 5 → 8 cr CHEM 110–113); Biology (4 → 4 cr BIOL 011+012; 5 → 4 cr BIOL 110); CS A & CS Principles (4/5 → 3 genel CS kredisi); Microeconomics (4/5 → 3 cr ECON 102); Macroeconomics (4/5 → 3 cr ECON 104); Psychology (5 → 3 cr PSYC 100; yıllık revizyonlara dikkat); English Literature (4/5 → 3 cr ENGL 101/genel kredi); English Language (genellikle 0 doğrudan kredi); AP Seminar (3+ → 3 cr GENED 97N, Integrative Studies/Inter-domain); AP Research (3+ → 3 cr GENED 197, genel eğitim seçmelisi). KRİTİK UYARI: AP kredileri toplam kredi sayısına eklenir ve 59.1 kredi eşiğini erken aşmanıza yol açarak UPPER DIVISION (daha yüksek!) öğrenim ücretine erken geçmenize sebep olabilir (ör. Nonresident $44,574 → Eng/Smeal $52,656/yıl!)."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-OPTIONAL (SAT veya ACT göndermek zorunlu değildir; göndermeyen adaylar dezavantajlı sayılmaz; istisna: özel accelerated BS/MD gibi programlar). 2025-2026 Common Data Set / University Park ilk yıl verileri: 106.547 başvuru, 58.952 kabul (%55,3 kabul oranı); ilk tercih University Park SAT orta %50: 1320–1460 (CDS kayıtlı öğrenci profilinde 1280–1410); ACT orta %50: 29–34 (kayıtlı: 28–32); ağırlıksız GPA orta %50: 3.61–3.93.",
+      "subject_entrance_tests": [],
+      "interview_required": "Genel lisans kabullerinde mülakat yoktur. (Schreyer Honors College başvurusunda isteğe bağlı/dönemsel mülakat ve ayrı zorunlu yazılı değerlendirme uygulanabilir.)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Resmî ETS kodu: 2660. Lisans kabul minimumları: TOEFL iBT (21 Ocak 2026 öncesi eski ölçek) 80 (MyBest KABUL EDİLMEZ; lisansüstü/özel programlarda Speaking 19+ şartı) | TOEFL iBT (21 Ocak 2026 ve sonrası yeni 1–6 ölçeği) 4.5 (lisansüstü referansında Speaking 3.5+; lisans güncel sayfası teyit edilmelidir) | IELTS Academic 6.5 (composite) | Duolingo English Test (DET) 120 | Alternatif SAT Evidenced-Based Reading & Writing ≥570.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "Türkiye'de İngilizce eğitim veren özel Türk liselerinden mezuniyet tek başına otomatik muafiyet garantisi sağlamaz (muafiyet esas olarak İngilizcenin resmî/baskın eğitim dili olduğu ülkelerde alınan eğitim veya ABD akrediteli lisede en az 2 yıl tam zamanlı öğrenime yöneliktir). Uluslararası adayların TOEFL, IELTS, Duolingo (120+) veya SAT ERW (570+) skoru sunması gerekir."
+    },
+    "application_process": {
+      "portal": "Common Application (commonapp.org) VEYA MyPennState (admissions.psu.edu/apply) — Başvuru ücreti: uluslararası adaylar için $75 (yerli adaylar $65). Schreyer Honors College başvurusu ayrıca ücretsiz ek portal üzerinden yapılır.",
+      "deadlines": [
+        {
+          "round": "Early Action (EA — Bağlayıcı Değil)",
+          "date": "1 Kasım",
+          "note": "Karar: 24 Aralık'a kadar. University Park ve rekabetçi bölümler (Nursing, Smeal, Engineering) için en güçlü dönem."
+        },
+        {
+          "round": "Schreyer Honors College",
+          "date": "15 Kasım",
+          "note": "Ana Penn State başvurusunun portal erişimi için 1 Kasım'a kadar tamamlanması kuvvetle önerilir."
+        },
+        {
+          "round": "B.Arch. Priority (Stuckeman School)",
+          "date": "30 Kasım",
+          "note": "5 yıllık NAAB mimarlık için öncelikli tarih (sonrasında yer kalması hâlinde değerlendirme sürer)."
+        },
+        {
+          "round": "Priority / Recommended Rolling",
+          "date": "1 Aralık",
+          "note": "1 Kasım sonrası başvurular rolling (sürekli) değerlendirilir; yerler doldukça University Park zorlaşır."
+        }
+      ],
+      "reference_letters_count": "Genel lisans kabulünde tavsiye mektubu İSTENMEZ ve standart değerlendirmeye dahil edilmez. İSTİSNA: Schreyer Honors College başvurusu için 2 tavsiye mektubu ZORUNLUDUR.",
+      "essays_or_personal_statement": "Genel ilk yıl başvurusunda kişisel deneme İSTEĞE BAĞLIDIR (optional). İSTİSNA: Schreyer Honors College ek portalında 1 uzun politika/analiz denemesi (800 kelimeye kadar) + ~8 kısa yanıt (her biri 200 kelimeye kadar) ZORUNLUDUR.",
+      "portfolio_or_maker_supplement": "B.Arch. (5 yıllık NAAB Mimarlık) ilk yıl doğrudan girişte PORTFOLYO GEREKMEZ! (Yalnızca sonradan bölüm değiştirme/kampüs transferinde ve bazı tasarım geçişlerinde portfolyo uygulanır.)",
+      "required_documents_checklist": [
+        "Common Application veya MyPennState başvurusu",
+        "Uluslararası başvuru ücreti ($75)",
+        "STARS (Self-reported Transcript and Academic Record System — son 3 yılın ders ve notları; Türk MEB transkripti temel alınır)",
+        "İngilizce yeterlik belgesi: TOEFL iBT (80 eski / 4.5 yeni ölçek), IELTS 6.5, Duolingo 120 veya SAT ERW 570+",
+        "İsteğe bağlı SAT/ACT skorları (test-optional)",
+        "Varsa AP skorları (kayıt/kredi için; 59.1 kredi upper-division ücret etkisine dikkat)",
+        "Schreyer Honors College başvurusunda: ücretsiz ek portal + 1 ana deneme (800 kelime) + ~8 kısa yanıt + 2 tavsiye mektubu",
+        "Kabul sonrası F-1/J-1 vizesi (I-20) için tam yıllık mali yeterlik kanıtı (banka mektubu / sponsorluk)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 University Park Eyalet-dışı / Uluslararası (Nonresident) öğrenim ücreti (12–19 kredi tam zamanlı sabit): Lower Division (0–59.0 kredi) $44,574/yıl. Upper Division (59.1+ kredi — College of Engineering ve Smeal College of Business): $52,656/yıl ($26,328/dönem; part-time $2,194/kredi). EK ZORUNLU ÜCRETLER: Student-Initiated Fee $640/yıl + International Student Fee $1,500/yıl.",
+      "annual_tuition_eu": "Geçerli değil (ABD devlet üniversitesi: Pennsylvania eyalet-içi vs eyalet-dışı/uluslararası ayrımı vardır; T.C. ve AB vatandaşları aynı nonresident ücretini öder).",
+      "estimated_annual_living_cost": "2026-2027 University Park kampüs içi yurt ve yemek (HFS): $13,608 – $18,516/yıl (yemek planları: Level 1 $5,474, varsayılan Level 2 $5,976, Level 3 $6,436/yıl). ZORUNLU SAĞLIK SİGORTASI (SHIP — UnitedHealthcare StudentResources, F-1/J-1 uluslararası öğrenciler için zorunlu): $4,365/yıl (Fall $1,686 + Spring/Summer $2,679). TAHMİNÎ TOPLAM YILLIK MALİYET (Lower Division, tüm zorunlu ücret+sigorta+barınma/yemek): ~$64,687 – $69,595/yıl (kitap/kişisel giderler hariç); Upper Division Engineering/Smeal'de ~$72,769 – $77,677/yıl (+ kitap/ulaşım/kişisel).",
+      "visa_blocked_account_or_proof": "F-1/J-1 vizesi (Form I-20) düzenlenebilmesi için ilk akademik yılın toplam öğrenim ücreti, zorunlu harçlar, sigorta ve yaşam giderlerini kapsayan banka/sponsorluk kanıtı zorunludur.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Schreyer Honors College — Academic Excellence Scholarship (AES)",
+          "coverage": "$5,300/yıl (8 döneme / 4 yıla kadar yenilenebilir)",
+          "criteria": "TAMAMEN BAŞARI BURSU (merit-based): Schreyer Honors College'a ilk yıl doğrudan kabul edilen tüm öğrenciler (uluslararası öğrenciler DAHİL) finansal ihtiyaçtan bağımsız olarak bu bursu alır; ayrıca Schreyer Experience/Travel Grants erişimi sağlar.",
+          "deadline": "15 Kasım (Schreyer başvuru son tarihi)"
+        },
+        {
+          "name": "PSTAG / SIGIA (Penn State Global — Acil/Zorluk Destekleri)",
+          "coverage": "Dönemlik sınırlı harç desteği (çok yıllık giriş bursu DEĞİLDİR)",
+          "criteria": "En az 1 yıl Penn State'te okumuş ve beklenmedik mali zorluk yaşayan, asgari 2.0 GPA'li F-1/J-1 uluslararası öğrenciler.",
+          "deadline": "Dönemlik iStart başvurusu"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "ABD sisteminde Tıp (MD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir. Penn State'te pre-med hedefleyenler Biobehavioral Health (HHD), BMB/Biotechnology/Biology (Eberly), pre-law hedefleyenler Political Science veya International Politics (Liberal Arts) programlarını seçebilir.",
+    "fit_by_field": {
+      "cs_software": "Güçlü seçenekler: Engineering CMPSC (ETM 3.20 GPA, enrollment-controlled), Data Sciences (3 fakülte ortak), IST Cybersecurity Analytics & Operations ve HCDD (UX/yazılım). AP CS A'nın temel programlama derslerini doğrudan ikame etmediğine dikkat.",
+      "core_engineering": "Penn State'in amiral gemisi (QS Subject 2026 Mining #6, Petroleum #21, Materials #24). ME ve Aerospace ETM 3.20 GPA (kontrollü), EE ve IE ETM 2.60 GPA.",
+      "design_3d_modeling": "BÜYÜK AVANTAJ: Stuckeman School 5 yıllık NAAB akrediteli B.Arch. programına ilk yıl DOĞRUDAN giriş vardır ve PORTFOLYO İSTENMEZ (öncelik 30 Kasım). Ayrıca B.L.A. ve B.Des. Graphic Design mevcuttur.",
+      "biomedical_bioeng": "College of Engineering BME programı (University Park ETM 2.60 GPA); güçlü mühendislik ve yaşam bilimleri altyapısı.",
+      "molecular_compbio": "Eberly College of Science bünyesinde BMB (Biochemistry & Molecular Biology), Biotechnology, Biology, Chemistry, Physics ve Math.",
+      "medicine_health": "Doğrudan lisans Tıp (MD) yoktur (lisansüstü). Lisansta doğrudan 1. sınıf girişli Nursing BSN (yalnızca Fall, kampüs sabit) ve HHD (Biobehavioral Health, Kinesiology, Nutritional Sciences) güçlüdür.",
+      "econ_business_finance": "Smeal College of Business: 'Smeal Direct' ile girilse bile 2. sınıf ETM şartı uygulanır (2026/27 kohortu: Finance 3.50 GPA, Accounting/Marketing/SCIS/MIS 3.10 GPA). Ayrıca Liberal Arts Economics B.A./B.S. (AP Micro/Macro doğrudan kredi!).",
+      "law_ir_politics": "Klasik LLB yoktur (JD lisansüstü). Liberal Arts Political Science (B.A./B.S.) ve International Politics (B.A. — IR, IPE, National Security) güçlüdür.",
+      "psychology_cogsci": "Liberal Arts Psychology (B.A. ve 4 opsiyonlu B.S.: Life Sciences, Neuroscience, Business, Quantitative Skills).",
+      "humanities_arts_media": "Donald P. Bellisario College of Communications: Film Production & Media Studies, Journalism, Advertising/PR ve Telecommunications."
+    },
+    "general_notes": {
+      "advantages": [
+        "QS 2026 #82 dünya (#8 ABD devlet üniversitesi) ve 59.1 kredi altı $44,574/yıl nonresident öğrenim ücretiyle diğer ilk-50/100 ABD devlet üniversitelerine (ör. U-M $67K+) göre görece daha erişilebilir başlangıç ücreti.",
+        "B.Arch. (5 yıllık NAAB Mimarlık) ilk yıl doğrudan girişte PORTFOLYO İSTENMEMESİ mimarlık adayları için büyük kolaylıktır.",
+        "AP Seminar (GENED 97N) ve AP Research (GENED 197) 3+ puanla 3'er kredi genel eğitim kredisi verir; Duolingo English Test (120+) kabul edilir.",
+        "Genel lisans başvurusunda tavsiye mektubu ve kişisel deneme zorunlu değildir (STARS kendi transkript girişiyle sade süreç).",
+        "Schreyer Honors College'a kabul edilen uluslararası öğrenciler yıllık $5,300 (4 yıla kadar yenilenebilir) AES başarı bursu alır.",
+        "2+2 Plan esnekliği ve 10 alanın tamamında güçlü fakülte genişliği."
+      ],
+      "risks_and_traps": [
+        "ULUSLARARASI NEED-BASED FİNANSAL YARDIM YOK: FAFSA yalnızca ABD vatandaşları/uygun daimi ikamet sahipleri içindir; Penn State uluslararası lisans öğrencilerine merkezî ihtiyaç bursu VERMEZ (yalnızca $5,300/yıl Schreyer AES gibi sınırlı başarı bursları vardır).",
+        "ENTRANCE-TO-MAJOR (ETM) RİSKİ: CS, Mechanical ve Aerospace (3.20 GPA) ile Smeal Finance (3.50 GPA) kontenjan kontrollüdür! İlk 2 yılda istenen GPA tutmazsa hedef bölüme geçilemez (Smeal Direct ile girilmiş olsa bile ETM şartı kalkmaz).",
+        "59.1 KREDİ UPPER-DIVISION HARÇ SIÇRAMASI & AP TUZAĞI: AP kredileri toplam krediye eklendiğinden 59.1 barajını erken geçmenize ve Engineering/Smeal upper-division ($52,656/yıl!) ücretine erken girmenize yol açabilir.",
+        "EK ZORUNLU ÜCRETLER: Nonresident ücreti dışında yıllık $1,500 International Fee, $640 Student-Initiated Fee ve zorunlu $4,365 SHIP sağlık sigortası eklenir.",
+        "TOEFL MyBest KABUL EDİLMEZ; Nursing BSN yalnızca Fall döneminde doğrudan 1. sınıf girişiyle ve sabit kampüste sunulur.",
+        "Genel kabulde tavsiye mektubu/deneme gerekmemesi yanıltıcı olmamalı: Schreyer Honors College (15 Kasım) için 1 uzun + ~8 kısa deneme ve 2 tavsiye mektubu şarttır."
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre Penn State hedefleyen adaylar için L11–L12 stratejisi: (1) Bütçe planında need-based yardım olmadığını unutmayın; 4 yıllık toplam maliyet (harç + $1,500 uluslararası ücret + $4,365 sigorta + yurt/yemek + upper-division sıçraması) ~$270K–$300K bandında planlanmalıdır. (2) Mühendislik/CS/BME için AP Calculus BC (4/5), AP Physics C: Mechanics & E&M (4/5) ve AP Chemistry (4/5) doğrudan gateway ders yükünü hafifletir; ancak 59.1 kredi upper-division ücret eşiğini erken tetikleyebileceğini hesaba katın. (3) Smeal işletme/finans hedefleyenler AP Micro/Macro (4/5 → ECON 102/104) ve AP Calculus (4/5 → MATH 140) alabilir; ancak üniversitede Finance için 3.50 ETM GPA gerekeceğinden sağlam akademik temel kurun. (4) Mimarlık için 30 Kasım öncelik tarihini kaçırmayın (ilk yıl portfolyo yok). (5) 1 Kasım Early Action en avantajlı dönemdir; Schreyer Honors ($5,300/yıl AES) düşünüyorsanız 15 Kasım tarihine ve ayrı deneme/referans gereksinimlerine erken hazırlanın. (6) İngilizce eğitim veren özel Türk liselerinden otomatik muafiyet garantisi olmadığından IELTS 6.5, TOEFL (80 eski / 4.5 yeni), Duolingo 120+ veya SAT ERW 570+ hazırlayın."
+    },
+    "verification_gaps": [
+      "2026–2027 upper-division nonresident öğrenim ücreti Engineering ve Smeal ($52,656/yıl) için doğrulanmıştır; diğer fakültelerin (IST, Eberly Science, Liberal Arts, Stuckeman, Bellisario, Nursing) tekil 2026–2027 upper-division tarifeleri dinamik tuition.psu.edu hesaplayıcısından teyit edilmelidir.",
+      "2025–2026 CDS'te University Park genel kabul oranı (%55,3; 106.547 başvuru / 58.952 kabul) bulunmuştur; uluslararası öğrencilere özel kabul oranı ayrı olarak yayımlanmamaktadır.",
+      "21 Ocak 2026 sonrası yeni TOEFL 1–6 ölçeğinde (4.5 toplam; lisansüstü referansında Speaking 3.5+) lisans (undergraduate) için özel bir alt skor (Speaking vb.) olup olmadığı admissions.psu.edu uluslararası kabul sayfasından başvuru öncesi teyit edilmelidir.",
+      "Stuckeman School B.L.A. (Landscape Architecture) ve B.Des. (Graphic Design) için ilk yıl doğrudan girişte portfolyo istenip istenmediği (B.Arch.'ta istenmediği doğrulanmıştır) resmi sayfalardan son kez kontrol edilmelidir.",
+      "AP English Language & Composition güncel kredi durumu (genellikle doğrudan kredi verilmez) ve AP Psychology için güncel 4 vs 5 puan eşiği admissions.psu.edu/academics/credit/ap/ tablosundan kayıt öncesinde doğrulanmalıdır."
+    ],
+    "source_urls": [
+      "https://admissions.psu.edu/",
+      "https://admissions.psu.edu/apply/",
+      "https://admissions.psu.edu/academics/credit/ap/",
+      "https://admissions.psu.edu/info/future/international/",
+      "https://tuition.psu.edu/",
+      "https://bursar.psu.edu/",
+      "https://studentaid.psu.edu/",
+      "https://bulletins.psu.edu/undergraduate/",
+      "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-science-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/engineering/aerospace-engineering-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/data-sciences-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/cybersecurity-analytics-operations-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/information-sciences-technology/human-centered-design-development-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/eberly-science/biochemistry-molecular-biology-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/economics-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/psychology-bs/",
+      "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/political-science-ba/",
+      "https://bulletins.psu.edu/undergraduate/colleges/liberal-arts/international-politics-ba/",
+      "https://bulletins.psu.edu/undergraduate/colleges/bellisario-communications/",
+      "https://bulletins.psu.edu/undergraduate/colleges/nursing/",
+      "https://stuckeman.psu.edu/arch",
+      "https://www.smeal.psu.edu/majors",
+      "https://hhd.psu.edu/",
+      "https://www.shc.psu.edu/",
+      "https://gradschool.psu.edu/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_bu",
+    "university_name": "Boston University (BU)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "bu.edu",
+    "academic_year_checked": "2026-2027 akademik yılı (Fall 2027 ilk yıl başvuru döngüsü; 2026-2027 öğrenim ücretleri/COA ve Class of 2029 / CDS verileriyle)",
+    "qs_2026_overall": "#88 dünya (QS World University Rankings 2026; ABD içinde #25 — bu.edu resmî duyurusu; önceki yıl #108)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (QS World University Rankings by Subject 2026 BU alan sıralamaları bu turda bu.edu üzerinden doğrudan teyit edilmedi)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (CAS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (CAS) bünyesindedir; güçlü matematik ve programlama hazırlığı önerilir.",
+          "AP Computer Science A (4/5 → 4 kredi, CAS CS 111) ve AP Calculus BC (4/5 → 8 kredi, CAS MA 123 & MA 124) giriş avantajı sağlar.",
+          "BU Hub genel eğitim çekirdeği tüm lisans okullarında ortaktır."
+        ],
+        "official_program_url": "https://www.bu.edu/cs/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Data Science (CDS — Faculty of Computing & Data Sciences)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Bağımsız ve disiplinlerarası Faculty of Computing & Data Sciences (CDS) fakültesi tarafından sunulur.",
+          "Algoritmalar, istatistiksel modelleme, makine öğrenimi ve hesaplamalı problem çözme odaklıdır.",
+          "AP Computer Science Principles (4/5 → CS 101 veya CDS DS 100) ve AP Calculus BC (4/5 → MA 123+124) kredi kazandırabilir."
+        ],
+        "official_program_url": "https://www.bu.edu/cds-faculty/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Engineering (ENG)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering (ENG) — Electrical & Computer Engineering bölümü.",
+          "Donanım ve yazılım mühendisliği birleşimi; AP Calculus BC (4/5) ve AP Physics C: Mechanics & E&M (4/5 → CAS PY 211/251 ve PY 212/252) önerilir."
+        ],
+        "official_program_url": "https://www.bu.edu/eng/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering (ENG)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering (ENG) çekirdek mühendislik programı.",
+          "Calculus tabanlı fizik ve yüksek matematik hazırlığı beklenir; AP Calculus BC (4/5) ve AP Physics C (4/5) güçlü başlangıç sağlar."
+        ],
+        "official_program_url": "https://www.bu.edu/eng/academics/departments-and-divisions/mechanical-engineering/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Electrical Engineering (ENG)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering (ENG) — Electrical & Computer Engineering bölümü.",
+          "AP Calculus BC (4/5) ve AP Physics C: Mechanics / E&M (4/5) önerilir."
+        ],
+        "official_program_url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedical Engineering (BME — ENG)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "BU'nun en güçlü ve bilinen mühendislik programlarından biridir (College of Engineering — BME).",
+          "AP Calculus BC (4/5), AP Physics C (4/5), AP Chemistry (4/5 → CAS CH 131) ve AP Biology (4/5) güçlü temel sağlar."
+        ],
+        "official_program_url": "https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology / Biochemistry & Molecular Biology / Mathematics (CAS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (CAS) bünyesinde temel bilim ve yaşam bilimleri programları.",
+          "AP Biology (4 → 4 cr; 5 → 8 cr, ör. CAS BI 107 & BI 108) ve AP Chemistry (4/5 → 4 cr, CAS CH 131; bölüm danışmanlığına göre pre-health için BU kimya dizisi önerilebilir)."
+        ],
+        "official_program_url": "https://www.bu.edu/cas/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Health Sciences / Human Physiology / Behavior & Health (Sargent College)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Sargent College of Health & Rehabilitation Sciences bünyesinde sunulur (ayrıca Nutritional Science ve Speech, Language & Hearing Sciences mevcuttur).",
+          "Not: ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir; lisansta doğrudan MD yoktur, Sargent güçlü bir pre-med/sağlık tabanı sunar."
+        ],
+        "official_program_url": "https://www.bu.edu/sargent/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business Administration (Questrom School of Business)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S. in Business Administration",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Questrom School of Business — doğrudan 1. sınıf girişi mevcuttur; temel yönetim, finans, analitik ve deneyimsel öğrenim odaklıdır.",
+          "Güçlü matematik (AP Calculus AB/BC) ve ekonomi (AP Micro/Macro 4/5 → CAS EC 101/102) hazırlığı avantaj sağlar."
+        ],
+        "official_program_url": "https://www.bu.edu/questrom/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (CAS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (CAS) — Ekonomi bölümü (ayrıca Mathematics & Economics çift alan seçenekleri mevcuttur).",
+          "AP Microeconomics (4/5 → 4 cr CAS EC 101) ve AP Macroeconomics (4/5 → 4 cr CAS EC 102) doğrudan giriş ders eşdeğerliği verir."
+        ],
+        "official_program_url": "https://www.bu.edu/econ/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "International Relations (Frederick S. Pardee School of Global Studies)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Pardee School of Global Studies — uluslararası ilişkiler, küresel kalkınma ve bölgesel çalışmalar (Avrupa, Asya, Afrika vb.).",
+          "ABD sisteminde hukuk (JD) lisansüstü olduğundan pre-law rotası olarak da sıklıkla tercih edilir."
+        ],
+        "official_program_url": "https://www.bu.edu/pardee/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (CAS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (CAS) — klasik lisans hukuku (LLB) yoktur; siyaset bilimi pre-law için temel lisans programıdır."
+        ],
+        "official_program_url": "https://www.bu.edu/polisci/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology & Neuroscience (CAS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Arts & Sciences (CAS) — Psychology ve disiplinlerarası Neuroscience lisans programları.",
+          "AP Psychology (4/5 → 4 cr CAS PS 101) doğrudan giriş dersi kredisi sağlar."
+        ],
+        "official_program_url": "https://www.bu.edu/psych/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Film & Television / Journalism / Media Science / Advertising & PR (COM)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Communication (COM) — ABD'nin köklü iletişim fakültelerinden biridir; liberal arts temeli ile uygulamalı medya/prodüksiyon eğitimini birleştirir."
+        ],
+        "official_program_url": "https://www.bu.edu/com/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Graphic Design, Painting, Sculpture (BFA — CFA School of Visual Arts)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.F.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "ZORUNLU PORTFOLYO (SlideRoom — bucfa.slideroom.com): 15–20 güncel eser (doğrudan gözleme dayalı çizim, su temsili ve bağımsız/eskiz defteri çalışmaları dahil).",
+          "College of Fine Arts (CFA) bünyesinde yoğun stüdyo eğitimi."
+        ],
+        "official_program_url": "https://www.bu.edu/cfa/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Music & Theatre Arts (BM / BFA — CFA)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.M. / B.F.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "ZORUNLU SEÇME / ÖN ELEME (Acceptd): Music ve Theatre programlarında Acceptd portalı üzerinden ön eleme (prescreening), canlı/kayıt audition veya tasarım/prodüksiyon portfolyosu gerekir.",
+          "KRİTİK TAKVİM: ED 2 ve RD için pek çok Music enstrüman/ses ve Theatre prescreening materyali 1 Aralık son tarihine tabidir (Common App 5 Ocak)."
+        ],
+        "official_program_url": "https://www.bu.edu/cfa/admissions/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History & English (CAS) / Kilachand Honors College / CGS / Wheelock",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "CAS History ve English programları. AP English Language (4/5 → 4 seçmeli kredi) ve AP English Literature (4/5 → 4 cr CAS EN 100) BU'nun zorunlu ilk yıl yazma dersi WR 120'den muafiyet SAĞLAMAZ.",
+          "BU'daki toplam 10 lisans okulu/koleji arasında ayrıca: Kilachand Honors College (üniversite geneli disiplinlerarası onur programı), College of General Studies (CGS — 2 yıllık temel çekirdek sonrası diğer okullara geçiş) ve Wheelock College of Education & Human Development yer alır."
+        ],
+        "official_program_url": "https://www.bu.edu/academics/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": null,
+      "details": "Boston University, Türkiye'de 12 yıllık lise eğitimi sonunda alınan Türk MEB Lise Diploması'nı doğrudan lisans başvurusu için tanır; YKS (TYT/AYT) yerleştirmesi veya hazırlık/foundation yılı zorunlu değildir. Bütüncül (holistic) değerlendirme uygulanır; sabit bir % not ortalaması barajı yoktur ancak lise ders zorluğu (rigor) ve akademik başarı temel ölçütlerdir. İngilizce dışındaki resmî transkript/belgelere onaylı İngilizce çeviri eklenmelidir."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_but_strongly_recommended_for_rigor_and_credit",
+      "min_ap_count": "Zorunlu asgari sayı yok (ders zorluğu bütüncül değerlendirmede kritiktir)",
+      "min_ap_scores": "4–5 (BU Advanced Credit Guide'da ders kredisi/eşdeğerliği için standart olarak 4 veya 5 puan istenir)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu değil; AP Calculus BC (4/5 → CAS MA 123+124), AP Computer Science A (4/5 → CAS CS 111) ve CS Principles (4/5 → CS 101 / CDS DS 100) önerilir."
+        ],
+        "core_engineering": [
+          "Zorunlu değil; AP Calculus BC (4/5) ve AP Physics C: Mechanics & E&M (4/5 → CAS PY 211/251 & 212/252) önerilir."
+        ],
+        "design_3d_modeling": [
+          "BU'da akredite B.Arch mimarlık programı yoktur; CFA Visual Arts için SlideRoom portfolyosu (15–20 eser) belirleyicidir."
+        ],
+        "biomedical_bioeng": [
+          "AP Calculus BC (4/5), AP Physics C (4/5), AP Chemistry (4/5 → CAS CH 131) ve AP Biology (4/5) önerilir."
+        ],
+        "molecular_compbio": [
+          "AP Biology (4 → 4 cr; 5 → 8 cr BI 107+108) ve AP Chemistry (4/5 → CAS CH 131) önerilir."
+        ],
+        "medicine_health": [
+          "Sargent sağlık bilimleri için AP Biology, AP Chemistry ve AP Statistics/Calculus faydalıdır."
+        ],
+        "econ_business_finance": [
+          "AP Calculus AB/BC, AP Microeconomics (4/5 → CAS EC 101) ve AP Macroeconomics (4/5 → CAS EC 102) önerilir."
+        ],
+        "law_ir_politics": [
+          "Zorunlu AP yok; güçlü tarih, ekonomi, hükümet ve yazma ağırlıklı AP dersleri avantaj sağlar."
+        ],
+        "psychology_cogsci": [
+          "AP Psychology (4/5 → CAS PS 101) ve AP Statistics/Biology önerilir."
+        ],
+        "humanities_arts_media": [
+          "AP English Lang/Lit (4/5) WR 120'den muafiyet sağlamaz; CFA için portfolyo/audition asıl belirleyicidir."
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar (BU Advanced Credit Guide'da otomatik doğrudan ders eşdeğerliği / kredi tablosu yer almaz)",
+        "AP Research (BU Advanced Credit Guide'da otomatik doğrudan ders eşdeğerliği / kredi tablosu yer almaz)"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "Resmî College Board kurum kodu: 3087. BU Advanced Credit Guide kapsamında genel olarak 4 veya 5 puanlara kredi verilir (okula/bölüme göre uygulama değişebilir): Calculus AB (4/5 → 4 cr CAS MA 123); Calculus BC (4/5 → 8 cr CAS MA 123 & MA 124); Physics 1 (4/5 → 4 cr CAS PY 105); Physics 2 (4/5 → 4 cr CAS PY 106); Physics C: Mechanics (4/5 → 4 cr CAS PY 211 veya PY 251); Physics C: E&M (4/5 → 4 cr CAS PY 212 veya PY 252); Chemistry (4/5 → 4 cr CAS CH 131); Biology (4 → 4 cr BI 105/107/108 veya CGS NS 201; 5 → 8 cr BI 107 & BI 108); Computer Science A (4/5 → 4 cr CAS CS 111); CS Principles (4/5 → 4 cr CS 101 veya CDS DS 100); Microeconomics (4/5 → 4 cr CAS EC 101); Macroeconomics (4/5 → 4 cr CAS EC 102); Psychology (4/5 → 4 cr CAS PS 101); English Language & Comp. (4/5 → 4 seçmeli kredi); English Literature & Comp. (4/5 → 4 cr CAS EN 100). KRİTİK: Ne AP English Lang ne de AP English Lit BU'nun zorunlu ilk yıl yazma dersi WR 120'den muafiyet SAĞLAMAZ. AP Seminar ve AP Research için resmî tabloda otomatik doğrudan ders eşdeğerliği bulunmamaktadır."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-OPTIONAL (Fall 2028 ve Spring 2029 kabul döngüleri dahil!). Tüm lisans okulları/kolejleri ve tüm merit burs programları için SAT/ACT isteğe bağlıdır; göndermeyen adaylar dezavantajlı sayılmaz. Gönderen adaylarda hem SAT hem ACT için SUPERSCORING uygulanır. Resmî veriler (Class of 2029 / CDS): 76.776 başvuru, ~9.853 kabul (~%12,83 kabul oranı; gelen sınıfın ~%59'u Early Decision havuzundan!). Test gönderenler arasında SAT orta %50: 1420–1510 (ERW 700–750, Math 720–780; medyan ~1470, ortalama ~1466; gönderim ~%36); ACT orta %50: 33–34 (gönderim ~%10; Class of 2029 ortalama ~32).",
+      "subject_entrance_tests": [],
+      "interview_required": "Standart lisans programlarında mülakat zorunlu değildir. İstisna: College of Fine Arts (CFA) Music ve Theatre programlarında Acceptd üzerinden audition/portfolyo değerlendirmesi ve bazı tasarım/prodüksiyon alanlarında mülakat uygulanır."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Ana dili İngilizce olmayan adaylar için kabul edilen resmî sınavlar: TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği: rekabetçi adaylarda genel 5.0+ ve tutarlı alt skorlar; 20 Ocak 2026 öncesi eski ölçek: 90–100+ ve her bölüm min 20; Home Edition kabul edilir) | IELTS Academic 7.0+ genel | Duolingo English Test (DET) 125–135+ (tüm alt skorlarla birlikte gönderilmeli). KABUL EDİLMEYENLER: IELTS Indicator, TOEFL ITP Plus, TOEFL Essentials, IELTS One Skill Retake.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezuniyet otomatik İngilizce yeterlik muafiyeti sağlamaz; ana dili İngilizce olmayan tüm adaylar kural olarak TOEFL/IELTS/DET göndermelidir. Özel durumlarda resmî 'English Proficiency Waiver Request Form' başvuru son tarihine kadar tam başvuru paketiyle (transkriptler dahil) iletilerek Board of Admissions onayına sunulabilir (onay tamamen kurul takdirindedir)."
+    },
+    "application_process": {
+      "portal": "Common Application (veya QuestBridge) — $80 iade edilmeyen başvuru ücreti (uygun adaylara Common App fee waiver). CFA Visual Arts için SlideRoom (bucfa.slideroom.com); CFA Music & Theatre için Acceptd.",
+      "deadlines": [
+        {
+          "round": "Early Decision 1 (ED 1 — BAĞLAYICI!)",
+          "date": "2 Kasım 2026",
+          "note": "Fall 2027 giriş döngüsü resmî tarihi. Karar: 14 Aralık 2026. (Uluslararasılar için need-based CSS Profile/FAFSA geçerli değildir.)"
+        },
+        {
+          "round": "Merit Scholarship Son Tarihi (Trustee & Presidential!)",
+          "date": "1 Aralık 2026",
+          "note": "KRİTİK: Uluslararası öğrencilere de açık olan Trustee Scholarship (ayrı Common App denemesi ZORUNLU!) ve Presidential Scholarship (ek deneme yok, otomatik değerlendirme) için tüm başvurunun en geç 1 Aralık'a kadar teslim edilmesi şarttır!"
+        },
+        {
+          "round": "CFA Music & Theatre Prescreening (ED 2 / RD)",
+          "date": "1 Aralık 2026",
+          "note": "Theatre ve seçili Music enstrüman/ses alanlarında (cello, double bass, flute, viola, piano, trumpet, violin, voice vb.) ön eleme kayıtları."
+        },
+        {
+          "round": "Early Decision 2 (ED 2 — BAĞLAYICI!)",
+          "date": "5 Ocak 2027",
+          "note": "Karar: 8 Şubat 2027. (Burs değerlendirmesi için 1 Aralık tarihine uyulmuş olması gerekir.)"
+        },
+        {
+          "round": "Regular Decision (RD — Bağlayıcı Değil)",
+          "date": "5 Ocak 2027",
+          "note": "Tüm lisans okulları/kolejleri için standart RD son tarihi (CFA Music canlı audition planlama ~8 Ocak, kayıt/kompozisyon portfolyosu ~15 Ocak)."
+        }
+      ],
+      "reference_letters_count": "Common App School Report + Rehber Danışman Tavsiye Mektubu + 1 zorunlu akademik öğretmen değerlendirmesi (Teacher Evaluation).",
+      "essays_or_personal_statement": "Common App Personal Essay + 1 zorunlu BU ek denemesi ('What about being a student at BU most excites you?' — 300 kelime veya daha az; döngüye göre kampüse katkı sorusu eşlik edebilir). Trustee Scholarship başvurusu için ek olarak 2 seçenekten 1 deneme (≤600 kelime; Elie Wiesel veya Ralph Waldo Emerson alıntılı sorular, 1 Aralık son tarih!).",
+      "portfolio_or_maker_supplement": "CFA School of Visual Arts: SlideRoom (bucfa.slideroom.com) üzerinden 15–20 güncel eserlik zorunlu portfolyo. CFA School of Music & Theatre: Acceptd portalı üzerinden prescreening/audition veya tasarım/prodüksiyon portfolyosu (ED 2/RD pek çok prescreen 1 Aralık!).",
+      "required_documents_checklist": [
+        "Common Application (hedef BU okulu/koleji seçili ve BU ek denemesi dahil)",
+        "$80 iade edilmeyen başvuru ücreti (veya Common App fee waiver)",
+        "Resmî lise transkriptleri (Türkçe ise onaylı İngilizce çevirisiyle) + final mezuniyet belgesi/Türk MEB Lise Diploması",
+        "Common App School Report + Counselor Recommendation",
+        "1 zorunlu akademik öğretmen değerlendirmesi",
+        "İngilizce yeterlik skoru (TOEFL iBT / IELTS Academic / Duolingo — veya 1 Aralık/son tarihe kadar Waiver Request Form)",
+        "İsteğe bağlı SAT/ACT skorları (test-optional; Fall 2028/Spring 2029 dahil; superscoring uygulanır)",
+        "Trustee Scholarship için ek deneme (≤600 kelime, Common App üzerinden — 1 Aralık son tarih!)",
+        "CFA Visual Arts için SlideRoom portfolyosu (15–20 eser) / CFA Music & Theatre için Acceptd prescreening & audition",
+        "Kayıt sonrası F-1 vizesi (Form I-20) için 'Confidential Statement for Financing Studies' ve banka/sponsorluk dökümleri (ilk yılın tam maliyetini kanıtlayan likit fon)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 Resmî Öğrenim Ücreti ve Zorunlu Harçlar: Tuition $73,024/yıl + Mandatory Fees $1,570/yıl = $74,594/yıl (özel üniversite; eyalet-içi/dışı ayrımı yoktur).",
+      "annual_tuition_eu": "Geçerli değil (ABD özel üniversitesi: T.C., AB ve ABD vatandaşları aynı öğrenim ücretini öder).",
+      "estimated_annual_living_cost": "2026-2027 Resmî Cost of Attendance (COA — kampüste yaşayan lisans öğrencisi): Barınma (Housing, standart ortalama) $13,170 + Yemek (Food/Dining Plan) $7,570 → Toplam Doğrudan Fatura (Total Billed Expenses: Tuition+Fees+Housing+Food) = $95,334/yıl. Dolaylı/Tahmini Diğer Giderler: Kitap & Materyal $1,000 + Kişisel Giderler $1,455 + Yerel Ulaşım $630 = $3,085/yıl. TOPLAM RESMÎ COA: $98,419/yıl. ZORUNLU SAĞLIK SİGORTASI (SHIP — 2026-2027 Basic Plan, öğrenci): $4,054/yıl (Massachusetts yasası ve BU kuralı gereği uluslararası öğrencilere otomatik faturalanır; yalnızca ABD standartlarında eşdeğer başka bir poliçe varsa feragat/waiver edilebilir). SHIP dahil efektif yıllık bütçe ~$102,473/yıl seviyesindedir!",
+      "visa_blocked_account_or_proof": "BU uluslararası öğrencilere need-based yardım vermediğinden, Form I-20 (F-1 vizesi) düzenlenebilmesi için 'Confidential Statement for Financing Studies' formu ve ilk akademik yılın tam maliyetini (~$98,419 COA + varsa SHIP $4,054) kapsayan likit banka mektubu/sponsorluk belgesi sunulması zorunludur.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Trustee Scholarship (Uluslararası öğrencilere AÇIK — Merit)",
+          "coverage": "Tam lisans öğrenim ücreti (Full Tuition, 2026-27 değeri ~$73,024/yıl) + zorunlu öğrenci harçları ($1,570/yıl). 4 yıla kadar yenilenebilir (min 3.00 GPA ve ikamet şartı).",
+          "criteria": "BU'nun en prestijli liyakat bursudur; dünya çapında yılda yalnızca ~20 öğrenci seçilir. Common App üzerinden ayrı Trustee Scholarship denemesi (≤600 kelime) ZORUNLUDUR.",
+          "deadline": "1 Aralık 2026 (Common App + Trustee denemesi eksiksiz teslim)"
+        },
+        {
+          "name": "Presidential Scholarship (Uluslararası öğrencilere AÇIK — Merit)",
+          "coverage": "Önemli güncelleme: Fall 2026 girişlilerinden itibaren SABİT $25,000/yıl yerine YARI ÖĞRENİM ÜCRETİ (Half-Tuition; 2026-27 değeri ~$36,512/yıl!) olarak güncellenmiştir. 4 yıla kadar yenilenebilir.",
+          "criteria": "Olağanüstü akademik başarı, yaratıcılık, liderlik ve toplumsal etki gösteren yeni lisans öğrencileri (uluslararasılar dahil). Ayrı başvuru veya ek deneme GEREKMEZ; otomatik değerlendirilir.",
+          "deadline": "1 Aralık 2026 (tüm kabul başvurusunun eksiksiz teslimi)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir. BU'da bu alanları hedefleyen lisans öğrencileri CAS (Biology, Biochemistry, Political Science, Economics), Pardee (IR) veya Sargent College (Health Sciences, Human Physiology) üzerinden pre-med / pre-law rotalarını izler. Ayrıca BU'da akredite bir lisans Mimarlık (B.Arch) programı bulunmamaktadır.",
+    "fit_by_field": {
+      "cs_software": "Çok güçlü: CAS Computer Science (B.A.), bağımsız Faculty of Computing & Data Sciences (CDS) bünyesinde Data Science (B.S.) ve ENG Computer Engineering (B.S.) modern ve esnek seçeneklerdir.",
+      "core_engineering": "Sağlam ve şehir kampüsüne entegre: College of Engineering (ENG) Mechanical Engineering ve Electrical Engineering (B.S.) programları sunar.",
+      "design_3d_modeling": "SINIRLI: BU'da akredite lisans Mimarlık (B.Arch) programı YOKTUR. Görsel sanatlar ve grafik tasarım ilgisi olanlar CFA School of Visual Arts (BFA — SlideRoom 15–20 eser portfolyo) programını değerlendirebilir.",
+      "biomedical_bioeng": "BU'nun amiral gemisi mühendislik alanı: College of Engineering BME (Biomedical Engineering) ulusal ölçekte yüksek itibarlı ve araştırma odaklıdır.",
+      "molecular_compbio": "CAS bünyesinde Biology, Biochemistry & Molecular Biology ve Mathematics programları güçlü laboratuvar ve Boston biyoteknoloji ekosistemi erişimi sunar.",
+      "medicine_health": "ABD sisteminde MD lisansüstüdür (lisansta doğrudan Tıp yoktur). Sargent College (Health Sciences, Human Physiology, Behavior & Health, Nutritional Science) güçlü sağlık bilimleri lisans programları sunar.",
+      "econ_business_finance": "Çok güçlü: Questrom School of Business (doğrudan giriş BBA/B.S.) ve CAS Economics (AP Micro/Macro doğrudan EC 101/102 sayılır!) Boston finans merkezine yakınlığıyla öne çıkar.",
+      "law_ir_politics": "Klasik lisans hukuku (LLB) yoktur (JD lisansüstüdür). Frederick S. Pardee School of Global Studies (International Relations) ve CAS Political Science uluslararası ilişkiler/pre-law için çok güçlüdür.",
+      "psychology_cogsci": "CAS Psychology ve Neuroscience programları güçlü araştırma altyapısına sahiptir (AP Psychology 4/5 → CAS PS 101).",
+      "humanities_arts_media": "BU'nun en güçlü olduğu alanlardan: College of Communication (COM — Film & TV, Journalism, Media Science, Advertising/PR), CFA (Visual Arts, Music, Theatre — portfolyo/audition) ve CAS History/English."
+    },
+    "general_notes": {
+      "advantages": [
+        "QS World University Rankings 2026'da #88 dünya (ABD #25; önceki yıl #108'den 20 sıra yükseliş!).",
+        "Uluslararası öğrencilere de AÇIK 2 prestijli merit burs (1 Aralık son tarih!): Trustee Scholarship (tam öğrenim + harçlar, ~20 kişi/yıl) ve Fall 2026'dan itibaren HALF-TUITION'a yükseltilen Presidential Scholarship!",
+        "10 lisans okulu/koleji ve BU Hub ile olağanüstü disiplinlerarası genişlik: CAS, ENG (güçlü BME!), Questrom, COM, CFA, Sargent, Pardee, Kilachand Honors College, CDS (Data Science) ve CGS.",
+        "Fall 2028 / Spring 2029'a kadar TEST-OPTIONAL (merit burslar dahil; gönderimde superscoring) ve Duolingo English Test (125–135+) kabulü.",
+        "Yüksek uygulanabilirlikte AP kredi tablosu: Calc BC (4/5 → 8 cr), Bio (5 → 8 cr), Physics C (4/5 → 4'er cr), CS A (4/5 → CS 111), Micro/Macro (4/5 → EC 101/102), Psych (4/5 → PS 101)."
+      ],
+      "risks_and_traps": [
+        "ULUSLARARASI İHTİYAÇ BURSU (NEED-BASED AID) KESİNLİKLE YOK: BU'nun need-based bursları ve 'BU Promise' yalnızca ABD vatandaşları ve daimi ikamet sahiplerine açıktır. Yıllık fatura ~$95,334, resmî COA $98,419 ve zorunlu SHIP sağlık sigortasıyla ($4,054) efektif bütçe ~$102,473/yıl'a ulaşır!",
+        "1 ARALIK BURS & CFA PRESCREEN TUZAĞI: ED 2 ve RD son tarihi 5 Ocak olsa da, Trustee ve Presidential merit burslarından yararlanmak (ve pek çok CFA Music/Theatre ön elemesini tamamlamak) için 1 ARALIK tarihini kaçırmak geri dönüşsüzdür!",
+        "YÜKSEK EARLY DECISION AĞIRLIĞI: Class of 2029 gelen sınıfının yaklaşık %59'u Early Decision (bağlayıcı!) havuzundan kabul edilmiştir; toplam kabul oranı ~%12,83'tür.",
+        "AP ENGLISH & CAPSTONE SINIRLARI: AP English Lang/Lit BU'nun zorunlu ilk yıl yazma dersi WR 120'den muafiyet SAĞLAMAZ. AP Seminar ve AP Research için resmî tabloda otomatik ders eşdeğerliği yoktur.",
+        "İNGİLİZCE MUAFİYETİ OTOMATİK DEĞİL: İngilizce eğitim veren özel Türk liselerinden mezuniyet otomatik muafiyet sağlamaz (yalnızca Waiver Request Form ile kurul takdirine sunulabilir). Ayrıca IELTS Indicator, TOEFL Essentials ve IELTS One Skill Retake kabul edilmez.",
+        "EKSİK LİSANS ALANLARI: Akredite B.Arch mimarlık, lisans hukuku (LLB) ve lisans tıp (MD) yoktur."
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre BU hedefleyen adaylar için L11–L12 stratejisi: (1) Öncelik bütçe ve 1 Aralık takvimidir: need-based yardım olmadığından 4 yıllık ~$390K–$410K+ (SHIP dahil) bütçe veya Trustee/Presidential merit burs hedefi netleştirilmelidir; merit burs düşünüyorsanız ED 2/RD (5 Ocak) yerine mutlaka 1 ARALIK'a kadar başvuruyu (ve Trustee seçiyorsanız ≤600 kelimelik denemeyi) tamamlayın. (2) ENG/BME/CS/CDS için AP Calculus BC (4/5), AP Physics C: Mechanics & E&M (4/5), AP Chemistry (4/5) ve AP Computer Science A (4/5) en yüksek kredi getirisini sağlar. (3) Questrom/Economics için AP Micro/Macro (4/5 → doğrudan EC 101/102!) ve AP Calculus BC avantajlıdır. (4) CFA Visual Arts için SlideRoom portfolyosuna (15–20 eser) L11'de başlayın; Music/Theatre için Acceptd 1 Aralık ön eleme takvimini takip edin. (5) İngilizce yeterlik için L11 sonunda TOEFL iBT (21 Ocak 2026 sonrası yeni 1–6 ölçeğinde 5.0+), IELTS Academic 7.0+ veya Duolingo 125–135+ hazırlayın. (6) AP English Lang/Lit'in WR 120'den muafiyet vermediğini ve AP Seminar/Research'ün otomatik kredi tablosunda olmadığını bilerek çekirdek AP dengenizi koruyun."
+    },
+    "verification_gaps": [
+      "QS World University Rankings by Subject 2026 alan bazlı BU sıralamaları bu turda bu.edu üzerinden doğrudan doğrulanmamıştır.",
+      "Class of 2030 (2025-2026 CDS final) kabul oranı ve kesin SAT/ACT gönderim oranları henüz ayrıntılı olarak teyit edilmediğinden Class of 2029 / güncel BU CDS verileri (76.776 başvuru, ~%12,83 kabul; SAT 1420–1510, ACT 33–34) esas alınmıştır.",
+      "2026-2027 akademik yılı için özel uluslararası öğrenci tekil ücret kalemi veya ek yurt oda tipleri (apartment vs dorm) bu.edu/housing güncel tablosundan kayıt öncesinde son kez kontrol edilmelidir.",
+      "AP Seminar ve AP Research için BU Advanced Credit Guide'da otomatik eşdeğerlik bulunmamakla birlikte bireysel fakültelerin (CAS/ENG/Questrom) seçmeli kredi takdiri kayıt sonrası danışman onayıyla teyit edilmelidir.",
+      "BU Admissions sayfasında 21 Ocak 2026 sonrası TOEFL iBT yeni 1–6 ölçeğinde rekabetçi hedef (5.0+) belirtilmiş olup fakülte bazında (ör. COM/CFA) alt skor detayları başvuru öncesi kontrol edilmelidir."
+    ],
+    "source_urls": [
+      "https://www.bu.edu/",
+      "https://www.bu.edu/articles/2025/bu-jumps-20-spots-in-qs-world-university-rankings/",
+      "https://www.bu.edu/admissions/apply/first-year/deadlines/",
+      "https://www.bu.edu/admissions/apply/first-year/requirements/",
+      "https://www.bu.edu/admissions/apply/first-year/standardized-tests/",
+      "https://www.bu.edu/admissions/apply/first-year/international/",
+      "https://www.bu.edu/admissions/apply/first-year/credit/",
+      "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/trustee/",
+      "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/presidential/",
+      "https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/international/",
+      "https://www.bu.edu/admissions/tuition-aid/tuition/",
+      "https://www.bu.edu/finaid/aid-basics/cost-of-attendance/undergraduate/",
+      "https://www.bu.edu/shs/getting-started/student-health-insurance-plan/",
+      "https://www.bu.edu/reg/academics/advanced-credit-guide/",
+      "https://www.bu.edu/writingprogram/the-curriculum/placement/",
+      "https://www.bu.edu/academics/",
+      "https://www.bu.edu/cas/",
+      "https://www.bu.edu/cs/",
+      "https://www.bu.edu/cds-faculty/",
+      "https://www.bu.edu/eng/",
+      "https://www.bu.edu/eng/academics/departments-and-divisions/biomedical-engineering/",
+      "https://www.bu.edu/questrom/",
+      "https://www.bu.edu/com/",
+      "https://www.bu.edu/cfa/",
+      "https://www.bu.edu/cfa/admissions/",
+      "https://www.bu.edu/sargent/",
+      "https://www.bu.edu/pardee/",
+      "https://www.bu.edu/kilachand/",
+      "https://www.bu.edu/cgs/",
+      "https://www.bu.edu/wheelock/",
+      "https://apstudents.collegeboard.org/getting-credit-placement/search-policies/college/3087"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -43147,7 +44634,7 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 91,
+  "verifiedCount": 94,
   "byRegion": {
     "EU": {
       "total": 39,
@@ -43159,7 +44646,7 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
     },
     "US": {
       "total": 28,
-      "done": 24
+      "done": 27
     },
     "TR": {
       "total": 10,
@@ -44084,8 +45571,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "washington.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 93,
@@ -44094,8 +45581,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "psu.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 94,
@@ -44104,8 +45591,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "bu.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 95,

@@ -1,0 +1,512 @@
+{
+  "id": "us_uw",
+  "university_name": "University of Washington, Seattle (UW)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "washington.edu",
+  "academic_year_checked": "2026-2027 akademik yılı (Autumn 2026 / Autumn 2027 ilk yıl başvuru döngüsü; 2025-2026 CDS verileriyle; Çeyrek/Quarter sistemi)",
+  "qs_2026_overall": "#81 dünya (QS World University Rankings 2026 — ikincil sıralama özeti üzerinden; resmî washington.edu duyurusu doğrulaması verification_gaps içinde not edilmiştir)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (QS Subject 2026 alan sıralamaları bu turda resmî washington.edu duyurusundan doğrudan teyit edilemedi; verification_gaps içinde not edilmiştir)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (Paul G. Allen School of Computer Science & Engineering)",
+      "ucas_or_program_code": "CS-DTM",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "KRİTİK: Direct-to-Major (DTM) kabul sistemi uygulanır; birinci tercih olarak Computer Science seçen ilk yıl adayları doğrudan Allen School için değerlendirilir.",
+        "Eyalet-dışı ve uluslararası öğrenciler için kabul oranı son derece düşüktür: resmî Allen School verilerine göre WA eyalet-içi ~%30–%41, yurtiçi eyalet-dışı (OOS) ~%2–%8, ULUSLARARASI öğrenciler için ~%2–%4!",
+        "College of Engineering'in Direct-to-College (ENGRUD) havuzuna DAHİL DEĞİLDİR; CS/CE için sonradan geçiş çok rekabetçidir.",
+        "AP Computer Science A (3–5 → 4 quarter cr CSE 121) ve AP Calculus BC (4–5 → 10 cr MATH 124+125) güçlü hazırlık sağlar."
+      ],
+      "official_program_url": "https://www.cs.washington.edu/academics/ugrad/admissions/direct-to-major"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Engineering (Paul G. Allen School of Computer Science & Engineering)",
+      "ucas_or_program_code": "CompE-DTM",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Paul G. Allen School bünyesinde Direct-to-Major (DTM) kabulüne tabidir; College of Engineering'in ENGRUD garantisi kapsamında DEĞİLDİR.",
+        "Donanım + yazılım odaklı mühendislik çekirdeği; uluslararası DTM kabul oranı CS ile birlikte ~%2–%4 bandındadır.",
+        "AP Calculus BC (4–5) ve AP Physics C: Mechanics & E&M (4–5 → PHYS 121/122) güçlü temel oluşturur."
+      ],
+      "official_program_url": "https://www.cs.washington.edu/academics/ugrad/admissions/direct-to-major"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Informatics (Information School — iSchool)",
+      "ucas_or_program_code": "INFO-DTM",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kapasite kısıtlı (capacity-constrained) bölüm; Autumn çeyreğinde birinci tercih olarak Informatics seçen ilk yıl adayları otomatik olarak Direct-to-Major (DTM) için değerlendirilir.",
+        "Son döngülerde iSchool DTM kabul oranı ~%28–%30 civarındadır (ör. 680 başvuruda 191 kabul, ~%28).",
+        "İlk yıl DTM başvurusu, mevcut UW öğrencilerinin tabi olduğu 'en fazla 2 başvuru' sınırından düşmez."
+      ],
+      "official_program_url": "https://ischool.uw.edu/programs/informatics/admissions/direct-admission"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Mathematics / Statistics / Data Science Odaklı Seçenekler (College of Arts & Sciences)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (Natural Sciences bölümü) bünyesinde; popüler nicel ana dallarda ön-koşul dersleri ve kapasite kısıtlı bölüm başvurusu uygulanabilir.",
+        "AP Calculus BC (4–5 → MATH 124+125) ve AP CS A (3–5 → CSE 121) giriş avantajı sağlar."
+      ],
+      "official_program_url": "https://artsci.washington.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering (ENGRUD — Direct to College)",
+      "ucas_or_program_code": "ENGRUD-ME",
+      "degree_type": "B.S.M.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Engineering Direct-to-College (DTC) yoluyla 'Engineering Undeclared (ENGRUD)' olarak girilir; yalnızca Autumn çeyreği için açıktır.",
+        "İlk yıl yerleştirme şartlarını sağlayan ENGRUD öğrencilerine 10 mühendislik bölümünden birine kesin yerleştirme garantisi verilir.",
+        "3 yıllık ortalama ENGRUD kabul oranı: WA eyalet-içi ~%43, eyalet-dışı ~%37."
+      ],
+      "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical and Computer Engineering (ENGRUD — Direct to College)",
+      "ucas_or_program_code": "ENGRUD-ECE",
+      "degree_type": "B.S.E.C.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Engineering Direct-to-College (ENGRUD) havuzuna dahildir.",
+        "AP Calculus BC (4–5 → MATH 124+125) ve AP Physics C: Mechanics & E&M (4–5 → PHYS 121+122) güçlü avantaj sağlar."
+      ],
+      "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aeronautical and Astronautical Engineering (ENGRUD — Direct to College)",
+      "ucas_or_program_code": "ENGRUD-AA",
+      "degree_type": "B.S.A.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Engineering Direct-to-College (ENGRUD) kapsamında 1. yıl sonrası yerleştirme ile girilir.",
+        "Seattle havacılık/uzay ekosistemiyle yakın araştırma ve staj bağlantıları mevcuttur."
+      ],
+      "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil Engineering / Environmental Engineering (ENGRUD — Direct to College)",
+      "ucas_or_program_code": "ENGRUD-CEE",
+      "degree_type": "B.S.C.E. / B.S.Env.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Engineering Direct-to-College (ENGRUD) kapsamında sunulur."
+      ],
+      "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Chemical Engineering / Industrial Engineering / Materials Science & Engineering (ENGRUD)",
+      "ucas_or_program_code": "ENGRUD-OTHER",
+      "degree_type": "B.S.Ch.E. / B.S.I.E. / B.S.M.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Engineering Direct-to-College (ENGRUD) 10 bölümlük yerleştirme havuzuna dahildir.",
+        "Chemical Engineering ve MSE için AP Chemistry (4 → 10 cr CHEM 142+152; 5 → 15 cr CHEM 142+152+162) büyük avantaj sağlar."
+      ],
+      "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Human Centered Design and Engineering (HCDE — ENGRUD)",
+      "ucas_or_program_code": "ENGRUD-HCDE",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Engineering Direct-to-College (ENGRUD) havuzuna dahildir; kullanıcı araştırması, etkileşim tasarımı ve mühendislik kesişiminde disiplinlerarası bir bölümdür."
+      ],
+      "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Bioengineering (ENGRUD — Direct to College)",
+      "ucas_or_program_code": "ENGRUD-BIOE",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Engineering Direct-to-College (ENGRUD) kapsamında 1. yıl sonrası yerleştirme ile girilir.",
+        "UW Medicine ve Seattle biyoteknoloji ekosistemiyle güçlü klinik araştırma olanakları sunar; AP Chemistry (4/5), AP Biology (4/5) ve AP Calculus BC (4/5) önerilir."
+      ],
+      "official_program_url": "https://www.engr.washington.edu/current/placement/majors"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architectural Design (College of Built Environments — Department of Architecture)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "DİKKAT: Doğrudan 1. sınıf girişi YOKTUR; 3. sınıf (junior-level) rekabetçi stüdyo programıdır (genellikle 2. sınıfta başvurulur).",
+        "Ön-koşullar: ARCH 200, 201, 350, 351 ve 352 derslerinin bahar çeyreği sonuna kadar tamamlanması gerekir.",
+        "ZORUNLU PORTFOLYO (bölüm başvurusunda): Dijital PDF (max 30 MB; max 24 sayfa 8.5×11\" veya 12 sayfa 11×17\"), 10–12 çalışma örneği + ~500 kelime kişisel niyet mektubu + özgeçmiş."
+      ],
+      "official_program_url": "https://arch.be.uw.edu/programs/undergraduate/ba-in-architectural-design/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architectural Studies (College of Built Environments — Department of Architecture)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Stüdyo dışı (non-studio) liberal mimarlık programı; 1./2. sınıf veya 3. sınıf seviyesinde giriş seçenekleri vardır.",
+        "3 odak alanı: History & Theory, Materials & Making, Sustainable Development. Tasarım portfolyosu ZORUNLU DEĞİLDİR (isteğe bağlı çizim örneği gönderilebilir).",
+        "750–1000 kelime kişisel makale, yazı örneği, transkript ve özgeçmiş istenir."
+      ],
+      "official_program_url": "https://arch.be.uw.edu/programs/undergraduate/ba-in-architectural-studies/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Design — Industrial / Interaction / Visual Communication Design (BDes — School of Art + Art History + Design)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Des.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "DİKKAT: Lise son sınıf öğrencileri için doğrudan 1. sınıf girişli değildir; bahar çeyreğinde rekabetçi kohort başvurusu yapılır (DESIGN 166 dersi alınması gerekir).",
+        "Bölüm başvurusunda ZORUNLU PORTFOLYO: 5–10 tasarım çalışması (web sitesi, Google Slides veya 8.5×11\" PDF) + özgeçmiş + programa özel yazılı yanıtlar + transkript."
+      ],
+      "official_program_url": "https://art.washington.edu/design/admissions-bdes"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology (Molecular, Cellular & Developmental / Physiology / Ecology — College of Arts & Sciences)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. / B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (Natural Sciences bölümü) — kapasite kısıtlı (capacity-constrained) bölüm; ön-koşul dersleri ve GPA sonrası bölüm başvurusu yapılır.",
+        "AP Biology: 3 → 5 cr BIOL 161; 4–5 → 10 cr BIOL 161+162."
+      ],
+      "official_program_url": "https://artsci.washington.edu/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry (College of Arts & Sciences)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. / B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences — kapasite kısıtlı bölüm; tıp öncesi (pre-med) ve moleküler araştırma için en güçlü temel bilim dallarından biridir.",
+        "AP Chemistry: 3 → 5 cr CHEM 142; 4 → 10 cr CHEM 142+152; 5 → 15 cr CHEM 142+152+162."
+      ],
+      "official_program_url": "https://artsci.washington.edu/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Nursing (BSN — School of Nursing)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.N.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Rekabetçi 2 yıllık üst-düzey (upper-division, pre-licensure) klinik hemşirelik programıdır; UW'de ilk 2 yıl ön-koşul dersleri tamamlandıktan sonra ayrı başvuru yapılır.",
+        "Harborview Medical Center ve UW Medical Center dahil 600+ saat klinik uygulama içerir.",
+        "Not: ABD sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir."
+      ],
+      "official_program_url": "https://nursing.uw.edu/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Public Health-Global Health (School of Public Health)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Kapasite kısıtlı lisans programı; epidemiyoloji, küresel sağlık sorunları, sağlık eşitsizlikleri ve sağlık sistemleri odaklıdır."
+      ],
+      "official_program_url": "https://sph.washington.edu/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Administration (Michael G. Foster School of Business — Direct to College)",
+      "ucas_or_program_code": "FOSTER-DTC",
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Direct-to-College (first-year) yoluyla başvuruda birinci tercih olarak Business Administration seçilerek Autumn çeyreği için doğrudan değerlendirilir.",
+        "Foster School, Direct-to-College için ayrı ve sabit bir kabul oranı YAYIMLAMAZ; çok rekabetçi ve sınırlı kontenjanlıdır. Alternatif olarak 1./2. sınıfta ön-koşullar sonrası üst-düzey başvuru (standard admission) mümkündür.",
+        "AP Microeconomics (4–5 → 5 cr ECON 200) ve AP Macroeconomics (4–5 → 5 cr ECON 201) güçlü temel sağlar."
+      ],
+      "official_program_url": "https://foster.uw.edu/academics/degree-programs/undergraduate-programs/direct-to-college/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics (College of Arts & Sciences)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (Social Sciences bölümü) — kapasite kısıtlı bölüm.",
+        "AP Microeconomics: 3 → 5 cr ECON 190; 4–5 → 5 cr ECON 200. AP Macroeconomics: 3 → 5 cr ECON 191; 4–5 → 5 cr ECON 201."
+      ],
+      "official_program_url": "https://artsci.washington.edu/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science (College of Arts & Sciences)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (Social Sciences bölümü). ABD'de Hukuk (JD) lisansüstü olduğundan pre-law için en yaygın lisans bölümlerinden biridir."
+      ],
+      "official_program_url": "https://artsci.washington.edu/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology (College of Arts & Sciences)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (Natural Sciences bölümü) — kapasite kısıtlı bölüm.",
+        "AP Psychology (3–5 → 5 quarter cr PSYCH 101; Individuals and Societies / SSc şartını karşılar)."
+      ],
+      "official_program_url": "https://artsci.washington.edu/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Communication / Drama / Music / Art & Art History (College of Arts & Sciences)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.M.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Arts & Sciences (Social Sciences & Arts bölümleri) altında Communication, School of Drama, School of Music ve Art/Art History sunulur.",
+        "Müzik/Drama performans odaklı alt dallarda seçme/mülakat (audition) veya portfolyo değerlendirmesi uygulanabilir."
+      ],
+      "official_program_url": "https://artsci.washington.edu/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no",
+    "minimum_gpa_percent": null,
+    "details": "University of Washington (Seattle), Türkiye'de tamamlanan 12 yıllık lise eğitiminde Türk MEB Lise Diploması'nı tanır; YKS (TYT/AYT) yerleştirmesi veya hazırlık/foundation yılı gerekmez. College Academic Distribution Requirements (CADRs) beklenir: 4 yıl İngilizce, 3 yıl Matematik + son sınıfta nicel/matematik tabanlı ders, 3 yıl Sosyal Bilimler, 3 yıl Laboratuvarlı Fen, 2 yıl Yabancı Dil, 0.5 yıl Güzel/Sahne Sanatları ve 0.5 yıl Akademik Seçmeli. Kabul edilenlerin orta %50 lise GPA aralığı 3.75–3.98 (4.0 ölçeği) civarındadır. Resmî onaylı İngilizce çevirili transkript gereklidir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_but_strongly_recommended_for_rigor_and_credit",
+    "min_ap_count": "Zorunlu asgari sayı yok (ders zorluğu / rigor bütüncül değerlendirmede önemlidir)",
+    "min_ap_scores": "3–5 (UW'de çoğu AP sınavında 3+ puan çeyrek kredi/yerleşim verir; Physics C için mühendislik fiziği PHYS 121/122 ve Econ için ECON 200/201 karşılığında 4–5 gerekir)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu değil ancak Allen School DTM ve Informatics için AP Calculus BC (4–5 → MATH 124+125) ve AP CS A (3–5 → CSE 121) şiddetle önerilir."
+      ],
+      "core_engineering": [
+        "Zorunlu değil; ENGRUD hazırlığı için AP Calculus BC (4–5), AP Physics C: Mechanics & E&M (4–5 → PHYS 121/122) ve AP Chemistry (4–5) önerilir."
+      ],
+      "design_3d_modeling": [
+        "Zorunlu AP yok; Mimarlık (Architectural Design) ve BDes başvuruları 2./3. sınıf öncesi bölüm portfolyosuyla değerlendirilir."
+      ],
+      "biomedical_bioeng": [
+        "AP Calculus BC (4–5), AP Chemistry (4–5), AP Biology (4–5) ve AP Physics C (4–5) önerilir."
+      ],
+      "molecular_compbio": [
+        "AP Chemistry (4 → 10 cr, 5 → 15 cr CHEM 142/152/162) ve AP Biology (4–5 → 10 cr BIOL 161/162) önerilir."
+      ],
+      "medicine_health": [
+        "AP Biology (4–5), AP Chemistry (4–5) ve AP Psychology (3–5) ön-koşul yükünü hafifletir."
+      ],
+      "econ_business_finance": [
+        "AP Microeconomics (4–5 → ECON 200) ve AP Macroeconomics (4–5 → ECON 201) ile AP Calculus AB/BC önerilir."
+      ],
+      "law_ir_politics": [
+        "AP tarih/sosyal bilim ve güçlü yazım ağırlıklı AP dersleri önerilir."
+      ],
+      "psychology_cogsci": [
+        "AP Psychology (3–5 → 5 cr PSYCH 101) ve istatistik/matematik AP dersleri önerilir."
+      ],
+      "humanities_arts_media": [
+        "AP English Language/Literature (3–5 → 5 cr ENGL 106, seçmeli/alt düzey) ve beşeri bilimler AP dersleri faydalıdır."
+      ]
+    },
+    "excluded_ap_subjects": [
+      "Genel not: AP sınav skorları temel kabul şartlarını (CADRs) MUAF ETMEZ; yalnızca kabul ve kayıt sonrası kredi/yerleşim sağlar.",
+      "Çift/tekrarlanan kredi (AP + IB veya eşdeğer üniversite dersi) için yalnızca tek kredi verilir.",
+      "AP/IB/transfer alt-düzey krediler toplam en fazla 90 quarter (çeyrek) kredi ile sınırlıdır."
+    ],
+    "ap_seminar_research_counted": true,
+    "ap_credit_exemption_note": "Resmî College Board kurum kodu: 4854. UW ÇEYREK (QUARTER) sistemi kullandığından krediler çeyrek kredisidir (lower-division max 90 quarter kredi sınırı). Resmî/dizinli eşdeğerlikler: Calculus AB (2 → MATH 124'e yerleşim, kredisiz; 3–5 → 5 cr MATH 124); Calculus BC (2–3 → 5 cr MATH 124; 4–5 → 10 cr MATH 124+125); Physics C: Mechanics (3 → 5 cr PHYS 101; 4–5 → 5 cr PHYS 121); Physics C: E&M (3 → 5 cr PHYS 102; 4–5 → 5 cr PHYS 122); Chemistry (3 → 5 cr CHEM 142; 4 → 10 cr CHEM 142+152; 5 → 15 cr CHEM 142+152+162; 3–5 Honors CHEM 145 için placement waiver); Biology (3 → 5 cr BIOL 161; 4–5 → 10 cr BIOL 161+162); Computer Science A (3–5 → 4 cr CSE 121); Microeconomics (3 → 5 cr ECON 190; 4–5 → 5 cr ECON 200); Macroeconomics (3 → 5 cr ECON 191; 4–5 → 5 cr ECON 201); Psychology (3–5 → 5 cr PSYCH 101); English Lang/Lit (3–5 → 5 cr ENGL 106, genellikle genel seçmeli/alt düzey olup üniversite kompozisyon şartından muaf etmeyebilir); AP Seminar (3–5 → 5 cr UW 116 genel seçmeli/Capstone); AP Research (3–5 → 5 cr UW 115 genel seçmeli/Capstone). Not: Güncel katalog yılı için MyUW/admit.washington.edu AP tablosundan kayıt öncesi teyit önerilir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-FREE / TEST-BLIND (SAT/ACT şartı kalıcı olarak kaldırılmıştır; başvuru değerlendiricileri SAT/ACT skorlarını GÖRMEZ ve kullanmaz). İstisnalar: evde eğitim (homeschool) adayları veya İngilizce yeterlik şartını alternatif SAT/ACT kombinasyonuyla (SAT ERW ≥580 veya ACT English ≥22 + 10.–12. sınıf İngilizce derslerinde min B ortalaması) sağlamak isteyen uluslararası öğrenciler. 2025-2026 CDS verileri: ~72.933 başvuru, ~30.446 kabul (~%41,7–%42 genel kabul oranı); uluslararası aday kabul oranı tarihsel olarak ~%35–%36 bandındadır (ancak CS/CE DTM uluslararası için ~%2–%4!).",
+    "subject_entrance_tests": [],
+    "interview_required": "Standart lisans başvurularında mülakat yoktur. Müzik/Drama performans odaklı alt dallarda kabul sonrası veya bölüm girişinde seçme/mülakat (audition) gerekebilir."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Ana dili İngilizce olmayan uluslararası lisans adayları için resmî minimumlar (Seattle kampüsü): TOEFL iBT (21 Ocak 2026 öncesi eski ölçek) 76 | TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği) 4.0 | IELTS Academic 6.0 (bazı özetlerde 6.5 referans verildiğinden verification_gaps'te not edilmiştir) | Duolingo English Test (DET) 110. TOEFL MyBest skorları ve PTE Academic lisans kabullerinde KABUL EDİLMEZ. Alternatif yol: 10.–12. sınıf İngilizce yazım/edebiyat derslerinde en az B ortalaması + SAT ERW ≥580 veya ACT English ≥22. Sınav tarihi son sınırı: başvuru yılının 31 Aralık günü.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezuniyet UW'de İngilizce yeterlik muafiyeti SAĞLAMAZ. Muafiyet yalnızca ilk ve ortaöğretimin tamamı şu onaylı ülkelerden birinde tamamlandıysa verilir: Avustralya, Kanada (İngilizce konuşulan eyaletler), Birleşik Krallık, İrlanda, Yeni Zelanda veya ABD. Türkiye bu listede DEĞİLDİR."
+  },
+  "application_process": {
+    "portal": "Common Application (commonapp.org) — uluslararası öğrenciler için $95 başvuru ücreti (ABD vatandaşları $85; mali yetersizlik varsa Common App fee waiver). DİKKAT: TEK SON TARİH sistemi (EA, ED veya RD ayrımı YOKTUR).",
+    "deadlines": [
+      {
+        "round": "Tek İlk Yıl Son Tarihi (Autumn Quarter — EA/ED/RD YOK)",
+        "date": "15 Kasım (son döngülerde rutin olarak 1 Aralık'a uzatıldı)",
+        "note": "Başvuru açılışı: 15 Ağustos. Geleneksel son tarih 15 Kasım'dır ancak UW son döngülerde öğrencilere ek esneklik için 1 Aralık'a uzatma uygulamıştır (her döngüde resmî siteden teyit edilmelidir). İngilizce yeterlik sınavı son tarihi: 31 Aralık. Karar dönemi: 1–15 Mart. Winter çeyreği uluslararası ilk yıl adaylarına genellikle kapalıdır."
+      }
+    ],
+    "reference_letters_count": "0 — KABUL EDİLMEZ! UW lisans kabullerinde tavsiye mektubu (letters of recommendation), sanat portfolyosu, çizim, web sitesi bağlantısı veya ek materyal GÖRMEZ ve gönderilmemesini açıkça ister.",
+    "essays_or_personal_statement": "Common App Personal Essay (250–650 kelime; herhangi bir prompt seçilebilir) + isteğe bağlı Additional Information (olağanüstü koşullar/bağlam için). Interdisciplinary Honors Program seçen adaylar için ek bir disiplinlerarası öğrenme denemesi zorunludur.",
+    "portfolio_or_maker_supplement": "İlk yıl (Common App) lisans başvurusunda portfolyo veya ek çalışma GÖNDERİLMEZ (değerlendirilmez). Portfolyo yalnızca UW'de okurken 2./3. sınıf öncesi bölüm başvurularında istenir: Architectural Design (PDF max 30 MB, 10–12 eser) ve BDes Industrial/Interaction/Visual Communication Design (5–10 tasarım örneği).",
+    "required_documents_checklist": [
+      "Common Application (UW soruları ve Personal Essay 250–650 kelime dahil)",
+      "$95 uluslararası başvuru ücreti (veya Common App fee waiver)",
+      "Resmî lise transkriptleri (Türkçe ise onaylı İngilizce çevirisiyle) + mezuniyet sonrası final transkript ve Türk MEB Lise Diploması",
+      "İngilizce yeterlik skoru (TOEFL iBT eski 76 / 21 Ocak 2026 sonrası yeni ölçek 4.0, IELTS Academic 6.0+, veya Duolingo 110+; son sınav tarihi 31 Aralık)",
+      "Tavsiye mektubu GÖNDERİLMEZ (UW kabul etmez ve değerlendirmez)",
+      "İlk yıl başvurusunda portfolyo GÖNDERİLMEZ",
+      "SAT/ACT gerekmez (test-blind; yalnızca İngilizce yeterlik alternatifi olarak kullanılacaksa gönderilir)",
+      "Varsa AP skorları (kayıt/kredi için College Board kodu 4854)",
+      "Honors Program düşünülüyorsa ek Honors denemesi",
+      "Kabul sonrası F-1 vizesi (Form I-20) için tam yıllık mali yeterlik kanıtı (banka dökümü / sponsorluk belgesi)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 Eyalet-dışı / Uluslararası lisans öğrenim ücreti ve zorunlu harçlar (3 çeyrek / 9 ay): ~$45,580–$45,789/yıl (diğer seçkin ABD devlet üniversitelerine göre görece daha erişilebilir seviyededir).",
+    "annual_tuition_eu": "Geçerli değil (ABD devlet üniversitesi: Washington eyalet-içi 'resident' vs eyalet-dışı/uluslararası 'nonresident' ayrımı uygulanır; T.C. ve AB vatandaşları aynı nonresident ücretini öder).",
+    "estimated_annual_living_cost": "2026-2027 UW ISS & Admissions tahmini 9 aylık (3 çeyrek) yaşam giderleri: Barınma ve yemek ~$18,858 + Kitap/materyal ~$900 + Ulaşım ~$1,074 + Kişisel gider ~$2,508 (toplam yaşam ~$23,340). ZORUNLU SAĞLIK SİGORTASI (ISHIP): $537/çeyrek → $1,611 (3 çeyrek) veya $2,148 (4 çeyrek/yaz dahil). TOPLAM TAHMİNÎ BÜTÇE (Nonresident Undergraduate, 3 çeyrek): ~$69,129–$69,596 (ISHIP hariç) → ISHIP dahil ~$70,740–$71,207/yıl.",
+    "visa_blocked_account_or_proof": "F-1 vizesi (Form I-20) düzenlenebilmesi için ilk akademik yılın tam maliyetini (~$70,740–$71,207/yıl, ISHIP dahil; bağımlı varsa ek tutar) kapsayan kişisel/aile banka dökümü veya resmî sponsorluk belgesi zorunludur.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Merkezî / Kurumsal İhtiyaç Bursu (YOK)",
+        "coverage": "Yok ($0)",
+        "criteria": "UW Office of Student Financial Aid, uluslararası lisans öğrencilerine kurumsal hibe, ihtiyaç bazlı finansal yardım (need-based aid) veya genel burs VERMEZ. 'Purple and Gold Scholarship' YALNIZCA ABD vatandaşı/daimi ikamet sahibi eyalet-dışı yerli öğrencilere açıktır; uluslararası öğrenciler BAŞVURAMAZ.",
+        "deadline": "Uygulanamaz"
+      },
+      {
+        "name": "Bölüm İçi Sınırlı Burslar (Kayıt Sonrası) & Dış Burslar",
+        "coverage": "Değişken / sınırlı",
+        "criteria": "Kayıt sonrası bazı bölümlerde akademik başarıya bağlı küçük ödüller veya ev ülkesi/dış kurum bursları değerlendirilebilir; ancak I-20 için tam bütçe planlaması şarttır.",
+        "deadline": "UNVERIFIED (bölüme göre değişir)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir. UW'de bu alanları hedefleyen lisans öğrencileri Biology, Biochemistry, Bioengineering, Public Health-Global Health veya Political Science/Economics üzerinden pre-med / pre-law rotası izler.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü ancak ULUSLARARASI DTM TUZAĞI VAR: Paul G. Allen School (CS & Computer Engineering) dünya çapında elit bir programdır, fakat uluslararası Direct-to-Major kabul oranı yalnızca ~%2–%4'tür! Alternatif olarak iSchool Informatics DTM (~%28–%30) çok değerli bir seçenektir.",
+    "core_engineering": "Çok güçlü ve ulaşılabilir: College of Engineering Direct-to-College (ENGRUD) sistemiyle 10 bölüme (MechE, ECE, Aero, BioE, Civil, EnvE, ChemE, IE, MSE, HCDE) kesin yerleştirme garantisi sunulur (eyalet-dışı 3 yıllık ortalama kabul ~%37). CS/CE bu havuza dahil değildir.",
+    "design_3d_modeling": "Architectural Design (stüdyolu, portfolyolu) ve BDes (Industrial/Interaction/Visual Comm Design, portfolyolu) programları doğrudan 1. sınıf girişli DEĞİLDİR; UW içinde 1./2. yıl sonrası rekabetçi bölüm başvurusu yapılır. Architectural Studies ise stüdyo dışı/portfolyosuz alternatiftir.",
+    "biomedical_bioeng": "College of Engineering ENGRUD havuzundaki Bioengineering programı, UW Medicine ve Seattle biyoteknoloji ekosistemi sayesinde güçlüdür.",
+    "molecular_compbio": "College of Arts & Sciences Biology ve Biochemistry bölümleri güçlü araştırma tabanı sunar (AP Chem 5 → 15 quarter cr, AP Bio 4/5 → 10 quarter cr). Kapasite kısıtlı bölüm başvurusu yapısına dikkat edilmelidir.",
+    "medicine_health": "ABD sisteminde MD/DDS lisansüstüdür. Lisansta doğrudan 1. sınıf girişi olmayan ancak UW içinde 2 yıl sonra geçilen Nursing (BSN) ve Public Health-Global Health (BA/BS) mevcuttur.",
+    "econ_business_finance": "Foster School of Business (Direct-to-College) güçlü ancak ayrı kabul oranı yayımlanmayan rekabetçi bir programdır. Alternatif olarak Arts & Sciences Economics (AP Micro/Macro 4–5 → ECON 200/201!) mevcuttur.",
+    "law_ir_politics": "Klasik LLB yoktur (JD lisansüstüdür). Arts & Sciences Political Science iyi bir pre-law tabanı sunar.",
+    "psychology_cogsci": "Arts & Sciences Psychology (kapasite kısıtlı; AP Psych 3–5 → PSYCH 101) güçlü araştırma olanaklarıyla öne çıkar.",
+    "humanities_arts_media": "Arts & Sciences altında Communication, Drama, Music ve Art/Art History geniştir; performans odaklı dallarda audition gerekebilir."
+  },
+  "general_notes": {
+    "advantages": [
+      "Görece daha erişilebilir ABD devlet üniversitesi toplam maliyeti: 2026-2027'de ~$70.7K–$71.2K/yıl (ISHIP dahil; $90K–$100K+ seviyesindeki pek çok rakibe göre daha düşük).",
+      "Test-blind (SAT/ACT görmeyen) politika ve tavsiye mektubu istemeyen sade başvuru süreci.",
+      "College of Engineering Direct-to-College (ENGRUD): 10 mühendislik bölümüne ilk yıl sonrası kesin yerleştirme garantisi (eyalet-dışı ~%37 kabul oranı).",
+      "Cömert AP kredi tablosu (3+ puanlarda çoğu derste kredi; Calc BC 4–5 → 10 cr, Chem 5 → 15 cr, Bio 4–5 → 10 cr, AP Micro/Macro 4–5 → ECON 200/201, AP Seminar/Research 3+ → UW 116/115!).",
+      "Duolingo English Test (110+) kabul edilmesi ve TOEFL yeni 1–6 ölçeğinde 4.0 gibi ulaşılabilir minimum skor.",
+      "Seattle teknoloji ve havacılık/biyoteknoloji ekosistemi (Microsoft, Amazon, Boeing, Fred Hutch vb. yakınlığı)."
+    ],
+    "risks_and_traps": [
+      "ULUSLARARASI CS/CE DTM ŞOK ORANI: Allen School Computer Science & Computer Engineering uluslararası Direct-to-Major kabul oranı yalnızca ~%2–%4'tür! CS/CE ENGRUD havuzuna dahil DEĞİLDİR.",
+      "ULUSLARARASI İHTİYAÇ BURSU YOK: Purple and Gold Scholarship yalnızca ABD yerli eyalet-dışı öğrencilere açıktır; uluslararası lisans öğrencilerine need-based yardım verilmez (~$71K/yıl tam bütçe gerekir).",
+      "TEK SON TARİH (EA/ED/RD YOK): 15 Kasım (son döngülerde rutin olarak 1 Aralık'a uzatılan) tek son tarihi kaçırırsanız o yıl için başvuru şansınız kalmaz.",
+      "KAPASİTE KISITLI (CAPACITY-CONSTRAINED) BÖLÜMLER: Birçok Arts & Sciences bölümü (Bio, Biochem, Econ, Psych), Architectural Design ve BDes ilk yılda doğrudan değil, kampüste ön-koşul sonrası ayrı rekabetçi başvuruyla girilen programlardır.",
+      "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liselerinden mezuniyet muafiyet sağlamaz (Türkiye onaylı ülke listesinde değildir). Ayrıca TOEFL MyBest ve PTE kabul edilmez.",
+      "ÇEYREK (QUARTER) SİSTEMİ & HIZLI TEMPO: 10 haftalık 3 çeyrek (Autumn/Winter/Spring) yüksek tempo gerektirir; Winter çeyreği uluslararası ilk yıl adaylarına genellikle kapalıdır."
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre UW hedefleyen adaylar için L11–L12 stratejisi: (1) Öncelikle ~$71K/yıl (~$285K+ 4 yıl, yıllık artışlar dahil) aile bütçesini doğrulayın; uluslararası öğrencilere Purple & Gold dahil kurumsal burs yoktur. (2) CS hedefliyorsanız Allen School DTM'nin uluslararası için ~%2–%4 olduğunu bilerek başvuruyu 'yüksek riskli / reach' kategorisine koyun ve iSchool Informatics veya ENGRUD (ECE/HCDE) gibi güçlü alternatifleri değerlendirin. (3) Mühendislik/Biyomüh/Fen için AP Calculus BC (4–5), AP Physics C: Mechanics & E&M (4–5), AP Chemistry (4–5) ve AP Biology (4–5) UW'de çok yüksek çeyrek kredisi kazandırır. (4) Ekonomi/İşletme için AP Micro/Macro (4–5 → ECON 200/201) doğrudan eşdeğerlik sağlar. (5) UW tavsiye mektubu ve ilk yıl portfolyosu KABUL ETMEDİĞİNDEN tüm enerjinizi Common App Personal Essay (250–650 kelime), güçlü not ortalaması ve ders zorluğuna verin. (6) İngilizce eğitim veren özel Türk liselerinden muafiyet olmadığı için 31 Aralık'tan önce TOEFL iBT (yeni 1–6 ölçeğinde 4.0+), IELTS Academic (6.0+, tercihen 6.5+) veya Duolingo (110+) skorunu tamamlayın. (7) AP Seminar/Research UW'de genel seçmeli (UW 116/115) kredisi verse de çekirdek akademik AP derslerinin yerini tutmamalıdır."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sırası (#81) ikincil sıralama özetinden alınmıştır; resmî washington.edu duyurusu ve QS Subject 2026 alan sıralamaları bu turda doğrudan teyit edilememiştir.",
+    "IELTS Academic lisans minimum skoru farklı arama özetlerinde 6.0 ve 6.5 olarak görünmektedir; başvuru öncesinde admit.washington.edu uluslararası İngilizce yeterlik sayfasından kesin taban puan teyit edilmelidir.",
+    "2026-2027 Autumn sonrası yeni döngüde 15 Kasım geleneksel son tarihinin tekrar 1 Aralık'a uzatılıp uzatılmayacağı başvuru yılı başında admit.washington.edu üzerinden kontrol edilmelidir.",
+    "Foster School of Business Direct-to-College kabul oranı UW tarafından resmî olarak yayımlanmamaktadır.",
+    "College Board dışındaki güncel UW AP tablosunda AP Seminar (UW 116), AP Research (UW 115), AP Microeconomics (ECON 190/200), AP Macroeconomics (ECON 191/201) ve AP English (ENGL 106) karşılıkları kayıt öncesinde MyUW / admit.washington.edu/apply/transfer/exams-for-credit/ap/ sayfasından son kez teyit edilmelidir.",
+    "2025-2026 CDS uluslararası kabul oranı (~%35–%36) ve genel kabul oranı (~%41,7–%42) ikincil CDS derlemelerinden doğrulanmış olup resmî UW CDS PDF tablosu ile son kez karşılaştırılması önerilir."
+  ],
+  "source_urls": [
+    "https://admit.washington.edu/apply/freshman/",
+    "https://admit.washington.edu/apply/freshman/by-the-numbers/",
+    "https://admit.washington.edu/apply/freshman/how-to-apply/",
+    "https://admit.washington.edu/apply/freshman/how-to-apply/writing-section/",
+    "https://admit.washington.edu/apply/international/",
+    "https://admit.washington.edu/apply/international/english-proficiency/",
+    "https://admit.washington.edu/apply/transfer/exams-for-credit/ap/",
+    "https://admit.washington.edu/costs/",
+    "https://www.washington.edu/students/osfa/",
+    "https://iss.washington.edu/money-matters/estimated-expenses/",
+    "https://www.cs.washington.edu/academics/ugrad/admissions/direct-to-major",
+    "https://www.engr.washington.edu/current/placement/majors",
+    "https://www.engr.washington.edu/admission/freshman",
+    "https://foster.uw.edu/academics/degree-programs/undergraduate-programs/direct-to-college/",
+    "https://ischool.uw.edu/programs/informatics/admissions/direct-admission",
+    "https://arch.be.uw.edu/programs/undergraduate/ba-in-architectural-design/",
+    "https://arch.be.uw.edu/programs/undergraduate/ba-in-architectural-studies/",
+    "https://art.washington.edu/design/admissions-bdes",
+    "https://artsci.washington.edu/",
+    "https://nursing.uw.edu/",
+    "https://sph.washington.edu/"
+  ],
+  "verified_date": "2026-12-21"
+}
