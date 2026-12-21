@@ -2,6 +2,8 @@
 
 Lise ders seçimi, **AP + YKS** müfredat dengesi ve yurtiçi/yurtdışı üniversite başvuruları için gönüllü veli/öğrenci katkısına açık, **tamamen ücretsiz ve tarayıcı içinde çalışan** karar destek aracıdır.
 
+**Canlı Uygulama:** https://zekaisuni.github.io/ap-yks-uni-rehberi/
+
 > **Önemli Sorumluluk Reddi:** Bu uygulama **resmî bir okul veya kurum uygulaması değildir** ve karar verici değildir. Seçmeli ders kural motoru, örnek olarak *2027–2028 örnek AP/YKS uyumlu özel lise seçmeli ders çizelgesi* referans alınarak hazırlanmıştır. Kurallar, harçlar ve sınav tarihleri her yıl değişebilir; nihai kararlar öncesinde **okul danışmanlığı** ve ilgili üniversitelerin resmî web siteleri mutlaka kontrol edilmelidir.
 
 ## Gizlilik (KVKK — Sıfır Veri)
@@ -17,10 +19,11 @@ Lise ders seçimi, **AP + YKS** müfredat dengesi ve yurtiçi/yurtdışı ünive
   - *Sözel / Sanat (SÖZ/DİL):* **Beşeri Bilimler, Edebiyat, Medya & Güzel Sanatlar**
 - **Tam YKS Açık Analizi:** Seçili alanlara göre `SAY`, `EA` ve `SÖZ` AYT kapsam ve köprü önerileri.
 - **Canlı "Bu Ders Olmazsa Ne Olur?" Duyarlılık Analizi:** Bir dersi çıkarınca veya yedeğiyle takas edince hangi üniversitelerin açılıp kapandığını anında gösterir.
+- **Hızlı Başlangıç (Ters Sorgu):** Hedefini bilen öğrenciler için doğrudan alan veya üniversite+bölüm seçerek gereken AP, sınav, harç ve kabul özetini anında görme
+- **72 Derslik Katalog:** 26 AP + 46 AP dışı/seçmeli ders; L11/L12 kural ve YKS açık kontrolü
 - **Veritabanı:**
-  - **37 resmî doğrulanmış üniversite dosyası** (İngiltere 7, Kıta Avrupası 20, ABD 10 — STEM/Tasarım ağırlıklı)
-  - **6 Türkiye Zirve Üniversitesi** (İTÜ, ODTÜ, Boğaziçi, Koç, Sabancı, Bilkent)
-  - **12 bildirimsel topluluk kartı** (`data/community_pathways.json` — Tıp, Hukuk, Ekonomi, Siyaset, Psikoloji, Mimarlık & Sanat)
+  - **95 resmî doğrulanmış üniversite dosyası** (Türkiye 10, İngiltere 18, Kıta Avrupası 39, ABD 28)
+  - **61 bildirimsel topluluk kartı** (`data/community_pathways.json`) ile toplam **107 canlı üniversite/program yolu**
 
 ## Yerel Çalıştırma
 ```bash
