@@ -1,0 +1,588 @@
+{
+  "id": "tr_koc",
+  "university_name": "Koç Üniversitesi",
+  "country": "Türkiye",
+  "region": "TR",
+  "official_domain": "ku.edu.tr",
+  "academic_year_checked": "2026-2027 akademik yılı (2026 YKS yerleştirme verileri ve 2025 resmi KU karşılaştırma tablosu, 2026-2027 yıllık öğrenim ücretleri, güncel ELC/KUEPE kuralları; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#323 dünya (QS World University Rankings 2026; bir önceki yıla göre +78 sıra yükseliş; QS Europe 2026: #143)",
+  "qs_2026_engineering_or_subject": "Geniş alanlar (QS by Subject): Social Sciences & Management #234; Engineering & Technology #267; Arts & Humanities #350. Seçili alanlar: Politics / Archaeology #151–200; Business & Management / Economics & Econometrics / Accounting & Finance #201–250; Mechanical / Electrical & Electronic Engineering #251–300; Computer Science & Information Systems / Chemical Engineering #301–350; Medicine #351–400; Mathematics / Chemistry #401–450; Biological Sciences #451–500 (not: kesin yıl etiketi doğrulaması için verification_gaps'e bakınız)",
+  "programs": [
+    {
+      "field_category": "medicine_health",
+      "name": "Tıp (Medicine) — Tıp Fakültesi",
+      "ucas_or_program_code": "203910699 (Tam Burslu; %50 Burslu kodu doğrulanmadı)",
+      "degree_type": "M.D.",
+      "duration_years": 6,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2039; Tıp Fakültesi için YKS'de yalnızca Tam Burslu ve %50 Burslu kontenjan açılır, Burssuz/Ücretli kontenjan yoktur)",
+        "2026 YKS Tam Burslu (11 kont. + 1 şehit/gazi): Taban puan 552,86 — Başarı sırası 65 (2025 resmi KU tablosu: 550,890 / 43. sıra)",
+        "2026 YKS %50 Burslu (33 kont.): Taban puan 538,95 — Başarı sırası 1.361 (2025 resmi KU tablosu: 529,311 / 2.055. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): %50 Burslu 1.624.500 TL (referans tam ücret 3.249.000 TL; %50 Burslu Tıp öğrencisi İngilizce Hazırlık okursa 1.090.000 TL öder)",
+        "Eğitim dili %100 İngilizce: KUEPE (en az 60/100) veya eşdeğer kabul edilen dış sınav (TOEFL iBT 4.5/6 [21.01.2026+], PTE Academic 67 vb.) gerekir; IELTS kabul edilmez"
+      ],
+      "official_program_url": "https://medicine.ku.edu.tr/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Hemşirelik (Nursing) — Hemşirelik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (yalnızca Tam Burslu kontenjan açılır)",
+        "2026 YKS Tam Burslu (39 kont. + 1 şehit/gazi): Taban puan 459,02 — Başarı sırası 55.118 (2025 resmi KU tablosu: 428,005 / 67.424. sıra)",
+        "2. sınıfta başlayacak klinik uygulamalar öncesi akciğer filmi raporunda engel bulunmadığı ile Hepatit-B ve Tetanoz aşılarının tamamlandığının Dekanlığa beyanı zorunludur",
+        "Eğitim dili %100 İngilizce: KUEPE 60/100 veya eşdeğer dış sınav gerekir"
+      ],
+      "official_program_url": "https://nursing.ku.edu.tr/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Hukuk (Law) — Hukuk Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "LL.B.",
+      "duration_years": 4,
+      "language": "Türkçe / %30 İngilizce (zorunlu İngilizce hazırlık uygulanır)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 88 kontenjan)",
+        "2026 YKS Tam Burslu (15 kont. + 2 şehit/gazi): Taban puan 529,30 — Başarı sırası 105 (2025 resmi KU tablosu: 510,783 / 253. sıra)",
+        "2026 YKS %50 Burslu (12 kont.): Taban puan 456,84 — Başarı sırası 4.141 (2025 resmi KU tablosu: 444,391 / 4.210. sıra)",
+        "2026 YKS Burssuz/Ücretli (59 kont., 54 yerleşen): Taban puan 370,960 — Başarı sırası YÖK Atlas yansımalarında gösterilmemiştir / UNVERIFIED (2025 resmi KU tablosu: 358,104 / 103.861. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL. %30 İngilizce programı için İngilizce hazırlık muafiyeti (KUEPE 60/100 veya eşdeğeri) zorunludur"
+      ],
+      "official_program_url": "https://law.ku.edu.tr/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Bilgisayar Mühendisliği (Computer Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM mühendislik başarı sırası barajı uygulanır; toplam 94 kont.)",
+        "2026 YKS Tam Burslu (18 kont. + 2 şehit/gazi): Taban puan 544,75 — Başarı sırası 520 (2025 resmi KU tablosu: 547,694 / 113. sıra)",
+        "2026 YKS %50 Burslu (30 kont.): Taban puan 473,73 — Başarı sırası 41.535 (2025 resmi KU tablosu: 493,732 / 14.086. sıra)",
+        "2026 YKS Burssuz/Ücretli (44 kont.): Başarı sırası 181.764 — taban puan UNVERIFIED (2025 resmi KU tablosu: 375,402 / 131.607. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+      ],
+      "official_program_url": "https://eng.ku.edu.tr/bilgisayar-muhendisligi/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Elektrik ve Elektronik Mühendisliği (Electrical and Electronics Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 91 kont.)",
+        "2026 YKS Tam Burslu (15 kont. + 2 şehit/gazi): Taban puan 550,97 — Başarı sırası 123 (2025 resmi KU tablosu: 544,031 / 281. sıra)",
+        "2026 YKS %50 Burslu (30 kont.): Taban puan 495,23 — Başarı sırası 23.273 (2025 resmi KU tablosu: 480,192 / 22.169. sıra)",
+        "2026 YKS Burssuz/Ücretli (44 kont.): Taban puan 354,06 — Başarı sırası 183.762 (2025 resmi KU tablosu: 336,751 / 201.956. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+      ],
+      "official_program_url": "https://eng.ku.edu.tr/elektrik-ve-elektronik-muhendisligi/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Endüstri Mühendisliği (Industrial Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 100 kont.)",
+        "2026 YKS Tam Burslu (13 kont. + 2 şehit/gazi): Taban puan 544,90 — Başarı sırası 497 (2025 resmi KU tablosu: 538,553 / 708. sıra)",
+        "2026 YKS %50 Burslu (22 kont.): Taban puan 503,37 — Başarı sırası 17.243 (2025 resmi KU tablosu: 484,392 / 19.557. sıra)",
+        "2026 YKS Burssuz/Ücretli (63 kont.): 2026 kesin taban UNVERIFIED (2025 resmi KU tablosu: 408,905 / 88.377. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+      ],
+      "official_program_url": "https://eng.ku.edu.tr/endustri-muhendisligi/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Makine Mühendisliği (Mechanical Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 65 kont.)",
+        "2026 YKS Tam Burslu (10 kont. + 1 şehit/gazi): Taban puan 539,69 — Başarı sırası 1.231 (2025 resmi KU tablosu: 534,453 / 1.226. sıra)",
+        "2026 YKS %50 Burslu (24 kont.): Taban puan 470,61 — Başarı sırası 44.391 (2025 resmi KU tablosu: 457,877 / 39.189. sıra)",
+        "2026 YKS Burssuz/Ücretli (30 kont.): Taban puan 382,27 — Başarı sırası 139.740 (2025 resmi KU tablosu: 367,267 / 138.563. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+      ],
+      "official_program_url": "https://eng.ku.edu.tr/makine-muhendisligi/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Kimya ve Biyoloji Mühendisliği (Chemical and Biological Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Not: Koç Üniversitesi'nde bağımsız Biyomedikal Mühendisliği LİSANS programı yoktur; bu program kimya ve biyoloji mühendisliğini moleküler düzeyde birleştiren en yakın lisans seçeneğidir (toplam 37 kont.)",
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS Tam Burslu (5 kont. + 1 şehit/gazi): Taban puan 538,25 — Başarı sırası 1.501 (2025 resmi KU tablosu: 529,361 / 2.047. sıra)",
+        "2026 YKS %50 Burslu (11 kont.): Taban puan 443,50 — Başarı sırası 69.991 (2025 resmi KU tablosu: 469,198 / 30.038. sıra)",
+        "2026 YKS Burssuz/Ücretli (20 kont.): Taban puan 378,08 — Başarı sırası 145.634 (2025 resmi KU tablosu: 370,68 / 143.885. sıra)"
+      ],
+      "official_program_url": "https://eng.ku.edu.tr/kimya-ve-biyoloji-muhendisligi/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Moleküler Biyoloji ve Genetik (Molecular Biology and Genetics) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 28 kont.; Burssuz/Ücretli kontenjan yoktur)",
+        "2026 YKS Tam Burslu (7 kont. + 1 şehit/gazi): Taban puan 536,09 — Başarı sırası 1.919 (2025 resmi KU tablosu: 529,370 / 2.045. sıra)",
+        "2026 YKS %50 Burslu (20 kont.): Taban puan 416,12 — Başarı sırası 98.360 (2025 resmi KU tablosu: 402,063 / 96.437. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): %50 Burslu 1.090.000 TL"
+      ],
+      "official_program_url": "https://science.ku.edu.tr/bolumler/molekuler-biyoloji-ve-genetik/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Fizik (Physics) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 13 kont.; Burssuz/Ücretli kontenjan yoktur)",
+        "2026 YKS Tam Burslu (8 kont.): Taban puan 540,01 — Başarı sırası 1.163 (2025 resmi KU tablosu: 537,681 / 809. sıra)",
+        "2026 YKS %50 Burslu (5 kont.): Taban puan 444,60 — Başarı sırası 68.900 (2025 resmi KU tablosu: 416,896 / 79.501. sıra)",
+        "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Fizik programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+      ],
+      "official_program_url": "https://science.ku.edu.tr/bolumler/fizik/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Matematik (Mathematics) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 12 kont.; Burssuz/Ücretli kontenjan yoktur)",
+        "2026 YKS Tam Burslu (7 kont.): Taban puan 533,81 — Başarı sırası 2.476 (2025 resmi KU tablosu: 535,060 / 1.137. sıra)",
+        "2026 YKS %50 Burslu (5 kont.): Taban puan 442,45 — Başarı sırası 70.962 (2025 resmi KU tablosu: 385,926 / 116.919. sıra)",
+        "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Matematik programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+      ],
+      "official_program_url": "https://science.ku.edu.tr/bolumler/matematik/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Kimya (Chemistry) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (2026'da yalnızca Tam Burslu 10 kontenjan açılmıştır; %50 ve Ücretli kontenjan yoktur)",
+        "2026 YKS Tam Burslu (10 kont.): Taban puan 521,87 — Başarı sırası 6.497 (2025 resmi KU tablosu: Tam Burslu 515,290 / 5.442; 2025 %50 İndirimli 283,327 / 378.663)",
+        "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Kimya programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+      ],
+      "official_program_url": "https://science.ku.edu.tr/bolumler/kimya/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Ekonomi (Economics) — İktisadi ve İdari Bilimler Fakültesi (CASE)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 110 kont.)",
+        "2026 YKS Tam Burslu (20 kont. + 2 şehit/gazi): Taban puan 533,53 — Başarı sırası 67 (2025 resmi KU tablosu: 527,396 / 69. sıra)",
+        "2026 YKS %50 Burslu (16 kont.): Taban puan 445,55 — Başarı sırası 6.268 (2025 resmi KU tablosu: 442,057 / 4.656. sıra)",
+        "2026 YKS Burssuz/Ücretli (72 kont.): Taban puan 313,52 — Başarı sırası 289.342 (2025 resmi KU tablosu: 305,218 / 315.106. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+      ],
+      "official_program_url": "https://case.ku.edu.tr/bolumler/ekonomi/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "İşletme (Business Administration) — İktisadi ve İdari Bilimler Fakültesi (CASE)",
+      "ucas_or_program_code": "203910309 (Tam Burslu; diğer statü kodları doğrulanmadı)",
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 146 kont.)",
+        "2026 YKS Tam Burslu (23 kont. + 3 şehit/gazi): Taban puan 526,26 — Başarı sırası 128 (2025 resmi KU tablosu: 517,801 / 165. sıra)",
+        "2026 YKS %50 Burslu (10 kont.): Taban puan 454,71 — Başarı sırası 4.465 (2025 resmi KU tablosu: 429,631 / 8.290. sıra)",
+        "2026 YKS Burssuz/Ücretli (110 kont.): Taban puan 331,07 — Başarı sırası 211.381 (2025 resmi KU tablosu: 325,978 / 209.597. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+      ],
+      "official_program_url": "https://case.ku.edu.tr/bolumler/isletme/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Uluslararası İlişkiler (International Relations) — İktisadi ve İdari Bilimler Fakültesi (CASE)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 55 kont.)",
+        "2026 YKS Tam Burslu (11 kont. + 1 şehit/gazi): Taban puan 520,83 — Başarı sırası 205 (2025 resmi KU tablosu: 503,205 / 398. sıra)",
+        "2026 YKS %50 Burslu (10 kont.): Taban puan 418,13 — Başarı sırası 21.178 (2025 resmi KU tablosu: 383,361 / 52.365. sıra)",
+        "2026 YKS Burssuz/Ücretli (33 kont.): Taban puan 299,26 — Başarı sırası 369.039 (2025 resmi KU tablosu: 299,721 / 350.170. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+      ],
+      "official_program_url": "https://case.ku.edu.tr/bolumler/uluslararasi-iliskiler/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psikoloji (Psychology) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 60 kont.)",
+        "2026 YKS Tam Burslu (9 kont. + 1 şehit/gazi): Taban puan 513,43 — Başarı sırası 329 (2025 resmi KU tablosu: 493,819 / 624. sıra)",
+        "2026 YKS %50 Burslu (12 kont.): Taban puan 394,24 — Başarı sırası 51.721 (2025 resmi KU tablosu: 391,355 / 40.701. sıra)",
+        "2026 YKS Burssuz/Ücretli (38 kont.): Taban puan 299,59 — Başarı sırası 367.078 (2025 resmi KU tablosu: 307,011 / 304.630. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+      ],
+      "official_program_url": "https://cssh.ku.edu.tr/bolumler/psikoloji/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Medya ve Görsel Sanatlar (Media and Visual Arts) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur; özel yetenek sınavı veya portfolyo şartı yoktur (toplam 60 kont.)",
+        "2026 YKS Tam Burslu (12 kont. + 1 şehit/gazi): Taban puan 487,93 — Başarı sırası 245 (2025 resmi KU tablosu: 482,535 / 126. sıra)",
+        "2026 YKS %50 Burslu (10 kont.): Taban puan 417,23 — Başarı sırası 7.403 (2025 resmi KU tablosu: 356,814 / 45.857. sıra)",
+        "2026 YKS Burssuz/Ücretli (37 kont.): Taban puan 293,19 — Başarı sırası 313.619 (2025 resmi KU tablosu: 290,436 / 306.562. sıra)",
+        "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+      ],
+      "official_program_url": "https://cssh.ku.edu.tr/bolumler/medya-ve-gorsel-sanatlar/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Tarih (History) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (toplam 8 kont.; Burssuz/Ücretli kontenjan yoktur)",
+        "2026 YKS Tam Burslu (4 kont.): Taban puan 504,23 — Başarı sırası 99 (2025 resmi KU tablosu: 494,563 / 64. sıra)",
+        "2026 YKS %50 Burslu (4 kont.): Taban puan 408,91 — Başarı sırası 10.660 (2025 resmi KU tablosu: 283,016 / 360.704. sıra)",
+        "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Tarih programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+      ],
+      "official_program_url": "https://cssh.ku.edu.tr/bolumler/tarih/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sosyoloji (Sociology) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 12 kont.; Burssuz/Ücretli kontenjan yoktur)",
+        "2026 YKS Tam Burslu (8 kont.): Taban puan 505,64 — Başarı sırası 507 (2025 resmi KU tablosu: 493,610 / 631. sıra)",
+        "2026 YKS %50 Burslu (4 kont.): Taban puan 382,60 — Başarı sırası 72.113 (2025 resmi KU tablosu: 336,384 / 168.867. sıra)",
+        "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Sosyoloji programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+      ],
+      "official_program_url": "https://cssh.ku.edu.tr/bolumler/sosyoloji/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Felsefe (Philosophy) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (2026'da yalnızca Tam Burslu 8 kontenjan açılmıştır; %50 ve Ücretli kontenjan yoktur)",
+        "2026 YKS Tam Burslu (8 kont.): Taban puan 474,48 — Başarı sırası 2.112 (2025 resmi KU tablosu: Tam Burslu 477,246 / 1.234; 2025 %50 İndirimli 221,492 / 1.140.114)",
+        "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Felsefe programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+      ],
+      "official_program_url": "https://cssh.ku.edu.tr/bolumler/felsefe/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Karşılaştırmalı Edebiyat (Comparative Literature) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (toplam 18 kont.)",
+        "2026 YKS Tam Burslu (3 kont.): Taban puan 514,61 — Başarı sırası 710 (2025 resmi KU tablosu: 526,130 / 209. sıra)",
+        "2026 YKS %50 Burslu (3 kont.): Taban puan 386,14 — Başarı sırası 27.934 (2025 resmi KU tablosu: 459,327 / 5.004. sıra)",
+        "2026 YKS Burssuz/Ücretli (12 kont.): Taban puan 293,69 — Başarı sırası 68.899 (2025 resmi KU tablosu: 174,852 / 137.485. sıra)",
+        "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Karşılaştırmalı Edebiyat programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+      ],
+      "official_program_url": "https://cssh.ku.edu.tr/bolumler/karsilastirmali-edebiyat/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Arkeoloji ve Sanat Tarihi (Archaeology and History of Art) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (toplam 10 kont.; Burssuz/Ücretli kontenjan yoktur)",
+        "2026 YKS Tam Burslu (3 kont.): Taban puan 483,56 — Başarı sırası 303 (2025 resmi KU tablosu: 474,41 / 182. sıra)",
+        "2026 YKS %50 Burslu (7 kont.): Taban puan 374,93 — Başarı sırası 38.531 (2025 resmi KU tablosu: 359,746 / 41.308. sıra)",
+        "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Arkeoloji ve Sanat Tarihi programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+      ],
+      "official_program_url": "https://cssh.ku.edu.tr/bolumler/arkeoloji-ve-sanat-tarihi/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "false (T.C. vatandaşları için lise diploması veya AP/SAT ile doğrudan sınavsız kabul yoktur; ÖSYM YKS merkezi yerleştirmesi zorunludur)",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "Yalnızca İngilizce yeterliği (KUEPE veya eşdeğer dış sınav) sağlanamazsa Koç Üniversitesi İngilizce Hazırlık Programı (ELC) zorunludur; akademik foundation yoktur",
+    "minimum_gpa_percent": null,
+    "details": "T.C. vatandaşları (İngilizce eğitim veren özel Türk liselerinden mezun adaylar dahil) Koç Üniversitesi lisans programlarına yalnızca ÖSYM YKS (TYT + AYT/YDT) merkezi yerleştirmesiyle yerleşebilir. Lise diploması asgari not ortalaması barajı yoktur; belirleyici olan ilgili puan türündeki (SAY/EA/SÖZ/DİL) YKS başarı sırasıdır. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday. Mütevelli Heyeti burslu/indirimli/ücretli kontenjanlarda her yıl kontenjan dağılımını güncelleyebilmektedir (ör. 2026'da Kimya ve Felsefe'de yalnızca Tam Burslu kontenjan açılmıştır)."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission — T.C. vatandaşları için YKS kabulünde AP skorları kullanılmaz. AP yalnızca kayıt sonrasında (İngilizce Hazırlık Programı tamamlanmadan önce alınan sınavlarla) 1. sınıf ders muafiyeti amacıyla sunulabilir. Uluslararası/yabancı uyruklu öğrenci kabul kanalında ise AP skorları (ör. CSSH/CASE için bazı alanlarda min. 3/5) başvuru ölçütü olarak kullanılabilmektedir.",
+    "min_ap_count": "YKS kabulünde AP şartı yok (0 AP). Kayıt sonrası AP muafiyetinde toplam EN FAZLA 3 ders sınırı uygulanır.",
+    "min_ap_scores": "Muafiyet için derse göre 4 veya 5 (ör. Calculus AB/BC: 5, Statistics: 4–5, Chemistry: 5, Physics C Mechanics/E&M: 5, Biology: 5, CS A/CSP: 4)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "YKS kabulünde hiçbir AP dersi yerleştirme puanına eklenmez",
+      "Laboratuvar bileşenleri (ör. PHYS 101L ve PHYS 102L) teorik ders AP muafiyetine otomatik dâhil edilmez",
+      "AP Seminar ve AP Research için yayımlanmış bir muafiyet eşdeğerliği doğrulanamadı"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "Koç Üniversitesi resmi belgeleri ve ku.edu.tr arama indekslerinde yer alan AP ders muafiyeti esaslarına göre: Lise eğitimi sırasında veya İngilizce Hazırlık Programı tamamlanmadan önce girilen College Board AP sınavlarıyla TOPLAM EN FAZLA 3 dersten muafiyet talep edilebilir. Muaf olunan dersler transkripte 'AP' harf notuyla işlenir (GNO hesabına dâhil edilmez); muaf olunan zorunlu derslerin kredisi genel seçmeli ders kredisine eklenebilir. Doğrulanan ders eşdeğerlikleri: (1) AP Calculus AB (5) → MATH 102 veya MATH 106; (2) AP Calculus BC (5) → MATH 102 veya MATH 106; (3) AP Statistics (4 veya 5) → MATH 201; (4) AP Chemistry (5) → CHEM 101; (5) AP Physics C: Mechanics (5) → PHYS 101 (PHYS 101L hariç); (6) AP Physics C: Electricity & Magnetism (5) → PHYS 102 (PHYS 102L hariç); (7) AP Biology (5) → MBGE 101; (8) AP Computer Science A (4+) → UNIV 199; (9) AP Computer Science Principles (4+) → UNIV 199. NOT: AP Psychology (bazı ku.edu.tr kaynaklarında 5 → PSYC 100 olarak görünse de bazı güncel özetlerde listelenmemektedir), AP Microeconomics/Macroeconomics (ECON 101/102), AP Seminar ve AP Research doğrudan eşdeğerlikleri bu turda tekil canlı tablo sayfasından teyit edilemedi; listede yer almayan dersler için ilgili Fakülte Yönetim Kurulu değerlendirmesi ve Üniversite Akademik Kurulu onayı gerekir. Ayrıca yükseköğretim kurumlarından alınan derslerin intibakı 19.12.2024 tarihli İntibak Yönergesi (https://cdn.ku.edu.tr/cdn/files/registrar/web/Intibak-Yonergesi.pdf) kapsamında yürütülür. Kesin eşdeğerlik için kayıt öncesinde Registrar (registrar@ku.edu.tr) ve APDD'den güncel onay alınmalıdır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde SAT/ACT geçerli değildir. SAT I (ör. yurt dışı üniversiteden yatay geçişte Okuma min. 500, Matematik min. 600, Yazma min. 500 belirtilmiştir) ve uluslararası sınavlar yalnızca uluslararası öğrenci kabulü ve yurt dışı yatay geçiş kanallarında kullanılır.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "YKS (TYT + AYT / YDT) — ÖSYM Merkezi Yerleştirme",
+        "modules_or_topics": "SAY (Tıp, Hemşirelik, Mühendislikler, Fizik, Kimya, Matematik, MBG): TYT + AYT Matematik/Fen; EA (Hukuk, Ekonomi, İşletme, Uİ, Psikoloji, Sosyoloji, Felsefe): TYT + AYT Matematik/Edebiyat/Sosyal-1; SÖZ (Medya ve Görsel Sanatlar, Tarih, Arkeoloji ve Sanat Tarihi): TYT + AYT Edebiyat/Sosyal-1/Sosyal-2; DİL (Karşılaştırmalı Edebiyat): TYT + YDT",
+        "test_dates": "Her yıl Haziran ayında ÖSYM takvimine göre uygulanır; tercih dönemi Temmuz sonu / Ağustos başı",
+        "applies_to_programs": "T.C. vatandaşlarının Koç Üniversitesi tüm örgün lisans programlarına yerleşimi"
+      },
+      {
+        "exam_name": "KUEPE (Koç University English Proficiency Exam) ve Seviye Belirleme Sınavı",
+        "modules_or_topics": "Reading, Use of English, Listening, Writing ve Speaking becerilerini ölçen kurum içi İngilizce yeterlik sınavı; geçerli dış sınav sunamayanlar önce Seviye Belirleme Sınavı'na girer ve yeterli puan alanlar KUEPE'ye alınır",
+        "test_dates": "Yeni kayıtlı öğrenciler için Ağustos sonu – Eylül ayı (akademik yıl başı); dönem içi oturumlar ELC tarafından ilan edilir",
+        "applies_to_programs": "Tüm lisans programları (%30 İngilizce olan Hukuk Fakültesi dahil)"
+      }
+    ],
+    "interview_required": "Hayır (YKS merkezi yerleştirmesiyle girilen lisans programlarında mülakat veya özel yetenek sınavı uygulanmaz; yalnızca Anadolu Bursiyerleri Programı adayları için ayrı başvuru/değerlendirme süreci yürütülür)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Tüm lisans programları (%30 İngilizce olan Hukuk Fakültesi dâhil) İngilizce yeterlik şartına tabidir. Muafiyet sağlayan resmî eşdeğerlikler (registrar.ku.edu.tr canlı sayfasından doğrulanmıştır): (1) KUEPE: 60/100; (2) YDS / e-YDS: 80/100 (geçerlilik: 5 yıl); (3) TOEFL iBT*: 21 Ocak 2026 öncesi alınan sınavlarda toplam 80 (Writing min. 20), 21 Ocak 2026 ve sonrası alınan sınavlarda toplam 4.5 (6'lık ölçek); MyBest Scores ve Home Edition KABUL EDİLMEZ (geçerlilik: 2 yıl); (4) PTE Academic*: 67/90 (geçerlilik: 2 yıl); (5) Cambridge CAE / CPE*: Grade C (geçerlilik: 3 yıl); (6) e-TEP: 74/120 (geçerlilik: 2 yıl); (7) Oxford Test of English Advanced*: 141–145/170 (tüm bölümler aynı gün girilmeli; geçerlilik: 2 yıl). *ÖSYM Yabancı Dil Sınavları Eşdeğerliklerini Belirleme Yönergesi m. 6/3-d gereği, uluslararası sınavların Türkiye'de alınması hâlinde DEVLET ÜNİVERSİTELERİNE ait binalarda yapılmış olması şarttır. ÖNEMLİ: IELTS, Koç Üniversitesi'nin güncel doğrudan hazırlık muafiyet listesinde YER ALMAMAKTADIR. Ayrıca 21.03.2025 tarihli Akademik Kurul kararı gereği ELC, sunulan dış sınav sonuçlarının güvenilirliğini inceleme, değerlendirme görüşmesi yapma ve gerekirse KUEPE'ye girmeyi zorunlu kılma hakkını saklı tutar.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak KUEPE/İngilizce Hazırlık muafiyeti sağlamaz; aday mutlaka KUEPE'ye girmeli veya yukarıdaki eşdeğer dış sınavlardan geçerli birini (Türkiye'de alındıysa devlet üniversitesi sınav merkezi şartıyla) online kayıt sırasında KUHub'a yüklemelidir. Muafiyet alamayan öğrenci Koç Üniversitesi İngilizce Hazırlık Programı'na (ELC) yerleştirilir."
+  },
+  "application_process": {
+    "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve tercih; yerleşme sonrası Koç Üniversitesi KUHub portalı üzerinden çevrim içi (online) kesin kayıt (registrar.ku.edu.tr)",
+    "deadlines": [
+      {
+        "round": "YKS Sınav Başvurusu",
+        "date": "Genellikle Şubat – Mart (ÖSYM yıllık kılavuzuna göre)",
+        "note": "TYT + ilgili AYT/YDT oturum seçimi zorunludur"
+      },
+      {
+        "round": "YKS Sınavı ve Tercih Dönemi",
+        "date": "Haziran sınav; Temmuz sonu – Ağustos başı tercih",
+        "note": "Anadolu Bursiyerleri Programı başvuruları tercih döneminden önce anadolubursiyerleri.ku.edu.tr üzerinden alınır (yıllık son tarih portalda ilan edilir)"
+      },
+      {
+        "round": "2026 YKS Kesin Kayıt (Online — KUHub)",
+        "date": "24 – 28 Ağustos 2026",
+        "note": "Yatay geçiş kayıtları: 7 – 18 Eylül 2026; 2026-2027 eğitim başlangıç tarihi: 5 Ekim 2026"
+      },
+      {
+        "round": "İngilizce Muafiyet Belgesi / Erişilebilirlik Desteği",
+        "date": "Kayıt sırasında (erişilebilirlik bildirimi için en geç 31 Ağustos 2026)",
+        "note": "Dış sınav belgesi sunulmayan adaylar Seviye Belirleme / KUEPE takvimine yönlendirilir"
+      }
+    ],
+    "reference_letters_count": "0 (YKS merkezi yerleştirmesinde tavsiye mektubu gerekmez; Anadolu Bursiyerleri veya burs komitesi süreçleri ayrıca belge isteyebilir)",
+    "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmesinde niyet mektubu/essay istenmez; Anadolu Bursiyerleri Programı'nda ayrı başvuru formu bulunur)",
+    "portfolio_or_maker_supplement": "Yok (Medya ve Görsel Sanatlar dahil tüm Koç Üniversitesi lisans programları portfolyosuz ve özel yetenek sınavsız, merkezi YKS puanıyla öğrenci alır)",
+    "required_documents_checklist": [
+      "Milli Eğitim Bakanlığı resmi lise diploması veya mezuniyet belgesi (PDF olarak KUHub'a yüklenir; yurt dışı lise mezunları için denklik belgesi)",
+      "Nüfus cüzdanı / T.C. Kimlik Kartı (ön ve arka yüz tek PDF olarak)",
+      "Biyometrik fotoğraf (beyaz fonda, 3 cm x 2 cm boyutlarında)",
+      "İngilizce hazırlıktan muafiyet talep edilecekse: Geçerli TOEFL iBT / YDS / e-YDS / PTE Academic / CAE / CPE / e-TEP / Oxford Test of English Advanced sonuç belgesi (IELTS kabul edilmez; Türkiye'de alındıysa devlet üniversitesi binası şartı)",
+      "Yurtta kalacak öğrenciler için: e-Devlet üzerinden alınmış Adli Sicil Kaydı ve Adli Sicil Arşiv Kaydı ('kurum tipi: resmi')",
+      "Ödeme dekontu / mali işlem tamamlama ve burslu öğrenciler hariç KUHub Kayıt Bilgileri Formu ile gerekiyorsa Yurt Başvuru Formu",
+      "Hemşirelik Fakültesi öğrencileri için (2. sınıf klinik uygulamalar öncesi): akciğer filmi raporu uygunluk beyanı ile Hepatit-B ve Tetanoz aşı tamamlanma beyanı",
+      "AP ders muafiyeti talep edilecekse: College Board üzerinden alınan resmi AP skor raporu (İngilizce Hazırlık tamamlanmadan önce/kayıt sürecinde)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 akademik yılı (KDV %10 dahil, yıllık tahsil edilir — Güz ve Bahar kapsamlı): Tıp Fakültesi dışındaki tüm lisans programları ve Yabancı Dil Hazırlık Programı Ücretli 2.180.000 TL / %50 Burslu 1.090.000 TL / Tam Burslu 0 TL. Tıp Fakültesi %50 Burslu 1.624.500 TL (referans tam ücret 3.249.000 TL; Tıp'a YKS ile yalnızca Tam Burslu ve %50 Burslu öğrenci alınır; %50 Burslu Tıp öğrencisi İngilizce Hazırlık okursa 1.090.000 TL öder). Yemek, yurt ve ulaşım ücrete dahil değildir.",
+    "annual_tuition_eu": "T.C. vatandaşları için yukarıdaki TL tarifesi geçerlidir (yabancı uyruklu/uluslararası kontenjan tarifesi ayrı olup international.ku.edu.tr üzerinden USD olarak ilan edilir).",
+    "estimated_annual_living_cost": "Yurt ücretleri (Rumeli Feneri Kampüsü / Batı Kampüs) 2026 Güz + 2027 Bahar tam akademik yılı için KDV dahil olarak KUHP ve Yurt Müdürlüğü üzerinden ilan edilir (dönemlik başvuru kabul edilmez). Kesin 2026-2027 oda bazlı yurt/yemek toplam tutarı halka açık statik sayfada yer almadığından UNVERIFIED.",
+    "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "ÖSYM Tam Burs (%100) ve Destek Bursu (%50)",
+        "coverage": "Tam Burs: öğrenim ücretinin tamamından (%100) muafiyet; Destek Bursu: %50 öğrenim ücreti muafiyeti. Karşılıksızdır; akademik başarısızlık nedeniyle kesilmez (disiplin cezası hariç). Süreler: Hazırlık 2 yarıyıl, 4 yıllık lisans 8 yarıyıl, Tıp 12 yarıyıl (ÇAP için ek süre uygulanabilir).",
+        "criteria": "İlgili burslu kontenjana ÖSYM YKS ile yerleşme. DİKKAT (m. 6.7.1): Felsefe, Sosyoloji, Tarih, Arkeoloji ve Sanat Tarihi, Karşılaştırmalı Edebiyat, Matematik, Fizik ve Kimya bölümlerine tam burslu yerleşenler başka bölüme kurum içi yatay geçiş yaparlarsa burs (ve varsa KUDEB) haklarını kaybeder.",
+        "deadline": "YKS merkezi yerleştirmesiyle otomatik tanımlanır"
+      },
+      {
+        "name": "Koç Üniversitesi Başarı Bursu (YKS İlk 100)",
+        "coverage": "Ücretsiz yurt, aylık cep harçlığı (güncel KUDEB/başarı referansı: akademik yıl boyunca aylık 13.500 TL) ve dönemlik kitap bursu (dönemlik 7.000 TL, Güz ve Bahar)",
+        "criteria": "YKS yerleştirme sıralamasında ilk 100 içinde yer alarak Koç Üniversitesi tam burslu kontenjanlarına yerleşmek",
+        "deadline": "Başvuru gerekmez; YKS yerleştirmesiyle otomatik tanımlanır"
+      },
+      {
+        "name": "Koç Üniversitesi Destek Bursu (KUDEB)",
+        "coverage": "İhtiyaca göre yurt bursu ve/veya aylık cep harçlığı ve/veya kitap bursu (kısmi/tam yaşam desteği; değerlendirme yalnızca finansal duruma göre KUDEB Komitesi tarafından yapılır). Süre: normal eğitim süresi; Hazırlık için en fazla 4 yarıyıl, ÇAP için +2 yarıyıl uzatma.",
+        "criteria": "Sosyo-ekonomik ihtiyaç belgesiyle KUDEB Başvuru Formu dolduran uygun tam burslu/GSB Sporcu/Şehit-Gazi yakını öğrenciler",
+        "deadline": "Tercih dönemi / ilan edilen yıllık başvuru takvimi"
+      },
+      {
+        "name": "Anadolu Bursiyerleri Programı",
+        "coverage": "%100 öğrenim ücreti muafiyeti, 3–5 kişilik odalarda ücretsiz yurt konaklaması, yılda 10 ay cep harçlığı ve normal öğrenim süresi boyunca ders kitabı desteği (Hazırlık + 4 yıl; doğrudan 1. sınıftan başlayanlarda 4 yıl)",
+        "criteria": "Maddi imkânları kısıtlı, akademik başarısı yüksek adayların ayrı başvuru ve değerlendirme süreciyle seçilip bağışçı eşleşmesiyle desteklenmesi",
+        "deadline": "anadolubursiyerleri.ku.edu.tr yıllık takvimine göre (YKS tercih dönemi öncesi)"
+      },
+      {
+        "name": "Vehbi Koç Vakfı (VKV) ve Devlet Destekleri (KYK)",
+        "coverage": "VKV karşılıksız lisans bursu (ihtiyaç ve başarı temelli) ile KYK burs/öğrenim kredisi",
+        "criteria": "İlgili kurumların yıllık gelir ve akademik başarı koşulları",
+        "deadline": "Her akademik yıl başında (VKV genelde Eylül–Ekim; KYK Ekim–Kasım)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Koç Üniversitesi, Çift Anadal Programı (ÇAP — en erken 3., en geç 5. yarıyıl başında; min. GNO 3,00/4,00 ve ilgili sınıf/başarı şartları; 1. sınıftan itibaren toplam 10 yarıyıl süre) ve Yandal/Uzmanlaşma programlarında Türkiye'nin en esnek kurumlarından biridir (apdd.ku.edu.tr). Biyomedikal alanında bağımsız lisans yoktur ancak Fen Bilimleri Enstitüsü bünyesinde Biyo-Medikal Bilimler ve Mühendislik M.S./Ph.D. programları mevcuttur; Kimya ve Biyoloji Mühendisliği veya MBG lisansından bu alana geçiş oldukça uygundur.",
+  "fit_by_field": {
+    "cs_software": "Mühendislik Fakültesi'nde Bilgisayar Mühendisliği (SAY, 2026 Tam Burslu: 520. sıra; %50: 41.535; Ücretli: 181.764) yüksek araştırma kalitesi, yapay zekâ odak alanları ve ÇAP esnekliğiyle öne çıkar.",
+    "core_engineering": "Elektrik-Elektronik (2026 Tam Burslu: 123), Endüstri (497) ve Makine (1.231) Mühendislikleri Türkiye'nin en seçici mühendislik programları arasındadır. Havacılık/Uzay veya Malzeme/İnşaat mühendisliği lisansı yoktur.",
+    "design_3d_modeling": "Koç Üniversitesi'nde Mimarlık, Endüstriyel Tasarım veya bağımsız 3B Modelleme LİSANS programı YOKTUR. Görsel/dijital üretim tarafı için yalnızca İnsani Bilimler ve Edebiyat Fakültesi'ndeki Medya ve Görsel Sanatlar (SÖZ) programı incelenebilir.",
+    "biomedical_bioeng": "Bağımsız Biyomedikal Mühendisliği veya Biyomühendislik LİSANS programı yoktur. En yakın lisans köprüsü Kimya ve Biyoloji Mühendisliği (SAY, 2026 Tam Burslu: 1.501) olup, Biyo-Medikal Bilimler ve Mühendislik yalnızca lisansüstü (M.S./Ph.D.) düzeyde sunulur.",
+    "molecular_compbio": "Fen Fakültesi güçlü araştırma odaklıdır: Fizik (2026 Tam Burslu: 1.163), Moleküler Biyoloji ve Genetik (1.919), Matematik (2.476) ve Kimya (6.497). Dikkat: Fizik, Matematik ve Kimya tam burslularında kurum içi yatay geçişte burs kaybı kuralı vardır.",
+    "medicine_health": "Koç Üniversitesi Tıp Fakültesi (SAY, 2026 Tam Burslu: 65; %50 Burslu: 1.361) Türkiye'nin en yüksek sıralamalı %100 İngilizce tıp programlarındandır (yalnızca Tam ve %50 Burslu kontenjan). Ayrıca Hemşirelik Fakültesi (Tam Burslu: 55.118) mevcuttur; Diş Hekimliği ve Eczacılık yoktur.",
+    "econ_business_finance": "CASE (İİBF) amiral gemisidir: Ekonomi (EA, 2026 Tam Burslu: 67; %50: 6.268) ve İşletme (EA, 2026 Tam Burslu: 128; %50: 4.465). Uluslararası değişim ağı (Georgetown, Northwestern, Bocconi, Sciences Po, NUS vb.) çok geniştir.",
+    "law_ir_politics": "Hukuk Fakültesi (EA, 2026 Tam Burslu: 105; %50: 4.141) %30 İngilizce eğitim verir ve zorunlu İngilizce hazırlığa tabidir. CASE bünyesinde Uluslararası İlişkiler (EA, 2026 Tam Burslu: 205; %50: 21.178) %100 İngilizcedir.",
+    "psychology_cogsci": "CSSH bünyesinde Psikoloji (EA, 2026 Tam Burslu: 329; %50: 51.721) güçlü laboratuvar ve araştırma altyapısına sahiptir. Bağımsız lisans Bilişsel Bilim/Sinirbilim programı yoktur.",
+    "humanities_arts_media": "Medya ve Görsel Sanatlar (SÖZ, 2026 Tam Burslu: 245 — portfolyosuz), Tarih (SÖZ, 99), Arkeoloji ve Sanat Tarihi (SÖZ, 303), Sosyoloji (EA, 507), Karşılaştırmalı Edebiyat (DİL, 710) ve Felsefe (EA, 2.112) %100 İngilizce sunulur. Konservatuvar/güzel sanatlar stüdyo lisansı yoktur."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS World University Rankings 2026 #323 dünya (+78 sıra yükseliş; QS Europe 2026 #143); çok güçlü uluslararası değişim ağı (Erasmus+ ve dünya çapında 300–350 giden öğrenci/yıl)",
+      "Akademik başarısızlıktan dolayı burs kesilmez (karşılıksız burs); YKS İlk 100 tam burslulara otomatik ücretsiz yurt, aylık cep harçlığı ve dönemlik kitap bursu (Başarı Bursu); ayrıca ihtiyaç temelli KUDEB ve Anadolu Bursiyerleri Programı",
+      "Geniş ve esnek Çift Anadal (ÇAP), Yandal ve Uzmanlaşma programı mimarisi (Hukuk, Mühendislik, Fen, CASE ve CSSH arasında çapraz geçiş imkânı)",
+      "College Board AP skorlarıyla kayıt sonrası en fazla 3 temel 1. sınıf dersinden muafiyet olanağı (Calculus AB/BC, Statistics, Chemistry, Physics C, Biology, CS A/CSP)",
+      "Tıp Fakültesi dahil neredeyse tüm programlarda %100 İngilizce eğitim (Hukuk %30 İngilizce) ve Medya & Görsel Sanatlar dahil tüm bölümlere portfolyosuz/mülakatsız merkezi YKS girişi"
+    ],
+    "risks_and_traps": [
+      "Yüksek öğrenim ücreti (2026-2027, KDV dahil, yıllık tahsil edilir): Tıp dışı Ücretli 2.180.000 TL / %50 Burslu 1.090.000 TL; Tıp %50 Burslu 1.624.500 TL. 2026-2027'den itibaren dönemlik yerine YILLIK tahsilat yapılmaktadır; yurt/yemek ücrete dahil değildir.",
+      "KURUM İÇİ YATAY GEÇİŞ BURS TUZAĞI (Destek Bursu Yönergesi m. 6.7.1): Felsefe, Sosyoloji, Tarih, Arkeoloji ve Sanat Tarihi, Karşılaştırmalı Edebiyat, Matematik, Fizik ve Kimya bölümlerine tam burslu yerleşenler başka bir bölüme kurum içi yatay geçiş yaparsa burs ve varsa KUDEB haklarını kaybeder!",
+      "IELTS, Koç Üniversitesi'nin güncel İngilizce hazırlık muafiyet listesinde YER ALMAMAKTADIR. Ayrıca Türkiye'de alınan TOEFL iBT / PTE / CAE-CPE / Oxford Advanced sınavlarının DEVLET ÜNİVERSİTESİ binalarında yapılmış olması şarttır ve TOEFL iBT 21 Ocak 2026 sonrası yeni 4.5/6 ölçeğine geçmiştir (Home Edition ve MyBest kabul edilmez).",
+      "İngilizce eğitim veren özel Türk liselerinden mezun olmak KUEPE muafiyeti sağlamaz.",
+      "Koç Üniversitesi'nde Mimarlık, Endüstriyel Tasarım, Diş Hekimliği, Eczacılık, Havacılık/Uzay, İnşaat/Malzeme Müh. ve bağımsız Biyomedikal Müh. lisans programları yoktur.",
+      "AP dersleri YKS kabulünde puan getirmez ve en fazla 3 dersle sınırlıdır; PHYS 101L/102L laboratuvarları muafiyete otomatik dahil değildir.",
+      "Bazı bölümlerde kontenjan yapısı yıldan yıla değişmektedir (ör. 2026'da Kimya ve Felsefe'de %50 burslu kontenjan açılmamış, yalnızca Tam Burslu kontenjan verilmiştir)."
+    ],
+    "rk_l11_l12_course_advice": "Koç Üniversitesi hedefleyen ve yurt dışı başvurularını da paralel yürüten bir aday için L11–L12 ders dengesi şöyle kurulmalıdır: (1) YKS çekirdeği: Tıp/Mühendislik/Fen için SAY (AYT Matematik + Fen), Hukuk/Ekonomi/İşletme/Uİ/Psikoloji/Sosyoloji/Felsefe için EA (AYT Matematik + Edebiyat/Sosyal-1), Medya-Görsel Sanatlar/Tarih/Arkeoloji için SÖZ, Karşılaştırmalı Edebiyat için DİL hazırlığı belirleyicidir; burslu hedefi olanlar için ilk 100–2.000 bandı hedeflenmelidir. (2) AP seçimi: YKS kabulünde puan getirmese de kayıt sonrası en fazla 3 ders muafiyeti sağladığından AP Calculus AB veya BC (5 → MATH 102/106), AP Statistics (4–5 → MATH 201), AP Chemistry (5 → CHEM 101), AP Physics C (5 → PHYS 101/102), AP Biology (5 → MBGE 101) veya AP CS A/CSP (4 → UNIV 199) en yüksek dönüşümü verir; aynı zamanda yurt dışı başvurularını da güçlendirir. (3) Dil sınavı planı: Koç IELTS kabul etmediğinden ve İngilizce lise mezuniyeti KUEPE muafiyeti sağlamadığından, yurt dışı için IELTS alınsa bile Koç muafiyeti için TOEFL iBT (21.01.2026+ min. 4.5/6, Türkiye'de devlet üniversitesi sınav merkezinde) / PTE Academic (67/90) planlanmalı ya da doğrudan KUEPE'ye (60/100) hazırlanılmalıdır."
+  },
+  "verification_gaps": [
+    "Koç Üniversitesi'nin tekil canlı AP ders muafiyeti tablo sayfası/PDF'i bu oturumda doğrudan HTTP ile açılamadı; tablo verileri ku.edu.tr arama indekslerinden derlendi (3 ders sınırı ve Calculus AB/BC, Statistics, Chemistry, Physics C, Biology, CS A/CSP eşdeğerlikleri tutarlıdır). AP Psychology (PSYC 100), AP Economics, AP Seminar ve AP Research doğrudan muafiyet durumları kesin olarak doğrulanamadı (UNVERIFIED) — kayıt öncesi registrar@ku.edu.tr ve APDD'den güncel teyit önerilir.",
+    "2026 YKS taban puan/sıralamaları YÖK Atlas/ÖSYM yansımalarından derlendi; özellikle Hukuk Burssuz/Ücretli (59 kont., 54 yerleşen, taban puan 370,960 — başarı sırası gösterilmedi), Bilgisayar Müh. Ücretli taban puanı ve Endüstri Müh. Ücretli 2026 kesin tabanı için ÖSYM Tablo 4 / YÖK Atlas canlı sayfasından son kontrol yapılmalıdır. (2025 verileri ve tüm 2026 kontenjan sayıları doğrudan adaylar.ku.edu.tr resmi sayfasından doğrulanmıştır.)",
+    "ÖSYM 9 haneli kesin program kodları yalnızca Tıp Tam Burslu (203910699) ve İşletme Tam Burslu (203910309) için teyit edildi; diğer programların 9 haneli kodları UNVERIFIED (kurum kodu 2039 doğrulanmıştır).",
+    "2026-2027 oda bazlı yurt ve yemek ücretleri KUHP iç portalında yayımlandığından kesin yıllık toplam TL tutarı halka açık statik sayfadan doğrulanamadı (UNVERIFIED).",
+    "QS World University Rankings by Subject geniş alan ve dar alan sıralamaları ku.edu.tr duyurularından derlendi; tüm alt sıraların 2026 edisyonuna ait olup olmadığı topuniversities.com (403 engeli nedeniyle) üzerinden bağımsız olarak teyit edilemedi (QS 2026 genel #323 ve QS Europe 2026 #143 ku.edu.tr tarafından doğrulanmıştır)."
+  ],
+  "source_urls": [
+    "https://adaylar.ku.edu.tr/aday-ogrencilerimiz/burslar-ve-egitim-ucretleri/",
+    "https://registrar.ku.edu.tr/",
+    "https://registrar.ku.edu.tr/kayit-bilgileri/lisans-kayitlari-yks-yurtici-yatay-gecis-t-c-vatandasi-yurtdisi-transfer-ogrencileri/ingilizce-dil-hazirlik-elc/",
+    "https://registrar.ku.edu.tr/kayit-bilgileri/lisans-kayitlari-yks-yurtici-yatay-gecis-t-c-vatandasi-yurtdisi-transfer-ogrencileri/kayit-icin-gerekli-belgeler/",
+    "https://registrar.ku.edu.tr/kayit-bilgileri/lisans-kayitlari-yks-yurtici-yatay-gecis-t-c-vatandasi-yurtdisi-transfer-ogrencileri/odeme-bilgileri/",
+    "https://registrar.ku.edu.tr/kayit-bilgileri/lisans-kayitlari-yks-yurtici-yatay-gecis-t-c-vatandasi-yurtdisi-transfer-ogrencileri/yurtlar/",
+    "https://registrar.ku.edu.tr/yonergeler-ve-uygulama-esaslari/",
+    "https://apdd.ku.edu.tr/kurallar-ve-prosedurler/yonergeler-ve-uygulama-esaslari/",
+    "https://apdd.ku.edu.tr/akademik-programlar/anadal-cift-anadal-yandal-ve-uzmanlasma-programlari/cift-anadal-programlari/",
+    "https://apdd.ku.edu.tr/akademik-programlar/anadal-cift-anadal-yandal-ve-uzmanlasma-programlari/yandal-programlari/",
+    "https://cdn.ku.edu.tr/cdn/files/registrar/web/Intibak-Yonergesi.pdf",
+    "https://cdn.ku.edu.tr/cdn/files/registrar/web/koc-universitesi-destek-bursu-yonergesi.pdf",
+    "https://anadolubursiyerleri.ku.edu.tr/",
+    "https://www.ku.edu.tr/en/academics/english-language-center/",
+    "https://medicine.ku.edu.tr/",
+    "https://nursing.ku.edu.tr/",
+    "https://law.ku.edu.tr/",
+    "https://eng.ku.edu.tr/bilgisayar-muhendisligi/",
+    "https://eng.ku.edu.tr/elektrik-ve-elektronik-muhendisligi/",
+    "https://eng.ku.edu.tr/endustri-muhendisligi/",
+    "https://eng.ku.edu.tr/makine-muhendisligi/",
+    "https://eng.ku.edu.tr/kimya-ve-biyoloji-muhendisligi/",
+    "https://science.ku.edu.tr/bolumler/molekuler-biyoloji-ve-genetik/",
+    "https://science.ku.edu.tr/bolumler/fizik/",
+    "https://science.ku.edu.tr/bolumler/matematik/",
+    "https://science.ku.edu.tr/bolumler/kimya/",
+    "https://case.ku.edu.tr/bolumler/ekonomi/",
+    "https://case.ku.edu.tr/bolumler/isletme/",
+    "https://case.ku.edu.tr/bolumler/uluslararasi-iliskiler/",
+    "https://cssh.ku.edu.tr/bolumler/psikoloji/",
+    "https://cssh.ku.edu.tr/bolumler/medya-ve-gorsel-sanatlar/",
+    "https://cssh.ku.edu.tr/bolumler/tarih/",
+    "https://cssh.ku.edu.tr/bolumler/sosyoloji/",
+    "https://cssh.ku.edu.tr/bolumler/felsefe/",
+    "https://cssh.ku.edu.tr/bolumler/karsilastirmali-edebiyat/",
+    "https://cssh.ku.edu.tr/bolumler/arkeoloji-ve-sanat-tarihi/",
+    "https://yokatlas.yok.gov.tr/",
+    "https://www.osym.gov.tr/"
+  ],
+  "verified_date": "2026-12-21"
+}

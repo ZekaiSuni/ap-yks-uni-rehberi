@@ -1,0 +1,418 @@
+{
+  "id": "tr_sabanci",
+  "university_name": "Sabancı Üniversitesi",
+  "country": "Türkiye",
+  "region": "TR",
+  "official_domain": "sabanciuniv.edu",
+  "academic_year_checked": "2026-2027 akademik yılı (2026 YKS yerleştirme verileri, 2026-2027 öğrenim/yurt ücretleri, burslar ve güncel TGY/ELAE muafiyet kuralları; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#404 dünya (QS World University Rankings 2026; 1.501 üniversite arasında #404, Türkiye 5.'si — önceki yıl #516; Sabancı Üniversitesi / gazeteSU resmî duyurusu)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026: Engineering & Technology #266 (bir önceki yıl #308'den 42 sıra yükseliş), Social Sciences & Management #353; Alan bazlı bantlar: Electrical & Electronic Engineering #251-300, Business & Management #251-300, Politics & International Studies #251-300, Accounting & Finance #301-375, Computer Science & Information Systems #351-400, Mechanical/Aeronautical/Manufacturing Eng. #351-400, Economics & Econometrics #351-400, Materials Science #351-400, Mathematics #401-450, Physics & Astronomy #551-600, Biological Sciences #651-700",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Bilgisayar Bilimi ve Mühendisliği (Computer Science and Engineering) — MDBF (Program Seçme Özgürlüğü)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Sabancı Üniversitesi 'Program Seçme Özgürlüğü' sistemiyle çalışır: Adaylar ÖSYM'de doğrudan bölüm değil 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' fakülte grubunu tercih eder (ÖSYM kurum kodu: 2051). İlk sınıf ortak Temel Geliştirme Programı (TGP) sonrası 12 diploma programından biri ek sınavsız seçilir (farklı fakülteden MDBF programına geçiş için SAY ilk 300.000 şartı ve eşdeğer en düşük taban puan koşulu uygulanır).",
+        "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı / taban puan oluşmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+        "Eğitim dili %100 İngilizce: Temel Geliştirme Yılı (TGY / Hazırlık) muafiyeti için ELAE 2. Aşama en az 70 veya TOEFL iBT 85 (21 Ocak 2026 ve sonrası için yeni ölçek 4.5) / PTE Academic 71 (her bölümden en az 67) / CAE C / CPE C / YDS 90 gerekir; IELTS kabul edilmez."
+      ],
+      "official_program_url": "https://cs.sabanciuniv.edu/en"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Veri Bilimi ve Analitiği (Data Science and Analytics) — MDBF (Disiplinlerarası: MDBF + SSBF + YBF)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Disiplinlerarası lisans programı: MDBF, SSBF ve YBF ortak katkısıyla yürütülür; MDBF çatısı altında yer alır. ÖSYM'de doğrudan bölüm değil fakülte grubu tercih edilir (ÖSYM kurum kodu: 2051). MDBF programlarına başka fakülteden geçiş/bildirim için SAY ilk 300.000 başarı sırası şartı zorunludur.",
+        "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı / taban puan oluşmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://fens.sabanciuniv.edu/tr/dsa"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Elektronik Mühendisliği (Electronics Engineering) — MDBF",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Program Seçme Özgürlüğü: ÖSYM'de 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda diploma programı bildirimi yapılır (dış fakülteden geçişte SAY ilk 300.000 şartı).",
+        "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://ee.sabanciuniv.edu/en"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Endüstri Mühendisliği (Industrial Engineering) — MDBF",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Program Seçme Özgürlüğü: ÖSYM'de 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda diploma programı bildirimi yapılır (dış fakülteden geçişte SAY ilk 300.000 şartı).",
+        "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://ie.sabanciuniv.edu/en"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mekatronik Mühendisliği (Mechatronics Engineering) — MDBF",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Program Seçme Özgürlüğü: ÖSYM'de 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda diploma programı bildirimi yapılır (dış fakülteden geçişte SAY ilk 300.000 şartı).",
+        "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://me.sabanciuniv.edu/en"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Malzeme Bilimi ve Nanomühendislik (Materials Science and Nanoengineering) — MDBF",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Program Seçme Özgürlüğü: ÖSYM'de 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda diploma programı bildirimi yapılır (dış fakülteden geçişte SAY ilk 300.000 şartı).",
+        "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://mat.sabanciuniv.edu/en"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Moleküler Biyoloji, Genetik ve Biyomühendislik (Molecular Biology, Genetics and Bioengineering) — MDBF",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Program Seçme Özgürlüğü: Bütünleşik tek bir lisans programı olarak hem moleküler biyoloji/genetik/biyoinformatik hem biyomühendislik alanını kapsar. ÖSYM'de 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); dış fakülteden geçişte SAY ilk 300.000 şartı uygulanır.",
+        "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://bio.sabanciuniv.edu/en"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Ekonomi (Economics) — SSBF",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Program Seçme Özgürlüğü: ÖSYM'de 'Sanat ve Sosyal Bilimler Programları (SSBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda diploma programı bildirimi yapılır (farklı fakülteden geçişte eşdeğer program en düşük taban puan koşulu).",
+        "2026 YKS — SSBF Girişi (EA, İngilizce): Burslu (%100) taban puan 508,28 / başarı sırası 441 / kont. 27 (yerleşen 30) | %50 İndirimli taban puan 372,59 / sıra 92.169 / kont. 65 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli taban puan 270,15 / sıra 583.904 / kont. 55. 2025 YKS karşılaştırması: Burslu 501,85 / sıra 430 | %50 İndirimli 362,39 / sıra 93.592 | Ücretli 285,41 / sıra 455.225.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://econ.sabanciuniv.edu/en"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Yönetim Bilimleri (Management) — YBF (Sabancı Business School, AACSB akreditasyonlu)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Program Seçme Özgürlüğü: ÖSYM'de 'Yönetim Bilimleri Programları (YBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda Yönetim Bilimleri diploma programı bildirimi yapılır (SSBF veya MDBF öğrencileri de koşulları sağlayarak ÇAP/geçiş yapabilir).",
+        "2026 YKS — YBF Girişi (EA, İngilizce): Burslu (%100) taban puan 516,22 / başarı sırası 284 / kont. 27 (yerleşen 30) | %50 İndirimli taban puan 390,10 / sıra 58.619 / kont. 85 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli taban puan 290,78 / sıra 424.052 / kont. 60. 2025 YKS karşılaştırması: Burslu 508,29 / sıra 290 | %50 İndirimli 383,18 / sıra 52.615 | Ücretli 296,39 / sıra 372.630.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://sbs.sabanciuniv.edu/tr"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Siyaset Bilimi ve Uluslararası İlişkiler (Political Science and International Relations) — SSBF",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Not: Eski ayrı 'Siyaset Bilimi' ve 'Uluslararası Çalışmalar' programları 2020-2021 akademik yılı itibarıyla kapatılmış olup güncel tek program adı 'Siyaset Bilimi ve Uluslararası İlişkiler'dir.",
+        "Program Seçme Özgürlüğü: ÖSYM'de 'Sanat ve Sosyal Bilimler Programları (SSBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051).",
+        "2026 YKS — SSBF Girişi (EA, İngilizce): Burslu (%100) taban puan 508,28 / başarı sırası 441 / kont. 27 (yerleşen 30) | %50 İndirimli taban puan 372,59 / sıra 92.169 / kont. 65 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli taban puan 270,15 / sıra 583.904 / kont. 55. 2025 YKS karşılaştırması: Burslu 501,85 / sıra 430 | %50 İndirimli 362,39 / sıra 93.592 | Ücretli 285,41 / sıra 455.225.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://pols.sabanciuniv.edu/en"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psikoloji (Psychology) — SSBF",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Program Seçme Özgürlüğü: ÖSYM'de 'Sanat ve Sosyal Bilimler Programları (SSBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda Psikoloji diploma programı bildirimi yapılır.",
+        "2026 YKS — SSBF Girişi (EA, İngilizce): Burslu (%100) taban puan 508,28 / başarı sırası 441 / kont. 27 (yerleşen 30) | %50 İndirimli taban puan 372,59 / sıra 92.169 / kont. 65 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli taban puan 270,15 / sıra 583.904 / kont. 55. 2025 YKS karşılaştırması: Burslu 501,85 / sıra 430 | %50 İndirimli 362,39 / sıra 93.592 | Ücretli 285,41 / sıra 455.225.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://psy.sabanciuniv.edu/en"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Görsel Sanatlar ve Görsel İletişim Tasarımı (Visual Arts and Visual Communication Design) — SSBF",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Program Seçme Özgürlüğü: ÖSYM'de 'Sanat ve Sosyal Bilimler Programları (SSBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051). Özel yetenek sınavı veya girişte portfolyo şartı YOKTUR; merkezi YKS EA puanıyla yerleşilir. Dijital medya, ses, etkileşim ve 3B tasarım unsurları içerir.",
+        "2026 YKS — SSBF Girişi (EA, İngilizce): Burslu (%100) taban puan 508,28 / başarı sırası 441 / kont. 27 (yerleşen 30) | %50 İndirimli taban puan 372,59 / sıra 92.169 / kont. 65 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli taban puan 270,15 / sıra 583.904 / kont. 55. 2025 YKS karşılaştırması: Burslu 501,85 / sıra 430 | %50 İndirimli 362,39 / sıra 93.592 | Ücretli 285,41 / sıra 455.225.",
+        "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+      ],
+      "official_program_url": "https://www.sabanciuniv.edu/tr/gorsel-sanatlar-ve-gorsel-iletisim-tasarimi-lisans-programi"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "false (T.C. vatandaşları için lise diploması veya AP/SAT/IB ile doğrudan sınavsız kayıt yoktur; ÖSYM YKS merkezi yerleştirmesi zorunludur)",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "Yalnızca İngilizce yeterliği (ELAE veya eşdeğer kabul edilen dış sınav) sağlanamazsa 1 yıllık Temel Geliştirme Yılı (TGY / İngilizce Hazırlık) zorunludur; akademik foundation yoktur",
+    "minimum_gpa_percent": null,
+    "details": "T.C. vatandaşları (İngilizce eğitim veren özel Türk liselerinden mezun adaylar dahil) Sabancı Üniversitesi lisans programlarına yalnızca ÖSYM tarafından düzenlenen YKS (TYT + AYT) merkezi yerleştirme puanıyla ve OBP katkısıyla yerleşebilir. Sabancı Üniversitesi'nde bölüm yerine 3 fakülte grubu (MDBF: SAY, SSBF: EA, YBF: EA) tercih edilir; 1. sınıf sonunda 12 lisans diploma programından biri seçilir. Farklı fakültedeki bir programı seçmek isteyen öğrencinin merkezi yerleştirme puanı, o programın yurt içindeki eşdeğerlerinin en düşük taban puanından az olmamalıdır (MDBF için ayrıca SAY ilk 300.000 başarı sırası şartı zorunludur). Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission — T.C. vatandaşları için YKS kabulünde AP skorları kullanılmaz ve Diploma Katkı Bursu listesinde de AP yer almamaktadır. AP yalnızca (a) yabancı uyruklu/uluslararası öğrenci kabul kanalında (genellikle en az 3 farklı AP dersinden 3+) ve (b) kayıt sonrası belirli İngilizce (ENG 101) muafiyet değerlendirmelerinde referans alınabilmektedir.",
+    "min_ap_count": "YKS kabulünde AP şartı yok (0 AP); uluslararası öğrenci kabul kanalında en az 3 farklı AP dersi",
+    "min_ap_scores": "UNVERIFIED (Sabancı Üniversitesi'nin kamuya açık güncel web sayfalarında MATH 101/102, NS 101/102, CS 201, ECON gibi dersler için 4/5 puanlı merkezi bir AP 1. sınıf ders muafiyet tablosu yayımlanmamaktadır)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "YKS kabulünde hiçbir AP dersi yerleştirme puanına doğrudan eklenmez",
+      "Diploma Katkı Bursu (%10 ek muafiyet) yalnızca IB ≥34, Abitur ≤2, SAT ≥1410, Fransız Bakaloryası ≥16 ve GCE A-Level (AAB) için geçerlidir; AP bu listede yer almaz",
+      "AP Seminar ve AP Research için kamuya açık merkezi bir kredi/muafiyet karşılığı bulunmamaktadır"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "ÖNEMLİ BULGU (kontrol tarihi 2026-12-21): Sabancı Üniversitesi'nin kamuya açık resmî sayfalarında (sabanciuniv.edu, fdd.sabanciuniv.edu, sl.sabanciuniv.edu) MATH 101/102, NS 101/102, IF 100, CS 201 veya ECON gibi 1. sınıf dersleri için otomatik bir AP 4/5 puan kredi transferi / muafiyet tablosu bulunmamaktadır (UNVERIFIED). Sabancı'da fiilî muafiyet yolları şunlardır: (1) ENG 101 (Freshman English): Diller Okulu / geçmiş düzenlemelerde, gerekli ELAE 2. Aşama baraj şartı da sağlanmak kaydıyla AP English Language and Composition veya AP English Literature and Composition'dan en az 3 puan alınması hâlinde ENG 101 muafiyeti tanınabildiği belirtilmiştir (kayıt yılına ait güncel teyit Diller Okulu'ndan alınmalıdır). (2) MATH 101 (Calculus I): Otomatik AP dönüşümü yerine Temel Geliştirme Direktörlüğü (FDD) tarafından dönem başında yapılan yüz yüze MATH 101 Muafiyet Sınavı uygulanır (≥85/100: 85–89 A-, 90–100 A). (3) IF 100 (Computational Approaches to Problem Solving / Python): Benzer biçimde FDD tarafından dönem başında yapılan yüz yüze IF 100 Muafiyet Sınavı ile A- veya A harf notuyla muafiyet alınabilir (yazılı kabul dilekçesi şartıyla). (4) NS 101/102 (Science of Nature): Disiplinlerarası modüler ders yapısı nedeniyle otomatik AP dönüşüm tablosu yoktur. (5) Bireysel kredi/ders intibak talepleri için kayıt sırasında College Board resmi skor raporuyla Öğrenci Kaynakları ve ilgili Fakülte Dekanlığı/Temel Geliştirme Direktörlüğü'ne başvurulmalıdır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde SAT/ACT geçerli değildir. ANCAK YKS ilk 20.000 sıralama içinde indirimli (%50) veya burssuz olarak yerleşen adaylarda SAT ≥1410 skoru ek %10 'Diploma Katkı Bursu' sağlar (AP bu burs kapsamında değildir). Uluslararası/yabancı uyruklu öğrenci kabulünde ise SAT ≥1100/1600 (superscore kabul edilmez, son 2 yıl), ACT ≥25/36, IB ≥28/45 veya en az 3 AP dersinden 3+ puan değerlendirilir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "YKS (TYT + AYT) — ÖSYM Merkezi Yerleştirme (Kurum Kodu: 2051)",
+        "modules_or_topics": "SAY: Mühendislik ve Doğa Bilimleri Programları (MDBF — 7 lisans programı) | EA: Sanat ve Sosyal Bilimler Programları (SSBF — 4 lisans programı) ve Yönetim Bilimleri Programları (YBF — 1 lisans programı)",
+        "test_dates": "Her yıl Haziran ayında ÖSYM takviminde uygulanır; tercih dönemi Temmuz sonu – Ağustos başı",
+        "applies_to_programs": "T.C. vatandaşlarının Sabancı Üniversitesi'ndeki 3 fakülte grubuna (12 lisans programı) yerleşimi"
+      },
+      {
+        "exam_name": "ELAE (English Language Assessment Exam — 2. Aşama)",
+        "modules_or_topics": "Sabancı Üniversitesi Diller Okulu tarafından yüz yüze yürütülen iki aşamalı İngilizce yeterlik sınavı (geçme barajı 2. Aşama en az 70 puan; geçerlilik 2 yıl)",
+        "test_dates": "Yeni kayıtlı öğrenciler için Eylül (ör. 2026: 21 Eylül Aşama 1, 22 Eylül Aşama 2); ayrıca Bahar/Yaz geçiş dönemleri",
+        "applies_to_programs": "Tüm %100 İngilizce lisans programları (TGY / Hazırlık muafiyeti)"
+      },
+      {
+        "exam_name": "FDD Ders Muafiyet Sınavları (MATH 101 & IF 100)",
+        "modules_or_topics": "MATH 101 (Calculus I: limit, türev, integral; ≥85/100 → A-/A) ve IF 100 (Python ve bilişimsel düşünme; baraj üstü → A-/A). İngilizce olarak yüz yüze yapılır; dilekçe ile kabul edilir.",
+        "test_dates": "Her akademik yarıyılın başlamasından hemen önceki hafta / ilk hafta (mySU ve fdd.sabanciuniv.edu üzerinden ilan edilir)",
+        "applies_to_programs": "İlgili dersi daha önce almamış tüm yeni lisans öğrencileri (AP Calculus / AP CSP-CSA altyapısı sınava hazırlıkta büyük avantaj sağlar)"
+      }
+    ],
+    "interview_required": "Hayır (YKS merkezi yerleştirme ile alınan tüm fakülte gruplarında mülakat veya özel yetenek sınavı uygulanmaz)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Sabancı Üniversitesi tüm lisans programlarında %100 İngilizce eğitim verir. Resmî TGY (Hazırlık) muafiyet tablosu (sabanciuniv.edu/tr/tgyden-muafiyet-sinavlari): ELAE 2. Aşama en az 70 (geçerlilik 2 yıl) | TOEFL iBT: 21 Ocak 2026 öncesi alınan sınavlarda en az 85 (yeni ölçek 4,5), 21 Ocak 2026 ve sonrası alınan sınavlarda en az 4,5 (2 yıl; 2023-2024 ve öncesi kayıtlılarda 80 - 4 korunur; MyBest Scores KABUL EDİLMEZ) | PTE Akademik en az 71 ve her bölümden en az 67 (2 yıl) | CAE en az C (3 yıl) | CPE en az C (3 yıl) | YDS en az 90 (5 yıl). ÖNEMLİ: IELTS bu resmî tabloda YER ALMAMAKTADIR (kabul edilmez). Dış sınavların 'home edition' ve online versiyonları lisans muafiyetinde kabul edilmez. Türkiye'de yapılan uluslararası yabancı dil sınavlarının ÖSYM yönergesi gereği DEVLET ÜNİVERSİTELERİNE ait binalarda yapılmış olması şarttır.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak TGY (Hazırlık) muafiyeti sağlamaz; yalnızca en az son 3 yılında İngilizcenin anadili olarak konuşulduğu bir ülkede o ülke vatandaşlarının devam ettiği ortaöğretim kurumlarında okuyup oradan mezun olan öğrenciler muaftır. 2026-2027 Bahar dönemi TGY muafiyet belge teslim aralığı: 21 Aralık 2026 – 29 Ocak 2027 (schooloflanguages@sabanciuniv.edu)."
+  },
+  "application_process": {
+    "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve fakülte bazlı tercih; yerleşme sonrası e-Devlet / BannerWeb (bannerweb.sabanciuniv.edu) kayıt işlemleri",
+    "deadlines": [
+      {
+        "round": "YKS Sınav Başvurusu",
+        "date": "Genellikle Şubat – Mart (her yıl ÖSYM kılavuzunda ilan edilir)",
+        "note": "MDBF için SAY, SSBF ve YBF için EA puan türüne uygun TYT + AYT oturumları zorunludur"
+      },
+      {
+        "round": "YKS Sınavı, Tercih ve Yerleştirme",
+        "date": "Haziran sınav; Temmuz sonu – Ağustos başı tercih; Ağustos yerleştirme ilanı",
+        "note": "ÖSYM kurum kodu 2051 altında fakülte grubu ve burs statüsü (Burslu / %50 İndirimli / Ücretli) seçilir"
+      },
+      {
+        "round": "Milli Sporcu Bursu Başvurusu (2026-2027)",
+        "date": "3 Ağustos 2026 saat 10:00'a kadar",
+        "note": "İlk 100.000 şartıyla %100 öğrenim ücreti muafiyeti için ön başvuru"
+      },
+      {
+        "round": "Kesin Kayıt, Diploma Katkı Bursu Bildirimi, ELAE ve FDD Muafiyet Sınavları",
+        "date": "Ağustos sonu – Eylül (ör. 2026 ELAE: 21–22 Eylül; Bahar TGY belge teslimi: 21 Aralık 2026 – 29 Ocak 2027)",
+        "note": "Diploma Katkı Bursu (IB/SAT/Abitur/Fr. Bak./GCE) belgeleri ilk kayıt döneminde sunulmalıdır"
+      }
+    ],
+    "reference_letters_count": "0 (YKS merkezi yerleştirmesinde tavsiye mektubu gerekmez)",
+    "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmesinde niyet mektubu/essay istenmez; 'Geleceğe Söz Ver' ihtiyaç/başarı bursu için ayrı başvuru formu gerekir)",
+    "portfolio_or_maker_supplement": "Yok (Görsel Sanatlar ve Görsel İletişim Tasarımı dahil tüm lisans programlarına merkezi YKS EA puanıyla girilir; özel yetenek sınavı veya portfolyo istenmez)",
+    "required_documents_checklist": [
+      "ÖSYM YKS Sonuç ve Yerleştirme Belgesi (ais.osym.gov.tr / e-Devlet)",
+      "Lise Diploması veya e-Devlet üzerinden alınan mezuniyet belgesi",
+      "T.C. Kimlik Kartı bilgileri ve e-Devlet Nüfus Kayıt Örneği ('Kişi' seçilerek)",
+      "Vesikalık renkli fotoğraf (son 6 ay içinde çekilmiş; BannerWeb'e yüklenir)",
+      "İngilizce muafiyet talebi varsa: Geçerli TOEFL iBT, PTE Academic, CAE, CPE veya YDS resmi sonuç belgesi (Türkiye'de alınan uluslararası sınavlarda devlet üniversitesi sınav merkezi şartı)",
+      "Diploma Katkı Bursu (%10 ek muafiyet) başvurusu varsa (ilk 20.000 indirimli/burssuz adaylar): Resmî IB, Abitur, SAT, Fransız Bakaloryası veya GCE A-Level belgesi",
+      "Varsa AP ENG 101 veya bireysel ders intibak başvurusu için College Board resmi skor raporu",
+      "Yurt kaydı yapılacaksa: E-Devlet Adli Sicil ve Arşiv Kaydı Belgesi (Kurum türü: Resmî, Sabancı Üniversitesi), sağlık raporu ve gerekli yurt belgeleri"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 akademik yılı (ÖSYM yeni girişli lisans ve TGY/Hazırlık): Peşin ödeme esaslı yıllık öğrenim ücreti %10 KDV dahil 2.170.000 TL (taksitli ödeme imkânı vardır; yemek, yurt ve ulaşım dahil değildir). Tüm 3 fakülte grubunda ücret aynıdır.",
+    "annual_tuition_eu": "2026-2027 T.C. vatandaşları için %10 KDV dahil 2.170.000 TL; uluslararası/yurtdışından öğrenci kontenjanı USD tarifesi bu turda ayrı tekil sayfada doğrulanamadı (UNVERIFIED).",
+    "estimated_annual_living_cost": "2026-2027 resmî yurt ücretleri (9 aylık kişi başı, KDV dahil): 4 Kişilik Study Oda 229.650 TL | 3 Kişilik Oda 267.500 TL | 4 Kişilik Oda 305.300 TL | 2 Kişilik Oda 380.950 TL (tek seferlik yurt depozitosu 34.000 TL; yurt burslular muaftır). Yemek, kitap, ulaşım ve kişisel giderler buna eklenmelidir (güncel kesin yıllık yemek/yaşam toplamı UNVERIFIED).",
+    "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Üstün Başarı Sakıp Sabancı Bursu (YKS İlk 100)",
+        "coverage": "%100 öğrenim ücreti muafiyeti + 9 ay boyunca ayda 30.000 TL nakit ödeme + 2 kişilik odada ücretsiz yurt (yurtta kalmayana Güz ve Bahar dönemleri için cari yurt ücretinin 2/3'ü dönemlik nakit ödeme)",
+        "criteria": "Herhangi bir program grubuna 'Genel' kontenjandan tam burslu yerleşip yerleştiği puan türünde (SAY/EA) YKS ilk 100 içinde olmak",
+        "deadline": "YKS yerleştirmesiyle otomatik tanımlanır"
+      },
+      {
+        "name": "Üstün Başarı Sakıp Sabancı Bursu (YKS İlk 101–1.000)",
+        "coverage": "%100 öğrenim ücreti muafiyeti + 9 ay boyunca ayda 21.500 TL nakit ödeme + 2 kişilik odada ücretsiz yurt (yurtta kalmayana Güz ve Bahar dönemleri için cari yurt ücretinin 2/3'ü dönemlik nakit ödeme)",
+        "criteria": "Herhangi bir program grubuna 'Genel' kontenjandan tam burslu yerleşip yerleştiği puan türünde (SAY/EA) YKS 101–1.000 aralığında olmak",
+        "deadline": "YKS yerleştirmesiyle otomatik tanımlanır"
+      },
+      {
+        "name": "Onur Bursu (Tam Burslu — Genel Kontenjan, İlk 1.000 Dışı)",
+        "coverage": "%100 öğrenim ücreti muafiyeti + 4 kişilik odada ücretsiz yurt (yurtta kalmayana Güz ve Bahar dönemleri için cari yurt ücretinin 2/3'ü dönemlik nakit ödeme)",
+        "criteria": "Herhangi bir program grubuna 'Genel' kontenjandan tam burslu yerleşip Üstün Başarı Sakıp Sabancı Bursu almamış olmak",
+        "deadline": "YKS yerleştirmesiyle otomatik tanımlanır"
+      },
+      {
+        "name": "Yarım Burs (%50 İndirim)",
+        "coverage": "Yıllık öğrenim ücretinin %50'sinden muafiyet (2026-2027 için ~1.085.000 TL net öğrenim ücreti; yurt ve yemek dahil değildir)",
+        "criteria": "ÖSYM'de %50 indirimli kontenjandan yerleşmek (%25 burs dilimi ÖSYM kılavuzunda yoktur)",
+        "deadline": "YKS yerleştirmesiyle otomatik tanımlanır"
+      },
+      {
+        "name": "Diploma Katkı Bursu (Ek %10 Muafiyet)",
+        "coverage": "İndirimli (%50) veya burssuz öğrenim ücretine ek %10 muafiyet (ör. %50 bursluda toplam %60 muafiyet)",
+        "criteria": "YKS ilk 20.000 içinde indirimli/burssuz yerleşmek ve ilk kayıt döneminde IB ≥34, Abitur ≤2, SAT ≥1410, Fransız Bakaloryası ≥16 veya GCE A-Level (3 dersten en az AAB) belgelemek (AP bu listede YOKTUR)",
+        "deadline": "İlk kayıt dönemi"
+      },
+      {
+        "name": "Geleceğe Söz Ver Burs Programı",
+        "coverage": "Öğrenim ücreti muafiyeti + yurtlarda ücretsiz konaklama + her yıl 9 ay yemek, ulaşım, kitap ve benzeri giderler için aylık nakit destek (Sabancı Üniversitesi / gelecegesozver.sabanciuniv.edu)",
+        "criteria": "T.C. vatandaşı, kısıtlı maddi imkân, ilgili puan türünde üst YKS başarı dilimi (güncel duyurularda ilk 10.000 / önceki dönemlerde ilk 20.000 bandı; kesin 2026 şartı gelecegesozver.sabanciuniv.edu'dan kontrol edilmelidir) ve disiplin cezası almamış olmak",
+        "deadline": "Her yıl YKS tercih/yerleştirme takviminde ayrı başvuru"
+      },
+      {
+        "name": "Milli Sporcu Bursu / Şehit-Gazi Bursu",
+        "coverage": "Milli Sporcu: %100 öğrenim ücreti muafiyeti | Şehit Eş ve Çocukları ile Gazi ve Gazi Eş ve Çocukları: %100 öğrenim ücreti + 4 kişilik odada yurt muafiyeti",
+        "criteria": "Milli Sporcu için son 4 yılda uluslararası başarı belgesi ve YKS ilk 100.000 içinde yerleşme (2026-2027 başvuruları 3 Ağustos 2026'da kapandı); Şehit-Gazi için ilgili ÖSYM kontenjanından yerleşme",
+        "deadline": "Milli Sporcu: Ağustos başı (ön başvuru); Şehit-Gazi: ÖSYM yerleştirmesi"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Program Seçme Özgürlüğü ve tüm programların %100 İngilizce olması nedeniyle yurt içi/yurt dışı yüksek lisans ve disiplinlerarası geçişler güçlüdür. 12 lisans programının tamamında Çift Anadal (ÇAP) mümkündür (MDBF ÇAP için SAY ilk 300.000 şartı vardır); ayrıca Enerji, Fizik, Matematik, Kimya (MDBF), Felsefe, Sanat Kuramı ve Eleştirisi, Toplumsal Cinsiyet Çalışmaları, Karar ve Davranış, Uyuşmazlık Analizi ve Çözümü (SSBF), Finans, Girişimcilik ve İş Analitiği (YBF) alanlarında yandal (minor) sunulur.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü: Bilgisayar Bilimi ve Mühendisliği (QS 2026 CS #351-400) ve MDBF-SSBF-YBF ortak yürütülen yeni disiplinlerarası Veri Bilimi ve Analitiği lisans programı MDBF (SAY) girişiyle ek sınavsız seçilir. 2026 YKS: Burslu 5.121, %50 İndirimli 57.775.",
+    "core_engineering": "Çok güçlü: Elektronik (QS 2026 EEE #251-300), Endüstri, Mekatronik (QS 2026 Mechanical #351-400) ve Malzeme Bilimi ve Nanomühendislik (QS 2026 #351-400) MDBF (SAY) çatısı altında sunulur. Bağımsız İnşaat, Makine (saf), Havacılık veya Kimya Mühendisliği lisans programı yoktur (Mekatronik makine-elektronik-kontrolü birleştirir).",
+    "design_3d_modeling": "Sabancı Üniversitesi'nde bağımsız Mimarlık veya Endüstriyel/Ürün Tasarımı lisans programı YOKTUR. En yakın alternatif SSBF'deki Görsel Sanatlar ve Görsel İletişim Tasarımı (dijital medya, etkileşim, ses, 3B tasarım unsurları içerir; EA, özel yetenek sınavsız/portfolyosuz) programıdır.",
+    "biomedical_bioeng": "Güçlü: MDBF bünyesindeki bütünleşik Moleküler Biyoloji, Genetik ve Biyomühendislik programı doğrudan biyomühendislik odağını kapsar (QS 2026 Biological Sciences #651-700). Elektronik veya Malzeme Bilimi ile ÇAP yapılabilir.",
+    "molecular_compbio": "Bağımsız Fizik, Kimya, Matematik veya Biyoinformatik lisans programı YOKTUR (Matematik, Fizik ve Kimya yalnızca yandal olarak sunulur). Moleküler biyoloji, genetik ve biyoinformatik konuları bütünleşik Moleküler Biyoloji, Genetik ve Biyomühendislik (MDBF) lisans programı kapsamında işlenir.",
+    "medicine_health": null,
+    "econ_business_finance": "Çok güçlü: SSBF'de Ekonomi (QS 2026 #351-400; EA 2026 Burslu 441, %50 İndirimli 92.169) ve YBF'de AACSB akreditasyonlu Yönetim Bilimleri (QS 2026 Business & Management #251-300; Accounting & Finance #301-375; EA 2026 Burslu 284, %50 İndirimli 58.619). Finans, İş Analitiği ve Girişimcilik yandalları mevcuttur.",
+    "law_ir_politics": "Sabancı Üniversitesi'nde Hukuk Fakültesi YOKTUR. Siyaset ve uluslararası ilişkiler alanında SSBF bünyesinde Siyaset Bilimi ve Uluslararası İlişkiler (QS 2026 #251-300; EA 2026 Burslu 441, %50 İndirimli 92.169) sunulur (eski ayrı Siyaset Bilimi ve Uluslararası Çalışmalar 2020-2021'de birleştirilmiştir).",
+    "psychology_cogsci": "Güçlü: SSBF bünyesinde Psikoloji (deneysel ve sosyal psikoloji odaklı; EA 2026 Burslu 441, %50 İndirimli 92.169) sunulur; bağımsız Bilişsel Bilim veya Sinirbilim lisans programı yoktur ('Karar ve Davranış' yandalı mevcuttur).",
+    "humanities_arts_media": "SSBF altında Görsel Sanatlar ve Görsel İletişim Tasarımı (EA, portfolyosuz) lisans programı bulunur. Bağımsız Tarih, Edebiyat, Felsefe veya Sinema-TV lisans programı YOKTUR (Felsefe, Sanat Kuramı ve Eleştirisi ile Toplumsal Cinsiyet Çalışmaları yandal olarak sunulur)."
+  },
+  "general_notes": {
+    "advantages": [
+      "Türkiye'de 'Program Seçme Özgürlüğü' sunan öncü model: Adaylar 1. sınıfı tamamlayarak 12 lisans programı arasından ek sınavsız diploma alanını seçer (bölüm yerine fakülteye giriş; MDBF dışı fakülteden MDBF'ye geçişte SAY ilk 300.000 şartı vardır)",
+      "Çok yüksek esneklikte ÇAP ve yandal imkânı: 12 programın tamamı ÇAP'a açıktır; Veri Bilimi ve Analitiği gibi disiplinlerarası yeni nesil programlar ve AACSB akreditasyonlu Yönetim Bilimleri bulunur",
+      "Üstün Başarı Sakıp Sabancı Bursu: YKS ilk 100 için %100 muafiyet + 9 ay ayda 30.000 TL nakit + 2 kişilik yurt; ilk 101–1.000 için %100 muafiyet + 9 ay ayda 21.500 TL + 2 kişilik yurt; diğer tam burslulara Onur Bursu (4 kişilik yurt)",
+      "Güçlü QS 2026 ivmesi: Genel #404 (bir yılda #516'dan yükseliş, Türkiye 5.'si); Engineering & Technology #266; EEE, Business & Management ve Politics & IR #251-300",
+      "Tüm lisans programlarında %100 İngilizce eğitim ve 3.000+ yatak kapasiteli kampüs içi yurt (öğrencilerin ~%62'si kampüste konaklama imkânından faydalanır)",
+      "Görsel Sanatlar ve Görsel İletişim Tasarımı dahil hiçbir lisans programında özel yetenek sınavı veya portfolyo şartı yoktur"
+    ],
+    "risks_and_traps": [
+      "Yüksek öğrenim ve yaşam maliyeti: 2026-2027 ücreti %10 KDV dahil 2.170.000 TL (yemek/yurt/ulaşım hariç); %50 indirimli yerleşmede yıllık ~1.085.000 TL + 229.650–380.950 TL yurt maliyeti doğar ve ÖSYM'de %25 burs dilimi YOKTUR",
+      "AP dersleri için merkezi, otomatik bir 1. sınıf kredi/muafiyet tablosu (MATH 101/102, NS 101/102, CS 201, ECON vb.) kamuya açık değildir; ayrıca Diploma Katkı Bursu (%10 ek muafiyet) IB/SAT/Abitur/Fransız Bakaloryası/GCE A-Level kabul ederken AP'yi KAPSAMAZ",
+      "IELTS, Sabancı Üniversitesi'nin resmî TGY muafiyet tablosunda YER ALMAMAKTADIR; ayrıca İngilizce eğitim veren özel Türk liselerinden mezun olmak da hazırlık muafiyeti sağlamaz ve Türkiye'de alınan TOEFL iBT / PTE Academic sınavlarının devlet üniversitesi binalarında yapılması zorunludur (Home Edition/online ve MyBest Scores kabul edilmez)",
+      "2026 YKS'de MDBF Burslu taban sırası 2.093'ten 5.121'e gerilemiş, MDBF Ücretli (245 kont.) dolmamıştır; tek yıllık sıralamaya göre değil çok yıllık eğilime göre tercih yapılmalıdır",
+      "Tıp, Diş Hekimliği, Eczacılık, Hukuk, Mimarlık, Endüstriyel Tasarım ve bağımsız Matematik/Fizik/Kimya/Tarih/Edebiyat lisans programları Sabancı Üniversitesi'nde mevcut değildir"
+    ],
+    "rk_l11_l12_course_advice": "Sabancı Üniversitesi hedefleyen ve yurt dışı seçeneklerini de açık tutmak isteyen bir aday için L11–L12 planı üç eksende kurulmalıdır: (1) YKS odaklı çekirdek: MDBF (CS, Veri Bilimi, Elektronik, Endüstri, Mekatronik, Malzeme, MBG-Biyomühendislik) için SAY (AYT Matematik + Fen), SSBF (Ekonomi, Psikoloji, Siyaset Bilimi-Uİ, Görsel Sanatlar) ve YBF (Yönetim Bilimleri) için EA (AYT Matematik + Edebiyat/Sosyal-1). Not: SSBF veya YBF'den girip sonradan MDBF programına geçmek isteyenlerin mutlaka SAY puan türünde ilk 300.000 içinde yer alması gerekir! (2) AP ve FDD muafiyet dengesi: Sabancı'da otomatik AP 4/5 kredi tablosu yerine dönem başı FDD muafiyet sınavları (MATH 101 ve IF 100) geçerlidir; AP Calculus BC (veya AB) ve AP Computer Science A/Principles almak hem yurt dışı başvurularını güçlendirir hem de bu sınavlardan A-/A ile muaf olma şansını artırır. YKS ilk 20.000 içinde indirimli yerleşim olasılığında AP yerine SAT ≥1410 almak ek %10 Diploma Katkı Bursu sağlayabilir. (3) İngilizce stratejisi: IELTS Sabancı muafiyetinde geçersizdir; hazırlıktan muaf olmak için doğrudan ELAE'ye hazırlanılmalı veya Türkiye'de devlet üniversitesi sınav merkezinden TOEFL iBT (yeni ölçek ≥4,5 / eski ≥85) ya da PTE Academic (≥71, her bölüm ≥67) alınmalıdır."
+  },
+  "verification_gaps": [
+    "Sabancı Üniversitesi'nin kamuya açık web sayfalarında (sabanciuniv.edu, fdd.sabanciuniv.edu, sl.sabanciuniv.edu) MATH 101/102, NS 101/102, CS 201, ECON gibi 1. sınıf dersleri için 4/5 puanlı merkezi bir AP muafiyet/kredi tablosu bulunamadı; AP Calculus AB ve AP Seminar/Research politikaları UNVERIFIED olarak bırakıldı (AP English Lang/Lit 3+ ile ENG 101 muafiyeti ve FDD MATH 101 / IF 100 muafiyet sınavları ise doğrulandı; kayıt öncesi Öğrenci Kaynakları ve FDD'den güncel teyit önerilir)",
+    "2026 YKS taban puan/sıralama ve kontenjan verileri arama indekslerindeki YÖK Atlas/ÖSYM yansımalarından derlendi (yokatlas.yok.gov.tr doğrudan istekte HTTP 418 döndürdü); kesin 9 haneli ÖSYM program kodları (kurum kodu 2051 doğrulandı) ve son rakamlar ÖSYM Tablo 4 / YÖK Atlas canlı sayfasından teyit edilmelidir",
+    "Yurtdışından öğrenci (uluslararası) kontenjanı 2026-2027 yıllık USD öğrenim ücreti ve kampüs yemek/kişisel yaşam gideri toplamı bu turda tekil resmî sayfadan doğrulanamadı",
+    "topuniversities.com doğrudan erişimde HTTP 403 döndürdü; QS 2026 genel (#404) ve Subject (#266 vb.) sıralamaları Sabancı Üniversitesi / gazeteSU resmî duyuru özetlerinden doğrulandı",
+    "'Geleceğe Söz Ver' burs programının 2026-2027 kesin YKS sıralama barajı (arama özetlerinde güncel ilk 10.000 ve önceki dönem ilk 20.000 olarak geçtiği görüldü) gelecegesozver.sabanciuniv.edu başvuru kılavuzundan teyit edilmelidir",
+    "AP English Language/Literature (3+) ile ENG 101 muafiyet şartının 2026-2027 akademik yılı için güncel olarak aktif olup olmadığı Diller Okulu'ndan (schooloflanguages@sabanciuniv.edu) teyit edilmelidir"
+  ],
+  "source_urls": [
+    "https://www.sabanciuniv.edu/tr",
+    "https://www.sabanciuniv.edu/tr/program-secme-ozgurlugu",
+    "https://www.sabanciuniv.edu/tr/cift-anadal",
+    "https://www.sabanciuniv.edu/tr/lisans-programlari-burs-ve-ucretleri",
+    "https://www.sabanciuniv.edu/tr/akademik/universiteye-kayit-burslar-ve-ucretler/burslar-ve-ucretler",
+    "https://www.sabanciuniv.edu/tr/akademik/universiteye-kayit-burslar-ve-ucretler/kayit-islemleri",
+    "https://www.sabanciuniv.edu/tr/tgyden-muafiyet-sinavlari",
+    "https://www.sabanciuniv.edu/tr/elae-sinav-duyurulari",
+    "https://www.sabanciuniv.edu/tr/yurtlar",
+    "https://www.sabanciuniv.edu/tr/lisans-adaylari",
+    "https://iro.sabanciuniv.edu/tr/tum-lisans-bolumleri",
+    "https://fens.sabanciuniv.edu/tr",
+    "https://fass.sabanciuniv.edu/tr",
+    "https://fass.sabanciuniv.edu/tr/lisans-programlari",
+    "https://sbs.sabanciuniv.edu/tr",
+    "https://sl.sabanciuniv.edu/tr",
+    "https://sl.sabanciuniv.edu/tr/elae",
+    "https://fdd.sabanciuniv.edu/tr",
+    "https://dorm.sabanciuniv.edu/tr",
+    "https://gelecegesozver.sabanciuniv.edu/tr",
+    "https://gazetesu.sabanciuniv.edu/tr",
+    "https://cs.sabanciuniv.edu/en",
+    "https://fens.sabanciuniv.edu/tr/dsa",
+    "https://ee.sabanciuniv.edu/en",
+    "https://ie.sabanciuniv.edu/en",
+    "https://me.sabanciuniv.edu/en",
+    "https://mat.sabanciuniv.edu/en",
+    "https://bio.sabanciuniv.edu/en",
+    "https://econ.sabanciuniv.edu/en",
+    "https://pols.sabanciuniv.edu/en",
+    "https://psy.sabanciuniv.edu/en",
+    "https://www.sabanciuniv.edu/tr/gorsel-sanatlar-ve-gorsel-iletisim-tasarimi-lisans-programi"
+  ],
+  "verified_date": "2026-12-21"
+}

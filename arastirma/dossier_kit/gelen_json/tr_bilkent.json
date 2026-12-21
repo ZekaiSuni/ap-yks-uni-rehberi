@@ -1,0 +1,545 @@
+{
+  "id": "tr_bilkent",
+  "university_name": "Bilkent Üniversitesi",
+  "country": "Türkiye",
+  "region": "TR",
+  "official_domain": "bilkent.edu.tr",
+  "academic_year_checked": "2026-2027 akademik yılı (2026 ve 2025 YKS yerleştirme verileri, 2026-2027 öğrenim/yurt ücretleri, Kapsamlı Burs tutarları ve güncel PAE/İngilizce muafiyet kuralları; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#415 dünya (QS World University Rankings 2026; üçüncü taraf dizin yansıması üzerinden görüldü, doğrudan topuniversities.com tekil sayfası bu turda açılamadı)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (QS 2026 World University Rankings by Subject kesin sıralama rakamları bu turda doğrudan tekil sayfadan doğrulanamadı; Bilkent resmî duyurularındaki QS Subject alan aralıkları: Electrical Engineering 151-200, Mechanical & Industrial Engineering 201-250, Computer Science & Information Systems 251-300)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Bilgisayar Mühendisliği (Computer Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 533,06 / 2.646. sıra | %50 İndirimli 508,97 / 13.539. sıra | Ücretli 418,75 / 95.508. sıra (kontenjan: Ücretli 80; Tam ve %50 kontenjanları YÖK Atlas'tan teyit edilmelidir)",
+        "2025 YKS karşılaştırması: Tam Burslu 543,70 / 299. sıra | %50 İndirimli 514,34 / 5.731. sıra | Ücretli 444,87 / 50.844. sıra",
+        "Eğitim dili %100 İngilizce: Hazırlık muafiyeti için Bilkent PAE (en az C), TOEFL iBT 87 (ETS kodu: 0620) veya IELTS Academic 6.5 (her alt bölüm en az 5.5) gerekir; aksi hâlde İngilizce Hazırlık Programı uygulanır"
+      ],
+      "official_program_url": "https://w3.cs.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Elektrik ve Elektronik Mühendisliği (Electrical and Electronics Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 547,57 / 288. sıra | %50 İndirimli 522,95 / 6.060. sıra | Ücretli 470,72 / 44.296. sıra",
+        "2025 YKS karşılaştırması: Tam Burslu 542,69 / 373. sıra | %50 İndirimli 520,62 / 3.921. sıra | Ücretli 475,71 / 25.244. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://ee.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Makine Mühendisliği (Mechanical Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 532,96 / 2.669. sıra (kont. 28) | %50 İndirimli 502,18 / 18.082. sıra (kont. 22) | Ücretli 443,85 / 69.657. sıra (kont. 50)",
+        "2025 YKS karşılaştırması: Tam Burslu 527,65 / 2.358. sıra | %50 İndirimli 504,34 / 9.219. sıra | Ücretli 425,66 / 69.953. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://me.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Endüstri Mühendisliği (Industrial Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 529,41 / 3.686. sıra (kont. 45) | %50 İndirimli 501,71 / 18.414. sıra (kont. 35) | Ücretli 444,67 / 68.839. sıra (kont. 80)",
+        "2025 YKS karşılaştırması: Tam Burslu 528,59 / 2.189. sıra | %50 İndirimli 507,83 / 7.846. sıra | Ücretli 434,49 / 60.830. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://w3.ie.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Mimarlık (Architecture) — Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Arch.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (özel yetenek sınavı veya portfolyo şartı yoktur)",
+        "2026 YKS: Tam Burslu 489,16 / 28.108. sıra (kont. 8) | %50 İndirimli 442,52 / 70.893. sıra (kont. 8) | Ücretli 362,96 / 168.713. sıra (kont. 42)",
+        "2025 YKS karşılaştırması: Tam Burslu 490,55 / 15.834. sıra | %50 İndirimli 431,48 / 63.897. sıra | Ücretli 367,80 / 143.062. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://arch.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "İç Mimarlık ve Çevre Tasarımı (Interior Architecture and Environmental Design) — Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.F.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (özel yetenek sınavı veya portfolyo şartı yoktur)",
+        "2026 YKS: Tam Burslu 446,47 / 6.058. sıra (kont. 12) | %50 İndirimli 349,08 / 151.192. sıra (kont. 22) | Ücretli 259,65 / 680.164. sıra (kont. 58)",
+        "2025 YKS karşılaştırması: Tam Burslu 428,64 / 8.697. sıra | %50 İndirimli 348,93 / 128.417. sıra | Ücretli 273,01 / 564.044. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://iaed.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Grafik Tasarımı (Graphic Design) — Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.F.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (geleneksel yetenek sınavı yerine merkezi YKS EA uygulanır)",
+        "2026 YKS: Tam Burslu 453,07 / 4.756. sıra (kont. 4) | %50 İndirimli 287,20 / 449.276. sıra | Ücretli: UNVERIFIED (2026 kılavuz kontenjan/sonuç verisi ayrıca teyit edilmelidir)",
+        "2025 YKS karşılaştırması: Tam Burslu 454,31 / 2.951. sıra | %50 İndirimli 245,47 / 859.567. sıra | Ücretli 248,29 / 826.695. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://gra.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Moleküler Biyoloji ve Genetik (Molecular Biology and Genetics) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 527,21 / 4.402. sıra | %50 İndirimli 451,28 / 62.489. sıra | Ücretli 393,84 / 124.653. sıra",
+        "2025 YKS karşılaştırması: Tam Burslu 509,80 / 7.158. sıra | %50 İndirimli 421,87 / 73.975. sıra | Ücretli 367,89 / 142.925. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://mbg.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Fizik (Physics) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 519,70 / 7.517. sıra | %50 İndirimli 465,08 / 49.417. sıra | Ücretli 338,95 / 212.841. sıra",
+        "2025 YKS karşılaştırması: Tam Burslu 522,39 / 3.490. sıra | %50 İndirimli 455,32 / 41.357. sıra | Ücretli 332,10 / 212.740. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://physics.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Matematik (Mathematics) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 495,71 / 22.913. sıra | %50 İndirimli 464,22 / 50.199. sıra | Ücretli 332,08 / 227.573. sıra",
+        "2025 YKS karşılaştırması: Tam Burslu 514,15 / 5.805. sıra | %50 İndirimli 412,41 / 84.480. sıra | Ücretli 325,13 / 230.228. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://math.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Kimya (Chemistry) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 472,44 / 42.670. sıra (kont. 20) | %50 İndirimli 429,00 / 84.542. sıra (kont. 5) | Ücretli 369,60 / 158.367. sıra (kont. 10)",
+        "2025 YKS karşılaştırması: Tam Burslu 476,89 / 24.378. sıra | %50 İndirimli 438,69 / 56.724. sıra | Ücretli 345,10 / 183.935. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://chem.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "İktisat (Economics) — İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 508,88 / 432. sıra (kont. 20) | %50 İndirimli 387,41 / 63.283. sıra (kont. 72) | Ücretli 311,26 / 301.072. sıra (kont. 38)",
+        "2025 YKS karşılaştırması: Tam Burslu 503,60 / 387. sıra | %50 İndirimli 414,43 / 16.869. sıra | Ücretli 336,51 / 168.442. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://econ.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "İşletme (Management) — İşletme Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 504,74 / 529. sıra (kont. 25) | %50 İndirimli 433,66 / 10.414. sıra (kont. 50) | Ücretli 324,60 / 237.779. sıra (kont. 94)",
+        "2025 YKS karşılaştırması: Tam Burslu 492,63 / 657. sıra | %50 İndirimli 430,31 / 8.027. sıra | Ücretli 333,36 / 179.814. sıra",
+        "Eğitim dili %100 İngilizce (AACSB akreditasyonlu İşletme Fakültesi): Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://www.man.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Hukuk (Law) — Hukuk Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "LL.B.",
+      "duration_years": 4,
+      "language": "Türkçe (%60) / İngilizce (%40 — resmî fakülte müfredat dağılımı; ÖSYM kılavuzunda en az %30 İngilizce olarak sınıflandırılır)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 514,09 / 318. sıra (kont. 16) | %50 İndirimli 471,40 / 2.352. sıra (kont. 7) | Ücretli 378,33 / 80.385. sıra (kont. 86)",
+        "2025 YKS karşılaştırması: Tam Burslu 504,02 / 376. sıra | %50 İndirimli 471,42 / 1.548. sıra | Ücretli 369,36 / 78.263. sıra",
+        "İngilizce yeterlik zorunludur: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://www.law.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Uluslararası İlişkiler (International Relations) — İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 481,41 / 1.621. sıra (kont. 20) | %50 İndirimli 360,74 / 119.400. sıra (kont. 78) | Ücretli 299,47 / 367.754. sıra (kont. 38)",
+        "2025 YKS karşılaştırması: Tam Burslu 481,65 / 1.050. sıra | %50 İndirimli 371,54 / 73.786. sıra | Ücretli 307,09 / 304.185. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://ir.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Siyaset Bilimi ve Kamu Yönetimi (Political Science and Public Administration) — İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 479,34 / 1.749. sıra (kont. 20) | %50 İndirimli 336,27 / 192.155. sıra (kont. 90) | Ücretli 286,58 / 453.670. sıra (kont. 26)",
+        "2025 YKS karşılaştırması: Tam Burslu 466,72 / 1.852. sıra | %50 İndirimli 322,35 / 183.698. sıra | Ücretli 282,19 / 482.043. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://pols.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psikoloji (Psychology) — İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 492,48 / 996. sıra (kont. 11) | %50 İndirimli 393,53 / 52.867. sıra (kont. 27) | Ücretli 304,26 / 339.460. sıra (kont. 37)",
+        "2025 YKS karşılaştırması: Tam Burslu 497,61 / 522. sıra | %50 İndirimli 400,30 / 29.670. sıra | Ücretli 324,43 / 216.208. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://psy.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "İletişim ve Tasarımı (Communication and Design) — Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 476,47 / 449. sıra (kont. 9) | %50 İndirimli 324,29 / 161.375. sıra (kont. 48) | Ücretli 257,73 / 575.503. sıra (kont. 11)",
+        "2025 YKS karşılaştırması: Tam Burslu 463,00 / 389. sıra | %50 İndirimli 330,09 / 108.621. sıra | Ücretli 282,90 / 361.613. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://comd.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "İngilizce, Fransızca Mütercim ve Tercümanlık (Translation and Interpretation) — İnsani Bilimler ve Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce / Fransızca / Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 517,17 / 595. sıra | %50 İndirimli 398,12 / 23.036. sıra | Ücretli: Dolmadı",
+        "2025 YKS karşılaştırması: Tam Burslu 507,63 / 680. sıra | %50 İndirimli ~400,58 / 21.374. sıra | Ücretli ~325,84 / 54.453. sıra",
+        "İngilizce yeterlik zorunludur: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://trin.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "İngiliz Dili ve Edebiyatı (English Language and Literature) — İnsani Bilimler ve Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 512,43 / 813. sıra | %50 İndirimli 370,88 / 34.208. sıra | Ücretli: UNVERIFIED (kontenjan/doluluk durumu YÖK Atlas'tan teyit edilmelidir)",
+        "2025 YKS karşılaştırması: Tam Burslu 501,56 / 946. sıra | %50 İndirimli ~381,90 / 29.122. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://elit.bilkent.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Amerikan Kültürü ve Edebiyatı (American Culture and Literature) — İnsani Bilimler ve Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+        "2026 YKS: Tam Burslu 497,26 / 1.724. sıra | %50 İndirimli 337,12 / 48.659. sıra | Ücretli: UNVERIFIED (kontenjan/doluluk durumu YÖK Atlas'tan teyit edilmelidir)",
+        "2025 YKS karşılaştırması: Tam Burslu ~489,56 / 1.642. sıra | %50 İndirimli ~345,19 / 45.290. sıra",
+        "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+      ],
+      "official_program_url": "https://amer.bilkent.edu.tr/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "false (T.C. vatandaşları için lise diploması veya AP/SAT/IB ile doğrudan sınavsız kayıt yoktur; ÖSYM YKS merkezi yerleştirmesi zorunludur)",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "Yalnızca İngilizce yeterliği (Bilkent PAE veya onaylı dış sınav) sağlanamazsa azami 2 yıl süreli İngilizce Hazırlık Programı zorunludur; akademik foundation yoktur",
+    "minimum_gpa_percent": null,
+    "details": "T.C. vatandaşları (İngilizce eğitim veren özel Türk liselerinden mezun adaylar dahil) İhsan Doğramacı Bilkent Üniversitesi lisans programlarına yalnızca ÖSYM YKS (TYT + AYT/YDT) merkezi yerleştirmesi ve OBP katkısıyla yerleşebilir (Güzel Sanatlar Fakültesi bünyesindeki bazı performans/sanat bölümlerinde özel yetenek sınavı uygulanabilir; ancak bu dosyada listelenen tüm 21 program merkezi YKS ile alır). Lise diploma notu için ayrı bir taban baraj yoktur. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission — T.C. vatandaşları için YKS kabulünde AP skorları kullanılmaz. Ayrıca Bilkent Üniversitesi'nin kamuya açık resmî web sayfalarında merkezi bir AP 1. sınıf ders muafiyeti / kredi dönüşüm tablosu yayımlanmamaktadır.",
+    "min_ap_count": "YKS kabulünde AP şartı yok (0 AP)",
+    "min_ap_scores": "UNVERIFIED (bilkent.edu.tr üzerinde kamuya açık resmî AP muafiyet puan tablosu bulunmamaktadır)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "YKS kabulünde hiçbir AP dersi yerleştirme puanına doğrudan eklenmez",
+      "bilkent.edu.tr üzerinde AP Seminar veya AP Research dersleri için yayımlanmış merkezi bir kredi/muafiyet kuralı bulunmamaktadır"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "ÖNEMLİ DOĞRULAMA NOTU (UNVERIFIED): Bilkent Üniversitesi'nin kamuya açık resmî kaynaklarında (bilkent.edu.tr, w3.bilkent.edu.tr, catalog.bilkent.edu.tr) MATH 101/102, PHYS 101/102, CS 101, CHEM, MBG veya ECON gibi 1. sınıf dersleri için merkezi, üniversite geneli bir AP (Advanced Placement) muafiyet / kredi transfer tablosu yayımlanmamaktadır. Bilkent Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği'ndeki ders transfer/muafiyet hükümleri esas olarak daha önce yükseköğretim kurumlarında alınmış dersler için düzenlenmiştir. Resmî yönergelerde IB diploması ise yalnızca Üniversite İçi Bölümler Arası Geçiş Yönergesi bağlamında (hazırlıktan muafiyet + Mühendislik ve Hukuk için en az 32, diğer fakülteler için en az 30 diploma notu) yer almaktadır. Olası bölüm bazlı AP değerlendirmesi veya güncel fakülte kurulu kararları için doğrudan Bilkent Öğrenci İşleri Müdürlüğü (oim@bilkent.edu.tr) ve ilgili bölüm sekreterliğinden yazılı teyit alınmalıdır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde SAT/ACT geçerli değildir. SAT ve benzeri uluslararası sınavlar yalnızca uluslararası/yabancı uyruklu öğrenci kabul kanalları kapsamında değerlendirilir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "YKS (TYT + AYT / YDT) — ÖSYM Merkezi Yerleştirme",
+        "modules_or_topics": "SAY (Bilgisayar, EE, Makine, Endüstri, Mimarlık, MBG, Fizik, Matematik, Kimya): TYT + AYT Matematik/Fen; EA (İktisat, İşletme, Hukuk, Uİ, Siyaset Bilimi, Psikoloji, İç Mimarlık, Grafik Tasarımı): TYT + AYT Matematik/Edebiyat/Sosyal-1; SÖZ (İletişim ve Tasarımı): TYT + AYT Edebiyat/Sosyal-1/Sosyal-2; DİL (Mütercim-Tercümanlık, İngiliz Dili ve Edebiyatı, Amerikan Kültürü): TYT + YDT",
+        "test_dates": "Her yıl Haziran ayında ÖSYM takvimine göre uygulanır; tercih dönemi Temmuz sonu – Ağustos başı",
+        "applies_to_programs": "Bu dosyada yer alan tüm 21 Bilkent lisans programına T.C. vatandaşlarının yerleşimi"
+      },
+      {
+        "exam_name": "Bilkent PAE (Proficiency in Academic English)",
+        "modules_or_topics": "İki aşamalı akademik İngilizce yeterlik ve seviye tespit sınavı: 1. Aşama dilbilgisi ve kelime bilgisi; 2. Aşama okuma, dinleme, yazma ve konuşma becerileri (geçme notu: en az C)",
+        "test_dates": "Akademik yıl başında (Eylül) yeni kayıtlı öğrenciler için ve yıl içi ilan edilen dönemlerde",
+        "applies_to_programs": "Tüm lisans programları (İngilizce Hazırlık Programı'ndan muafiyet için)"
+      }
+    ],
+    "interview_required": "Hayır (bu dosyada listelenen tüm 21 merkezi YKS lisans programında mülakat veya yetenek sınavı uygulanmaz)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İngilizce Hazırlık Programı'ndan muafiyet için: (1) Bilkent PAE sınavından en az C notu almak; veya (2) TOEFL iBT en az 87 toplam puan (ETS tarafından doğrudan Bilkent'e — kurum kodu: 0620 — gönderilmelidir); veya (3) IELTS Academic genel en az 6.5 ve her alt bölümden (Dinleme, Okuma, Yazma, Konuşma) en az 5.5 (doğrudan sınav merkezinden gönderilmelidir). Akademik kataloglarda ve eski/çeşitli yönergelerde Cambridge FCE/CAE/CPE belgeleri de referans olarak geçebilmekle birlikte, güncel kabul edilen sınavlar/puanlar ve onaylı sınav merkezleri listesi için İngilizce Hazırlık Programı (prep.bilkent.edu.tr) duyurusu esas alınmalıdır. KRİTİK KURAL: Dış sınav sonuçları son 2 yıl geçerlidir; elden teslim kabul edilmez; dış sınava girecek adayların sınav tarihinden en az 21 gün önce Hazırlık Programı sistemine belgelerini yükleyip onay almaları ve yalnızca Bilkent onaylı merkezlerde sınava girmeleri şartı uygulanmaktadır.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "Hukuk Fakültesi lisans müfredatında derslerin yaklaşık %60'ı Türkçe, %40'ı İngilizce yürütülür; diğer listelenen lisans programlarında eğitim dili İngilizcedir (Mütercim-Tercümanlık İngilizce-Fransızca-Türkçe).",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak Bilkent PAE / İngilizce Hazırlık muafiyeti sağlamaz. Hazırlık Programı'nda azami süre 2 yıldır; bu sürede muafiyet alınamazsa kayıt ve burs kuralları etkilenir."
+  },
+  "application_process": {
+    "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve merkezi tercih; yerleşme sonrası Bilkent Üniversitesi kesin kayıt ve ÖİM/e-Devlet işlemleri (kurum kodu: 2021)",
+    "deadlines": [
+      {
+        "round": "YKS Sınav Başvurusu",
+        "date": "Genellikle Şubat – Mart (her yıl ÖSYM kılavuzunda ilan edilir)",
+        "note": "TYT ve ilgili AYT/YDT oturum seçimi zorunludur"
+      },
+      {
+        "round": "YKS Sınavı ve Merkezi Tercih",
+        "date": "Haziran sınav; Temmuz sonu – Ağustos başı tercih",
+        "note": "Yerleştirme sonuçları Ağustos ayında açıklanır"
+      },
+      {
+        "round": "Kesin Kayıt, Ödeme/Burs Onayı ve PAE",
+        "date": "Ağustos sonu – Eylül başı (Bilkent akademik takvimine göre)",
+        "note": "Dış sınav (TOEFL iBT / IELTS) ile muafiyet için en az 21 gün önceden sistem yüklemesi/onay ve resmî kurum gönderimi şartına dikkat edilmelidir"
+      }
+    ],
+    "reference_letters_count": "0 (YKS merkezi yerleştirmesinde tavsiye mektubu gerekmez)",
+    "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmesinde niyet mektubu/essay istenmez)",
+    "portfolio_or_maker_supplement": "Yok (Mimarlık, İç Mimarlık ve Çevre Tasarımı, Grafik Tasarımı ve İletişim ve Tasarımı dahil bu dosyadaki tüm programlar merkezi YKS puanı ile öğrenci alır; portfolyo veya yetenek sınavı uygulanmaz)",
+    "required_documents_checklist": [
+      "ÖSYM YKS Sonuç ve Yerleştirme Belgesi (ais.osym.gov.tr / e-Devlet)",
+      "Lise Diploması aslı veya e-Devlet mezuniyet belgesi",
+      "T.C. Kimlik Kartı bilgileri ve vesikalık fotoğraf (kayıt kılavuzuna göre)",
+      "Askerlik durum belgesi (ilgili yaş ve cinsiyetteki adaylar için e-Devlet sorgusu)",
+      "Ücretli veya %50 burslu yerleşenler için: İlk taksit veya indirimli yıllık peşin öğrenim ücreti ödeme dekontu (anlaşmalı bankalar üzerinden)",
+      "İngilizce muafiyet talebi varsa: ETS (kod 0620) veya IELTS merkezinden doğrudan Bilkent'e gönderilmiş son 2 yıl içinde alınmış resmî sonuç belgesi ve 21 gün önceden yapılmış sistem onayı",
+      "Yurt başvurusu yapılacaksa: Bilkent Yurtlar Müdürlüğü (yurtlar.bilkent.edu.tr) çevrim içi başvurusu ve avans ödemesi",
+      "Varsa olası bölüm bazlı ders incelemesi için: College Board resmî AP skor raporu (merkezi muafiyet garantisi yoktur; bölüm/OİM onayına tabidir)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 (2026 girişliler, %10 KDV dahil, tüm lisans ve İngilizce Hazırlık programları için ortak): Ücretli 1.295.000 TRY/yıl (Eylül ve Ocak 2 eşit taksit) veya peşin indirimli 1.245.000 TRY/yıl; %50 Burslu (%50 İndirimli) 647.500 TRY/yıl (taksitli) veya peşin indirimli 622.500 TRY/yıl; Tam Burslu ve Kapsamlı Burslu 0 TRY. (Önceki giriş yılları 2026-2027 taksitli/peşin: 2025 girişli 1.187.000/1.141.000 TL; 2024 girişli 1.118.000/1.075.000 TL; 2023 girişli 993.000/955.000 TL; 2022 girişli 686.000/660.000 TL.)",
+    "annual_tuition_eu": "T.C. vatandaşları için yukarıdaki TL tarifesi geçerlidir (2026-2027: 1.295.000 TRY taksitli / 1.245.000 TRY peşin, %10 KDV dahil). Uluslararası öğrenci harçları ayrı olarak yayımlanır.",
+    "estimated_annual_living_cost": "2026-2027 Güz yarıyılı resmî Bilkent yurt ücretleri (kişi başı, %10 KDV dahil, YALNIZCA TEK YARIYIL): 4 kişilik Merkez 51.600 TL / Doğu 49.800 TL; 3 kişilik Merkez 75.800 TL / Doğu 72.500 TL; 2 kişilik ranzalı Merkez 89.300 TL / Doğu 87.500 TL; 2 kişilik standart Merkez 102.800 TL / Doğu 99.700 TL; 1 kişilik standart Merkez 161.200 TL / Doğu 156.500 TL; 2 kişilik banyolu Merkez 198.000 TL. (Bahar yarıyılı ücretleri maliyet artışlarına göre Aralık 2026 sonu / Ocak 2027 başında ayrıca güncellenir.) İki yarıyıl yurt + yemek/kişisel giderler dahil yıllık yaşam maliyeti seçilen oda tipine göre yaklaşık 180.000 – 450.000+ TL bandına ulaşabilir (kesin yıllık toplam Bahar güncellemesi öncesi UNVERIFIED).",
+    "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Kapsamlı Burs (YKS Derece Yükseltmesi)",
+        "coverage": "%100 öğrenim ücreti muafiyeti + Doğu ve Merkez Kampüs iki kişilik standart odalarda ücretsiz yurt + yılda 8 ay nakit katkı bursu (2026-2027 Güz: yurtta kalanlara 18.000 TL/ay, yurtta kalmayanlara 31.000 TL/ay) + yaz okulunda ücretsiz ders ve (Güz/Bahar yurtta kaldıysa) ücretsiz yurt",
+        "criteria": "Genel kontenjandan Tam Burslu yerleşen ve ek puansız YKS başarı sırası SAY, EA veya SÖZ'de ilk 10.000, DİL'de ilk 1.000 içinde olan adayların bursu kayıt sırasında otomatik yükseltilir. Hazırlık sonrası lisans programında azami süre 5 yıldır (5 yıl sonunda Tam Burs'a dönüşür); normal ders yükü ve düzenli devam şartıyla düşük GNO'dan etkilenmez",
+        "deadline": "YKS yerleştirmesi ve kayıt ile otomatik"
+      },
+      {
+        "name": "Tam Burs (%100 Öğrenim Ücreti Muafiyeti)",
+        "coverage": "Eğitim ücretinin tamamı karşılanır (0 TRY)",
+        "criteria": "ÖSYM kılavuzundaki 'Burslu' kontenjanlardan yerleşmek. Hazırlıkta azami 2 yıl, lisans programında azami 6 yıl; normal ders yükü ve düzenli devam koşuluyla düşük GNO veya ders tekrarından etkilenmez",
+        "deadline": "YKS tercihi ile merkezi yerleştirme"
+      },
+      {
+        "name": "%50 Burs (%50 Öğrenim Ücreti İndirimi)",
+        "coverage": "Yıllık eğitim ücretinin yarısı (%50 indirim; 2026-2027 için 647.500 TL taksitli / 622.500 TL peşin)",
+        "criteria": "ÖSYM kılavuzundaki '%50 İndirimli' kontenjanlardan yerleşmek. Hazırlıkta azami 2 yıl, lisans programında azami 6 yıl; normal ders yükü ve düzenli devam koşuluyla kesintisiz sürer",
+        "deadline": "YKS tercihi ile merkezi yerleştirme"
+      },
+      {
+        "name": "Üstün Başarı Bursu (Akademik Yıl Sonu Performans Bursu)",
+        "coverage": "Bir sonraki akademik yıl için başarı yüzdelik dilimine göre eğitim ücretinin tamamının veya bir kısmının karşılanması",
+        "criteria": "Hazırlık dışı lisans öğrencileri; asgari ders yükünü tamamlama, yıllık GNO ≥ 3.30/4.00 ve program içinde ücretli öğrencilerde ilk %5'e, %50 burslu öğrencilerde ilk %3'e girme şartı",
+        "deadline": "Her akademik yıl sonunda otomatik değerlendirme"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Bilkent Üniversitesi'nde lisans programlarının büyük çoğunluğu İngilizce olduğundan (Hukuk %40 İngilizce) lisansüstü geçişlerde dil engeli düşüktür. Yan Dal (Minor) programlarına en erken 3., en geç 5. yarıyılda GNO ≥ 3.00 şartıyla başvurulabilir (sertifika için tüm yan dal dersleri ≥ C ve yan dal ortalaması ≥ 2.50). Çift Anadal (ÇAP) imkânları sınırlı ve belirli bölümlerle (örn. Fen Fakültesi Fizik/Matematik, genellikle GNO ≥ 3.30) sınırlıdır. Biyomedikal/nanotıp odaklı araştırma isteyenler için Bilkent UNAM (Ulusal Nanoteknoloji Araştırma Merkezi) bünyesindeki Malzeme Bilimi ve Nanoteknoloji (MSN) yüksek lisans/doktora programı güçlü bir disiplinler arası köprüdür.",
+  "fit_by_field": {
+    "cs_software": "Bilgisayar Mühendisliği (SAY, 2026: Tam Burs 2.646, %50 13.539, Ücretli 95.508; 2025 Tam Burs 299) Türkiye'nin en güçlü CS/Yazılım programlarından biridir. Kapsamlı Burs eşiği olan ilk 10.000 içindeki Tam Burslu adaylar aylık nakit + yurt desteğinden yararlanır.",
+    "core_engineering": "Bilkent'in en prestijli alanlarından biridir: Elektrik-Elektronik Mühendisliği (SAY, 2026 Tam Burs: 288 — son derece seçici), Makine Mühendisliği (2.669) ve Endüstri Mühendisliği (3.686). Tümünde %100 İngilizce eğitim ve güçlü araştırma altyapısı (UMRAM, UNAM vb.) vardır.",
+    "design_3d_modeling": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi (FADA) altında Mimarlık (SAY, 2026 Tam Burs: 28.108), İç Mimarlık ve Çevre Tasarımı (EA, Tam Burs: 6.058) ve Grafik Tasarımı (EA, Tam Burs: 4.756) bölümlerinin tamamı özel yetenek sınavı veya portfolyo olmadan merkezi YKS puanıyla öğrenci alır.",
+    "biomedical_bioeng": "Bilkent Üniversitesi'nde bağımsız Biyomedikal Mühendisliği veya Biyomühendislik LİSANS programı YOKTUR. Bu alana ilgi duyan adaylar lisans düzeyinde Moleküler Biyoloji ve Genetik, Elektrik-Elektronik, Makine veya Kimya okuyup lisansüstünde UNAM bünyesindeki Malzeme Bilimi ve Nanoteknoloji (MSN — nanotıp/biyomedikal uygulamalar) programına yönelebilir.",
+    "molecular_compbio": "Fen Fakültesi güçlü temel bilim ve araştırma odaklıdır: Moleküler Biyoloji ve Genetik (SAY, 2026 Tam Burs: 4.402), Fizik (7.517), Matematik (22.913) ve Kimya (42.670). Özellikle Fizik ve Matematik arasında ÇAP olanağı ve UNAM laboratuvar bağlantıları öne çıkar.",
+    "medicine_health": "Bilkent Üniversitesi'nde Tıp, Diş Hekimliği, Eczacılık veya Hemşirelik lisans programı YOKTUR. Sağlık bilimleri ve nanotıp araştırmaları yalnızca Moleküler Biyoloji ve Genetik / Kimya / Fizik lisansı sonrası lisansüstü düzeyde UNAM gibi merkezler üzerinden takip edilebilir.",
+    "econ_business_finance": "EA alanında Türkiye'nin en seçici adreslerindendir: İktisat (EA, 2026 Tam Burs: 432) ve AACSB akreditasyonlu İşletme (EA, 2026 Tam Burs: 529). İktisat özellikle nicel ve uluslararası lisansüstü yerleştirmeleriyle bilinir.",
+    "law_ir_politics": "Hukuk Fakültesi (EA, 2026 Tam Burs: 318; derslerin %60'ı Türkçe, %40'ı İngilizce — Türkiye'de en seçici vakıf hukuk programlarındandır), Uluslararası İlişkiler (EA, 2026 Tam Burs: 1.621) ve Siyaset Bilimi ve Kamu Yönetimi (EA, 2026 Tam Burs: 1.749) çok güçlü hukuk/kamu/diplomasi hattı sunar.",
+    "psychology_cogsci": "Psikoloji (EA, 2026 Tam Burs: 996) %100 İngilizce eğitim ve araştırma odağıyla güçlü bir seçenektir. Bağımsız lisans Bilişsel Bilim/Sinirbilim programı yoktur; ilgili ilgiler MBG, Psikoloji veya lisansüstü/UMRAM nörobilim projeleriyle desteklenebilir.",
+    "humanities_arts_media": "SÖZ puanıyla İletişim ve Tasarımı (2026 Tam Burs: 449), DİL puanıyla İngilizce-Fransızca Mütercim ve Tercümanlık (595), İngiliz Dili ve Edebiyatı (813) ve Amerikan Kültürü ve Edebiyatı (1.724) sunulur. Ayrıca Güzel Sanatlar/Müzik ve Sahne Sanatları gibi yetenek sınavlı özel alan programları üniversite bünyesinde ayrı takvimle yer alır."
+  },
+  "general_notes": {
+    "advantages": [
+      "Tam Burslu ve ilk 10.000 (SAY/EA/SÖZ) veya ilk 1.000 (DİL) içindeki öğrencilere Kapsamlı Burs: ücretsiz 2 kişilik yurt + 8 ay nakit katkı bursu (2026-2027 Güz: yurtta kalanlara 18.000 TL/ay, kalmayanlara 31.000 TL/ay) + ücretsiz yaz okulu",
+      "Merkezi yerleştirme bursları (Kapsamlı, Tam, %50) normal ders yükü ve devam şartıyla düşük GNO nedeniyle kesilmez (hazırlıkta azami 2 yıl; lisansta Kapsamlı 5 yıl sonra Tam'a dönüşür, Tam ve %50 için azami 6 yıl)",
+      "Hem TOEFL iBT (87) hem IELTS Academic (6.5, alt bölüm ≥5.5) kabul edilir (ODTÜ/Boğaziçi'nden farklı olarak IELTS doğrudan tabloda yer alır)",
+      "Çok çeşitli fakülte ve alanlarda (Mühendislik, Fen, Mimarlık/Tasarım, Hukuk, İktisat/İşletme, Psikoloji, DİL ve İletişim) merkezi YKS ile tek kampüste %100 İngilizce (Hukuk %40 İngilizce) güçlü eğitim",
+      "Grafik Tasarımı, İç Mimarlık ve Çevre Tasarımı ile Mimarlık programlarına özel yetenek sınavı/portfolyo olmadan merkezi YKS ile erişim",
+      "UNAM (Ulusal Nanoteknoloji Araştırma Merkezi) gibi yüksek düzey araştırma merkezleri ve yıl sonu Üstün Başarı Bursu (GNO ≥ 3.30) imkânı"
+    ],
+    "risks_and_traps": [
+      "Ücretli ve %50 burslu öğrenim ücreti yüksektir (2026-2027 yeni giriş: 1.295.000 TL taksitli / 1.245.000 TL peşin; %50 burslu 647.500 TL taksitli / 622.500 TL peşin, %10 KDV dahil) ve her yıl maliyet artışına göre güncellenir",
+      "Yurt ücretleri her yarıyıl ayrı belirlenir (2026-2027 Güz tek dönem 2 kişilik standart Merkez Kampüs 102.800 TL; Bahar dönemi ayrıca güncellenir) — yıllık bütçe planlarken iki dönem ayrı hesaplanmalıdır",
+      "Bilkent Üniversitesi'nin kamuya açık resmî bir AP 1. sınıf ders muafiyeti / kredi dönüşüm tablosu yoktur; AP derslerinden kesin muafiyet varsayımıyla plan yapılmamalıdır",
+      "Dış İngilizce sınavı (TOEFL iBT / IELTS) ile hazırlık muafiyeti için sınav tarihinden EN AZ 21 GÜN ÖNCE Hazırlık Programı sistemine yükleme/onay alma ve yalnızca Bilkent onaylı merkezlerde sınava girme şartı vardır; elden teslim belge kabul edilmez",
+      "İngilizce eğitim veren özel Türk lisesinden mezun olmak PAE muafiyeti sağlamaz",
+      "Tıp, Diş Hekimliği, Eczacılık ve lisans düzeyinde Biyomedikal Mühendisliği programları Bilkent'te yoktur",
+      "2026 YKS'de özellikle Bilgisayar Mühendisliği Tam Burslu (299 → 2.646), Matematik Tam Burslu (5.805 → 22.913) ve Fizik Tam Burslu (3.490 → 7.517) gibi bölümlerde belirgin sıralama kaymaları yaşandı; tercih stratejisinde en az 2-3 yıllık aralık izlenmelidir"
+    ],
+    "rk_l11_l12_course_advice": "Bilkent hedefleyen ve aynı zamanda yurt dışı seçeneklerini açık tutmak isteyen bir aday için L11–L12 planı şu dengede kurulmalıdır: (1) YKS odaklı çekirdek: Mühendislik/Mimarlık/Fen (SAY) için AYT Matematik + Fen; İktisat, İşletme, Hukuk, Uİ, Siyaset Bilimi, Psikoloji, İç Mimarlık ve Grafik Tasarımı (EA) için AYT Matematik + Edebiyat/Sosyal-1; İletişim ve Tasarımı (SÖZ) ve Dil bölümleri (DİL/YDT) için ilgili oturumlar hedeflenmelidir. İlk 10.000 (SAY/EA/SÖZ) veya ilk 1.000 (DİL) içinde Tam Burslu yerleşme, Kapsamlı Burs (yurt + aylık katkı bursu) kazandırarak toplam maliyeti kökten değiştirir. (2) AP dengesi: AP skorları Bilkent YKS kabulüne puan getirmez ve kamuya açık merkezi bir muafiyet tablosu doğrulanamamıştır; ancak AP Calculus BC, AP Physics C, AP Chemistry, AP Biology, AP Economics ve AP Psychology gibi dersler hem yurt dışı başvurularını korur hem de YKS/üniversite 1. sınıf akademik temelini güçlendirir. (3) İngilizce planı: İngilizce lise mezuniyeti PAE muafiyeti sağlamaz; TOEFL iBT (87+, ETS kodu 0620) veya IELTS Academic (6.5+, alt bölümler ≥5.5) kullanılacaksa sınavdan en az 21 gün önce Hazırlık sistemi onayı ve onaylı merkez kuralına uyulmalı ya da doğrudan Bilkent PAE'ye hazırlanılmalıdır."
+  },
+  "verification_gaps": [
+    "Bilkent Üniversitesi (bilkent.edu.tr, w3.bilkent.edu.tr, catalog.bilkent.edu.tr) kamuya açık web sayfalarında merkezi bir AP (Advanced Placement) 1. sınıf ders muafiyet / kredi dönüşüm tablosu bulunamadı; min_ap_scores, ap_calc_ab_accepted ve ap_seminar_research_counted UNVERIFIED olarak bırakıldı (OİM oim@bilkent.edu.tr üzerinden teyit gerekir)",
+    "QS 2026 genel sıralama (#415) arama indeksindeki üçüncü taraf dizin yansımasından görüldü; doğrudan topuniversities.com tekil sayfası ve QS 2026 Subject kesin sayısal sıralamaları bu turda doğrulanamadı",
+    "2026-2027 akademik yılı yurt ücretlerinde yalnızca Güz yarıyılı resmî tarifesi ilan edilmiştir; Bahar yarıyılı yurt ücretleri Aralık 2026 sonu / Ocak 2027 başında ayrıca güncellenecektir",
+    "Bazı 2026 YKS program satırları (Bilgisayar Müh. Tam/%50 kontenjan sayıları; Grafik Tasarımı Ücretli; İngiliz Dili ve Edebiyatı Ücretli; Amerikan Kültürü ve Edebiyatı Ücretli) ile kesin 9 haneli ÖSYM program kodları (kurum kodu 2021 doğrulandı) canlı YÖK Atlas / ÖSYM Tablo 4 sayfasından son kontrole ihtiyaç duyar",
+    "Bilkent'in güncel dış İngilizce sınav kabul listesinde Cambridge (FCE/CAE/CPE) sınavlarının 2026-2027 için hâlen aktif muafiyet kapsamında olup olmadığı prep.bilkent.edu.tr canlı duyurusundan teyit edilmelidir"
+  ],
+  "source_urls": [
+    "https://w3.bilkent.edu.tr/bilkent/ucretler/",
+    "https://adaybilgi.bilkent.edu.tr/egitim-ucreti/",
+    "https://w3.bilkent.edu.tr/bilkent/burslar/",
+    "https://adaybilgi.bilkent.edu.tr/burslar/",
+    "https://yurtlar.bilkent.edu.tr/",
+    "https://prep.bilkent.edu.tr/",
+    "https://w3.bilkent.edu.tr/tr/lisans-ve-on-lisans-egitim-ogretim-yonetmeligi/",
+    "https://w3.bilkent.edu.tr/www/yan-dal-programlari/",
+    "https://catalog.bilkent.edu.tr/",
+    "https://unam.bilkent.edu.tr/",
+    "https://w3.cs.bilkent.edu.tr/",
+    "https://ee.bilkent.edu.tr/",
+    "https://me.bilkent.edu.tr/",
+    "https://w3.ie.bilkent.edu.tr/",
+    "https://arch.bilkent.edu.tr/",
+    "https://iaed.bilkent.edu.tr/",
+    "https://gra.bilkent.edu.tr/",
+    "https://comd.bilkent.edu.tr/",
+    "https://mbg.bilkent.edu.tr/",
+    "https://physics.bilkent.edu.tr/",
+    "https://math.bilkent.edu.tr/",
+    "https://chem.bilkent.edu.tr/",
+    "https://econ.bilkent.edu.tr/",
+    "https://www.man.bilkent.edu.tr/",
+    "https://www.law.bilkent.edu.tr/",
+    "https://ir.bilkent.edu.tr/",
+    "https://pols.bilkent.edu.tr/",
+    "https://psy.bilkent.edu.tr/",
+    "https://trin.bilkent.edu.tr/",
+    "https://elit.bilkent.edu.tr/",
+    "https://amer.bilkent.edu.tr/",
+    "https://yokatlas.yok.gov.tr/",
+    "https://www.osym.gov.tr/"
+  ],
+  "verified_date": "2026-12-21"
+}

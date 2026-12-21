@@ -1084,7 +1084,7 @@
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "ku.edu.tr",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "law_ir_politics",
@@ -1095,8 +1095,8 @@
         "molecular_compbio",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: YÖK Atlas Tam Burs/%50 + Tıp/Hukuk + resmi AP muafiyet tablosu"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #323 (QS Europe #143). 22 lisans programı (tıp/hukuk/müh/MBG/fen/ekonomi/işletme/psikoloji/medya/beşeri). 2026-27 ücret (KDV dahil): Tıp dışı 2.180.000 TL (%50: 1.090.000), Tıp %50 1.624.500 TL. YKS 2026 Tam Burs: Tıp 65, Ekonomi 67, Tarih 99, Hukuk 105, EE 123, İşletme 128, Uİ 205, Psikoloji 329, Endüstri 497, Bilgisayar 520, Makine 1.231, MBG 1.919. Resmi AP muafiyeti: max 3 ders (Calc AB/BC 5->MATH 102/106, Chem 5->CHEM 101, Phys C 5->PHYS 101/102 lab hariç, Bio 5->MBGE 101, Stat 4-5->MATH 201, CS A/CSP 4+->UNIV 199). KUEPE 60+/TOEFL yeni 4.5+/PTE 67+ (IELTS yok). Not: Temel bilim/beşeri tam burslular yatay geçişte bursu kaybeder (m. 6.7.1)."
     },
     {
       "order": 65,
@@ -1105,7 +1105,7 @@
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "sabanciuniv.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1115,8 +1115,8 @@
         "psychology_cogsci",
         "design_3d_modeling"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Fakülte girişi özgür seçim + resmi AP muafiyet tablosu"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #404 (Eng&Tech #266, Social #353). 12 lisans programı — özgür bölüm seçimi (MDBF/SSBF/YBF; farklı fakülteden MDBF için SAY ilk 300k şart). 2026-27 ücret (KDV dahil): 2.170.000 TL (%50: 1.085.000). YKS 2026: MDBF Tam 5.121 / %50 57.775; SSBF Tam 441 / %50 92.169; YBF Tam 284 / %50 58.619. Merkezi otomatik AP kredi tablosu yok (Diploma Katkı Bursu'nda da AP yok; FDD MATH 101/IF 100 muafiyet sınavları mevcut). ELAE >=70 / TOEFL yeni 4.5+ / PTE >=71 (IELTS yok)."
     },
     {
       "order": 66,
@@ -1125,7 +1125,7 @@
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "bilkent.edu.tr",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1136,8 +1136,8 @@
         "design_3d_modeling",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: YÖK Atlas Tam Burs/%50 + resmi AP muafiyet tablosu"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #415 (ikincil yansıma; canlı teyit gaps'te). 21 lisans programı (müh/mimarlık/tasarım/MBG/fen/hukuk/iktisat/işletme/psikoloji/iletişim/dil; tıp/diş/lisans biyomedikal yok). 2026-27 ücret (KDV dahil): 1.295.000 TL taksitli / 1.245.000 TL peşin (%50: 647.500/622.500). Kapsamlı Burs: ilk 10k (DİL 1k) ücretsiz yurt + 8 ay nakit. YKS 2026 Tam Burs: EE 288, Hukuk 318, İktisat 432, İşletme 529, Psikoloji 996, Bilgisayar 2.646, Makine 2.669, Endüstri 3.686, MBG 4.402, Mimarlık 28.108. Merkezi kamuya açık AP tablosu yok (oim@bilkent.edu.tr). PAE C+/TOEFL 87/IELTS 6.5 (alt >=5.5)."
     },
     {
       "order": 67,

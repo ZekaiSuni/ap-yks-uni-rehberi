@@ -18449,6 +18449,1557 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://www.osym.gov.tr/"
     ],
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "tr_koc",
+    "university_name": "Koç Üniversitesi",
+    "country": "Türkiye",
+    "region": "TR",
+    "official_domain": "ku.edu.tr",
+    "academic_year_checked": "2026-2027 akademik yılı (2026 YKS yerleştirme verileri ve 2025 resmi KU karşılaştırma tablosu, 2026-2027 yıllık öğrenim ücretleri, güncel ELC/KUEPE kuralları; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "#323 dünya (QS World University Rankings 2026; bir önceki yıla göre +78 sıra yükseliş; QS Europe 2026: #143)",
+    "qs_2026_engineering_or_subject": "Geniş alanlar (QS by Subject): Social Sciences & Management #234; Engineering & Technology #267; Arts & Humanities #350. Seçili alanlar: Politics / Archaeology #151–200; Business & Management / Economics & Econometrics / Accounting & Finance #201–250; Mechanical / Electrical & Electronic Engineering #251–300; Computer Science & Information Systems / Chemical Engineering #301–350; Medicine #351–400; Mathematics / Chemistry #401–450; Biological Sciences #451–500 (not: kesin yıl etiketi doğrulaması için verification_gaps'e bakınız)",
+    "programs": [
+      {
+        "field_category": "medicine_health",
+        "name": "Tıp (Medicine) — Tıp Fakültesi",
+        "ucas_or_program_code": "203910699 (Tam Burslu; %50 Burslu kodu doğrulanmadı)",
+        "degree_type": "M.D.",
+        "duration_years": 6,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2039; Tıp Fakültesi için YKS'de yalnızca Tam Burslu ve %50 Burslu kontenjan açılır, Burssuz/Ücretli kontenjan yoktur)",
+          "2026 YKS Tam Burslu (11 kont. + 1 şehit/gazi): Taban puan 552,86 — Başarı sırası 65 (2025 resmi KU tablosu: 550,890 / 43. sıra)",
+          "2026 YKS %50 Burslu (33 kont.): Taban puan 538,95 — Başarı sırası 1.361 (2025 resmi KU tablosu: 529,311 / 2.055. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): %50 Burslu 1.624.500 TL (referans tam ücret 3.249.000 TL; %50 Burslu Tıp öğrencisi İngilizce Hazırlık okursa 1.090.000 TL öder)",
+          "Eğitim dili %100 İngilizce: KUEPE (en az 60/100) veya eşdeğer kabul edilen dış sınav (TOEFL iBT 4.5/6 [21.01.2026+], PTE Academic 67 vb.) gerekir; IELTS kabul edilmez"
+        ],
+        "official_program_url": "https://medicine.ku.edu.tr/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Hemşirelik (Nursing) — Hemşirelik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (yalnızca Tam Burslu kontenjan açılır)",
+          "2026 YKS Tam Burslu (39 kont. + 1 şehit/gazi): Taban puan 459,02 — Başarı sırası 55.118 (2025 resmi KU tablosu: 428,005 / 67.424. sıra)",
+          "2. sınıfta başlayacak klinik uygulamalar öncesi akciğer filmi raporunda engel bulunmadığı ile Hepatit-B ve Tetanoz aşılarının tamamlandığının Dekanlığa beyanı zorunludur",
+          "Eğitim dili %100 İngilizce: KUEPE 60/100 veya eşdeğer dış sınav gerekir"
+        ],
+        "official_program_url": "https://nursing.ku.edu.tr/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Hukuk (Law) — Hukuk Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "LL.B.",
+        "duration_years": 4,
+        "language": "Türkçe / %30 İngilizce (zorunlu İngilizce hazırlık uygulanır)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 88 kontenjan)",
+          "2026 YKS Tam Burslu (15 kont. + 2 şehit/gazi): Taban puan 529,30 — Başarı sırası 105 (2025 resmi KU tablosu: 510,783 / 253. sıra)",
+          "2026 YKS %50 Burslu (12 kont.): Taban puan 456,84 — Başarı sırası 4.141 (2025 resmi KU tablosu: 444,391 / 4.210. sıra)",
+          "2026 YKS Burssuz/Ücretli (59 kont., 54 yerleşen): Taban puan 370,960 — Başarı sırası YÖK Atlas yansımalarında gösterilmemiştir / UNVERIFIED (2025 resmi KU tablosu: 358,104 / 103.861. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL. %30 İngilizce programı için İngilizce hazırlık muafiyeti (KUEPE 60/100 veya eşdeğeri) zorunludur"
+        ],
+        "official_program_url": "https://law.ku.edu.tr/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Bilgisayar Mühendisliği (Computer Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM mühendislik başarı sırası barajı uygulanır; toplam 94 kont.)",
+          "2026 YKS Tam Burslu (18 kont. + 2 şehit/gazi): Taban puan 544,75 — Başarı sırası 520 (2025 resmi KU tablosu: 547,694 / 113. sıra)",
+          "2026 YKS %50 Burslu (30 kont.): Taban puan 473,73 — Başarı sırası 41.535 (2025 resmi KU tablosu: 493,732 / 14.086. sıra)",
+          "2026 YKS Burssuz/Ücretli (44 kont.): Başarı sırası 181.764 — taban puan UNVERIFIED (2025 resmi KU tablosu: 375,402 / 131.607. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+        ],
+        "official_program_url": "https://eng.ku.edu.tr/bilgisayar-muhendisligi/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Elektrik ve Elektronik Mühendisliği (Electrical and Electronics Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 91 kont.)",
+          "2026 YKS Tam Burslu (15 kont. + 2 şehit/gazi): Taban puan 550,97 — Başarı sırası 123 (2025 resmi KU tablosu: 544,031 / 281. sıra)",
+          "2026 YKS %50 Burslu (30 kont.): Taban puan 495,23 — Başarı sırası 23.273 (2025 resmi KU tablosu: 480,192 / 22.169. sıra)",
+          "2026 YKS Burssuz/Ücretli (44 kont.): Taban puan 354,06 — Başarı sırası 183.762 (2025 resmi KU tablosu: 336,751 / 201.956. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+        ],
+        "official_program_url": "https://eng.ku.edu.tr/elektrik-ve-elektronik-muhendisligi/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Endüstri Mühendisliği (Industrial Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 100 kont.)",
+          "2026 YKS Tam Burslu (13 kont. + 2 şehit/gazi): Taban puan 544,90 — Başarı sırası 497 (2025 resmi KU tablosu: 538,553 / 708. sıra)",
+          "2026 YKS %50 Burslu (22 kont.): Taban puan 503,37 — Başarı sırası 17.243 (2025 resmi KU tablosu: 484,392 / 19.557. sıra)",
+          "2026 YKS Burssuz/Ücretli (63 kont.): 2026 kesin taban UNVERIFIED (2025 resmi KU tablosu: 408,905 / 88.377. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+        ],
+        "official_program_url": "https://eng.ku.edu.tr/endustri-muhendisligi/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Makine Mühendisliği (Mechanical Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 65 kont.)",
+          "2026 YKS Tam Burslu (10 kont. + 1 şehit/gazi): Taban puan 539,69 — Başarı sırası 1.231 (2025 resmi KU tablosu: 534,453 / 1.226. sıra)",
+          "2026 YKS %50 Burslu (24 kont.): Taban puan 470,61 — Başarı sırası 44.391 (2025 resmi KU tablosu: 457,877 / 39.189. sıra)",
+          "2026 YKS Burssuz/Ücretli (30 kont.): Taban puan 382,27 — Başarı sırası 139.740 (2025 resmi KU tablosu: 367,267 / 138.563. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+        ],
+        "official_program_url": "https://eng.ku.edu.tr/makine-muhendisligi/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Kimya ve Biyoloji Mühendisliği (Chemical and Biological Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Not: Koç Üniversitesi'nde bağımsız Biyomedikal Mühendisliği LİSANS programı yoktur; bu program kimya ve biyoloji mühendisliğini moleküler düzeyde birleştiren en yakın lisans seçeneğidir (toplam 37 kont.)",
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS Tam Burslu (5 kont. + 1 şehit/gazi): Taban puan 538,25 — Başarı sırası 1.501 (2025 resmi KU tablosu: 529,361 / 2.047. sıra)",
+          "2026 YKS %50 Burslu (11 kont.): Taban puan 443,50 — Başarı sırası 69.991 (2025 resmi KU tablosu: 469,198 / 30.038. sıra)",
+          "2026 YKS Burssuz/Ücretli (20 kont.): Taban puan 378,08 — Başarı sırası 145.634 (2025 resmi KU tablosu: 370,68 / 143.885. sıra)"
+        ],
+        "official_program_url": "https://eng.ku.edu.tr/kimya-ve-biyoloji-muhendisligi/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Moleküler Biyoloji ve Genetik (Molecular Biology and Genetics) — Fen Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 28 kont.; Burssuz/Ücretli kontenjan yoktur)",
+          "2026 YKS Tam Burslu (7 kont. + 1 şehit/gazi): Taban puan 536,09 — Başarı sırası 1.919 (2025 resmi KU tablosu: 529,370 / 2.045. sıra)",
+          "2026 YKS %50 Burslu (20 kont.): Taban puan 416,12 — Başarı sırası 98.360 (2025 resmi KU tablosu: 402,063 / 96.437. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): %50 Burslu 1.090.000 TL"
+        ],
+        "official_program_url": "https://science.ku.edu.tr/bolumler/molekuler-biyoloji-ve-genetik/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Fizik (Physics) — Fen Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 13 kont.; Burssuz/Ücretli kontenjan yoktur)",
+          "2026 YKS Tam Burslu (8 kont.): Taban puan 540,01 — Başarı sırası 1.163 (2025 resmi KU tablosu: 537,681 / 809. sıra)",
+          "2026 YKS %50 Burslu (5 kont.): Taban puan 444,60 — Başarı sırası 68.900 (2025 resmi KU tablosu: 416,896 / 79.501. sıra)",
+          "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Fizik programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+        ],
+        "official_program_url": "https://science.ku.edu.tr/bolumler/fizik/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Matematik (Mathematics) — Fen Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (toplam 12 kont.; Burssuz/Ücretli kontenjan yoktur)",
+          "2026 YKS Tam Burslu (7 kont.): Taban puan 533,81 — Başarı sırası 2.476 (2025 resmi KU tablosu: 535,060 / 1.137. sıra)",
+          "2026 YKS %50 Burslu (5 kont.): Taban puan 442,45 — Başarı sırası 70.962 (2025 resmi KU tablosu: 385,926 / 116.919. sıra)",
+          "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Matematik programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+        ],
+        "official_program_url": "https://science.ku.edu.tr/bolumler/matematik/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Kimya (Chemistry) — Fen Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (2026'da yalnızca Tam Burslu 10 kontenjan açılmıştır; %50 ve Ücretli kontenjan yoktur)",
+          "2026 YKS Tam Burslu (10 kont.): Taban puan 521,87 — Başarı sırası 6.497 (2025 resmi KU tablosu: Tam Burslu 515,290 / 5.442; 2025 %50 İndirimli 283,327 / 378.663)",
+          "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Kimya programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+        ],
+        "official_program_url": "https://science.ku.edu.tr/bolumler/kimya/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Ekonomi (Economics) — İktisadi ve İdari Bilimler Fakültesi (CASE)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 110 kont.)",
+          "2026 YKS Tam Burslu (20 kont. + 2 şehit/gazi): Taban puan 533,53 — Başarı sırası 67 (2025 resmi KU tablosu: 527,396 / 69. sıra)",
+          "2026 YKS %50 Burslu (16 kont.): Taban puan 445,55 — Başarı sırası 6.268 (2025 resmi KU tablosu: 442,057 / 4.656. sıra)",
+          "2026 YKS Burssuz/Ücretli (72 kont.): Taban puan 313,52 — Başarı sırası 289.342 (2025 resmi KU tablosu: 305,218 / 315.106. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+        ],
+        "official_program_url": "https://case.ku.edu.tr/bolumler/ekonomi/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "İşletme (Business Administration) — İktisadi ve İdari Bilimler Fakültesi (CASE)",
+        "ucas_or_program_code": "203910309 (Tam Burslu; diğer statü kodları doğrulanmadı)",
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 146 kont.)",
+          "2026 YKS Tam Burslu (23 kont. + 3 şehit/gazi): Taban puan 526,26 — Başarı sırası 128 (2025 resmi KU tablosu: 517,801 / 165. sıra)",
+          "2026 YKS %50 Burslu (10 kont.): Taban puan 454,71 — Başarı sırası 4.465 (2025 resmi KU tablosu: 429,631 / 8.290. sıra)",
+          "2026 YKS Burssuz/Ücretli (110 kont.): Taban puan 331,07 — Başarı sırası 211.381 (2025 resmi KU tablosu: 325,978 / 209.597. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+        ],
+        "official_program_url": "https://case.ku.edu.tr/bolumler/isletme/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Uluslararası İlişkiler (International Relations) — İktisadi ve İdari Bilimler Fakültesi (CASE)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 55 kont.)",
+          "2026 YKS Tam Burslu (11 kont. + 1 şehit/gazi): Taban puan 520,83 — Başarı sırası 205 (2025 resmi KU tablosu: 503,205 / 398. sıra)",
+          "2026 YKS %50 Burslu (10 kont.): Taban puan 418,13 — Başarı sırası 21.178 (2025 resmi KU tablosu: 383,361 / 52.365. sıra)",
+          "2026 YKS Burssuz/Ücretli (33 kont.): Taban puan 299,26 — Başarı sırası 369.039 (2025 resmi KU tablosu: 299,721 / 350.170. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+        ],
+        "official_program_url": "https://case.ku.edu.tr/bolumler/uluslararasi-iliskiler/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psikoloji (Psychology) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 60 kont.)",
+          "2026 YKS Tam Burslu (9 kont. + 1 şehit/gazi): Taban puan 513,43 — Başarı sırası 329 (2025 resmi KU tablosu: 493,819 / 624. sıra)",
+          "2026 YKS %50 Burslu (12 kont.): Taban puan 394,24 — Başarı sırası 51.721 (2025 resmi KU tablosu: 391,355 / 40.701. sıra)",
+          "2026 YKS Burssuz/Ücretli (38 kont.): Taban puan 299,59 — Başarı sırası 367.078 (2025 resmi KU tablosu: 307,011 / 304.630. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+        ],
+        "official_program_url": "https://cssh.ku.edu.tr/bolumler/psikoloji/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Medya ve Görsel Sanatlar (Media and Visual Arts) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur; özel yetenek sınavı veya portfolyo şartı yoktur (toplam 60 kont.)",
+          "2026 YKS Tam Burslu (12 kont. + 1 şehit/gazi): Taban puan 487,93 — Başarı sırası 245 (2025 resmi KU tablosu: 482,535 / 126. sıra)",
+          "2026 YKS %50 Burslu (10 kont.): Taban puan 417,23 — Başarı sırası 7.403 (2025 resmi KU tablosu: 356,814 / 45.857. sıra)",
+          "2026 YKS Burssuz/Ücretli (37 kont.): Taban puan 293,19 — Başarı sırası 313.619 (2025 resmi KU tablosu: 290,436 / 306.562. sıra)",
+          "2026-2027 yıllık öğrenim ücreti (KDV dahil): Ücretli 2.180.000 TL; %50 Burslu 1.090.000 TL"
+        ],
+        "official_program_url": "https://cssh.ku.edu.tr/bolumler/medya-ve-gorsel-sanatlar/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Tarih (History) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (toplam 8 kont.; Burssuz/Ücretli kontenjan yoktur)",
+          "2026 YKS Tam Burslu (4 kont.): Taban puan 504,23 — Başarı sırası 99 (2025 resmi KU tablosu: 494,563 / 64. sıra)",
+          "2026 YKS %50 Burslu (4 kont.): Taban puan 408,91 — Başarı sırası 10.660 (2025 resmi KU tablosu: 283,016 / 360.704. sıra)",
+          "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Tarih programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+        ],
+        "official_program_url": "https://cssh.ku.edu.tr/bolumler/tarih/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sosyoloji (Sociology) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (toplam 12 kont.; Burssuz/Ücretli kontenjan yoktur)",
+          "2026 YKS Tam Burslu (8 kont.): Taban puan 505,64 — Başarı sırası 507 (2025 resmi KU tablosu: 493,610 / 631. sıra)",
+          "2026 YKS %50 Burslu (4 kont.): Taban puan 382,60 — Başarı sırası 72.113 (2025 resmi KU tablosu: 336,384 / 168.867. sıra)",
+          "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Sosyoloji programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+        ],
+        "official_program_url": "https://cssh.ku.edu.tr/bolumler/sosyoloji/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Felsefe (Philosophy) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (2026'da yalnızca Tam Burslu 8 kontenjan açılmıştır; %50 ve Ücretli kontenjan yoktur)",
+          "2026 YKS Tam Burslu (8 kont.): Taban puan 474,48 — Başarı sırası 2.112 (2025 resmi KU tablosu: Tam Burslu 477,246 / 1.234; 2025 %50 İndirimli 221,492 / 1.140.114)",
+          "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Felsefe programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+        ],
+        "official_program_url": "https://cssh.ku.edu.tr/bolumler/felsefe/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Karşılaştırmalı Edebiyat (Comparative Literature) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (toplam 18 kont.)",
+          "2026 YKS Tam Burslu (3 kont.): Taban puan 514,61 — Başarı sırası 710 (2025 resmi KU tablosu: 526,130 / 209. sıra)",
+          "2026 YKS %50 Burslu (3 kont.): Taban puan 386,14 — Başarı sırası 27.934 (2025 resmi KU tablosu: 459,327 / 5.004. sıra)",
+          "2026 YKS Burssuz/Ücretli (12 kont.): Taban puan 293,69 — Başarı sırası 68.899 (2025 resmi KU tablosu: 174,852 / 137.485. sıra)",
+          "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Karşılaştırmalı Edebiyat programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+        ],
+        "official_program_url": "https://cssh.ku.edu.tr/bolumler/karsilastirmali-edebiyat/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Arkeoloji ve Sanat Tarihi (Archaeology and History of Art) — İnsani Bilimler ve Edebiyat Fakültesi (CSSH)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (toplam 10 kont.; Burssuz/Ücretli kontenjan yoktur)",
+          "2026 YKS Tam Burslu (3 kont.): Taban puan 483,56 — Başarı sırası 303 (2025 resmi KU tablosu: 474,41 / 182. sıra)",
+          "2026 YKS %50 Burslu (7 kont.): Taban puan 374,93 — Başarı sırası 38.531 (2025 resmi KU tablosu: 359,746 / 41.308. sıra)",
+          "ÖNEMLİ BURS KURALI (Destek Bursu Yönergesi m. 6.7.1): Arkeoloji ve Sanat Tarihi programına tam burslu yerleşip başka bölüme kurum içi yatay geçiş yapanlar burs (ve varsa KUDEB) haklarını kaybeder"
+        ],
+        "official_program_url": "https://cssh.ku.edu.tr/bolumler/arkeoloji-ve-sanat-tarihi/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "false (T.C. vatandaşları için lise diploması veya AP/SAT ile doğrudan sınavsız kabul yoktur; ÖSYM YKS merkezi yerleştirmesi zorunludur)",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "Yalnızca İngilizce yeterliği (KUEPE veya eşdeğer dış sınav) sağlanamazsa Koç Üniversitesi İngilizce Hazırlık Programı (ELC) zorunludur; akademik foundation yoktur",
+      "minimum_gpa_percent": null,
+      "details": "T.C. vatandaşları (İngilizce eğitim veren özel Türk liselerinden mezun adaylar dahil) Koç Üniversitesi lisans programlarına yalnızca ÖSYM YKS (TYT + AYT/YDT) merkezi yerleştirmesiyle yerleşebilir. Lise diploması asgari not ortalaması barajı yoktur; belirleyici olan ilgili puan türündeki (SAY/EA/SÖZ/DİL) YKS başarı sırasıdır. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday. Mütevelli Heyeti burslu/indirimli/ücretli kontenjanlarda her yıl kontenjan dağılımını güncelleyebilmektedir (ör. 2026'da Kimya ve Felsefe'de yalnızca Tam Burslu kontenjan açılmıştır)."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "not_used_for_admission — T.C. vatandaşları için YKS kabulünde AP skorları kullanılmaz. AP yalnızca kayıt sonrasında (İngilizce Hazırlık Programı tamamlanmadan önce alınan sınavlarla) 1. sınıf ders muafiyeti amacıyla sunulabilir. Uluslararası/yabancı uyruklu öğrenci kabul kanalında ise AP skorları (ör. CSSH/CASE için bazı alanlarda min. 3/5) başvuru ölçütü olarak kullanılabilmektedir.",
+      "min_ap_count": "YKS kabulünde AP şartı yok (0 AP). Kayıt sonrası AP muafiyetinde toplam EN FAZLA 3 ders sınırı uygulanır.",
+      "min_ap_scores": "Muafiyet için derse göre 4 veya 5 (ör. Calculus AB/BC: 5, Statistics: 4–5, Chemistry: 5, Physics C Mechanics/E&M: 5, Biology: 5, CS A/CSP: 4)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "YKS kabulünde hiçbir AP dersi yerleştirme puanına eklenmez",
+        "Laboratuvar bileşenleri (ör. PHYS 101L ve PHYS 102L) teorik ders AP muafiyetine otomatik dâhil edilmez",
+        "AP Seminar ve AP Research için yayımlanmış bir muafiyet eşdeğerliği doğrulanamadı"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "Koç Üniversitesi resmi belgeleri ve ku.edu.tr arama indekslerinde yer alan AP ders muafiyeti esaslarına göre: Lise eğitimi sırasında veya İngilizce Hazırlık Programı tamamlanmadan önce girilen College Board AP sınavlarıyla TOPLAM EN FAZLA 3 dersten muafiyet talep edilebilir. Muaf olunan dersler transkripte 'AP' harf notuyla işlenir (GNO hesabına dâhil edilmez); muaf olunan zorunlu derslerin kredisi genel seçmeli ders kredisine eklenebilir. Doğrulanan ders eşdeğerlikleri: (1) AP Calculus AB (5) → MATH 102 veya MATH 106; (2) AP Calculus BC (5) → MATH 102 veya MATH 106; (3) AP Statistics (4 veya 5) → MATH 201; (4) AP Chemistry (5) → CHEM 101; (5) AP Physics C: Mechanics (5) → PHYS 101 (PHYS 101L hariç); (6) AP Physics C: Electricity & Magnetism (5) → PHYS 102 (PHYS 102L hariç); (7) AP Biology (5) → MBGE 101; (8) AP Computer Science A (4+) → UNIV 199; (9) AP Computer Science Principles (4+) → UNIV 199. NOT: AP Psychology (bazı ku.edu.tr kaynaklarında 5 → PSYC 100 olarak görünse de bazı güncel özetlerde listelenmemektedir), AP Microeconomics/Macroeconomics (ECON 101/102), AP Seminar ve AP Research doğrudan eşdeğerlikleri bu turda tekil canlı tablo sayfasından teyit edilemedi; listede yer almayan dersler için ilgili Fakülte Yönetim Kurulu değerlendirmesi ve Üniversite Akademik Kurulu onayı gerekir. Ayrıca yükseköğretim kurumlarından alınan derslerin intibakı 19.12.2024 tarihli İntibak Yönergesi (https://cdn.ku.edu.tr/cdn/files/registrar/web/Intibak-Yonergesi.pdf) kapsamında yürütülür. Kesin eşdeğerlik için kayıt öncesinde Registrar (registrar@ku.edu.tr) ve APDD'den güncel onay alınmalıdır."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde SAT/ACT geçerli değildir. SAT I (ör. yurt dışı üniversiteden yatay geçişte Okuma min. 500, Matematik min. 600, Yazma min. 500 belirtilmiştir) ve uluslararası sınavlar yalnızca uluslararası öğrenci kabulü ve yurt dışı yatay geçiş kanallarında kullanılır.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "YKS (TYT + AYT / YDT) — ÖSYM Merkezi Yerleştirme",
+          "modules_or_topics": "SAY (Tıp, Hemşirelik, Mühendislikler, Fizik, Kimya, Matematik, MBG): TYT + AYT Matematik/Fen; EA (Hukuk, Ekonomi, İşletme, Uİ, Psikoloji, Sosyoloji, Felsefe): TYT + AYT Matematik/Edebiyat/Sosyal-1; SÖZ (Medya ve Görsel Sanatlar, Tarih, Arkeoloji ve Sanat Tarihi): TYT + AYT Edebiyat/Sosyal-1/Sosyal-2; DİL (Karşılaştırmalı Edebiyat): TYT + YDT",
+          "test_dates": "Her yıl Haziran ayında ÖSYM takvimine göre uygulanır; tercih dönemi Temmuz sonu / Ağustos başı",
+          "applies_to_programs": "T.C. vatandaşlarının Koç Üniversitesi tüm örgün lisans programlarına yerleşimi"
+        },
+        {
+          "exam_name": "KUEPE (Koç University English Proficiency Exam) ve Seviye Belirleme Sınavı",
+          "modules_or_topics": "Reading, Use of English, Listening, Writing ve Speaking becerilerini ölçen kurum içi İngilizce yeterlik sınavı; geçerli dış sınav sunamayanlar önce Seviye Belirleme Sınavı'na girer ve yeterli puan alanlar KUEPE'ye alınır",
+          "test_dates": "Yeni kayıtlı öğrenciler için Ağustos sonu – Eylül ayı (akademik yıl başı); dönem içi oturumlar ELC tarafından ilan edilir",
+          "applies_to_programs": "Tüm lisans programları (%30 İngilizce olan Hukuk Fakültesi dahil)"
+        }
+      ],
+      "interview_required": "Hayır (YKS merkezi yerleştirmesiyle girilen lisans programlarında mülakat veya özel yetenek sınavı uygulanmaz; yalnızca Anadolu Bursiyerleri Programı adayları için ayrı başvuru/değerlendirme süreci yürütülür)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Tüm lisans programları (%30 İngilizce olan Hukuk Fakültesi dâhil) İngilizce yeterlik şartına tabidir. Muafiyet sağlayan resmî eşdeğerlikler (registrar.ku.edu.tr canlı sayfasından doğrulanmıştır): (1) KUEPE: 60/100; (2) YDS / e-YDS: 80/100 (geçerlilik: 5 yıl); (3) TOEFL iBT*: 21 Ocak 2026 öncesi alınan sınavlarda toplam 80 (Writing min. 20), 21 Ocak 2026 ve sonrası alınan sınavlarda toplam 4.5 (6'lık ölçek); MyBest Scores ve Home Edition KABUL EDİLMEZ (geçerlilik: 2 yıl); (4) PTE Academic*: 67/90 (geçerlilik: 2 yıl); (5) Cambridge CAE / CPE*: Grade C (geçerlilik: 3 yıl); (6) e-TEP: 74/120 (geçerlilik: 2 yıl); (7) Oxford Test of English Advanced*: 141–145/170 (tüm bölümler aynı gün girilmeli; geçerlilik: 2 yıl). *ÖSYM Yabancı Dil Sınavları Eşdeğerliklerini Belirleme Yönergesi m. 6/3-d gereği, uluslararası sınavların Türkiye'de alınması hâlinde DEVLET ÜNİVERSİTELERİNE ait binalarda yapılmış olması şarttır. ÖNEMLİ: IELTS, Koç Üniversitesi'nin güncel doğrudan hazırlık muafiyet listesinde YER ALMAMAKTADIR. Ayrıca 21.03.2025 tarihli Akademik Kurul kararı gereği ELC, sunulan dış sınav sonuçlarının güvenilirliğini inceleme, değerlendirme görüşmesi yapma ve gerekirse KUEPE'ye girmeyi zorunlu kılma hakkını saklı tutar.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak KUEPE/İngilizce Hazırlık muafiyeti sağlamaz; aday mutlaka KUEPE'ye girmeli veya yukarıdaki eşdeğer dış sınavlardan geçerli birini (Türkiye'de alındıysa devlet üniversitesi sınav merkezi şartıyla) online kayıt sırasında KUHub'a yüklemelidir. Muafiyet alamayan öğrenci Koç Üniversitesi İngilizce Hazırlık Programı'na (ELC) yerleştirilir."
+    },
+    "application_process": {
+      "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve tercih; yerleşme sonrası Koç Üniversitesi KUHub portalı üzerinden çevrim içi (online) kesin kayıt (registrar.ku.edu.tr)",
+      "deadlines": [
+        {
+          "round": "YKS Sınav Başvurusu",
+          "date": "Genellikle Şubat – Mart (ÖSYM yıllık kılavuzuna göre)",
+          "note": "TYT + ilgili AYT/YDT oturum seçimi zorunludur"
+        },
+        {
+          "round": "YKS Sınavı ve Tercih Dönemi",
+          "date": "Haziran sınav; Temmuz sonu – Ağustos başı tercih",
+          "note": "Anadolu Bursiyerleri Programı başvuruları tercih döneminden önce anadolubursiyerleri.ku.edu.tr üzerinden alınır (yıllık son tarih portalda ilan edilir)"
+        },
+        {
+          "round": "2026 YKS Kesin Kayıt (Online — KUHub)",
+          "date": "24 – 28 Ağustos 2026",
+          "note": "Yatay geçiş kayıtları: 7 – 18 Eylül 2026; 2026-2027 eğitim başlangıç tarihi: 5 Ekim 2026"
+        },
+        {
+          "round": "İngilizce Muafiyet Belgesi / Erişilebilirlik Desteği",
+          "date": "Kayıt sırasında (erişilebilirlik bildirimi için en geç 31 Ağustos 2026)",
+          "note": "Dış sınav belgesi sunulmayan adaylar Seviye Belirleme / KUEPE takvimine yönlendirilir"
+        }
+      ],
+      "reference_letters_count": "0 (YKS merkezi yerleştirmesinde tavsiye mektubu gerekmez; Anadolu Bursiyerleri veya burs komitesi süreçleri ayrıca belge isteyebilir)",
+      "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmesinde niyet mektubu/essay istenmez; Anadolu Bursiyerleri Programı'nda ayrı başvuru formu bulunur)",
+      "portfolio_or_maker_supplement": "Yok (Medya ve Görsel Sanatlar dahil tüm Koç Üniversitesi lisans programları portfolyosuz ve özel yetenek sınavsız, merkezi YKS puanıyla öğrenci alır)",
+      "required_documents_checklist": [
+        "Milli Eğitim Bakanlığı resmi lise diploması veya mezuniyet belgesi (PDF olarak KUHub'a yüklenir; yurt dışı lise mezunları için denklik belgesi)",
+        "Nüfus cüzdanı / T.C. Kimlik Kartı (ön ve arka yüz tek PDF olarak)",
+        "Biyometrik fotoğraf (beyaz fonda, 3 cm x 2 cm boyutlarında)",
+        "İngilizce hazırlıktan muafiyet talep edilecekse: Geçerli TOEFL iBT / YDS / e-YDS / PTE Academic / CAE / CPE / e-TEP / Oxford Test of English Advanced sonuç belgesi (IELTS kabul edilmez; Türkiye'de alındıysa devlet üniversitesi binası şartı)",
+        "Yurtta kalacak öğrenciler için: e-Devlet üzerinden alınmış Adli Sicil Kaydı ve Adli Sicil Arşiv Kaydı ('kurum tipi: resmi')",
+        "Ödeme dekontu / mali işlem tamamlama ve burslu öğrenciler hariç KUHub Kayıt Bilgileri Formu ile gerekiyorsa Yurt Başvuru Formu",
+        "Hemşirelik Fakültesi öğrencileri için (2. sınıf klinik uygulamalar öncesi): akciğer filmi raporu uygunluk beyanı ile Hepatit-B ve Tetanoz aşı tamamlanma beyanı",
+        "AP ders muafiyeti talep edilecekse: College Board üzerinden alınan resmi AP skor raporu (İngilizce Hazırlık tamamlanmadan önce/kayıt sürecinde)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 akademik yılı (KDV %10 dahil, yıllık tahsil edilir — Güz ve Bahar kapsamlı): Tıp Fakültesi dışındaki tüm lisans programları ve Yabancı Dil Hazırlık Programı Ücretli 2.180.000 TL / %50 Burslu 1.090.000 TL / Tam Burslu 0 TL. Tıp Fakültesi %50 Burslu 1.624.500 TL (referans tam ücret 3.249.000 TL; Tıp'a YKS ile yalnızca Tam Burslu ve %50 Burslu öğrenci alınır; %50 Burslu Tıp öğrencisi İngilizce Hazırlık okursa 1.090.000 TL öder). Yemek, yurt ve ulaşım ücrete dahil değildir.",
+      "annual_tuition_eu": "T.C. vatandaşları için yukarıdaki TL tarifesi geçerlidir (yabancı uyruklu/uluslararası kontenjan tarifesi ayrı olup international.ku.edu.tr üzerinden USD olarak ilan edilir).",
+      "estimated_annual_living_cost": "Yurt ücretleri (Rumeli Feneri Kampüsü / Batı Kampüs) 2026 Güz + 2027 Bahar tam akademik yılı için KDV dahil olarak KUHP ve Yurt Müdürlüğü üzerinden ilan edilir (dönemlik başvuru kabul edilmez). Kesin 2026-2027 oda bazlı yurt/yemek toplam tutarı halka açık statik sayfada yer almadığından UNVERIFIED.",
+      "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "ÖSYM Tam Burs (%100) ve Destek Bursu (%50)",
+          "coverage": "Tam Burs: öğrenim ücretinin tamamından (%100) muafiyet; Destek Bursu: %50 öğrenim ücreti muafiyeti. Karşılıksızdır; akademik başarısızlık nedeniyle kesilmez (disiplin cezası hariç). Süreler: Hazırlık 2 yarıyıl, 4 yıllık lisans 8 yarıyıl, Tıp 12 yarıyıl (ÇAP için ek süre uygulanabilir).",
+          "criteria": "İlgili burslu kontenjana ÖSYM YKS ile yerleşme. DİKKAT (m. 6.7.1): Felsefe, Sosyoloji, Tarih, Arkeoloji ve Sanat Tarihi, Karşılaştırmalı Edebiyat, Matematik, Fizik ve Kimya bölümlerine tam burslu yerleşenler başka bölüme kurum içi yatay geçiş yaparlarsa burs (ve varsa KUDEB) haklarını kaybeder.",
+          "deadline": "YKS merkezi yerleştirmesiyle otomatik tanımlanır"
+        },
+        {
+          "name": "Koç Üniversitesi Başarı Bursu (YKS İlk 100)",
+          "coverage": "Ücretsiz yurt, aylık cep harçlığı (güncel KUDEB/başarı referansı: akademik yıl boyunca aylık 13.500 TL) ve dönemlik kitap bursu (dönemlik 7.000 TL, Güz ve Bahar)",
+          "criteria": "YKS yerleştirme sıralamasında ilk 100 içinde yer alarak Koç Üniversitesi tam burslu kontenjanlarına yerleşmek",
+          "deadline": "Başvuru gerekmez; YKS yerleştirmesiyle otomatik tanımlanır"
+        },
+        {
+          "name": "Koç Üniversitesi Destek Bursu (KUDEB)",
+          "coverage": "İhtiyaca göre yurt bursu ve/veya aylık cep harçlığı ve/veya kitap bursu (kısmi/tam yaşam desteği; değerlendirme yalnızca finansal duruma göre KUDEB Komitesi tarafından yapılır). Süre: normal eğitim süresi; Hazırlık için en fazla 4 yarıyıl, ÇAP için +2 yarıyıl uzatma.",
+          "criteria": "Sosyo-ekonomik ihtiyaç belgesiyle KUDEB Başvuru Formu dolduran uygun tam burslu/GSB Sporcu/Şehit-Gazi yakını öğrenciler",
+          "deadline": "Tercih dönemi / ilan edilen yıllık başvuru takvimi"
+        },
+        {
+          "name": "Anadolu Bursiyerleri Programı",
+          "coverage": "%100 öğrenim ücreti muafiyeti, 3–5 kişilik odalarda ücretsiz yurt konaklaması, yılda 10 ay cep harçlığı ve normal öğrenim süresi boyunca ders kitabı desteği (Hazırlık + 4 yıl; doğrudan 1. sınıftan başlayanlarda 4 yıl)",
+          "criteria": "Maddi imkânları kısıtlı, akademik başarısı yüksek adayların ayrı başvuru ve değerlendirme süreciyle seçilip bağışçı eşleşmesiyle desteklenmesi",
+          "deadline": "anadolubursiyerleri.ku.edu.tr yıllık takvimine göre (YKS tercih dönemi öncesi)"
+        },
+        {
+          "name": "Vehbi Koç Vakfı (VKV) ve Devlet Destekleri (KYK)",
+          "coverage": "VKV karşılıksız lisans bursu (ihtiyaç ve başarı temelli) ile KYK burs/öğrenim kredisi",
+          "criteria": "İlgili kurumların yıllık gelir ve akademik başarı koşulları",
+          "deadline": "Her akademik yıl başında (VKV genelde Eylül–Ekim; KYK Ekim–Kasım)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Koç Üniversitesi, Çift Anadal Programı (ÇAP — en erken 3., en geç 5. yarıyıl başında; min. GNO 3,00/4,00 ve ilgili sınıf/başarı şartları; 1. sınıftan itibaren toplam 10 yarıyıl süre) ve Yandal/Uzmanlaşma programlarında Türkiye'nin en esnek kurumlarından biridir (apdd.ku.edu.tr). Biyomedikal alanında bağımsız lisans yoktur ancak Fen Bilimleri Enstitüsü bünyesinde Biyo-Medikal Bilimler ve Mühendislik M.S./Ph.D. programları mevcuttur; Kimya ve Biyoloji Mühendisliği veya MBG lisansından bu alana geçiş oldukça uygundur.",
+    "fit_by_field": {
+      "cs_software": "Mühendislik Fakültesi'nde Bilgisayar Mühendisliği (SAY, 2026 Tam Burslu: 520. sıra; %50: 41.535; Ücretli: 181.764) yüksek araştırma kalitesi, yapay zekâ odak alanları ve ÇAP esnekliğiyle öne çıkar.",
+      "core_engineering": "Elektrik-Elektronik (2026 Tam Burslu: 123), Endüstri (497) ve Makine (1.231) Mühendislikleri Türkiye'nin en seçici mühendislik programları arasındadır. Havacılık/Uzay veya Malzeme/İnşaat mühendisliği lisansı yoktur.",
+      "design_3d_modeling": "Koç Üniversitesi'nde Mimarlık, Endüstriyel Tasarım veya bağımsız 3B Modelleme LİSANS programı YOKTUR. Görsel/dijital üretim tarafı için yalnızca İnsani Bilimler ve Edebiyat Fakültesi'ndeki Medya ve Görsel Sanatlar (SÖZ) programı incelenebilir.",
+      "biomedical_bioeng": "Bağımsız Biyomedikal Mühendisliği veya Biyomühendislik LİSANS programı yoktur. En yakın lisans köprüsü Kimya ve Biyoloji Mühendisliği (SAY, 2026 Tam Burslu: 1.501) olup, Biyo-Medikal Bilimler ve Mühendislik yalnızca lisansüstü (M.S./Ph.D.) düzeyde sunulur.",
+      "molecular_compbio": "Fen Fakültesi güçlü araştırma odaklıdır: Fizik (2026 Tam Burslu: 1.163), Moleküler Biyoloji ve Genetik (1.919), Matematik (2.476) ve Kimya (6.497). Dikkat: Fizik, Matematik ve Kimya tam burslularında kurum içi yatay geçişte burs kaybı kuralı vardır.",
+      "medicine_health": "Koç Üniversitesi Tıp Fakültesi (SAY, 2026 Tam Burslu: 65; %50 Burslu: 1.361) Türkiye'nin en yüksek sıralamalı %100 İngilizce tıp programlarındandır (yalnızca Tam ve %50 Burslu kontenjan). Ayrıca Hemşirelik Fakültesi (Tam Burslu: 55.118) mevcuttur; Diş Hekimliği ve Eczacılık yoktur.",
+      "econ_business_finance": "CASE (İİBF) amiral gemisidir: Ekonomi (EA, 2026 Tam Burslu: 67; %50: 6.268) ve İşletme (EA, 2026 Tam Burslu: 128; %50: 4.465). Uluslararası değişim ağı (Georgetown, Northwestern, Bocconi, Sciences Po, NUS vb.) çok geniştir.",
+      "law_ir_politics": "Hukuk Fakültesi (EA, 2026 Tam Burslu: 105; %50: 4.141) %30 İngilizce eğitim verir ve zorunlu İngilizce hazırlığa tabidir. CASE bünyesinde Uluslararası İlişkiler (EA, 2026 Tam Burslu: 205; %50: 21.178) %100 İngilizcedir.",
+      "psychology_cogsci": "CSSH bünyesinde Psikoloji (EA, 2026 Tam Burslu: 329; %50: 51.721) güçlü laboratuvar ve araştırma altyapısına sahiptir. Bağımsız lisans Bilişsel Bilim/Sinirbilim programı yoktur.",
+      "humanities_arts_media": "Medya ve Görsel Sanatlar (SÖZ, 2026 Tam Burslu: 245 — portfolyosuz), Tarih (SÖZ, 99), Arkeoloji ve Sanat Tarihi (SÖZ, 303), Sosyoloji (EA, 507), Karşılaştırmalı Edebiyat (DİL, 710) ve Felsefe (EA, 2.112) %100 İngilizce sunulur. Konservatuvar/güzel sanatlar stüdyo lisansı yoktur."
+    },
+    "general_notes": {
+      "advantages": [
+        "QS World University Rankings 2026 #323 dünya (+78 sıra yükseliş; QS Europe 2026 #143); çok güçlü uluslararası değişim ağı (Erasmus+ ve dünya çapında 300–350 giden öğrenci/yıl)",
+        "Akademik başarısızlıktan dolayı burs kesilmez (karşılıksız burs); YKS İlk 100 tam burslulara otomatik ücretsiz yurt, aylık cep harçlığı ve dönemlik kitap bursu (Başarı Bursu); ayrıca ihtiyaç temelli KUDEB ve Anadolu Bursiyerleri Programı",
+        "Geniş ve esnek Çift Anadal (ÇAP), Yandal ve Uzmanlaşma programı mimarisi (Hukuk, Mühendislik, Fen, CASE ve CSSH arasında çapraz geçiş imkânı)",
+        "College Board AP skorlarıyla kayıt sonrası en fazla 3 temel 1. sınıf dersinden muafiyet olanağı (Calculus AB/BC, Statistics, Chemistry, Physics C, Biology, CS A/CSP)",
+        "Tıp Fakültesi dahil neredeyse tüm programlarda %100 İngilizce eğitim (Hukuk %30 İngilizce) ve Medya & Görsel Sanatlar dahil tüm bölümlere portfolyosuz/mülakatsız merkezi YKS girişi"
+      ],
+      "risks_and_traps": [
+        "Yüksek öğrenim ücreti (2026-2027, KDV dahil, yıllık tahsil edilir): Tıp dışı Ücretli 2.180.000 TL / %50 Burslu 1.090.000 TL; Tıp %50 Burslu 1.624.500 TL. 2026-2027'den itibaren dönemlik yerine YILLIK tahsilat yapılmaktadır; yurt/yemek ücrete dahil değildir.",
+        "KURUM İÇİ YATAY GEÇİŞ BURS TUZAĞI (Destek Bursu Yönergesi m. 6.7.1): Felsefe, Sosyoloji, Tarih, Arkeoloji ve Sanat Tarihi, Karşılaştırmalı Edebiyat, Matematik, Fizik ve Kimya bölümlerine tam burslu yerleşenler başka bir bölüme kurum içi yatay geçiş yaparsa burs ve varsa KUDEB haklarını kaybeder!",
+        "IELTS, Koç Üniversitesi'nin güncel İngilizce hazırlık muafiyet listesinde YER ALMAMAKTADIR. Ayrıca Türkiye'de alınan TOEFL iBT / PTE / CAE-CPE / Oxford Advanced sınavlarının DEVLET ÜNİVERSİTESİ binalarında yapılmış olması şarttır ve TOEFL iBT 21 Ocak 2026 sonrası yeni 4.5/6 ölçeğine geçmiştir (Home Edition ve MyBest kabul edilmez).",
+        "İngilizce eğitim veren özel Türk liselerinden mezun olmak KUEPE muafiyeti sağlamaz.",
+        "Koç Üniversitesi'nde Mimarlık, Endüstriyel Tasarım, Diş Hekimliği, Eczacılık, Havacılık/Uzay, İnşaat/Malzeme Müh. ve bağımsız Biyomedikal Müh. lisans programları yoktur.",
+        "AP dersleri YKS kabulünde puan getirmez ve en fazla 3 dersle sınırlıdır; PHYS 101L/102L laboratuvarları muafiyete otomatik dahil değildir.",
+        "Bazı bölümlerde kontenjan yapısı yıldan yıla değişmektedir (ör. 2026'da Kimya ve Felsefe'de %50 burslu kontenjan açılmamış, yalnızca Tam Burslu kontenjan verilmiştir)."
+      ],
+      "rk_l11_l12_course_advice": "Koç Üniversitesi hedefleyen ve yurt dışı başvurularını da paralel yürüten bir aday için L11–L12 ders dengesi şöyle kurulmalıdır: (1) YKS çekirdeği: Tıp/Mühendislik/Fen için SAY (AYT Matematik + Fen), Hukuk/Ekonomi/İşletme/Uİ/Psikoloji/Sosyoloji/Felsefe için EA (AYT Matematik + Edebiyat/Sosyal-1), Medya-Görsel Sanatlar/Tarih/Arkeoloji için SÖZ, Karşılaştırmalı Edebiyat için DİL hazırlığı belirleyicidir; burslu hedefi olanlar için ilk 100–2.000 bandı hedeflenmelidir. (2) AP seçimi: YKS kabulünde puan getirmese de kayıt sonrası en fazla 3 ders muafiyeti sağladığından AP Calculus AB veya BC (5 → MATH 102/106), AP Statistics (4–5 → MATH 201), AP Chemistry (5 → CHEM 101), AP Physics C (5 → PHYS 101/102), AP Biology (5 → MBGE 101) veya AP CS A/CSP (4 → UNIV 199) en yüksek dönüşümü verir; aynı zamanda yurt dışı başvurularını da güçlendirir. (3) Dil sınavı planı: Koç IELTS kabul etmediğinden ve İngilizce lise mezuniyeti KUEPE muafiyeti sağlamadığından, yurt dışı için IELTS alınsa bile Koç muafiyeti için TOEFL iBT (21.01.2026+ min. 4.5/6, Türkiye'de devlet üniversitesi sınav merkezinde) / PTE Academic (67/90) planlanmalı ya da doğrudan KUEPE'ye (60/100) hazırlanılmalıdır."
+    },
+    "verification_gaps": [
+      "Koç Üniversitesi'nin tekil canlı AP ders muafiyeti tablo sayfası/PDF'i bu oturumda doğrudan HTTP ile açılamadı; tablo verileri ku.edu.tr arama indekslerinden derlendi (3 ders sınırı ve Calculus AB/BC, Statistics, Chemistry, Physics C, Biology, CS A/CSP eşdeğerlikleri tutarlıdır). AP Psychology (PSYC 100), AP Economics, AP Seminar ve AP Research doğrudan muafiyet durumları kesin olarak doğrulanamadı (UNVERIFIED) — kayıt öncesi registrar@ku.edu.tr ve APDD'den güncel teyit önerilir.",
+      "2026 YKS taban puan/sıralamaları YÖK Atlas/ÖSYM yansımalarından derlendi; özellikle Hukuk Burssuz/Ücretli (59 kont., 54 yerleşen, taban puan 370,960 — başarı sırası gösterilmedi), Bilgisayar Müh. Ücretli taban puanı ve Endüstri Müh. Ücretli 2026 kesin tabanı için ÖSYM Tablo 4 / YÖK Atlas canlı sayfasından son kontrol yapılmalıdır. (2025 verileri ve tüm 2026 kontenjan sayıları doğrudan adaylar.ku.edu.tr resmi sayfasından doğrulanmıştır.)",
+      "ÖSYM 9 haneli kesin program kodları yalnızca Tıp Tam Burslu (203910699) ve İşletme Tam Burslu (203910309) için teyit edildi; diğer programların 9 haneli kodları UNVERIFIED (kurum kodu 2039 doğrulanmıştır).",
+      "2026-2027 oda bazlı yurt ve yemek ücretleri KUHP iç portalında yayımlandığından kesin yıllık toplam TL tutarı halka açık statik sayfadan doğrulanamadı (UNVERIFIED).",
+      "QS World University Rankings by Subject geniş alan ve dar alan sıralamaları ku.edu.tr duyurularından derlendi; tüm alt sıraların 2026 edisyonuna ait olup olmadığı topuniversities.com (403 engeli nedeniyle) üzerinden bağımsız olarak teyit edilemedi (QS 2026 genel #323 ve QS Europe 2026 #143 ku.edu.tr tarafından doğrulanmıştır)."
+    ],
+    "source_urls": [
+      "https://adaylar.ku.edu.tr/aday-ogrencilerimiz/burslar-ve-egitim-ucretleri/",
+      "https://registrar.ku.edu.tr/",
+      "https://registrar.ku.edu.tr/kayit-bilgileri/lisans-kayitlari-yks-yurtici-yatay-gecis-t-c-vatandasi-yurtdisi-transfer-ogrencileri/ingilizce-dil-hazirlik-elc/",
+      "https://registrar.ku.edu.tr/kayit-bilgileri/lisans-kayitlari-yks-yurtici-yatay-gecis-t-c-vatandasi-yurtdisi-transfer-ogrencileri/kayit-icin-gerekli-belgeler/",
+      "https://registrar.ku.edu.tr/kayit-bilgileri/lisans-kayitlari-yks-yurtici-yatay-gecis-t-c-vatandasi-yurtdisi-transfer-ogrencileri/odeme-bilgileri/",
+      "https://registrar.ku.edu.tr/kayit-bilgileri/lisans-kayitlari-yks-yurtici-yatay-gecis-t-c-vatandasi-yurtdisi-transfer-ogrencileri/yurtlar/",
+      "https://registrar.ku.edu.tr/yonergeler-ve-uygulama-esaslari/",
+      "https://apdd.ku.edu.tr/kurallar-ve-prosedurler/yonergeler-ve-uygulama-esaslari/",
+      "https://apdd.ku.edu.tr/akademik-programlar/anadal-cift-anadal-yandal-ve-uzmanlasma-programlari/cift-anadal-programlari/",
+      "https://apdd.ku.edu.tr/akademik-programlar/anadal-cift-anadal-yandal-ve-uzmanlasma-programlari/yandal-programlari/",
+      "https://cdn.ku.edu.tr/cdn/files/registrar/web/Intibak-Yonergesi.pdf",
+      "https://cdn.ku.edu.tr/cdn/files/registrar/web/koc-universitesi-destek-bursu-yonergesi.pdf",
+      "https://anadolubursiyerleri.ku.edu.tr/",
+      "https://www.ku.edu.tr/en/academics/english-language-center/",
+      "https://medicine.ku.edu.tr/",
+      "https://nursing.ku.edu.tr/",
+      "https://law.ku.edu.tr/",
+      "https://eng.ku.edu.tr/bilgisayar-muhendisligi/",
+      "https://eng.ku.edu.tr/elektrik-ve-elektronik-muhendisligi/",
+      "https://eng.ku.edu.tr/endustri-muhendisligi/",
+      "https://eng.ku.edu.tr/makine-muhendisligi/",
+      "https://eng.ku.edu.tr/kimya-ve-biyoloji-muhendisligi/",
+      "https://science.ku.edu.tr/bolumler/molekuler-biyoloji-ve-genetik/",
+      "https://science.ku.edu.tr/bolumler/fizik/",
+      "https://science.ku.edu.tr/bolumler/matematik/",
+      "https://science.ku.edu.tr/bolumler/kimya/",
+      "https://case.ku.edu.tr/bolumler/ekonomi/",
+      "https://case.ku.edu.tr/bolumler/isletme/",
+      "https://case.ku.edu.tr/bolumler/uluslararasi-iliskiler/",
+      "https://cssh.ku.edu.tr/bolumler/psikoloji/",
+      "https://cssh.ku.edu.tr/bolumler/medya-ve-gorsel-sanatlar/",
+      "https://cssh.ku.edu.tr/bolumler/tarih/",
+      "https://cssh.ku.edu.tr/bolumler/sosyoloji/",
+      "https://cssh.ku.edu.tr/bolumler/felsefe/",
+      "https://cssh.ku.edu.tr/bolumler/karsilastirmali-edebiyat/",
+      "https://cssh.ku.edu.tr/bolumler/arkeoloji-ve-sanat-tarihi/",
+      "https://yokatlas.yok.gov.tr/",
+      "https://www.osym.gov.tr/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "tr_sabanci",
+    "university_name": "Sabancı Üniversitesi",
+    "country": "Türkiye",
+    "region": "TR",
+    "official_domain": "sabanciuniv.edu",
+    "academic_year_checked": "2026-2027 akademik yılı (2026 YKS yerleştirme verileri, 2026-2027 öğrenim/yurt ücretleri, burslar ve güncel TGY/ELAE muafiyet kuralları; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "#404 dünya (QS World University Rankings 2026; 1.501 üniversite arasında #404, Türkiye 5.'si — önceki yıl #516; Sabancı Üniversitesi / gazeteSU resmî duyurusu)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026: Engineering & Technology #266 (bir önceki yıl #308'den 42 sıra yükseliş), Social Sciences & Management #353; Alan bazlı bantlar: Electrical & Electronic Engineering #251-300, Business & Management #251-300, Politics & International Studies #251-300, Accounting & Finance #301-375, Computer Science & Information Systems #351-400, Mechanical/Aeronautical/Manufacturing Eng. #351-400, Economics & Econometrics #351-400, Materials Science #351-400, Mathematics #401-450, Physics & Astronomy #551-600, Biological Sciences #651-700",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Bilgisayar Bilimi ve Mühendisliği (Computer Science and Engineering) — MDBF (Program Seçme Özgürlüğü)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Sabancı Üniversitesi 'Program Seçme Özgürlüğü' sistemiyle çalışır: Adaylar ÖSYM'de doğrudan bölüm değil 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' fakülte grubunu tercih eder (ÖSYM kurum kodu: 2051). İlk sınıf ortak Temel Geliştirme Programı (TGP) sonrası 12 diploma programından biri ek sınavsız seçilir (farklı fakülteden MDBF programına geçiş için SAY ilk 300.000 şartı ve eşdeğer en düşük taban puan koşulu uygulanır).",
+          "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı / taban puan oluşmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+          "Eğitim dili %100 İngilizce: Temel Geliştirme Yılı (TGY / Hazırlık) muafiyeti için ELAE 2. Aşama en az 70 veya TOEFL iBT 85 (21 Ocak 2026 ve sonrası için yeni ölçek 4.5) / PTE Academic 71 (her bölümden en az 67) / CAE C / CPE C / YDS 90 gerekir; IELTS kabul edilmez."
+        ],
+        "official_program_url": "https://cs.sabanciuniv.edu/en"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Veri Bilimi ve Analitiği (Data Science and Analytics) — MDBF (Disiplinlerarası: MDBF + SSBF + YBF)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Disiplinlerarası lisans programı: MDBF, SSBF ve YBF ortak katkısıyla yürütülür; MDBF çatısı altında yer alır. ÖSYM'de doğrudan bölüm değil fakülte grubu tercih edilir (ÖSYM kurum kodu: 2051). MDBF programlarına başka fakülteden geçiş/bildirim için SAY ilk 300.000 başarı sırası şartı zorunludur.",
+          "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı / taban puan oluşmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://fens.sabanciuniv.edu/tr/dsa"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Elektronik Mühendisliği (Electronics Engineering) — MDBF",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Program Seçme Özgürlüğü: ÖSYM'de 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda diploma programı bildirimi yapılır (dış fakülteden geçişte SAY ilk 300.000 şartı).",
+          "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://ee.sabanciuniv.edu/en"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Endüstri Mühendisliği (Industrial Engineering) — MDBF",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Program Seçme Özgürlüğü: ÖSYM'de 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda diploma programı bildirimi yapılır (dış fakülteden geçişte SAY ilk 300.000 şartı).",
+          "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://ie.sabanciuniv.edu/en"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mekatronik Mühendisliği (Mechatronics Engineering) — MDBF",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Program Seçme Özgürlüğü: ÖSYM'de 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda diploma programı bildirimi yapılır (dış fakülteden geçişte SAY ilk 300.000 şartı).",
+          "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://me.sabanciuniv.edu/en"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Malzeme Bilimi ve Nanomühendislik (Materials Science and Nanoengineering) — MDBF",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Program Seçme Özgürlüğü: ÖSYM'de 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda diploma programı bildirimi yapılır (dış fakülteden geçişte SAY ilk 300.000 şartı).",
+          "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://mat.sabanciuniv.edu/en"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Moleküler Biyoloji, Genetik ve Biyomühendislik (Molecular Biology, Genetics and Bioengineering) — MDBF",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Program Seçme Özgürlüğü: Bütünleşik tek bir lisans programı olarak hem moleküler biyoloji/genetik/biyoinformatik hem biyomühendislik alanını kapsar. ÖSYM'de 'Mühendislik ve Doğa Bilimleri Programları (MDBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); dış fakülteden geçişte SAY ilk 300.000 şartı uygulanır.",
+          "2026 YKS — MDBF Girişi (SAY, İngilizce): Burslu (%100) taban puan 525,14 / başarı sırası 5.121 / kont. 81 | %50 İndirimli taban puan 456,18 / sıra 57.775 / kont. 160 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli: kont. 245 (dolmadı). 2025 YKS karşılaştırması: Burslu 529,12 / sıra 2.093 | %50 İndirimli 437,48 / sıra 57.932 | Ücretli 326,27 / sıra 227.187.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://bio.sabanciuniv.edu/en"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Ekonomi (Economics) — SSBF",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Program Seçme Özgürlüğü: ÖSYM'de 'Sanat ve Sosyal Bilimler Programları (SSBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda diploma programı bildirimi yapılır (farklı fakülteden geçişte eşdeğer program en düşük taban puan koşulu).",
+          "2026 YKS — SSBF Girişi (EA, İngilizce): Burslu (%100) taban puan 508,28 / başarı sırası 441 / kont. 27 (yerleşen 30) | %50 İndirimli taban puan 372,59 / sıra 92.169 / kont. 65 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli taban puan 270,15 / sıra 583.904 / kont. 55. 2025 YKS karşılaştırması: Burslu 501,85 / sıra 430 | %50 İndirimli 362,39 / sıra 93.592 | Ücretli 285,41 / sıra 455.225.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://econ.sabanciuniv.edu/en"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Yönetim Bilimleri (Management) — YBF (Sabancı Business School, AACSB akreditasyonlu)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Program Seçme Özgürlüğü: ÖSYM'de 'Yönetim Bilimleri Programları (YBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda Yönetim Bilimleri diploma programı bildirimi yapılır (SSBF veya MDBF öğrencileri de koşulları sağlayarak ÇAP/geçiş yapabilir).",
+          "2026 YKS — YBF Girişi (EA, İngilizce): Burslu (%100) taban puan 516,22 / başarı sırası 284 / kont. 27 (yerleşen 30) | %50 İndirimli taban puan 390,10 / sıra 58.619 / kont. 85 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli taban puan 290,78 / sıra 424.052 / kont. 60. 2025 YKS karşılaştırması: Burslu 508,29 / sıra 290 | %50 İndirimli 383,18 / sıra 52.615 | Ücretli 296,39 / sıra 372.630.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://sbs.sabanciuniv.edu/tr"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Siyaset Bilimi ve Uluslararası İlişkiler (Political Science and International Relations) — SSBF",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Not: Eski ayrı 'Siyaset Bilimi' ve 'Uluslararası Çalışmalar' programları 2020-2021 akademik yılı itibarıyla kapatılmış olup güncel tek program adı 'Siyaset Bilimi ve Uluslararası İlişkiler'dir.",
+          "Program Seçme Özgürlüğü: ÖSYM'de 'Sanat ve Sosyal Bilimler Programları (SSBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051).",
+          "2026 YKS — SSBF Girişi (EA, İngilizce): Burslu (%100) taban puan 508,28 / başarı sırası 441 / kont. 27 (yerleşen 30) | %50 İndirimli taban puan 372,59 / sıra 92.169 / kont. 65 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli taban puan 270,15 / sıra 583.904 / kont. 55. 2025 YKS karşılaştırması: Burslu 501,85 / sıra 430 | %50 İndirimli 362,39 / sıra 93.592 | Ücretli 285,41 / sıra 455.225.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://pols.sabanciuniv.edu/en"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psikoloji (Psychology) — SSBF",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Program Seçme Özgürlüğü: ÖSYM'de 'Sanat ve Sosyal Bilimler Programları (SSBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051); 1. sınıf sonunda Psikoloji diploma programı bildirimi yapılır.",
+          "2026 YKS — SSBF Girişi (EA, İngilizce): Burslu (%100) taban puan 508,28 / başarı sırası 441 / kont. 27 (yerleşen 30) | %50 İndirimli taban puan 372,59 / sıra 92.169 / kont. 65 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli taban puan 270,15 / sıra 583.904 / kont. 55. 2025 YKS karşılaştırması: Burslu 501,85 / sıra 430 | %50 İndirimli 362,39 / sıra 93.592 | Ücretli 285,41 / sıra 455.225.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://psy.sabanciuniv.edu/en"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Görsel Sanatlar ve Görsel İletişim Tasarımı (Visual Arts and Visual Communication Design) — SSBF",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Program Seçme Özgürlüğü: ÖSYM'de 'Sanat ve Sosyal Bilimler Programları (SSBF)' grubu tercih edilir (ÖSYM kurum kodu: 2051). Özel yetenek sınavı veya girişte portfolyo şartı YOKTUR; merkezi YKS EA puanıyla yerleşilir. Dijital medya, ses, etkileşim ve 3B tasarım unsurları içerir.",
+          "2026 YKS — SSBF Girişi (EA, İngilizce): Burslu (%100) taban puan 508,28 / başarı sırası 441 / kont. 27 (yerleşen 30) | %50 İndirimli taban puan 372,59 / sıra 92.169 / kont. 65 | %25 Burslu: ÖSYM kılavuzunda açılmamaktadır | Ücretli taban puan 270,15 / sıra 583.904 / kont. 55. 2025 YKS karşılaştırması: Burslu 501,85 / sıra 430 | %50 İndirimli 362,39 / sıra 93.592 | Ücretli 285,41 / sıra 455.225.",
+          "İngilizce hazırlık muafiyeti: ELAE 2. Aşama ≥70, TOEFL iBT ≥85 (21 Ocak 2026 sonrası ≥4.5), PTE Academic ≥71 (alt skor ≥67), CAE/CPE ≥C veya YDS ≥90."
+        ],
+        "official_program_url": "https://www.sabanciuniv.edu/tr/gorsel-sanatlar-ve-gorsel-iletisim-tasarimi-lisans-programi"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "false (T.C. vatandaşları için lise diploması veya AP/SAT/IB ile doğrudan sınavsız kayıt yoktur; ÖSYM YKS merkezi yerleştirmesi zorunludur)",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "Yalnızca İngilizce yeterliği (ELAE veya eşdeğer kabul edilen dış sınav) sağlanamazsa 1 yıllık Temel Geliştirme Yılı (TGY / İngilizce Hazırlık) zorunludur; akademik foundation yoktur",
+      "minimum_gpa_percent": null,
+      "details": "T.C. vatandaşları (İngilizce eğitim veren özel Türk liselerinden mezun adaylar dahil) Sabancı Üniversitesi lisans programlarına yalnızca ÖSYM tarafından düzenlenen YKS (TYT + AYT) merkezi yerleştirme puanıyla ve OBP katkısıyla yerleşebilir. Sabancı Üniversitesi'nde bölüm yerine 3 fakülte grubu (MDBF: SAY, SSBF: EA, YBF: EA) tercih edilir; 1. sınıf sonunda 12 lisans diploma programından biri seçilir. Farklı fakültedeki bir programı seçmek isteyen öğrencinin merkezi yerleştirme puanı, o programın yurt içindeki eşdeğerlerinin en düşük taban puanından az olmamalıdır (MDBF için ayrıca SAY ilk 300.000 başarı sırası şartı zorunludur). Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "not_used_for_admission — T.C. vatandaşları için YKS kabulünde AP skorları kullanılmaz ve Diploma Katkı Bursu listesinde de AP yer almamaktadır. AP yalnızca (a) yabancı uyruklu/uluslararası öğrenci kabul kanalında (genellikle en az 3 farklı AP dersinden 3+) ve (b) kayıt sonrası belirli İngilizce (ENG 101) muafiyet değerlendirmelerinde referans alınabilmektedir.",
+      "min_ap_count": "YKS kabulünde AP şartı yok (0 AP); uluslararası öğrenci kabul kanalında en az 3 farklı AP dersi",
+      "min_ap_scores": "UNVERIFIED (Sabancı Üniversitesi'nin kamuya açık güncel web sayfalarında MATH 101/102, NS 101/102, CS 201, ECON gibi dersler için 4/5 puanlı merkezi bir AP 1. sınıf ders muafiyet tablosu yayımlanmamaktadır)",
+      "ap_calc_ab_accepted": "UNVERIFIED",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "YKS kabulünde hiçbir AP dersi yerleştirme puanına doğrudan eklenmez",
+        "Diploma Katkı Bursu (%10 ek muafiyet) yalnızca IB ≥34, Abitur ≤2, SAT ≥1410, Fransız Bakaloryası ≥16 ve GCE A-Level (AAB) için geçerlidir; AP bu listede yer almaz",
+        "AP Seminar ve AP Research için kamuya açık merkezi bir kredi/muafiyet karşılığı bulunmamaktadır"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "ÖNEMLİ BULGU (kontrol tarihi 2026-12-21): Sabancı Üniversitesi'nin kamuya açık resmî sayfalarında (sabanciuniv.edu, fdd.sabanciuniv.edu, sl.sabanciuniv.edu) MATH 101/102, NS 101/102, IF 100, CS 201 veya ECON gibi 1. sınıf dersleri için otomatik bir AP 4/5 puan kredi transferi / muafiyet tablosu bulunmamaktadır (UNVERIFIED). Sabancı'da fiilî muafiyet yolları şunlardır: (1) ENG 101 (Freshman English): Diller Okulu / geçmiş düzenlemelerde, gerekli ELAE 2. Aşama baraj şartı da sağlanmak kaydıyla AP English Language and Composition veya AP English Literature and Composition'dan en az 3 puan alınması hâlinde ENG 101 muafiyeti tanınabildiği belirtilmiştir (kayıt yılına ait güncel teyit Diller Okulu'ndan alınmalıdır). (2) MATH 101 (Calculus I): Otomatik AP dönüşümü yerine Temel Geliştirme Direktörlüğü (FDD) tarafından dönem başında yapılan yüz yüze MATH 101 Muafiyet Sınavı uygulanır (≥85/100: 85–89 A-, 90–100 A). (3) IF 100 (Computational Approaches to Problem Solving / Python): Benzer biçimde FDD tarafından dönem başında yapılan yüz yüze IF 100 Muafiyet Sınavı ile A- veya A harf notuyla muafiyet alınabilir (yazılı kabul dilekçesi şartıyla). (4) NS 101/102 (Science of Nature): Disiplinlerarası modüler ders yapısı nedeniyle otomatik AP dönüşüm tablosu yoktur. (5) Bireysel kredi/ders intibak talepleri için kayıt sırasında College Board resmi skor raporuyla Öğrenci Kaynakları ve ilgili Fakülte Dekanlığı/Temel Geliştirme Direktörlüğü'ne başvurulmalıdır."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde SAT/ACT geçerli değildir. ANCAK YKS ilk 20.000 sıralama içinde indirimli (%50) veya burssuz olarak yerleşen adaylarda SAT ≥1410 skoru ek %10 'Diploma Katkı Bursu' sağlar (AP bu burs kapsamında değildir). Uluslararası/yabancı uyruklu öğrenci kabulünde ise SAT ≥1100/1600 (superscore kabul edilmez, son 2 yıl), ACT ≥25/36, IB ≥28/45 veya en az 3 AP dersinden 3+ puan değerlendirilir.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "YKS (TYT + AYT) — ÖSYM Merkezi Yerleştirme (Kurum Kodu: 2051)",
+          "modules_or_topics": "SAY: Mühendislik ve Doğa Bilimleri Programları (MDBF — 7 lisans programı) | EA: Sanat ve Sosyal Bilimler Programları (SSBF — 4 lisans programı) ve Yönetim Bilimleri Programları (YBF — 1 lisans programı)",
+          "test_dates": "Her yıl Haziran ayında ÖSYM takviminde uygulanır; tercih dönemi Temmuz sonu – Ağustos başı",
+          "applies_to_programs": "T.C. vatandaşlarının Sabancı Üniversitesi'ndeki 3 fakülte grubuna (12 lisans programı) yerleşimi"
+        },
+        {
+          "exam_name": "ELAE (English Language Assessment Exam — 2. Aşama)",
+          "modules_or_topics": "Sabancı Üniversitesi Diller Okulu tarafından yüz yüze yürütülen iki aşamalı İngilizce yeterlik sınavı (geçme barajı 2. Aşama en az 70 puan; geçerlilik 2 yıl)",
+          "test_dates": "Yeni kayıtlı öğrenciler için Eylül (ör. 2026: 21 Eylül Aşama 1, 22 Eylül Aşama 2); ayrıca Bahar/Yaz geçiş dönemleri",
+          "applies_to_programs": "Tüm %100 İngilizce lisans programları (TGY / Hazırlık muafiyeti)"
+        },
+        {
+          "exam_name": "FDD Ders Muafiyet Sınavları (MATH 101 & IF 100)",
+          "modules_or_topics": "MATH 101 (Calculus I: limit, türev, integral; ≥85/100 → A-/A) ve IF 100 (Python ve bilişimsel düşünme; baraj üstü → A-/A). İngilizce olarak yüz yüze yapılır; dilekçe ile kabul edilir.",
+          "test_dates": "Her akademik yarıyılın başlamasından hemen önceki hafta / ilk hafta (mySU ve fdd.sabanciuniv.edu üzerinden ilan edilir)",
+          "applies_to_programs": "İlgili dersi daha önce almamış tüm yeni lisans öğrencileri (AP Calculus / AP CSP-CSA altyapısı sınava hazırlıkta büyük avantaj sağlar)"
+        }
+      ],
+      "interview_required": "Hayır (YKS merkezi yerleştirme ile alınan tüm fakülte gruplarında mülakat veya özel yetenek sınavı uygulanmaz)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Sabancı Üniversitesi tüm lisans programlarında %100 İngilizce eğitim verir. Resmî TGY (Hazırlık) muafiyet tablosu (sabanciuniv.edu/tr/tgyden-muafiyet-sinavlari): ELAE 2. Aşama en az 70 (geçerlilik 2 yıl) | TOEFL iBT: 21 Ocak 2026 öncesi alınan sınavlarda en az 85 (yeni ölçek 4,5), 21 Ocak 2026 ve sonrası alınan sınavlarda en az 4,5 (2 yıl; 2023-2024 ve öncesi kayıtlılarda 80 - 4 korunur; MyBest Scores KABUL EDİLMEZ) | PTE Akademik en az 71 ve her bölümden en az 67 (2 yıl) | CAE en az C (3 yıl) | CPE en az C (3 yıl) | YDS en az 90 (5 yıl). ÖNEMLİ: IELTS bu resmî tabloda YER ALMAMAKTADIR (kabul edilmez). Dış sınavların 'home edition' ve online versiyonları lisans muafiyetinde kabul edilmez. Türkiye'de yapılan uluslararası yabancı dil sınavlarının ÖSYM yönergesi gereği DEVLET ÜNİVERSİTELERİNE ait binalarda yapılmış olması şarttır.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak TGY (Hazırlık) muafiyeti sağlamaz; yalnızca en az son 3 yılında İngilizcenin anadili olarak konuşulduğu bir ülkede o ülke vatandaşlarının devam ettiği ortaöğretim kurumlarında okuyup oradan mezun olan öğrenciler muaftır. 2026-2027 Bahar dönemi TGY muafiyet belge teslim aralığı: 21 Aralık 2026 – 29 Ocak 2027 (schooloflanguages@sabanciuniv.edu)."
+    },
+    "application_process": {
+      "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve fakülte bazlı tercih; yerleşme sonrası e-Devlet / BannerWeb (bannerweb.sabanciuniv.edu) kayıt işlemleri",
+      "deadlines": [
+        {
+          "round": "YKS Sınav Başvurusu",
+          "date": "Genellikle Şubat – Mart (her yıl ÖSYM kılavuzunda ilan edilir)",
+          "note": "MDBF için SAY, SSBF ve YBF için EA puan türüne uygun TYT + AYT oturumları zorunludur"
+        },
+        {
+          "round": "YKS Sınavı, Tercih ve Yerleştirme",
+          "date": "Haziran sınav; Temmuz sonu – Ağustos başı tercih; Ağustos yerleştirme ilanı",
+          "note": "ÖSYM kurum kodu 2051 altında fakülte grubu ve burs statüsü (Burslu / %50 İndirimli / Ücretli) seçilir"
+        },
+        {
+          "round": "Milli Sporcu Bursu Başvurusu (2026-2027)",
+          "date": "3 Ağustos 2026 saat 10:00'a kadar",
+          "note": "İlk 100.000 şartıyla %100 öğrenim ücreti muafiyeti için ön başvuru"
+        },
+        {
+          "round": "Kesin Kayıt, Diploma Katkı Bursu Bildirimi, ELAE ve FDD Muafiyet Sınavları",
+          "date": "Ağustos sonu – Eylül (ör. 2026 ELAE: 21–22 Eylül; Bahar TGY belge teslimi: 21 Aralık 2026 – 29 Ocak 2027)",
+          "note": "Diploma Katkı Bursu (IB/SAT/Abitur/Fr. Bak./GCE) belgeleri ilk kayıt döneminde sunulmalıdır"
+        }
+      ],
+      "reference_letters_count": "0 (YKS merkezi yerleştirmesinde tavsiye mektubu gerekmez)",
+      "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmesinde niyet mektubu/essay istenmez; 'Geleceğe Söz Ver' ihtiyaç/başarı bursu için ayrı başvuru formu gerekir)",
+      "portfolio_or_maker_supplement": "Yok (Görsel Sanatlar ve Görsel İletişim Tasarımı dahil tüm lisans programlarına merkezi YKS EA puanıyla girilir; özel yetenek sınavı veya portfolyo istenmez)",
+      "required_documents_checklist": [
+        "ÖSYM YKS Sonuç ve Yerleştirme Belgesi (ais.osym.gov.tr / e-Devlet)",
+        "Lise Diploması veya e-Devlet üzerinden alınan mezuniyet belgesi",
+        "T.C. Kimlik Kartı bilgileri ve e-Devlet Nüfus Kayıt Örneği ('Kişi' seçilerek)",
+        "Vesikalık renkli fotoğraf (son 6 ay içinde çekilmiş; BannerWeb'e yüklenir)",
+        "İngilizce muafiyet talebi varsa: Geçerli TOEFL iBT, PTE Academic, CAE, CPE veya YDS resmi sonuç belgesi (Türkiye'de alınan uluslararası sınavlarda devlet üniversitesi sınav merkezi şartı)",
+        "Diploma Katkı Bursu (%10 ek muafiyet) başvurusu varsa (ilk 20.000 indirimli/burssuz adaylar): Resmî IB, Abitur, SAT, Fransız Bakaloryası veya GCE A-Level belgesi",
+        "Varsa AP ENG 101 veya bireysel ders intibak başvurusu için College Board resmi skor raporu",
+        "Yurt kaydı yapılacaksa: E-Devlet Adli Sicil ve Arşiv Kaydı Belgesi (Kurum türü: Resmî, Sabancı Üniversitesi), sağlık raporu ve gerekli yurt belgeleri"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 akademik yılı (ÖSYM yeni girişli lisans ve TGY/Hazırlık): Peşin ödeme esaslı yıllık öğrenim ücreti %10 KDV dahil 2.170.000 TL (taksitli ödeme imkânı vardır; yemek, yurt ve ulaşım dahil değildir). Tüm 3 fakülte grubunda ücret aynıdır.",
+      "annual_tuition_eu": "2026-2027 T.C. vatandaşları için %10 KDV dahil 2.170.000 TL; uluslararası/yurtdışından öğrenci kontenjanı USD tarifesi bu turda ayrı tekil sayfada doğrulanamadı (UNVERIFIED).",
+      "estimated_annual_living_cost": "2026-2027 resmî yurt ücretleri (9 aylık kişi başı, KDV dahil): 4 Kişilik Study Oda 229.650 TL | 3 Kişilik Oda 267.500 TL | 4 Kişilik Oda 305.300 TL | 2 Kişilik Oda 380.950 TL (tek seferlik yurt depozitosu 34.000 TL; yurt burslular muaftır). Yemek, kitap, ulaşım ve kişisel giderler buna eklenmelidir (güncel kesin yıllık yemek/yaşam toplamı UNVERIFIED).",
+      "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Üstün Başarı Sakıp Sabancı Bursu (YKS İlk 100)",
+          "coverage": "%100 öğrenim ücreti muafiyeti + 9 ay boyunca ayda 30.000 TL nakit ödeme + 2 kişilik odada ücretsiz yurt (yurtta kalmayana Güz ve Bahar dönemleri için cari yurt ücretinin 2/3'ü dönemlik nakit ödeme)",
+          "criteria": "Herhangi bir program grubuna 'Genel' kontenjandan tam burslu yerleşip yerleştiği puan türünde (SAY/EA) YKS ilk 100 içinde olmak",
+          "deadline": "YKS yerleştirmesiyle otomatik tanımlanır"
+        },
+        {
+          "name": "Üstün Başarı Sakıp Sabancı Bursu (YKS İlk 101–1.000)",
+          "coverage": "%100 öğrenim ücreti muafiyeti + 9 ay boyunca ayda 21.500 TL nakit ödeme + 2 kişilik odada ücretsiz yurt (yurtta kalmayana Güz ve Bahar dönemleri için cari yurt ücretinin 2/3'ü dönemlik nakit ödeme)",
+          "criteria": "Herhangi bir program grubuna 'Genel' kontenjandan tam burslu yerleşip yerleştiği puan türünde (SAY/EA) YKS 101–1.000 aralığında olmak",
+          "deadline": "YKS yerleştirmesiyle otomatik tanımlanır"
+        },
+        {
+          "name": "Onur Bursu (Tam Burslu — Genel Kontenjan, İlk 1.000 Dışı)",
+          "coverage": "%100 öğrenim ücreti muafiyeti + 4 kişilik odada ücretsiz yurt (yurtta kalmayana Güz ve Bahar dönemleri için cari yurt ücretinin 2/3'ü dönemlik nakit ödeme)",
+          "criteria": "Herhangi bir program grubuna 'Genel' kontenjandan tam burslu yerleşip Üstün Başarı Sakıp Sabancı Bursu almamış olmak",
+          "deadline": "YKS yerleştirmesiyle otomatik tanımlanır"
+        },
+        {
+          "name": "Yarım Burs (%50 İndirim)",
+          "coverage": "Yıllık öğrenim ücretinin %50'sinden muafiyet (2026-2027 için ~1.085.000 TL net öğrenim ücreti; yurt ve yemek dahil değildir)",
+          "criteria": "ÖSYM'de %50 indirimli kontenjandan yerleşmek (%25 burs dilimi ÖSYM kılavuzunda yoktur)",
+          "deadline": "YKS yerleştirmesiyle otomatik tanımlanır"
+        },
+        {
+          "name": "Diploma Katkı Bursu (Ek %10 Muafiyet)",
+          "coverage": "İndirimli (%50) veya burssuz öğrenim ücretine ek %10 muafiyet (ör. %50 bursluda toplam %60 muafiyet)",
+          "criteria": "YKS ilk 20.000 içinde indirimli/burssuz yerleşmek ve ilk kayıt döneminde IB ≥34, Abitur ≤2, SAT ≥1410, Fransız Bakaloryası ≥16 veya GCE A-Level (3 dersten en az AAB) belgelemek (AP bu listede YOKTUR)",
+          "deadline": "İlk kayıt dönemi"
+        },
+        {
+          "name": "Geleceğe Söz Ver Burs Programı",
+          "coverage": "Öğrenim ücreti muafiyeti + yurtlarda ücretsiz konaklama + her yıl 9 ay yemek, ulaşım, kitap ve benzeri giderler için aylık nakit destek (Sabancı Üniversitesi / gelecegesozver.sabanciuniv.edu)",
+          "criteria": "T.C. vatandaşı, kısıtlı maddi imkân, ilgili puan türünde üst YKS başarı dilimi (güncel duyurularda ilk 10.000 / önceki dönemlerde ilk 20.000 bandı; kesin 2026 şartı gelecegesozver.sabanciuniv.edu'dan kontrol edilmelidir) ve disiplin cezası almamış olmak",
+          "deadline": "Her yıl YKS tercih/yerleştirme takviminde ayrı başvuru"
+        },
+        {
+          "name": "Milli Sporcu Bursu / Şehit-Gazi Bursu",
+          "coverage": "Milli Sporcu: %100 öğrenim ücreti muafiyeti | Şehit Eş ve Çocukları ile Gazi ve Gazi Eş ve Çocukları: %100 öğrenim ücreti + 4 kişilik odada yurt muafiyeti",
+          "criteria": "Milli Sporcu için son 4 yılda uluslararası başarı belgesi ve YKS ilk 100.000 içinde yerleşme (2026-2027 başvuruları 3 Ağustos 2026'da kapandı); Şehit-Gazi için ilgili ÖSYM kontenjanından yerleşme",
+          "deadline": "Milli Sporcu: Ağustos başı (ön başvuru); Şehit-Gazi: ÖSYM yerleştirmesi"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Program Seçme Özgürlüğü ve tüm programların %100 İngilizce olması nedeniyle yurt içi/yurt dışı yüksek lisans ve disiplinlerarası geçişler güçlüdür. 12 lisans programının tamamında Çift Anadal (ÇAP) mümkündür (MDBF ÇAP için SAY ilk 300.000 şartı vardır); ayrıca Enerji, Fizik, Matematik, Kimya (MDBF), Felsefe, Sanat Kuramı ve Eleştirisi, Toplumsal Cinsiyet Çalışmaları, Karar ve Davranış, Uyuşmazlık Analizi ve Çözümü (SSBF), Finans, Girişimcilik ve İş Analitiği (YBF) alanlarında yandal (minor) sunulur.",
+    "fit_by_field": {
+      "cs_software": "Çok güçlü: Bilgisayar Bilimi ve Mühendisliği (QS 2026 CS #351-400) ve MDBF-SSBF-YBF ortak yürütülen yeni disiplinlerarası Veri Bilimi ve Analitiği lisans programı MDBF (SAY) girişiyle ek sınavsız seçilir. 2026 YKS: Burslu 5.121, %50 İndirimli 57.775.",
+      "core_engineering": "Çok güçlü: Elektronik (QS 2026 EEE #251-300), Endüstri, Mekatronik (QS 2026 Mechanical #351-400) ve Malzeme Bilimi ve Nanomühendislik (QS 2026 #351-400) MDBF (SAY) çatısı altında sunulur. Bağımsız İnşaat, Makine (saf), Havacılık veya Kimya Mühendisliği lisans programı yoktur (Mekatronik makine-elektronik-kontrolü birleştirir).",
+      "design_3d_modeling": "Sabancı Üniversitesi'nde bağımsız Mimarlık veya Endüstriyel/Ürün Tasarımı lisans programı YOKTUR. En yakın alternatif SSBF'deki Görsel Sanatlar ve Görsel İletişim Tasarımı (dijital medya, etkileşim, ses, 3B tasarım unsurları içerir; EA, özel yetenek sınavsız/portfolyosuz) programıdır.",
+      "biomedical_bioeng": "Güçlü: MDBF bünyesindeki bütünleşik Moleküler Biyoloji, Genetik ve Biyomühendislik programı doğrudan biyomühendislik odağını kapsar (QS 2026 Biological Sciences #651-700). Elektronik veya Malzeme Bilimi ile ÇAP yapılabilir.",
+      "molecular_compbio": "Bağımsız Fizik, Kimya, Matematik veya Biyoinformatik lisans programı YOKTUR (Matematik, Fizik ve Kimya yalnızca yandal olarak sunulur). Moleküler biyoloji, genetik ve biyoinformatik konuları bütünleşik Moleküler Biyoloji, Genetik ve Biyomühendislik (MDBF) lisans programı kapsamında işlenir.",
+      "medicine_health": null,
+      "econ_business_finance": "Çok güçlü: SSBF'de Ekonomi (QS 2026 #351-400; EA 2026 Burslu 441, %50 İndirimli 92.169) ve YBF'de AACSB akreditasyonlu Yönetim Bilimleri (QS 2026 Business & Management #251-300; Accounting & Finance #301-375; EA 2026 Burslu 284, %50 İndirimli 58.619). Finans, İş Analitiği ve Girişimcilik yandalları mevcuttur.",
+      "law_ir_politics": "Sabancı Üniversitesi'nde Hukuk Fakültesi YOKTUR. Siyaset ve uluslararası ilişkiler alanında SSBF bünyesinde Siyaset Bilimi ve Uluslararası İlişkiler (QS 2026 #251-300; EA 2026 Burslu 441, %50 İndirimli 92.169) sunulur (eski ayrı Siyaset Bilimi ve Uluslararası Çalışmalar 2020-2021'de birleştirilmiştir).",
+      "psychology_cogsci": "Güçlü: SSBF bünyesinde Psikoloji (deneysel ve sosyal psikoloji odaklı; EA 2026 Burslu 441, %50 İndirimli 92.169) sunulur; bağımsız Bilişsel Bilim veya Sinirbilim lisans programı yoktur ('Karar ve Davranış' yandalı mevcuttur).",
+      "humanities_arts_media": "SSBF altında Görsel Sanatlar ve Görsel İletişim Tasarımı (EA, portfolyosuz) lisans programı bulunur. Bağımsız Tarih, Edebiyat, Felsefe veya Sinema-TV lisans programı YOKTUR (Felsefe, Sanat Kuramı ve Eleştirisi ile Toplumsal Cinsiyet Çalışmaları yandal olarak sunulur)."
+    },
+    "general_notes": {
+      "advantages": [
+        "Türkiye'de 'Program Seçme Özgürlüğü' sunan öncü model: Adaylar 1. sınıfı tamamlayarak 12 lisans programı arasından ek sınavsız diploma alanını seçer (bölüm yerine fakülteye giriş; MDBF dışı fakülteden MDBF'ye geçişte SAY ilk 300.000 şartı vardır)",
+        "Çok yüksek esneklikte ÇAP ve yandal imkânı: 12 programın tamamı ÇAP'a açıktır; Veri Bilimi ve Analitiği gibi disiplinlerarası yeni nesil programlar ve AACSB akreditasyonlu Yönetim Bilimleri bulunur",
+        "Üstün Başarı Sakıp Sabancı Bursu: YKS ilk 100 için %100 muafiyet + 9 ay ayda 30.000 TL nakit + 2 kişilik yurt; ilk 101–1.000 için %100 muafiyet + 9 ay ayda 21.500 TL + 2 kişilik yurt; diğer tam burslulara Onur Bursu (4 kişilik yurt)",
+        "Güçlü QS 2026 ivmesi: Genel #404 (bir yılda #516'dan yükseliş, Türkiye 5.'si); Engineering & Technology #266; EEE, Business & Management ve Politics & IR #251-300",
+        "Tüm lisans programlarında %100 İngilizce eğitim ve 3.000+ yatak kapasiteli kampüs içi yurt (öğrencilerin ~%62'si kampüste konaklama imkânından faydalanır)",
+        "Görsel Sanatlar ve Görsel İletişim Tasarımı dahil hiçbir lisans programında özel yetenek sınavı veya portfolyo şartı yoktur"
+      ],
+      "risks_and_traps": [
+        "Yüksek öğrenim ve yaşam maliyeti: 2026-2027 ücreti %10 KDV dahil 2.170.000 TL (yemek/yurt/ulaşım hariç); %50 indirimli yerleşmede yıllık ~1.085.000 TL + 229.650–380.950 TL yurt maliyeti doğar ve ÖSYM'de %25 burs dilimi YOKTUR",
+        "AP dersleri için merkezi, otomatik bir 1. sınıf kredi/muafiyet tablosu (MATH 101/102, NS 101/102, CS 201, ECON vb.) kamuya açık değildir; ayrıca Diploma Katkı Bursu (%10 ek muafiyet) IB/SAT/Abitur/Fransız Bakaloryası/GCE A-Level kabul ederken AP'yi KAPSAMAZ",
+        "IELTS, Sabancı Üniversitesi'nin resmî TGY muafiyet tablosunda YER ALMAMAKTADIR; ayrıca İngilizce eğitim veren özel Türk liselerinden mezun olmak da hazırlık muafiyeti sağlamaz ve Türkiye'de alınan TOEFL iBT / PTE Academic sınavlarının devlet üniversitesi binalarında yapılması zorunludur (Home Edition/online ve MyBest Scores kabul edilmez)",
+        "2026 YKS'de MDBF Burslu taban sırası 2.093'ten 5.121'e gerilemiş, MDBF Ücretli (245 kont.) dolmamıştır; tek yıllık sıralamaya göre değil çok yıllık eğilime göre tercih yapılmalıdır",
+        "Tıp, Diş Hekimliği, Eczacılık, Hukuk, Mimarlık, Endüstriyel Tasarım ve bağımsız Matematik/Fizik/Kimya/Tarih/Edebiyat lisans programları Sabancı Üniversitesi'nde mevcut değildir"
+      ],
+      "rk_l11_l12_course_advice": "Sabancı Üniversitesi hedefleyen ve yurt dışı seçeneklerini de açık tutmak isteyen bir aday için L11–L12 planı üç eksende kurulmalıdır: (1) YKS odaklı çekirdek: MDBF (CS, Veri Bilimi, Elektronik, Endüstri, Mekatronik, Malzeme, MBG-Biyomühendislik) için SAY (AYT Matematik + Fen), SSBF (Ekonomi, Psikoloji, Siyaset Bilimi-Uİ, Görsel Sanatlar) ve YBF (Yönetim Bilimleri) için EA (AYT Matematik + Edebiyat/Sosyal-1). Not: SSBF veya YBF'den girip sonradan MDBF programına geçmek isteyenlerin mutlaka SAY puan türünde ilk 300.000 içinde yer alması gerekir! (2) AP ve FDD muafiyet dengesi: Sabancı'da otomatik AP 4/5 kredi tablosu yerine dönem başı FDD muafiyet sınavları (MATH 101 ve IF 100) geçerlidir; AP Calculus BC (veya AB) ve AP Computer Science A/Principles almak hem yurt dışı başvurularını güçlendirir hem de bu sınavlardan A-/A ile muaf olma şansını artırır. YKS ilk 20.000 içinde indirimli yerleşim olasılığında AP yerine SAT ≥1410 almak ek %10 Diploma Katkı Bursu sağlayabilir. (3) İngilizce stratejisi: IELTS Sabancı muafiyetinde geçersizdir; hazırlıktan muaf olmak için doğrudan ELAE'ye hazırlanılmalı veya Türkiye'de devlet üniversitesi sınav merkezinden TOEFL iBT (yeni ölçek ≥4,5 / eski ≥85) ya da PTE Academic (≥71, her bölüm ≥67) alınmalıdır."
+    },
+    "verification_gaps": [
+      "Sabancı Üniversitesi'nin kamuya açık web sayfalarında (sabanciuniv.edu, fdd.sabanciuniv.edu, sl.sabanciuniv.edu) MATH 101/102, NS 101/102, CS 201, ECON gibi 1. sınıf dersleri için 4/5 puanlı merkezi bir AP muafiyet/kredi tablosu bulunamadı; AP Calculus AB ve AP Seminar/Research politikaları UNVERIFIED olarak bırakıldı (AP English Lang/Lit 3+ ile ENG 101 muafiyeti ve FDD MATH 101 / IF 100 muafiyet sınavları ise doğrulandı; kayıt öncesi Öğrenci Kaynakları ve FDD'den güncel teyit önerilir)",
+      "2026 YKS taban puan/sıralama ve kontenjan verileri arama indekslerindeki YÖK Atlas/ÖSYM yansımalarından derlendi (yokatlas.yok.gov.tr doğrudan istekte HTTP 418 döndürdü); kesin 9 haneli ÖSYM program kodları (kurum kodu 2051 doğrulandı) ve son rakamlar ÖSYM Tablo 4 / YÖK Atlas canlı sayfasından teyit edilmelidir",
+      "Yurtdışından öğrenci (uluslararası) kontenjanı 2026-2027 yıllık USD öğrenim ücreti ve kampüs yemek/kişisel yaşam gideri toplamı bu turda tekil resmî sayfadan doğrulanamadı",
+      "topuniversities.com doğrudan erişimde HTTP 403 döndürdü; QS 2026 genel (#404) ve Subject (#266 vb.) sıralamaları Sabancı Üniversitesi / gazeteSU resmî duyuru özetlerinden doğrulandı",
+      "'Geleceğe Söz Ver' burs programının 2026-2027 kesin YKS sıralama barajı (arama özetlerinde güncel ilk 10.000 ve önceki dönem ilk 20.000 olarak geçtiği görüldü) gelecegesozver.sabanciuniv.edu başvuru kılavuzundan teyit edilmelidir",
+      "AP English Language/Literature (3+) ile ENG 101 muafiyet şartının 2026-2027 akademik yılı için güncel olarak aktif olup olmadığı Diller Okulu'ndan (schooloflanguages@sabanciuniv.edu) teyit edilmelidir"
+    ],
+    "source_urls": [
+      "https://www.sabanciuniv.edu/tr",
+      "https://www.sabanciuniv.edu/tr/program-secme-ozgurlugu",
+      "https://www.sabanciuniv.edu/tr/cift-anadal",
+      "https://www.sabanciuniv.edu/tr/lisans-programlari-burs-ve-ucretleri",
+      "https://www.sabanciuniv.edu/tr/akademik/universiteye-kayit-burslar-ve-ucretler/burslar-ve-ucretler",
+      "https://www.sabanciuniv.edu/tr/akademik/universiteye-kayit-burslar-ve-ucretler/kayit-islemleri",
+      "https://www.sabanciuniv.edu/tr/tgyden-muafiyet-sinavlari",
+      "https://www.sabanciuniv.edu/tr/elae-sinav-duyurulari",
+      "https://www.sabanciuniv.edu/tr/yurtlar",
+      "https://www.sabanciuniv.edu/tr/lisans-adaylari",
+      "https://iro.sabanciuniv.edu/tr/tum-lisans-bolumleri",
+      "https://fens.sabanciuniv.edu/tr",
+      "https://fass.sabanciuniv.edu/tr",
+      "https://fass.sabanciuniv.edu/tr/lisans-programlari",
+      "https://sbs.sabanciuniv.edu/tr",
+      "https://sl.sabanciuniv.edu/tr",
+      "https://sl.sabanciuniv.edu/tr/elae",
+      "https://fdd.sabanciuniv.edu/tr",
+      "https://dorm.sabanciuniv.edu/tr",
+      "https://gelecegesozver.sabanciuniv.edu/tr",
+      "https://gazetesu.sabanciuniv.edu/tr",
+      "https://cs.sabanciuniv.edu/en",
+      "https://fens.sabanciuniv.edu/tr/dsa",
+      "https://ee.sabanciuniv.edu/en",
+      "https://ie.sabanciuniv.edu/en",
+      "https://me.sabanciuniv.edu/en",
+      "https://mat.sabanciuniv.edu/en",
+      "https://bio.sabanciuniv.edu/en",
+      "https://econ.sabanciuniv.edu/en",
+      "https://pols.sabanciuniv.edu/en",
+      "https://psy.sabanciuniv.edu/en",
+      "https://www.sabanciuniv.edu/tr/gorsel-sanatlar-ve-gorsel-iletisim-tasarimi-lisans-programi"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "tr_bilkent",
+    "university_name": "Bilkent Üniversitesi",
+    "country": "Türkiye",
+    "region": "TR",
+    "official_domain": "bilkent.edu.tr",
+    "academic_year_checked": "2026-2027 akademik yılı (2026 ve 2025 YKS yerleştirme verileri, 2026-2027 öğrenim/yurt ücretleri, Kapsamlı Burs tutarları ve güncel PAE/İngilizce muafiyet kuralları; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "#415 dünya (QS World University Rankings 2026; üçüncü taraf dizin yansıması üzerinden görüldü, doğrudan topuniversities.com tekil sayfası bu turda açılamadı)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (QS 2026 World University Rankings by Subject kesin sıralama rakamları bu turda doğrudan tekil sayfadan doğrulanamadı; Bilkent resmî duyurularındaki QS Subject alan aralıkları: Electrical Engineering 151-200, Mechanical & Industrial Engineering 201-250, Computer Science & Information Systems 251-300)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Bilgisayar Mühendisliği (Computer Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 533,06 / 2.646. sıra | %50 İndirimli 508,97 / 13.539. sıra | Ücretli 418,75 / 95.508. sıra (kontenjan: Ücretli 80; Tam ve %50 kontenjanları YÖK Atlas'tan teyit edilmelidir)",
+          "2025 YKS karşılaştırması: Tam Burslu 543,70 / 299. sıra | %50 İndirimli 514,34 / 5.731. sıra | Ücretli 444,87 / 50.844. sıra",
+          "Eğitim dili %100 İngilizce: Hazırlık muafiyeti için Bilkent PAE (en az C), TOEFL iBT 87 (ETS kodu: 0620) veya IELTS Academic 6.5 (her alt bölüm en az 5.5) gerekir; aksi hâlde İngilizce Hazırlık Programı uygulanır"
+        ],
+        "official_program_url": "https://w3.cs.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Elektrik ve Elektronik Mühendisliği (Electrical and Electronics Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 547,57 / 288. sıra | %50 İndirimli 522,95 / 6.060. sıra | Ücretli 470,72 / 44.296. sıra",
+          "2025 YKS karşılaştırması: Tam Burslu 542,69 / 373. sıra | %50 İndirimli 520,62 / 3.921. sıra | Ücretli 475,71 / 25.244. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://ee.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Makine Mühendisliği (Mechanical Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 532,96 / 2.669. sıra (kont. 28) | %50 İndirimli 502,18 / 18.082. sıra (kont. 22) | Ücretli 443,85 / 69.657. sıra (kont. 50)",
+          "2025 YKS karşılaştırması: Tam Burslu 527,65 / 2.358. sıra | %50 İndirimli 504,34 / 9.219. sıra | Ücretli 425,66 / 69.953. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://me.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Endüstri Mühendisliği (Industrial Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 529,41 / 3.686. sıra (kont. 45) | %50 İndirimli 501,71 / 18.414. sıra (kont. 35) | Ücretli 444,67 / 68.839. sıra (kont. 80)",
+          "2025 YKS karşılaştırması: Tam Burslu 528,59 / 2.189. sıra | %50 İndirimli 507,83 / 7.846. sıra | Ücretli 434,49 / 60.830. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://w3.ie.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Mimarlık (Architecture) — Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Arch.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (özel yetenek sınavı veya portfolyo şartı yoktur)",
+          "2026 YKS: Tam Burslu 489,16 / 28.108. sıra (kont. 8) | %50 İndirimli 442,52 / 70.893. sıra (kont. 8) | Ücretli 362,96 / 168.713. sıra (kont. 42)",
+          "2025 YKS karşılaştırması: Tam Burslu 490,55 / 15.834. sıra | %50 İndirimli 431,48 / 63.897. sıra | Ücretli 367,80 / 143.062. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://arch.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "İç Mimarlık ve Çevre Tasarımı (Interior Architecture and Environmental Design) — Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.F.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (özel yetenek sınavı veya portfolyo şartı yoktur)",
+          "2026 YKS: Tam Burslu 446,47 / 6.058. sıra (kont. 12) | %50 İndirimli 349,08 / 151.192. sıra (kont. 22) | Ücretli 259,65 / 680.164. sıra (kont. 58)",
+          "2025 YKS karşılaştırması: Tam Burslu 428,64 / 8.697. sıra | %50 İndirimli 348,93 / 128.417. sıra | Ücretli 273,01 / 564.044. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://iaed.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Grafik Tasarımı (Graphic Design) — Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.F.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (geleneksel yetenek sınavı yerine merkezi YKS EA uygulanır)",
+          "2026 YKS: Tam Burslu 453,07 / 4.756. sıra (kont. 4) | %50 İndirimli 287,20 / 449.276. sıra | Ücretli: UNVERIFIED (2026 kılavuz kontenjan/sonuç verisi ayrıca teyit edilmelidir)",
+          "2025 YKS karşılaştırması: Tam Burslu 454,31 / 2.951. sıra | %50 İndirimli 245,47 / 859.567. sıra | Ücretli 248,29 / 826.695. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://gra.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Moleküler Biyoloji ve Genetik (Molecular Biology and Genetics) — Fen Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 527,21 / 4.402. sıra | %50 İndirimli 451,28 / 62.489. sıra | Ücretli 393,84 / 124.653. sıra",
+          "2025 YKS karşılaştırması: Tam Burslu 509,80 / 7.158. sıra | %50 İndirimli 421,87 / 73.975. sıra | Ücretli 367,89 / 142.925. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://mbg.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Fizik (Physics) — Fen Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 519,70 / 7.517. sıra | %50 İndirimli 465,08 / 49.417. sıra | Ücretli 338,95 / 212.841. sıra",
+          "2025 YKS karşılaştırması: Tam Burslu 522,39 / 3.490. sıra | %50 İndirimli 455,32 / 41.357. sıra | Ücretli 332,10 / 212.740. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://physics.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Matematik (Mathematics) — Fen Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 495,71 / 22.913. sıra | %50 İndirimli 464,22 / 50.199. sıra | Ücretli 332,08 / 227.573. sıra",
+          "2025 YKS karşılaştırması: Tam Burslu 514,15 / 5.805. sıra | %50 İndirimli 412,41 / 84.480. sıra | Ücretli 325,13 / 230.228. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://math.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Kimya (Chemistry) — Fen Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 472,44 / 42.670. sıra (kont. 20) | %50 İndirimli 429,00 / 84.542. sıra (kont. 5) | Ücretli 369,60 / 158.367. sıra (kont. 10)",
+          "2025 YKS karşılaştırması: Tam Burslu 476,89 / 24.378. sıra | %50 İndirimli 438,69 / 56.724. sıra | Ücretli 345,10 / 183.935. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://chem.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "İktisat (Economics) — İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 508,88 / 432. sıra (kont. 20) | %50 İndirimli 387,41 / 63.283. sıra (kont. 72) | Ücretli 311,26 / 301.072. sıra (kont. 38)",
+          "2025 YKS karşılaştırması: Tam Burslu 503,60 / 387. sıra | %50 İndirimli 414,43 / 16.869. sıra | Ücretli 336,51 / 168.442. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://econ.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "İşletme (Management) — İşletme Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 504,74 / 529. sıra (kont. 25) | %50 İndirimli 433,66 / 10.414. sıra (kont. 50) | Ücretli 324,60 / 237.779. sıra (kont. 94)",
+          "2025 YKS karşılaştırması: Tam Burslu 492,63 / 657. sıra | %50 İndirimli 430,31 / 8.027. sıra | Ücretli 333,36 / 179.814. sıra",
+          "Eğitim dili %100 İngilizce (AACSB akreditasyonlu İşletme Fakültesi): Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://www.man.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Hukuk (Law) — Hukuk Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "LL.B.",
+        "duration_years": 4,
+        "language": "Türkçe (%60) / İngilizce (%40 — resmî fakülte müfredat dağılımı; ÖSYM kılavuzunda en az %30 İngilizce olarak sınıflandırılır)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 514,09 / 318. sıra (kont. 16) | %50 İndirimli 471,40 / 2.352. sıra (kont. 7) | Ücretli 378,33 / 80.385. sıra (kont. 86)",
+          "2025 YKS karşılaştırması: Tam Burslu 504,02 / 376. sıra | %50 İndirimli 471,42 / 1.548. sıra | Ücretli 369,36 / 78.263. sıra",
+          "İngilizce yeterlik zorunludur: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://www.law.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Uluslararası İlişkiler (International Relations) — İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 481,41 / 1.621. sıra (kont. 20) | %50 İndirimli 360,74 / 119.400. sıra (kont. 78) | Ücretli 299,47 / 367.754. sıra (kont. 38)",
+          "2025 YKS karşılaştırması: Tam Burslu 481,65 / 1.050. sıra | %50 İndirimli 371,54 / 73.786. sıra | Ücretli 307,09 / 304.185. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://ir.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Siyaset Bilimi ve Kamu Yönetimi (Political Science and Public Administration) — İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 479,34 / 1.749. sıra (kont. 20) | %50 İndirimli 336,27 / 192.155. sıra (kont. 90) | Ücretli 286,58 / 453.670. sıra (kont. 26)",
+          "2025 YKS karşılaştırması: Tam Burslu 466,72 / 1.852. sıra | %50 İndirimli 322,35 / 183.698. sıra | Ücretli 282,19 / 482.043. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://pols.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psikoloji (Psychology) — İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 492,48 / 996. sıra (kont. 11) | %50 İndirimli 393,53 / 52.867. sıra (kont. 27) | Ücretli 304,26 / 339.460. sıra (kont. 37)",
+          "2025 YKS karşılaştırması: Tam Burslu 497,61 / 522. sıra | %50 İndirimli 400,30 / 29.670. sıra | Ücretli 324,43 / 216.208. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://psy.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "İletişim ve Tasarımı (Communication and Design) — Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 476,47 / 449. sıra (kont. 9) | %50 İndirimli 324,29 / 161.375. sıra (kont. 48) | Ücretli 257,73 / 575.503. sıra (kont. 11)",
+          "2025 YKS karşılaştırması: Tam Burslu 463,00 / 389. sıra | %50 İndirimli 330,09 / 108.621. sıra | Ücretli 282,90 / 361.613. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://comd.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "İngilizce, Fransızca Mütercim ve Tercümanlık (Translation and Interpretation) — İnsani Bilimler ve Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce / Fransızca / Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 517,17 / 595. sıra | %50 İndirimli 398,12 / 23.036. sıra | Ücretli: Dolmadı",
+          "2025 YKS karşılaştırması: Tam Burslu 507,63 / 680. sıra | %50 İndirimli ~400,58 / 21.374. sıra | Ücretli ~325,84 / 54.453. sıra",
+          "İngilizce yeterlik zorunludur: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://trin.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "İngiliz Dili ve Edebiyatı (English Language and Literature) — İnsani Bilimler ve Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 512,43 / 813. sıra | %50 İndirimli 370,88 / 34.208. sıra | Ücretli: UNVERIFIED (kontenjan/doluluk durumu YÖK Atlas'tan teyit edilmelidir)",
+          "2025 YKS karşılaştırması: Tam Burslu 501,56 / 946. sıra | %50 İndirimli ~381,90 / 29.122. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://elit.bilkent.edu.tr/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Amerikan Kültürü ve Edebiyatı (American Culture and Literature) — İnsani Bilimler ve Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 2021)",
+          "2026 YKS: Tam Burslu 497,26 / 1.724. sıra | %50 İndirimli 337,12 / 48.659. sıra | Ücretli: UNVERIFIED (kontenjan/doluluk durumu YÖK Atlas'tan teyit edilmelidir)",
+          "2025 YKS karşılaştırması: Tam Burslu ~489,56 / 1.642. sıra | %50 İndirimli ~345,19 / 45.290. sıra",
+          "Eğitim dili %100 İngilizce: Bilkent PAE (en az C), TOEFL iBT 87 veya IELTS Academic 6.5 (her alt bölüm ≥5.5)"
+        ],
+        "official_program_url": "https://amer.bilkent.edu.tr/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "false (T.C. vatandaşları için lise diploması veya AP/SAT/IB ile doğrudan sınavsız kayıt yoktur; ÖSYM YKS merkezi yerleştirmesi zorunludur)",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "Yalnızca İngilizce yeterliği (Bilkent PAE veya onaylı dış sınav) sağlanamazsa azami 2 yıl süreli İngilizce Hazırlık Programı zorunludur; akademik foundation yoktur",
+      "minimum_gpa_percent": null,
+      "details": "T.C. vatandaşları (İngilizce eğitim veren özel Türk liselerinden mezun adaylar dahil) İhsan Doğramacı Bilkent Üniversitesi lisans programlarına yalnızca ÖSYM YKS (TYT + AYT/YDT) merkezi yerleştirmesi ve OBP katkısıyla yerleşebilir (Güzel Sanatlar Fakültesi bünyesindeki bazı performans/sanat bölümlerinde özel yetenek sınavı uygulanabilir; ancak bu dosyada listelenen tüm 21 program merkezi YKS ile alır). Lise diploma notu için ayrı bir taban baraj yoktur. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "not_used_for_admission — T.C. vatandaşları için YKS kabulünde AP skorları kullanılmaz. Ayrıca Bilkent Üniversitesi'nin kamuya açık resmî web sayfalarında merkezi bir AP 1. sınıf ders muafiyeti / kredi dönüşüm tablosu yayımlanmamaktadır.",
+      "min_ap_count": "YKS kabulünde AP şartı yok (0 AP)",
+      "min_ap_scores": "UNVERIFIED (bilkent.edu.tr üzerinde kamuya açık resmî AP muafiyet puan tablosu bulunmamaktadır)",
+      "ap_calc_ab_accepted": "UNVERIFIED",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "YKS kabulünde hiçbir AP dersi yerleştirme puanına doğrudan eklenmez",
+        "bilkent.edu.tr üzerinde AP Seminar veya AP Research dersleri için yayımlanmış merkezi bir kredi/muafiyet kuralı bulunmamaktadır"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "ÖNEMLİ DOĞRULAMA NOTU (UNVERIFIED): Bilkent Üniversitesi'nin kamuya açık resmî kaynaklarında (bilkent.edu.tr, w3.bilkent.edu.tr, catalog.bilkent.edu.tr) MATH 101/102, PHYS 101/102, CS 101, CHEM, MBG veya ECON gibi 1. sınıf dersleri için merkezi, üniversite geneli bir AP (Advanced Placement) muafiyet / kredi transfer tablosu yayımlanmamaktadır. Bilkent Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği'ndeki ders transfer/muafiyet hükümleri esas olarak daha önce yükseköğretim kurumlarında alınmış dersler için düzenlenmiştir. Resmî yönergelerde IB diploması ise yalnızca Üniversite İçi Bölümler Arası Geçiş Yönergesi bağlamında (hazırlıktan muafiyet + Mühendislik ve Hukuk için en az 32, diğer fakülteler için en az 30 diploma notu) yer almaktadır. Olası bölüm bazlı AP değerlendirmesi veya güncel fakülte kurulu kararları için doğrudan Bilkent Öğrenci İşleri Müdürlüğü (oim@bilkent.edu.tr) ve ilgili bölüm sekreterliğinden yazılı teyit alınmalıdır."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde SAT/ACT geçerli değildir. SAT ve benzeri uluslararası sınavlar yalnızca uluslararası/yabancı uyruklu öğrenci kabul kanalları kapsamında değerlendirilir.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "YKS (TYT + AYT / YDT) — ÖSYM Merkezi Yerleştirme",
+          "modules_or_topics": "SAY (Bilgisayar, EE, Makine, Endüstri, Mimarlık, MBG, Fizik, Matematik, Kimya): TYT + AYT Matematik/Fen; EA (İktisat, İşletme, Hukuk, Uİ, Siyaset Bilimi, Psikoloji, İç Mimarlık, Grafik Tasarımı): TYT + AYT Matematik/Edebiyat/Sosyal-1; SÖZ (İletişim ve Tasarımı): TYT + AYT Edebiyat/Sosyal-1/Sosyal-2; DİL (Mütercim-Tercümanlık, İngiliz Dili ve Edebiyatı, Amerikan Kültürü): TYT + YDT",
+          "test_dates": "Her yıl Haziran ayında ÖSYM takvimine göre uygulanır; tercih dönemi Temmuz sonu – Ağustos başı",
+          "applies_to_programs": "Bu dosyada yer alan tüm 21 Bilkent lisans programına T.C. vatandaşlarının yerleşimi"
+        },
+        {
+          "exam_name": "Bilkent PAE (Proficiency in Academic English)",
+          "modules_or_topics": "İki aşamalı akademik İngilizce yeterlik ve seviye tespit sınavı: 1. Aşama dilbilgisi ve kelime bilgisi; 2. Aşama okuma, dinleme, yazma ve konuşma becerileri (geçme notu: en az C)",
+          "test_dates": "Akademik yıl başında (Eylül) yeni kayıtlı öğrenciler için ve yıl içi ilan edilen dönemlerde",
+          "applies_to_programs": "Tüm lisans programları (İngilizce Hazırlık Programı'ndan muafiyet için)"
+        }
+      ],
+      "interview_required": "Hayır (bu dosyada listelenen tüm 21 merkezi YKS lisans programında mülakat veya yetenek sınavı uygulanmaz)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "İngilizce Hazırlık Programı'ndan muafiyet için: (1) Bilkent PAE sınavından en az C notu almak; veya (2) TOEFL iBT en az 87 toplam puan (ETS tarafından doğrudan Bilkent'e — kurum kodu: 0620 — gönderilmelidir); veya (3) IELTS Academic genel en az 6.5 ve her alt bölümden (Dinleme, Okuma, Yazma, Konuşma) en az 5.5 (doğrudan sınav merkezinden gönderilmelidir). Akademik kataloglarda ve eski/çeşitli yönergelerde Cambridge FCE/CAE/CPE belgeleri de referans olarak geçebilmekle birlikte, güncel kabul edilen sınavlar/puanlar ve onaylı sınav merkezleri listesi için İngilizce Hazırlık Programı (prep.bilkent.edu.tr) duyurusu esas alınmalıdır. KRİTİK KURAL: Dış sınav sonuçları son 2 yıl geçerlidir; elden teslim kabul edilmez; dış sınava girecek adayların sınav tarihinden en az 21 gün önce Hazırlık Programı sistemine belgelerini yükleyip onay almaları ve yalnızca Bilkent onaylı merkezlerde sınava girmeleri şartı uygulanmaktadır.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "Hukuk Fakültesi lisans müfredatında derslerin yaklaşık %60'ı Türkçe, %40'ı İngilizce yürütülür; diğer listelenen lisans programlarında eğitim dili İngilizcedir (Mütercim-Tercümanlık İngilizce-Fransızca-Türkçe).",
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak Bilkent PAE / İngilizce Hazırlık muafiyeti sağlamaz. Hazırlık Programı'nda azami süre 2 yıldır; bu sürede muafiyet alınamazsa kayıt ve burs kuralları etkilenir."
+    },
+    "application_process": {
+      "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve merkezi tercih; yerleşme sonrası Bilkent Üniversitesi kesin kayıt ve ÖİM/e-Devlet işlemleri (kurum kodu: 2021)",
+      "deadlines": [
+        {
+          "round": "YKS Sınav Başvurusu",
+          "date": "Genellikle Şubat – Mart (her yıl ÖSYM kılavuzunda ilan edilir)",
+          "note": "TYT ve ilgili AYT/YDT oturum seçimi zorunludur"
+        },
+        {
+          "round": "YKS Sınavı ve Merkezi Tercih",
+          "date": "Haziran sınav; Temmuz sonu – Ağustos başı tercih",
+          "note": "Yerleştirme sonuçları Ağustos ayında açıklanır"
+        },
+        {
+          "round": "Kesin Kayıt, Ödeme/Burs Onayı ve PAE",
+          "date": "Ağustos sonu – Eylül başı (Bilkent akademik takvimine göre)",
+          "note": "Dış sınav (TOEFL iBT / IELTS) ile muafiyet için en az 21 gün önceden sistem yüklemesi/onay ve resmî kurum gönderimi şartına dikkat edilmelidir"
+        }
+      ],
+      "reference_letters_count": "0 (YKS merkezi yerleştirmesinde tavsiye mektubu gerekmez)",
+      "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmesinde niyet mektubu/essay istenmez)",
+      "portfolio_or_maker_supplement": "Yok (Mimarlık, İç Mimarlık ve Çevre Tasarımı, Grafik Tasarımı ve İletişim ve Tasarımı dahil bu dosyadaki tüm programlar merkezi YKS puanı ile öğrenci alır; portfolyo veya yetenek sınavı uygulanmaz)",
+      "required_documents_checklist": [
+        "ÖSYM YKS Sonuç ve Yerleştirme Belgesi (ais.osym.gov.tr / e-Devlet)",
+        "Lise Diploması aslı veya e-Devlet mezuniyet belgesi",
+        "T.C. Kimlik Kartı bilgileri ve vesikalık fotoğraf (kayıt kılavuzuna göre)",
+        "Askerlik durum belgesi (ilgili yaş ve cinsiyetteki adaylar için e-Devlet sorgusu)",
+        "Ücretli veya %50 burslu yerleşenler için: İlk taksit veya indirimli yıllık peşin öğrenim ücreti ödeme dekontu (anlaşmalı bankalar üzerinden)",
+        "İngilizce muafiyet talebi varsa: ETS (kod 0620) veya IELTS merkezinden doğrudan Bilkent'e gönderilmiş son 2 yıl içinde alınmış resmî sonuç belgesi ve 21 gün önceden yapılmış sistem onayı",
+        "Yurt başvurusu yapılacaksa: Bilkent Yurtlar Müdürlüğü (yurtlar.bilkent.edu.tr) çevrim içi başvurusu ve avans ödemesi",
+        "Varsa olası bölüm bazlı ders incelemesi için: College Board resmî AP skor raporu (merkezi muafiyet garantisi yoktur; bölüm/OİM onayına tabidir)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 (2026 girişliler, %10 KDV dahil, tüm lisans ve İngilizce Hazırlık programları için ortak): Ücretli 1.295.000 TRY/yıl (Eylül ve Ocak 2 eşit taksit) veya peşin indirimli 1.245.000 TRY/yıl; %50 Burslu (%50 İndirimli) 647.500 TRY/yıl (taksitli) veya peşin indirimli 622.500 TRY/yıl; Tam Burslu ve Kapsamlı Burslu 0 TRY. (Önceki giriş yılları 2026-2027 taksitli/peşin: 2025 girişli 1.187.000/1.141.000 TL; 2024 girişli 1.118.000/1.075.000 TL; 2023 girişli 993.000/955.000 TL; 2022 girişli 686.000/660.000 TL.)",
+      "annual_tuition_eu": "T.C. vatandaşları için yukarıdaki TL tarifesi geçerlidir (2026-2027: 1.295.000 TRY taksitli / 1.245.000 TRY peşin, %10 KDV dahil). Uluslararası öğrenci harçları ayrı olarak yayımlanır.",
+      "estimated_annual_living_cost": "2026-2027 Güz yarıyılı resmî Bilkent yurt ücretleri (kişi başı, %10 KDV dahil, YALNIZCA TEK YARIYIL): 4 kişilik Merkez 51.600 TL / Doğu 49.800 TL; 3 kişilik Merkez 75.800 TL / Doğu 72.500 TL; 2 kişilik ranzalı Merkez 89.300 TL / Doğu 87.500 TL; 2 kişilik standart Merkez 102.800 TL / Doğu 99.700 TL; 1 kişilik standart Merkez 161.200 TL / Doğu 156.500 TL; 2 kişilik banyolu Merkez 198.000 TL. (Bahar yarıyılı ücretleri maliyet artışlarına göre Aralık 2026 sonu / Ocak 2027 başında ayrıca güncellenir.) İki yarıyıl yurt + yemek/kişisel giderler dahil yıllık yaşam maliyeti seçilen oda tipine göre yaklaşık 180.000 – 450.000+ TL bandına ulaşabilir (kesin yıllık toplam Bahar güncellemesi öncesi UNVERIFIED).",
+      "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Kapsamlı Burs (YKS Derece Yükseltmesi)",
+          "coverage": "%100 öğrenim ücreti muafiyeti + Doğu ve Merkez Kampüs iki kişilik standart odalarda ücretsiz yurt + yılda 8 ay nakit katkı bursu (2026-2027 Güz: yurtta kalanlara 18.000 TL/ay, yurtta kalmayanlara 31.000 TL/ay) + yaz okulunda ücretsiz ders ve (Güz/Bahar yurtta kaldıysa) ücretsiz yurt",
+          "criteria": "Genel kontenjandan Tam Burslu yerleşen ve ek puansız YKS başarı sırası SAY, EA veya SÖZ'de ilk 10.000, DİL'de ilk 1.000 içinde olan adayların bursu kayıt sırasında otomatik yükseltilir. Hazırlık sonrası lisans programında azami süre 5 yıldır (5 yıl sonunda Tam Burs'a dönüşür); normal ders yükü ve düzenli devam şartıyla düşük GNO'dan etkilenmez",
+          "deadline": "YKS yerleştirmesi ve kayıt ile otomatik"
+        },
+        {
+          "name": "Tam Burs (%100 Öğrenim Ücreti Muafiyeti)",
+          "coverage": "Eğitim ücretinin tamamı karşılanır (0 TRY)",
+          "criteria": "ÖSYM kılavuzundaki 'Burslu' kontenjanlardan yerleşmek. Hazırlıkta azami 2 yıl, lisans programında azami 6 yıl; normal ders yükü ve düzenli devam koşuluyla düşük GNO veya ders tekrarından etkilenmez",
+          "deadline": "YKS tercihi ile merkezi yerleştirme"
+        },
+        {
+          "name": "%50 Burs (%50 Öğrenim Ücreti İndirimi)",
+          "coverage": "Yıllık eğitim ücretinin yarısı (%50 indirim; 2026-2027 için 647.500 TL taksitli / 622.500 TL peşin)",
+          "criteria": "ÖSYM kılavuzundaki '%50 İndirimli' kontenjanlardan yerleşmek. Hazırlıkta azami 2 yıl, lisans programında azami 6 yıl; normal ders yükü ve düzenli devam koşuluyla kesintisiz sürer",
+          "deadline": "YKS tercihi ile merkezi yerleştirme"
+        },
+        {
+          "name": "Üstün Başarı Bursu (Akademik Yıl Sonu Performans Bursu)",
+          "coverage": "Bir sonraki akademik yıl için başarı yüzdelik dilimine göre eğitim ücretinin tamamının veya bir kısmının karşılanması",
+          "criteria": "Hazırlık dışı lisans öğrencileri; asgari ders yükünü tamamlama, yıllık GNO ≥ 3.30/4.00 ve program içinde ücretli öğrencilerde ilk %5'e, %50 burslu öğrencilerde ilk %3'e girme şartı",
+          "deadline": "Her akademik yıl sonunda otomatik değerlendirme"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Bilkent Üniversitesi'nde lisans programlarının büyük çoğunluğu İngilizce olduğundan (Hukuk %40 İngilizce) lisansüstü geçişlerde dil engeli düşüktür. Yan Dal (Minor) programlarına en erken 3., en geç 5. yarıyılda GNO ≥ 3.00 şartıyla başvurulabilir (sertifika için tüm yan dal dersleri ≥ C ve yan dal ortalaması ≥ 2.50). Çift Anadal (ÇAP) imkânları sınırlı ve belirli bölümlerle (örn. Fen Fakültesi Fizik/Matematik, genellikle GNO ≥ 3.30) sınırlıdır. Biyomedikal/nanotıp odaklı araştırma isteyenler için Bilkent UNAM (Ulusal Nanoteknoloji Araştırma Merkezi) bünyesindeki Malzeme Bilimi ve Nanoteknoloji (MSN) yüksek lisans/doktora programı güçlü bir disiplinler arası köprüdür.",
+    "fit_by_field": {
+      "cs_software": "Bilgisayar Mühendisliği (SAY, 2026: Tam Burs 2.646, %50 13.539, Ücretli 95.508; 2025 Tam Burs 299) Türkiye'nin en güçlü CS/Yazılım programlarından biridir. Kapsamlı Burs eşiği olan ilk 10.000 içindeki Tam Burslu adaylar aylık nakit + yurt desteğinden yararlanır.",
+      "core_engineering": "Bilkent'in en prestijli alanlarından biridir: Elektrik-Elektronik Mühendisliği (SAY, 2026 Tam Burs: 288 — son derece seçici), Makine Mühendisliği (2.669) ve Endüstri Mühendisliği (3.686). Tümünde %100 İngilizce eğitim ve güçlü araştırma altyapısı (UMRAM, UNAM vb.) vardır.",
+      "design_3d_modeling": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi (FADA) altında Mimarlık (SAY, 2026 Tam Burs: 28.108), İç Mimarlık ve Çevre Tasarımı (EA, Tam Burs: 6.058) ve Grafik Tasarımı (EA, Tam Burs: 4.756) bölümlerinin tamamı özel yetenek sınavı veya portfolyo olmadan merkezi YKS puanıyla öğrenci alır.",
+      "biomedical_bioeng": "Bilkent Üniversitesi'nde bağımsız Biyomedikal Mühendisliği veya Biyomühendislik LİSANS programı YOKTUR. Bu alana ilgi duyan adaylar lisans düzeyinde Moleküler Biyoloji ve Genetik, Elektrik-Elektronik, Makine veya Kimya okuyup lisansüstünde UNAM bünyesindeki Malzeme Bilimi ve Nanoteknoloji (MSN — nanotıp/biyomedikal uygulamalar) programına yönelebilir.",
+      "molecular_compbio": "Fen Fakültesi güçlü temel bilim ve araştırma odaklıdır: Moleküler Biyoloji ve Genetik (SAY, 2026 Tam Burs: 4.402), Fizik (7.517), Matematik (22.913) ve Kimya (42.670). Özellikle Fizik ve Matematik arasında ÇAP olanağı ve UNAM laboratuvar bağlantıları öne çıkar.",
+      "medicine_health": "Bilkent Üniversitesi'nde Tıp, Diş Hekimliği, Eczacılık veya Hemşirelik lisans programı YOKTUR. Sağlık bilimleri ve nanotıp araştırmaları yalnızca Moleküler Biyoloji ve Genetik / Kimya / Fizik lisansı sonrası lisansüstü düzeyde UNAM gibi merkezler üzerinden takip edilebilir.",
+      "econ_business_finance": "EA alanında Türkiye'nin en seçici adreslerindendir: İktisat (EA, 2026 Tam Burs: 432) ve AACSB akreditasyonlu İşletme (EA, 2026 Tam Burs: 529). İktisat özellikle nicel ve uluslararası lisansüstü yerleştirmeleriyle bilinir.",
+      "law_ir_politics": "Hukuk Fakültesi (EA, 2026 Tam Burs: 318; derslerin %60'ı Türkçe, %40'ı İngilizce — Türkiye'de en seçici vakıf hukuk programlarındandır), Uluslararası İlişkiler (EA, 2026 Tam Burs: 1.621) ve Siyaset Bilimi ve Kamu Yönetimi (EA, 2026 Tam Burs: 1.749) çok güçlü hukuk/kamu/diplomasi hattı sunar.",
+      "psychology_cogsci": "Psikoloji (EA, 2026 Tam Burs: 996) %100 İngilizce eğitim ve araştırma odağıyla güçlü bir seçenektir. Bağımsız lisans Bilişsel Bilim/Sinirbilim programı yoktur; ilgili ilgiler MBG, Psikoloji veya lisansüstü/UMRAM nörobilim projeleriyle desteklenebilir.",
+      "humanities_arts_media": "SÖZ puanıyla İletişim ve Tasarımı (2026 Tam Burs: 449), DİL puanıyla İngilizce-Fransızca Mütercim ve Tercümanlık (595), İngiliz Dili ve Edebiyatı (813) ve Amerikan Kültürü ve Edebiyatı (1.724) sunulur. Ayrıca Güzel Sanatlar/Müzik ve Sahne Sanatları gibi yetenek sınavlı özel alan programları üniversite bünyesinde ayrı takvimle yer alır."
+    },
+    "general_notes": {
+      "advantages": [
+        "Tam Burslu ve ilk 10.000 (SAY/EA/SÖZ) veya ilk 1.000 (DİL) içindeki öğrencilere Kapsamlı Burs: ücretsiz 2 kişilik yurt + 8 ay nakit katkı bursu (2026-2027 Güz: yurtta kalanlara 18.000 TL/ay, kalmayanlara 31.000 TL/ay) + ücretsiz yaz okulu",
+        "Merkezi yerleştirme bursları (Kapsamlı, Tam, %50) normal ders yükü ve devam şartıyla düşük GNO nedeniyle kesilmez (hazırlıkta azami 2 yıl; lisansta Kapsamlı 5 yıl sonra Tam'a dönüşür, Tam ve %50 için azami 6 yıl)",
+        "Hem TOEFL iBT (87) hem IELTS Academic (6.5, alt bölüm ≥5.5) kabul edilir (ODTÜ/Boğaziçi'nden farklı olarak IELTS doğrudan tabloda yer alır)",
+        "Çok çeşitli fakülte ve alanlarda (Mühendislik, Fen, Mimarlık/Tasarım, Hukuk, İktisat/İşletme, Psikoloji, DİL ve İletişim) merkezi YKS ile tek kampüste %100 İngilizce (Hukuk %40 İngilizce) güçlü eğitim",
+        "Grafik Tasarımı, İç Mimarlık ve Çevre Tasarımı ile Mimarlık programlarına özel yetenek sınavı/portfolyo olmadan merkezi YKS ile erişim",
+        "UNAM (Ulusal Nanoteknoloji Araştırma Merkezi) gibi yüksek düzey araştırma merkezleri ve yıl sonu Üstün Başarı Bursu (GNO ≥ 3.30) imkânı"
+      ],
+      "risks_and_traps": [
+        "Ücretli ve %50 burslu öğrenim ücreti yüksektir (2026-2027 yeni giriş: 1.295.000 TL taksitli / 1.245.000 TL peşin; %50 burslu 647.500 TL taksitli / 622.500 TL peşin, %10 KDV dahil) ve her yıl maliyet artışına göre güncellenir",
+        "Yurt ücretleri her yarıyıl ayrı belirlenir (2026-2027 Güz tek dönem 2 kişilik standart Merkez Kampüs 102.800 TL; Bahar dönemi ayrıca güncellenir) — yıllık bütçe planlarken iki dönem ayrı hesaplanmalıdır",
+        "Bilkent Üniversitesi'nin kamuya açık resmî bir AP 1. sınıf ders muafiyeti / kredi dönüşüm tablosu yoktur; AP derslerinden kesin muafiyet varsayımıyla plan yapılmamalıdır",
+        "Dış İngilizce sınavı (TOEFL iBT / IELTS) ile hazırlık muafiyeti için sınav tarihinden EN AZ 21 GÜN ÖNCE Hazırlık Programı sistemine yükleme/onay alma ve yalnızca Bilkent onaylı merkezlerde sınava girme şartı vardır; elden teslim belge kabul edilmez",
+        "İngilizce eğitim veren özel Türk lisesinden mezun olmak PAE muafiyeti sağlamaz",
+        "Tıp, Diş Hekimliği, Eczacılık ve lisans düzeyinde Biyomedikal Mühendisliği programları Bilkent'te yoktur",
+        "2026 YKS'de özellikle Bilgisayar Mühendisliği Tam Burslu (299 → 2.646), Matematik Tam Burslu (5.805 → 22.913) ve Fizik Tam Burslu (3.490 → 7.517) gibi bölümlerde belirgin sıralama kaymaları yaşandı; tercih stratejisinde en az 2-3 yıllık aralık izlenmelidir"
+      ],
+      "rk_l11_l12_course_advice": "Bilkent hedefleyen ve aynı zamanda yurt dışı seçeneklerini açık tutmak isteyen bir aday için L11–L12 planı şu dengede kurulmalıdır: (1) YKS odaklı çekirdek: Mühendislik/Mimarlık/Fen (SAY) için AYT Matematik + Fen; İktisat, İşletme, Hukuk, Uİ, Siyaset Bilimi, Psikoloji, İç Mimarlık ve Grafik Tasarımı (EA) için AYT Matematik + Edebiyat/Sosyal-1; İletişim ve Tasarımı (SÖZ) ve Dil bölümleri (DİL/YDT) için ilgili oturumlar hedeflenmelidir. İlk 10.000 (SAY/EA/SÖZ) veya ilk 1.000 (DİL) içinde Tam Burslu yerleşme, Kapsamlı Burs (yurt + aylık katkı bursu) kazandırarak toplam maliyeti kökten değiştirir. (2) AP dengesi: AP skorları Bilkent YKS kabulüne puan getirmez ve kamuya açık merkezi bir muafiyet tablosu doğrulanamamıştır; ancak AP Calculus BC, AP Physics C, AP Chemistry, AP Biology, AP Economics ve AP Psychology gibi dersler hem yurt dışı başvurularını korur hem de YKS/üniversite 1. sınıf akademik temelini güçlendirir. (3) İngilizce planı: İngilizce lise mezuniyeti PAE muafiyeti sağlamaz; TOEFL iBT (87+, ETS kodu 0620) veya IELTS Academic (6.5+, alt bölümler ≥5.5) kullanılacaksa sınavdan en az 21 gün önce Hazırlık sistemi onayı ve onaylı merkez kuralına uyulmalı ya da doğrudan Bilkent PAE'ye hazırlanılmalıdır."
+    },
+    "verification_gaps": [
+      "Bilkent Üniversitesi (bilkent.edu.tr, w3.bilkent.edu.tr, catalog.bilkent.edu.tr) kamuya açık web sayfalarında merkezi bir AP (Advanced Placement) 1. sınıf ders muafiyet / kredi dönüşüm tablosu bulunamadı; min_ap_scores, ap_calc_ab_accepted ve ap_seminar_research_counted UNVERIFIED olarak bırakıldı (OİM oim@bilkent.edu.tr üzerinden teyit gerekir)",
+      "QS 2026 genel sıralama (#415) arama indeksindeki üçüncü taraf dizin yansımasından görüldü; doğrudan topuniversities.com tekil sayfası ve QS 2026 Subject kesin sayısal sıralamaları bu turda doğrulanamadı",
+      "2026-2027 akademik yılı yurt ücretlerinde yalnızca Güz yarıyılı resmî tarifesi ilan edilmiştir; Bahar yarıyılı yurt ücretleri Aralık 2026 sonu / Ocak 2027 başında ayrıca güncellenecektir",
+      "Bazı 2026 YKS program satırları (Bilgisayar Müh. Tam/%50 kontenjan sayıları; Grafik Tasarımı Ücretli; İngiliz Dili ve Edebiyatı Ücretli; Amerikan Kültürü ve Edebiyatı Ücretli) ile kesin 9 haneli ÖSYM program kodları (kurum kodu 2021 doğrulandı) canlı YÖK Atlas / ÖSYM Tablo 4 sayfasından son kontrole ihtiyaç duyar",
+      "Bilkent'in güncel dış İngilizce sınav kabul listesinde Cambridge (FCE/CAE/CPE) sınavlarının 2026-2027 için hâlen aktif muafiyet kapsamında olup olmadığı prep.bilkent.edu.tr canlı duyurusundan teyit edilmelidir"
+    ],
+    "source_urls": [
+      "https://w3.bilkent.edu.tr/bilkent/ucretler/",
+      "https://adaybilgi.bilkent.edu.tr/egitim-ucreti/",
+      "https://w3.bilkent.edu.tr/bilkent/burslar/",
+      "https://adaybilgi.bilkent.edu.tr/burslar/",
+      "https://yurtlar.bilkent.edu.tr/",
+      "https://prep.bilkent.edu.tr/",
+      "https://w3.bilkent.edu.tr/tr/lisans-ve-on-lisans-egitim-ogretim-yonetmeligi/",
+      "https://w3.bilkent.edu.tr/www/yan-dal-programlari/",
+      "https://catalog.bilkent.edu.tr/",
+      "https://unam.bilkent.edu.tr/",
+      "https://w3.cs.bilkent.edu.tr/",
+      "https://ee.bilkent.edu.tr/",
+      "https://me.bilkent.edu.tr/",
+      "https://w3.ie.bilkent.edu.tr/",
+      "https://arch.bilkent.edu.tr/",
+      "https://iaed.bilkent.edu.tr/",
+      "https://gra.bilkent.edu.tr/",
+      "https://comd.bilkent.edu.tr/",
+      "https://mbg.bilkent.edu.tr/",
+      "https://physics.bilkent.edu.tr/",
+      "https://math.bilkent.edu.tr/",
+      "https://chem.bilkent.edu.tr/",
+      "https://econ.bilkent.edu.tr/",
+      "https://www.man.bilkent.edu.tr/",
+      "https://www.law.bilkent.edu.tr/",
+      "https://ir.bilkent.edu.tr/",
+      "https://pols.bilkent.edu.tr/",
+      "https://psy.bilkent.edu.tr/",
+      "https://trin.bilkent.edu.tr/",
+      "https://elit.bilkent.edu.tr/",
+      "https://amer.bilkent.edu.tr/",
+      "https://yokatlas.yok.gov.tr/",
+      "https://www.osym.gov.tr/"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -18458,7 +20009,7 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 52,
+  "verifiedCount": 55,
   "byRegion": {
     "EU": {
       "total": 39,
@@ -18474,7 +20025,7 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
     },
     "TR": {
       "total": 10,
-      "done": 3
+      "done": 6
     }
   },
   "queue": [
@@ -19115,8 +20666,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "ku.edu.tr",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 65,
@@ -19125,8 +20676,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "sabanciuniv.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 66,
@@ -19135,8 +20686,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "bilkent.edu.tr",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 67,
