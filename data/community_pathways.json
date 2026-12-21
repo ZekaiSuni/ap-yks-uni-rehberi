@@ -2609,5 +2609,49 @@
       "Trustee/Presidential bursu düşünüyorsanız başvuruyu 1 Aralık öncesi tamamlayın (Trustee için ek ≤600 kelime deneme).",
       "AP English Lang/Lit WR 120 muafiyeti sağlamaz; CFA için SlideRoom/Acceptd tarihlerini takip edin."
     ]
+  },
+  {
+    "id": "comm_us_purdue_wl",
+    "dossierId": "us_purdue",
+    "region": "US",
+    "country": "ABD",
+    "university": "Purdue University (West Lafayette)",
+    "program": "FYE (Eng./AAE/ME/BME) / CS-DS-AI / Daniels Business / Polytechnic / BFA Design",
+    "qsRankLabel": "QS 2026 #88 • En Uygun ABD",
+    "qsRankNumeric": 88,
+    "title": "Purdue — SAT/ACT Zorunlu, FYE+T2M, Portfolyosuz Tasarım & ~$53k–$57k COA",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 NR taban $28.794 + ulus. $3.310 + dif. • COA ~$52.8k–$56.8k/yıl • Ulus. burs yok",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["core_engineering_cad", "cs_software_modeling", "biomed_medtech", "design_3d_industrial", "econ_business_finance", "molbio_compbio", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "Engineering FYE → T2M (AAE, ME, BME 3.20+ GPA; ECE, Civil, ChemE, IE, MSE) • Science: CS, DS, AI",
+      "Mitch Daniels School of Business (IBE, Finance, Econ) • Polytechnic (UX, Game Dev, Robotics, Flight)",
+      "BFA Industrial/VCD/Interior Design (1. yıl portfolyosuz!) • Psych/Neuro • Nursing BSN • Pre-Pharmacy"
+    ],
+    "requiredExams": [
+      "SAT / ACT / CLT ZORUNLU (test-expected; Fall 2024+ geri getirildi) • Common App ($75)",
+      "EA: 1 Kasım (FYE, CS, Flight, Nursing, Honors için kritik öncelik!) • RD: 15 Ocak",
+      "TOEFL 88 (yeni 4.5/alt 4.0) / IELTS 6.5/6.0 / DET 115/110 — TR otomatik muafiyet yok"
+    ],
+    "deadlineNote": "EA: 1 Kasım (öncelikli) • RD: 15 Ocak",
+    "sourceNote": "Resmî purdue.edu (25 canlı URL, CDS 2025-26 %43,4 kabul, 2026-27 dondurulmuş taban) doğrulandı; QS 2026 #88 dizin.",
+    "rules": {
+      "minGpa": 84,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "İlk 100 ABD araştırma üniversiteleri arasında en düşük toplam maliyetlerden biri (~$52.8k–$56.8k/yıl COA).",
+      "Güçlü havacılık/makine/CS/biyomedikal eğitimi ve 1. sınıfta portfolyosuz BFA tasarım girişi."
+    ],
+    "risks": [
+      "Uluslararasılara need-based yardım ve Trustees/Presidential merit bursları kapalıdır; yeni +$1k/dönem diferansiyel artış.",
+      "AP CS A → CS 17700 sayılır (CS 18000 değil!); akredite B.Arch, lisans LLB ve MD yoktur."
+    ],
+    "bridgeActions": [
+      "FYE/CS/Nursing hedefliyorsanız SAT/ACT skorunuzla 1 Kasım EA son tarihine başvurun.",
+      "BFA tasarım için 2. sınıf baharındaki portfolyo elemesine hazırlanın."
+    ]
   }
 ]

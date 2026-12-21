@@ -44625,6 +44625,462 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://apstudents.collegeboard.org/getting-credit-placement/search-policies/college/3087"
     ],
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_purdue",
+    "university_name": "Purdue University, West Lafayette",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "purdue.edu",
+    "academic_year_checked": "2026-2027 akademik yılı (Fall 2026 / Fall 2027 ilk yıl başvuru döngüsü; 2025-2026 CDS verileriyle)",
+    "qs_2026_overall": "#88 dünya (QS World University Rankings 2026 — ikincil kaynak özeti üzerinden; purdue.edu resmî duyuru doğrulaması verification_gaps içinde not edilmiştir)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject (ikincil kaynak özetleri): Engineering & Technology (genel) ~#29 dünya, Mechanical, Aeronautical & Manufacturing Engineering ilk 30 dünya, Agriculture & Forestry #6 dünya / #3 ABD (Agricultural & Biological Engineering güçlü bağlıdır).",
+    "programs": [
+      {
+        "field_category": "core_engineering",
+        "name": "First-Year Engineering (FYE) → Transition to Major (T2M): Aeronautical & Astronautical Engineering (AAE)",
+        "ucas_or_program_code": "FYE-AAE",
+        "degree_type": "B.S. in Aeronautical and Astronautical Engineering",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Purdue'da tüm mühendislik öğrencileri 1. sınıfa 'First-Year Engineering (FYE)' programında başlar; doğrudan AAE'ye 1. sınıf girişi yoktur.",
+          "FYE çekirdek dersleri tamamlandıktan sonra Transition to Major (T2M) sürecinde 1. ve 2. bölüm tercihi yapılır. AAE kapasite sınırlı (selective) ana dallardan biridir.",
+          "3.20+ genel GPA ve 3.20+ Engineering Admissions Index (EAI) sağlayan öğrenciler tarihsel olarak ilk tercih ana dalına yerleştirme önceliği/garantisine sahiptir; altındaki adaylar kapasite ve ders notu incelemesine tabi tutulur.",
+          "EARLY ACTION KRİTİK: FYE için 1 Kasım Early Action öncelikli son tarihtir (1 Kasım sonrası başvurular yalnızca yer kalırsa/'if space allows' değerlendirilir)."
+        ],
+        "official_program_url": "https://engineering.purdue.edu/Engr/Academics/Undergraduate/Majors"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "First-Year Engineering (FYE) → Transition to Major (T2M): Mechanical Engineering (ME)",
+        "ucas_or_program_code": "FYE-ME",
+        "degree_type": "B.S. in Mechanical Engineering",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1. sınıfta FYE tamamlanır; ardından T2M ile geçiş yapılır. ME kapasite sınırlı (high-demand/selective) ana dallar arasındadır (3.20 GPA/EAI eşiği kritik).",
+          "AP Calculus BC (4/5 → MA 16500 + MA 16600) ve AP Physics C: Mechanics (5 → PHYS 17200) güçlü avantaj sağlar.",
+          "1 Kasım Early Action FYE için öncelikli son tarihtir."
+        ],
+        "official_program_url": "https://engineering.purdue.edu/ME"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "First-Year Engineering (FYE) → Transition to Major (T2M): Electrical & Computer Engineering (ECE)",
+        "ucas_or_program_code": "FYE-ECE",
+        "degree_type": "B.S. in Electrical Engineering / B.S. in Computer Engineering",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "FYE üzerinden T2M ile geçiş yapılır; hem Electrical Engineering hem Computer Engineering ayrı lisans dereceleridir.",
+          "AP Calculus BC (4/5), AP Physics C: Mechanics & E&M (5) önerilir."
+        ],
+        "official_program_url": "https://engineering.purdue.edu/ECE"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "First-Year Engineering (FYE) → Transition to Major (T2M): Civil, Chemical, Industrial, Materials, Nuclear, Multidisciplinary Engineering",
+        "ucas_or_program_code": "FYE-OTHER",
+        "degree_type": "B.S. (Engineering)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "FYE sonrası T2M sürecinde seçilebilen diğer temel mühendislik dalları: Civil Engineering, Chemical Engineering (CHE), Industrial Engineering (IE), Materials Engineering, Nuclear Engineering (NE), Multidisciplinary Engineering ve Agricultural & Biological Engineering.",
+          "Çoğu program asgari FYE tamamlama ve 2.00+ GPA/EAI şartını karşılayan öğrencileri kabul eder; yüksek talep gören dallar kapasiteye göre seçicidir."
+        ],
+        "official_program_url": "https://engineering.purdue.edu/ENE/Academics/Undergrad/FYE"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "First-Year Engineering (FYE) → Transition to Major (T2M): Biomedical Engineering (BME)",
+        "ucas_or_program_code": "FYE-BME",
+        "degree_type": "B.S. in Biomedical Engineering",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Weldon School of Biomedical Engineering — 1. sınıfta FYE tamamlanır, T2M ile geçiş yapılır.",
+          "BME, AAE ve ME ile birlikte kapasite sınırlı (selective) ana dallar arasındadır; 3.20+ GPA ve EAI öncelik/garanti eşiğidir.",
+          "AP Calculus BC (4/5), AP Chemistry (4/5), AP Physics C (5) ve AP Biology (4/5) güçlü başlangıç sağlar."
+        ],
+        "official_program_url": "https://engineering.purdue.edu/BME"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (College of Science)",
+        "ucas_or_program_code": "CS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Science — Department of Computer Sciences. Doğrudan 1. sınıf girişli, son derece seçici programdır.",
+          "1 Kasım Early Action STRICT öncelikli son tarihtir (sonrasında yalnızca yer kalırsa değerlendirilir).",
+          "DİKKAT (AP CS A): AP Computer Science A (4/5) Purdue'da CS 18000'e DEĞİL, CS 17700'e eşdeğer kredi verir (3 puan → CS 1XXXX).",
+          "Fall 2026+ yeni eyalet-dışı/uluslararası öğrencilere yüksek diferansiyel ücret uygulanır ($2,025/dönem; $4,050/yıl)."
+        ],
+        "official_program_url": "https://www.cs.purdue.edu/undergraduate/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Data Science & Artificial Intelligence (College of Science)",
+        "ucas_or_program_code": "DS / AI",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Science bünyesinde iki ayrı lisans programı olarak sunulur: Data Science (CS + Statistics kesişimi) ve Artificial Intelligence (makine öğrenmesi, karar verme, etik).",
+          "Fall 2026+ yeni eyalet-dışı/uluslararası öğrenciler için CS ile aynı $2,025/dönem ($4,050/yıl) diferansiyel ücret uygulanır.",
+          "1 Kasım Early Action başvurusu şiddetle önerilir."
+        ],
+        "official_program_url": "https://www.purdue.edu/science/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Game Development and Design / Robotics Engineering Technology / Aviation (Purdue Polytechnic Institute)",
+        "ucas_or_program_code": "POLY",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Purdue Polytechnic Institute — uygulamalı teknoloji, Game Development & Design, Robotics Engineering Technology ve Professional Flight Technology programları.",
+          "Professional Flight için 1 Kasım Early Action öncelikli son tarihtir (1 Kasım sonrası yer kalırsa değerlendirilir; ayrıca ek uçuş eğitim maliyetleri bulunur)."
+        ],
+        "official_program_url": "https://polytechnic.purdue.edu/degrees"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "UX Design (Purdue Polytechnic Institute — School of Applied and Creative Computing)",
+        "ucas_or_program_code": "UXD",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kullanıcı deneyimi tasarımı, araştırma yöntemleri, arayüz prototipleme ve dijital ürün tasarımı odaklıdır."
+        ],
+        "official_program_url": "https://polytechnic.purdue.edu/degrees/user-experience-design"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Industrial Design / Visual Communication Design / Interior Design (BFA — College of Liberal Arts)",
+        "ucas_or_program_code": "ID / VCD / INTD",
+        "degree_type": "B.F.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "KRİTİK PORTFOLYO KURALI: Lise başvurusu (1. sınıf girişi) sırasında BAŞLANGIÇ PORTFOLYOSU İSTENMEZ.",
+          "Ancak üst sınıf profesyonel stüdyolara geçiş ve BFA derecesini tamamlamak için 2. sınıf (sophomore) baharında REKABETÇİ PORTFOLYO DEĞERLENDİRMESİNDEN geçmek zorunludur.",
+          "Not: Purdue West Lafayette'te akredite B.Arch (Mimarlık) lisansı YOKTUR."
+        ],
+        "official_program_url": "https://www.cla.purdue.edu/academic/rueffschool/art/programs/industrial-design/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology, Chemical Biology & Biochemistry, Genetics, Mathematics, Physics, Chemistry (College of Science)",
+        "ucas_or_program_code": "SCI-BASE",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Science — Department of Biological Sciences (Biology, Genetics, Chemical Biology & Biochemistry), Department of Chemistry (Biochemistry dahil), Mathematics ve Physics.",
+          "Ayrıca College of Agriculture bünyesinde bağımsız Biochemistry B.S. seçeneği de bulunur.",
+          "AP Biology (4 → BIOL 11000; 5 → BIOL 11000+11100) ve AP Chemistry (4/5 → genel kimya dizisi) güçlü başlangıç sağlar."
+        ],
+        "official_program_url": "https://www.purdue.edu/science/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Nursing (BSN — College of Health and Human Sciences)",
+        "ucas_or_program_code": "NURS",
+        "degree_type": "B.S.N.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "1 Kasım Early Action STRICT öncelikli son tarihtir (1 Kasım sonrası yer kalırsa değerlendirilir).",
+          "Not: ABD sisteminde Tıp (MD) lisansüstü derecedir; lisansta doğrudan MD yoktur."
+        ],
+        "official_program_url": "https://hhs.purdue.edu/academics/undergraduate/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Pre-Pharmacy (2 yıl) → PharmD (4 yıl) (College of Pharmacy)",
+        "ucas_or_program_code": "PREPHARM / PHARMD",
+        "degree_type": "Pre-Pharmacy / Pharm.D. (2+4)",
+        "duration_years": 6,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıllık hızlandırılmış Pre-Doctor of Pharmacy hazırlık yolu, ardından 4 yıllık profesyonel PharmD programına geçiş.",
+          "1 Kasım Early Action öncelikli son tarihtir."
+        ],
+        "official_program_url": "https://www.pharmacy.purdue.edu/academics/pharmd"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business / Finance / Economics (Mitch Daniels School of Business)",
+        "ucas_or_program_code": "DSB",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Mitch Daniels School of Business — Business Analytics & Information Management, Finance, Accounting, Marketing, Supply Chain ve Economics lisans programları.",
+          "Fall 2026+ yeni eyalet-dışı/uluslararası öğrencilere yüksek diferansiyel ücret uygulanır (~$1,718/dönem; ~$3,436/yıl — önceki $718/dönem tabanına +$1,000/dönem artış).",
+          "AP Microeconomics/Macroeconomics (4/5 → ECON 25100 / ECON 25200; her ikisinden 3+ puan kombinasyonu ECON 21000 eşdeğerliği verebilir)."
+        ],
+        "official_program_url": "https://business.purdue.edu/undergraduate/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Integrated Business and Engineering (IBE — Daniels School + College of Engineering)",
+        "ucas_or_program_code": "IBE",
+        "degree_type": "B.S. (IBE / opsiyonel çift derece)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Mitch Daniels School of Business ve College of Engineering ortak disiplinlerarası programı; iş stratejisi, analitik ve çekirdek mühendislik ilkelerini birleştirir.",
+          "Industrial Engineering ile çift derece (double degree) rotası mevcuttur."
+        ],
+        "official_program_url": "https://business.purdue.edu/undergraduate/majors/integrated-business-engineering.php"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science & Communication (College of Liberal Arts)",
+        "ucas_or_program_code": "POL / COM",
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "ABD sisteminde Hukuk (JD) lisansüstü derecedir; lisansta LLB yoktur.",
+          "Political Science ve Brian Lamb School of Communication pre-law / kamu politikası rotaları için temel oluşturur."
+        ],
+        "official_program_url": "https://www.cla.purdue.edu/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychological Sciences & Brain and Behavioral Sciences (College of Health and Human Sciences)",
+        "ucas_or_program_code": "PSY / BBS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Department of Psychological Sciences bünyesinde Psychological Sciences ve biyolojik bilimler/sinirbilim/bilişsel psikolojiyi birleştiren Brain and Behavioral Sciences ana dalları.",
+          "AP Psychology (4/5): PSY 12000 (Elementary Psychology) kredisi verir (3 → PSY 1XXXX)."
+        ],
+        "official_program_url": "https://hhs.purdue.edu/psy/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Film and Video Studies & Liberal Arts / Humanities (College of Liberal Arts)",
+        "ucas_or_program_code": "FVS",
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Film and Video Studies, Tarih, Edebiyat ve Beşeri Bilimler programları.",
+          "AP English Language & Composition (4/5): ENGL 10600 (First-Year Composition) kredisi verir."
+        ],
+        "official_program_url": "https://www.cla.purdue.edu/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": null,
+      "details": "Purdue University, Türkiye'de tamamlanan 12 yıllık lise eğitiminde Türk MEB Lise Diploması'nı doğrudan lisans başvurusu için tanır; YKS (TYT/AYT) yerleştirmesi veya hazırlık/foundation yılı gerekmez. Türkçe transkript ve diploma belgelerine resmî İngilizce çeviri eklenmelidir. Bütüncül değerlendirmede lise not ortalaması (GPA), ders zorluğu (AP/IB vb.), SAT/ACT/CLT skoru (ZORUNLU / test-expected!) ve başvurulan programa uyum birlikte incelenir."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_but_strongly_recommended_for_rigor_and_credit",
+      "min_ap_count": "Zorunlu asgari AP sayısı yok (ders zorluğu/rigor önemlidir)",
+      "min_ap_scores": "3–5 (kredi için genelde 3+ kabul edilir; doğrudan ders eşdeğerliği için Calculus/Chem/Bio/CS A/Macro/Micro/Psych/English'te çoğunlukla 4–5, Physics C'de 5 şarttır)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu değil; AP Calculus BC (4/5 → MA 16500+16600) ve AP Computer Science A (4/5 → CS 17700; CS 18000 DEĞİL!) önerilir."
+        ],
+        "core_engineering": [
+          "Zorunlu değil; AP Calculus BC (4/5), AP Physics C: Mechanics (5 → PHYS 17200), AP Physics C: E&M (5 → PHYS 27200) ve AP Chemistry (4/5) şiddetle önerilir."
+        ],
+        "design_3d_modeling": [
+          "Zorunlu AP yok; BFA programlarında 2. sınıf baharında rekabetçi portfolyo değerlendirmesi belirleyicidir."
+        ],
+        "biomedical_bioeng": [
+          "AP Calculus BC (4/5), AP Chemistry (4/5), AP Physics C (5) ve AP Biology (4/5) önerilir."
+        ],
+        "molecular_compbio": [
+          "AP Biology (4 → BIOL 11000; 5 → BIOL 11000+11100) ve AP Chemistry (4/5) önerilir."
+        ],
+        "medicine_health": [
+          "Nursing ve Pre-Pharmacy için AP Chemistry, AP Biology, AP Calculus ve AP Statistics faydalıdır."
+        ],
+        "econ_business_finance": [
+          "AP Microeconomics ve AP Macroeconomics (4/5 → ECON 25100 / 25200) ile AP Calculus AB/BC önerilir."
+        ],
+        "law_ir_politics": [
+          "Güçlü beşeri bilimler ve AP English Language (4/5 → ENGL 10600) önerilir."
+        ],
+        "psychology_cogsci": [
+          "AP Psychology (4/5 → PSY 12000) ve AP Statistics önerilir."
+        ],
+        "humanities_arts_media": [
+          "AP English Language & Composition (4/5 → ENGL 10600) güçlü başlangıç sağlar."
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar (yalnızca dağıtılmamış seçmeli kredi UND 1XXXX verir; çekirdek ders yerine geçmez)",
+        "AP Research (yalnızca dağıtılmamış seçmeli kredi UND 1XXXX / IDIS 1XXXX verir; çekirdek ders yerine geçmez)",
+        "AP Physics C (3–4 puanlar doğrudan PHYS 17200/27200 yerine dağıtılmamış PHYS 1XXXX kredisi verir)"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "Resmî College Board kurum kodu: 1631. Purdue genel olarak 3 ve üzeri AP puanlarına kredi verir ancak çekirdek ders muafiyeti için çoğu zaman 4–5 (Physics C'de 5!) gerekir: Calculus AB (3 → MA 15555; 4/5 → MA 16500); Calculus BC (3 → MA 15555; 4/5 → MA 16500 + MA 16600); Physics C Mechanics (5 → PHYS 17200; 3–4 → PHYS 1XXXX); Physics C E&M (5 → PHYS 27200; 3–4 → PHYS 1XXXX); Chemistry (3 → CHM 11100; 4/5 → genel kimya dizisi CHM 11500/11600 eşdeğerliği); Biology (3 → BIO 1XXXX; 4 → BIOL 11000; 5 → BIOL 11000 + 11100); Computer Science A (3 → CS 1XXXX; 4/5 → CS 17700; DİKKAT: CS 18000'e doğrudan eşdeğer DEĞİLDİR!); Microeconomics (4/5 → ECON 25100); Macroeconomics (4/5 → ECON 25200; her iki sınavdan 3+ puan kombinasyonu ECON 21000 verebilir); Psychology (3 → PSY 1XXXX; 4/5 → PSY 12000); English Language & Composition (3 → ENGL 1XXXX; 4/5 → ENGL 10600); AP Seminar & AP Research (3–5 → dağıtılmamış seçmeli UND 1XXXX / IDIS 1XXXX). Kayıt öncesinde kesin ders/kredi tablosu admissions.purdue.edu üzerinden doğrulanmalıdır."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-EXPECTED / ZORUNLU (SAT, ACT veya CLT): Purdue, Fall 2024 döngüsünden itibaren standart test şartını geri getirmiştir! Başvuru sahiplerinin SAT, ACT veya CLT skorlarından birini göndermesi beklenir (aralarında tercih farkı yoktur; sınava girmesi fiilen imkânsız olan adaylar için çok nadir istisna yapılır). CDS 2025-2026: 87.220 başvuru, 37.881 kabul (%43,4 genel kabul oranı); kayıtlı öğrencilerin SAT orta %50: 1220–1470 (medyan 1360; ERW 610–730, Math 600–760); ACT orta %50: 28–34. (Not: Computer Science ve First-Year Engineering gibi yüksek talep gören programlarda fiilî kabul eşiği genel ortalamanın belirgin şekilde üzerindedir.)",
+      "subject_entrance_tests": [],
+      "interview_required": "Standart lisans programlarında mülakat yoktur."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Ana dili İngilizce olmayan uluslararası adaylar için resmî asgari skorlar (West Lafayette): TOEFL iBT (21 Ocak 2026 öncesi eski 0–120 ölçeği) min 88 (her alt skor min 20) | TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği) min 4.5 (her alt skor min 4.0) | IELTS Academic min 6.5 (her alt skor min 6.0) | Duolingo English Test (DET) min 115 (tüm alt skorlar min 110).",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "Türkiye, Purdue tarafından otomatik muaf tutulan İngilizce konuşulan ülke listesinde DEĞİLDİR. Purdue lisans kabullerinde muafiyet/alternatif yol olarak en az 3 yıl tamamen İngilizce eğitim verilen resmî bir müfredatta (tüm İngilizce derslerinden B veya üzeri notla) başarı şartını değerlendirir; ancak kısmen Türkçe/İngilizce eğitim veren özel Türk liselerinden mezun olan adayların kesinlikle TOEFL iBT, IELTS Academic veya Duolingo English Test skoru sunması önerilir. Ayrıca 24+ transfer edilebilir ABD üniversite kredisi (min 6 kredi İngilizce kompozisyon/konuşma, B+) alternatif bir yoldur."
+    },
+    "application_process": {
+      "portal": "Common Application (commonapp.org) — Uluslararası lisans başvuru ücreti: $75 (iade edilmez; yurt içi $60).",
+      "deadlines": [
+        {
+          "round": "Early Action (EA — Bağlayıcı Değil; ÖNCELİKLİ!)",
+          "date": "1 Kasım",
+          "note": "John Martinson Honors College, First-Year Engineering (FYE), Computer Science, Professional Flight, Nursing ve Veterinary Nursing için KRİTİK öncelikli son tarihtir (1 Kasım sonrası başvurular yalnızca yer kalırsa/'if space allows' değerlendirilir). Yurt içi öğrenciler için burs son tarihidir."
+        },
+        {
+          "round": "Purdue Scholarship Application (öncelik)",
+          "date": "15 Aralık",
+          "note": "Kabul/başvuru portalı üzerinden fakülte/bölüm/bağışçı bursları için öncelikli son tarih (uluslararası uygunluk burs bazında sınırlıdır)."
+        },
+        {
+          "round": "Regular Decision (RD — Bağlayıcı Değil)",
+          "date": "15 Ocak",
+          "note": "Kalan kontenjanlı ve genel lisans programları için son tarih."
+        }
+      ],
+      "reference_letters_count": "İSTEĞE BAĞLI (Optional): Danışman veya öğretmen tavsiye mektubu kabul şartı DEĞİLDİR; ancak ek akademik/kişisel bağlam sunuyorsa teşvik edilir. Purdue toplam en fazla 2 tavsiye mektubu kabul eder.",
+      "essays_or_personal_statement": "Common App Personal Essay + Purdue kısa yanıt ek soruları (her biri ≤250 kelime): (1) 'How will opportunities at Purdue support your interests, both in and out of the classroom?' (Why Purdue); (2) 'Briefly discuss your reasons for choosing your major and your interest in studying at this campus location (Indianapolis or West Lafayette).' (3) Alternatif ana dal seçilmişse benzer ≤250 kelimelik ek soru.",
+      "portfolio_or_maker_supplement": "1. sınıf girişinde portfolyo İSTENMEZ (BFA Industrial Design, Visual Communication Design ve Interior Design dahil). Ancak bu BFA programlarında 2. sınıf (sophomore) baharında üst sınıf stüdyolara geçiş için rekabetçi portfolyo değerlendirmesi zorunludur.",
+      "required_documents_checklist": [
+        "Common Application (Purdue ≤250 kelimelik ek soruları dahil)",
+        "$75 uluslararası başvuru ücreti (iade edilmez)",
+        "Resmî lise transkriptleri (Türkçe ise onaylı İngilizce çevirisiyle) ve mezuniyet sonrası Türk MEB Lise Diploması",
+        "ZORUNLU / Test-Expected: Resmî SAT, ACT veya CLT skoru",
+        "İngilizce yeterlik skoru (TOEFL iBT / IELTS Academic / Duolingo English Test)",
+        "Varsa AP skorları (kayıt/kredi için College Board kodu 1631)",
+        "İsteğe bağlı en fazla 2 tavsiye mektubu (counselor/teacher)",
+        "Kabul sonrası F-1 / J-1 vizesi (Form I-20) için ilk yıl tam maliyetini kapsayan mali yeterlik belgesi (banka mektubu / sponsorluk)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 West Lafayette Eyalet-Dışı / Uluslararası Öğrenim Ücreti (DONDURULMUŞ TABAN + YENİ DİFERANSİYEL ARTIŞLAR): Standart taban eyalet-dışı öğrenim ücreti ve zorunlu yapısal harçlar $28,794/yıl ($14,397/dönem: öğrenim $9,401 + General Service Fee $4,859 + Fitness/Wellness $117 + Activity $20 — taban öğrenim ücreti uzun yıllardır dondurulmuştur!). EK ZORUNLU ÜCRETLER: (1) Uluslararası öğrenci ücreti: $1,655/dönem ($3,310/yıl). (2) Fall 2026+ YENİ DİFERANSİYEL ÜCRET (+$1,000/dönem artış, yalnızca yeni başlayan eyalet-dışı/uluslararası lisans öğrencileri!): Engineering / Computer Science / Data Science / AI: $2,025/dönem ($4,050/yıl; mevcut/eyalet-içi $1,025/dönem). Mitch Daniels School of Business: ~$1,718/dönem (~$3,436/yıl; önceki $718/dönem tabanına +$1,000/dönem artış). Özet yıllık öğrenim+harç (uluslararası): Standart ~$32,104/yıl | Business ~$35,540/yıl | Engineering/CS/DS/AI ~$36,154/yıl.",
+      "annual_tuition_eu": "Geçerli değil (ABD devlet üniversitesi: Indiana eyalet-içi vs eyalet-dışı/uluslararası ayrımı uygulanır; T.C. ve AB vatandaşları aynı non-resident + uluslararası ücreti öder).",
+      "estimated_annual_living_cost": "2026-2027 West Lafayette tahmini yan giderler: Kampüs içi barınma ve yemek $16,734/yıl; zorunlu Uluslararası Öğrenci Sağlık Sigortası (SHIP — AHP/UnitedHealthcare, Medical+Dental, tek öğrenci, 01.08.2026–31.07.2027): $1,776.40/yıl (Güz $740.17 + Bahar/Yaz $1,036.23); kitap, materyal ve kişisel/diğer tahmini giderler ~$2,150+/yıl. TOPLAM TAHMİNÎ YILLIK BÜTÇE (2026-2027, uluslararası): Standart ~$52,764/yıl | Business ~$56,200/yıl | Engineering/CS/DS/AI ~$56,814/yıl (ABD ilk-100 araştırma üniversiteleri arasında en ekonomik seçeneklerden biri!).",
+      "visa_blocked_account_or_proof": "F-1 / J-1 vizesi (Form I-20) düzenlenebilmesi için ilk akademik yılın tam maliyetini (~$53K–$57K+ seçilen programa göre) kapsayan kişisel/aile banka dökümü veya resmî sponsorluk belgesi zorunludur.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Trustees Scholarship ($16,000/yıl) & Presidential Scholarship ($10,000/yıl)",
+          "coverage": "ULUSLARARASI ÖĞRENCİLER UYGUN DEĞİLDİR (F, J ve diğer öğrenci vizeli adaylara kapalıdır).",
+          "criteria": "Purdue resmî beyanı: 'Only domestic students are eligible... International students who hold F, J and some other visa types are not eligible.'",
+          "deadline": "Uygulanmaz (uluslararası adaylar için)."
+        },
+        {
+          "name": "Fakülte / Bölüm / Bağışçı Bursları (Purdue Scholarship Application)",
+          "coverage": "Çok sınırlı ve değişken (kabul sonrası portaldan incelenir).",
+          "criteria": "Merkezî ihtiyaç temelli (need-based) federal/kurumsal finansal yardım uluslararası lisans öğrencilerine KAPALIDIR. Yalnızca sınırlı sayıda özel bağışçı/bölüm bursu uluslararası öğrencilere açık olabilir.",
+          "deadline": "15 Aralık (öncelikli son tarih; kesin uygunluk bölüm bazında kontrol edilmelidir)."
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "ABD yükseköğretim sisteminde Tıp (MD), Eczacılık (PharmD — Purdue'da 2 yıl Pre-Pharmacy + 4 yıl PharmD yoluyla) ve Hukuk (JD) profesyonel/lisansüstü derecelerdir. Lisansta doğrudan MD veya LLB yoktur.",
+    "fit_by_field": {
+      "cs_software": "Çok güçlü: College of Science Computer Science, Data Science ve Artificial Intelligence B.S. (Fall 2026+ $4,050/yıl diferansiyel ücret!). 1 Kasım Early Action CS için kritik önceliktir. Ayrıca Polytechnic Game Dev & Design ve Robotics seçenekleri vardır.",
+      "core_engineering": "Purdue'nun dünya çapında en ünlü amiral gemisi alanı (QS Subject Engineering & Technology ~#29, Mech/Aero ilk 30). Tüm öğrenciler FYE ile başlar ve T2M ile AAE, ME, ECE, Civil, ChemE, IE, Materials, Nuclear'a geçer (AAE/ME yüksek seçicilik, 3.20 GPA/EAI eşiği). 1 Kasım EA kritiktir!",
+      "design_3d_modeling": "Akredite B.Arch (Mimarlık) lisansı YOKTUR. Bunun yerine Polytechnic UX Design B.S. ve Liberal Arts BFA Industrial Design / Visual Communication Design / Interior Design (1. sınıf girişinde portfolyosuz, 2. sınıf baharında rekabetçi portfolyo elemesi!) güçlü seçeneklerdir.",
+      "biomedical_bioeng": "Weldon School of Biomedical Engineering — FYE üzerinden T2M ile geçiş yapılan kapasite sınırlı (selective, 3.20 GPA/EAI) çok güçlü mühendislik programıdır.",
+      "molecular_compbio": "College of Science (Biology, Genetics, Chemical Biology & Biochemistry, Math, Physics, Chemistry) ve College of Agriculture (Biochemistry) kapsamlı temel bilim olanakları sunar.",
+      "medicine_health": "Doğrudan MD yoktur (lisansüstü). Nursing (BSN — 1 Kasım EA öncelikli!) ve 2+4 Pre-Pharmacy → PharmD yolu öne çıkar.",
+      "econ_business_finance": "Mitch Daniels School of Business — Business/Finance/Economics ve özellikle Engineering ortaklı Integrated Business and Engineering (IBE) güçlüdür (Fall 2026+ ~$3,436/yıl diferansiyel ücret!).",
+      "law_ir_politics": "Klasik LLB yoktur (JD lisansüstü). College of Liberal Arts Political Science ve Communication pre-law tabanı sunar.",
+      "psychology_cogsci": "College of Health and Human Sciences bünyesinde Psychological Sciences ve sinirbilim/biliş odaklı Brain and Behavioral Sciences B.S. mevcuttur.",
+      "humanities_arts_media": "College of Liberal Arts Film & Video Studies, Tarih, Edebiyat ve Beşeri Bilimler sunar."
+    },
+    "general_notes": {
+      "advantages": [
+        "DONDURULMUŞ TABAN ÖĞRENİM ÜCRETİ & FİYAT/PERFORMANS LİDERİ: ~$28,794/yıl taban + uluslararası/diferansiyel harçlar + yurt/yemek/sigorta dahil toplam ~$53K–$57K/yıl ile ABD ilk-100 araştırma üniversiteleri arasında en ekonomik seçeneklerden biridir (ör. Michigan ~$88K–$100K+).",
+        "Dünya zirvesinde mühendislik ve CS ekosistemi: FYE → T2M esnekliği (AAE, ME, ECE, BME, ChemE, IE, NE) ile College of Science CS / DS / AI.",
+        "Duolingo English Test (115, alt 110) kabul edilir; TOEFL yeni 1–6 ölçeğinde 4.5 (alt 4.0) ve IELTS 6.5 (alt 6.0) görece erişilebilir eşiklerdir.",
+        "BFA Tasarım (Industrial/VCD/Interior) programlarında 1. sınıf girişinde portfolyo gerekmez; AP kredi politikası geniştir (3+ puanlarda dahi çoğu dersten kredi).",
+        "Integrated Business and Engineering (IBE) ve 2+4 Pre-Pharmacy → PharmD gibi güçlü hibrit/profesyonel rotalar."
+      ],
+      "risks_and_traps": [
+        "SAT/ACT/CLT ZORUNLU (TEST-EXPECTED): Purdue test-optional DEĞİLDİR! Fall 2024'ten beri SAT/ACT/CLT skoru beklenmektedir.",
+        "ULUSLARARASI ÖĞRENCİLERE BURS YOK: Need-based finansal yardım yoktur; Trustees ($16K/yıl) ve Presidential ($10K/yıl) bursları AÇIKÇA yalnızca yurt içi öğrencilere açıktır (F/J vizeli uluslararası öğrenciler uygun değildir!).",
+        "1 KASIM EARLY ACTION TUZAĞI: FYE, Computer Science, Professional Flight, Nursing ve Honors College için 1 Kasım öncelikli son tarihtir; sonrasında yalnızca 'yer kalırsa' bakılır.",
+        "FALL 2026+ DİFERANSİYEL ÜCRET ARTIŞI: Taban harç dondurulmuş olsa da yeni uluslararası Engineering/CS/DS/AI öğrencilerine +$1,000/dönem artışla toplam $4,050/yıl diferansiyel ücret (Business ~$3,436/yıl) ve $3,310/yıl uluslararası ücret eklenir.",
+        "FYE → T2M REKABETİ: AAE, ME ve BME gibi popüler mühendisliklere 1. sınıftan doğrudan giriş yoktur; 2. sınıfa geçerken 3.20 GPA/EAI eşiği kritik rol oynar.",
+        "AP CS A EŞDEĞERLİĞİ: AP CS A (4/5) CS 18000'e değil CS 17700'e sayılır. AP Seminar & Research yalnızca dağıtılmamış seçmeli (UND 1XXXX) kredisi verir. BFA tasarım bölümlerinde 2. sınıf baharında rekabetçi portfolyo elemesi vardır."
+      ],
+      "rk_l11_l12_course_advice": "Purdue hedefleyen adaylar için L11–L12 stratejisi: (1) SAT/ACT hazırlığını L11'de tamamlayın — Purdue test-expected/zorunlu bir okuldur! (2) FYE, CS, Flight, Nursing veya Honors hedefliyorsanız 1 Kasım Early Action son tarihini kesinlikle kaçırmayın. (3) Mühendislik/CS/BME için AP Calculus BC (4/5 → MA 16500+16600), AP Physics C: Mechanics & E&M (hedef 5 → PHYS 17200/27200; 3–4 yeterli değil!) ve AP Chemistry (4/5) önceliklidir. (4) Ekonomi/İşletme için AP Micro/Macro (4/5 → ECON 25100/25200) ve Calculus alın. (5) Uluslararası adaylar Trustees/Presidential burslarına uygun olmadığından yıllık ~$53K–$57K (4 yılda ~$215K–$230K+) bütçeyi baştan planlayın. (6) İngilizce eğitim veren özel Türk liselerinden otomatik muafiyet bulunmadığından TOEFL iBT (yeni 1–6 ölçeği: 4.5+, alt 4.0+), IELTS Academic (6.5+, alt 6.0+) veya Duolingo (115+, alt 110+) skorunu zamanında gönderin. (7) AP Seminar/Research yalnızca seçmeli UND 1XXXX kredisi verdiğinden çekirdek akademik AP derslerini ihmal etmeyin."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 genel sırası (#88) ve QS Subject sıralamaları (Engineering & Technology ~#29, Mech/Aero ilk 30, Agriculture & Forestry #6) purdue.edu yerine ikincil kaynak özetlerinden alınmıştır; resmî Purdue duyurusu bu turda doğrudan teyit edilmemiştir.",
+      "2026–2027 Mitch Daniels School of Business toplam diferansiyel ücreti (önceki $718/dönem + Fall 2026+ yeni nonresident/international +$1,000/dönem = ~$1,718/dönem) Bursar'ın nihai PDF tarife tablosundan kayıt öncesinde son kez teyit edilmelidir.",
+      "2025–2026 CDS kabul oranı (%43,4) ve SAT/ACT orta %50 (1220–1470 / 28–34) genel üniversite ortalamasıdır; Purdue Computer Science ve First-Year Engineering için ayrı resmî kabul oranı veya SAT bandı yayımlamamaktadır.",
+      "AP Chemistry (4/5 → CHM 11500/11600 tam ders kodu eşleşmesi) ve güncel tüm AP tablosu admissions.purdue.edu/transfercredit/collegeboardap.php üzerinden kayıt öncesinde doğrulanmalıdır.",
+      "İngilizce muafiyet değerlendirmesinde Türkiye'den 3+ yıl tamamen İngilizce eğitim veren resmî müfredat istisnasının tek tek liselere nasıl uygulandığı Purdue Undergraduate Admissions tarafından vaka bazında karara bağlanır."
+    ],
+    "source_urls": [
+      "https://www.admissions.purdue.edu/",
+      "https://www.admissions.purdue.edu/apply/deadlines.php",
+      "https://www.admissions.purdue.edu/apply/criteriamajors.php",
+      "https://www.admissions.purdue.edu/transfercredit/collegeboardap.php",
+      "https://www.admissions.purdue.edu/costsandfinaid/scholarships.php",
+      "https://www.purdue.edu/bursar/tuition/feerates/",
+      "https://www.purdue.edu/dfa/",
+      "https://www.purdue.edu/push/insurance/",
+      "https://engineering.purdue.edu/Engr/Academics/Undergraduate/Majors",
+      "https://engineering.purdue.edu/ENE/Academics/Undergrad/FYE",
+      "https://engineering.purdue.edu/ME",
+      "https://engineering.purdue.edu/ECE",
+      "https://engineering.purdue.edu/BME",
+      "https://www.cs.purdue.edu/undergraduate/",
+      "https://www.purdue.edu/science/",
+      "https://business.purdue.edu/undergraduate/",
+      "https://business.purdue.edu/undergraduate/majors/integrated-business-engineering.php",
+      "https://polytechnic.purdue.edu/degrees",
+      "https://polytechnic.purdue.edu/degrees/user-experience-design",
+      "https://www.cla.purdue.edu/",
+      "https://www.cla.purdue.edu/academic/rueffschool/art/programs/industrial-design/",
+      "https://hhs.purdue.edu/academics/undergraduate/",
+      "https://hhs.purdue.edu/psy/",
+      "https://www.pharmacy.purdue.edu/academics/pharmd",
+      "https://catalog.purdue.edu/"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -44634,7 +45090,7 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 94,
+  "verifiedCount": 95,
   "byRegion": {
     "EU": {
       "total": 39,
@@ -44646,7 +45102,7 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
     },
     "US": {
       "total": 28,
-      "done": 27
+      "done": 28
     },
     "TR": {
       "total": 10,
@@ -45601,8 +46057,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "purdue.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     }
   ],
   "syncedAt": "2026-12-21"

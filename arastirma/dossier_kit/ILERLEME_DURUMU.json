@@ -1676,7 +1676,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "purdue.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "core_engineering",
         "cs_software",
@@ -1684,8 +1684,8 @@
         "design_3d_modeling",
         "econ_business_finance"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #88): First-Year Engineering/Havacılık/CS, SAT/ACT zorunlu, EA & görece düşük ABD ücreti"
+      "verified_date": "2026-12-21",
+      "notes": "95/95 tamamlandı (US 28/28)! QS 2026 #88 (dizin). 18 program (10/10 alan), 25 resmî purdue.edu URL, 5 doğrulama boşluğu. FYE → T2M (AAE/ME/BME 3.20+ GPA); Science (CS/DS/AI); Daniels Business; Polytechnic (UX/Game/Robotics); BFA Industrial/VCD/Interior Design (1. yıl portfolyosuz!). Common App ($75), EA 1 Kas (FYE/CS/Flight/Nursing/Honors öncelikli!), RD 15 Oca. SAT/ACT/CLT ZORUNLU (test-expected). CDS 2025-26: %43,4 kabul, SAT 1220–1470. 2026-27 dondurulmuş taban $28.794 + ulus. $3.310 + diferansiyel (Eng/CS $4.050; +$1k/dönem Fall 2026+); COA ~$52.8k–$56.8k/yıl. Uluslararası need-based ve Trustees/Presidential merit YOK. TOEFL 88 (yeni 4.5) / IELTS 6.5 / DET 115. AP CS A → CS 17700 (18000 değil!)."
     }
   ],
   "phase": "Faz 2 — 95 Üniversite (Tam QS 2026 İlk 100 UK/Avrupa/ABD + 10 Eşit Alan)",

@@ -68,11 +68,11 @@ describe('AP–YKS Üniversite Rehberi — Genel Kural & Topluluk Motoru', () =>
     expect(ctx.hasApCapstone).toBe(true);
   });
 
-  it('94 doğrulanmış dosya + 60 bildirimsel topluluk kartı = 106 yolun tamamı geçerli alanlara bağlıdır', () => {
-    expect(VERIFIED_DOSSIERS.length).toBe(94);
+  it('95 doğrulanmış dosya + 61 bildirimsel topluluk kartı = 107 yolun tamamı geçerli alanlara bağlıdır', () => {
+    expect(VERIFIED_DOSSIERS.length).toBe(95);
     expect(DOSSIER_PROGRESS.totalPlanned).toBe(95);
-    expect(COMMUNITY_PATHWAYS.length).toBe(60);
-    expect(ALL_PATHWAYS.length).toBe(106);
+    expect(COMMUNITY_PATHWAYS.length).toBe(61);
+    expect(ALL_PATHWAYS.length).toBe(107);
     expect(TRACKS.length).toBe(10);
 
     const validTracks = new Set(TRACKS.map((t) => t.id));
