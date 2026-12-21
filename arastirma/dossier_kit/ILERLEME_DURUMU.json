@@ -1025,7 +1025,7 @@
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "itu.edu.tr",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1034,8 +1034,8 @@
         "molecular_compbio",
         "econ_business_finance"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: YÖK Atlas SAY/EA taban sıralama & AP muafiyet"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #298 (Eng&Tech #91, TR'den İlk 100'de tek). 20 lisans programı (7 aktif alan; tıp/hukuk/psikoloji yok). Devlet 0 TRY (Biyomüh. UOLP Montana State hariç). YKS 2026 SAY: EHB İng. 1.832, Uçak 1.920, Bilgisayar İng. 2.503, AI & Veri 3.460, Makina %30 7.060, MBG 32.590, Mimarlık İng. 43.276, Endüstriyel Tasarım 44.564; EA Ekonomi İng. 1.409. İTÜ Yeterlilik 60+/TOEFL (yeni 4+)/PTE 59+ (İng. lise muafiyeti yok). Merkezi sabit AP muafiyet tablosu yok (komisyon bazlı)."
     },
     {
       "order": 62,
@@ -1044,7 +1044,7 @@
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "metu.edu.tr",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1054,8 +1054,8 @@
         "psychology_cogsci",
         "law_ir_politics"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: YÖK Atlas SAY/EA taban sıralama & AP muafiyet"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #269 (TR #1). 18 lisans programı (11 SAY, 5 EA, 1 SÖZ, 1 DİL; tıp/hukuk/biyomedikal lisans yok). Devlet 0 TRY, %100 İngilizce. YKS 2026 SAY: EE 1.205, Havacılık ve Uzay 2.888, Bilgisayar 2.989, Endüstri 4.400, Makina 4.555, MBG 25.567, Endüstriyel Tasarım 31.111, Mimarlık 39.128; EA İşletme 1.585, İktisat 1.605, Uİ 2.162, Psikoloji 2.443; SÖZ Tarih 1.234. İYS 60+/TOEFL 75/PTE 65 (IELTS eşdeğerlikte yok, İng. lise muafiyeti yok). Merkezi AP muafiyet tablosu yok."
     },
     {
       "order": 63,
@@ -1064,7 +1064,7 @@
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "bogazici.edu.tr",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1074,8 +1074,8 @@
         "law_ir_politics",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: YÖK Atlas SAY/EA/SÖZ taban sıralama & AP muafiyet"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #371 (Eng&Tech #236, Social Sciences #217). 18 lisans programı (SAY/EA/SÖZ/DİL; tıp/diş/mimarlık/lisans biyomedikal yok). Devlet 0 TRY, %100 İngilizce (Hukuk %30+ İng.). YKS 2026 SAY: Endüstri 2.197, EE 2.530, Bilgisayar 4.560, Makina 5.729, MBG 25.905; EA İşletme 560, İktisat 649, YBS 884, Hukuk 1.158, Siyaset/Uİ 1.607, Psikoloji 1.991; SÖZ Tarih 511; DİL Çeviribilimi 1.823. BUEPT/TOEFL yeni 4.5+/IELTS 6.5 (İng. lise muafiyeti yok). Merkezi AP muafiyet tablosu yok (yurt dışı kontenjanda min. 4 AP >=4, Müh./Fen Calc 5)."
     },
     {
       "order": 64,

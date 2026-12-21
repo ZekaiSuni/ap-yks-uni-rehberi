@@ -1,0 +1,509 @@
+{
+  "id": "tr_itu",
+  "university_name": "İstanbul Teknik Üniversitesi (İTÜ)",
+  "country": "Türkiye",
+  "region": "TR",
+  "official_domain": "itu.edu.tr",
+  "academic_year_checked": "2026-2027 eğitim-öğretim yılı (2026 YKS yerleştirme sonuçları ve 2025 YKS karşılaştırması; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#298 dünya (QS World University Rankings 2026 — resmi itu.edu.tr duyurusu; sonraki döngü QS 2027'de #=279 ile Türkiye #1)",
+  "qs_2026_engineering_or_subject": "Engineering and Technology (geniş alan): #91 dünya (QS World University Rankings by Subject 2026 — Türkiye'den İlk 100'de tek üniversite). Alan bazlı (QS 2026 by Subject): Petroleum Engineering #39; Mining/Mineral Engineering #43; Civil and Structural Engineering 51-100; Architecture / Built Environment 51-100; Electrical and Electronic Engineering #119; Mechanical, Aeronautical and Manufacturing Engineering #120",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Bilgisayar Mühendisliği (%100 İngilizce) — Bilgisayar ve Bilişim Fakültesi",
+      "ucas_or_program_code": "BLGE",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce (+1 yıl zorunlu İngilizce hazırlık, muaf olunamazsa)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal); T.C. vatandaşları için YKS/ÖSYM merkezi yerleştirme zorunludur",
+        "2026 YKS (en güncel): taban başarı sırası 2.503 | taban puan 533,68 | kontenjan 105 (yerleşen 105)",
+        "2025 YKS (karşılaştırma): taban başarı sırası 1.435 | taban puan 533,14 | kontenjan 105",
+        "Özel lise dersi ön şartı yok; İngilizce hazırlık muafiyeti için İTÜ Yeterlilik Sınavı, TOEFL iBT veya PTE Academic gerekir",
+        "Not: 9 haneli ÖSYM YOP kodu bu turda ÖSYM Tablo-4'ten tekil olarak doğrulanamadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://bbf.itu.edu.tr/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Yapay Zeka ve Veri Mühendisliği (%100 İngilizce) — Bilgisayar ve Bilişim Fakültesi",
+      "ucas_or_program_code": "105590133 (YZVE)",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce (+1 yıl zorunlu İngilizce hazırlık, muaf olunamazsa)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal); YKS/ÖSYM merkezi yerleştirme zorunludur",
+        "2026 YKS (en güncel): taban başarı sırası 3.460 | taban puan 530,13 | kontenjan 30",
+        "2025 YKS (karşılaştırma): taban başarı sırası 1.947 | taban puan 529,88 | kontenjan 30",
+        "İngilizce hazırlık muafiyeti için geçerli resmî sınav skoru (İTÜ Yeterlilik / TOEFL iBT / PTE Academic) gerekir"
+      ],
+      "official_program_url": "https://bbf.itu.edu.tr/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Siber Güvenlik Mühendisliği (%100 İngilizce) — Bilgisayar ve Bilişim Fakültesi",
+      "ucas_or_program_code": "SECE",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce (+1 yıl zorunlu İngilizce hazırlık, muaf olunamazsa)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal); ilk kez 2024 yılında öğrenci almaya başlamıştır",
+        "2026 YKS (en güncel): taban başarı sırası 5.943 | taban puan 523,19 | kontenjan 20",
+        "2025 YKS (karşılaştırma): taban başarı sırası 4.492 | taban puan 518,51 | kontenjan 30",
+        "Not: 9 haneli ÖSYM YOP kodu bu turda doğrulanamadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://bbf.itu.edu.tr/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Veri Bilimi ve Analitiği (%100 İngilizce) — İşletme Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce (+1 yıl zorunlu İngilizce hazırlık, muaf olunamazsa)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal); YKS/ÖSYM merkezi yerleştirme zorunludur",
+        "2026 YKS (en güncel): taban başarı sırası 9.840 | taban puan 515,24 (kontenjan UNVERIFIED)",
+        "2025 YKS (karşılaştırma): taban başarı sırası 7.542 | taban puan 508,72 | kontenjan 30",
+        "Not: 9 haneli ÖSYM YOP kodu ve İTÜ içi kısaltma kodu bu turda doğrulanamadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://isletme.itu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Elektronik ve Haberleşme Mühendisliği (%100 İngilizce ve %30 İngilizce/Türkçe) — Elektrik-Elektronik Fakültesi",
+      "ucas_or_program_code": "105510565 (TR/%30)",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce veya %30 İngilizce (Türkçe programı)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal)",
+        "%100 İngilizce — 2026 YKS: taban başarı sırası 1.832 | taban puan 536,53 | kontenjan 50 (2025: 2.126)",
+        "%30 İngilizce (Türkçe) — 2026 YKS: taban başarı sırası 2.802 | taban puan 532,42 | kontenjan 80 (2025: 2.879)",
+        "İTÜ'de Elektrik-Elektronik Fakültesi içinde ayrıca NJIT ile çift diplomalı UOLP seçeneği bulunmaktadır (ücretli)"
+      ],
+      "official_program_url": "https://eef.itu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Kontrol ve Otomasyon Mühendisliği (%100 İngilizce ve %30 İngilizce/Türkçe) — Elektrik-Elektronik Fakültesi",
+      "ucas_or_program_code": "105511069 (TR/%30)",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce veya %30 İngilizce (Türkçe programı)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal)",
+        "%30 İngilizce (Türkçe) — 2026 YKS: taban başarı sırası 4.742 | taban puan 526,21 | kontenjan 35 (2025: 4.731)",
+        "%100 İngilizce — 2026 YKS: taban başarı sırası 4.918 | taban puan 525,72 | kontenjan 35 (2025: 4.489)"
+      ],
+      "official_program_url": "https://eef.itu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Elektrik Mühendisliği (%100 İngilizce ve %30 İngilizce/Türkçe) — Elektrik-Elektronik Fakültesi",
+      "ucas_or_program_code": "105510098 (TR/%30)",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce veya %30 İngilizce (Türkçe programı)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal)",
+        "%100 İngilizce — 2026 YKS: taban başarı sırası 7.087 | taban puan 520,60 | kontenjan 40 (2025: 6.124)",
+        "%30 İngilizce (Türkçe) — 2026 YKS: taban başarı sırası 8.326 | taban puan 518,12 | kontenjan 60 (2025: 6.850)"
+      ],
+      "official_program_url": "https://eef.itu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Makina Mühendisliği (%30 İngilizce) — Makina Fakültesi",
+      "ucas_or_program_code": "105510441 (MAK)",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%30 İngilizce (tek örgün program; ayrı %100 İngilizce programı yok)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal)",
+        "2026 YKS (en güncel): taban başarı sırası 7.060 | taban puan 520,66 | kontenjan 140",
+        "2025 YKS (karşılaştırma): taban başarı sırası 6.106 | taban puan 513,03",
+        "Fakültede ayrıca İmalat Mühendisliği lisans programı mevcuttur (taban sıralaması bu turda UNVERIFIED)"
+      ],
+      "official_program_url": "https://mkn.itu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Uçak Mühendisliği (%30 İngilizce) ve Uzay Mühendisliği (%100 İngilizce) — Uçak ve Uzay Bilimleri Fakültesi",
+      "ucas_or_program_code": "UCK / UZBE",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Uçak: %30 İngilizce; Uzay: %100 İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal)",
+        "Uçak Mühendisliği — 2026 YKS: taban başarı sırası 1.920 | taban puan 536,08 | kontenjan 50 (2025: 2.235)",
+        "Uzay Mühendisliği (İngilizce) — 2026 YKS: taban başarı sırası 4.525 | taban puan 526,85 (2025: 3.988)",
+        "Not: Her iki programın 9 haneli ÖSYM YOP kodları bu turda doğrulanamadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://uubf.itu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Endüstri Mühendisliği (%100 İngilizce ve %30 İngilizce/Türkçe) — İşletme Fakültesi",
+      "ucas_or_program_code": "ENDE / END",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce veya %30 İngilizce (Türkçe programı)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal)",
+        "%100 İngilizce — 2026 YKS: taban başarı sırası 4.478 | taban puan 526,98 | kontenjan 50 (2025: 3.730)",
+        "%30 İngilizce (Türkçe) — 2026 YKS: taban başarı sırası 5.146 | taban puan 525,06 (2025: 4.165)",
+        "Fakültede ayrıca SIUE/Binghamton ile çift diplomalı UOLP Endüstri Mühendisliği seçenekleri bulunur"
+      ],
+      "official_program_url": "https://isletme.itu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Metalurji ve Malzeme Mühendisliği (%100 İngilizce ve %30 İngilizce/Türkçe) — Kimya-Metalurji Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce veya %30 İngilizce (Türkçe programı)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal)",
+        "%100 İngilizce — 2026 YKS: taban başarı sırası 13.230 | taban puan 509,47 (2025: 11.623)",
+        "%30 İngilizce (Türkçe) — 2026 YKS: taban başarı sırası 14.138 | taban puan 508,08 (2025: 13.955)",
+        "Aynı fakültede Kimya Mühendisliği (Türkçe/%30 İng.) de yer alır: 2026 YKS taban başarı sırası 14.792 (507,05) | 2025: 12.541"
+      ],
+      "official_program_url": "https://kmf.itu.edu.tr/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Mimarlık (%100 İngilizce ve %30 İngilizce) — Mimarlık Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Arch.",
+      "duration_years": 4,
+      "language": "%100 İngilizce veya %30 İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal) — Türkiye'de özel yetenek sınavı veya portfolyo istenmez, merkezi YKS ile yerleşilir",
+        "%100 İngilizce — 2026 YKS: taban başarı sırası 43.276 | taban puan 471,82 | kontenjan 50 (2025: 35.613)",
+        "%30 İngilizce — 2026 YKS: taban başarı sırası 46.389 | taban puan 468,30 | kontenjan 60 (2025: 41.779)",
+        "Not: 9 haneli ÖSYM YOP kodları bu turda doğrulanamadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://mim.itu.edu.tr/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Endüstriyel Tasarım (%100 İngilizce) — Mimarlık Fakültesi",
+      "ucas_or_program_code": "105510972",
+      "degree_type": "B.Des. / Lisans",
+      "duration_years": 4,
+      "language": "%100 İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal) — portfolyo veya özel yetenek sınavı yok",
+        "2026 YKS (en güncel): taban başarı sırası 44.564 | taban puan 470,41 | kontenjan 35",
+        "2025 YKS (karşılaştırma): taban başarı sırası 42.836 | taban puan 453,64"
+      ],
+      "official_program_url": "https://mim.itu.edu.tr/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "İç Mimarlık (%30 İngilizce) — Mimarlık Fakültesi",
+      "ucas_or_program_code": "105510617",
+      "degree_type": "Lisans",
+      "duration_years": 4,
+      "language": "%30 İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal) — portfolyo veya özel yetenek sınavı yok",
+        "2026 YKS (en güncel): taban başarı sırası 76.269 | taban puan 437,11 | kontenjan 31",
+        "2025 YKS (karşılaştırma): taban başarı sırası 70.625 | taban puan 425,01"
+      ],
+      "official_program_url": "https://mim.itu.edu.tr/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biyomühendislik (UOLP — Montana State University, Çift Diploma, Ücretli) — Kimya-Metalurji Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc. (Çift Diploma)",
+      "duration_years": 4,
+      "language": "%100 İngilizce (1. ve 3. yıl İTÜ; 2. ve 4. yıl ABD Montana State University)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ÖNEMLİ: İTÜ'de ücretsiz standart örgün Biyomühendislik lisans programı YOKTUR; yalnızca ücretli Uluslararası Ortak Lisans Programı (UOLP) mevcuttur",
+        "YKS puan türü: SAY (Sayısal); 2026 kontenjanı 15 (2025 kontenjanı 20)",
+        "2026 / 2025 YKS taban başarı sıralaması: UNVERIFIED (bazı dönemlerde kontenjan dolmadığı/ayrı statüde olduğu için doğrulanmış tekil taban sıralama kaydı bu turda bulunamadı)",
+        "ABD yıllarında konaklama ve yaşam giderleri öğrenciye aittir; İTÜ'de 2.50/4.00 üzeri GNO ile ABD harç indirim/burs olanakları bulunabilir"
+      ],
+      "official_program_url": "https://kmf.itu.edu.tr/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Moleküler Biyoloji ve Genetik (%100 İngilizce) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce (+1 yıl zorunlu İngilizce hazırlık, muaf olunamazsa)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal)",
+        "2026 YKS (en güncel): taban başarı sırası 32.590 | taban puan 483,90",
+        "2025 YKS (karşılaştırma): taban başarı sırası 28.040 | 2024: 19.963",
+        "Not: 9 haneli ÖSYM YOP kodu bu turda doğrulanamadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://fef.itu.edu.tr/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Matematik Mühendisliği (%30 İngilizce) ve Fizik Mühendisliği (%30 İngilizce) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%30 İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal)",
+        "Matematik Mühendisliği — 2026 YKS: taban başarı sırası 3.525 | taban puan 529,92 (2025: 3.495)",
+        "Fizik Mühendisliği — 2026 YKS: taban başarı sırası 16.750 | taban puan 504,08 (2025: 14.762)",
+        "Aynı fakültede Kimya lisans programı da yer almaktadır (taban sıralaması bu turda UNVERIFIED)"
+      ],
+      "official_program_url": "https://fef.itu.edu.tr/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Ekonomi (%100 İngilizce) — İşletme Fakültesi",
+      "ucas_or_program_code": "105511051",
+      "degree_type": "B.A. / B.Sc. (Lisans)",
+      "duration_years": 4,
+      "language": "%100 İngilizce (+1 yıl zorunlu İngilizce hazırlık, muaf olunamazsa)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: EA (Eşit Ağırlık) — İTÜ'nün EA puanıyla öğrenci alan nadir ve en yüksek sıralamalı lisans programıdır",
+        "2026 YKS (en güncel): taban başarı sırası 1.409 | taban puan 484,88 | kontenjan 35",
+        "2025 YKS (karşılaştırma): taban başarı sırası 1.550 | 2024: 1.608"
+      ],
+      "official_program_url": "https://isletme.itu.edu.tr/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "İşletme Mühendisliği (%100 İngilizce) — İşletme Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%100 İngilizce (+1 yıl zorunlu İngilizce hazırlık, muaf olunamazsa)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS puan türü: SAY (Sayısal) — Ekonomi EA iken İşletme Mühendisliği SAY puan türü ile alır",
+        "2026 YKS (en güncel): taban başarı sırası 6.657 | taban puan 521,52",
+        "2025 YKS (karşılaştırma): taban başarı sırası 5.821 | 2024: 5.947",
+        "Fakültede ayrıca SUNY New Paltz ile çift diplomalı İşletme (UOLP) ve Ekonomi (UOLP) seçenekleri bulunur"
+      ],
+      "official_program_url": "https://isletme.itu.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Müzikoloji ve Müzik Teknolojisi — Türk Musikisi Devlet Konservatuvarı (Özel Yetenek)",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (Konservatuvar)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Özel Yetenek Sınavı ile öğrenci alır (iki aşamalı yüz yüze ön eleme + kesin kabul sınavı; ön kayıt sis.itu.edu.tr üzerinden yaz döneminde yapılır)",
+        "TYT baraj şartı: lise mezunları için en az 200 TYT puanı (engelli adaylar için 100; konservatuvar lise devresi mezunları YKS'siz başvurabilir)",
+        "Yaş sınırı: Müzik Teknolojisi için 30 yaşından gün almamış olma şartı vardır; Müzikoloji bölümünde yaş sınırı yoktur",
+        "İTÜ'de Edebiyat, Tarih, Felsefe veya Medya/Sinema lisans programları bulunmamaktadır; sanat/müzik ayağı yalnızca Konservatuvar ile temsil edilir"
+      ],
+      "official_program_url": "https://tmdk.itu.edu.tr/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true_via_YKS (T.C. vatandaşları için 12 yıllık Türk MEB Lise Diploması ile yalnızca ÖSYM/YKS merkezi yerleştirme veya Konservatuvar özel yetenek sınavı ile kabul mümkündür)",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "İngilizce hazırlık sınıfı (1 yıl) zorunludur; ancak geçerli İTÜ Yeterlilik Sınavı, TOEFL iBT veya PTE Academic puanıyla doğrudan 1. sınıfa başlanabilir",
+    "minimum_gpa_percent": null,
+    "details": "T.C. vatandaşları için lise diploma notu doğrudan kabul eşiği değildir; OBP (Ortaöğretim Başarı Puanı) olarak YKS yerleştirme puanına eklenir. Yalnızca Türk vatandaşlığına sahip ve Türkiye'de lise eğitimi almış adaylar yabancı uyruklu/uluslararası kontenjana başvuramaz (istisnalar ÖSYM/YÖK mevzuatına tabidir). Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_yks_admission (T.C. vatandaşlarının YKS kabulünde AP aranmaz/ek puan vermez; uluslararası/yurt dışından öğrenci kabulünde ise en az 1'i Matematik/Bilgisayar veya Temel Bilimler olmak üzere 3 AP: ilgili dersten 5, diğer ikisinden en az 4 kabul kriteri olarak listelenir)",
+    "min_ap_count": "YKS kabulü için 0 (gerekmez)",
+    "min_ap_scores": "YKS kabulü için yok; yurt dışından/uluslararası kabul yönergesinde 3 AP (5, 4, 4)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "YKS kabulü açısından AP zorunluluğu veya resmi dışlama listesi yoktur; ders muafiyeti fakülte Muafiyet ve İntibak Komisyonu'nun bireysel ders içerik eşleştirmesine tabidir"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "İTÜ'nün resmi Muafiyet ve İntibak İşlemleri Yönergesi (sis.itu.edu.tr) çerçevesinde, kesin kayıt yaptıran öğrencilerin önceki ulusal/uluslararası belgelerle (AP dahil) ders saydırma/muafiyet talepleri fakülte Muafiyet ve İntibak Komisyonu tarafından içerik, kredi ve öğrenme çıktısı eşdeğerliğine göre incelenir. İTÜ karşılığı CC ve üzeri harf notuna denk gelen dersler intibak ettirilebilir; başvuru İTÜ'ye ilk kayıt yapılan yarıyılın başında ilan edilen tarihlerde çevrim içi (ÖBS) yapılır ve süresi kaçırılırsa sonraki yarıyıllarda talep edilemez. ÖNEMLİ: Bu turda İTÜ'nün halka açık doğrudan, sabit bir 'AP 1. sınıf otomatik muafiyet eşdeğerlik tablosu' (ör. AP Calculus BC=5 → MAT 103E gibi) resmi web sayfalarında doğrulanamadı (UNVERIFIED — kesin ders bazlı eşdeğerlik için kayıt döneminde ÖİDB/fakülte komisyonu kararı esas alınmalıdır). Not: Yurt dışından öğrenci kabulünde ise en az 1'i Matematik/Bilgisayar Bilimi veya Temel Bilimler alanında toplam 3 AP (ilgili alan 5, diğer ikisi en az 4) ve 2 yıl geçerlilik şartı İTÜ yönerge eklerinde yer almaktadır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "T.C. vatandaşları için YKS kabulünde SAT/ACT geçerli değildir ve kabul/yerleştirmede kullanılmaz (yalnızca uluslararası/yurt dışından kabul statüsündeki adaylar için geçerlidir).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "YKS (TYT + AYT) — ÖSYM",
+        "modules_or_topics": "TYT (Temel Yeterlilik Testi) + AYT (Alan Yeterlilik Testleri): Mühendislik, Mimarlık, Tasarım, Temel Bilimler ve İşletme Müh. için SAY puanı; Ekonomi için EA puanı. (Konservatuvar için TYT barajı + özel yetenek sınavı)",
+        "test_dates": "2026-YKS gerçekleşen takvimi: Başvuru 6 Şubat–2 Mart 2026 (geç başvuru 10–12 Mart); TYT 20 Haziran 2026, AYT/YDT 21 Haziran 2026; sonuçlar 22 Temmuz 2026; tercihler 29 Temmuz–10 Ağustos 2026. (2027-YKS takvimi ÖSYM tarafından ilan edilecektir)",
+        "applies_to_programs": "Tüm örgün lisans programları (Konservatuvar hariç)"
+      },
+      {
+        "exam_name": "İTÜ TMDK Özel Yetenek Sınavı",
+        "modules_or_topics": "İki aşamalı yüz yüze sınav (ön eleme ve kesin kabul); TYT'de en az 200 puan şartı (engelli adaylar 100)",
+        "test_dates": "Yaz dönemi (genellikle Temmuz–Ağustos ayları; ön kayıt sis.itu.edu.tr üzerinden)",
+        "applies_to_programs": "Türk Musikisi Devlet Konservatuvarı lisans programları (Müzikoloji, Müzik Teknolojisi vb.)"
+      }
+    ],
+    "interview_required": "Hayır (merkezi YKS ile yerleşilen tüm lisans programlarında mülakat yoktur; Konservatuvar özel yetenek sınavları yüz yüze uygulamalı/işitsel değerlendirme içerir)."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İTÜ Senato kararları (21/22 Ocak 2026 tarihli güncellemeler dahil) uyarınca lisans hazırlık muafiyeti (2 yıl geçerli): (1) İTÜ Yeterlilik Sınavı (Proficiency): 60–74/100 → Hazırlık muaf (ING 100, 112A, 201A alır); 75–100/100 → ING 100 dersinden de muaf. (2) TOEFL iBT — 21 Ocak 2026 öncesi (0–120 ölçeği): 72–90 hazırlık muaf, 91–120 ING 100 dahil muaf. TOEFL iBT — 21 Ocak 2026 sonrası (yeni 1–6 ölçeği): 4–4,5 hazırlık muaf, 5–5,5 ING 100 dahil muaf. (3) PTE Academic (2026–2027 Güz itibarıyla güncel barajlar): 59–75/90 hazırlık muaf, 76–90/90 ING 100 dahil muaf. ÖNEMLİ KISITLAR: Türkiye'den alınan TOEFL iBT ve PTE Academic sonuçlarının YALNIZCA devlet üniversitelerindeki sınav merkezlerinden alınmış olması zorunludur. TOEFL iBT Home Edition kabul EDİLMEZ. YDS/e-YDS/YÖKDİL lisans hazırlık muafiyetinde kabul edilmez.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Lisenin İngilizce eğitim veriyor olması (İngilizce eğitim veren özel Türk liseleri dahil) İTÜ İngilizce hazırlık sınıfından otomatik muafiyet sağlamaz; her yeni kayıtlı öğrenci İTÜ Yeterlilik Sınavı'na girmeli veya İTÜ Senatosunca kabul edilen merkezlerden alınmış TOEFL iBT / PTE Academic skoru sunmalıdır. %30 İngilizce ve %100 İngilizce programların tamamı için aynı İngilizce hazırlık muafiyet şartı geçerlidir."
+  },
+  "application_process": {
+    "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve tercih işlemleri; kesin kayıt e-Devlet/İTÜ ÖİDB (sis.itu.edu.tr). Konservatuvar ön kaydı: sis.itu.edu.tr/onkayitlar/konservatuar/basvuru",
+    "deadlines": [
+      {
+        "round": "2026-YKS Başvuru (referans döngü)",
+        "date": "6 Şubat – 2 Mart 2026 (geç başvuru: 10–12 Mart 2026)",
+        "note": "Sınav tarihleri: TYT 20 Haziran 2026, AYT/YDT 21 Haziran 2026; sonuçlar 22 Temmuz 2026"
+      },
+      {
+        "round": "2026-YKS Tercih Dönemi (referans döngü)",
+        "date": "29 Temmuz – 10 Ağustos 2026 (23.59)",
+        "note": "2027-YKS takvimi ÖSYM tarafından ayrıca yayımlanacaktır"
+      },
+      {
+        "round": "İngilizce Yeterlilik / İntibak Başvurusu",
+        "date": "Kesin kayıt sonrası, ilk yarıyıl başında İTÜ akademik takviminde ilan edilen tarihler",
+        "note": "AP vb. belgelerle ders muafiyet/intibak başvurusu yalnızca ilk yarıyıl başında ÖBS üzerinden yapılır"
+      }
+    ],
+    "reference_letters_count": "0 (YKS merkezi yerleştirmede referans mektubu gerekmez)",
+    "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmede niyet mektubu/essay istenmez)",
+    "portfolio_or_maker_supplement": "Yok (Mimarlık, Endüstriyel Tasarım ve İç Mimarlık dahil tüm tasarım programlarına merkezi YKS SAY puanı ile portfolyosuz yerleşilir)",
+    "required_documents_checklist": [
+      "ÖSYM AİS üzerinden 2026/2027-YKS sınav başvurusu ve geçerli T.C. kimlik belgesi",
+      "YKS sonuç belgesi (yerleşme için SAY veya EA puanı; Konservatuvar için en az 200 TYT puanı)",
+      "ÖSYM tercih listesi (İTÜ kurum kodu 1055; %100 İngilizce ve %30 İngilizce program kodları ayrı ayrı kontrol edilmelidir)",
+      "Türk MEB Lise Diploması (veya e-Devlet mezuniyet doğrulaması)",
+      "İngilizce hazırlık muafiyeti isteniyorsa: devlet üniversitesi sınav merkezinden alınmış 2 yıl geçerli TOEFL iBT veya PTE Academic resmi skor belgesi (aksi halde İTÜ Yeterlilik Sınavı)",
+      "AP ile ders muafiyet/intibak talep edilecekse: College Board resmi AP skor belgesi ve ders içerikleri (ilk yarıyıl başında ÖBS üzerinden başvuru; komisyon kararına tabidir)",
+      "Yurt / İTÜ Başarı Ödülü başvurusu (derece bursu koşulları için 1. tercih şartı kontrol edilmelidir)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; uluslararası/YÖS harçları ayrıdır)",
+    "annual_tuition_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; AB/uluslararası öğrenci harçları fakülteye göre sis.itu.edu.tr üzerinden ayrıca ilan edilir). Not: UOLP çift diploma programları (ör. Biyomühendislik — Montana State University, Bilişim Sistemleri — Binghamton vb.) ücretlidir (ör. Montana State UOLP 2025-2026 İTÜ hazırlık 57.160 TRY, 1. sınıf 57.200 TRY, 2–3. sınıf 75.700 TRY/yıl; ABD yıllarındaki yaşam giderleri öğrenciye aittir).",
+    "estimated_annual_living_cost": "İTÜ 2026–2027 resmi yurt aidatları (aylık): İMKB/Vadi Erkek 2.300–2.950 TRY; standart 3–4 kişilik yurtlar (Verda Üründül, Ayazağa, Ferhunde Birkan, Altan Edige vb.) 3.850–6.250 TRY; 1–2 kişilik odalar (Gök, Gümüşsuyu, Arıoğlu, Ayşe/Zeynep Birkan, Mezunlar) 6.100–10.000 TRY; Gölet Suit odalar 7.450–17.800 TRY. (Ayrıca teminat bedeli, yemek, ulaşım ve kişisel giderler eklenir; toplam yıllık kişisel bütçe öğrenci yaşam tarzına göre değişir.)",
+    "visa_blocked_account_or_proof": "T.C. vatandaşları için vize veya bloke hesap gerekmez (UOLP çift diploma programlarının ABD/yurt dışı yıllarında ilgili ülkenin öğrenci vizesi ve mali yeterlilik şartı ayrıca geçerlidir).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "İTÜ Başarı Ödülü — Türkiye 1.–10.luğu",
+        "coverage": "Tek seferlik 125.000 TRY + 1+4 yıl boyunca yılda 9 ay 12.000 TRY/ay burs + ücretsiz tek kişilik yüksek standartlı yurt + hazırlıkta 1 dönem University of Illinois Urbana-Champaign (ABD) dil eğitimi + öğle/akşam yemeği bursu + Teknopark şirket önceliği + spor/havuz ücretsiz",
+        "criteria": "YKS derecesiyle İTÜ lisans programına ilk tercihte yerleşme; devam için yıl sonu GNO ≥ 2.50/4.00 ve hazırlığı ilk yılda geçme",
+        "deadline": "YKS tercih ve kesin kayıt dönemi (yurtburs.itu.edu.tr)"
+      },
+      {
+        "name": "İTÜ Başarı Ödülü — Türkiye 11.–100.lüğü",
+        "coverage": "1+4 yıl boyunca yılda 9 ay 12.000 TRY/ay burs + ücretsiz tek kişilik yüksek standartlı yurt + hazırlıkta 1 dönem University of Illinois Urbana-Champaign (ABD) dil eğitimi + öğle/akşam yemeği bursu + Teknopark şirket önceliği + spor/havuz ücretsiz",
+        "criteria": "YKS derecesiyle İTÜ'ye yerleşme; devam için GNO ≥ 2.50/4.00; merkezi yatay geçişte geri ödeme yükümlülüğü bulunur",
+        "deadline": "YKS tercih ve kesin kayıt dönemi"
+      },
+      {
+        "name": "İTÜ Başarı Ödülü — Türkiye 101.–500.lüğü",
+        "coverage": "1+4 yıl boyunca yılda 9 ay 10.000 TRY/ay burs + yurt (kızlara yüksek standartlı ücretsiz 1–2 kişilik, erkeklere standart yurt ücretsiz) + öğle/akşam yemeği bursu + Teknopark önceliği",
+        "criteria": "YKS derecesiyle İTÜ'ye yerleşme; devam için GNO ≥ 2.50/4.00",
+        "deadline": "YKS tercih ve kesin kayıt dönemi"
+      },
+      {
+        "name": "İTÜ Başarı Ödülü — Türkiye 501.–1.000.liği",
+        "coverage": "1+4 yıl boyunca yılda 9 ay 8.000 TRY/ay burs + öğle/akşam yemeği bursu + yurt (kızlara standart/yüksek standartlı iki kişilik ücretsiz, erkeklere iki kişilik %50 indirimli) + Teknopark önceliği",
+        "criteria": "İTÜ lisans programına 1. tercihinde yerleşme şartı vardır; devam için GNO ≥ 2.50/4.00",
+        "deadline": "YKS tercih ve kesin kayıt dönemi"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Türkiye'de örgün lisans eğitimi 4 yıldır (İngilizce hazırlık hariç). İTÜ'de en erken 3., en geç 5. yarıyıl başında en az 3.00/4.00 GNO ile Çift Anadal (ÇAP) ve ayrıca Yandal yapılabilmektedir. UOLP çift diploma programları 1+1+1+1 paylaşımıyla hem İTÜ hem ortak ABD üniversitesi diploması sunar.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü: Bilgisayar Müh. (2026: 2.503), Yapay Zeka ve Veri Müh. (3.460), Siber Güvenlik Müh. (5.943) ve Veri Bilimi ve Analitiği (9.840) — tamamı %100 İngilizce ve SAY puanlı.",
+    "core_engineering": "İTÜ'nün ana gücü (QS 2026 Engineering & Technology #91, Türkiye'den İlk 100'de tek): Elektronik ve Haberleşme, Uçak, Uzay, Endüstri, Kontrol ve Otomasyon, Makina, Elektrik, Metalurji ve Malzeme ile Kimya Müh. (ayrıca İnşaat, Gemi, Petrol #39, Maden #43). %100 İngilizce ve %30 İngilizce seçenekleri ayrı kodlarla yer alır.",
+    "design_3d_modeling": "Güçlü (QS 2026 Architecture/Built Environment 51–100): Mimarlık (İng. 43.276 / %30 İng. 46.389), Endüstriyel Tasarım (İng. 44.564) ve İç Mimarlık (%30 İng. 76.269). Portfolyosuz, doğrudan YKS SAY puanıyla kabul edilir.",
+    "biomedical_bioeng": "Sınırlı: Ücretsiz örgün Biyomühendislik lisans programı yoktur; yalnızca Kimya-Metalurji Fakültesi altında ücretli çift diplomalı Biyomühendislik (UOLP — Montana State University, 2026 kont. 15) vardır.",
+    "molecular_compbio": "Güçlü temel bilim/mühendislik tabanı: Moleküler Biyoloji ve Genetik (İng. 2026: 32.590), Matematik Müh. (%30 İng. 3.525) ve Fizik Müh. (%30 İng. 16.750).",
+    "medicine_health": null,
+    "econ_business_finance": "Seçici ve ikili giriş yolu: Ekonomi (İng., EA puanlı, 2026: 1.409) ve İşletme Mühendisliği (İng., SAY puanlı, 2026: 6.657). Ayrıca SUNY çift diploma UOLP seçenekleri mevcuttur.",
+    "law_ir_politics": null,
+    "psychology_cogsci": null,
+    "humanities_arts_media": "Sınırlı (müzik odaklı): Türk Musikisi Devlet Konservatuvarı (Müzikoloji, Müzik Teknolojisi vb.) özel yetenek sınavıyla ve TYT 200 barajıyla öğrenci alır; edebiyat/tarih/medya-sinema lisans programı yoktur."
+  },
+  "general_notes": {
+    "advantages": [
+      "Devlet üniversitesi: T.C. vatandaşları için örgün lisans ücretsiz (0 TRY; UOLP hariç)",
+      "QS 2026 Engineering & Technology alanında dünya #91 — Türkiye'den İlk 100'de tek üniversite; QS 2027 genel sıralamasında #=279 ile Türkiye #1",
+      "Çok geniş mühendislik ve tasarım yelpazesi; Mimarlık ve Endüstriyel Tasarım'a portfolyosuz YKS SAY puanıyla doğrudan erişim",
+      "İTÜ Başarı Ödülleri (ilk 1.000): yüksek nakit burs (aylık 8.000–12.000 TRY), ücretsiz/indirimli yurt, yemek bursu, ilk 100 için ABD'de (UIUC) 1 dönem İngilizce hazırlık ve Teknopark şirket önceliği",
+      "Güçlü ÇAP/Yandal ekosistemi (3.–5. yarıyıl başında GNO ≥ 3.00 ile ÇAP) ve ABD ortaklı UOLP çift diploma seçenekleri"
+    ],
+    "risks_and_traps": [
+      "Lisenin İngilizce eğitim veriyor olması hazırlık muafiyeti sağlamaz; TOEFL iBT / PTE Academic yalnızca Türkiye'deki devlet üniversitesi sınav merkezlerinden alınırsa geçerlidir ve Home Edition kabul edilmez",
+      "YKS kabulünde AP/SAT kullanılmaz; ayrıca İTÜ'de sabit ve otomatik bir 'AP 1. sınıf ders muafiyet tablosu' doğrulanmamıştır — muafiyet fakülte komisyonunun bireysel kararına bağlıdır ve ilk yarıyıl başında başvurulmazsa hak kaybedilir",
+      "Aynı bölümün %100 İngilizce ve %30 İngilizce (Türkçe) kodları ve taban sıralamaları farklıdır; tercih listesinde yanlış kod yazılması yaygın bir risktir",
+      "İTÜ'de ücretsiz örgün Biyomühendislik yoktur (yalnızca ücretli UOLP — Montana State); Tıp, Hukuk, Siyaset/Uİ ve Psikoloji lisans programları hiç bulunmamaktadır",
+      "İTÜ Başarı Ödülleri devamı için yıl sonu GNO ≥ 2.50 ve hazırlığı ilk yılda geçme şartı vardır; 501–1.000 diliminde 1. tercih şartı aranır ve merkezi yatay geçişte burs geri ödemesi doğar"
+    ],
+    "rk_l11_l12_course_advice": "İTÜ'ye YKS yoluyla hazırlanan ve 10 alanı açık tutmak isteyen bir aday için L11–L12 stratejisi: (1) Öncelik TYT–AYT dengesidir; mühendislik, CS, mimarlık/tasarım, moleküler biyoloji, temel bilimler ve İşletme Müh. SAY puanıyla, Ekonomi ise EA puanıyla alır — Ekonomi hedefleniyorsa AYT Edebiyat-Sosyal-1 ve Matematik dengesi korunmalıdır. (2) AP dersleri İTÜ kabulünde doğrudan puan getirmez; yurt dışı alternatifleriyle paralel çalışan adaylar AP Calculus BC, AP Physics C, AP CS A/Chemistry/Biology gibi dersleri AYT Matematik/Fizik/Kimya/Biyoloji müfredatıyla uyumlu seçerek çift verim alabilir, ancak İTÜ'de otomatik AP kredi muafiyeti varsayılmamalıdır. (3) İngilizce hazırlık sınıfını atlamak isteyen adaylar L11–L12 içinde devlet üniversitesi sınav merkezinde TOEFL iBT (yeni 1–6 ölçeğinde ≥4, ING 100 muafiyeti için ≥5) veya PTE Academic (≥59 / ING 100 için ≥76) ya da İTÜ Yeterlilik Sınavı'na (≥60 / ≥75) hazırlanmalıdır. (4) Portfolyo gerekmediğinden Mimarlık/Endüstriyel Tasarım hedefi için de ana odak SAY sıralamasıdır."
+  },
+  "verification_gaps": [
+    "İTÜ'nün halka açık doğrudan, sabit bir 'AP 1. sınıf otomatik ders muafiyeti eşdeğerlik tablosu' (ör. AP puanı → İTÜ ders kodu) bu turda resmi web sayfalarında doğrulanamadı; muafiyet fakülte komisyonunun bireysel değerlendirmesine tabidir (UNVERIFIED).",
+    "ap_calc_ab_accepted ve ap_seminar_research_counted alanları İTÜ için sabit bir AP eşdeğerlik tablosu yayımlanmadığından UNVERIFIED olarak bırakıldı.",
+    "Bazı programların tam 9 haneli ÖSYM YOP tercih kodları (BLGE, SECE, Veri Bilimi ve Analitiği, Uçak, Uzay, Endüstri, Metalurji ve Malzeme, Kimya Müh., Mimarlık, Biyomühendislik UOLP, MBG, Matematik Müh., Fizik Müh., İşletme Müh.) bu turda ÖSYM Tablo-4 üzerinden tekil doğrulanamadı.",
+    "Biyomühendislik (UOLP — Montana State University) için 2025/2026 doğrulanmış tekil YKS taban başarı sıralaması bulunamadı (bazı yıllarda kontenjan dolmadı / ayrı ücretli statü); 2026-2027 güncel UOLP ve uluslararası öğrenci harç rakamları ise sis.itu.edu.tr ödeme sayfalarından ayrıca kontrol edilmelidir.",
+    "İmalat Mühendisliği, Kimya (Fen-Edebiyat) ve diğer yan mühendisliklerin (İnşaat, Çevre, Geomatik, Maden, Petrol, Gemi) 2026 YKS taban sıralamaları bu çekirdek 10-alan dosya kapsamında tekil eklenmedi.",
+    "2026 YKS taban puan/sıralama değerlerinin bir kısmı ÖSYM/YÖK Atlas verilerini aktaran ikincil arama özetlerinden de teyit edildi; tercih döneminde mutlaka yokatlas.yok.gov.tr ve osym.gov.tr üzerinden son kez kontrol edilmelidir.",
+    "2027-YKS resmi başvuru, sınav ve tercih tarihleri ÖSYM tarafından ayrıca yayımlanacaktır."
+  ],
+  "source_urls": [
+    "https://www.itu.edu.tr/",
+    "https://tanitim.itu.edu.tr/",
+    "https://aday.itu.edu.tr/",
+    "https://www.sis.itu.edu.tr/",
+    "https://www.sis.itu.edu.tr/TR/ogrenci/katki-payi/katki-payi.php",
+    "https://www.sis.itu.edu.tr/TR/ogrenci/katki-payi/uolp-ucretler.php",
+    "https://ydy.itu.edu.tr/",
+    "https://yurtburs.itu.edu.tr/",
+    "https://bbf.itu.edu.tr/",
+    "https://eef.itu.edu.tr/",
+    "https://mkn.itu.edu.tr/",
+    "https://uubf.itu.edu.tr/",
+    "https://isletme.itu.edu.tr/",
+    "https://kmf.itu.edu.tr/",
+    "https://mim.itu.edu.tr/",
+    "https://fef.itu.edu.tr/",
+    "https://tmdk.itu.edu.tr/",
+    "https://yokatlas.yok.gov.tr/",
+    "https://www.osym.gov.tr/",
+    "https://www.topuniversities.com/universities/istanbul-technical-university"
+  ],
+  "verified_date": "2026-12-21"
+}

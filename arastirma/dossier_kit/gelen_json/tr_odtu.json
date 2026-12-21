@@ -1,0 +1,468 @@
+{
+  "id": "tr_odtu",
+  "university_name": "Orta Doğu Teknik Üniversitesi (ODTÜ)",
+  "country": "Türkiye",
+  "region": "TR",
+  "official_domain": "metu.edu.tr",
+  "academic_year_checked": "2026-2027 akademik yılı (2026 YKS yerleştirme verileri ve güncel ODTÜ İYS/İngilizce muafiyet kuralları; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#269 dünya (QS World University Rankings 2026; ODTÜ resmi duyurusunda Türkiye 1.'si)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (QS 2026 World University Rankings by Subject kesin sıralama rakamları bu turda doğrudan tekil sayfadan doğrulanamadı; ODTÜ QS 2025 By Subject duyurusunda 14 alanda Türkiye 1.'si olduğu ve EEE bölümünün dünyada ilk 150'de yer aldığı yayımlanmıştır)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Bilgisayar Mühendisliği (Computer Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1084)",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 531,79 — Başarı sırası 2.989 — Kontenjan 105 (YÖK Atlas / ÖSYM verisi; 2025 YKS karşılaştırması: taban puan 534,57, başarı sırası 1.204, kontenjan 110)",
+        "Eğitim dili %100 İngilizce: Lisans derslerine doğrudan başlangıç için ODTÜ İYS (en az 60/100) veya eşdeğer kabul edilen sınav (TOEFL iBT 75, PTE Academic 65) gerekir; aksi hâlde 1 yıl İngilizce Hazırlık Programı zorunludur",
+        "Lise AP skorları YKS yerleştirmesinde puan getirmez; kayıt sonrası muafiyet için bölüm başkanlığı / fakülte intibak kurulu değerlendirmesi gerekir"
+      ],
+      "official_program_url": "https://ceng.metu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Elektrik ve Elektronik Mühendisliği (Electrical and Electronics Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 539,80 — Başarı sırası 1.205 — Kontenjan 150 (2025 YKS karşılaştırması: taban puan 532,88, başarı sırası 1.484, kontenjan 150)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65 (12 Kasım 2024 sonrası); sağlanamazsa İngilizce Hazırlık Programı uygulanır"
+      ],
+      "official_program_url": "https://eee.metu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Havacılık ve Uzay Mühendisliği (Aerospace Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 532,13 — Başarı sırası 2.888 — Kontenjan 70 (2025 YKS karşılaştırması: taban puan 527,45, başarı sırası 2.406)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://ae.metu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Endüstri Mühendisliği (Industrial Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 527,21 — Başarı sırası 4.400 — Kontenjan 55 (2025 YKS karşılaştırması: taban puan 525,78, başarı sırası 2.741)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://ie.metu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Makina Mühendisliği (Mechanical Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 526,77 — Başarı sırası 4.555 — Kontenjan 120 (2025 YKS karşılaştırması: taban puan 527,27, başarı sırası 2.448)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://me.metu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Metalurji ve Malzeme Mühendisliği (Metallurgical and Materials Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 513,62 — Başarı sırası 10.693 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 510,26, başarı sırası 7.000)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://mete.metu.edu.tr/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Endüstriyel Tasarım (Industrial Design) — Mimarlık Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.ID.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (özel yetenek sınavı veya portfolyo şartı yoktur)",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 485,62 — Başarı sırası 31.111 — Kontenjan 35 (2025 YKS karşılaştırması: başarı sırası 25.955)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://id.metu.edu.tr/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Mimarlık (Architecture) — Mimarlık Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Arch.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (özel yetenek sınavı veya portfolyo şartı yoktur)",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 476,41 — Başarı sırası 39.128 — Kontenjan 55 (2025 YKS karşılaştırması: başarı sırası 33.014)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://arch.metu.edu.tr/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Moleküler Biyoloji ve Genetik (Molecular Biology and Genetics) — Fen-Edebiyat Fakültesi (Biyolojik Bilimler Bölümü)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 492,29 — Başarı sırası 25.567 — Kontenjan 40 (2025 YKS karşılaştırması: başarı sırası 21.622)",
+        "Not: Aynı bölüm bünyesinde ayrı bir Biyoloji (Biology) lisans programı da yürütülmektedir",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://bio.metu.edu.tr/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Fizik (Physics) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 490,16 — Başarı sırası 27.271 — Kontenjan 80 (2025 YKS karşılaştırması: başarı sırası 15.756)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://phys.metu.edu.tr/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Matematik (Mathematics) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 488,15 — Başarı sırası 29.015 — Kontenjan 80 (2025 YKS karşılaştırması: başarı sırası 19.260)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://math.metu.edu.tr/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "İşletme (Business Administration) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 482,06 — Başarı sırası 1.585 — Kontenjan 60 (2025 YKS karşılaştırması: başarı sırası ~1.337)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65 (SUNY ortak lisans programları için İYS 65 / TOEFL iBT 79 / PTE 70)"
+      ],
+      "official_program_url": "https://ba.metu.edu.tr/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "İktisat (Economics) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 481,71 — Başarı sırası 1.605 — Kontenjan 80 (2025 YKS karşılaştırması: başarı sırası ~1.380)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://econ.metu.edu.tr/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Uluslararası İlişkiler (International Relations) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 473,81 — Başarı sırası 2.162 — Kontenjan 60 (2025 YKS karşılaştırması: kontenjan 65, başarı sırası ~1.969)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://ir.metu.edu.tr/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Siyaset Bilimi ve Kamu Yönetimi (Political Science and Public Administration) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 460,24 — Başarı sırası 3.669 — Kontenjan 80 (2025 YKS karşılaştırması: başarı sırası ~2.683)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://adm.metu.edu.tr/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psikoloji (Psychology) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 470,45 — Başarı sırası 2.443 — Kontenjan 60",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://psy.metu.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Tarih (History) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 454,65 — Başarı sırası 1.234 — Kontenjan 30 (2025 YKS karşılaştırması: başarı sırası ~950)",
+        "Eğitim dili %100 İngilizce: ODTÜ İYS 60/100 veya TOEFL iBT 75 / PTE Academic 65"
+      ],
+      "official_program_url": "https://hist.metu.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "İngilizce Öğretmenliği (Foreign Language Education) — Eğitim Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün, Ankara Kampüsü): Taban puan 479,84 — Başarı sırası 3.171 — Kontenjan 45 (2025 YKS karşılaştırması: başarı sırası ~2.426)",
+        "DİKKAT — Yüksek İngilizce muafiyet barajı: Yabancı Diller Eğitimi Bölümü için ODTÜ İYS en az 70/100, TOEFL iBT 86 veya PTE Academic 73 (12 Kasım 2024 sonrası) gerekir"
+      ],
+      "official_program_url": "https://fle.metu.edu.tr/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "false (T.C. vatandaşları için lise diploması veya AP/SAT ile doğrudan sınavsız kayıt yoktur; ÖSYM YKS merkezi yerleştirmesi zorunludur)",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "Yalnızca İngilizce yeterliği (ODTÜ İYS veya eşdeğer sınav) sağlanamazsa 1 yıllık İngilizce Hazırlık Programı zorunludur; akademik foundation yoktur",
+    "minimum_gpa_percent": null,
+    "details": "T.C. vatandaşları (İngilizce eğitim veren özel Türk liselerinden mezun adaylar dahil) Orta Doğu Teknik Üniversitesi Ankara Kampüsü lisans programlarına yalnızca ÖSYM tarafından düzenlenen YKS (TYT + AYT/YDT) merkezi yerleştirme puanıyla ve Ortaöğretim Başarı Puanı (OBP) katkısıyla yerleşebilir. Lise diploması asgari yüzdelik barajı yoktur; belirleyici olan ilgili puan türündeki (SAY/EA/SÖZ/DİL) YKS başarı sırasıdır. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission — T.C. vatandaşları için YKS kabulünde AP skorları kullanılmaz. AP yalnızca kayıt sonrasında ilgili bölümün/fakülte kurulunun intibak değerlendirmesine sunulabilir; uluslararası öğrenci kabulünde (yabancı uyruklu/TR-YÖS dışı kanallar) SAT/A-Level/AP gibi belgeler ayrıca dikkate alınabilmektedir.",
+    "min_ap_count": "YKS kabulünde AP şartı yok (0 AP)",
+    "min_ap_scores": "UNVERIFIED (ODTÜ Ankara Kampüsü için merkezi bir kamuya açık AP muafiyet puan tablosu doğrulanamadı)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "YKS kabulünde hiçbir AP dersi yerleştirme puanına doğrudan eklenmez",
+      "ODTÜ Ankara Kampüsü ÖİDB sayfalarında AP Seminar veya AP Research dersleri için yayımlanmış merkezi bir kredi/muafiyet tablosu bulunmamaktadır"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "ODTÜ Ankara Kampüsü (oidb.metu.edu.tr) kamuya açık web sayfalarında merkezi, üniversite geneline yayımlanmış bir AP 1. sınıf ders muafiyeti / kredi dönüşüm tablosu bulunmamaktadır (UNVERIFIED). Ders muafiyeti ve intibak süreçleri ODTÜ Lisans Eğitim-Öğretim Yönetmeliği çerçevesinde ilk kayıt döneminin başında College Board resmi skor raporuyla ilgili bölüm başkanlığı ve fakülte intibak komisyonu tarafından bölüm bazlı değerlendirilir. Adayların kesin eşdeğerlik için yerleşme sonrası doğrudan ilgili bölüm sekreterliği ve ÖİDB'den teyit alması gerekir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde SAT/ACT geçerli değildir. SAT ve benzeri uluslararası sınavlar (TR-YÖS, GCE A-Level, IB vb.) yalnızca uluslararası/yabancı uyruklu öğrenci kabul kontenjanları (application.metu.edu.tr) kapsamında değerlendirilir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "YKS (TYT + AYT / YDT) — ÖSYM Merkezi Yerleştirme",
+        "modules_or_topics": "SAY (Mühendislik, Mimarlık, Endüstriyel Tasarım, Fen): TYT + AYT Matematik/Fen; EA (İktisat, İşletme, Uİ, Siyaset Bilimi, Psikoloji, Sosyoloji, Felsefe): TYT + AYT Matematik/Türk Dili-Edebiyatı/Sosyal-1; SÖZ (Tarih): TYT + AYT Edebiyat/Sosyal-1/Sosyal-2; DİL (İngilizce Öğretmenliği): TYT + YDT",
+        "test_dates": "Her yıl Haziran ayında ÖSYM tarafından açıklanan takvimde uygulanır; tercih dönemi Temmuz sonu / Ağustos başı",
+        "applies_to_programs": "T.C. vatandaşlarının ODTÜ Ankara Kampüsü tüm örgün lisans programlarına yerleşimi"
+      },
+      {
+        "exam_name": "ODTÜ İngilizce Yeterlik Sınavı (İYS / METU-EPE)",
+        "modules_or_topics": "Yabancı Diller Yüksekokulu (Temel İngilizce Bölümü) tarafından yürütülen kurum içi İngilizce yeterlik sınavı",
+        "test_dates": "Yeni kayıtlı öğrenciler için akademik yıl başında (Eylül); ayrıca dönem içi oturumlar epe.metu.edu.tr üzerinden duyurulur",
+        "applies_to_programs": "Tüm %100 İngilizce lisans programları (genel lisans 60/100; SUNY ortak programlar 65/100; Yabancı Diller Eğitimi 70/100)"
+      }
+    ],
+    "interview_required": "Hayır (YKS merkezi yerleştirme ile alınan lisans programlarında mülakat veya özel yetenek sınavı uygulanmaz)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "ODTÜ lisans programlarının tamamı %100 İngilizcedir. Hazırlık sınıfından muafiyet için: (1) Genel Lisans Programları: ODTÜ İYS 60/100 (buçuklu notlar yukarı yuvarlanır, örn. 59,50 = 60) veya TOEFL iBT 75 (0-120 ölçeği) veya PTE Academic 65 (12 Kasım 2024 sonrası; öncesi 55). (2) SUNY Ortak Lisans Programları: İYS 65 / TOEFL iBT 79 / PTE Academic 70 (12 Kasım 2024 sonrası; öncesi 62). (3) Yabancı Diller Eğitimi (İngilizce Öğretmenliği): İYS 70 / TOEFL iBT 86 / PTE Academic 73 (12 Kasım 2024 sonrası; öncesi 65). ÖNEMLİ: IELTS, ODTÜ'nün güncel doğrudan muafiyet eşdeğerlik tablosunda yer almamaktadır. Türkiye'de girilen TOEFL iBT ve PTE Academic sınavlarının geçerli olması için ÖSYM yönergesi gereği DEVLET ÜNİVERSİTELERİNE ait binalarda yapılmış olması şarttır; sınav sonuçları 2 yıl geçerlidir.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak ODTÜ İYS/İngilizce Hazırlık muafiyeti sağlamaz; aday mutlaka ODTÜ İYS'ye girmeli veya eşdeğer kabul edilen TOEFL iBT / PTE Academic skorunu (devlet üniversitesi sınav merkezinden alınmış, geçerlilik süresi 2 yıl içinde) sunmalıdır. Muafiyet alamayan öğrenci 1 yıl ODTÜ Temel İngilizce Hazırlık Programı'na devam eder."
+  },
+  "application_process": {
+    "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve merkezi tercih; yerleşme sonrası e-Devlet veya ODTÜ Öğrenci İşleri (oidb.metu.edu.tr) kayıt işlemleri",
+    "deadlines": [
+      {
+        "round": "YKS Sınav Başvurusu",
+        "date": "Genellikle Şubat – Mart (her yıl ÖSYM kılavuzunda ilan edilir)",
+        "note": "TYT + ilgili AYT/YDT oturum seçimi zorunludur"
+      },
+      {
+        "round": "YKS Sınavı ve Tercih Dönemi",
+        "date": "Haziran sınav; Temmuz sonu – Ağustos başı tercih",
+        "note": "Yerleştirme sonuçları Ağustos ayında açıklanır"
+      },
+      {
+        "round": "Kesin Kayıt, İYS Başvurusu ve AP/Ders Muafiyet Başvurusu",
+        "date": "Ağustos sonu – Eylül ayı (ODTÜ akademik takvimine göre)",
+        "note": "İngilizce eşdeğerlik belgelerinin (TOEFL iBT / PTE Academic) ve varsa bölüm düzeyinde intibak/AP muafiyet taleplerinin kayıt/ders başlangıcı öncesi sunulması gerekir"
+      }
+    ],
+    "reference_letters_count": "0 (YKS merkezi yerleştirmesinde tavsiye mektubu gerekmez)",
+    "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmesinde niyet mektubu/essay istenmez)",
+    "portfolio_or_maker_supplement": "Yok (Mimarlık ve Endüstriyel Tasarım dahil tüm ODTÜ lisans programları merkezi YKS SAY puanı ile öğrenci alır; portfolyo veya özel yetenek sınavı yoktur)",
+    "required_documents_checklist": [
+      "ÖSYM YKS Sonuç ve Yerleştirme Belgesi (e-Devlet / ais.osym.gov.tr)",
+      "Lise Diploması aslı veya e-Devlet üzerinden alınan mezuniyet belgesi",
+      "T.C. Kimlik Kartı / Nüfus Cüzdanı bilgileri (e-Devlet elektronik kayıt veya kampüs kayıt işlemleri)",
+      "Askerlik durum belgesi (ilgili yaş ve cinsiyetteki adaylar için e-Devlet sorgusu)",
+      "İngilizce muafiyet talebi varsa: Geçerli TOEFL iBT veya PTE Academic resmi sonuç belgesi (Türkiye'de alındıysa devlet üniversitesi sınav merkezi şartı ve 2 yıl geçerlilik)",
+      "Bölüm bazlı ders muafiyeti / intibak başvurusu yapılacaksa: College Board üzerinden alınan resmi AP skor raporu ve ders içerikleri (bölüm onayına tabidir)",
+      "Yurt ve burs başvurusu için: ODTÜ Yurt Bilgi Sistemi (YBS) / ODTÜ Burs ve Yardım Komitesi (Özlük Bilgi Giriş Sistemi) çevrim içi formları"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; uluslararası/YÖS harçları ayrıdır)",
+    "annual_tuition_eu": "0 TRY (T.C. vatandaşları için örgün lisans ücretsiz; AB/yabancı uyruklu öğrenci kontenjanından girenler için Ankara Kampüsü'nde yıllık yaklaşık 1.600 – 2.400 USD aralığında dönemsel TL karşılığı harç uygulanır — fakülteye göre değişir; kesin yıllık tablo OİDB tarafından güncellenir)",
+    "estimated_annual_living_cost": "2025-2026 referans göstergeleri: ODTÜ yurt ücretleri oda tipine göre aylık ~2.000 – 5.000+ TRY; kampüs yemekhanesinde öğrenci tabldot öğün ücreti ~50 TRY (kahvaltı/çorba ~10 TRY). Ankara'da kişisel/kitap/ulaşım giderleri dahil yıllık toplam yaşam maliyeti yurt ve yaşam tarzına göre değişkenlik gösterir (güncel 2026-2027 tarifesi yurtlar.metu.edu.tr ve SKS duyurularında yayımlanır; kesin yıllık toplam UNVERIFIED)",
+    "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "ODTÜ Geliştirme Vakfı Başarı Bursları (Üstün Başarı / Başarı / İlk 500 / İlk 1000)",
+        "coverage": "Karşılıksız aylık nakit desteği; derece grubuna göre ODTÜ yurtlarında ücretsiz konaklama, kafeterya yemek bursu, dizüstü bilgisayar desteği ve uluslararası değişim/staj için tek seferlik gidiş-dönüş uçak bileti desteği gibi imkânlar (güncel tutarlar her yıl ÖSYM kılavuzunda ve ODTÜ Geliştirme Vakfı duyurularında ilan edilir)",
+        "criteria": "YKS yerleştirme puanına göre dereceye girerek ODTÜ'ye yerleşen T.C. uyruklu öğrenciler; devam için her yıl sonunda GNO en az 2.75/4.00",
+        "deadline": "YKS yerleştirmesiyle otomatik değerlendirme (burslar@metu.edu.tr)"
+      },
+      {
+        "name": "ODTÜ Burs ve Yardım Komitesi İhtiyaç Destekleri (Nakit, Yurt, Yemek)",
+        "coverage": "Ekonomik desteğe ihtiyaç duyan başarılı öğrencilere ODTÜ Geliştirme Vakfı, ODTÜ Öğrenci Destekleme Derneği, mezun ve bağışçı katkılarıyla nakit, yurt ve yemek desteği",
+        "criteria": "Mali ihtiyaç ve akademik başarı değerlendirmesi + ön eleme sonrası sözlü görüşme",
+        "deadline": "Her akademik yıl başında ilan edilen takvim (Özlük Bilgi Sistemi üzerinden)"
+      },
+      {
+        "name": "Devlet Destekleri (KYK Burs/Kredi ve YKS Derece Bursları)",
+        "coverage": "KYK karşılıksız burs veya öğrenim kredisi; ayrıca uygun puan türünde ilk 100 vb. dereceye girenlere ulusal destekler",
+        "criteria": "İlgili kamu kurumunun yıllık mevzuatı ve gelir/başarı şartları",
+        "deadline": "Her yıl Ekim-Kasım (e-Devlet / GSB takvimine göre)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "ODTÜ'de tüm lisans programları %100 İngilizce olduğundan lisansüstü geçişlerde dil engeli düşüktür. Çift Anadal (ÇAP) ve Yandal (Minor — genellikle en az 6 ders / 18 kredi) yönergeleri ODTÜ ÖİDB tarafından yayımlanır; lisansüstü Biyomedikal Mühendisliği (M.S./Ph.D., Fen Bilimleri Enstitüsü) gibi disiplinler arası programlara Mühendislik veya Moleküler Biyoloji/Temel Bilimler lisansından başvuru mümkündür.",
+  "fit_by_field": {
+    "cs_software": "Bilgisayar Mühendisliği (SAY, 2026: 2.989. sıra, 105 kont.) Türkiye'nin en köklü ve rekabetçi CS programlarından biridir. ÇAP/Yandal ile Elektrik-Elektronik, Matematik veya Endüstri Mühendisliği ile birleştirilebilir.",
+    "core_engineering": "ODTÜ'nün amiral gemisi alanı: Elektrik-Elektronik (2026: 1.205), Havacılık ve Uzay (2.888), Endüstri (4.400), Makina (4.555) ve Metalurji ve Malzeme (10.693) Mühendislikleri. Ayrıca Kimya, İnşaat, Gıda, Çevre, Maden, Petrol ve Doğalgaz ile Jeoloji Mühendisliği bölümleri de mevcuttur.",
+    "design_3d_modeling": "Mimarlık Fakültesi altında Endüstriyel Tasarım (SAY, 2026: 31.111) ve Mimarlık (SAY, 2026: 39.128) portfolyosuz/yetenek sınavsız merkezi YKS ile öğrenci alır. Aynı fakültede Şehir ve Bölge Planlama bölümü de bulunur.",
+    "biomedical_bioeng": "ODTÜ'de bağımsız Biyomedikal Mühendisliği veya Biyomühendislik LİSANS programı yoktur. Bu alan ODTÜ Fen Bilimleri Enstitüsü bünyesinde yalnızca lisansüstü (M.S./Ph.D.) düzeyde ve BIOMATEN araştırma merkezi ekseninde yürütülür; lisans hazırlığı EEE, Makina, Metalurji-Malzeme, Kimya Mühendisliği veya Moleküler Biyoloji ve Genetik üzerinden yapılabilir.",
+    "molecular_compbio": "Fen-Edebiyat Fakültesi'nde Moleküler Biyoloji ve Genetik (SAY, 2026: 25.567), Fizik (27.271), Matematik (29.015) ile ayrıca Biyoloji, Kimya (2026: 477,30 / 38.338, kont. 50) ve İstatistik lisans programları bulunur. Araştırma laboratuvarı altyapısı güçlüdür.",
+    "medicine_health": "ODTÜ'de Tıp, Diş Hekimliği, Eczacılık veya Hemşirelik lisans programı YOKTUR. Sağlık odaklı kariyerler yalnızca Moleküler Biyoloji/Biyoloji/Kimya üzerinden araştırma ve lisansüstü Biyomedikal alanına yönelerek desteklenebilir.",
+    "econ_business_finance": "İİBF bünyesinde İşletme (EA, 2026: 1.585) ve İktisat (EA, 2026: 1.605) %100 İngilizce eğitimle Türkiye'nin en yüksek EA sıralamalı programlarındandır. Ayrıca SUNY New Paltz gibi UOLP ortak lisans seçenekleri (ücretli/%50 indirimli) mevcuttur.",
+    "law_ir_politics": "ODTÜ'de Hukuk Fakültesi YOKTUR. Siyaset ve uluslararası ilişkiler alanında İİBF'deki Uluslararası İlişkiler (EA, 2026: 2.162) ve Siyaset Bilimi ve Kamu Yönetimi (EA, 2026: 3.669) bölümleri %100 İngilizce sunulur.",
+    "psychology_cogsci": "Fen-Edebiyat Fakültesi'nde Psikoloji (EA, 2026: 2.443) güçlü araştırma odağıyla yer alır; ayrıca Eğitim Fakültesi'nde Rehberlik ve Psikolojik Danışmanlık mevcuttur. Bağımsız lisans Bilişsel Bilim/Sinirbilim programı yoktur (Bilişsel Bilimler lisansüstü düzeydedir).",
+    "humanities_arts_media": "Tarih (SÖZ, 2026: 1.234), İngilizce Öğretmenliği (DİL, 2026: 3.171), ayrıca Sosyoloji (EA, 2026: 435,86 / 9.406, kont. 40) ve Felsefe (EA, 2026: 399,09 / 44.172, kont. 40) lisans programları %100 İngilizce yürütülür. Klasik güzel sanatlar/konservatuvar veya sinema-medya lisans programı yoktur."
+  },
+  "general_notes": {
+    "advantages": [
+      "Devlet üniversitesi: T.C. vatandaşları için örgün lisans eğitim ücreti 0 TRY",
+      "Tüm lisans programları %100 İngilizce eğitim verir; uluslararası akademik standartlar ve yüksek QS 2026 konumu (#269 dünya, Türkiye 1.'si)",
+      "Çok geniş kampüs içi ÇAP ve Yandal (Minor) olanakları; mühendislik, temel bilimler, mimarlık ve İİBF arasında disiplinler arası esneklik",
+      "İlk 500/1000 ve derece öğrencilerine ODTÜ Geliştirme Vakfı Başarı Bursları (nakit, yurt, yemek, dizüstü bilgisayar ve değişim uçak bileti desteği)",
+      "Mimarlık ve Endüstriyel Tasarım dahil tüm programlara tek kanaldan (YKS) sınavsız/portfolyosuz erişim",
+      "Kampüs içi yurt ve uygun maliyetli yemekhane altyapısı"
+    ],
+    "risks_and_traps": [
+      "AP skorları ve İngilizce eğitim veren özel Türk lisesi diploması YKS kabulünde kullanılamaz; ODTÜ'ye giriş tamamen tek sınavlı YKS sıralamasına bağlıdır",
+      "İngilizce liseden mezun olmak ODTÜ İYS muafiyeti sağlamaz; ayrıca IELTS ODTÜ'nün güncel doğrudan eşdeğerlik tablosunda yer almamaktadır ve Türkiye'de alınan TOEFL iBT / PTE Academic sınavlarının mutlaka devlet üniversitesi binalarında yapılmış olması gerekir",
+      "ODTÜ Ankara Kampüsü'nün yayımlanmış merkezi bir AP 1. sınıf ders muafiyet tablosu yoktur; muafiyet bölüm bazlı değerlendirildiğinden önceden kesin kredi varsayımı yapılmamalıdır",
+      "İngilizce Öğretmenliği (Yabancı Diller Eğitimi) bölümünde muafiyet barajı diğer bölümlerden daha yüksektir (İYS 70, TOEFL iBT 86, PTE 73)",
+      "Tıp, Diş Hekimliği, Eczacılık, Hukuk ve lisans düzeyinde Biyomedikal Mühendisliği/Medya-Sanat programları ODTÜ'de mevcut değildir",
+      "2026 YKS'de özellikle bazı bölümlerde (örn. Bilgisayar Mühendisliği 1.204 → 2.989, Fizik 15.756 → 27.271, Matematik 19.260 → 29.015) kontenjan ve tercih eğilimleri nedeniyle belirgin sıralama dalgalanmaları görülmüştür; yalnızca tek yıl verisine güvenilmemelidir"
+    ],
+    "rk_l11_l12_course_advice": "ODTÜ hedefleyen ve aynı zamanda yurt dışı seçeneklerini açık tutmak isteyen bir aday için L11–L12 stratejisi iki kulvarı dengede yürütmelidir: (1) YKS odaklı çekirdek: Mühendislik/Mimarlık/Temel Bilimler için AYT Matematik ve Fen (SAY); İktisat, İşletme, Uİ, Siyaset Bilimi ve Psikoloji için AYT Matematik + Edebiyat/Sosyal-1 (EA); Tarih için SÖZ ve İngilizce Öğretmenliği için YDT hazırlığı erken planlanmalıdır. (2) AP dengesi: AP dersleri ODTÜ YKS yerleştirmesinde puan getirmez ve merkezi bir muafiyet tablosu doğrulanamamıştır; ancak AP Calculus BC, AP Physics C, AP Chemistry, AP Biology veya AP Economics/Psychology gibi dersler hem yurt dışı başvurularını korur hem de AYT Matematik/Fen temelini güçlendirir ve kayıt sonrası bölüm düzeyinde muafiyet ihtimali sunar. (3) İngilizce planı: İngilizce eğitim veren lise mezuniyeti ODTÜ İYS muafiyeti sağlamaz; yurt dışı için IELTS alınacak olsa bile ODTÜ muafiyeti hedefleniyorsa TOEFL iBT (75+; DİL öğretmenliği için 86+) veya PTE Academic (65+; DİL öğretmenliği için 73+) sınavına Türkiye'de devlet üniversitesi sınav merkezinde girilmeli ya da doğrudan ODTÜ İYS'ye hazırlanılmalıdır."
+  },
+  "verification_gaps": [
+    "ODTÜ Ankara Kampüsü Öğrenci İşleri (oidb.metu.edu.tr) kamuya açık sayfalarında üniversite geneli merkezi bir AP 1. sınıf ders muafiyet / kredi dönüşüm tablosu bulunamadı; AP Calculus AB ve AP Seminar/Research politikaları UNVERIFIED olarak bırakıldı",
+    "QS 2026 World University Rankings by Subject kesin sayısal alan sıralamaları bu turda tekil resmi sayfadan doğrudan doğrulanamadı (QS 2026 genel #269 ve QS 2025 Subject özet duyurusu kullanıldı)",
+    "2026 YKS taban puan/sıralama ve kontenjan değerleri arama indekslerindeki YÖK Atlas/ÖSYM yansımalarından derlendi; kesin 9 haneli ÖSYM program kodları (kurum kodu 1084 doğrulandı) ve son rakam teyidi için ÖSYM Tablo 4 / YÖK Atlas canlı sayfasından son kontrol yapılmalıdır",
+    "2026-2027 akademik yılı için kesin yurt, yemekhane ve uluslararası öğrenci öğrenim ücreti tarifeleri bu turda tekil resmi PDF olarak açılamadı (2025-2026 referans aralıkları yazıldı)",
+    "ODTÜ Geliştirme Vakfı Başarı Burslarının 2026-2027 kesin aylık TL tutarları bu turda doğrulanamadı"
+  ],
+  "source_urls": [
+    "https://www.metu.edu.tr/tr/lisans-programlari",
+    "https://www.metu.edu.tr/tr/fakulteler-enstituler-ve-okullar",
+    "https://catalog.metu.edu.tr/",
+    "https://oidb.metu.edu.tr/tr/akademik-kurallar-ve-yonetmelikler",
+    "https://oidb.metu.edu.tr/odtu-tarafindan-kabul-edilen-ingilizce-yeterlik-sinavlari-es-degerlik-tablosu",
+    "https://epe.metu.edu.tr/",
+    "https://yurtlar.metu.edu.tr/",
+    "https://www.topuniversities.com/universities/middle-east-technical-university",
+    "https://yokatlas.yok.gov.tr/",
+    "https://www.osym.gov.tr/",
+    "https://ceng.metu.edu.tr/",
+    "https://eee.metu.edu.tr/",
+    "https://ae.metu.edu.tr/",
+    "https://ie.metu.edu.tr/",
+    "https://me.metu.edu.tr/",
+    "https://mete.metu.edu.tr/",
+    "https://arch.metu.edu.tr/",
+    "https://id.metu.edu.tr/",
+    "https://bio.metu.edu.tr/",
+    "https://phys.metu.edu.tr/",
+    "https://math.metu.edu.tr/",
+    "https://econ.metu.edu.tr/",
+    "https://ba.metu.edu.tr/",
+    "https://ir.metu.edu.tr/",
+    "https://adm.metu.edu.tr/",
+    "https://psy.metu.edu.tr/",
+    "https://hist.metu.edu.tr/",
+    "https://fle.metu.edu.tr/"
+  ],
+  "verified_date": "2026-12-21"
+}

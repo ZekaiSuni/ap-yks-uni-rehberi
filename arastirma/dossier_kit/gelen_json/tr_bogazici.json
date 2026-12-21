@@ -1,0 +1,464 @@
+{
+  "id": "tr_bogazici",
+  "university_name": "Boğaziçi Üniversitesi",
+  "country": "Türkiye",
+  "region": "TR",
+  "official_domain": "bogazici.edu.tr",
+  "academic_year_checked": "2026-YKS yerleştirme verileri ve 2026–2027 akademik yılı (tanitim.bogazici.edu.tr/tr/statistics, globalstudents.bogazici.edu.tr, yadyok.bogazici.edu.tr; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "#371 dünya (QS World University Rankings 2026; bogazici.edu.tr resmî duyurusu)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026: Social Sciences & Management #217; Engineering & Technology #236 (bogazici.edu.tr resmî duyurusu)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Bilgisayar Mühendisliği (Computer Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": "102210277",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: SAY — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 80+2, taban puan 526,75435, taban sıralama #4.560 (tavan 550,4672 / #139); okul birincisi taban #5.448",
+        "Karşılaştırma için 2025-YKS: taban sıralama #1.448 (taban puan ~533,05, kontenjan 80)",
+        "İngilizce hazırlık hariç 4 yıl; BÜYES/BUEPT veya eşdeğer TOEFL iBT / IELTS Academic şartı geçerlidir"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/55"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Yönetim Bilişim Sistemleri (Management Information Systems) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: EA — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 50+2, taban puan 494,91118, taban sıralama #884 (tavan 524,26568 / #150); okul birincisi taban #2.315",
+        "Karşılaştırma için 2025-YKS: taban sıralama #788 (taban puan 488,77394, kontenjan 50)",
+        "ÖSYM 2026 program kodu resmî YÖK Atlas kılavuzundan ayrıca teyit edilmelidir (UNVERIFIED)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/61"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Endüstri Mühendisliği (Industrial Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": "102210295",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: SAY — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 50+2, taban puan 534,82814, taban sıralama #2.197 (tavan 551,11723 / #117); okul birincisi taban #4.670",
+        "Karşılaştırma için 2025-YKS: taban sıralama #2.050 (taban puan ~529,35, kontenjan 50)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/57"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Elektrik-Elektronik Mühendisliği (Electrical and Electronics Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": "102210286",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: SAY — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 75+2, taban puan 533,5889, taban sıralama #2.530 (tavan 549,5328 / #174); okul birincisi taban #3.005",
+        "Karşılaştırma için 2025-YKS: taban sıralama #1.993 (taban puan ~529,60, kontenjan 75)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/56"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Makina Mühendisliği (Mechanical Engineering) — Mühendislik Fakültesi",
+      "ucas_or_program_code": "102210329",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: SAY — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 65+2, taban puan 523,67111, taban sıralama #5.729 (tavan 541,97207 / #886); okul birincisi taban #18.961",
+        "Karşılaştırma için 2025-YKS: taban sıralama #3.596 (taban puan ~521,95, kontenjan 65)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/59"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Moleküler Biyoloji ve Genetik (Molecular Biology and Genetics) — Fen Fakültesi",
+      "ucas_or_program_code": "102270133",
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: SAY — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 40+1, taban puan 491,85214, taban sıralama #25.905 (tavan 544,38692 / #558); okul birincisi taban #39.478",
+        "Karşılaştırma için 2025-YKS: taban sıralama #19.937 (taban puan 483,77, kontenjan 40)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/51"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Matematik (Mathematics) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: SAY — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 50+2, taban puan 499,80171, taban sıralama #19.834 (tavan 548,92266 / #215); okul birincisi taban #30.575",
+        "Karşılaştırma için 2025-YKS: taban sıralama #12.452 (taban puan 497,01412, kontenjan 50)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/45"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Fizik (Physics) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: SAY — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 50+2, taban puan 489,25266, taban sıralama #28.046 (tavan 532,87952 / #2.685); okul birincisi taban #34.320",
+        "Karşılaştırma için 2025-YKS: taban sıralama #18.856 (taban puan 485,48540, kontenjan 50)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/43"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Kimya (Chemistry) — Fen Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: SAY — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 45+2, taban puan 480,78037, taban sıralama #35.237 (tavan 521,46501 / #6.675); okul birincisi taban #85.174",
+        "Karşılaştırma için 2025-YKS: taban sıralama #26.634 (taban puan 473,78864, kontenjan 45)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/44"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "İşletme (Business Administration) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": "102210223",
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: EA — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 80+2, taban puan 503,83353, taban sıralama #560 (tavan 547,49189 / #19); okul birincisi taban #840",
+        "Karşılaştırma için 2025-YKS: taban sıralama #578 (taban puan 495,76069, kontenjan 80)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/53"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Ekonomi / İktisat (Economics) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": "102210214",
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: EA — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 90+3, taban puan 501,2698, taban sıralama #649 (tavan 557,52528 / #3); okul birincisi taban #1.172",
+        "Karşılaştırma için 2025-YKS: taban sıralama #598 (taban puan 494,64952, kontenjan 90)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/52"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Hukuk (Law, LL.B.) — Hukuk Fakültesi (2021 kuruluş, 2022–2023 ilk öğrenci alımı)",
+      "ucas_or_program_code": "102270035",
+      "degree_type": "LL.B.",
+      "duration_years": 4,
+      "language": "İki Dilli: Türkçe ve İngilizce (YÖK mevzuatı gereği en az %30 İngilizce)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: EA — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 60+2, taban puan 489,34779, taban sıralama #1.158 (tavan 514,25504 / #315); okul birincisi taban #3.155",
+        "Karşılaştırma için 2025-YKS: taban sıralama #1.367 (taban puan 474,75723, kontenjan 60)",
+        "Merkezi yerleştirme yasal şartı: 2026-YKS'de Hukuk programları için EA başarı sırası barajı ilk 100.000 olarak uygulanmıştır (2025-YKS tercih döneminde Danıştay kararı sonrası geçici olarak 125.000 olmuştu)",
+        "İngilizce/Türkçe iki dilli müfredat; İnsan Hakları Hukuku, Teknoloji Hukuku, Finans Hukuku ve karşılaştırmalı hukuk odaklı; BÜYES/BUEPT hazırlık yükümlülüğü geçerlidir"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/28"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Siyaset Bilimi ve Uluslararası İlişkiler (Political Science and International Relations) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": "102210232",
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: EA — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 80+2, taban puan 481,66424, taban sıralama #1.607 (tavan 537,5343 / #47); okul birincisi taban #2.696",
+        "Karşılaştırma için 2025-YKS: taban sıralama #1.397 (taban puan 474,16777, kontenjan 80)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/54"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psikoloji (Psychology) — İnsan ve Toplum Bilimleri Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: EA — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 40+1, taban puan 475,96397, taban sıralama #1.991 (tavan 525,27227 / #136); okul birincisi taban #3.508",
+        "Karşılaştırma için 2025-YKS: taban sıralama #1.832 (taban puan 467,15860, kontenjan 40)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/46"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Tarih (History) — İnsan ve Toplum Bilimleri Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: SÖZ — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 50+2, taban puan 473,87537, taban sıralama #511 (tavan 525,34492 / #29); okul birincisi taban #1.054",
+        "Karşılaştırma için 2025-YKS: taban sıralama #340 (taban puan 465,24011, kontenjan 50)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/48"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sosyoloji (Sociology) — İnsan ve Toplum Bilimleri Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: EA — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 30+1, taban puan 469,35395, taban sıralama #2.565 (tavan 503,38874 / #575); okul birincisi taban #11.224",
+        "Karşılaştırma için 2025-YKS: taban sıralama #2.836 (taban puan 455,45121, kontenjan 30)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/47"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Felsefe (Philosophy) — İnsan ve Toplum Bilimleri Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: EA — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 35+1, taban puan 433,07769, taban sıralama #10.727 (tavan 466,97042 / #2.824); okul birincisi taban #150.725",
+        "Karşılaştırma için 2025-YKS: taban sıralama #5.949 (taban puan 436,55, kontenjan 35)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/42"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Çeviribilimi (Translation and Interpreting Studies) — İnsan ve Toplum Bilimleri Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS Puan Türü: DİL — 2026-YKS resmî yerleştirme (tanitim.bogazici.edu.tr): kontenjan 40+1, taban puan 495,97473, taban sıralama #1.823 (tavan 541,44796 / #71); okul birincisi taban #2.261",
+        "Karşılaştırma için 2025-YKS: taban sıralama #1.220 (taban puan 496,55, kontenjan 40)"
+      ],
+      "official_program_url": "https://bogazici.edu.tr/tr/pages/lisans-programlari/40"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "with_yks_only",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "hazırlık sınıfı: İngilizce yeterlilik sınavından (BÜYES/BUEPT veya eşdeğeri TOEFL iBT/IELTS Academic) muaf olamayan öğrenciler 1 yıl İngilizce Hazırlık Okulu okur",
+    "minimum_gpa_percent": null,
+    "details": "Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan özel Türk liseleri dahil) ve yalnızca T.C. vatandaşlığı bulunan genel bir aday için tek lisans giriş yolu ÖSYM tarafından düzenlenen YKS (TYT + ilgili AYT/YDT oturumu) merkezi yerleştirmesidir. Lise diploma puanı doğrudan baraj değildir; OBP (Ortaöğretim Başarı Puanı) 0,12 katsayısı ile yerleştirme puanına eklenir. Yabancı uyruklu/uluslararası öğrenci kontenjanı (globalstudents.bogazici.edu.tr) Türkiye'de lise eğitimi gören yalnızca T.C. vatandaşlarına kapalıdır."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_yks_entry_accepted_for_international_quota",
+    "min_ap_count": "YKS adayları için AP şartı yok. Uluslararası öğrenci kontenjanı için (globalstudents.bogazici.edu.tr/tr/pages/kabul-edilen-sinavlar-diplomalar/3014): en az 4 AP dersi",
+    "min_ap_scores": "Uluslararası öğrenci kontenjanı için her AP dersinden en az 4/5; Mühendislik ve Fen Fakültesi başvurularında Calculus AB veya BC en az 5/5",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "YKS adayları için zorunlu AP yok; uluslararası kontenjanda Calculus AB veya BC (5/5) zorunlu"
+      ],
+      "core_engineering": [
+        "YKS adayları için zorunlu AP yok; uluslararası kontenjanda Calculus AB veya BC (5/5) zorunlu"
+      ],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [
+        "YKS adayları için zorunlu AP yok; uluslararası kontenjanda (Fen Fakültesi) Calculus AB veya BC (5/5) zorunlu"
+      ],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research için Boğaziçi resmî sayfalarında açık bir hariç tutma veya dahil etme ifadesi bulunamadı (UNVERIFIED)"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "ÖNEMLİ AYRIM: (1) Merkezi AP Kredi/Muafiyet Tablosu Yok: Boğaziçi Üniversitesi'nin tüm lisans programları için geçerli, AP puanını otomatik olarak 1. sınıf ders kredisine dönüştüren yayımlanmış merkezi bir muafiyet tablosu yoktur. Kayıtlı birinci sınıf öğrencileri ilk iki yarıyıldaki temel zorunlu dersler (Fizik, Kimya, BIO 101, BIO 104, CMPE 150, ENG 101) için yıl başında ilgili bölümlerin düzenlediği üniversite içi muafiyet sınavlarına başvurabilir (BB ve üstü notlu/kredili işlenir; CB/CC öğrencinin tercihine bağlıdır; CC altı derse kayıt zorunludur). AP ders içerikleri/skorlarının bireysel intibakı ancak ilgili bölüm başkanlığı/fakülte yönetim kurulu incelemesine bağlıdır (garanti değildir, UNVERIFIED). (2) Uluslararası Kontenjan Kabul Şartı (YKS dışındaki yabancı uyruklu adaylar için): globalstudents.bogazici.edu.tr resmî listesine göre en az 4 AP dersinden en az 4/5 ve Mühendislik/Fen Fakültesi başvurularında Calculus AB veya BC'den en az 5/5 alınmış olmalıdır. Bu kural YKS ile yerleşen T.C. vatandaşlarını kapsamaz."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "T.C. vatandaşı ve Türkiye lise mezunu adaylar için SAT/ACT kabul edilmez; yalnızca YKS geçerlidir. Uluslararası öğrenci kontenjanında ise SAT/IB/A-Level/AP/TR-YÖS gibi uluslararası sınavlar kullanılmaktadır (bkz. globalstudents.bogazici.edu.tr/tr/pages/kabul-edilen-sinavlar-diplomalar/3014).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "YKS (TYT + AYT / YDT — ÖSYM Merkezi Yerleştirme)",
+        "modules_or_topics": "TYT (Temel Yeterlilik Testi: Türkçe, Temel Matematik, Sosyal Bilimler, Fen Bilimleri); AYT (SAY için Matematik + Fizik/Kimya/Biyoloji; EA için Matematik + Türk Dili ve Edebiyatı-Sosyal Bilimler-1; SÖZ için Edebiyat-Sosyal-1 + Sosyal-2); YDT (Çeviribilimi, Batı Dilleri ve Dilbilimi için Yabancı Dil Testi).",
+        "test_dates": "2026-YKS takvimi (gerçekleşen döngü): Başvuru 6 Şubat – 2 Mart 2026 (geç başvuru 10–12 Mart 2026); TYT 20 Haziran 2026, AYT 21 Haziran 2026 sabah, YDT 21 Haziran 2026 öğleden sonra; Sonuçlar 22 Temmuz 2026. (2027-YKS resmî tarihleri ÖSYM 2027 takvimiyle ilan edilecektir.)",
+        "applies_to_programs": "Boğaziçi Üniversitesi'ndeki tüm lisans programları (T.C. vatandaşı adaylar)."
+      },
+      {
+        "exam_name": "BÜYES / BUEPT (Boğaziçi Üniversitesi İngilizce Yeterlik Sınavı)",
+        "modules_or_topics": "Dinleme (Listening %30), Okuma (Reading %40) ve Yazma (Writing %30). Geçme notu C (100 üzerinden en az 60; bölüm barajları uygulanır). Yalnızca Yazma bölümü eksik kalan eşdeğer sınav sahipleri TWE (Test of Written English) sınavına girebilir.",
+        "test_dates": "Akademik yıl başında (Güz kayıt öncesi) ve dönem sonlarında YADYOK akademik takvimine göre uygulanır.",
+        "applies_to_programs": "Tüm lisans programları (İngilizce hazırlık sınıfından muafiyet için)."
+      }
+    ],
+    "interview_required": "Hayır — YKS merkezi yerleştirmede mülakat yoktur."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Boğaziçi Üniversitesi'nde Hukuk Fakültesi hariç listelenen tüm lisans programlarında öğretim dili %100 İngilizce'dir (Hukuk: Türkçe ve İngilizce iki dilli, en az %30 İngilizce). Muafiyet için BÜYES/BUEPT'ten C (min. 60) almak veya Senato onaylı eşdeğer sınav sunmak gerekir (12.06.2026 tarihinden itibaren geçerli resmî ölçütler, globalstudents.bogazici.edu.tr): TOEFL iBT (yeni 1–6 ölçeği) genel en az 4.5 ve Reading/Listening/Speaking/Writing alt puanlarının her biri en az 4.5 (Yazma 4.5 altındaysa TWE Pass gerekir; TOEFL Home Edition ve ITP kabul EDİLMEZ). IELTS Academic (Paper-based/Computer-delivered) overall 6.5 ve Writing 6.5 (veya overall 6.5 + TWE Pass; IELTS Online kabul EDİLMEZ). Not: Sınavlar son 2 yıl içinde alınmış olmalı ve sonuçlar bizzat YADYOK Öğrenci İşleri Ofisi'ne onaylatılmalıdır.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "Hukuk Fakültesi iki dilli (Türkçe/İngilizce) eğitim verdiğinden temel Türk hukuku dersleri için Türkçe yeterlik fiilen gereklidir; diğer tüm %100 İngilizce programlarda ayrıca Türkçe şartı aranmaz.",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak BÜYES/BUEPT veya eşdeğer TOEFL iBT / IELTS Academic sınavından muafiyet SAĞLAMAZ; her öğrenci YADYOK koşulunu karşılamak veya hazırlık okumak zorundadır."
+  },
+  "application_process": {
+    "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve merkezi tercih bildirimi. Uluslararası öğrenci kontenjanı (yalnızca uygun yabancı uyruklular) için globalstudents.bogazici.edu.tr.",
+    "deadlines": [
+      {
+        "round": "2026-YKS Başvuru (referans döngü)",
+        "date": "6 Şubat – 2 Mart 2026 (geç başvuru 10–12 Mart 2026)",
+        "note": "2027-YKS için ÖSYM resmî 2027 sınav takvimi takip edilmelidir."
+      },
+      {
+        "round": "2026-YKS Sınav Tarihleri",
+        "date": "TYT 20 Haziran 2026; AYT & YDT 21 Haziran 2026",
+        "note": "Sonuç ilanı 22 Temmuz 2026."
+      },
+      {
+        "round": "YKS Tercih Dönemi ve Kesin Kayıt",
+        "date": "Temmuz sonu – Ağustos (ÖSYM/Boğaziçi akademik takvimi)",
+        "note": "2027-YKS kesin tarihleri UNVERIFIED; her yıl ÖSYM tarafından duyurulur."
+      }
+    ],
+    "reference_letters_count": "0 (YKS merkezi yerleştirmede tavsiye mektubu istenmez).",
+    "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmede niyet mektubu/essay istenmez).",
+    "portfolio_or_maker_supplement": "Yok (Boğaziçi'nde mimarlık/endüstriyel tasarım veya özel yetenekle öğrenci alan sanat lisans programı bulunmamaktadır).",
+    "required_documents_checklist": [
+      "ÖSYM 2026/2027 YKS sınav başvurusu ve sonuç belgesi (ais.osym.gov.tr / sonuc.osym.gov.tr)",
+      "YKS merkezi tercih listesi ve ÖSYM yerleştirme sonuç belgesi",
+      "Lise diploması veya geçici mezuniyet belgesi (e-Devlet üzerinden doğrulanan Türk MEB lise diploması)",
+      "T.C. kimlik kartı ve kayıt dönemi e-Devlet/üniversite kesin kayıt belgeleri (ogrenciler.bogazici.edu.tr)",
+      "İngilizce yeterlilik için BÜYES/BUEPT girişi veya son 2 yıl içinde alınmış ve YADYOK onaylı TOEFL iBT (yeni ölçek min. 4.5 tüm beceriler) / IELTS Academic (overall 6.5, writing 6.5) sonuç belgesi",
+      "İsteğe bağlı: Temel ders muafiyet sınavı başvurusu için bölüm sekreterliğine Muafiyet Sınavı Formu (Fizik, Kimya, BIO 101/104, CMPE 150, ENG 101)",
+      "İsteğe bağlı: YKS Başarı Bursu / TÜBİTAK Başarı Bursu veya Gereksinim Bursu ve yurt başvurusu belgeleri"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; uluslararası/YÖS harçları ayrıdır)",
+    "annual_tuition_eu": "T.C. vatandaşları (örgün lisans, normal öğretim süresi) için 0 TRY (Devlet). Uluslararası/yabancı uyruklu öğrenci kontenjanı resmî yıllık öğrenim ücretleri (globalstudents.bogazici.edu.tr/tr/pages/ogrenim-ucretleri/3021): Mühendislik 10.000 USD, İİBF 10.000 USD, İngilizce Hazırlık 10.000 USD, Fen Fakültesi 8.000 USD, İnsan ve Toplum Bilimleri Fakültesi 8.000 USD, Hukuk Fakültesi 8.000 USD, Eğitim Fakültesi 8.000 USD (lisans uluslararası başvuru ücreti: 103 USD).",
+    "estimated_annual_living_cost": "Yurt ücretleri oda tipine göre değişmektedir (yurtlar/tanitim.bogazici.edu.tr; 2026–2027 kesin aylık TL tablosu bu turda teyit edilmedi — UNVERIFIED). Kampüs içi yemekhane, ulaşım ve kişisel harcamalar öğrencinin barınma şekline (devlet KYK/üniversite yurdu/ev) göre değişir.",
+    "visa_blocked_account_or_proof": "T.C. vatandaşları için vize veya bloke hesap gerekmez.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Boğaziçi Üniversitesi Başarı Bursu — İlk 3 (Üstün Başarı Bursu, 2026–2027)",
+        "coverage": "Tek seferlik 130.000 TL ödül + 9 ay boyunca aylık 18.000 TL nakdi burs + ücretsiz yurt + günde 3 öğün ücretsiz yemek + her dönem başında kitap desteği + kapalı/açık havuz, fitness, SİNEBU ve Teknopark Kuluçka Merkezi erişimi",
+        "criteria": "OBP'li (0,12) yerleştirme puanı sıralamasında SAY/EA/SÖZ/DİL fark etmeksizin ilk 3'te yer almak ve Boğaziçi Üniversitesi'ni 1. tercih olarak seçmek (tanitim.bogazici.edu.tr/tr/pages/basari-burslari/5774)",
+        "deadline": "YKS tercih ve kesin kayıt süreciyle otomatik değerlendirme"
+      },
+      {
+        "name": "Boğaziçi Üniversitesi Başarı Bursu 1 (4–10. sıra) ve Başarı Bursu 2 (11–100. sıra, 2026–2027)",
+        "coverage": "4–10 arası: 9 ay × 18.000 TL/ay; 11–100 arası: 9 ay × 12.000 TL/ay; her iki grupta ücretsiz yurt, günde 3 öğün ücretsiz yemek, dönem başı kitap desteği, havuz/fitness/SİNEBU/Teknopark Kuluçka Merkezi",
+        "criteria": "Dereceye girilen puan türünde Boğaziçi Üniversitesi'ni 1. tercih olarak seçmek",
+        "deadline": "YKS tercih ve kesin kayıt süreci"
+      },
+      {
+        "name": "İlk 101–1000 Yurt Garantisi ve TÜBİTAK Başarı Bursu",
+        "coverage": "101–1000: hazırlıkta 2, lisansta 8 dönem boyunca ücretli konaklama (yurt garantisi). TÜBİTAK Başarı Bursu: normal öğretim süresince yurt önceliği, havuz/fitness ve SİNEBU ücretsiz üyelik",
+        "criteria": "101–1000: ilk tercih veya önceki tercihlerin Boğaziçi olması + ailenin İstanbul dışı/uzak semtte ikamet etmesi. TÜBİTAK: lisede TÜBİTAK adına Uluslararası Bilim Olimpiyatlarında Matematik/Fizik/Bilgisayar/Kimya/Biyoloji madalyası",
+        "deadline": "Kayıt / yurt başvuru dönemi"
+      },
+      {
+        "name": "Gereksinim (İhtiyaç) Bursları ve KYK/Dış Burslar",
+        "coverage": "Ayni ve nakdi destek (nakit, yemek, yurt, kitap desteği); ayrıca devlet KYK bursu/kredisi",
+        "criteria": "Ekonomik ihtiyaç değerlendirmesi (tanitim.bogazici.edu.tr/tr/pages/gereksinim-burslari/5805)",
+        "deadline": "Akademik yıl başı Burs Ofisi duyuruları"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Boğaziçi Üniversitesi'nde Biyomedikal Mühendisliği yalnızca lisansüstü (Biyomedikal Mühendisliği Enstitüsü: yüksek lisans/doktora; bme.bogazici.edu.tr) düzeydedir. Mühendislik (EE, Makina, Bilgisayar, Kimya) veya Fen (MBG, Fizik, Kimya, Matematik) lisansından bu enstitüye lisansüstü geçiş yapılabilir; otomatik geçiş yoktur.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü: Bilgisayar Mühendisliği (SAY, 2026 taban #4.560, 2025'teki #1.448'den ciddi hareketlilik gösterdi) ve Yönetim Bilişim Sistemleri (EA, 2026 taban #884). Ayrıca ÇAP/yandal olanakları geniştir.",
+    "core_engineering": "Çok güçlü: Endüstri (#2.197), Elektrik-Elektronik (#2.530), Makina (#5.729) programları listelenmiştir. Aynı fakültede Kimya Mühendisliği (SAY, 2026: 50+2, taban 512,91314 / #11.093) ve İnşaat Mühendisliği (SAY, 2026: 50+2, taban 492,09217 / #25.716) de mevcuttur.",
+    "design_3d_modeling": null,
+    "biomedical_bioeng": null,
+    "molecular_compbio": "Çok güçlü temel bilim omurgası: Moleküler Biyoloji ve Genetik (SAY, #25.905), Matematik (#19.834), Fizik (#28.046) ve Kimya (#35.237). Biyomedikal Mühendisliği lisansı yoktur (yalnızca lisansüstü enstitü).",
+    "medicine_health": null,
+    "econ_business_finance": "Çok güçlü (QS 2026 Social Sciences & Management #217): İşletme (EA, #560) ve İktisat/Ekonomi (EA, #649) Türkiye'nin en yüksek sıralamalı devlet EA programlarıdır. Ayrıca İİBF altında Uluslararası Ticaret (EA, 2026: 30+1, taban 489,90471 / #1.125) ve Turizm İşletmeciliği (EA, 2026: 30+1, taban 472,1866 / #2.286) mevcuttur.",
+    "law_ir_politics": "Çok güçlü: Hukuk Fakültesi (2021 kuruluş, 2022–2023 ilk alım; EA, 2026 taban #1.158, iki dilli Türkçe/İngilizce min. %30 İngilizce) ve Siyaset Bilimi ve Uluslararası İlişkiler (EA, 2026 taban #1.607). Hukuk ile Felsefe/İktisat/Psikoloji/Siyaset Bilimi/Sosyoloji arasında disiplinlerarası yapı ve ÇAP seçenekleri vardır.",
+    "psychology_cogsci": "Güçlü: Psikoloji (İngilizce, EA, 2026 taban #1.991). Bağımsız bir Bilişsel Bilim/Sinirbilim lisansı yoktur; Bilişsel Bilim ve ilgili alanlar lisansüstü veya seçmeli derslerle desteklenir.",
+    "humanities_arts_media": "Geniş beşeri bilimler yelpazesi: Tarih (SÖZ, #511), Sosyoloji (EA, #2.565), Felsefe (EA, #10.727) ve Çeviribilimi (DİL, #1.823). Aynı fakültede Batı Dilleri ve Edebiyatları / İngiliz Dili ve Edebiyatı (DİL, 2026: 40+1, taban 487,81833 / #2.435), Dilbilimi (DİL, 2026: 40+1, taban 486,22489 / #2.580) ve Türk Dili ve Edebiyatı (SÖZ, 2026: 40+1, taban 457,83871 / #1.061) da vardır. Bağımsız sinema/medya/güzel sanatlar lisansı yoktur; ancak Film Çalışmaları, Metin Yazarlığı ve Güzel Sanatlar sertifika programları mevcuttur."
+  },
+  "general_notes": {
+    "advantages": [
+      "T.C. vatandaşları için örgün lisans eğitimi 0 TRY (devlet üniversitesi) ve 2026–2027'de ilk 100 YKS derecesine güçlü nakdi burs (12.000–18.000 TL/ay × 9 ay) + ücretsiz yurt + 3 öğün yemek + ilk 3'e tek seferlik 130.000 TL ödül sunulmaktadır",
+      "Hukuk dışındaki ana programların tamamı %100 İngilizce eğitim verir; Hukuk Fakültesi ise Türkçe/İngilizce iki dilli (en az %30 İngilizce) karşılaştırmalı ve disiplinlerarası bir LL.B. sunar",
+      "QS 2026'da genel #371, Social Sciences & Management #217 ve Engineering & Technology #236 sıralamasıyla Türkiye'nin en güçlü uluslararası tanınırlığa sahip devlet üniversitelerinden biridir",
+      "Zengin çift anadal (ÇAP), yandal ve sertifika programı ekosistemi (ör. Hukuk ile İktisat/Felsefe/Psikoloji/Siyaset Bilimi/Sosyoloji/MBG; Film Çalışmaları, Metin Yazarlığı, Güzel Sanatlar sertifikaları)",
+      "2026-YKS yerleştirme verilerinde mühendislik ve temel bilimlerde kontenjan-talep dengesine bağlı olarak sıralamaların genişlemesi (ör. Bilgisayar Müh. #1.448 → #4.560, Matematik #12.452 → #19.834, MBG #19.937 → #25.905) SAY adayları için erişilebilirliği artırmıştır"
+    ],
+    "risks_and_traps": [
+      "AP YANILGISI: Boğaziçi'nin AP politikası (en az 4 AP dersi 4/5, Müh./Fen için Calculus AB/BC 5/5) YALNIZCA uluslararası/yabancı uyruklu öğrenci kontenjanı içindir; Türkiye'de okuyan yalnızca T.C. vatandaşları AP ile giremez, YKS zorunludur",
+      "Merkezi otomatik AP kredi muafiyeti yoktur: lisede yüksek AP puanları almış olsanız bile 1. sınıfta doğrudan ders saydırma garantisi bulunmaz; yıl başındaki üniversite içi muafiyet sınavlarına (PHYS, CHEM, BIO 101/104, CMPE 150, ENG 101) hazırlanmak gerekir",
+      "İngilizce eğitim veren özel Türk liseleri diploması BÜYES/BUEPT muafiyeti sağlamaz; ayrıca 12.06.2026 itibarıyla TOEFL iBT'de yeni 1–6 ölçeğinde tüm becerilerde min. 4.5 şartı getirilmiştir (Home Edition ve IELTS Online kabul edilmez)",
+      "Tıp, Diş Hekimliği, Mimarlık, Endüstriyel Tasarım ve lisans Biyomedikal Mühendisliği programları Boğaziçi'nde YOKTUR (Biyomedikal yalnızca enstitüde lisansüstü)",
+      "EA/SÖZ/DİL tarafında taban sıralamalar hâlâ son derece rekabetçidir (İşletme #560, İktisat #649, Tarih SÖZ #511, YBS #884, Hukuk #1.158) ve Hukuk'ta 2026-YKS itibarıyla ilk 100.000 başarı sırası barajı uygulanmaktadır",
+      "Uluslararası öğrenci kontenjanı ile girenler için burs veya harç indirimi yoktur (yıllık 8.000–10.000 USD); bu yol Türkiye'deki T.C. vatandaşlarına zaten kapalıdır"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alanı açık tutarken Boğaziçi hedefinde öncelik YKS hazırlığıdır (SAY: Bilgisayar/Endüstri/EE/Makina/MBG/Matematik/Fizik/Kimya; EA: İşletme/İktisat/YBS/Hukuk/Siyaset Bilimi/Psikoloji/Sosyoloji/Felsefe; SÖZ: Tarih/TDE; DİL: Çeviribilimi/Batı Dilleri). (1) AP dersleri Boğaziçi'ne girişte YKS'nin yerini almaz ve merkezi otomatik kredi transferi sağlamaz; ancak yurtdışı başvurularıyla birlikte denge kurulurken AP Calculus BC, AP Physics C, AP Chemistry, AP Biology ve AP CS A içerikleri hem AYT fen/matematik hakimiyetini hem de Boğaziçi'nin 1. sınıf muafiyet sınavlarına (PHYS, CHEM, BIO 101/104, CMPE 150) hazırlığı doğrudan güçlendirir. (2) İngilizce: Lise İngilizce eğitimi BÜYES/BUEPT muafiyeti vermediğinden, mezuniyet öncesi son 2 yıl içinde geçerli bir TOEFL iBT (12.06.2026 sonrası yeni ölçekte tüm becerilerde min. 4.5) veya IELTS Academic (overall 6.5, writing 6.5) almak ya da BÜYES/BUEPT formatına (Listening %30 / Reading %40 / Writing %30) hazırlanmak hazırlık yılını atlamak için kritiktir. (3) Mimarlık/Tasarım, Tıp ve lisans Biyomedikal hedefleri Boğaziçi'nde bulunmadığından bu alanlar için paralel alternatif üniversiteler (Türkiye içi ve yurt dışı) planlanmalıdır. (4) Başarı bursu hedefleyen adaylar için Boğaziçi'ni 1. tercih yazma şartı (ilk 100 derecede nakdi burs + ücretsiz yurt + yemek) tercih stratejisinde önceden değerlendirilmelidir."
+  },
+  "verification_gaps": [
+    "Yönetim Bilişim Sistemleri, Matematik, Fizik, Kimya, Psikoloji, Tarih, Sosyoloji, Felsefe ve Çeviribilimi programlarının güncel ÖSYM 9 haneli program kodları bu turda resmî YÖK Atlas ekranından (HTTP 418 bot engeli nedeniyle) doğrudan doğrulanamadı; ucas_or_program_code alanına null yazıldı",
+    "Boğaziçi Üniversitesi'nde bireysel bölüm yönetim kurulu kararıyla istisnai AP ders intibakı yapılıp yapılmadığına dair merkezi bir senato/yönetmelik metni veya AP kredi tablosu bulunamadı",
+    "Uluslararası öğrenci AP kabul şartlarında AP Seminar ve AP Research derslerinin 4 AP sayısına dahil edilip edilmediği resmî sayfada belirtilmemiştir (UNVERIFIED)",
+    "2026–2027 akademik yılı aylık yurt ücretlerinin kesin TL tarifesi bu turda teyit edilmedi (UNVERIFIED)",
+    "tanitim.bogazici.edu.tr/tr/statistics sayfasının üst başlığı '2025 Tavan - Taban Puanlar' olarak kalmış olmakla birlikte tablo başlıklarının tamamı '2026' olarak etiketlidir ve 2026-YKS sonuçlarıyla (örn. Bilgisayar Müh. #4.560 / 526,75435) doğrulanmıştır",
+    "2027-YKS kesin başvuru, sınav, tercih ve kesin kayıt tarihleri ÖSYM 2027 sınav takvimi açıklandığında güncellenmelidir",
+    "topuniversities.com/universities/bogazici-university doğrudan erişimde 403 döndürdüğü için QS 2026 verileri (#371 genel, #217 Social Sciences & Management, #236 Engineering & Technology) Boğaziçi Üniversitesi resmî duyurularından doğrulanmıştır"
+  ],
+  "source_urls": [
+    "https://www.bogazici.edu.tr/",
+    "https://tanitim.bogazici.edu.tr/tr/statistics",
+    "https://tanitim.bogazici.edu.tr/tr/pages/basari-burslari/5774",
+    "https://tanitim.bogazici.edu.tr/tr/pages/gereksinim-burslari/5805",
+    "https://tanitim.bogazici.edu.tr/tr/pages/yurtlar/5850",
+    "https://globalstudents.bogazici.edu.tr/tr/pages/lisans-basvurulari/5660",
+    "https://globalstudents.bogazici.edu.tr/tr/pages/kabul-edilen-sinavlar-diplomalar/3014",
+    "https://globalstudents.bogazici.edu.tr/tr/pages/ingilizce-yeterlik-ve-muafiyet/3018",
+    "https://globalstudents.bogazici.edu.tr/tr/pages/ogrenim-ucretleri/3021",
+    "https://yadyok.bogazici.edu.tr/tr/pages/buept/2339",
+    "https://bogazici.edu.tr/tr/pages/lisans-programlari/28",
+    "https://hf.bogazici.edu.tr/tr",
+    "https://eng.bogazici.edu.tr/",
+    "https://cmpe.bogazici.edu.tr/",
+    "https://ee.bogazici.edu.tr/",
+    "https://ie.bogazici.edu.tr/",
+    "https://me.bogazici.edu.tr/",
+    "https://mbg.bogazici.edu.tr/",
+    "https://bme.bogazici.edu.tr/",
+    "https://econ.bogazici.edu.tr/",
+    "https://mgmt.bogazici.edu.tr/",
+    "https://mis.bogazici.edu.tr/",
+    "https://pols.bogazici.edu.tr/",
+    "https://psychology.bogazici.edu.tr/",
+    "https://hist.bogazici.edu.tr/",
+    "https://soc.bogazici.edu.tr/",
+    "https://phil.bogazici.edu.tr/",
+    "https://www.osym.gov.tr/"
+  ],
+  "verified_date": "2026-12-21"
+}
