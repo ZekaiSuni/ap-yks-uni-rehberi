@@ -1,0 +1,562 @@
+{
+  "id": "us_caltech",
+  "university_name": "California Institute of Technology (Caltech)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "caltech.edu",
+  "academic_year_checked": "2027-2028 girişi (Fall 2027 başvuru döngüsü; FY2025-26 Common Data Set ve 2026-27 maliyet verileriyle)",
+  "qs_2026_overall": "#10 dünya (QS World University Rankings 2026)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject kapsamında Physics & Astronomy dünya #7 olarak raporlanmıştır; diğer tekil QS 2026 alan sıralamaları (Computer Science, Engineering, Chemistry vb.) resmî TopUniversities tablosu doğrudan açılamadığı için bu turda UNVERIFIED bırakılmıştır.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science",
+      "ucas_or_program_code": "CS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Doğrudan bölüm seçimiyle değil, Caltech'e genel kabulle girilir; tüm öğrenciler ilk yıl ortak Core Curriculum alır ve 1. yıl sonunda option (bölüm) seçer (sınıf büyüklüğü kurumsal olarak ~245-248 öğrenci/yıl ile sınırlıdır)",
+        "Lise ön koşulu: 4 yıl Matematik (1 yıl Calculus zorunlu) + 1 yıl Fizik + 1 yıl Kimya + 4 yıl İngilizce + 2 yıl Tarih/Sosyal Bilim (3+ yıl önerilir) + 1 yıl Biyoloji (önerilir)",
+        "B.S. Computer Science seçeneğinin yanı sıra CS minor (yan dal) da mevcuttur; CS 1 dersinden muafiyet yalnızca Caltech yaz placement sınavıyla verilir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/computer-science-option-and-minor-cs/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Information and Data Sciences",
+      "ucas_or_program_code": "IDS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "1. yıl sonunda seçilen EAS/CMS bölümü seçeneği; matematik, bilgi teorisi, istatistik ve hesaplamalı veri bilimi odağı",
+        "Genel Caltech lise ön koşulları (1 yıl Calculus + 1 yıl Fizik + 1 yıl Kimya) geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/information-and-data-sciences-ids/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Applied and Computational Mathematics",
+      "ucas_or_program_code": "ACM",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "1. yıl sonunda seçilen lisans seçeneği; sayısal analiz, optimizasyon, diferansiyel denklemler ve hesaplamalı bilimler odağı",
+        "Genel Caltech lise ön koşulları (1 yıl Calculus + 1 yıl Fizik + 1 yıl Kimya) geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/applied-and-computational-mathematics-acm/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering",
+      "ucas_or_program_code": "EE",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "1. yıl sonunda seçilen lisans seçeneği; elektronik, sinyal işleme, fotonik, kontrol ve kuantum donanım alanlarını kapsar",
+        "Control and Dynamical Systems (CDS) ve Robotics yan dallarıyla (minor) desteklenebilir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/electrical-engineering-option-ee/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering",
+      "ucas_or_program_code": "ME",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "1. yıl sonunda seçilen lisans seçeneği; Caltech'te bağımsız Aerospace Engineering lisans ana dalı (major/option) YOKTUR — havacılık/uzay odağı için ME/EAS yanında yalnızca Aerospace Minor (Ae 105 abc + ikinci bir 100-düzeyi Ae ders dizisi, NASA JPL bağlantılı GALCIT bölümü) sunulur",
+        "Robotics Minor (ro) ve Structural Mechanics Minor (sm) ile birleştirilebilir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/mechanical-engineering-option-me/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Engineering and Applied Science",
+      "ucas_or_program_code": "EAS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Disiplinlerarası mühendislik seçeneği (kontrol, akışkanlar, robotik, yapısal mekanik, havacılık ve hesaplama kombinasyonlarına uygundur)",
+        "Aerospace Minor (https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/aerospace-minor-ae/) ile sıklıkla birlikte alınır"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/engineering-and-applied-science-option-eas/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Science",
+      "ucas_or_program_code": "MS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "1. yıl sonunda seçilen lisans seçeneği; enerji malzemeleri, metal/seramik/polimer ve nanoteknoloji odağı",
+        "Genel Caltech lise ön koşulları (1 yıl Calculus + 1 yıl Fizik + 1 yıl Kimya) geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/materials-science-option-ms/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Applied Physics",
+      "ucas_or_program_code": "APh",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "1. yıl sonunda seçilen EAS bölümü seçeneği; kuantum mühendisliği, optik/fotonik, plazma ve katıhal fiziği odağı",
+        "Genel Caltech lise ön koşulları geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/applied-physics-aph/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Environmental Science and Engineering",
+      "ucas_or_program_code": "ESE",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "1. yıl sonunda seçilen lisans seçeneği; Chemistry ve Physics alt izleri (tracks) ile Environmental Science and Engineering yan dalı (minor) bulunur",
+        "Genel Caltech lise ön koşulları geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/environmental-science-and-engineering-option-and-minor-ese/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Chemical Engineering",
+      "ucas_or_program_code": "ChE",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Division of Chemistry and Chemical Engineering bünyesinde 1. yıl sonunda seçilen lisans seçeneği",
+        "Genel Caltech lise ön koşulları (özellikle 1 yıl Kimya ve 1 yıl Calculus) geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/chemical-engineering-option-che/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Bioengineering",
+      "ucas_or_program_code": "BE",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Division of Biology and Biological Engineering bünyesinde 1. yıl sonunda seçilen lisans seçeneği; sentetik biyoloji, biyomoleküler mühendislik ve biyomedikal cihazlar",
+        "Genel Caltech lise ön koşulları + 1 yıl Biyoloji önerilir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/bioengineering-option-be/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology",
+      "ucas_or_program_code": "Bi",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Moleküler biyoloji, hücre biyolojisi, genetik ve gelişim biyolojisi odağı; Caltech Core içinde Bi 1 zorunludur",
+        "1 yıl lise Biyolojisi önerilir; Calculus, Fizik ve Kimya zorunludur"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/biology-option-bi/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemistry",
+      "ucas_or_program_code": "Ch",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Major ve minor seçenekleri mevcuttur; Core Ch 1ab dersinden muafiyet yalnızca Caltech yaz advanced placement sınavıyla verilir",
+        "1 yıl lise Kimyası zorunludur"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/chemistry-option-and-minor-ch/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physics",
+      "ucas_or_program_code": "Ph",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Division of Physics, Mathematics and Astronomy; Core Ph 1abc dersinden muafiyet yalnızca yaz Ph 1a/b/c placement sınavlarıyla mümkündür",
+        "1 yıl lise Fiziği ve 1 yıl Calculus zorunludur"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/physics-option-ph/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Astrophysics",
+      "ucas_or_program_code": "Ay",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Major ve minor seçenekleri mevcuttur; Keck, Palomar, Owens Valley ve LIGO gözlemevi ağına lisans araştırma erişimi",
+        "Genel Caltech lise ön koşulları geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/astrophysics-option-and-minor-ay/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Mathematics",
+      "ucas_or_program_code": "Ma",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Core Ma 1abc (kanıt temelli çok değişkenli kalkülüs ve lineer cebir) zorunludur; muafiyet yalnızca Caltech yaz advanced placement sınavıyla verilir",
+        "4 yıl lise Matematiği (1 yıl Calculus dahil) zorunludur"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/mathematics-option-ma/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Geological and Planetary Sciences",
+      "ucas_or_program_code": "GPS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tek option altında 5 alt iz: Geology, Geobiology, Geochemistry, Geophysics ve Planetary Science (NASA JPL ve Seismological Laboratory bağlantılı)",
+        "Genel Caltech lise ön koşulları geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/geological-and-planetary-sciences-gps-geology-geobiology-geochemistry-geophysics-planetary-science/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Computation and Neural Systems",
+      "ucas_or_program_code": "CNS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Hesaplamalı sinirbilim, makine öğrenmesi, algı ve bilişsel/biyolojik sinir sistemleri odağı (Caltech'te klasik/klinik Psikoloji lisansı YOKTUR)",
+        "Alternatif olarak Neurobiology yan dalı (minor) alınabilir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/computation-and-neural-systems-option-cns/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business, Economics, and Management",
+      "ucas_or_program_code": "BEM",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Division of the Humanities and Social Sciences (HSS) altında kantitatif finans, ekonomi, strateji ve yönetim odağı; yine tüm Caltech STEM Core Curriculum dersleri (Ma 1, Ph 1, Ch 1, Bi 1, CS 1) ZORUNLUDUR",
+        "Genel Caltech lise ön koşulları (Calculus + Fizik + Kimya) geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/business-economics-and-management-option-bem/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics",
+      "ucas_or_program_code": "Ec",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Yüksek düzey matematiksel ve deneysel/ekonometrik ekonomi odağı; tüm Caltech STEM Core Curriculum zorunludur",
+        "Genel Caltech lise ön koşulları geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/economics-option-ec/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science",
+      "ucas_or_program_code": "PS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Kantitatif ve oyun kuramı/veri ağırlıklı siyaset bilimi seçeneği; tüm Caltech STEM Core Curriculum zorunludur (Caltech'te LLB / Hukuk veya klasik Uluslararası İlişkiler lisansı YOKTUR)",
+        "Genel Caltech lise ön koşulları geçerlidir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/political-science-option-ps/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English",
+      "ucas_or_program_code": "En",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Major ve minor seçenekleri bulunur; Caltech'te HSS lisans öğrencileri de B.S. derecesi alır ve tüm STEM Core Curriculum derslerini tamamlamak zorundadır"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/english-option-and-minor-en/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History",
+      "ucas_or_program_code": "H",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Major ve minor seçenekleri bulunur; tüm STEM Core Curriculum dersleri zorunludur"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/history-option-and-minor-h/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History and Philosophy of Science",
+      "ucas_or_program_code": "HPS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Major ve minor seçenekleri bulunur; bilim tarihi ve bilim felsefesini STEM Core ile birleştirir"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/history-and-philosophy-of-science-option-and-minor-hps/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Philosophy",
+      "ucas_or_program_code": "Pi",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Major ve minor seçenekleri bulunur; mantık, etik ve epistemoloji dahil tüm STEM Core zorunludur"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/philosophy-option-and-minor-pi/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Interdisciplinary Studies Program (ISP)",
+      "ucas_or_program_code": "ISP",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Mevcut option'larda karşılanamayan özgün akademik hedefler için öğretim üyesi danışmanlığında öğrencinin kendi ders programını tasarladığı lisans seçeneği",
+        "Tüm Caltech STEM Core Curriculum dersleri zorunludur"
+      ],
+      "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/interdisciplinary-studies-program-isp/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no",
+    "minimum_gpa_percent": "Sabit asgari not ortalaması yüzdesi veya GPA eşiği yayımlanmamıştır; bütüncül (holistic) değerlendirme uygulanır ve her başvuru kendi lisesinin bağlamında incelenir.",
+    "details": "Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri dahil) YKS veya hazırlık/foundation yılı gerekmeksizin doğrudan 1. sınıf lisans başvurusuna uygundur. Ancak resmî lise ön koşulları KESİNDİR: 4 yıl Matematik (1 yıl Calculus zorunlu!), 1 yıl Fizik, 1 yıl Kimya, 4 yıl İngilizce ve 2 yıl Tarih/Sosyal Bilimler (3+ yıl önerilir; 1 yıl Biyoloji önerilir). Lisede Calculus, Kimya veya Fizik dersi açılmıyorsa veya çözülemez ders çakışması varsa (öğrenci ve danışman tarafından belgelenmek şartıyla) yalnızca şu 3 alternatif kabul edilir: (1) AP sınavından 5/5 (AP Calculus AB, BC, Chemistry, Physics 1, 2 veya C — başvuru son tarihine kadar alınmış olmalı), (2) IB sınavından 6 veya 7 (Math HL; Chemistry SL/HL; Physics SL/HL — Math SL kabul edilmez), (3) Schoolhouse.world sertifikası (AP/College Calculus BC, AP/College Chemistry, AP/College Physics 1 — başvuru son tarihinden itibaren 1 hafta içinde teslim). İngilizce dışındaki tüm transkript/belgeler orijinal dili + İngilizce çevirisiyle sunulmalıdır; notların ABD 4.0 sistemine dönüştürülmesi gerekmez."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_and_all_scores_must_be_reported",
+    "min_ap_count": "Zorunlu asgari AP sayısı yoktur (ancak okulda sunuluyorsa en zorlu ders yükü beklenir)",
+    "min_ap_scores": "Genel kabulde asgari AP skoru yoktur; ancak alınan TÜM AP ve IB sınav skorları (sonuç ne olursa olsun) Beaver Breakroom üzerinden beyan edilmek zorundadır. İstisnai lise ders ikamesinde (Calculus/Chemistry/Physics çakışması) 5/5 şarttır.",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur (ders yoksa ikame olarak AP 5/5)"],
+      "core_engineering": ["AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur (ders yoksa ikame olarak AP 5/5)"],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": ["AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur (1 yıl Biyoloji önerilir)"],
+      "molecular_compbio": ["AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur (1 yıl Biyoloji önerilir)"],
+      "medicine_health": [],
+      "econ_business_finance": ["AP zorunlu değildir; tüm Caltech öğrencileri ortak STEM Core aldığından 1 yıl lise Calculus + Fizik + Kimya zorunludur"],
+      "law_ir_politics": ["AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur"],
+      "psychology_cogsci": ["AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur"],
+      "humanities_arts_media": ["AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur"]
+    },
+    "excluded_ap_subjects": [
+      "AP skorları Caltech'te otomatik üniversite kredisi veya ders muafiyeti SAĞLAMAZ (istisnasız tüm çekirdek ders yerleştirmeleri Caltech'in kendi yaz sınavlarına bağlıdır)",
+      "Lise Calculus/Chemistry/Physics çakışma ikamesinde yalnızca AP Calculus AB, BC, AP Chemistry, AP Physics 1, 2 ve C (5/5) kabul edilir; Coursera/edX sertifikaları kabul edilmez"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "KRİTİK KURAL (catalog.caltech.edu/current/information-for-undergraduate-students/admission-to-the-first-year-class/): Caltech AP veya IB skorlarına OTOMATİK ÜNİVERSİTE KREDİSİ VERMEZ. AP/IB sınavları yalnızca başvuruda akademik hazırlığı ve (gerekliyse) lise Calculus/Fizik/Kimya ön koşul ikamesini kanıtlar. 1. sınıf çekirdek derslerine yerleştirme ve üst sınıftan başlama/ders geçme kararı tamamen Caltech'in kendi yaz sınavlarıyla verilir: (1) Tüm yeni öğrencilere zorunlu Foundations Assessments (Math, Chemistry, Physics — section yerleştirmesi ve eksikleri görmek için) ile Writing Placement Exam (erken Haziran, Wr 2 gerekliliğini belirler), (2) İsteğe bağlı departmental Advanced Placement / Placement Exams (Math Ma 1abc, Physics Ph 1abc, Chemistry Ch 1ab, Computer Science CS 1). Kredi onayı yalnızca bölüm öğretim üyelerinin kararıyla güz kaydında verilir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "ZORUNLU (TEST-REQUIRED)! Caltech 2024'te test-blind dönemini sonlandırıp Fall 2025 itibarıyla SAT veya ACT zorunluluğunu geri getirdi; Fall 2027 için de geçerlidir. İki sınav arasında tercih yoktur ve asgari kesme puanı (cut-off) yoktur. Caltech TÜM resmi oturumların beyanını ister ve SUPERSCORE uygular (yalnızca kayıt/matriculation aşamasında resmî skor gönderimi gerekir). ACT'de bileşik (composite) puan yerine alt skorlar değerlendirilir; ACT Science ve Writing İSTEĞE BAĞLIDIR. ÖZGÜN 'BUCKET SYSTEM' (Fall 2027): Komite üyeleri SAT 780–800 / ACT 35–36 aralığını yalnızca 'Bucket A', SAT 750–770 / ACT 33–34 aralığını yalnızca 'Bucket B' olarak görür (kesin sayı gizlenir); SAT <750 veya ACT <33 ('Bucket C') ise kesin sayı gösterilir. FY2025-26 CDS (Fall 2025 kayıtlı sınıf — %78 SAT, %22 ACT) orta %50 aralığı: SAT EBRW 760–780 (medyan 760) | SAT Math 790–800 (medyan 790) | ACT Composite 35–36 (medyan 35), ACT Math 35–36 (medyan 36), ACT English 35–36 (medyan 35). Son test teslim tarihleri (Fall 2027): QuestBridge 31 Ekim 2026 öncesi | REA 30 Kasım 2026 öncesi | RD 31 Aralık 2026 öncesi. SAT Subject Tests Ocak 2020'de kaldırılmıştır. Sınavın ülkede erişilemez/teknik olarak imkânsız olması durumunda başvuruda açıklama alanı verilir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Summer Foundations Assessments (Kabul SONRASI — Zorunlu Tanı)",
+        "modules_or_topics": "High school level Math (temel Calculus dahil), Physics ve Chemistry; Ma 1a ve Ch 1a şube/destek yerleşimini belirler",
+        "test_dates": "Kayıt öncesi yaz dönemi (Canvas Dashboard)",
+        "applies_to_programs": "Tüm kabul edilip kayıt yaptıran 1. sınıf lisans öğrencileri"
+      },
+      {
+        "exam_name": "Writing Placement Exam (Kabul SONRASI — Zorunlu)",
+        "modules_or_topics": "Akademik yazım değerlendirmesi (Wr 2 gerekliliğini belirler; ilk hafta sınıf içi doğrulama yazısıyla teyit edilir)",
+        "test_dates": "Erken Haziran (mazeret: güz dönemi başı öncesi)",
+        "applies_to_programs": "Tüm yeni lisans öğrencileri"
+      },
+      {
+        "exam_name": "Caltech Departmental Advanced Placement Exams (Kabul SONRASI — İsteğe Bağlı)",
+        "modules_or_topics": "Ma 1abc (Math), Ph 1abc (Physics), Ch 1ab (Chemistry), CS 1 (Computer Science) derslerinden muafiyet ve üst düzeye geçiş",
+        "test_dates": "Güz kaydı öncesi yaz dönemi",
+        "applies_to_programs": "İlgili temel çekirdek derslerden muaf olmak isteyen tüm yeni öğrenciler"
+      }
+    ],
+    "interview_required": "Geleneksel değerlendirmeli kabul mülakatı YOKTUR. Uluslararası adaylara önerilen (zorunlu olmayan) seçenek: InitialView konuşması ve yazım örneği (başvuru son tarihine kadar kaydedilmelidir; notlandırılmaz ve İngilizce yeterlik testi yerine geçmez). Portfolyo veya araştırma makalesi gönderen adaylar ayrıca InitialView tarafından sağlanan isteğe bağlı VIVA aracını kullanabilir."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Resmî Caltech eşikleri (sınav başvuru son tarihinden ÖNCE alınmalıdır): IELTS Academic toplam 7.0 ve her alt bant min 7.0 | TOEFL iBT (21 Ocak 2026 öncesi eski ölçek) toplam 100 ve her alt alan min 25 | TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği) toplam 5 ve her alt alan min 5 | Duolingo English Test (DET) toplam 130 ve her alt alan min 130. InitialView konuşması İngilizce yeterlik sınavı yerine geçmez.",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": null,
+    "notes": "İngilizce yeterlik testi; (1) ana diliniz İngilizceyse veya (2) lisenizin birincil eğitim dili İngilizceyse teknik olarak muafiyet kapsamındadır. ANCAK Caltech resmî uluslararası sayfası açıkça şu uyarıyı yapar: 'For non-Native English speakers where English is the primary language of instruction in your secondary school, Caltech strongly recommends an English Proficiency Exam score.' Bu nedenle İngilizce eğitim veren özel Türk liselerinden başvuran ana dili Türkçe adayların başvuru son tarihinden önce IELTS 7.0 (alt 7.0) / TOEFL yeni 5 (eski 100, alt 25) / DET 130 (alt 130) sunması kuvvetle önerilir."
+  },
+  "application_process": {
+    "portal": "Common App veya QuestBridge Application (tercih farkı yoktur) + başvuru sonrası Beaver Breakroom portalı (self-reported AP/IB skorları, ek materyaller, araştırma formu, portfolyo). Başvuru ücreti: $85 (iade edilmez; FY2025-26 CDS'de önceki döngü ücreti $75 olarak kayıtlıdır). Maddi ihtiyaç halinde uluslararası adaylar da Caltech Active Transport Pass (ATP) formu ile ücret muafiyeti talep edebilir; QuestBridge başvuruları ücretsizdir.",
+    "deadlines": [
+      { "round": "QuestBridge National College Match (Finalistler)", "date": "2 Kasım 2026 (Caltech ek materyalleri)", "note": "Bağlayıcı Match; yalnızca ABD'de lise okuyan adaylar (DACA/belgesiz dahil) başvurabilir; SAT/ACT 31 Ekim 2026 öncesi; ücretsiz" },
+      { "round": "Restrictive Early Action (REA) — Fall 2027", "date": "1 Kasım 2026", "note": "Bağlayıcı DEĞİL ancak KISITLAYICI: diğer ABD özel üniversitelerinde EA/ED yapılamaz (ABD dışı üniversiteler, bağlayıcı olmayan kamu okulları ör. UC, rolling, askeri akademiler ve zorunlu erken burs programları hariç!). Ek/zorunlu belgeler için 6 Kasım 2026'ya kadar süre; SAT/ACT 30 Kasım 2026 öncesi; sonuç Aralık ortası; defer edilirse ED II yapılabilir; yanıt 1 Mayıs 2027. Başvuru kararlarının çoğu RD'de verilir ve REA/RD kabul oranı farkı ihmal edilebilir düzeydedir (<%5)." },
+      { "round": "REA Uluslararası Finansal Yardım (CSS Profile)", "date": "15 Kasım 2026 (CSS Profile) / 15 Aralık 2026 (Öncelikli tamamlanma & Non-Tax Filer)", "note": "2025 vergi beyannamesi & Scholarship Data Form: 15 Temmuz 2027 (kayıt sonrası). CSS kodu: 4034" },
+      { "round": "Regular Decision (RD) — Fall 2027", "date": "4 Ocak 2027", "note": "Kabul tekliflerinin çoğunluğu bu turda verilir; ek/zorunlu belgeler için 10 Ocak 2027'ye kadar süre; SAT/ACT 31 Aralık 2026 öncesi; sonuç Mart ortası (admit/waitlist/deny); yanıt 1 Mayıs 2027" },
+      { "round": "RD Uluslararası Finansal Yardım (CSS Profile)", "date": "15 Şubat 2027 (CSS Profile) / 16 Mart 2027 (Öncelikli tamamlanma & Non-Tax Filer)", "note": "2025 vergi beyannamesi & Scholarship Data Form: 15 Temmuz 2027 (kayıt sonrası). CSS kodu: 4034" }
+    ],
+    "reference_letters_count": "2 zorunlu öğretmen tavsiye mektubu (son iki lise yılından tercih edilir) + okul danışmanı Secondary School Report: (1) 1 STEM öğretmeni (Calculus veya üzeri tercihli Matematik, Fizik, Kimya veya Biyoloji), (2) 1 Beşeri/Sosyal Bilimler öğretmeni (İngilizce, Tarih, Government veya Ekonomi — önemli yazım bileşeni olan dersten önerilir). Araştırma makalesi sunuluyorsa 3. olarak araştırma danışmanı/mentordan zorunlu ek mektup gerekir. (Ayrıca isteğe bağlı 1 ek öğretmen/koç/işveren mektubu gönderilebilir.)",
+    "essays_or_personal_statement": "Common App kişisel makalesine ek olarak Fall 2027 Caltech-Specific Questions: (1) Zorunlu STEM Akademik İlgi sorusu (150–200 kelime; bağlayıcı değil), (2) Scholarly Character — 2 seçenekten 1'i: Collaboration veya Process (max 200 kelime), (3) Scientific Drive — 3 seçenekten 2'si: Learning (rabbit hole), Pursuing veya Making (her biri max 200 kelime), (4) Fun Question (100–150 kelime; Caltech topluluğuna katkı), (5) İsteğe bağlı Academic Context kısa yanıtı. Caltech tüm Fall 2027 adaylarından etik yapay zekâ (ethical AI) yönergelerini onaylamasını ister; dosyaları doktoralı öğretim üyeleri okuduğu için teknik derinlikten kaçınılmaması özellikle teşvik edilir.",
+    "portfolio_or_maker_supplement": "İSTEĞE BAĞLI ama güçlü: Başvuru sonrası Beaver Breakroom üzerinden iki tür ek materyal yüklenebilir (ikisi birden de gönderilebilir): (1) STEM veya Non-STEM Portfolio (kodlama, robotik, ev yapımı icatlar/maker projeleri, şematik tasarımlar, model roket, posterler, AP Research/ToK makaleleri, kişisel defterler, sanat/müzik; 5 GB'a kadar medya, belge max 75 sayfa; grup projelerinde bireysel rol açıklanmalı), (2) Research Papers and Publications (üniversite/araştırma kuruluşunda kıdemli araştırmacıyla yürütülmüş ve yayımlanmış/gönderilmiş/hazırlık aşamasında makale — kabul edilenlerin ~%42'si sunar; tam makale/özet + araştırma açıklama formu + araştırma danışmanı ek tavsiye mektubu zorunlu; isteğe bağlı InitialView VIVA videosu). Sınıf/bağımsız araştırma veya yaz programı projeleri Research yerine Portfolio olarak yüklenir.",
+    "required_documents_checklist": [
+      "Common App (veya uygunsa QuestBridge) başvurusu + Fall 2027 Caltech-Specific Questions ve etik AI yönerge onayı",
+      "$85 iade edilmeyen başvuru ücreti veya Caltech Active Transport Pass (ATP) ücret muafiyeti (QuestBridge ücretsiz)",
+      "School Report (lise danışmanı/rehber öğretmen tarafından gönderilen okul profili ve bağlam belgesi)",
+      "Resmî lise transkriptleri (9–11. sınıflar; okul görevlisi tarafından gönderilir) + varsa lise sırasında alınan üniversite transkripti + İngilizce olmayan tüm belgeler için eksiksiz İngilizce çeviri (çeviri yoksa dosya İNCELENMEZ)",
+      "Mid-Year Report (12. sınıf 1. dönem notları hazır olur olmaz)",
+      "2 zorunlu öğretmen tavsiye mektubu (1 STEM + 1 Beşeri/Sosyal Bilimler)",
+      "SAT veya ACT skorları (tüm oturumlar; superscore yapılır; başvuru aşamasında self-report, kesin kayıtta resmî skor)",
+      "Alınmış tüm AP ve IB sınav skorları (Beaver Breakroom üzerinden self-report; sonuç ne olursa olsun tamamı beyan edilmeli)",
+      "İngilizce yeterlik testi skoru (IELTS 7.0 alt 7.0 / TOEFL yeni 5 alt 5 veya eski 100 alt 25 / DET 130 alt 130 — İngilizce eğitim veren lisede teknik muafiyet olsa da ana dili İngilizce olmayanlara kuvvetle önerilir)",
+      "Lisede Calculus/Fizik/Kimya dersi alınamadıysa: öğrenci + danışman çakışma beyanı ve AP 5/5 / IB 6-7 / Schoolhouse.world sertifikası kanıtı",
+      "Uluslararası finansal yardım isteniyorsa: başvuruda International Financial Aid Statement of Intent sorusunun onaylanması + CSS Profile (kod 4034) + Parents' Non-Tax Filer's Statement + (kayıt sonrası) 2025 vergi beyannamesi & Scholarship Data Form",
+      "İsteğe bağlı ek materyaller (Beaver Breakroom): STEM/Non-STEM Portfolio, Research Paper (+ danışman mektubu + form), InitialView konuşması ve/veya VIVA"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-27 resmî öğrenim ücreti (finaid.caltech.edu/costs ve FY2025-26 CDS G1): $68,574/yıl + zorunlu harçlar $2,655/yıl (yeni 1. sınıf öğrencilerde tek seferlik $600 Orientation Fee ile $3,255) = $71,229 (1. sınıf $71,829). ABD vatandaşı ve uluslararası öğrenciler için öğrenim ücreti aynıdır.",
+    "annual_tuition_eu": "Özel ABD üniversitesi; AB/ABD vatandaşlığı ayrımı olmaksızın tüm öğrenciler aynı öğrenim ücretini ($68,574/yıl) öder.",
+    "estimated_annual_living_cost": "2026-27 9 aylık tam zamanlı kampüs içi toplam bütçe (finaid.caltech.edu/costs): Konaklama $12,711 + Yemek $9,285 = $21,996 (Doğrudan toplam: $93,225 devam eden / $93,825 yeni 1. sınıf). Dolaylı tahmini giderler: Kitap/malzeme $1,428 + Kişisel giderler $3,969 = $5,397. Sağlık sigortası HARİÇ toplam COA: $98,622 (1. sınıf $99,222). İsteğe bağlı/muaf tutulabilir Caltech Student Health Insurance Plan (Anthem, 2026-27): $5,388/yıl ($1,796/dönem) — sigorta eklendiğinde toplam ~ $104,010 (1. sınıf ~$104,610). Not: Mali yardım alan öğrenciler sağlık sigortası ücretini ek hibe kapsamına aldırtabilir.",
+    "visa_blocked_account_or_proof": "F-1 öğrenci vizesi için I-20 belgesi düzenlenmesinde ilk yıl maliyetini karşılayacak finansal kaynak (aile beyanı / banka belgesi ve/veya Caltech mali yardım teklifi) kanıtlanır; güncel SEVIS I-901 ve vize ücreti detayları bu turda UNVERIFIED bırakılmıştır.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Caltech Need-Based Financial Aid (Institutional Grants & Named Scholarships)",
+        "coverage": "Kabul edilen ve mali yardım için başvuran uluslararası öğrencilerin belgelenmiş finansal ihtiyacının %100'ü karşılanır (öğrenim, barınma, yemek, kitap, harç ve kişisel giderler dahil; sağlık sigortası talep halinde hibeye eklenebilir). FY2025-26 CDS H6: 59 uluslararası lisans öğrencisine toplam $5,056,044 kurumsal yardım (ortalama $85,696/öğrenci!).",
+        "criteria": "ULUSLARARASI ADAYLAR İÇİN NEED-AWARE (ihtiyaç duyarlı) kabul uygulanır — sınırlı bütçe nedeniyle mali ihtiyaç kabul kararında faktör olabilir. KRİTİK KURAL: Yardım isteyen uluslararası aday MUTLAKA ilk yıl (first-year) başvurusunda başvurmalı ve beyan etmelidir; ilk yıl başvurmayan veya reddedilen öğrenciler (Kanada/Meksika istisnası hariç) sonraki yıllarda ASLA yardım talep edemez. Transfer/3-2 uluslararası öğrencilere mali yardım YOKTUR.",
+        "deadline": "REA: CSS Profile 15 Kasım 2026 (öncelik 15 Aralık 2026) | RD: CSS Profile 15 Şubat 2027 (öncelik 16 Mart 2027) — CSS kodu 4034"
+      },
+      {
+        "name": "QuestBridge National College Match Scholarship",
+        "coverage": "4 yıllık tam, kredisi olmayan (no-loan) burs ($325,000+ değerinde)",
+        "criteria": "Yalnızca ABD'de lise okuyan son sınıf öğrencileri (vatandaşlık dışı/DACA/belgesiz dahil; Türkiye'de lise okuyan T.C. vatandaşları için uygulanabilir değildir)",
+        "deadline": "Caltech ek materyalleri 2 Kasım 2026"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "Son derece güçlü (sınıf ~248 kişi, 3:1 öğrenci-öğretim üyesi oranı, %91 lisans araştırması!): B.S. Computer Science (CS), Information and Data Sciences (IDS) ve Applied & Computational Mathematics (ACM). 1. yıl sonunda bölüm beyan edilir; bölüm kontenjan kotası yoktur.",
+    "core_engineering": "Mühendislik devi: Electrical Engineering (EE), Mechanical Engineering (ME), Engineering & Applied Science (EAS), Materials Science (MS), Applied Physics (APh), Chemical Engineering (ChE) ve Environmental Science & Engineering (ESE). DİKKAT: Bağımsız Aerospace Engineering B.S. ana dalı YOKTUR — havacılık/uzay (NASA JPL / GALCIT bağlantılı) yalnızca ME/EAS yanında Aerospace Minor (Ae) olarak alınır. Robotics, Control & Dynamical Systems ve Structural Mechanics da yalnızca yan daldır (minor).",
+    "design_3d_modeling": "YOK — Caltech'te Mimarlık (Architecture), Endüstriyel/Ürün Tasarımı veya 3B Modelleme lisans programı YOKTUR. Yalnızca sınırlı bir yan dal (Visual Culture) ve Pasadena'daki ArtCenter College of Design ile ücretsiz öğrenim ücretli çapraz kayıt (cross-registration) imkânı vardır.",
+    "biomedical_bioeng": "Güçlü araştırma odaklı B.S. Bioengineering (BE) seçeneği (sentetik biyoloji, biyomoleküler mühendislik, biyomedikal cihazlar). Klinik hastane yerine temel bilim ve mühendislik odaklıdır.",
+    "molecular_compbio": "Dünya zirvesinde temel bilimler: Biology (Bi), Chemistry (Ch), Physics (Ph — QS Subject #7), Astrophysics (Ay — Keck/Palomar/LIGO), Mathematics (Ma) ve Geological & Planetary Sciences (GPS: Geology, Geobiology, Geochemistry, Geophysics, Planetary Science; NASA JPL bağlantılı).",
+    "medicine_health": "YOK — Caltech'te Tıp (MD), Diş Hekimliği, Eczacılık, Hemşirelik veya lisans Sağlık Bilimleri programı YOKTUR. Tıp hedefleyenler ABD'de lisans sonrası (grad-entry MD) yolu için Biology/Chemistry/Bioengineering okuyabilir.",
+    "econ_business_finance": "Küçük ama son derece kantitatif ve seçkin iki lisans seçeneği: Business, Economics, and Management (BEM) ve Economics (Ec). Ancak bu bölümleri seçenler de tüm Caltech STEM Core Curriculum (Ma 1, Ph 1, Ch 1, Bi 1, CS 1) derslerini almak zorundadır.",
+    "law_ir_politics": "Klasik Hukuk (LLB) ve Uluslararası İlişkiler lisansı YOKTUR. Yalnızca kantitatif/veri odaklı B.S. Political Science (PS) seçeneği mevcuttur (STEM Core zorunludur).",
+    "psychology_cogsci": "Klasik/klinik Psikoloji (Psychology) veya Bilişsel Bilim lisansı YOKTUR. En yakın seçenek hesaplamalı sinirbilim ve yapay zekâ kesişimindeki B.S. Computation and Neural Systems (CNS) ve Neurobiology yan dalıdır.",
+    "humanities_arts_media": "Klasik Güzel Sanatlar, Medya/Sinema veya Sahne Sanatları ana dalı YOKTUR. Beşeri bilimlerde yalnızca English (En), History (H), History & Philosophy of Science (HPS), Philosophy (Pi) ve özel tasarlanan ISP seçenekleri (hepsi B.S. derecesi ve STEM Core zorunluluğuyla!) ile Visual Culture yan dalı bulunur. Occidental College ve ArtCenter College of Design ile çapraz kayıt yapılabilir."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS 2026 dünya #10; olağanüstü yoğun araştırma ekosistemi: 971 lisans / 1.398 lisansüstü öğrenci, 323 profesör, 3:1 öğrenci-öğretim üyesi oranı, %91 lisans araştırma katılımı, NASA JPL / LIGO / Keck / Palomar erişimi ve 48-49 Nobel ödüllü mirası",
+      "Özgün ve öğrenci dostu SAT/ACT 'Bucket System'i: SAT 780–800 (ACT 35–36) Bucket A ve 750–770 (ACT 33–34) Bucket B olarak gruplanır; komite mükemmel 800 ile 780 arasında fark gözetmez",
+      "Tüm öğrencilerin ilk yıl ortak Core Curriculum alıp (ilk iki dönem Pass/Fail!) 1. yıl sonunda bölüm (option) seçmesi sayesinde bölüm kotası/kısıtlaması yoktur",
+      "Uluslararası kabul need-aware olsa da kabul edilen öğrencilerin belgelenmiş ihtiyacının %100'ü karşılanır (FY2025-26 CDS H6: 59 uluslararası öğrenci, ortalama $85,696 kurumsal burs!)",
+      "İsteğe bağlı ama etkili STEM/Maker Portfolio ve Research Paper yükleme sistemi (Beaver Breakroom) + REA'nın bağlayıcı olmaması ve ABD dışı üniversitelere erken başvuruya izin vermesi",
+      "Lise Calculus/Fizik/Kimya dersine erişim yoksa AP 5/5, IB 6-7 veya ücretsiz Schoolhouse.world sertifikası ile şeffaf ikame yolu"
+    ],
+    "risks_and_traps": [
+      "AŞIRI SEÇİCİLİK: Fall 2025 (FY2025-26 CDS) 11.285 başvuru → 428 kabul (%3,8 kabul oranı!) → 248 kayıt (%57,9 yield); Waitlist'ten 211 aday arasından yalnızca 1 kişi alındı!",
+      "GERİ GETİRİLEN TEST ZORUNLULUĞU & ÇOK YÜKSEK PROFİL: SAT veya ACT zorunludur; Fall 2025 kayıtlı sınıf orta %50 SAT Math 790–800, EBRW 760–780, ACT Composite 35–36",
+      "ULUSLARARASI FİNANSAL YARDIM TUZAĞI (KRİTİK!): Need-aware kabul uygulanır VE mali yardım MUTLAKA ilk yıl başvurusunda istenmelidir; ilk yıl başvurmayan veya reddedilen uluslararası öğrenciler sonraki yıllarda ASLA yardım isteyemez!",
+      "AP KREDİSİ YOK: Caltech AP/IB skorlarına otomatik üniversite kredisi vermez; alınan TÜM AP/IB skorları beyan edilmek zorundadır ve ders muafiyeti yalnızca Caltech'in yaz sınavlarıyla alınır",
+      "KISITLAYICI REA (1 KASIM): Caltech REA'ya başvurulursa diğer ABD özel üniversitelerinde EA/ED yapılamaz; ayrıca Caltech kabul kararlarının çoğunu RD'de verir ve REA/RD kabul oranı farkı ihmal edilebilir düzeydedir",
+      "AĞIR ORTAK STEM CORE: BEM, Ekonomi, Siyaset Bilimi, İngilizce, Tarih veya Felsefe seçseniz bile tüm Caltech öğrencileri çok zorlu kanıt temelli Ma 1, Ph 1, Ch 1, Bi 1 ve CS 1 derslerini almak zorundadır",
+      "EKSİK ALANLAR: Mimarlık/Endüstriyel Tasarım, Tıp (MD), Hukuk (LLB), klasik Psikoloji, Güzel Sanatlar/Medya ve bağımsız Aerospace Engineering B.S. ana dalı YOKTUR (Aerospace yalnızca minor)",
+      "İNGİLİZCE MUAFİYET UYARISI: İngilizce eğitim veren özel Türk liselerinde teknik muafiyet yazılı olsa da Caltech ana dili İngilizce olmayan adaylara resmi test (IELTS 7.0/7.0, TOEFL yeni 5/5 veya eski 100/25, DET 130/130) göndermesini kuvvetle önerir",
+      "MALİYET: 2026-27 sağlık sigortası hariç $98,622 (1. sınıf $99,222), sağlık sigortasıyla ~$104,610/yıl"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Caltech hedefleyen adaylar için L11–L12 stratejisi: (1) Caltech'in saf STEM ve ağır ortak Core kimliğini baştan kabullenin: Mimarlık/3B Tasarım, Tıp, Hukuk, klasik Psikoloji veya Güzel Sanatlar/Medya hedefliyorsanız bu alanlarda Caltech'te lisans ana dalı yoktur; Ekonomi/BEM/Siyaset/Beşeri Bilimler bile kanıt temelli Calculus, Fizik ve Kimya Core gerektirir. (2) Lise müfredatında 4 yıl Matematik (mümkünse AP Calculus BC — 1 yıl Calculus KESİN şart!), Fizik (tercihen AP Physics C) ve Kimya (AP Chemistry) omurgası kurun; 1 yıl Biyoloji ekleyin. Alınan TÜM AP/IB skorlarının beyanının zorunlu olduğunu ve AP skorlarının kredi yerine hazırlık kanıtı sayıldığını unutmayın. (3) SAT veya ACT'yi L11 sonu / L12 başında tamamlayın (hedef: Bucket A için SAT Math & EBRW 780–800 veya ACT 35–36; REA için 30 Kasım, RD için 31 Aralık 2026 öncesi!). (4) İngilizce eğitim veren özel Türk liselerinde teknik muafiyet bulunsa da ana dili İngilizce olmayanlara kuvvetle önerildiğinden başvuru son tarihinden önce IELTS 7.0 (her alt 7.0) / TOEFL yeni 5 (her alt 5; eski 100, alt 25) / DET 130 (alt 130) alın; ek olarak isteğe bağlı InitialView konuşması iletişim becerinizi güçlendirir. (5) Tavsiye mektuplarını 11–12. sınıftan 1 STEM (Calculus/Fizik/Kimya/Biyoloji) ve 1 yazım ağırlıklı Beşeri/Sosyal Bilim (İngilizce/Tarih/Ekonomi) öğretmeninden şimdiden planlayın. (6) İsteğe bağlı STEM/Maker Portfolio veya (üniversite laboratuvarı bağlantılı) araştırma makalesi Caltech makalelerinde ve Beaver Breakroom'da güçlü fark yaratır. (7) Finansal yardım gerekiyorsa need-aware etkisini ve 'ilk yılda başvurmazsanız bir daha hiç başvuramazsınız' kuralını göz önüne alın; REA (1 Kasım — ABD dışı erken başvurulara açıktır!) yerine kabul tekliflerinin çoğunun verildiği RD (4 Ocak) genellikle daha dengeli bir stratejidir."
+  },
+  "verification_gaps": [
+    "QS World University Rankings by Subject 2026 tekil alan sıralamaları (Computer Science, Engineering & Technology, Chemistry, Electrical/Mechanical Engineering vb.) TopUniversities etkileşimli tablosuna doğrudan erişilemediği için doğrulanamadı (yalnızca QS 2026 genel #10 ve Physics & Astronomy #7 doğrulandı).",
+    "2027-2028 akademik yılı kesin öğrenim ücreti ve COA rakamları henüz yayımlanmadığından resmî 2026-2027 verileri ($68,574 öğrenim, $93,225 doğrudan, $98,622 sigortasız toplam, $5,388 sağlık sigortası) esas alınmıştır.",
+    "FY2025-26 Common Data Set (cds_2026.pdf) H6 bölümünde uluslararası öğrencilere verilen ortalama yardım ($85,696) ve sayı (59) doğrulanmıştır; ancak uluslararası kabul oranı ve uluslararası başvuru/kabul sayıları C1/C2 tablolarında ayrı kırılım olarak yayımlanmadığından UNVERIFIED bırakılmıştır.",
+    "Caltech'in Türk vatandaşlarına özel F-1 vizesi / SEVIS I-901 ve I-20 mali belge ayrıntıları bu turda international.caltech.edu üzerinden ayrıca çekilmediğinden UNVERIFIED bırakılmıştır.",
+    "Caltech'in 'Caltech Commitment' kapsamındaki gelir eşiği (aile geliri <$100k no-loan / <$200k öğrenim ücretsiz) politikasının uluslararası öğrencilere yurt içi öğrencilerle birebir aynı otomatik eşikle uygulanıp uygulanmadığı resmî uluslararası finansal yardım sayfasında açıkça yazılmadığından UNVERIFIED bırakılmıştır (yalnızca belgelenmiş ihtiyacın %100'ünün karşılandığı doğrulanmıştır).",
+    "Caltech'in akademik gereksinimler sayfasında 'incoming fall 2026' ibaresi yer aldığından, Fall 2027 döngüsü için ders ikamesi (AP 5/5, IB 6-7, Schoolhouse.world) kurallarının güncellenip güncellenmediği başvuru öncesi yeniden kontrol edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.caltech.edu/about/at-a-glance",
+    "https://www.caltech.edu/research/jpl",
+    "https://finance.caltech.edu/resources/cds",
+    "https://finance.caltech.edu/documents/35127/cds_2026.pdf",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/application-requirements",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/academic-requirements-for-first-year-applicants",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests/standardized-testing-buckets",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/letters-of-recommendation",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/first-year-application-fee-and-waiver",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-application-essays",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-materials",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-materials/portfolio",
+    "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-materials/research-papers-and-publications",
+    "https://www.admissions.caltech.edu/apply/questbridge-applicants",
+    "https://www.admissions.caltech.edu/apply/what-we-look-for/how-we-review",
+    "https://www.admissions.caltech.edu/apply/what-we-look-for/class-profile",
+    "https://www.admissions.caltech.edu/why-caltech/academics/majors-minors",
+    "https://www.admissions.caltech.edu/why-caltech/academics/core-curriculum",
+    "https://www.admissions.caltech.edu/why-caltech/academics/first-year",
+    "https://www.admissions.caltech.edu/why-caltech/academics/cross-registration",
+    "https://www.admissions.caltech.edu/documents/6959/International_Financial_Aid_Statement_of_Intent.pdf",
+    "https://www.finaid.caltech.edu/costs",
+    "https://www.finaid.caltech.edu/applying/deadlines",
+    "https://www.finaid.caltech.edu/applying/international-students",
+    "https://www.finaid.caltech.edu/applying/how/newinternationalrea",
+    "https://www.finaid.caltech.edu/applying/how/newinternationalrd",
+    "https://www.finaid.caltech.edu/typesofaid/grants/caltech",
+    "https://www.finaid.caltech.edu/forms",
+    "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/admission-to-the-first-year-class/",
+    "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/aerospace-minor-ae/"
+  ],
+  "verified_date": "2026-12-21"
+}

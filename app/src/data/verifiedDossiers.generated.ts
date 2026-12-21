@@ -39664,6 +39664,1906 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://www.uzh.ch/en/studies/programs/bachelor/social_studies.html"
     ],
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_caltech",
+    "university_name": "California Institute of Technology (Caltech)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "caltech.edu",
+    "academic_year_checked": "2027-2028 girişi (Fall 2027 başvuru döngüsü; FY2025-26 Common Data Set ve 2026-27 maliyet verileriyle)",
+    "qs_2026_overall": "#10 dünya (QS World University Rankings 2026)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject kapsamında Physics & Astronomy dünya #7 olarak raporlanmıştır; diğer tekil QS 2026 alan sıralamaları (Computer Science, Engineering, Chemistry vb.) resmî TopUniversities tablosu doğrudan açılamadığı için bu turda UNVERIFIED bırakılmıştır.",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science",
+        "ucas_or_program_code": "CS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Doğrudan bölüm seçimiyle değil, Caltech'e genel kabulle girilir; tüm öğrenciler ilk yıl ortak Core Curriculum alır ve 1. yıl sonunda option (bölüm) seçer (sınıf büyüklüğü kurumsal olarak ~245-248 öğrenci/yıl ile sınırlıdır)",
+          "Lise ön koşulu: 4 yıl Matematik (1 yıl Calculus zorunlu) + 1 yıl Fizik + 1 yıl Kimya + 4 yıl İngilizce + 2 yıl Tarih/Sosyal Bilim (3+ yıl önerilir) + 1 yıl Biyoloji (önerilir)",
+          "B.S. Computer Science seçeneğinin yanı sıra CS minor (yan dal) da mevcuttur; CS 1 dersinden muafiyet yalnızca Caltech yaz placement sınavıyla verilir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/computer-science-option-and-minor-cs/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Information and Data Sciences",
+        "ucas_or_program_code": "IDS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "1. yıl sonunda seçilen EAS/CMS bölümü seçeneği; matematik, bilgi teorisi, istatistik ve hesaplamalı veri bilimi odağı",
+          "Genel Caltech lise ön koşulları (1 yıl Calculus + 1 yıl Fizik + 1 yıl Kimya) geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/information-and-data-sciences-ids/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Applied and Computational Mathematics",
+        "ucas_or_program_code": "ACM",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "1. yıl sonunda seçilen lisans seçeneği; sayısal analiz, optimizasyon, diferansiyel denklemler ve hesaplamalı bilimler odağı",
+          "Genel Caltech lise ön koşulları (1 yıl Calculus + 1 yıl Fizik + 1 yıl Kimya) geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/applied-and-computational-mathematics-acm/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Electrical Engineering",
+        "ucas_or_program_code": "EE",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "1. yıl sonunda seçilen lisans seçeneği; elektronik, sinyal işleme, fotonik, kontrol ve kuantum donanım alanlarını kapsar",
+          "Control and Dynamical Systems (CDS) ve Robotics yan dallarıyla (minor) desteklenebilir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/electrical-engineering-option-ee/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering",
+        "ucas_or_program_code": "ME",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "1. yıl sonunda seçilen lisans seçeneği; Caltech'te bağımsız Aerospace Engineering lisans ana dalı (major/option) YOKTUR — havacılık/uzay odağı için ME/EAS yanında yalnızca Aerospace Minor (Ae 105 abc + ikinci bir 100-düzeyi Ae ders dizisi, NASA JPL bağlantılı GALCIT bölümü) sunulur",
+          "Robotics Minor (ro) ve Structural Mechanics Minor (sm) ile birleştirilebilir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/mechanical-engineering-option-me/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Engineering and Applied Science",
+        "ucas_or_program_code": "EAS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Disiplinlerarası mühendislik seçeneği (kontrol, akışkanlar, robotik, yapısal mekanik, havacılık ve hesaplama kombinasyonlarına uygundur)",
+          "Aerospace Minor (https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/aerospace-minor-ae/) ile sıklıkla birlikte alınır"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/engineering-and-applied-science-option-eas/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Materials Science",
+        "ucas_or_program_code": "MS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "1. yıl sonunda seçilen lisans seçeneği; enerji malzemeleri, metal/seramik/polimer ve nanoteknoloji odağı",
+          "Genel Caltech lise ön koşulları (1 yıl Calculus + 1 yıl Fizik + 1 yıl Kimya) geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/materials-science-option-ms/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Applied Physics",
+        "ucas_or_program_code": "APh",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "1. yıl sonunda seçilen EAS bölümü seçeneği; kuantum mühendisliği, optik/fotonik, plazma ve katıhal fiziği odağı",
+          "Genel Caltech lise ön koşulları geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/applied-physics-aph/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Environmental Science and Engineering",
+        "ucas_or_program_code": "ESE",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "1. yıl sonunda seçilen lisans seçeneği; Chemistry ve Physics alt izleri (tracks) ile Environmental Science and Engineering yan dalı (minor) bulunur",
+          "Genel Caltech lise ön koşulları geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/environmental-science-and-engineering-option-and-minor-ese/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Chemical Engineering",
+        "ucas_or_program_code": "ChE",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Division of Chemistry and Chemical Engineering bünyesinde 1. yıl sonunda seçilen lisans seçeneği",
+          "Genel Caltech lise ön koşulları (özellikle 1 yıl Kimya ve 1 yıl Calculus) geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/chemical-engineering-option-che/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Bioengineering",
+        "ucas_or_program_code": "BE",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Division of Biology and Biological Engineering bünyesinde 1. yıl sonunda seçilen lisans seçeneği; sentetik biyoloji, biyomoleküler mühendislik ve biyomedikal cihazlar",
+          "Genel Caltech lise ön koşulları + 1 yıl Biyoloji önerilir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/bioengineering-option-be/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology",
+        "ucas_or_program_code": "Bi",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Moleküler biyoloji, hücre biyolojisi, genetik ve gelişim biyolojisi odağı; Caltech Core içinde Bi 1 zorunludur",
+          "1 yıl lise Biyolojisi önerilir; Calculus, Fizik ve Kimya zorunludur"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/biology-option-bi/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Chemistry",
+        "ucas_or_program_code": "Ch",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Major ve minor seçenekleri mevcuttur; Core Ch 1ab dersinden muafiyet yalnızca Caltech yaz advanced placement sınavıyla verilir",
+          "1 yıl lise Kimyası zorunludur"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/chemistry-option-and-minor-ch/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Physics",
+        "ucas_or_program_code": "Ph",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Division of Physics, Mathematics and Astronomy; Core Ph 1abc dersinden muafiyet yalnızca yaz Ph 1a/b/c placement sınavlarıyla mümkündür",
+          "1 yıl lise Fiziği ve 1 yıl Calculus zorunludur"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/physics-option-ph/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Astrophysics",
+        "ucas_or_program_code": "Ay",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Major ve minor seçenekleri mevcuttur; Keck, Palomar, Owens Valley ve LIGO gözlemevi ağına lisans araştırma erişimi",
+          "Genel Caltech lise ön koşulları geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/astrophysics-option-and-minor-ay/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Mathematics",
+        "ucas_or_program_code": "Ma",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Core Ma 1abc (kanıt temelli çok değişkenli kalkülüs ve lineer cebir) zorunludur; muafiyet yalnızca Caltech yaz advanced placement sınavıyla verilir",
+          "4 yıl lise Matematiği (1 yıl Calculus dahil) zorunludur"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/mathematics-option-ma/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Geological and Planetary Sciences",
+        "ucas_or_program_code": "GPS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Tek option altında 5 alt iz: Geology, Geobiology, Geochemistry, Geophysics ve Planetary Science (NASA JPL ve Seismological Laboratory bağlantılı)",
+          "Genel Caltech lise ön koşulları geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/geological-and-planetary-sciences-gps-geology-geobiology-geochemistry-geophysics-planetary-science/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Computation and Neural Systems",
+        "ucas_or_program_code": "CNS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Hesaplamalı sinirbilim, makine öğrenmesi, algı ve bilişsel/biyolojik sinir sistemleri odağı (Caltech'te klasik/klinik Psikoloji lisansı YOKTUR)",
+          "Alternatif olarak Neurobiology yan dalı (minor) alınabilir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/computation-and-neural-systems-option-cns/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business, Economics, and Management",
+        "ucas_or_program_code": "BEM",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Division of the Humanities and Social Sciences (HSS) altında kantitatif finans, ekonomi, strateji ve yönetim odağı; yine tüm Caltech STEM Core Curriculum dersleri (Ma 1, Ph 1, Ch 1, Bi 1, CS 1) ZORUNLUDUR",
+          "Genel Caltech lise ön koşulları (Calculus + Fizik + Kimya) geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/business-economics-and-management-option-bem/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics",
+        "ucas_or_program_code": "Ec",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Yüksek düzey matematiksel ve deneysel/ekonometrik ekonomi odağı; tüm Caltech STEM Core Curriculum zorunludur",
+          "Genel Caltech lise ön koşulları geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/economics-option-ec/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science",
+        "ucas_or_program_code": "PS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Kantitatif ve oyun kuramı/veri ağırlıklı siyaset bilimi seçeneği; tüm Caltech STEM Core Curriculum zorunludur (Caltech'te LLB / Hukuk veya klasik Uluslararası İlişkiler lisansı YOKTUR)",
+          "Genel Caltech lise ön koşulları geçerlidir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/political-science-option-ps/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "English",
+        "ucas_or_program_code": "En",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Major ve minor seçenekleri bulunur; Caltech'te HSS lisans öğrencileri de B.S. derecesi alır ve tüm STEM Core Curriculum derslerini tamamlamak zorundadır"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/english-option-and-minor-en/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History",
+        "ucas_or_program_code": "H",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Major ve minor seçenekleri bulunur; tüm STEM Core Curriculum dersleri zorunludur"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/history-option-and-minor-h/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History and Philosophy of Science",
+        "ucas_or_program_code": "HPS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Major ve minor seçenekleri bulunur; bilim tarihi ve bilim felsefesini STEM Core ile birleştirir"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/history-and-philosophy-of-science-option-and-minor-hps/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Philosophy",
+        "ucas_or_program_code": "Pi",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Major ve minor seçenekleri bulunur; mantık, etik ve epistemoloji dahil tüm STEM Core zorunludur"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/philosophy-option-and-minor-pi/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Interdisciplinary Studies Program (ISP)",
+        "ucas_or_program_code": "ISP",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Mevcut option'larda karşılanamayan özgün akademik hedefler için öğretim üyesi danışmanlığında öğrencinin kendi ders programını tasarladığı lisans seçeneği",
+          "Tüm Caltech STEM Core Curriculum dersleri zorunludur"
+        ],
+        "official_program_url": "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/interdisciplinary-studies-program-isp/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": "Sabit asgari not ortalaması yüzdesi veya GPA eşiği yayımlanmamıştır; bütüncül (holistic) değerlendirme uygulanır ve her başvuru kendi lisesinin bağlamında incelenir.",
+      "details": "Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk liseleri dahil) YKS veya hazırlık/foundation yılı gerekmeksizin doğrudan 1. sınıf lisans başvurusuna uygundur. Ancak resmî lise ön koşulları KESİNDİR: 4 yıl Matematik (1 yıl Calculus zorunlu!), 1 yıl Fizik, 1 yıl Kimya, 4 yıl İngilizce ve 2 yıl Tarih/Sosyal Bilimler (3+ yıl önerilir; 1 yıl Biyoloji önerilir). Lisede Calculus, Kimya veya Fizik dersi açılmıyorsa veya çözülemez ders çakışması varsa (öğrenci ve danışman tarafından belgelenmek şartıyla) yalnızca şu 3 alternatif kabul edilir: (1) AP sınavından 5/5 (AP Calculus AB, BC, Chemistry, Physics 1, 2 veya C — başvuru son tarihine kadar alınmış olmalı), (2) IB sınavından 6 veya 7 (Math HL; Chemistry SL/HL; Physics SL/HL — Math SL kabul edilmez), (3) Schoolhouse.world sertifikası (AP/College Calculus BC, AP/College Chemistry, AP/College Physics 1 — başvuru son tarihinden itibaren 1 hafta içinde teslim). İngilizce dışındaki tüm transkript/belgeler orijinal dili + İngilizce çevirisiyle sunulmalıdır; notların ABD 4.0 sistemine dönüştürülmesi gerekmez."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_and_all_scores_must_be_reported",
+      "min_ap_count": "Zorunlu asgari AP sayısı yoktur (ancak okulda sunuluyorsa en zorlu ders yükü beklenir)",
+      "min_ap_scores": "Genel kabulde asgari AP skoru yoktur; ancak alınan TÜM AP ve IB sınav skorları (sonuç ne olursa olsun) Beaver Breakroom üzerinden beyan edilmek zorundadır. İstisnai lise ders ikamesinde (Calculus/Chemistry/Physics çakışması) 5/5 şarttır.",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur (ders yoksa ikame olarak AP 5/5)"
+        ],
+        "core_engineering": [
+          "AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur (ders yoksa ikame olarak AP 5/5)"
+        ],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [
+          "AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur (1 yıl Biyoloji önerilir)"
+        ],
+        "molecular_compbio": [
+          "AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur (1 yıl Biyoloji önerilir)"
+        ],
+        "medicine_health": [],
+        "econ_business_finance": [
+          "AP zorunlu değildir; tüm Caltech öğrencileri ortak STEM Core aldığından 1 yıl lise Calculus + Fizik + Kimya zorunludur"
+        ],
+        "law_ir_politics": [
+          "AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur"
+        ],
+        "psychology_cogsci": [
+          "AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur"
+        ],
+        "humanities_arts_media": [
+          "AP zorunlu değildir; 1 yıl lise Calculus + Fizik + Kimya zorunludur"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP skorları Caltech'te otomatik üniversite kredisi veya ders muafiyeti SAĞLAMAZ (istisnasız tüm çekirdek ders yerleştirmeleri Caltech'in kendi yaz sınavlarına bağlıdır)",
+        "Lise Calculus/Chemistry/Physics çakışma ikamesinde yalnızca AP Calculus AB, BC, AP Chemistry, AP Physics 1, 2 ve C (5/5) kabul edilir; Coursera/edX sertifikaları kabul edilmez"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "KRİTİK KURAL (catalog.caltech.edu/current/information-for-undergraduate-students/admission-to-the-first-year-class/): Caltech AP veya IB skorlarına OTOMATİK ÜNİVERSİTE KREDİSİ VERMEZ. AP/IB sınavları yalnızca başvuruda akademik hazırlığı ve (gerekliyse) lise Calculus/Fizik/Kimya ön koşul ikamesini kanıtlar. 1. sınıf çekirdek derslerine yerleştirme ve üst sınıftan başlama/ders geçme kararı tamamen Caltech'in kendi yaz sınavlarıyla verilir: (1) Tüm yeni öğrencilere zorunlu Foundations Assessments (Math, Chemistry, Physics — section yerleştirmesi ve eksikleri görmek için) ile Writing Placement Exam (erken Haziran, Wr 2 gerekliliğini belirler), (2) İsteğe bağlı departmental Advanced Placement / Placement Exams (Math Ma 1abc, Physics Ph 1abc, Chemistry Ch 1ab, Computer Science CS 1). Kredi onayı yalnızca bölüm öğretim üyelerinin kararıyla güz kaydında verilir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "ZORUNLU (TEST-REQUIRED)! Caltech 2024'te test-blind dönemini sonlandırıp Fall 2025 itibarıyla SAT veya ACT zorunluluğunu geri getirdi; Fall 2027 için de geçerlidir. İki sınav arasında tercih yoktur ve asgari kesme puanı (cut-off) yoktur. Caltech TÜM resmi oturumların beyanını ister ve SUPERSCORE uygular (yalnızca kayıt/matriculation aşamasında resmî skor gönderimi gerekir). ACT'de bileşik (composite) puan yerine alt skorlar değerlendirilir; ACT Science ve Writing İSTEĞE BAĞLIDIR. ÖZGÜN 'BUCKET SYSTEM' (Fall 2027): Komite üyeleri SAT 780–800 / ACT 35–36 aralığını yalnızca 'Bucket A', SAT 750–770 / ACT 33–34 aralığını yalnızca 'Bucket B' olarak görür (kesin sayı gizlenir); SAT <750 veya ACT <33 ('Bucket C') ise kesin sayı gösterilir. FY2025-26 CDS (Fall 2025 kayıtlı sınıf — %78 SAT, %22 ACT) orta %50 aralığı: SAT EBRW 760–780 (medyan 760) | SAT Math 790–800 (medyan 790) | ACT Composite 35–36 (medyan 35), ACT Math 35–36 (medyan 36), ACT English 35–36 (medyan 35). Son test teslim tarihleri (Fall 2027): QuestBridge 31 Ekim 2026 öncesi | REA 30 Kasım 2026 öncesi | RD 31 Aralık 2026 öncesi. SAT Subject Tests Ocak 2020'de kaldırılmıştır. Sınavın ülkede erişilemez/teknik olarak imkânsız olması durumunda başvuruda açıklama alanı verilir.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Summer Foundations Assessments (Kabul SONRASI — Zorunlu Tanı)",
+          "modules_or_topics": "High school level Math (temel Calculus dahil), Physics ve Chemistry; Ma 1a ve Ch 1a şube/destek yerleşimini belirler",
+          "test_dates": "Kayıt öncesi yaz dönemi (Canvas Dashboard)",
+          "applies_to_programs": "Tüm kabul edilip kayıt yaptıran 1. sınıf lisans öğrencileri"
+        },
+        {
+          "exam_name": "Writing Placement Exam (Kabul SONRASI — Zorunlu)",
+          "modules_or_topics": "Akademik yazım değerlendirmesi (Wr 2 gerekliliğini belirler; ilk hafta sınıf içi doğrulama yazısıyla teyit edilir)",
+          "test_dates": "Erken Haziran (mazeret: güz dönemi başı öncesi)",
+          "applies_to_programs": "Tüm yeni lisans öğrencileri"
+        },
+        {
+          "exam_name": "Caltech Departmental Advanced Placement Exams (Kabul SONRASI — İsteğe Bağlı)",
+          "modules_or_topics": "Ma 1abc (Math), Ph 1abc (Physics), Ch 1ab (Chemistry), CS 1 (Computer Science) derslerinden muafiyet ve üst düzeye geçiş",
+          "test_dates": "Güz kaydı öncesi yaz dönemi",
+          "applies_to_programs": "İlgili temel çekirdek derslerden muaf olmak isteyen tüm yeni öğrenciler"
+        }
+      ],
+      "interview_required": "Geleneksel değerlendirmeli kabul mülakatı YOKTUR. Uluslararası adaylara önerilen (zorunlu olmayan) seçenek: InitialView konuşması ve yazım örneği (başvuru son tarihine kadar kaydedilmelidir; notlandırılmaz ve İngilizce yeterlik testi yerine geçmez). Portfolyo veya araştırma makalesi gönderen adaylar ayrıca InitialView tarafından sağlanan isteğe bağlı VIVA aracını kullanabilir."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Resmî Caltech eşikleri (sınav başvuru son tarihinden ÖNCE alınmalıdır): IELTS Academic toplam 7.0 ve her alt bant min 7.0 | TOEFL iBT (21 Ocak 2026 öncesi eski ölçek) toplam 100 ve her alt alan min 25 | TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği) toplam 5 ve her alt alan min 5 | Duolingo English Test (DET) toplam 130 ve her alt alan min 130. InitialView konuşması İngilizce yeterlik sınavı yerine geçmez.",
+      "rc_english_medium_waiver_accepted": true,
+      "local_language_requirement": null,
+      "notes": "İngilizce yeterlik testi; (1) ana diliniz İngilizceyse veya (2) lisenizin birincil eğitim dili İngilizceyse teknik olarak muafiyet kapsamındadır. ANCAK Caltech resmî uluslararası sayfası açıkça şu uyarıyı yapar: 'For non-Native English speakers where English is the primary language of instruction in your secondary school, Caltech strongly recommends an English Proficiency Exam score.' Bu nedenle İngilizce eğitim veren özel Türk liselerinden başvuran ana dili Türkçe adayların başvuru son tarihinden önce IELTS 7.0 (alt 7.0) / TOEFL yeni 5 (eski 100, alt 25) / DET 130 (alt 130) sunması kuvvetle önerilir."
+    },
+    "application_process": {
+      "portal": "Common App veya QuestBridge Application (tercih farkı yoktur) + başvuru sonrası Beaver Breakroom portalı (self-reported AP/IB skorları, ek materyaller, araştırma formu, portfolyo). Başvuru ücreti: $85 (iade edilmez; FY2025-26 CDS'de önceki döngü ücreti $75 olarak kayıtlıdır). Maddi ihtiyaç halinde uluslararası adaylar da Caltech Active Transport Pass (ATP) formu ile ücret muafiyeti talep edebilir; QuestBridge başvuruları ücretsizdir.",
+      "deadlines": [
+        {
+          "round": "QuestBridge National College Match (Finalistler)",
+          "date": "2 Kasım 2026 (Caltech ek materyalleri)",
+          "note": "Bağlayıcı Match; yalnızca ABD'de lise okuyan adaylar (DACA/belgesiz dahil) başvurabilir; SAT/ACT 31 Ekim 2026 öncesi; ücretsiz"
+        },
+        {
+          "round": "Restrictive Early Action (REA) — Fall 2027",
+          "date": "1 Kasım 2026",
+          "note": "Bağlayıcı DEĞİL ancak KISITLAYICI: diğer ABD özel üniversitelerinde EA/ED yapılamaz (ABD dışı üniversiteler, bağlayıcı olmayan kamu okulları ör. UC, rolling, askeri akademiler ve zorunlu erken burs programları hariç!). Ek/zorunlu belgeler için 6 Kasım 2026'ya kadar süre; SAT/ACT 30 Kasım 2026 öncesi; sonuç Aralık ortası; defer edilirse ED II yapılabilir; yanıt 1 Mayıs 2027. Başvuru kararlarının çoğu RD'de verilir ve REA/RD kabul oranı farkı ihmal edilebilir düzeydedir (<%5)."
+        },
+        {
+          "round": "REA Uluslararası Finansal Yardım (CSS Profile)",
+          "date": "15 Kasım 2026 (CSS Profile) / 15 Aralık 2026 (Öncelikli tamamlanma & Non-Tax Filer)",
+          "note": "2025 vergi beyannamesi & Scholarship Data Form: 15 Temmuz 2027 (kayıt sonrası). CSS kodu: 4034"
+        },
+        {
+          "round": "Regular Decision (RD) — Fall 2027",
+          "date": "4 Ocak 2027",
+          "note": "Kabul tekliflerinin çoğunluğu bu turda verilir; ek/zorunlu belgeler için 10 Ocak 2027'ye kadar süre; SAT/ACT 31 Aralık 2026 öncesi; sonuç Mart ortası (admit/waitlist/deny); yanıt 1 Mayıs 2027"
+        },
+        {
+          "round": "RD Uluslararası Finansal Yardım (CSS Profile)",
+          "date": "15 Şubat 2027 (CSS Profile) / 16 Mart 2027 (Öncelikli tamamlanma & Non-Tax Filer)",
+          "note": "2025 vergi beyannamesi & Scholarship Data Form: 15 Temmuz 2027 (kayıt sonrası). CSS kodu: 4034"
+        }
+      ],
+      "reference_letters_count": "2 zorunlu öğretmen tavsiye mektubu (son iki lise yılından tercih edilir) + okul danışmanı Secondary School Report: (1) 1 STEM öğretmeni (Calculus veya üzeri tercihli Matematik, Fizik, Kimya veya Biyoloji), (2) 1 Beşeri/Sosyal Bilimler öğretmeni (İngilizce, Tarih, Government veya Ekonomi — önemli yazım bileşeni olan dersten önerilir). Araştırma makalesi sunuluyorsa 3. olarak araştırma danışmanı/mentordan zorunlu ek mektup gerekir. (Ayrıca isteğe bağlı 1 ek öğretmen/koç/işveren mektubu gönderilebilir.)",
+      "essays_or_personal_statement": "Common App kişisel makalesine ek olarak Fall 2027 Caltech-Specific Questions: (1) Zorunlu STEM Akademik İlgi sorusu (150–200 kelime; bağlayıcı değil), (2) Scholarly Character — 2 seçenekten 1'i: Collaboration veya Process (max 200 kelime), (3) Scientific Drive — 3 seçenekten 2'si: Learning (rabbit hole), Pursuing veya Making (her biri max 200 kelime), (4) Fun Question (100–150 kelime; Caltech topluluğuna katkı), (5) İsteğe bağlı Academic Context kısa yanıtı. Caltech tüm Fall 2027 adaylarından etik yapay zekâ (ethical AI) yönergelerini onaylamasını ister; dosyaları doktoralı öğretim üyeleri okuduğu için teknik derinlikten kaçınılmaması özellikle teşvik edilir.",
+      "portfolio_or_maker_supplement": "İSTEĞE BAĞLI ama güçlü: Başvuru sonrası Beaver Breakroom üzerinden iki tür ek materyal yüklenebilir (ikisi birden de gönderilebilir): (1) STEM veya Non-STEM Portfolio (kodlama, robotik, ev yapımı icatlar/maker projeleri, şematik tasarımlar, model roket, posterler, AP Research/ToK makaleleri, kişisel defterler, sanat/müzik; 5 GB'a kadar medya, belge max 75 sayfa; grup projelerinde bireysel rol açıklanmalı), (2) Research Papers and Publications (üniversite/araştırma kuruluşunda kıdemli araştırmacıyla yürütülmüş ve yayımlanmış/gönderilmiş/hazırlık aşamasında makale — kabul edilenlerin ~%42'si sunar; tam makale/özet + araştırma açıklama formu + araştırma danışmanı ek tavsiye mektubu zorunlu; isteğe bağlı InitialView VIVA videosu). Sınıf/bağımsız araştırma veya yaz programı projeleri Research yerine Portfolio olarak yüklenir.",
+      "required_documents_checklist": [
+        "Common App (veya uygunsa QuestBridge) başvurusu + Fall 2027 Caltech-Specific Questions ve etik AI yönerge onayı",
+        "$85 iade edilmeyen başvuru ücreti veya Caltech Active Transport Pass (ATP) ücret muafiyeti (QuestBridge ücretsiz)",
+        "School Report (lise danışmanı/rehber öğretmen tarafından gönderilen okul profili ve bağlam belgesi)",
+        "Resmî lise transkriptleri (9–11. sınıflar; okul görevlisi tarafından gönderilir) + varsa lise sırasında alınan üniversite transkripti + İngilizce olmayan tüm belgeler için eksiksiz İngilizce çeviri (çeviri yoksa dosya İNCELENMEZ)",
+        "Mid-Year Report (12. sınıf 1. dönem notları hazır olur olmaz)",
+        "2 zorunlu öğretmen tavsiye mektubu (1 STEM + 1 Beşeri/Sosyal Bilimler)",
+        "SAT veya ACT skorları (tüm oturumlar; superscore yapılır; başvuru aşamasında self-report, kesin kayıtta resmî skor)",
+        "Alınmış tüm AP ve IB sınav skorları (Beaver Breakroom üzerinden self-report; sonuç ne olursa olsun tamamı beyan edilmeli)",
+        "İngilizce yeterlik testi skoru (IELTS 7.0 alt 7.0 / TOEFL yeni 5 alt 5 veya eski 100 alt 25 / DET 130 alt 130 — İngilizce eğitim veren lisede teknik muafiyet olsa da ana dili İngilizce olmayanlara kuvvetle önerilir)",
+        "Lisede Calculus/Fizik/Kimya dersi alınamadıysa: öğrenci + danışman çakışma beyanı ve AP 5/5 / IB 6-7 / Schoolhouse.world sertifikası kanıtı",
+        "Uluslararası finansal yardım isteniyorsa: başvuruda International Financial Aid Statement of Intent sorusunun onaylanması + CSS Profile (kod 4034) + Parents' Non-Tax Filer's Statement + (kayıt sonrası) 2025 vergi beyannamesi & Scholarship Data Form",
+        "İsteğe bağlı ek materyaller (Beaver Breakroom): STEM/Non-STEM Portfolio, Research Paper (+ danışman mektubu + form), InitialView konuşması ve/veya VIVA"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-27 resmî öğrenim ücreti (finaid.caltech.edu/costs ve FY2025-26 CDS G1): $68,574/yıl + zorunlu harçlar $2,655/yıl (yeni 1. sınıf öğrencilerde tek seferlik $600 Orientation Fee ile $3,255) = $71,229 (1. sınıf $71,829). ABD vatandaşı ve uluslararası öğrenciler için öğrenim ücreti aynıdır.",
+      "annual_tuition_eu": "Özel ABD üniversitesi; AB/ABD vatandaşlığı ayrımı olmaksızın tüm öğrenciler aynı öğrenim ücretini ($68,574/yıl) öder.",
+      "estimated_annual_living_cost": "2026-27 9 aylık tam zamanlı kampüs içi toplam bütçe (finaid.caltech.edu/costs): Konaklama $12,711 + Yemek $9,285 = $21,996 (Doğrudan toplam: $93,225 devam eden / $93,825 yeni 1. sınıf). Dolaylı tahmini giderler: Kitap/malzeme $1,428 + Kişisel giderler $3,969 = $5,397. Sağlık sigortası HARİÇ toplam COA: $98,622 (1. sınıf $99,222). İsteğe bağlı/muaf tutulabilir Caltech Student Health Insurance Plan (Anthem, 2026-27): $5,388/yıl ($1,796/dönem) — sigorta eklendiğinde toplam ~ $104,010 (1. sınıf ~$104,610). Not: Mali yardım alan öğrenciler sağlık sigortası ücretini ek hibe kapsamına aldırtabilir.",
+      "visa_blocked_account_or_proof": "F-1 öğrenci vizesi için I-20 belgesi düzenlenmesinde ilk yıl maliyetini karşılayacak finansal kaynak (aile beyanı / banka belgesi ve/veya Caltech mali yardım teklifi) kanıtlanır; güncel SEVIS I-901 ve vize ücreti detayları bu turda UNVERIFIED bırakılmıştır.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Caltech Need-Based Financial Aid (Institutional Grants & Named Scholarships)",
+          "coverage": "Kabul edilen ve mali yardım için başvuran uluslararası öğrencilerin belgelenmiş finansal ihtiyacının %100'ü karşılanır (öğrenim, barınma, yemek, kitap, harç ve kişisel giderler dahil; sağlık sigortası talep halinde hibeye eklenebilir). FY2025-26 CDS H6: 59 uluslararası lisans öğrencisine toplam $5,056,044 kurumsal yardım (ortalama $85,696/öğrenci!).",
+          "criteria": "ULUSLARARASI ADAYLAR İÇİN NEED-AWARE (ihtiyaç duyarlı) kabul uygulanır — sınırlı bütçe nedeniyle mali ihtiyaç kabul kararında faktör olabilir. KRİTİK KURAL: Yardım isteyen uluslararası aday MUTLAKA ilk yıl (first-year) başvurusunda başvurmalı ve beyan etmelidir; ilk yıl başvurmayan veya reddedilen öğrenciler (Kanada/Meksika istisnası hariç) sonraki yıllarda ASLA yardım talep edemez. Transfer/3-2 uluslararası öğrencilere mali yardım YOKTUR.",
+          "deadline": "REA: CSS Profile 15 Kasım 2026 (öncelik 15 Aralık 2026) | RD: CSS Profile 15 Şubat 2027 (öncelik 16 Mart 2027) — CSS kodu 4034"
+        },
+        {
+          "name": "QuestBridge National College Match Scholarship",
+          "coverage": "4 yıllık tam, kredisi olmayan (no-loan) burs ($325,000+ değerinde)",
+          "criteria": "Yalnızca ABD'de lise okuyan son sınıf öğrencileri (vatandaşlık dışı/DACA/belgesiz dahil; Türkiye'de lise okuyan T.C. vatandaşları için uygulanabilir değildir)",
+          "deadline": "Caltech ek materyalleri 2 Kasım 2026"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": null,
+    "fit_by_field": {
+      "cs_software": "Son derece güçlü (sınıf ~248 kişi, 3:1 öğrenci-öğretim üyesi oranı, %91 lisans araştırması!): B.S. Computer Science (CS), Information and Data Sciences (IDS) ve Applied & Computational Mathematics (ACM). 1. yıl sonunda bölüm beyan edilir; bölüm kontenjan kotası yoktur.",
+      "core_engineering": "Mühendislik devi: Electrical Engineering (EE), Mechanical Engineering (ME), Engineering & Applied Science (EAS), Materials Science (MS), Applied Physics (APh), Chemical Engineering (ChE) ve Environmental Science & Engineering (ESE). DİKKAT: Bağımsız Aerospace Engineering B.S. ana dalı YOKTUR — havacılık/uzay (NASA JPL / GALCIT bağlantılı) yalnızca ME/EAS yanında Aerospace Minor (Ae) olarak alınır. Robotics, Control & Dynamical Systems ve Structural Mechanics da yalnızca yan daldır (minor).",
+      "design_3d_modeling": "YOK — Caltech'te Mimarlık (Architecture), Endüstriyel/Ürün Tasarımı veya 3B Modelleme lisans programı YOKTUR. Yalnızca sınırlı bir yan dal (Visual Culture) ve Pasadena'daki ArtCenter College of Design ile ücretsiz öğrenim ücretli çapraz kayıt (cross-registration) imkânı vardır.",
+      "biomedical_bioeng": "Güçlü araştırma odaklı B.S. Bioengineering (BE) seçeneği (sentetik biyoloji, biyomoleküler mühendislik, biyomedikal cihazlar). Klinik hastane yerine temel bilim ve mühendislik odaklıdır.",
+      "molecular_compbio": "Dünya zirvesinde temel bilimler: Biology (Bi), Chemistry (Ch), Physics (Ph — QS Subject #7), Astrophysics (Ay — Keck/Palomar/LIGO), Mathematics (Ma) ve Geological & Planetary Sciences (GPS: Geology, Geobiology, Geochemistry, Geophysics, Planetary Science; NASA JPL bağlantılı).",
+      "medicine_health": "YOK — Caltech'te Tıp (MD), Diş Hekimliği, Eczacılık, Hemşirelik veya lisans Sağlık Bilimleri programı YOKTUR. Tıp hedefleyenler ABD'de lisans sonrası (grad-entry MD) yolu için Biology/Chemistry/Bioengineering okuyabilir.",
+      "econ_business_finance": "Küçük ama son derece kantitatif ve seçkin iki lisans seçeneği: Business, Economics, and Management (BEM) ve Economics (Ec). Ancak bu bölümleri seçenler de tüm Caltech STEM Core Curriculum (Ma 1, Ph 1, Ch 1, Bi 1, CS 1) derslerini almak zorundadır.",
+      "law_ir_politics": "Klasik Hukuk (LLB) ve Uluslararası İlişkiler lisansı YOKTUR. Yalnızca kantitatif/veri odaklı B.S. Political Science (PS) seçeneği mevcuttur (STEM Core zorunludur).",
+      "psychology_cogsci": "Klasik/klinik Psikoloji (Psychology) veya Bilişsel Bilim lisansı YOKTUR. En yakın seçenek hesaplamalı sinirbilim ve yapay zekâ kesişimindeki B.S. Computation and Neural Systems (CNS) ve Neurobiology yan dalıdır.",
+      "humanities_arts_media": "Klasik Güzel Sanatlar, Medya/Sinema veya Sahne Sanatları ana dalı YOKTUR. Beşeri bilimlerde yalnızca English (En), History (H), History & Philosophy of Science (HPS), Philosophy (Pi) ve özel tasarlanan ISP seçenekleri (hepsi B.S. derecesi ve STEM Core zorunluluğuyla!) ile Visual Culture yan dalı bulunur. Occidental College ve ArtCenter College of Design ile çapraz kayıt yapılabilir."
+    },
+    "general_notes": {
+      "advantages": [
+        "QS 2026 dünya #10; olağanüstü yoğun araştırma ekosistemi: 971 lisans / 1.398 lisansüstü öğrenci, 323 profesör, 3:1 öğrenci-öğretim üyesi oranı, %91 lisans araştırma katılımı, NASA JPL / LIGO / Keck / Palomar erişimi ve 48-49 Nobel ödüllü mirası",
+        "Özgün ve öğrenci dostu SAT/ACT 'Bucket System'i: SAT 780–800 (ACT 35–36) Bucket A ve 750–770 (ACT 33–34) Bucket B olarak gruplanır; komite mükemmel 800 ile 780 arasında fark gözetmez",
+        "Tüm öğrencilerin ilk yıl ortak Core Curriculum alıp (ilk iki dönem Pass/Fail!) 1. yıl sonunda bölüm (option) seçmesi sayesinde bölüm kotası/kısıtlaması yoktur",
+        "Uluslararası kabul need-aware olsa da kabul edilen öğrencilerin belgelenmiş ihtiyacının %100'ü karşılanır (FY2025-26 CDS H6: 59 uluslararası öğrenci, ortalama $85,696 kurumsal burs!)",
+        "İsteğe bağlı ama etkili STEM/Maker Portfolio ve Research Paper yükleme sistemi (Beaver Breakroom) + REA'nın bağlayıcı olmaması ve ABD dışı üniversitelere erken başvuruya izin vermesi",
+        "Lise Calculus/Fizik/Kimya dersine erişim yoksa AP 5/5, IB 6-7 veya ücretsiz Schoolhouse.world sertifikası ile şeffaf ikame yolu"
+      ],
+      "risks_and_traps": [
+        "AŞIRI SEÇİCİLİK: Fall 2025 (FY2025-26 CDS) 11.285 başvuru → 428 kabul (%3,8 kabul oranı!) → 248 kayıt (%57,9 yield); Waitlist'ten 211 aday arasından yalnızca 1 kişi alındı!",
+        "GERİ GETİRİLEN TEST ZORUNLULUĞU & ÇOK YÜKSEK PROFİL: SAT veya ACT zorunludur; Fall 2025 kayıtlı sınıf orta %50 SAT Math 790–800, EBRW 760–780, ACT Composite 35–36",
+        "ULUSLARARASI FİNANSAL YARDIM TUZAĞI (KRİTİK!): Need-aware kabul uygulanır VE mali yardım MUTLAKA ilk yıl başvurusunda istenmelidir; ilk yıl başvurmayan veya reddedilen uluslararası öğrenciler sonraki yıllarda ASLA yardım isteyemez!",
+        "AP KREDİSİ YOK: Caltech AP/IB skorlarına otomatik üniversite kredisi vermez; alınan TÜM AP/IB skorları beyan edilmek zorundadır ve ders muafiyeti yalnızca Caltech'in yaz sınavlarıyla alınır",
+        "KISITLAYICI REA (1 KASIM): Caltech REA'ya başvurulursa diğer ABD özel üniversitelerinde EA/ED yapılamaz; ayrıca Caltech kabul kararlarının çoğunu RD'de verir ve REA/RD kabul oranı farkı ihmal edilebilir düzeydedir",
+        "AĞIR ORTAK STEM CORE: BEM, Ekonomi, Siyaset Bilimi, İngilizce, Tarih veya Felsefe seçseniz bile tüm Caltech öğrencileri çok zorlu kanıt temelli Ma 1, Ph 1, Ch 1, Bi 1 ve CS 1 derslerini almak zorundadır",
+        "EKSİK ALANLAR: Mimarlık/Endüstriyel Tasarım, Tıp (MD), Hukuk (LLB), klasik Psikoloji, Güzel Sanatlar/Medya ve bağımsız Aerospace Engineering B.S. ana dalı YOKTUR (Aerospace yalnızca minor)",
+        "İNGİLİZCE MUAFİYET UYARISI: İngilizce eğitim veren özel Türk liselerinde teknik muafiyet yazılı olsa da Caltech ana dili İngilizce olmayan adaylara resmi test (IELTS 7.0/7.0, TOEFL yeni 5/5 veya eski 100/25, DET 130/130) göndermesini kuvvetle önerir",
+        "MALİYET: 2026-27 sağlık sigortası hariç $98,622 (1. sınıf $99,222), sağlık sigortasıyla ~$104,610/yıl"
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre Caltech hedefleyen adaylar için L11–L12 stratejisi: (1) Caltech'in saf STEM ve ağır ortak Core kimliğini baştan kabullenin: Mimarlık/3B Tasarım, Tıp, Hukuk, klasik Psikoloji veya Güzel Sanatlar/Medya hedefliyorsanız bu alanlarda Caltech'te lisans ana dalı yoktur; Ekonomi/BEM/Siyaset/Beşeri Bilimler bile kanıt temelli Calculus, Fizik ve Kimya Core gerektirir. (2) Lise müfredatında 4 yıl Matematik (mümkünse AP Calculus BC — 1 yıl Calculus KESİN şart!), Fizik (tercihen AP Physics C) ve Kimya (AP Chemistry) omurgası kurun; 1 yıl Biyoloji ekleyin. Alınan TÜM AP/IB skorlarının beyanının zorunlu olduğunu ve AP skorlarının kredi yerine hazırlık kanıtı sayıldığını unutmayın. (3) SAT veya ACT'yi L11 sonu / L12 başında tamamlayın (hedef: Bucket A için SAT Math & EBRW 780–800 veya ACT 35–36; REA için 30 Kasım, RD için 31 Aralık 2026 öncesi!). (4) İngilizce eğitim veren özel Türk liselerinde teknik muafiyet bulunsa da ana dili İngilizce olmayanlara kuvvetle önerildiğinden başvuru son tarihinden önce IELTS 7.0 (her alt 7.0) / TOEFL yeni 5 (her alt 5; eski 100, alt 25) / DET 130 (alt 130) alın; ek olarak isteğe bağlı InitialView konuşması iletişim becerinizi güçlendirir. (5) Tavsiye mektuplarını 11–12. sınıftan 1 STEM (Calculus/Fizik/Kimya/Biyoloji) ve 1 yazım ağırlıklı Beşeri/Sosyal Bilim (İngilizce/Tarih/Ekonomi) öğretmeninden şimdiden planlayın. (6) İsteğe bağlı STEM/Maker Portfolio veya (üniversite laboratuvarı bağlantılı) araştırma makalesi Caltech makalelerinde ve Beaver Breakroom'da güçlü fark yaratır. (7) Finansal yardım gerekiyorsa need-aware etkisini ve 'ilk yılda başvurmazsanız bir daha hiç başvuramazsınız' kuralını göz önüne alın; REA (1 Kasım — ABD dışı erken başvurulara açıktır!) yerine kabul tekliflerinin çoğunun verildiği RD (4 Ocak) genellikle daha dengeli bir stratejidir."
+    },
+    "verification_gaps": [
+      "QS World University Rankings by Subject 2026 tekil alan sıralamaları (Computer Science, Engineering & Technology, Chemistry, Electrical/Mechanical Engineering vb.) TopUniversities etkileşimli tablosuna doğrudan erişilemediği için doğrulanamadı (yalnızca QS 2026 genel #10 ve Physics & Astronomy #7 doğrulandı).",
+      "2027-2028 akademik yılı kesin öğrenim ücreti ve COA rakamları henüz yayımlanmadığından resmî 2026-2027 verileri ($68,574 öğrenim, $93,225 doğrudan, $98,622 sigortasız toplam, $5,388 sağlık sigortası) esas alınmıştır.",
+      "FY2025-26 Common Data Set (cds_2026.pdf) H6 bölümünde uluslararası öğrencilere verilen ortalama yardım ($85,696) ve sayı (59) doğrulanmıştır; ancak uluslararası kabul oranı ve uluslararası başvuru/kabul sayıları C1/C2 tablolarında ayrı kırılım olarak yayımlanmadığından UNVERIFIED bırakılmıştır.",
+      "Caltech'in Türk vatandaşlarına özel F-1 vizesi / SEVIS I-901 ve I-20 mali belge ayrıntıları bu turda international.caltech.edu üzerinden ayrıca çekilmediğinden UNVERIFIED bırakılmıştır.",
+      "Caltech'in 'Caltech Commitment' kapsamındaki gelir eşiği (aile geliri <$100k no-loan / <$200k öğrenim ücretsiz) politikasının uluslararası öğrencilere yurt içi öğrencilerle birebir aynı otomatik eşikle uygulanıp uygulanmadığı resmî uluslararası finansal yardım sayfasında açıkça yazılmadığından UNVERIFIED bırakılmıştır (yalnızca belgelenmiş ihtiyacın %100'ünün karşılandığı doğrulanmıştır).",
+      "Caltech'in akademik gereksinimler sayfasında 'incoming fall 2026' ibaresi yer aldığından, Fall 2027 döngüsü için ders ikamesi (AP 5/5, IB 6-7, Schoolhouse.world) kurallarının güncellenip güncellenmediği başvuru öncesi yeniden kontrol edilmelidir."
+    ],
+    "source_urls": [
+      "https://www.caltech.edu/about/at-a-glance",
+      "https://www.caltech.edu/research/jpl",
+      "https://finance.caltech.edu/resources/cds",
+      "https://finance.caltech.edu/documents/35127/cds_2026.pdf",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/application-requirements",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/academic-requirements-for-first-year-applicants",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests/standardized-testing-buckets",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/letters-of-recommendation",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/first-year-application-fee-and-waiver",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-application-essays",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-materials",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-materials/portfolio",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/supplemental-materials/research-papers-and-publications",
+      "https://www.admissions.caltech.edu/apply/questbridge-applicants",
+      "https://www.admissions.caltech.edu/apply/what-we-look-for/how-we-review",
+      "https://www.admissions.caltech.edu/apply/what-we-look-for/class-profile",
+      "https://www.admissions.caltech.edu/why-caltech/academics/majors-minors",
+      "https://www.admissions.caltech.edu/why-caltech/academics/core-curriculum",
+      "https://www.admissions.caltech.edu/why-caltech/academics/first-year",
+      "https://www.admissions.caltech.edu/why-caltech/academics/cross-registration",
+      "https://www.admissions.caltech.edu/documents/6959/International_Financial_Aid_Statement_of_Intent.pdf",
+      "https://www.finaid.caltech.edu/costs",
+      "https://www.finaid.caltech.edu/applying/deadlines",
+      "https://www.finaid.caltech.edu/applying/international-students",
+      "https://www.finaid.caltech.edu/applying/how/newinternationalrea",
+      "https://www.finaid.caltech.edu/applying/how/newinternationalrd",
+      "https://www.finaid.caltech.edu/typesofaid/grants/caltech",
+      "https://www.finaid.caltech.edu/forms",
+      "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/admission-to-the-first-year-class/",
+      "https://www.catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/aerospace-minor-ae/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_umich",
+    "university_name": "University of Michigan, Ann Arbor (U-M / UMich)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "umich.edu",
+    "academic_year_checked": "2026-2027 akademik yılı (Fall 2026 / Fall 2027 ilk yıl başvuru döngüsü; 2025-2026 CDS verileriyle)",
+    "qs_2026_overall": "#45 dünya (QS World University Rankings 2026 — ikincil kaynak/QS verisi üzerinden; resmî umich.edu sayfasında doğrudan duyuru doğrulaması verification_gaps içinde not edilmiştir)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (QS/ikincil özetler): Psychology #14 dünya, Mechanical, Aeronautical & Manufacturing Engineering #21 (tied; skor 82.9), Economics & Econometrics #30, Engineering & Technology (genel) #49 (skor 79.3), Computer Science & Information Systems #52 (tied; skor 72.5), Data Science & Artificial Intelligence #51–100 bandı.",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (CoE — B.S.E. / LSA — B.S.)",
+        "ucas_or_program_code": "CS-Eng / CS-LSA",
+        "degree_type": "B.S.E. (Engineering) / B.S. (LSA)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "KRİTİK GÜNCELLEME: Fall 2023'ten beri uygulanan 'CS Advance Selection' (başvuru anında ayrı CS seçimi) politikası hem College of Engineering (CoE) hem de LSA'da KALDIRILMIŞTIR (artan öğretim kapasitesi ve dengelenen talep nedeniyle).",
+          "CoE veya LSA'ya kabul edilen öğrenciler, standart ön-koşul derslerini ve not şartlarını tamamladıktan sonra CS bölümünü serbestçe beyan (declare) edebilirler.",
+          "CoE öğrencileri 1. sınıfa undeclared (bölümsüz) girer ve genellikle 3. döneme kadar bölüm beyan eder; LSA ve CoE CS çekirdek dersleri ortaktır (EECS 180/183, 280, 281 vb.).",
+          "AP Computer Science A (5 puan): 4 kredi EECS 180 verir ve doğrudan EECS 280'e yerleştirir; AP Calculus BC (5 puan): Math 120 + 121 (8 kredi)."
+        ],
+        "official_program_url": "https://cse.engin.umich.edu/academics/undergraduate/computer-science-lsa-vs-computer-science-eng/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering (CoE) — EECS bölümü; 1. sınıfa undeclared giriş, ön-koşul dersleri sonrası beyan.",
+          "Donanım + yazılım odaklı mühendislik çekirdeği; CS Advance Selection'a hiç tabi olmamıştır.",
+          "Güçlü lise matematik (AP Calculus BC) ve fizik (AP Physics C: Mechanics & E&M) hazırlığı önerilir."
+        ],
+        "official_program_url": "https://bulletin.engin.umich.edu/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Data Science (CoE — B.S.E. / LSA — B.S.)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E. (Engineering) / B.S. (LSA)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "LSA (Department of Statistics ortaklığıyla) veya College of Engineering üzerinden sunulur.",
+          "Calculus I–III, lineer cebir, olasılık/istatistik ve programlama (EECS 280/281) temeli gerektirir.",
+          "AP Statistics (4/5): 3 kredi STATS 250x (bölüm kredisi); AP Calc BC (5) ve AP CS A (5) güçlü başlangıç sağlar."
+        ],
+        "official_program_url": "https://lsa.umich.edu/stats/undergraduate-students/undergraduate-programs/majordatascience.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Information (BSI — School of Information, UMSI)",
+        "ucas_or_program_code": "BSI-PA",
+        "degree_type": "B.S. in Information (BSI)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "DİKKAT: Lise son sınıf öğrencileri için doğrudan 1. sınıf girişli (direct-admit) bir program DEĞİLDİR; öğrenci okula 2. sınıfta (sophomore) geçer.",
+          "Başvuru anında Common App üzerinden 'Preferred Admission (PA)' seçilebilir (YALNIZCA Early Action ve Regular Decision; Early Decision'da PA YOKTUR!).",
+          "PA almak için önce LSA, CoE vb. bir temel 1. sınıf fakültesine kabul edilmek ve 1. sınıfta ön-koşul dersleri/GPA şartını tamamlamak gerekir. Alternatif olarak 1. sınıf sonunda cross-campus transfer mümkündür.",
+          "UX tasarımı, bilgi analitiği ve insan-bilgisayar etkileşimi odaklıdır."
+        ],
+        "official_program_url": "https://www.si.umich.edu/programs/bachelor-science-information"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering (CoE) — QS Subject 2026 Mechanical/Aeronautical & Manufacturing Engineering #21 (tied).",
+          "CoE'ye kabul edilen öğrenciler 1. sınıfa undeclared girer; ilk yıl mühendislik çekirdeği (matematik, fizik, kimya, ENGR 100/101) sonrası bölüm beyan edilir.",
+          "CoE AP Physics 1 ve 2'ye kredi VERMEZ; yalnızca Physics C: Mechanics (5) ve E&M (5) 5'er kredi (140/141 ve 240/241) verir."
+        ],
+        "official_program_url": "https://me.engin.umich.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Electrical Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering (CoE) — EECS bölümü; 1. sınıfa undeclared giriş.",
+          "AP Calculus BC (5), AP Physics C: Mechanics (5) ve E&M (5) önerilir."
+        ],
+        "official_program_url": "https://ece.engin.umich.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Aerospace Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering (CoE) — 1. sınıfa undeclared giriş; güçlü matematik ve kalkülüs tabanlı fizik hazırlığı beklenir."
+        ],
+        "official_program_url": "https://aero.engin.umich.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Civil Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering (CoE) — Civil and Environmental Engineering bölümü; 1. sınıfa undeclared giriş. Environmental Engineering ayrı B.S.E. olarak da mevcuttur."
+        ],
+        "official_program_url": "https://cee.engin.umich.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Materials Science and Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering (CoE) — 1. sınıfa undeclared giriş; AP Chemistry (4/5 → Chem 130/125/126, 5 kredi) ve AP Physics C avantaj sağlar."
+        ],
+        "official_program_url": "https://mse.engin.umich.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Robotics / Industrial & Operations / Chemical / Nuclear Engineering (ek CoE ana dalları)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering toplam 18 lisans B.S.E. programı sunar (ayrıca Naval Architecture & Marine, Engineering Physics, Climate & Meteorology, Space Science & Engineering).",
+          "Tümü 1. sınıfa undeclared giriş sonrası beyan edilir."
+        ],
+        "official_program_url": "https://www.engin.umich.edu/academics/undergraduate/majors-and-minors/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architecture (B.S. in Architecture — Taubman College)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Taubman College of Architecture & Urban Planning — doğrudan 1. sınıf girişi (ED/EA: 1 Kasım, RD: 1 Şubat) veya 'Preferred Admission' (2. sınıfa/upper-level geçiş) seçenekleri mevcuttur.",
+          "ZORUNLU PORTFOLYO: B.S. in Architecture doğrudan 1. sınıf başvuru sahipleri SlideRoom üzerinden portfolyo göndermek zorundadır (başvuru son tarihiyle aynı gün).",
+          "Not: Taubman bünyesindeki B.S. in Urban Technology programı için PORTFOLYO GEREKMEZ."
+        ],
+        "official_program_url": "https://taubmancollege.umich.edu/architecture/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Urban Technology (B.S. — Taubman College)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Taubman College — kent tasarımı, teknoloji ve veri bilimi kesişimi.",
+          "Doğrudan 1. sınıf girişi (ED/EA: 1 Kasım, RD: 1 Şubat); ilk yıl başvurularında PORTFOLYO İSTENMEZ."
+        ],
+        "official_program_url": "https://taubmancollege.umich.edu/urban-technology/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Art & Design (BFA / BA — Stamps School of Art & Design)",
+        "ucas_or_program_code": null,
+        "degree_type": "BFA / BA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Penny W. Stamps School of Art & Design — ED/EA (1 Kasım) ve RD (1 Şubat) dönemlerine katılır (ayrıca LSA, CoE veya SMTD ile çift anadal desteklenir).",
+          "ZORUNLU PORTFOLYO (SlideRoom): 12–15 güncel eser + her eser için açıklama ('Why did I create this?'); $10 SlideRoom ücreti (Common App fee waiver varsa muaf). Son tarih Common App ile aynıdır.",
+          "3B modelleme, endüstriyel/ürün tasarımı, illüstrasyon, dijital medya ve güzel sanatları kapsayan disiplinlerarası stüdyo yapısı."
+        ],
+        "official_program_url": "https://stamps.umich.edu/admissions/undergraduate"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedical Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Engineering (CoE) — 1. sınıfa undeclared giriş; Michigan Medicine ile güçlü klinik araştırma ekosistemi.",
+          "AP Calculus BC (5), AP Chemistry (4/5), AP Physics C (5) ve AP Biology (4/5) güçlü avantaj sağlar."
+        ],
+        "official_program_url": "https://bme.umich.edu/academics/undergraduate/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Molecular, Cellular, and Developmental Biology (MCDB)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "LSA — Program in Biology bünyesinde; tıp öncesi (pre-med) ve yaşam bilimleri araştırmaları için en popüler ana dallardan biridir.",
+          "AP Biology: 3 → Bio 100 (4 cr); 4 → Bio 195 (5 cr); 5 → Bio 195 (5 cr) + Bio 196 (1 cr)."
+        ],
+        "official_program_url": "https://lsa.umich.edu/biology"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biochemistry",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "LSA — Department of Chemistry bünyesinde; AP Chemistry (4/5 → Chem 130/125/126, 5 kredi) ile doğrudan organik kimyaya (Chem 210/211) geçiş imkânı."
+        ],
+        "official_program_url": "https://lsa.umich.edu/chem"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Nursing (BSN — School of Nursing)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.N.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "DOĞRUDAN 1. SINIF GİRİŞİ (Direct Admission): 'pre-nursing' elemeli geçiş YOKTUR; kabul alan öğrenciler ilk günden BSN programına yerleşir.",
+          "ED (1 Kasım, bağlayıcı), EA (1 Kasım) ve RD (1 Şubat) dönemlerine katılır. Test-optional.",
+          "4 yıllık lock-step kohort, 1.000+ saat klinik deneyim. AP/IB/transfer kredileri en fazla 25 kredi ile sınırlıdır."
+        ],
+        "official_program_url": "https://nursing.umich.edu/academics/undergraduate/bsn"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Pharmaceutical Sciences (BSPS — College of Pharmacy)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.P.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Fall 2025 döngüsünden itibaren lise son sınıf öğrencileri için DOĞRUDAN 1. SINIF GİRİŞİ (Direct First-Year Admission) açılmıştır; ayrıca cross-campus/external transfer yolu da vardır.",
+          "İlaç bilimi, biyofarmasötik ve sağlık bilimleri odaklıdır; U-M PharmD programına 'fast-track' geçiş ve tıp/diş/doktora hazırlığı sunar.",
+          "Not: ABD sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir; lisansta doğrudan Tıp/Hukuk yoktur."
+        ],
+        "official_program_url": "https://pharmacy.umich.edu/bsps"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business Administration (BBA — Stephen M. Ross School of Business)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Doğrudan 1. sınıf girişi (ED/EA: 1 Kasım, RD: 1 Şubat) + ZORUNLU 'Ross Admissions Portfolio' (SlideRoom: Bölüm 1 Business Case Discussion + Bölüm 2 Artifact and Reflection).",
+          "KRİTİK AYRIM: 'Preferred Admission (PA)' yalnızca belirli fakültelerden (ör. SMTD, Stamps, Kinesiology Sport Management) seçilebilir; LSA'dan Ross'a PA YOKTUR ve Early Decision'da PA KULLANILAMAZ!",
+          "Ön-üniversite (AP/IB/transfer) kredi sınırı: Ross'ta en fazla 30 kredi sayılır (1. sınıf IBE dışı öğrenciler LSA AP tablosuna tabidir).",
+          "İkinci yılda önemli harç artışı (Upper Division 55+ kredi): 2026-2027'de $67,730 → $75,836/yıl!"
+        ],
+        "official_program_url": "https://michiganross.umich.edu/undergraduate/bba"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Integrated Business and Engineering (IBE — Ross + CoE Çift Anadal)",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual Degree (B.B.A. + B.S.E.)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Michigan Ross ve College of Engineering ortak çift anadal programı; ED, EA ve RD'de başvurulabilir.",
+          "Common App yanında Ross Admissions Portfolio zorunludur; AP kredilerinde Engineering (CoE) kuralları uygulanır."
+        ],
+        "official_program_url": "https://michiganross.umich.edu/undergraduate/bba/admissions"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (LSA)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "LSA — QS Subject 2026 Economics & Econometrics #30 dünya!",
+          "KRİTİK AP NOTU: AP Microeconomics (4/5) → 2 cr ECON 101x; AP Macroeconomics (4/5) → 2 cr ECON 102x. Bu bölüm kredileri ECON 101 ve ECON 102'ye EŞDEĞER DEĞİLDİR ve ana dal ön-koşulunu tek başına karşılamaz!"
+        ],
+        "official_program_url": "https://lsa.umich.edu/econ"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (LSA)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "LSA — ABD sisteminde hukuk (JD) lisansüstü olduğundan siyaset bilimi en yaygın pre-law rotalarından biridir.",
+          "AP U.S. Government & Politics (4/5): 4 kredi POLSCI 111 eşdeğerliği verir."
+        ],
+        "official_program_url": "https://lsa.umich.edu/polisci"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology & Biopsychology, Cognition, and Neuroscience (BCN)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "LSA — QS Subject 2026 Psychology #14 dünya!",
+          "AP Psychology (4/5): 4 kredi Psychology 111 eşdeğerliği verir ve 200 seviye Psychology derslerine giriş hakkı tanır."
+        ],
+        "official_program_url": "https://lsa.umich.edu/psych"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Cognitive Science (Weinberg Institute — LSA)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "LSA Weinberg Institute for Cognitive Science — Computation & Cognition, Decision & Cognition, Language & Cognition, Philosophy & Cognition alt dalları."
+        ],
+        "official_program_url": "https://lsa.umich.edu/weinberginstitute"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Film, Television, and Media (FTVM) / History / Humanities (LSA)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "LSA — ekran çalışmaları + uygulamalı prodüksiyon (FTVM), Tarih, Edebiyat ve Beşeri Bilimler.",
+          "Not: AP European History / AP US History / AP World History 4–5 puanları 100-level History kredisi verir (History ana dalına sayılmaz); AP English Lang/Lit 4–5 puanları 3 kredi English 101x verir (First-Year Writing şartını karşılamaz)."
+        ],
+        "official_program_url": "https://lsa.umich.edu/ftvm"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Music, Theatre & Dance (BM / BFA / BA — SMTD)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.M. / B.F.A. / B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "KRİTİK TAKVİM FARKI: School of Music, Theatre & Dance (SMTD) Early Decision (ED) ve Early Action (EA) dönemlerine KATILMAZ!",
+          "Yalnızca tek Regular Decision son tarihi vardır: 1 ARALIK (Common App + Artistic Profile + ön eleme/prescreening materyalleri).",
+          "Seçme/mülakat (audition/interview) zorunludur. Çift anadal (dual degree) durumunda SMTD'nin 1 Aralık takvimi SMTD incelemesi için belirleyicidir."
+        ],
+        "official_program_url": "https://smtd.umich.edu/admissions/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": null,
+      "details": "University of Michigan, Türkiye'de tamamlanan 12 yıllık lise eğitiminde standart mezuniyet belgesi olarak Türk MEB Lise Diploması'nı tanır; YKS (TYT/AYT) yerleştirmesi veya hazırlık/foundation yılı gerekmez. Bütüncül (holistic) değerlendirme uygulanır; 2025-2026 Common Data Set (CDS C7) tablosunda 'Rigor of secondary school record' ve 'Academic GPA' 'Very Important' olarak sınıflandırılmıştır (resmî sabit bir % taban notu yoktur; kabul edilenlerin ağırlıksız GPA ortalaması tarihsel olarak ~3.9/4.0 civarındadır). Türkçe transkript ve diploma belgelerine resmî onaylı İngilizce çeviri eklenmelidir. IB veya A-Level müfredatı izleniyorsa ilgili tahminî/kesin sonuçlar da gönderilir."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_but_strongly_recommended_for_rigor_and_credit",
+      "min_ap_count": "Zorunlu asgari sayı yok (ders zorluğu/rigor 'Very Important')",
+      "min_ap_scores": "4–5 (ders kredisi için çoğu AP'de 4 veya 5 gerekir; Biology 3 → Bio 100; CoE fizik/kalkülüs/CS A'da 5 şarttır)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu değil ancak CoE/LSA CS için AP Calculus BC (5 → Math 120+121), AP Computer Science A (5 → EECS 180) ve CoE için AP Physics C (5) şiddetle önerilir."
+        ],
+        "core_engineering": [
+          "Zorunlu değil; AP Calculus BC (5), AP Physics C: Mechanics (5), AP Physics C: E&M (5) ve AP Chemistry (4/5) önerilir. AP Physics 1 & 2 CoE'de kredi VERMEZ."
+        ],
+        "design_3d_modeling": [
+          "Zorunlu AP yok; Taubman Architecture ve Stamps için portfolyo asıl belirleyicidir."
+        ],
+        "biomedical_bioeng": [
+          "AP Calculus BC (5), AP Chemistry (4/5), AP Physics C (5) ve AP Biology (4/5) önerilir."
+        ],
+        "molecular_compbio": [
+          "AP Chemistry (4/5 → Chem 130/125/126) ve AP Biology (4/5 → Bio 195/196) önerilir."
+        ],
+        "medicine_health": [
+          "Nursing BSN için AP/IB/transfer max 25 kredi sınırı vardır; Chemistry/Biology/Calculus/Statistics faydalıdır."
+        ],
+        "econ_business_finance": [
+          "Ross için pre-matriculation AP/transfer max 30 kredi. Economics için dikkat: AP Micro/Macro (4/5) yalnızca ECON 101x/102x bölüm kredisi verir, ECON 101/102 yerine geçmez."
+        ],
+        "law_ir_politics": [
+          "AP U.S. Government (4/5 → POLSCI 111) ve güçlü beşeri bilimler AP dersleri önerilir."
+        ],
+        "psychology_cogsci": [
+          "AP Psychology (4/5 → Psych 111) ve AP Statistics (4/5 → STATS 250x) önerilir."
+        ],
+        "humanities_arts_media": [
+          "AP English Lang/Lit (4/5 → 3 cr English 101x; First-Year Writing şartını karşılamaz) ve tarih AP dersleri (100-level History, ana dala sayılmaz)."
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar (merkezî U-M AP tablosunda otomatik kredi verilmez)",
+        "AP Research (merkezî U-M AP tablosunda otomatik kredi verilmez)",
+        "AP Precalculus (merkezî U-M AP tablosunda otomatik kredi verilmez)",
+        "AP Physics 1 & AP Physics 2 (College of Engineering'de kredi VERMEZ; LSA'da 5 puanla giriş kredisi verir)",
+        "AP Calculus BC içindeki AB alt skoru (AB subscore) kredi için KABUL EDİLMEZ"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "Resmî College Board kurum kodu: 1839. Çoğu fakülte LSA tablosunu varsayılan olarak kullanır (Ross BBA pre-matriculation limiti 30 kredi, Nursing BSN limiti 25 kredi, IBE ise CoE tablosunu izler). Genel eşdeğerlikler: Calculus AB (5 → 4 cr Math 120 / eq. 115); Calculus BC (4 → 4 cr Math 120; 5 → 8 cr Math 120+121); Physics C Mechanics (5 → 5 cr Physics 140+141); Physics C E&M (5 → 5 cr Physics 240+241); Chemistry (4/5 → 5 cr Chem 130+125+126; LSA 3 puan koşullu); Biology (3 → 4 cr Bio 100; 4 → 5 cr Bio 195; 5 → 6 cr Bio 195+196); Computer Science A (5 → 4 cr EECS 180, EECS 280'e yerleşim); CS Principles (4/5 → 4 cr EECS 101x); Microeconomics (4/5 → 2 cr ECON 101x, ECON 101 yerine GEÇMEZ); Macroeconomics (4/5 → 2 cr ECON 102x, ECON 102 yerine GEÇMEZ); Psychology (4/5 → 4 cr Psych 111); English Lang/Lit (4/5 → 3 cr English 101x); Statistics (4/5 → 3 cr STATS 250x); Environmental Science (4/5 → 4 cr EARTH 219+218); European History (4/5 → 4 cr 100-level History); U.S. Gov & Politics (4/5 → 4 cr POLSCI 111). AP kredileri LSA alan dağılım (area distribution) veya beceri (skills) şartlarını karşılamaz. DİKKAT: AP/transfer kredileri 55 kredi barajını erken aşmaya yol açarak Upper Division (daha yüksek!) öğrenim ücreti dilimine erken geçmenize sebep olabilir!"
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-OPTIONAL (SAT veya ACT göndermek zorunlu değildir; göndermeyen adaylar dezavantajlı sayılmaz). Gönderen adaylarda superscoring uygulanır; başvuru sırasında self-report yapılabilir, kabul sonrası kayıt olunursa resmî kurum skoru zorunludur. CDS 2025-2026 (Fall 2025): 109.112 başvuru, 17.915 kabul (%16,4 kabul oranı), 8.178 kayıt; SAT orta %50: 1370–1530 (ERW 690–750, Math 680–780; %55 gönderen); ACT orta %50: 32–34 (%18 gönderen). (Karşılaştırma Fall 2024: 98.310 başvuru, 15.373 kabul, %15,6; SAT ERW 680–750 / Math 680–780; ACT 31–34.)",
+      "subject_entrance_tests": [],
+      "interview_required": "Standart lisans programlarında mülakat yoktur (CDS C7: 'Not Considered'). İstisna: SMTD (Music, Theatre & Dance) programlarında seçme/mülakat (audition/interview) ve ön eleme (prescreen) zorunludur."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Ana dili İngilizce olmayan adaylar için resmî kabul edilen sınavlar (Ann Arbor): TOEFL iBT (21 Ocak 2026 öncesi eski ölçek) 100 aralığı (Listening/Reading 23+, Speaking/Writing 21+; Home & Paper Edition kabul edilir) | TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği) 5–6 aralığı (CEFR C1; her alt skor 5+) | TOEFL Essentials 10 (alt 10+) | IELTS / IELTS Indicator 7.0 aralığı (her alt skor 6.5+) | PTE Academic 68 (dengeli alt skorlar) | Cambridge C1 Advanced (CAE) / C2 Proficiency (CPE) 185 (her alt 180+) | MET (4-skill digital) 64 (alt 59+) | ECPE (tüm bölümler min C). DİKKAT: DUOLINGO ENGLISH TEST (DET) U-M Ann Arbor lisans kabullerinde KABUL EDİLMEZ!",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezuniyet U-M'de İngilizce yeterlik sınavı muafiyeti SAĞLAMAZ. Muafiyet için İKİ ŞARTIN BİRLİKTE sağlanması gerekir: (1) SAT Evidence-Based Reading & Writing ≥650 (eski SAT CR ≥600) VEYA ACT Reading ve English'in ikisi de ≥27; VE (2) onaylı İngilizce konuşulan bir ülkede (Avustralya, Quebec hariç Kanada, Birleşik Krallık vb.) son 4 yılda kesintisiz akademik eğitim almış olmak. Türkiye bu onaylı muaf ülke listesinde DEĞİLDİR."
+    },
+    "application_process": {
+      "portal": "Common Application (commonapp.org) — $75 başvuru ücreti (uygunsa fee waiver). Portfolyo gerektiren programlarda (Ross, Taubman Architecture, Stamps) SlideRoom; SMTD'de Artistic Profile.",
+      "deadlines": [
+        {
+          "round": "Early Decision (ED — BAĞLAYICI!)",
+          "date": "1 Kasım",
+          "note": "Öğrenci, veli ve danışman imzalı ED Agreement zorunlu. Karar: 24 Aralık'a kadar. Kayıt/depozito son tarihi: 6 Ocak. Ertelenirse (Postpone) EA havuzuna aktarılır ve bağlayıcılık kalkar. SMTD katılmaz; Ross/UMSI Preferred Admission ED'de kullanılamaz."
+        },
+        {
+          "round": "Early Action (EA — Bağlayıcı Değil)",
+          "date": "1 Kasım",
+          "note": "Karar: Ocak sonu (tarihsel olarak ~29 Ocak). Kayıt/depozito son tarihi: 1 Mayıs. SMTD katılmaz."
+        },
+        {
+          "round": "SMTD Regular Decision (Tek Dönem)",
+          "date": "1 Aralık",
+          "note": "School of Music, Theatre & Dance özel son tarihi (Common App + Artistic Profile + prescreen materyalleri)."
+        },
+        {
+          "round": "Regular Decision (RD — Bağlayıcı Değil)",
+          "date": "1 Şubat",
+          "note": "Tüm diğer fakülteler (LSA, CoE, Ross, Taubman, Stamps, Nursing, Pharmacy, Kinesiology). Karar: Nisan başı. Kayıt/depozito: 1 Mayıs."
+        }
+      ],
+      "reference_letters_count": "Common App School Report (rehber danışman + danışman tavsiyesi güçlü şekilde önerilir) + 1 zorunlu akademik öğretmen değerlendirmesi (matematik, fen, İngilizce, sosyal bilimler veya dünya dili; mümkünse son 12 ayda ders vermiş ve akraba olmayan bir eğitimci).",
+      "essays_or_personal_statement": "Common App Personal Essay (250–650 kelime) + 2 zorunlu U-M ek denemesi: (1) Leadership & Contribution ('developing leaders and citizens who will challenge the present and enrich the future', 100–300 kelime); (2) Why Specific College/School & Curriculum (100–550 kelime; Preferred Admission / dual degree dahil). Ayrıca isteğe bağlı Common App Challenges & Circumstances sorusu (max 250 kelime).",
+      "portfolio_or_maker_supplement": "Ross BBA & IBE: ZORUNLU Ross Admissions Portfolio (SlideRoom — Bölüm 1 Business Case Discussion + Bölüm 2 Artifact & Reflection; başvuru tarihiyle aynı gün). Taubman B.S. Architecture: ZORUNLU SlideRoom portfolyosu (Urban Technology için portfolyo YOK). Stamps BFA/BA: ZORUNLU SlideRoom portfolyosu (12–15 eser + açıklamalar, $10 ücret). SMTD: ZORUNLU Artistic Profile + prescreen/audition.",
+      "required_documents_checklist": [
+        "Common Application (U-M ek soruları ve 2 zorunlu ek deneme dahil)",
+        "$75 iade edilmeyen başvuru ücreti (veya Common App fee waiver)",
+        "Resmî lise transkriptleri (Türkçe ise onaylı İngilizce çevirisiyle) + kabul/mezuniyet sonrası final transkript ve Türk MEB Lise Diploması",
+        "Varsa dual-enrollment üniversite transkriptleri veya IB/A-Level tahminî/kesin sonuçları",
+        "Common App School Report (danışman tarafından yüklenir; tavsiye mektubu önerilir)",
+        "1 zorunlu akademik öğretmen değerlendirmesi (core academic teacher)",
+        "İngilizce yeterlik skoru (TOEFL iBT / IELTS / PTE / Cambridge / MET / ECPE — Duolingo KABUL EDİLMEZ)",
+        "İsteğe bağlı SAT/ACT skorları (test-optional; başvuru anında self-report, kayıtta resmî gönderim)",
+        "Varsa AP skorları (kayıt/kredi için College Board kodu 1839)",
+        "ED başvurusunda imzalı Early Decision Agreement (öğrenci + veli + danışman)",
+        "Bölüme özel ekler: Ross Admissions Portfolio (SlideRoom) / Taubman Architecture Portfolio / Stamps Portfolio (12–15 eser) / SMTD Artistic Profile & prescreen",
+        "Kabul sonrası F-1 / J-1 vizesi (Form I-20 / DS-2019) için tam yıllık mali yeterlik kanıtı (banka mektubu / sponsorluk belgesi)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 Eyalet-dışı / Uluslararası öğrenim ücreti ve zorunlu harçlar (12–18 kredi tam zamanlı sabit ücret; 55 kredi üzeri 'Upper Division'da BÜYÜK ARTIŞ vardır!): (1) LSA & standart birimler (Taubman, Stamps, Information, Nursing, Pharmacy, Education): Lower Division (0–54 kredi) $67,096/yıl → Upper Division (55+ kredi) $71,798/yıl (+$4,702 artış!). (2) College of Engineering (CoE): Lower ~$33,497/dönem (~$66,994/yıl) → Upper ~$37,612/dönem (~$75,224/yıl; +$8,230 artış!). (3) Ross School of Business (BBA): Lower $67,730/yıl → Upper $75,836/yıl (+$8,106 artış!). SMTD ayrı uzmanlık tarife tablosuna tabidir. EK ZORUNLU ÜCRET: Tüm F/J vizeli uluslararası öğrencilere dönemlik $500 ($1,000/yıl; yarım dönem $250) International Student Fee eklenir.",
+      "annual_tuition_eu": "Geçerli değil (ABD devlet üniversitesi: Michigan eyalet-içi 'in-state' vs eyalet-dışı/uluslararası 'non-resident' ayrımı uygulanır; T.C. ve AB vatandaşları aynı non-resident ücretini öder).",
+      "estimated_annual_living_cost": "2026-2027 U-M Office of Financial Aid tahmini yaşam/yan giderler (LSA bütçesi): Barınma ve yemek $17,220/yıl (2026-2027 yurt + Basic Unlimited meal plan resmî tarifeleri: Tek $19,695, Çift $16,502, Üçlü $14,586 + $75 computing + $24.75 RHA ücreti) + Kitap/materyal $1,220 + Ulaşım $400 + Kişisel gider $2,458. ZORUNLU SAĞLIK SİGORTASI (IHI — Blue Care Network): 2026-2027'de tek öğrenci için $308.72/ay (~$3,704.64/yıl). TOPLAM TAHMİNÎ BÜTÇE (LSA I-20 tabanı): Lower Division $88,394/yıl → Upper Division $93,096/yıl (sigorta ve $1,000 uluslararası ücretle CoE/Ross upper division'da $100,000+/yıl seviyesine ulaşır!). Not: 1. sınıfta kampüs içi yaşam zorunlu değildir ancak öğrencilerin ~%96–97'si kampüste yaşar (2026-27'de Wolverine Village ile +2.300 yeni yatak eklendi).",
+      "visa_blocked_account_or_proof": "F-1 / J-1 vizesi (Form I-20 / DS-2019) düzenlenebilmesi için öğrencinin ilk akademik yılın TAM maliyetini (2026-2027 LSA tabanı $88,394 Lower / $93,096 Upper + bağımlı varsa ek tutar) kapsayan kişisel/aile banka dökümü veya resmî sponsorluk belgesi sunması zorunludur.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "LSA International Student Scholarships",
+          "coverage": "Değişken (Cost of Attendance'a katkı); akademik şartlar sağlandığında 4 yıla kadar yenilenebilir.",
+          "criteria": "Yalnızca LSA lisans programlarına yeni kabul edilen, ABD vatandaşı/daimi ikamet sahibi OLMAYAN tam zamanlı öğrenciler; akademik başarı + ailenin finansal destek ihtiyacı birlikte değerlendirilir.",
+          "deadline": "Kabul kararının açıklanmasının ardından LSA burs portalı üzerinden başvuru (kesin tarih dönemsel güncellenir)."
+        },
+        {
+          "name": "Merkezî / Fakülte İçi Sınırlı Burslar (CoE vb.)",
+          "coverage": "Çok sınırlı; çoğu fakülte içi ödül en az 1 dönem tamamlayan mevcut öğrencilere veya özel ortak programlara yöneliktir.",
+          "criteria": "Merkezî U-M need-based finansal yardım ve federal yardımlar uluslararası lisans öğrencilerine KAPALIDIR.",
+          "deadline": "UNVERIFIED (bölüme göre değişir; varsa otomatik değerlendirme)."
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir. U-M'de bu alanları hedefleyen lisans öğrencileri MCDB, Biochemistry, BME, BSPS (Pharmacy) veya Political Science/Economics üzerinden pre-med / pre-law danışmanlığı alır (uluslararası öğrencilerin ABD tıp fakültelerine kabul kontenjanlarının çok kısıtlı olduğu ayrıca göz önünde bulundurulmalıdır).",
+    "fit_by_field": {
+      "cs_software": "Dünya çapında çok güçlü (QS Subject 2026 CS #52, Data Science & AI #51–100). KRİTİK GÜNCELLEME: CS Advance Selection hem CoE hem LSA'da kaldırıldı! CoE (B.S.E. CS, Computer Engineering, Data Science) ve LSA (B.S. CS, Data Science) + sophomore geçişli UMSI BSI güçlü seçeneklerdir.",
+      "core_engineering": "U-M'nin amiral gemisi alanı: QS Subject 2026 Mechanical/Aeronautical & Manufacturing #21, Engineering & Technology #49. 18 B.S.E. ana dalı (MechE, EE, Aero, Civil, MSE, Robotics, ChemE, Nuclear vb.) undeclared 1. sınıf girişiyle çok esnektir.",
+      "design_3d_modeling": "Taubman College B.S. in Architecture (portfolyolu) ve B.S. in Urban Technology (portfolyosuz) ile Stamps School of Art & Design BFA/BA (12–15 eser SlideRoom portfolyo) yüksek kaliteli stüdyo ve 3B tasarım imkânı sunar.",
+      "biomedical_bioeng": "College of Engineering BME bölümü ve Michigan Medicine hastane/araştırma kampüsü entegrasyonu sayesinde ABD'nin en güçlü biyomedikal mühendisliği ekosistemlerinden biridir.",
+      "molecular_compbio": "LSA MCDB ve Biochemistry programları güçlü laboratuvar ve lisans araştırma (UROP vb.) olanakları sunar.",
+      "medicine_health": "ABD sisteminde MD/DDS lisansüstüdür. Lisansta doğrudan 1. sınıf girişli Nursing (BSN, max 25 AP/transfer kredisi) ve Fall 2025'te doğrudan girişe açılan Pharmaceutical Sciences (BSPS) mevcuttur.",
+      "econ_business_finance": "Çok güçlü: Michigan Ross BBA (doğrudan giriş + portfolyo; üst düzey işletme/finans yerleştirme), Ross+CoE IBE çift anadal ve LSA Economics (QS Subject 2026 #30!). AP Micro/Macro'nun ECON 101/102'ye sayılmadığına dikkat.",
+      "law_ir_politics": "Klasik LLB yoktur (JD lisansüstüdür). LSA Political Science ve disiplinlerarası sosyal bilimler güçlü pre-law tabanı oluşturur.",
+      "psychology_cogsci": "Dünya zirvesinde: QS Subject 2026 Psychology #14! LSA Psychology, Biopsychology/Cognition/Neuroscience (BCN) ve Weinberg Institute Cognitive Science öne çıkar.",
+      "humanities_arts_media": "LSA Film, Television & Media (FTVM), History, Edebiyat ve dünyada saygın SMTD (Music, Theatre & Dance — tek son tarih 1 Aralık, ED/EA yok, seçmeli/audition)."
+    },
+    "general_notes": {
+      "advantages": [
+        "CS ADVANCE SELECTION KALDIRILDI: Artık hem CoE hem LSA'ya kabul edilen öğrenciler standart ders/not şartını sağlayarak Computer Science beyan edebiliyor.",
+        "Bağlayıcı olmayan Early Action (1 Kasım) yanında yeni bağlayıcı Early Decision (1 Kasım → 24 Aralık karar) seçeneği eklendi.",
+        "Tüm 10 alanda üst düzey genişlik: CoE (18 B.S.E. mühendislik, #21 Mech/Aero), Ross BBA & IBE, LSA (#14 Psychology, #30 Economics), Taubman Architecture/Urban Tech, Stamps Art & Design, SMTD, Nursing BSN (direct) ve BSPS (direct).",
+        "Test-optional SAT/ACT politikası (gönderilirse superscoring) ve Türk MEB diplomasına YKS'siz doğrudan kabul.",
+        "Kapsamlı AP kredi tablosu (Calc BC 5 → 8 kredi, Physics C 5+5 → 10 kredi, Chem 4/5 → 5 kredi, CS A 5 → EECS 180).",
+        "2026-2027'de açılan Wolverine Village ile ~2.300 yeni yatak kapasitesi; 1. sınıfların ~%96–97'si kampüste yaşıyor."
+      ],
+      "risks_and_traps": [
+        "ULUSLARARASI İHTİYAÇ BURSU (NEED-BASED AID) YOK: U-M uluslararası lisans öğrencilerine federal veya merkezî need-based finansal yardım VERMEZ; I-20 için tam yıl fon kanıtı ($88K–$93K+ LSA tabanı) şarttır.",
+        "UPPER DIVISION (55+ KREDİ) HARÇ SIÇRAMASI & AP TUZAĞI: 55 kredi barajını geçtiğiniz anda harç ciddi biçimde artar (2026-27: LSA +$4,702, Ross +$8,106, CoE +$8,230/yıl!). Yüksek AP kredisi getirmek bu yüksek ücrete daha erken geçmenize yol açabilir; ayrıca her dönem $500 uluslararası ücret ve ~$3,705/yıl zorunlu BCN sağlık sigortası eklenir (toplam $93K–$100K+/yıl!).",
+        "DUOLINGO KABUL EDİLMEZ & İNGİLİZCE MUAFİYETİ YOK: Ann Arbor DET skorunu kabul etmez; İngilizce eğitim veren özel Türk liseleri muafiyet sağlamaz (Türkiye onaylı muaf ülke listesinde değildir). 21 Ocak 2026 sonrası TOEFL yeni 1–6 ölçeğinde 5–6 (alt 5+) gerekir.",
+        "ROSS & UMSI & SMTD TAKVİM/KURAL TUZAKLARI: Ross'a LSA üzerinden Preferred Admission YOKTUR; Preferred Admission (Ross/UMSI) ED döneminde seçilemez! SMTD ED ve EA'ya KATILMAZ (tek tarih 1 ARALIK!).",
+        "AP EQUIVALENCY SINIRLARI: AP Micro/Macro (ECON 101x/102x) ECON 101/102 yerine geçmez; AP Physics 1 & 2 CoE'de kredi vermez; AP Seminar, AP Research ve AP Precalculus merkezî AP tablosunda otomatik kredi sağlamaz; AP kredileri LSA dağıtım şartlarını karşılamaz.",
+        "Seçicilik artışı: 2025-2026 CDS'te 109.112 başvuru ve %16,4 kabul oranı (eyalet-dışı/uluslararası kabul oranı toplam ortalamadan daha seçici olabilir)."
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre U-M hedefleyen adaylar için L11–L12 stratejisi: (1) Bütçe gerçekçiliği ilk adımdır: merkezî need-based yardım olmadığından 4 yıllık toplam ~$370K–$400K+ (Upper Division sıçraması + sigorta + yıllık artışlar dahil) aile bütçesi veya dış burs planlamadan ED (bağlayıcı!) başvurusu yapılmamalıdır. (2) Mühendislik/CS/BME/Veri için L11–L12'de AP Calculus BC (hedef 5), AP Physics C: Mechanics & E&M (hedef 5), AP Chemistry (4/5) ve AP Computer Science A (hedef 5) önceliklidir (AP Physics 1/2 CoE'de kredi vermez). (3) Ekonomi/Ross için AP Calculus BC + AP Statistics + AP Micro/Macro güçlü ders zorluğu gösterir; ancak Micro/Macro'nun ECON 101/102 yerine geçmeyeceğini bilin. (4) Mimarlık/Tasarım için SlideRoom portfolyosuna (Taubman Architecture; Stamps 12–15 eser) L11'de başlayın; Urban Technology'de portfolyo gerekmez. (5) SMTD düşünüyorsanız 1 Aralık tek son tarihini kaçırmayın. (6) İngilizce eğitim veren özel Türk liselerinden muafiyet olmadığı ve Duolingo kabul edilmediği için L11 sonunda IELTS Academic 7.0+ (alt 6.5+) veya TOEFL iBT (21 Ocak 2026 sonrası yeni 1–6 ölçeğinde 5–6, alt 5+) skorunu hazırlayın. (7) AP Seminar/Research otomatik kredi getirmediğinden çekirdek akademik AP derslerini ihmal etmeyin; ayrıca yüksek AP kredisiyle 55 kredi barajını erken aşmanın Upper Division harcını öne çekeceğini unutmayın."
+    },
+    "verification_gaps": [
+      "admissions.umich.edu ve finaid.umich.edu sunucuları otomatik HTTP istemcilerine 403 Forbidden döndürdüğünden sayfaların ham HTML'i yerine dizinlenmiş resmî umich.edu arama çıktıları üzerinden doğrulama yapılmıştır; başvuru öncesinde ilgili canlı bağlantılar tarayıcıdan tekrar kontrol edilmelidir.",
+      "QS World University Rankings 2026 genel sırası (#45) ve QS Subject 2026 sıralamaları (Psychology #14, Mech/Aero #21, Economics #30, Eng & Tech #49, CS #52, Data Science & AI #51–100) umich.edu yerine QS/ikincil özet kaynaklarından alınmıştır; resmî U-M sıralama duyurusu bu turda doğrudan teyit edilememiştir.",
+      "Fall 2026 (2026–2027) Common Data Set henüz yayımlanmadığından veya erişilemediğinden 2025–2026 CDS (Fall 2025: 109.112 başvuru, 17.915 kabul, %16,4; SAT 1370–1530; ACT 32–34) esas alınmıştır; eyalet-dışı/uluslararası ayrı kabul oranı CDS'te verilmez.",
+      "2026–2027 School of Music, Theatre & Dance (SMTD) kesin dolar öğrenim ücreti ve College of Engineering toplam yıllık Cost of Attendance (ro.umich.edu dönemlik $33,497 / $37,612 baz ücrete ek tüm zorunlu kampüs harçlarıyla nihai fatura) dinamik Tuition & Fees Search aracı üzerinden teyit edilmelidir.",
+      "AP World History ve AP U.S. History kesin kredi saatleri ile LSA AP Physics 1/2 (5 puan → Physics 125/127, 126/128) güncel ders kodları resmî admissions.umich.edu/apply/first-year-applicants/ap-ib-credit tablosundan kayıt öncesinde son kez doğrulanmalıdır.",
+      "LSA International Student Scholarships için 2026–2027 kesin burs son tarihi ve ortalama burs tutarı resmî sayfada dönemsel güncellendiğinden kabul sonrası portal üzerinden kontrol edilmelidir."
+    ],
+    "source_urls": [
+      "https://admissions.umich.edu/apply/first-year-applicants/requirements-deadlines",
+      "https://admissions.umich.edu/apply/first-year-applicants/application-changes",
+      "https://admissions.umich.edu/apply/first-year-applicants/requirements-deadlines/required-tests",
+      "https://admissions.umich.edu/apply/first-year-applicants/selection-process",
+      "https://admissions.umich.edu/apply/first-year-applicants/ap-ib-credit",
+      "https://admissions.umich.edu/apply/international-applicants/international-first-year-applicants",
+      "https://admissions.umich.edu/apply/international-applicants/requirements-deadlines/english-proficiency",
+      "https://admissions.umich.edu/apply/first-year-applicants/selection-process/computer-science",
+      "https://finaid.umich.edu/getting-started/international-students",
+      "https://finaid.umich.edu/getting-started/estimating-costs",
+      "https://ro.umich.edu/tuition-residency/tuition-fees",
+      "https://obp.umich.edu/campus-statistics/common-data-set/",
+      "https://internationalcenter.umich.edu/healthins/coverage-and-rates",
+      "https://housing.umich.edu/",
+      "https://www.engin.umich.edu/academics/undergraduate/majors-and-minors/",
+      "https://cse.engin.umich.edu/academics/undergraduate/computer-science-lsa-vs-computer-science-eng/",
+      "https://me.engin.umich.edu/",
+      "https://ece.engin.umich.edu/",
+      "https://aero.engin.umich.edu/",
+      "https://cee.engin.umich.edu/",
+      "https://mse.engin.umich.edu/",
+      "https://bme.umich.edu/academics/undergraduate/",
+      "https://lsa.umich.edu/lsa/scholarships.html",
+      "https://lsa.umich.edu/stats/undergraduate-students/undergraduate-programs/majordatascience.html",
+      "https://lsa.umich.edu/biology",
+      "https://lsa.umich.edu/chem",
+      "https://lsa.umich.edu/econ",
+      "https://lsa.umich.edu/polisci",
+      "https://lsa.umich.edu/psych",
+      "https://lsa.umich.edu/weinberginstitute",
+      "https://lsa.umich.edu/ftvm",
+      "https://michiganross.umich.edu/undergraduate/bba",
+      "https://michiganross.umich.edu/undergraduate/bba/admissions",
+      "https://taubmancollege.umich.edu/architecture/",
+      "https://taubmancollege.umich.edu/urban-technology/",
+      "https://stamps.umich.edu/admissions/undergraduate",
+      "https://www.si.umich.edu/programs/bachelor-science-information",
+      "https://smtd.umich.edu/admissions/",
+      "https://nursing.umich.edu/academics/undergraduate/bsn",
+      "https://pharmacy.umich.edu/bsps",
+      "https://bulletin.engin.umich.edu/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_ucla",
+    "university_name": "University of California, Los Angeles (UCLA)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "ucla.edu",
+    "academic_year_checked": "2026-2027 (Fall 2027 başvuru döngüsü; Fall 2025 resmî ayrıntılı profil ve Fall 2026 ara-yaz resmî uluslararası profil verileriyle)",
+    "qs_2026_overall": "#46 dünya (QS World University Rankings 2026 — arama özetinden teyit; 2025: #42; resmî ucla.edu haber bülteninden doğrudan çekilemedi, verification_gaps'te kayıtlı)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (QS World University Rankings by Subject 2026 tabloları bu turda topuniversities.com veya ucla.edu üzerinden doğrudan çekilemedi. Resmî admission.ucla.edu/apply/majors ve seasoasa.ucla.edu sayfaları Samueli School of Engineering'i ABD'de ilk 10–15, Joe C. Wen School of Nursing'i ABD'de ilk 15 ve Fielding School of Public Health'i U.S. News nezdinde ABD'de ilk 10 olarak nitelendirmektedir.)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Samueli School of Engineering — DOĞRUDAN KABUL (1. sınıf başvurusu zorunlu; yalnız ilk tercih bölümü değerlendirilir)",
+          "Fall 2025 resmî profil: 6.806 başvuru, %7,3 kabul oranı, kabul edilenlerin ağırlıklı GPA %25–75 aralığı 4.64–4.92",
+          "Lise dışından / L&S'den sonradan geçiş (Fall 2025+ girenler): en az 2–3 çeyrek 'engineering workload', 3.700 hazırlık GPA (kesin baraj) ve COM SCI 31, 32, 33 derslerinin ilk denemede en az B- ile geçilmesi şarttır",
+          "Yalnızca Fall (Güz) dönemi kabulü; çeyrek (quarter) sistemi"
+        ],
+        "official_program_url": "https://www.cs.ucla.edu/undergraduate-requirements/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science and Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Samueli School of Engineering — doğrudan kabul; Fall 2025: 2.446 başvuru, %7,2 kabul oranı, ağırlıklı GPA %25–75: 4.60–4.91",
+          "Sonradan geçiş (Fall 2025+ girenler): 3.700 hazırlık GPA + COM SCI 31, 32, 33 ilk denemede min B-; yatay geçiş (junior transfer) öğrencilerinin bu alana geçişi kapalıdır"
+        ],
+        "official_program_url": "https://www.cs.ucla.edu/undergraduate-requirements/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Samueli School of Engineering (CS ve ECE ortak bölümü) — doğrudan kabul; Fall 2025: 1.709 başvuru, %4,7 kabul oranı, ağırlıklı GPA %25–75: 4.64–4.86",
+          "Sonradan geçiş (Fall 2025+ girenler): 3.700 hazırlık GPA + COM SCI 31, COM SCI 32, EC ENGR 3 ve EC ENGR M16/COM SCI M51A ilk denemede min B-"
+        ],
+        "official_program_url": "https://samueli.ucla.edu/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Data Theory",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science (Physical Sciences) — pre-major olarak kabul edilir; önkoşullar tamamlanınca major'a geçilir",
+          "College başvurularında 1. sınıf kabul değerlendirmesinde seçilen bölüm (major) kabul şansını etkilemez (Fall 2025 Physical Sciences: 17.863 başvuru, %14 kabul, ağırlıklı GPA %25–75: 4.50–4.80)",
+          "Ayrıca College içinde Statistics and Data Science (B.S., pre-major), Mathematics of Computation (B.S., pre-major) ve Linguistics and Computer Science (B.A.) alternatifleri vardır"
+        ],
+        "official_program_url": "https://admission.ucla.edu/apply/majors"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Samueli School of Engineering — doğrudan kabul; Fall 2025: 6.083 başvuru, %3,9 kabul oranı (Samueli'nin en rekabetçi bölümü!), ağırlıklı GPA %25–75: 4.54–4.83",
+          "Sonradan geçiş (Fall 2025+ girenler): 3.700 hazırlık GPA kesin baraj; yatay geçiş öğrencilerinin sonradan mühendisliğe geçişi yasaktır"
+        ],
+        "official_program_url": "https://www.mae.ucla.edu/undergraduate-engineering/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Aerospace Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Samueli School of Engineering — doğrudan kabul; Fall 2025: 2.888 başvuru, %4,7 kabul oranı, ağırlıklı GPA %25–75: 4.60–4.88",
+          "Sonradan geçiş (Fall 2025+ girenler): 3.700 hazırlık GPA kesin baraj"
+        ],
+        "official_program_url": "https://www.mae.ucla.edu/undergraduate-engineering/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Electrical Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Samueli School of Engineering — doğrudan kabul; Fall 2025: 3.053 başvuru, %8,7 kabul oranı, ağırlıklı GPA %25–75: 4.61–4.84",
+          "Sonradan geçiş: 3.400 hazırlık GPA barajı"
+        ],
+        "official_program_url": "https://samueli.ucla.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Civil Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Samueli School of Engineering — doğrudan kabul; Fall 2025: 2.717 başvuru, %7,6 kabul oranı, ağırlıklı GPA %25–75: 4.50–4.72",
+          "Sonradan geçiş: 3.000 hazırlık GPA barajı"
+        ],
+        "official_program_url": "https://samueli.ucla.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Chemical Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Samueli School of Engineering — doğrudan kabul; Fall 2025: 1.520 başvuru, %12 kabul oranı, ağırlıklı GPA %25–75: 4.56–4.84",
+          "Sonradan geçiş: 3.500 hazırlık GPA barajı"
+        ],
+        "official_program_url": "https://samueli.ucla.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Materials Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Samueli School of Engineering — doğrudan kabul; Fall 2025: 825 başvuru, %11 kabul oranı, ağırlıklı GPA %25–75: 4.61–4.85",
+          "Sonradan geçiş: 3.000 hazırlık GPA barajı"
+        ],
+        "official_program_url": "https://samueli.ucla.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Undeclared — Engineering and Applied Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S. (kararsız giriş)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Yalnızca 1. sınıf adaylarına açıktır; sonradan bu statüye geçiş yapılamaz",
+          "Fall 2025: 2.373 başvuru, %6,4 kabul oranı, ağırlıklı GPA %25–75: 4.47–4.80",
+          "Kabul sonrası 2. sınıf Güz başına kadar min 2.700 hazırlık GPA ve önkoşullarla (CS/CSE/CE için ilk deneme C/B- şartları dahil) istenen mühendislik bölümünü seçme garantisi"
+        ],
+        "official_program_url": "https://www.seasoasa.ucla.edu/change-of-major-2/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architectural Studies",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 2,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "KRİTİK: School of the Arts and Architecture (SOAA) — YALNIZCA ÜST DÜZEY / TRANSFER ADAYLARINA AÇIKTIR (1. sınıf lise mezunlarına kapalıdır!)",
+          "Resmî arts.ucla.edu sayfası: 'B.A., Architectural Studies (Transfer only; this major is not open to First Years)' — 2 yıllık üst düzey (upper-division) stüdyo programıdır",
+          "Ek başvuru (supplemental portfolio + yazılar) son tarihi: 20 Ocak 2027"
+        ],
+        "official_program_url": "https://arts.ucla.edu/resource/prospective-students/undergraduate-admission/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Design (eski Design | Media Arts / DMA)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "School of the Arts and Architecture — Department of Design | Media Arts yeni yapılanmasıyla B.A. Design, B.A. Computational Art ve B.A. Games olarak 3 ayrı lisans programına ayrılmıştır",
+          "Fall 2025 Design | Media Arts resmî profili: 1.525 başvuru, %3,1 kabul oranı, ağırlıklı GPA %25–75: 4.00–4.52",
+          "UC başvurusu (30 Kasım) sonrası zorunlu portfolyo/ek başvuru gerekir; ilk tercih bölüm (first-choice major) olarak seçilmelidir"
+        ],
+        "official_program_url": "https://arts.ucla.edu/resource/prospective-students/undergraduate-admission/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Computational Art",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "School of the Arts and Architecture (DMA) — YENİ lisans programı (yaratıcı kodlama, algoritmik sanat, fiziksel bilişim ve etkileşimli sistemler)",
+          "Ek başvuru / portfolyo son tarihi: 15 Aralık 2026 (UC başvurusu 30 Kasım 2026)"
+        ],
+        "official_program_url": "https://arts.ucla.edu/resource/prospective-students/undergraduate-admission/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Games",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "School of the Arts and Architecture (DMA) — YENİ lisans programı (oyun tasarımı, 3B modelleme, oyun motorları, animasyon ve VR)",
+          "Ek başvuru / portfolyo son tarihi: 15 Aralık 2026 (UC başvurusu 30 Kasım 2026)"
+        ],
+        "official_program_url": "https://arts.ucla.edu/resource/prospective-students/undergraduate-admission/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Bioengineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Samueli School of Engineering — doğrudan kabul (1. sınıfta başvurmak büyük avantajdır)",
+          "Fall 2025 resmî profil: 2.632 başvuru, %8,1 kabul oranı, ağırlıklı GPA %25–75: 4.60–4.90",
+          "Sonradan geçiş: 3.500 hazırlık GPA barajı + 'engineering workload' şartı"
+        ],
+        "official_program_url": "https://samueli.ucla.edu/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Molecular, Cell, and Developmental Biology",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science (Life Sciences) — 1. sınıf kabulünde bölüm seçimi avantaj/dezavantaj yaratmaz (Fall 2025 Life Sciences: 31.694 başvuru, %11 kabul, ağırlıklı GPA %25–75: 4.44–4.75)",
+          "Ayrıca College içinde Computational Biology (B.S., pre-major), Biochemistry (B.S.), Biology (B.S.), Chemistry (B.S.), Physics (B.S./B.A.) ve Mathematics / Applied Mathematics (B.S., pre-major) seçenekleri sunulur"
+        ],
+        "official_program_url": "https://www.mcdb.ucla.edu/undergraduate/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Microbiology, Immunology, and Molecular Genetics",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science (Life Sciences) — pre-major olarak başlanır; önkoşullar tamamlanınca major statüsüne geçilir"
+        ],
+        "official_program_url": "https://mimg.ucla.edu/education/undergraduate"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Computational Biology",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science (Life Sciences) — pre-major olarak kabul edilir (biyoinformatik, hesaplamalı biyoloji ve nicel yaşam bilimleri)"
+        ],
+        "official_program_url": "https://admission.ucla.edu/apply/majors"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Nursing - Prelicensure",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Joe C. Wen School of Nursing — doğrudan kabul; Fall 2025: 5.669 başvuru, %0,5 kabul oranı (31 kabul! UCLA'nın en seçici programı), ağırlıklı GPA %25–75: 4.42–4.61",
+          "Zorunlu ek başvuru (apply.nursing.ucla.edu): Statement of Purpose (2–3 sayfa PDF), Resume (PDF) — son tarih 15 Ocak 2027; 2 tavsiye formu — son tarih 25 Ocak 2027",
+          "İlk tercih bölüm olarak seçilmesi şarttır; UCLA'da lisans düzeyinde Tıp (MD) veya Diş Hekimliği (DDS) yoktur"
+        ],
+        "official_program_url": "https://www.nursing.ucla.edu/programs-admissions/academic-programs/bachelor-of-science/apply"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Public Health",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Fielding School of Public Health — 1. sınıf adayları College üzerinden pre-major olarak kabul edilir ve 2. yılda yarışmalı (competitive) iç başvuru yapar",
+          "B.A. daha hafif fen/istatistik hazırlığı, B.S. ise Life Sciences Core (yaşam bilimleri, matematik, kimya, fizik) gerektirir; 2 çeyreklik capstone içerir"
+        ],
+        "official_program_url": "https://ph.ucla.edu/degrees-programs/find-compare-degree-programs"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business Economics",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science (Social Sciences) — pre-major statüsüyle kabul edilir; önkoşullar tamamlanınca major'a geçilir (Fall 2025 Social Sciences: 37.333 başvuru, %9,3 kabul, ağırlıklı GPA %25–75: 4.41–4.76)",
+          "AP Microeconomics (5) = ECON 1 (4 kredi); AP Macroeconomics (5) = ECON 2 (4 kredi) muafiyeti sağlar (Mayıs 2021 sonrası sınavlar için)"
+        ],
+        "official_program_url": "https://economics.ucla.edu/undergraduate/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science (Social Sciences) — pre-major statüsüyle kabul edilir",
+          "Ayrıca College içinde Mathematics/Economics (B.S.) ve Mathematics, Financial Actuarial (B.S.) nicel alternatifleri mevcuttur; UCLA'da klasik lisans düzeyinde İşletme (BBA) okulu yoktur"
+        ],
+        "official_program_url": "https://economics.ucla.edu/undergraduate/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science (Social Sciences) — pre-major statüsüyle kabul edilir",
+          "UCLA'da lisans düzeyinde Hukuk (LLB) yoktur (JD yüksek lisans/mesleki düzeydedir). İlgili diğer lisanslar: Global Studies (B.A., pre-major), International Development Studies (B.A., pre-major) ve Luskin School of Public Affairs B.A. Public Affairs (2. yıl Kış iç başvuru)"
+        ],
+        "official_program_url": "https://polisci.ucla.edu/undergraduate/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science (Life Sciences) — pre-major statüsüyle kabul edilir",
+          "AP Psychology (4–5) = PSYCH 10 (4 kredi) muafiyeti sağlar"
+        ],
+        "official_program_url": "https://www.psych.ucla.edu/undergraduate/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychobiology",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science (Life Sciences) — pre-major statüsüyle kabul edilir; biyoloji/sinirbilim ve psikoloji birleşimi (pre-med için popüler)"
+        ],
+        "official_program_url": "https://www.psych.ucla.edu/undergraduate/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Cognitive Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science (Life Sciences) — pre-major statüsüyle kabul edilir; ayrıca Neuroscience (B.S.) mevcuttur"
+        ],
+        "official_program_url": "https://www.psych.ucla.edu/undergraduate/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Film and Television",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "School of Theater, Film and Television (TFT) — Fall 2025: 1.884 başvuru, %1,3 kabul oranı, ağırlıklı GPA %25–75: 4.06–4.46",
+          "Acceptd üzerinden zorunlu ek başvuru: Personal Essay (max 2 sayfa), Life Challenge Essay (max 2 sayfa), Writing Sample (3 sayfa eleştirel veya 5 sayfa yaratıcı yazı), Video Interview (max 3 dk), 2 tavsiye mektubu ve resmi olmayan transkript",
+          "Ek başvuru tarihi uyarısı: merkezî supplemental tablosu 7 Aralık 2026, bölümün kendi sayfası (EXTENDED) 9 Aralık 2026 göstermektedir; güvenli erken teslim 7 Aralık 2026'dır"
+        ],
+        "official_program_url": "https://www.tft.ucla.edu/programs/film-television-digital-media-ba/apply-to-film-television-digital-media-ba/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Theater",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "School of Theater, Film and Television (TFT) — Fall 2025: 1.409 başvuru, %8,2 kabul oranı, ağırlıklı GPA %25–75: 4.07–4.36",
+          "Ek başvuru son tarihi: 7 Aralık 2026; odak alanları: Acting, Design/Production, Integrated Studies, Musical Theater",
+          "KRİTİK: Theater öğrencileri 4 yıl boyunca Film and Television bölümüne geçiş YAPAMAZ"
+        ],
+        "official_program_url": "https://www.tft.ucla.edu/programs/theater-ba/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Art",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "School of the Arts and Architecture (SOAA) — Fall 2025: 1.405 başvuru, %3,3 kabul oranı, ağırlıklı GPA %25–75: 3.87–4.26",
+          "Ek başvuru / portfolyo son tarihi: 20 Ocak 2027 (UC başvurusu 30 Kasım 2026)"
+        ],
+        "official_program_url": "https://www.art.ucla.edu/undergraduate/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Music Performance / Composition / Music Industry / Global Jazz Studies / Ethnomusicology / Musicology",
+        "ucas_or_program_code": null,
+        "degree_type": "B.M. (Performance) / B.A. (diğerleri)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Herb Alpert School of Music — Fall 2025 genel: 1.175 başvuru, %24 kabul (Composition %7,5; Music Education %11; Global Jazz %18; Music History & Industry %25; Performance %27; Musicology %57; Ethnomusicology %69)",
+          "Acceptd üzerinden zorunlu ek başvuru son tarihi: 4 Aralık 2026 23:59 PST (Music Performance/Education/Global Jazz için ön eleme kaydı, Composition için portfolyo); final audition/mülakat Ocak sonu"
+        ],
+        "official_program_url": "https://schoolofmusic.ucla.edu/admissions/undergraduate/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History / English / Sociology",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Letters and Science — History ve Sociology pre-major statüsüyle kabul edilir; Fall 2025 Humanities: 11.569 başvuru, %9,9 kabul, ağırlıklı GPA %25–75: 4.41–4.75",
+          "Not: College içindeki Communication (B.A.) programı 1. sınıflara kapalı olup yalnız junior transfer adaylarına açıktır"
+        ],
+        "official_program_url": "https://history.ucla.edu/undergraduate/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": "UC asgari uluslararası/eyalet-dışı GPA: 3.40/4.00 (10. ve 11. sınıf A–G derslerinden); gerçek rekabet düzeyi çok daha yüksektir — Fall 2025 kabul edilenler medyan ağırlıksız 4.00 (25–75%: 3.95–4.00), ağırlıklı medyan 4.61 (25–75%: 4.44–4.78); Fall 2026 uluslararası kabul ortalaması ağırlıksız 3.97.",
+      "details": "Türkiye, UC sisteminin 'All other countries' kategorisindedir: 12 yıllık Türk MEB lise diploması (kendi ülkesinde üniversiteye giriş hakkı sağlayan mezuniyet belgesi) + 15 yıllık (A–G) üniversite hazırlık ders örüntüsüyle (2 yıl tarih/sosyal bilim, 4 yıl eğitim dilinde kompozisyon/edebiyat, 3 yıl [4 önerilir] matematik, 2 yıl [3 önerilir] laboratuvar bilimi, 2 yıl [3 önerilir] yabancı dil, 1 yıl görsel/sahne sanatları, 1 yıl seçmeli) doğrudan 1. sınıfa (first-year) başvuru yapılır. YKS (TYT/AYT) zorunluluğu yoktur. Değerlendirme tamamen bütünseldir (13 fakülte onaylı kriter); okulun sunduğu en zorlu müfredat (ör. AP dersleri) bağlamında değerlendirilir. Başvuru sırasında transkript veya tavsiye mektubu gönderilmez (yalnız TFT ve Nursing gibi ek başvurular hariç); tüm ders/notlar ve AP/uluslararası sınavlar öz beyan (self-report) edilir, kabul sonrası resmî belgeler 1 Temmuz'a (AP/IB skorları 15 Temmuz'a) kadar teslim edilir."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_and_strongly_recommended_for_rigor",
+      "min_ap_count": "Zorunlu asgari AP sayısı yoktur (bütünsel değerlendirmede okulun sunduğu AP/ileri derslerde yüksek başarı beklenir)",
+      "min_ap_scores": "AP zorunlu değildir; kredi ve yerleşim için genelde en az 3/5, ders eşdeğerliği (muafiyet) için çoğunlukla 4–5/5 aranır",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu değil; rekabetçilik ve yerleşim için AP Calculus BC (5 → MATH 31A+31B), AP Physics C: Mechanics (4–5 → Samueli PT kodu ile PHYSICS 1A) ve AP Computer Science A önerilir"
+        ],
+        "core_engineering": [
+          "Zorunlu değil; Samueli için AP Calculus BC (5), AP Physics C: Mechanics (4–5), AP Chemistry (4–5 → CT kodu ile CHEM 20A) güçlü avantaj sağlar"
+        ],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [
+          "Zorunlu değil; AP Calculus BC, AP Chemistry (4–5), AP Physics C: Mechanics (4–5), AP Biology önerilir"
+        ],
+        "molecular_compbio": [
+          "Zorunlu değil; AP Biology, AP Chemistry, AP Calculus AB/BC, AP Statistics önerilir"
+        ],
+        "medicine_health": [
+          "Nursing (doğrudan kabul): zorunlu AP yok ancak güçlü fen/matematik (AP Chemistry, AP Biology, AP Calculus/Stats) kritiktir"
+        ],
+        "econ_business_finance": [
+          "Zorunlu değil; AP Calculus AB/BC, AP Microeconomics (5 → ECON 1), AP Macroeconomics (5 → ECON 2), AP Statistics önerilir"
+        ],
+        "law_ir_politics": [],
+        "psychology_cogsci": [
+          "Zorunlu değil; AP Psychology (4–5 → PSYCH 10), AP Statistics, AP Biology önerilir"
+        ],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar (UCLA'da kredi verilmez — College tablosunda açık not)",
+        "AP Research (UCLA'da kredi verilmez — College tablosunda açık not)",
+        "AP Precalculus (UC genel politikası: 2024 ve sonrası sınavlara kredi verilmez)"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "College of Letters & Science ve Samueli School of Engineering AP kredi tabloları farklıdır; AP birimleri Genel Eğitim (GE) gereksinimlerini KARŞILAMAZ ancak mezuniyet toplam kredisine eklenir ve azami kredi limitine (unit max) sayılmaz (çakışan AP/IB/üniversite derslerinden yalnız biri sayılır). Kritik farklar: (1) AP Calculus AB: College'da 3–4 = MATH Calculus (4 kredi, QR), 5 = MATH 31A (4 kredi, QR); Samueli'de 3–5 = MATH Calculus (4 kredi, MT: 5 alan MATH 31A seçebilir). (2) AP Calculus BC: College'da 3 = Calculus (8, QR), 4 = 31A/Calculus (8, QR), 5 = 31A+31B (8, QR); Samueli'de 4 alan MATH 31A (+4 title), 5 alan MATH 31A+31B (toplam 8 kredi) seçebilir. (3) AP Chemistry: College'da 3 = Introductory (8), 4–5 = General (8); Samueli'de 4–5 (CT kodu) = CHEM 20A (4 kredi) + 4 title kredi! (4) AP Physics C: Mechanics (3–5 = 4 kredi; E&M ayrı 4 kredi; tüm fizik sınavları toplam max 8 kredi): Samueli'de 4–5 (PT kodu) = PHYSICS 1A (4 kredi) seçilebilir! (5) AP Biology: her iki okulda 3–5 = LIFE SCI Unassigned 8 kredi. (6) AP Computer Science A: her iki okulda 3–5 = COM SCI Unassigned 8 kredi (CSP: 8 kredi). (7) AP Microeconomics / Macroeconomics (Mayıs 2021+): 3–4 = Unassigned 4, 5 = ECON 1 / ECON 2 (4 kredi). (8) AP Psychology: 3 = Unassigned 4, 4–5 = PSYCH 10 (4 kredi). (9) AP English Lang/Lit (ikisi toplam max 8 kredi): 3 = EW (Entry Level Writing), 4–5 = ENGCOMP 3 (EW + W1). (10) AP Foreign Languages (Çince/Fransızca/Almanca/İtalyanca/Japonca/İspanyolca/Latince 4–5): College'da FL şartını karşılar, Samueli'de yalnız İspanyolca FL etiketi taşır. (11) AP Research ve AP Seminar: UCLA kredi/birim VERMEZ."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TAMAMEN TEST-FREE: UCLA kabul veya burs değerlendirmesinde SAT ve ACT puanlarını KESİNLİKLE DİKKATE ALMAZ (başvuruda sorulmaz ve incelenmez). Yalnız kabul sonrası asgari uygunluk veya ders yerleşimi (course placement) için alternatif olarak sunulabilir. (UCLA ACT: 0448, SAT/College Board: 4837.)",
+      "subject_entrance_tests": [],
+      "interview_required": "Genel kabulde mülakat YOKTUR. İstisnalar: School of Theater, Film and Television (Film & TV ek başvurusunda max 3 dakikalık video mülakat) ve Herb Alpert School of Music (ön eleme sonrası Ocak sonu audition/mülakat)."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "UCLA rekabetçi eşikler (admission.ucla.edu/apply/international-applicants ve International Admission Guide 2026): TOEFL iBT yeni 1–6 ölçeği (21 Ocak 2026 sonrası) 5 veya üzeri (tüm alt skorlar 5+) | TOEFL iBT eski 0–120 ölçeği 100 üzeri (tüm alt skorlar 24+; Fall 2026 kabul edilen uluslararası ortalaması: 114!) | IELTS Academic 7.5+ | Duolingo English Test (DET) 135+. (Karşılaştırma — UC sistem geneli asgari eşikler: TOEFL iBT yeni 4.5 / eski 80; IELTS 6.5; DET 115.) 'MyBest Scores', superscore ve IELTS One Skill Retake KABUL EDİLMEZ. Testlerin başvuru son tarihine (30 Kasım) kadar alınmış olması gerekir; skorlar UC portalında en geç Ocak ayına kadar güncellenip öz beyan edilebilir.",
+      "rc_english_medium_waiver_accepted": true,
+      "local_language_requirement": null,
+      "notes": "UCLA politikasına göre lise eğitiminin TAMAMINI İngilizce alanlar İngilizce yeterliğini sağlamış sayılır; ancak İngilizcenin resmî eğitim dili olmadığı bir ülkede (ör. Türkiye) lise okuyan adaylar 3 yıldan AZ İngilizce eğitim gördüyse TOEFL/IELTS/DET sunmak zorundadır. Ayrıca UC sistem genelinde AP English Language/Literature (3–5) veya IB English A (SL 6–7 / HL 5–7) yeterlik sağlar. Buna karşın, UCLA uluslararası kılavuzu ve Fall 2026 kabul edilen uluslararası öğrencilerin 114 TOEFL ortalaması göz önüne alındığında, İngilizce eğitim veren özel Türk liselerinden başvuran adayların bile rekabetçilik için yüksek TOEFL/IELTS/DET skoru alması ve kabul sonrası ESLPE (English-as-a-Second-Language Placement Exam) sınavına girebileceğini bilmesi önerilir."
+    },
+    "application_process": {
+      "portal": "University of California (UC) Application (admission.universityofcalifornia.edu/apply-now.html). Uluslararası (ABD dışı okulda okuyan) başvuru ücreti: kampüs başına $95 (iade edilmez; ABD kurumunda okuyan uluslararasılar $80 ödeyebilir). ERKEN BAŞVURU (EA/ED) YOKTUR. Yalnız Fall (Güz) dönemi kabulü vardır. UCLA 1. sınıf adaylarını YALNIZCA ilk tercih bölümü (first-choice major) için değerlendirir; alternatif bölüm dikkate alınmaz!",
+      "deadlines": [
+        {
+          "round": "UC Başvuru Açılışı (Fall 2027)",
+          "date": "1 Ağustos 2026",
+          "note": "Başvuru doldurulmaya açılır"
+        },
+        {
+          "round": "UC Başvuru Gönderim Penceresi (Tek Dönem)",
+          "date": "1 Ekim – 30 Kasım 2026",
+          "note": "EA/ED yoktur; admission.ucla.edu/apply/first-year bir satırda 1 Aralık da zikreder ancak resmî pencere ve son tarih 30 Kasım'dır"
+        },
+        {
+          "round": "Herb Alpert School of Music Ek Başvuru",
+          "date": "4 Aralık 2026 23:59 PST",
+          "note": "Acceptd üzerinden; ön eleme kayıtları / kompozisyon portfolyosu"
+        },
+        {
+          "round": "TFT Film & TV ve Theater Ek Başvuru",
+          "date": "7 Aralık 2026 (FTVDM bölüm sayfasında uzatılmış 9 Aralık 2026)",
+          "note": "Acceptd; güvenli erken teslim 7 Aralık 2026"
+        },
+        {
+          "round": "SOAA: Computational Art, Games, Dance, World Arts & Cultures",
+          "date": "15 Aralık 2026",
+          "note": "Portfolyo / ek başvuru"
+        },
+        {
+          "round": "Joe C. Wen School of Nursing Ek Başvuru",
+          "date": "15 Ocak 2027 (tavsiye formları 25 Ocak 2027)",
+          "note": "apply.nursing.ucla.edu"
+        },
+        {
+          "round": "SOAA: Art ve Architectural Studies (transfer) Ek Başvuru",
+          "date": "20 Ocak 2027",
+          "note": "Portfolyo (Architectural Studies 1. sınıfa kapalı)"
+        },
+        {
+          "round": "Kabul Karar Bildirimi (First-Year)",
+          "date": "Mart sonu (2027)",
+          "note": "Transfer bildirimi Nisan sonu"
+        },
+        {
+          "round": "Kayıt Onayı (SIR Deposit) & Kampüs Yurdu Başvurusu",
+          "date": "1 Mayıs 2027",
+          "note": "Transfer SIR: 1 Haziran 2027"
+        },
+        {
+          "round": "Resmî Final Transkript & AP/IB Skorları",
+          "date": "Transkript: 1 Temmuz 2027 | AP/IB: 15 Temmuz 2027",
+          "note": "Kabul edilen öğrenciler için zorunlu teslim tarihleri"
+        }
+      ],
+      "reference_letters_count": "Genel UCLA/UC lisans başvurusunda tavsiye mektubu İSTENMEZ ve kabul edilmez. İstisnalar (yalnız ek başvuru): Film & Television (Acceptd, 2 mektup) ve Nursing (2 tavsiye formu, 25 Ocak 2027).",
+      "essays_or_personal_statement": "UC Personal Insight Questions (PIQs): 8 sorudan seçilen 4 soruya yanıt; her biri en fazla 350 kelime (tüm sorular eşit ağırlıklıdır).",
+      "portfolio_or_maker_supplement": "College of Letters & Science, Samueli School of Engineering, Luskin Public Affairs ve Fielding Public Health için YOKTUR. Yalnız 4 sanat/meslek okulunda zorunludur: School of the Arts & Architecture (Art, Design, Computational Art, Games, Dance, WAC, Architectural Studies [transfer]), Herb Alpert School of Music (Acceptd + audition/portfolyo), School of Theater, Film and Television (Acceptd + yazılar + 3 dk video) ve School of Nursing (Statement of Purpose + resume + 2 tavsiye).",
+      "required_documents_checklist": [
+        "UC Application (1 Ekim – 30 Kasım 2026) ve kampüs başına $95 uluslararası başvuru ücreti",
+        "4 adet UC Personal Insight Question (PIQ) yanıtı (8 sorudan 4'ü, her biri max 350 kelime)",
+        "Eksiksiz öz beyan akademik geçmiş (9–12. sınıf Türk MEB transkriptindeki tüm dersler ve notlar birebir)",
+        "AP ve diğer uluslararası/harici sınav sonuçları ve girilecek sınav planı (International External Exams bölümü; varsa tahmini notlar)",
+        "İngilizce yeterlik testi skorları (TOEFL iBT / IELTS Academic / DET — 30 Kasım'a kadar sınava girilmesi ve en geç Ocak'ta öz beyan edilmesi; kabul sonrası resmi gönderim)",
+        "Etkinlikler, ödüller, gönüllülük ve iş deneyimleri bölümü (6 kategoride)",
+        "Özel okullar için zorunlu ek başvuru / portfolyo / audition (Arts, DMA, Music, TFT, Nursing — 4 Aralık – 20 Ocak tarihleri arası)",
+        "Kabul sonrası: I-20 / F-1 vizesi için yeterli mali kaynak kanıtı (Dashew Center — Fall 2026 min ~$80.739 + $5.000 önerilen ek pay)",
+        "Kabul sonrası: Resmî final transkriptler (orijinal + İngilizce çeviri, 1 Temmuz'a kadar) ve resmî AP/IB skor raporları (15 Temmuz'a kadar)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026–2027 UCLA resmî lisans maliyet tablosu (Temmuz 2026 güncellemesi, admission.ucla.edu & financialaid.ucla.edu/go/coa): University Fees $16.430 (UC Systemwide Tuition $15.588 + Campus Fees $842) + Nonresident Supplemental Tuition (NRST) $39.270 = TOPLAM HARÇ VE ÜCRET $55.700/yıl. Sağlık sigortası (UC SHIP, eşdeğer sigorta ile feragat edilebilir): $3.885. UC Tuition Stability Plan uyarınca giriş kohortunun temel Tuition, Student Services Fee ve NRST tutarı 6 akademik yıla kadar sabit kalır (2021–22'de $12.570+$29.754 → 2025–26'da $14.934+$37.602 → 2026–27'de $15.588+$39.270). Karşılaştırma: 2027–2028 UC sistem geneli ortalama eyalet-dışı TAHMİNİ (admission.universityofcalifornia.edu): UC Tuition (NRST dahil) $57.300 + Campus Fees $1.900 + Housing/Meals $21.700 + Health Insurance $3.900 + Books $1.400 + Personal/Transp $3.900 = $90.100/yıl kampüs içi ($89.700 kampüs dışı).",
+      "annual_tuition_eu": "ABD vatandaşları için de Kaliforniya dışı (out-of-state) ücret aynıdır ($55.700/yıl + yaşam). Yalnız Kaliforniya eyaletinde ikamet edenler (CA residents) NRST ($39.270) ödemez ve 2026–2027 kampüs içi toplam COA'sı $45.500'dür.",
+      "estimated_annual_living_cost": "2026–2027 UCLA resmî kampüs içi (Residence Halls, 9 ay): Konaklama $12.299 + Yemek $7.568 = $19.867 + Kitap/Malzeme $1.588 + Ulaşım $969 + Kişisel $2.761 + UC SHIP Sağlık Sigortası $3.885 → TOPLAM EYALET-DIŞI / ULUSLARARASI COA: $84.770/yıl (kampüs dışı daire: $87.056/yıl; commuter: $75.977/yıl).",
+      "visa_blocked_account_or_proof": "F-1 öğrenci vizesi ve I-20 için UCLA Dashew Center'a yeterli finansal kaynak kanıtı zorunludur. Resmî admission.ucla.edu/apply/international-applicants sayfasına göre Fall 2026 kabul edilen uluslararası öğrenciler için asgari kanıt tutarı yaklaşık $80.739 (kişisel/beklenmedik/yaz giderleri için ek $5.000 önerilir) olup bu rakam her yıl artmaktadır. Tüm F-1 öğrencileri için sağlık sigortası zorunludur.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "UCLA Uluslararası Lisans Mali Yardım / Burs Politikası",
+          "coverage": "$0 — UCLA ABD vatandaşı veya daimi oturum sahibi (permanent resident) OLMAYAN lisans öğrencilerine İHTİYAÇ TEMELLİ VEYA KURUMSAL BURS / MALİ YARDIM VERMEZ.",
+          "criteria": "Resmî admission.ucla.edu/apply/international-applicants metni: 'UCLA does not award scholarships or financial aid to undergraduate students who are not citizens or permanent residents of the United States.' UC Regents Bursu gibi okul içi ödüller de Kaliforniya ikamet şartı taşır.",
+          "deadline": "Uygulanamaz"
+        },
+        {
+          "name": "Dış / Özel veya Ülke Kaynaklı Burslar (ör. TEV, Fulbright dışı özel vakıflar, IEFA)",
+          "coverage": "Dış kaynağa göre değişir",
+          "criteria": "UCLA uluslararası adayları yalnızca dış/özel kaynaklara ve kendi ülkesinin konsolosluk/kurum burslarına yönlendirir.",
+          "deadline": "İlgili dış kurumun takvimine göre"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "UCLA'da lisans düzeyinde Tıp (MD), Diş Hekimliği (DDS) ve Hukuk (LLB/JD) yoktur; bu alanlar ABD'de yüksek lisans/mesleki doktora (grad) düzeyindedir. Uluslararası lisans öğrencileri tıp öncesi (pre-med) için Psychobiology, MCDB, MIMG veya Bioengineering; hukuk öncesi (pre-law) için Political Science, Economics, History veya Philosophy okuyabilir. Ayrıca UCLA'da klasik lisans İşletme (BBA) bulunmadığından Business Economics/Economics veya Financial Actuarial Math tercih edilip MBA'e köprü kurulur.",
+    "fit_by_field": {
+      "cs_software": "Çok güçlü ancak son derece rekabetçi doğrudan kabul: Samueli School of Engineering CS (%7,3, 4.64–4.92 wGPA), CSE (%7,2) ve Computer Engineering (%4,7). Dışarıdan sonradan geçiş 3.700 kesin hazırlık GPA + CS 31/32/33 ilk deneme B- barajıyla çok zordur. College'daki Data Theory, Stats & Data Science, Math of Computation ve Linguistics & CS ise majordan bağımsız College değerlendirmesiyle güçlü alternatiflerdir.",
+      "core_engineering": "ABD'nin ilk 10–15 mühendislik okullarından Samueli: MechE (%3,9!), AeroE (%4,7), Civil (%7,6), EE (%8,7), Materials (%11), ChemE (%12) ve 1. sınıfa özel Undeclared Engineering (%6,4). Tüm dallara doğrudan kabul esastır.",
+      "design_3d_modeling": "Architectural Studies (B.A.) 1. SINIFLARA KAPALIDIR (yalnız transfer/üst düzey, 2 yıl). Buna karşın DMA bölümünün yeni 4 yıllık B.A. Design, B.A. Computational Art ve B.A. Games (3B modelleme, oyun motoru, VR) programları olağanüstü güçlü fakat %3 civarı kabul oranıyla çok seçicidir (15 Aralık ek başvuru/portfolyo).",
+      "biomedical_bioeng": "Samueli B.S. Bioengineering (%8,1 kabul, 4.60–4.90 wGPA) Los Angeles biyoteknoloji/UCLA Health ekosistemiyle doğrudan bağlantılı, üst düzey bir lisans programıdır.",
+      "molecular_compbio": "Çok güçlü araştırma odaklı College Life Sciences alanı: MCDB, MIMG, Computational Biology, Biochemistry, Biology, Chemistry, Physics, Math/Applied Math (Fall 2025 Life Sciences %11, Physical Sciences %14; College'da major seçimi kabul şansını etkilemez).",
+      "medicine_health": "Lisans Tıp (MD) / Diş Hekimliği (DDS) YOKTUR. Joe C. Wen School of Nursing Prelicensure B.S. %0,5 kabul oranıyla (5.669 başvuruda 31 kabul!) aşırı seçicidir (ek başvuru 15 Ocak). Public Health (B.A./B.S.) 2. yılda yarışmalı iç başvuruyla alınan güçlü bir seçenektir.",
+      "econ_business_finance": "Klasik BBA yerine son derece saygın Business Economics (B.A.), Economics (B.A.), Math/Economics (B.S.) ve Financial Actuarial Math (B.S.) sunulur (College Social Sciences %9,3).",
+      "law_ir_politics": "Lisans Hukuk (LLB) YOKTUR. Political Science (B.A.), Global Studies, International Development Studies ve Luskin Public Affairs (2. yıl iç başvuru) güçlü sosyal bilim/kamu politikası rotalarıdır.",
+      "psychology_cogsci": "Çok güçlü: Psychology (B.A.), Psychobiology (B.S.), Cognitive Science (B.S.) ve Neuroscience (B.S.) — tamamı College içinde yer alır ve pre-med/araştırma için geniş laboratuvar imkânı sunar.",
+      "humanities_arts_media": "Dünya çapında ikonik: TFT Film & TV (%1,3 kabul! Acceptd + 2 tavsiye + video mülakat), Theater (%8,2; Film'e geçiş yasak!), SOAA Art (%3,3), Herb Alpert School of Music (7 farklı program, 4 Aralık Acceptd), History, English, Sociology. (Communication B.A. yalnız junior transferlere açıktır.)"
+    },
+    "general_notes": {
+      "advantages": [
+        "Dünya genelinde ilk 50'de (QS 2026: #46) ve ABD'nin en güçlü kamu araştırma üniversitelerinden biri; 140'tan fazla lisans programı ve geniş araştırma/staj (Los Angeles & UCLA Health) ekosistemi",
+        "Tamamen TEST-FREE politika: SAT/ACT puanları kabul veya burs kararında kesinlikle kullanılmaz",
+        "UC Tuition Stability Plan: giriş yılında belirlenen Tuition, Student Services Fee ve NRST 6 akademik yıla kadar sabit kalır (bütçe öngörülebilirliği!)",
+        "Tek UC başvurusuyla (4 PIQ, 1 Ekim – 30 Kasım) tüm UC kampüslerine aynı anda başvuru kolaylığı; erken karar (ED/EA) baskısı yok",
+        "College of Letters & Science başvurularında major seçiminin kabul olasılığını etkilememesi (veri bilimi, biyoloji, ekonomi, psikoloji ve beşeri bilimler için stratejik esneklik)",
+        "AP derslerinde yüksek kredi/muafiyet avantajı (özellikle Samueli'de CT/MT/PT kodlarıyla MATH 31A/31B, CHEM 20A, PHYSICS 1A muafiyeti; College'da ECON 1/2, PSYCH 10, ENGCOMP 3)"
+      ],
+      "risks_and_traps": [
+        "SIFIR ULUSLARARASI MALİ YARDIM (KRİTİK): UCLA ABD vatandaşı/daimi oturum sahibi olmayan lisans öğrencilerine ihtiyaç temelli veya kurumsal burs VERMEZ! 2026–27 kampüs içi tam COA $84.770/yıl (2027–28 UC tahmini ~$90.100/yıl); I-20 için min ~$80.739+ nakit/varlık kanıtı gerekir",
+        "AŞIRI DÜŞÜK KABUL ORANLARI: Fall 2026 uluslararası kabul oranı %8 (24.728 başvuru, ort. ağırlıksız GPA 3.97, ort. TOEFL 114!); Fall 2025 Nursing %0,5, Film & TV %1,3, DMA %3,1, Art %3,3, MechE %3,9, AeroE/CompE %4,7, CS %7,3",
+        "ALTERNATİF BÖLÜM DEĞERLENDİRİLMEZ: UC formunda yazılan 2. tercih (alternate major) UCLA 1. sınıf adayları için İNCELENMEZ; yalnız ilk tercih değerlendirilir!",
+        "MÜHENDİSLİĞE SONRADAN GEÇİŞ TUZAĞI: CS, CSE, CE, MechE ve AeroE için Fall 2025+ girenlerden 3.700 kesin hazırlık GPA ve CS 31/32/33 ilk denemede min B- istenir; junior transferlere tamamen kapalıdır",
+        "ARCHITECTURAL STUDIES & COMMUNICATION KAPALI: Architectural Studies (B.A.) ve Communication (B.A.) 1. sınıf lise mezunlarına KAPALIDIR (yalnız transfer/üst düzey); Theater'dan Film & TV'ye geçiş yasaktır",
+        "AP SEMINAR / RESEARCH KREDİ VERMEZ: UCLA College AP tablosu açıkça kredi verilmediğini belirtir; AP Precalculus da 2024+ kredisizdir",
+        "SÜRE ÇAKIŞMASI & EK BAŞVURULAR: Ana UC başvurusu 30 Kasım'da kapanır ama Music (4 Ara), TFT (7/9 Ara), DMA/CompArt/Games (15 Ara), Nursing (15 Oca) ve Art (20 Oca) ayrı portfolyo/Acceptd teslimi ister; genel başvuruda tavsiye mektubu gönderilmez!"
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre UCLA hedefleyen adaylar için L11–L12 stratejisi: (1) SAT/ACT yerine tamamen A–G ders yükü, 10–11. sınıf GPA (hedef 3.95–4.00 ağırlıksız!) ve 4 güçlü PIQ yanıtına odaklanın; tek başvuru penceresi 1 Ekim – 30 Kasım'dır ve ilk tercih bölümünüzü (alternate major incelenmediği için!) stratejik seçin. (2) Mühendislik/CS/Biyomühendislik hedefliyorsanız College'dan sonradan geçmeye güvenmeyip doğrudan Samueli'ye başvurun; AP Calculus BC (hedef 5), AP Physics C: Mechanics (hedef 4–5), AP Chemistry (hedef 4–5) ve AP CS A ile hem dosya gücünü hem 1. sınıf muafiyetini (MT/PT/CT) garantileyin. (3) AP Seminar ve AP Research UCLA'da kredi vermediğinden çekirdek müfredat derslerinizi bunlara feda etmeyin. (4) Ekonomi/Veri/Psikoloji/Biyoloji/Siyaset/Beşeri alanlar için College'ın AP kredi getiren derslerini (Econ 5→ECON 1/2, Psych 4–5→PSYCH 10, English Lang/Lit 4–5→ENGCOMP 3, Stats, Bio, World/US History) dengeleyin. (5) Mimarlık için Architectural Studies'in 1. sınıfa kapalı olduğunu unutmayın; 3B/tasarım için Games/Computational Art/Design (15 Ara portfolyo) ve Film için Acceptd (7 Ara) hazırlığını L11 yazından başlatın. (6) İngilizce eğitim veren özel Türk liselerinde 3+ yıl İngilizce eğitim şartı muafiyet sağlasa da kabul edilen uluslararası öğrencilerin TOEFL ortalaması 114 olduğundan en geç Kasım sonuna kadar TOEFL iBT (hedef 5+/6 yeni veya 105–110+ eski) / IELTS (7.5+) / DET (135+) alın. (7) BÜTÇE GERÇEĞİ: Sıfır kurumsal burs nedeniyle 4 yıllık toplam maliyet $340.000–$380.000+ bandına ulaşır; ailenin bu bütçeyi karşılayıp karşılamayacağını başvuru öncesinde netleştirin."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 genel sırası (#46; 2025: #42) arama özetinden teyit edilmiştir; resmî ucla.edu haber bülteninden doğrudan çekilemedi.",
+      "QS World University Rankings by Subject 2026 bireysel alan sıralamaları topuniversities.com / newsroom.ucla.edu üzerinden doğrudan çekilemediği için 'UNVERIFIED' olarak bırakılmıştır.",
+      "UCLA Academic Planning & Budget üzerindeki 'Common Data Set 2026-27' PDF dosyası (apb.ucla.edu/file/c4b5eb8d-4e2a-47d3-b381-8d3eed6e1b43) indirildi ancak boş/doldurulmamış metin şablonu döndürdü; bu nedenle tüm kabul ve GPA istatistikleri doğrudan canlı admission.ucla.edu/apply/first-year/first-year-profile/2025, /2025/major ve resmî UCLA-International-Admission-Guide-2026.pdf (Fall 2026 ara-yaz verileri) kaynaklarından alınmıştır.",
+      "2027–2028 yılına ait kesin UCLA'ya özel COA ve NRST rakamı henüz UCLA Financial Aid sayfasında yayımlanmamıştır (yalnız 2026–2027 UCLA kesin tablosu $84.770 ve UC sistem geneli 2027–2028 ortalama tahmini $90.100 mevcuttur).",
+      "AP Seminar ve AP Research'ün UCLA'da kredi vermediği resmî AP Credit - The College sayfasından doğrudan doğrulanmıştır; ancak bu sınavların UC/UCLA Entry Level Writing Requirement (ELWR) şartını 3+ puanla karşılayıp karşılamadığı wp.ucla.edu sayfasının dinamik yapısı nedeniyle doğrudan HTML'den doğrulanamamıştır (arama özetinde ELWR için kabul edildiği görülmüştür).",
+      "Film and Television (FTVDM) ek başvuru son tarihi merkezî admission.ucla.edu/apply/supplemental-applications tablosunda 7 Aralık 2026, bölümün kendi sayfasında (tft.ucla.edu) ise 'December 9, 2026 (EXTENDED)' olarak görünmektedir; tarih farkı kaydedilmiştir.",
+      "dma.ucla.edu, aud.ucla.edu, statistics.ucla.edu ve luskin.ucla.edu alan adlarında bu oturumda SSL sertifika veya HTTP 403 engeli yaşandığı için bu URL'ler source_urls listesine eklenmemiş; ilgili doğrulamalar arts.ucla.edu ve admission.ucla.edu canlı sayfalarından yapılmıştır."
+    ],
+    "source_urls": [
+      "https://admission.ucla.edu/apply/first-year",
+      "https://admission.ucla.edu/apply/first-year/first-year-requirements",
+      "https://admission.ucla.edu/apply/first-year/first-year-profile/2025",
+      "https://admission.ucla.edu/apply/first-year/first-year-profile/2025/major",
+      "https://admission.ucla.edu/apply/international-applicants",
+      "https://admission.ucla.edu/sites/default/files/documents/UCLA-International-Admission-Guide-2026.pdf",
+      "https://admission.ucla.edu/apply/supplemental-applications",
+      "https://admission.ucla.edu/apply/majors",
+      "https://admission.ucla.edu/admitted-students/ap-credit-the-college",
+      "https://admission.ucla.edu/admitted-students/ap-credit-engineering",
+      "https://admission.ucla.edu/tuition-aid/tuition-fees",
+      "https://admission.ucla.edu/tuition-aid/financial-aid-and-scholarships",
+      "https://admission.ucla.edu/explore/housing-dining",
+      "https://financialaid.ucla.edu/go/coa",
+      "https://financialaid.ucla.edu/types-of-aid/scholarships",
+      "https://registrar.ucla.edu/fees-residence/fee-descriptions",
+      "https://apb.ucla.edu/campus-statistics/common-data-set-undergraduate-profile",
+      "https://internationalcenter.ucla.edu/",
+      "https://www.seasoasa.ucla.edu/change-of-major-2/",
+      "https://www.cs.ucla.edu/undergraduate-requirements/",
+      "https://www.mae.ucla.edu/undergraduate-engineering/",
+      "https://www.college.ucla.edu/",
+      "https://samueli.ucla.edu/",
+      "https://economics.ucla.edu/undergraduate/",
+      "https://www.mcdb.ucla.edu/undergraduate/",
+      "https://mimg.ucla.edu/education/undergraduate",
+      "https://www.psych.ucla.edu/undergraduate/",
+      "https://polisci.ucla.edu/undergraduate/",
+      "https://history.ucla.edu/undergraduate/",
+      "https://english.ucla.edu/undergraduate/",
+      "https://arts.ucla.edu/resource/prospective-students/undergraduate-admission/",
+      "https://www.art.ucla.edu/undergraduate/",
+      "https://www.tft.ucla.edu/programs/film-television-digital-media-ba/apply-to-film-television-digital-media-ba/",
+      "https://www.tft.ucla.edu/programs/theater-ba/",
+      "https://schoolofmusic.ucla.edu/admissions/undergraduate/",
+      "https://www.nursing.ucla.edu/programs-admissions/academic-programs/bachelor-of-science/apply",
+      "https://ph.ucla.edu/degrees-programs/find-compare-degree-programs",
+      "https://admission.universityofcalifornia.edu/apply-now.html",
+      "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/",
+      "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/freshman-requirements-country.html",
+      "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/filling-out-the-application.html",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html",
+      "https://admission.universityofcalifornia.edu/admission-requirements/ap-exam-credits/ap-credits/",
+      "https://admission.universityofcalifornia.edu/tuition-financial-aid/tuition-cost-of-attendance/",
+      "https://admission.universityofcalifornia.edu/tuition-financial-aid/tuition-cost-of-attendance/tuition-stability-plan.html"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -39673,7 +41573,7 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 85,
+  "verifiedCount": 88,
   "byRegion": {
     "EU": {
       "total": 39,
@@ -39685,7 +41585,7 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
     },
     "US": {
       "total": 28,
-      "done": 18
+      "done": 21
     },
     "TR": {
       "total": 10,
@@ -40550,8 +42450,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "caltech.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 87,
@@ -40560,8 +42460,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "umich.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 88,
@@ -40570,8 +42470,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "ucla.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 89,

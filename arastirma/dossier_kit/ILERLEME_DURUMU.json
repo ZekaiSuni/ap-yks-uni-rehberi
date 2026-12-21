@@ -1502,15 +1502,15 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "caltech.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
         "biomedical_bioeng",
         "molecular_compbio"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #10): REA, SAT/ACT politikası, uluslararası Need-Aware %100 need"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #10. 26 program, 34 canlı URL, 6 doğrulama boşluğu. SAT/ACT ZORUNLU (Fall 2025'ten beri; superscore; Bucket sistemi), lise Calculus+Fizik+Kimya şart. REA 1 Kas (kısıtlayıcı), RD 4 Oca, QuestBridge 2 Kas. Uluslararası NEED-AWARE ama kabul edilen ve yardım isteyenlerin belgelenmiş ihtiyacının %100'ü karşılanır (CSS Profile: REA 15 Kas, RD 15 Şub). 2026-27 COA $98.622 (sigorta hariç; +$5.388 isteğe bağlı sigorta). AP/IB otomatik kredi vermez (yalnız ön koşul ikamesi 5/5). IELTS 7.0 / TOEFL 100 (yeni 5.0) / DET 130; İngilizce eğitim veren lise teknik muaf ancak test güçlü önerilir. Mimarlık/Tıp/Hukuk yok."
     },
     {
       "order": 87,
@@ -1519,7 +1519,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "umich.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1530,8 +1530,8 @@
         "law_ir_politics",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #45): Ross, CoE, Taubman Mimarlık, LSA, EA/RD & uluslararası kamu ücreti"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #45 (dizin). 26 program (10/10 alan), 41 canlı URL, 6 doğrulama boşluğu (admissions/finaid 403). CS Advance Selection KALDIRILDI. Test-optional; CDS 2025-26: %16,4 kabul, SAT 1370–1530. Yeni bağlayıcı ED 1 Kas (karar 24 Ara), EA 1 Kas, RD 1 Şub; SMTD tek tarih 1 Ara. Ross doğrudan giriş + portfolyo; Taubman/Stamps portfolyo; UMSI sophomore girişi. Uluslararasılara need-based yardım YOK (sınırlı LSA Int'l Scholarship). Upper-division harç sıçraması (LSA $67.096→$71.798). IELTS 7.0 / TOEFL 100 (yeni 5–6), DET kabul edilmez; TR muafiyet yok. AP kredi tablosu: Calc AB yalnız 5, Seminar/Research kredi yok."
     },
     {
       "order": 88,
@@ -1540,7 +1540,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "ucla.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1551,8 +1551,8 @@
         "humanities_arts_media",
         "design_3d_modeling"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #46): UC test-blind politikası, Film/Medya/Samueli Eng./Ekonomi & non-resident ücret"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #46 (dizin; QS alt sıraları UNVERIFIED). 32 program, 47 canlı URL, 7 doğrulama boşluğu. UC TEST-FREE (SAT/ACT dikkate alınmaz); tek pencere 1 Eki–30 Kas (EA/ED yok); yalnız ilk tercih bölüm değerlendirilir; $95/kampüs. Fall 2026 uluslararası kabul ort. ağırlıksız GPA 3.97, TOEFL ort. 114. Uluslararasılara need-based yardım YOK; 2026-27 UC ücret $16.430 + NRST $39.270 = $55.700 (+sigorta $3.885; Tuition Stability Plan 6 yıl sabit). TFT/Alpert/Sanat için ek başvuru-audition. IELTS 7.5+ / TOEFL yeni 5+ (eski 100+) / DET 135+; 3+ yıl İngilizce eğitim muafiyet yolu. Samueli'de bölüm değişikliği zor."
     },
     {
       "order": 89,

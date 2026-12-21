@@ -1,6 +1,6 @@
 # AP–YKS Üniversite Rehberi — Faz 2 Çok-Alanlı LLM Araştırma Talimatı
 
-> **Amaç:** `ILERLEME_DURUMU.json` kuyruğundaki **#38–95 arası 58 yeni üniversiteyi** (Tam QS 2026 İlk 100 UK/Avrupa/ABD + Türkiye İlk 10; toplam 95 üniversite — 85 tamamlandı, 10 bekliyor) **yalnızca resmî web sitelerinden**, sıfır halüsinasyonla, **10 eşit alana tarafsız yaklaşarak** ve standart JSON formatında araştırmak için bağlayıcı yönergedir.
+> **Amaç:** `ILERLEME_DURUMU.json` kuyruğundaki **#38–95 arası 58 yeni üniversiteyi** (Tam QS 2026 İlk 100 UK/Avrupa/ABD + Türkiye İlk 10; toplam 95 üniversite — 88 tamamlandı, 7 bekliyor) **yalnızca resmî web sitelerinden**, sıfır halüsinasyonla, **10 eşit alana tarafsız yaklaşarak** ve standart JSON formatında araştırmak için bağlayıcı yönergedir.
 
 ---
 

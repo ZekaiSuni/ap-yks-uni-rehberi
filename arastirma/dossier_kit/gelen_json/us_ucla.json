@@ -1,0 +1,665 @@
+{
+  "id": "us_ucla",
+  "university_name": "University of California, Los Angeles (UCLA)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "ucla.edu",
+  "academic_year_checked": "2026-2027 (Fall 2027 başvuru döngüsü; Fall 2025 resmî ayrıntılı profil ve Fall 2026 ara-yaz resmî uluslararası profil verileriyle)",
+  "qs_2026_overall": "#46 dünya (QS World University Rankings 2026 — arama özetinden teyit; 2025: #42; resmî ucla.edu haber bülteninden doğrudan çekilemedi, verification_gaps'te kayıtlı)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (QS World University Rankings by Subject 2026 tabloları bu turda topuniversities.com veya ucla.edu üzerinden doğrudan çekilemedi. Resmî admission.ucla.edu/apply/majors ve seasoasa.ucla.edu sayfaları Samueli School of Engineering'i ABD'de ilk 10–15, Joe C. Wen School of Nursing'i ABD'de ilk 15 ve Fielding School of Public Health'i U.S. News nezdinde ABD'de ilk 10 olarak nitelendirmektedir.)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Samueli School of Engineering — DOĞRUDAN KABUL (1. sınıf başvurusu zorunlu; yalnız ilk tercih bölümü değerlendirilir)",
+        "Fall 2025 resmî profil: 6.806 başvuru, %7,3 kabul oranı, kabul edilenlerin ağırlıklı GPA %25–75 aralığı 4.64–4.92",
+        "Lise dışından / L&S'den sonradan geçiş (Fall 2025+ girenler): en az 2–3 çeyrek 'engineering workload', 3.700 hazırlık GPA (kesin baraj) ve COM SCI 31, 32, 33 derslerinin ilk denemede en az B- ile geçilmesi şarttır",
+        "Yalnızca Fall (Güz) dönemi kabulü; çeyrek (quarter) sistemi"
+      ],
+      "official_program_url": "https://www.cs.ucla.edu/undergraduate-requirements/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science and Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Samueli School of Engineering — doğrudan kabul; Fall 2025: 2.446 başvuru, %7,2 kabul oranı, ağırlıklı GPA %25–75: 4.60–4.91",
+        "Sonradan geçiş (Fall 2025+ girenler): 3.700 hazırlık GPA + COM SCI 31, 32, 33 ilk denemede min B-; yatay geçiş (junior transfer) öğrencilerinin bu alana geçişi kapalıdır"
+      ],
+      "official_program_url": "https://www.cs.ucla.edu/undergraduate-requirements/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Samueli School of Engineering (CS ve ECE ortak bölümü) — doğrudan kabul; Fall 2025: 1.709 başvuru, %4,7 kabul oranı, ağırlıklı GPA %25–75: 4.64–4.86",
+        "Sonradan geçiş (Fall 2025+ girenler): 3.700 hazırlık GPA + COM SCI 31, COM SCI 32, EC ENGR 3 ve EC ENGR M16/COM SCI M51A ilk denemede min B-"
+      ],
+      "official_program_url": "https://samueli.ucla.edu/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Data Theory",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science (Physical Sciences) — pre-major olarak kabul edilir; önkoşullar tamamlanınca major'a geçilir",
+        "College başvurularında 1. sınıf kabul değerlendirmesinde seçilen bölüm (major) kabul şansını etkilemez (Fall 2025 Physical Sciences: 17.863 başvuru, %14 kabul, ağırlıklı GPA %25–75: 4.50–4.80)",
+        "Ayrıca College içinde Statistics and Data Science (B.S., pre-major), Mathematics of Computation (B.S., pre-major) ve Linguistics and Computer Science (B.A.) alternatifleri vardır"
+      ],
+      "official_program_url": "https://admission.ucla.edu/apply/majors"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Samueli School of Engineering — doğrudan kabul; Fall 2025: 6.083 başvuru, %3,9 kabul oranı (Samueli'nin en rekabetçi bölümü!), ağırlıklı GPA %25–75: 4.54–4.83",
+        "Sonradan geçiş (Fall 2025+ girenler): 3.700 hazırlık GPA kesin baraj; yatay geçiş öğrencilerinin sonradan mühendisliğe geçişi yasaktır"
+      ],
+      "official_program_url": "https://www.mae.ucla.edu/undergraduate-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Samueli School of Engineering — doğrudan kabul; Fall 2025: 2.888 başvuru, %4,7 kabul oranı, ağırlıklı GPA %25–75: 4.60–4.88",
+        "Sonradan geçiş (Fall 2025+ girenler): 3.700 hazırlık GPA kesin baraj"
+      ],
+      "official_program_url": "https://www.mae.ucla.edu/undergraduate-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Samueli School of Engineering — doğrudan kabul; Fall 2025: 3.053 başvuru, %8,7 kabul oranı, ağırlıklı GPA %25–75: 4.61–4.84",
+        "Sonradan geçiş: 3.400 hazırlık GPA barajı"
+      ],
+      "official_program_url": "https://samueli.ucla.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Samueli School of Engineering — doğrudan kabul; Fall 2025: 2.717 başvuru, %7,6 kabul oranı, ağırlıklı GPA %25–75: 4.50–4.72",
+        "Sonradan geçiş: 3.000 hazırlık GPA barajı"
+      ],
+      "official_program_url": "https://samueli.ucla.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Chemical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Samueli School of Engineering — doğrudan kabul; Fall 2025: 1.520 başvuru, %12 kabul oranı, ağırlıklı GPA %25–75: 4.56–4.84",
+        "Sonradan geçiş: 3.500 hazırlık GPA barajı"
+      ],
+      "official_program_url": "https://samueli.ucla.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Samueli School of Engineering — doğrudan kabul; Fall 2025: 825 başvuru, %11 kabul oranı, ağırlıklı GPA %25–75: 4.61–4.85",
+        "Sonradan geçiş: 3.000 hazırlık GPA barajı"
+      ],
+      "official_program_url": "https://samueli.ucla.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Undeclared — Engineering and Applied Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S. (kararsız giriş)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Yalnızca 1. sınıf adaylarına açıktır; sonradan bu statüye geçiş yapılamaz",
+        "Fall 2025: 2.373 başvuru, %6,4 kabul oranı, ağırlıklı GPA %25–75: 4.47–4.80",
+        "Kabul sonrası 2. sınıf Güz başına kadar min 2.700 hazırlık GPA ve önkoşullarla (CS/CSE/CE için ilk deneme C/B- şartları dahil) istenen mühendislik bölümünü seçme garantisi"
+      ],
+      "official_program_url": "https://www.seasoasa.ucla.edu/change-of-major-2/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architectural Studies",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 2,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "KRİTİK: School of the Arts and Architecture (SOAA) — YALNIZCA ÜST DÜZEY / TRANSFER ADAYLARINA AÇIKTIR (1. sınıf lise mezunlarına kapalıdır!)",
+        "Resmî arts.ucla.edu sayfası: 'B.A., Architectural Studies (Transfer only; this major is not open to First Years)' — 2 yıllık üst düzey (upper-division) stüdyo programıdır",
+        "Ek başvuru (supplemental portfolio + yazılar) son tarihi: 20 Ocak 2027"
+      ],
+      "official_program_url": "https://arts.ucla.edu/resource/prospective-students/undergraduate-admission/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Design (eski Design | Media Arts / DMA)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "School of the Arts and Architecture — Department of Design | Media Arts yeni yapılanmasıyla B.A. Design, B.A. Computational Art ve B.A. Games olarak 3 ayrı lisans programına ayrılmıştır",
+        "Fall 2025 Design | Media Arts resmî profili: 1.525 başvuru, %3,1 kabul oranı, ağırlıklı GPA %25–75: 4.00–4.52",
+        "UC başvurusu (30 Kasım) sonrası zorunlu portfolyo/ek başvuru gerekir; ilk tercih bölüm (first-choice major) olarak seçilmelidir"
+      ],
+      "official_program_url": "https://arts.ucla.edu/resource/prospective-students/undergraduate-admission/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Computational Art",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "School of the Arts and Architecture (DMA) — YENİ lisans programı (yaratıcı kodlama, algoritmik sanat, fiziksel bilişim ve etkileşimli sistemler)",
+        "Ek başvuru / portfolyo son tarihi: 15 Aralık 2026 (UC başvurusu 30 Kasım 2026)"
+      ],
+      "official_program_url": "https://arts.ucla.edu/resource/prospective-students/undergraduate-admission/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Games",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "School of the Arts and Architecture (DMA) — YENİ lisans programı (oyun tasarımı, 3B modelleme, oyun motorları, animasyon ve VR)",
+        "Ek başvuru / portfolyo son tarihi: 15 Aralık 2026 (UC başvurusu 30 Kasım 2026)"
+      ],
+      "official_program_url": "https://arts.ucla.edu/resource/prospective-students/undergraduate-admission/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Bioengineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Samueli School of Engineering — doğrudan kabul (1. sınıfta başvurmak büyük avantajdır)",
+        "Fall 2025 resmî profil: 2.632 başvuru, %8,1 kabul oranı, ağırlıklı GPA %25–75: 4.60–4.90",
+        "Sonradan geçiş: 3.500 hazırlık GPA barajı + 'engineering workload' şartı"
+      ],
+      "official_program_url": "https://samueli.ucla.edu/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Molecular, Cell, and Developmental Biology",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science (Life Sciences) — 1. sınıf kabulünde bölüm seçimi avantaj/dezavantaj yaratmaz (Fall 2025 Life Sciences: 31.694 başvuru, %11 kabul, ağırlıklı GPA %25–75: 4.44–4.75)",
+        "Ayrıca College içinde Computational Biology (B.S., pre-major), Biochemistry (B.S.), Biology (B.S.), Chemistry (B.S.), Physics (B.S./B.A.) ve Mathematics / Applied Mathematics (B.S., pre-major) seçenekleri sunulur"
+      ],
+      "official_program_url": "https://www.mcdb.ucla.edu/undergraduate/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Microbiology, Immunology, and Molecular Genetics",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science (Life Sciences) — pre-major olarak başlanır; önkoşullar tamamlanınca major statüsüne geçilir"
+      ],
+      "official_program_url": "https://mimg.ucla.edu/education/undergraduate"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Computational Biology",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science (Life Sciences) — pre-major olarak kabul edilir (biyoinformatik, hesaplamalı biyoloji ve nicel yaşam bilimleri)"
+      ],
+      "official_program_url": "https://admission.ucla.edu/apply/majors"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Nursing - Prelicensure",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Joe C. Wen School of Nursing — doğrudan kabul; Fall 2025: 5.669 başvuru, %0,5 kabul oranı (31 kabul! UCLA'nın en seçici programı), ağırlıklı GPA %25–75: 4.42–4.61",
+        "Zorunlu ek başvuru (apply.nursing.ucla.edu): Statement of Purpose (2–3 sayfa PDF), Resume (PDF) — son tarih 15 Ocak 2027; 2 tavsiye formu — son tarih 25 Ocak 2027",
+        "İlk tercih bölüm olarak seçilmesi şarttır; UCLA'da lisans düzeyinde Tıp (MD) veya Diş Hekimliği (DDS) yoktur"
+      ],
+      "official_program_url": "https://www.nursing.ucla.edu/programs-admissions/academic-programs/bachelor-of-science/apply"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Public Health",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Fielding School of Public Health — 1. sınıf adayları College üzerinden pre-major olarak kabul edilir ve 2. yılda yarışmalı (competitive) iç başvuru yapar",
+        "B.A. daha hafif fen/istatistik hazırlığı, B.S. ise Life Sciences Core (yaşam bilimleri, matematik, kimya, fizik) gerektirir; 2 çeyreklik capstone içerir"
+      ],
+      "official_program_url": "https://ph.ucla.edu/degrees-programs/find-compare-degree-programs"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Economics",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science (Social Sciences) — pre-major statüsüyle kabul edilir; önkoşullar tamamlanınca major'a geçilir (Fall 2025 Social Sciences: 37.333 başvuru, %9,3 kabul, ağırlıklı GPA %25–75: 4.41–4.76)",
+        "AP Microeconomics (5) = ECON 1 (4 kredi); AP Macroeconomics (5) = ECON 2 (4 kredi) muafiyeti sağlar (Mayıs 2021 sonrası sınavlar için)"
+      ],
+      "official_program_url": "https://economics.ucla.edu/undergraduate/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science (Social Sciences) — pre-major statüsüyle kabul edilir",
+        "Ayrıca College içinde Mathematics/Economics (B.S.) ve Mathematics, Financial Actuarial (B.S.) nicel alternatifleri mevcuttur; UCLA'da klasik lisans düzeyinde İşletme (BBA) okulu yoktur"
+      ],
+      "official_program_url": "https://economics.ucla.edu/undergraduate/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science (Social Sciences) — pre-major statüsüyle kabul edilir",
+        "UCLA'da lisans düzeyinde Hukuk (LLB) yoktur (JD yüksek lisans/mesleki düzeydedir). İlgili diğer lisanslar: Global Studies (B.A., pre-major), International Development Studies (B.A., pre-major) ve Luskin School of Public Affairs B.A. Public Affairs (2. yıl Kış iç başvuru)"
+      ],
+      "official_program_url": "https://polisci.ucla.edu/undergraduate/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science (Life Sciences) — pre-major statüsüyle kabul edilir",
+        "AP Psychology (4–5) = PSYCH 10 (4 kredi) muafiyeti sağlar"
+      ],
+      "official_program_url": "https://www.psych.ucla.edu/undergraduate/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychobiology",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science (Life Sciences) — pre-major statüsüyle kabul edilir; biyoloji/sinirbilim ve psikoloji birleşimi (pre-med için popüler)"
+      ],
+      "official_program_url": "https://www.psych.ucla.edu/undergraduate/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Cognitive Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science (Life Sciences) — pre-major statüsüyle kabul edilir; ayrıca Neuroscience (B.S.) mevcuttur"
+      ],
+      "official_program_url": "https://www.psych.ucla.edu/undergraduate/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film and Television",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "School of Theater, Film and Television (TFT) — Fall 2025: 1.884 başvuru, %1,3 kabul oranı, ağırlıklı GPA %25–75: 4.06–4.46",
+        "Acceptd üzerinden zorunlu ek başvuru: Personal Essay (max 2 sayfa), Life Challenge Essay (max 2 sayfa), Writing Sample (3 sayfa eleştirel veya 5 sayfa yaratıcı yazı), Video Interview (max 3 dk), 2 tavsiye mektubu ve resmi olmayan transkript",
+        "Ek başvuru tarihi uyarısı: merkezî supplemental tablosu 7 Aralık 2026, bölümün kendi sayfası (EXTENDED) 9 Aralık 2026 göstermektedir; güvenli erken teslim 7 Aralık 2026'dır"
+      ],
+      "official_program_url": "https://www.tft.ucla.edu/programs/film-television-digital-media-ba/apply-to-film-television-digital-media-ba/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Theater",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "School of Theater, Film and Television (TFT) — Fall 2025: 1.409 başvuru, %8,2 kabul oranı, ağırlıklı GPA %25–75: 4.07–4.36",
+        "Ek başvuru son tarihi: 7 Aralık 2026; odak alanları: Acting, Design/Production, Integrated Studies, Musical Theater",
+        "KRİTİK: Theater öğrencileri 4 yıl boyunca Film and Television bölümüne geçiş YAPAMAZ"
+      ],
+      "official_program_url": "https://www.tft.ucla.edu/programs/theater-ba/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Art",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "School of the Arts and Architecture (SOAA) — Fall 2025: 1.405 başvuru, %3,3 kabul oranı, ağırlıklı GPA %25–75: 3.87–4.26",
+        "Ek başvuru / portfolyo son tarihi: 20 Ocak 2027 (UC başvurusu 30 Kasım 2026)"
+      ],
+      "official_program_url": "https://www.art.ucla.edu/undergraduate/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Music Performance / Composition / Music Industry / Global Jazz Studies / Ethnomusicology / Musicology",
+      "ucas_or_program_code": null,
+      "degree_type": "B.M. (Performance) / B.A. (diğerleri)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Herb Alpert School of Music — Fall 2025 genel: 1.175 başvuru, %24 kabul (Composition %7,5; Music Education %11; Global Jazz %18; Music History & Industry %25; Performance %27; Musicology %57; Ethnomusicology %69)",
+        "Acceptd üzerinden zorunlu ek başvuru son tarihi: 4 Aralık 2026 23:59 PST (Music Performance/Education/Global Jazz için ön eleme kaydı, Composition için portfolyo); final audition/mülakat Ocak sonu"
+      ],
+      "official_program_url": "https://schoolofmusic.ucla.edu/admissions/undergraduate/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History / English / Sociology",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Letters and Science — History ve Sociology pre-major statüsüyle kabul edilir; Fall 2025 Humanities: 11.569 başvuru, %9,9 kabul, ağırlıklı GPA %25–75: 4.41–4.75",
+        "Not: College içindeki Communication (B.A.) programı 1. sınıflara kapalı olup yalnız junior transfer adaylarına açıktır"
+      ],
+      "official_program_url": "https://history.ucla.edu/undergraduate/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no",
+    "minimum_gpa_percent": "UC asgari uluslararası/eyalet-dışı GPA: 3.40/4.00 (10. ve 11. sınıf A–G derslerinden); gerçek rekabet düzeyi çok daha yüksektir — Fall 2025 kabul edilenler medyan ağırlıksız 4.00 (25–75%: 3.95–4.00), ağırlıklı medyan 4.61 (25–75%: 4.44–4.78); Fall 2026 uluslararası kabul ortalaması ağırlıksız 3.97.",
+    "details": "Türkiye, UC sisteminin 'All other countries' kategorisindedir: 12 yıllık Türk MEB lise diploması (kendi ülkesinde üniversiteye giriş hakkı sağlayan mezuniyet belgesi) + 15 yıllık (A–G) üniversite hazırlık ders örüntüsüyle (2 yıl tarih/sosyal bilim, 4 yıl eğitim dilinde kompozisyon/edebiyat, 3 yıl [4 önerilir] matematik, 2 yıl [3 önerilir] laboratuvar bilimi, 2 yıl [3 önerilir] yabancı dil, 1 yıl görsel/sahne sanatları, 1 yıl seçmeli) doğrudan 1. sınıfa (first-year) başvuru yapılır. YKS (TYT/AYT) zorunluluğu yoktur. Değerlendirme tamamen bütünseldir (13 fakülte onaylı kriter); okulun sunduğu en zorlu müfredat (ör. AP dersleri) bağlamında değerlendirilir. Başvuru sırasında transkript veya tavsiye mektubu gönderilmez (yalnız TFT ve Nursing gibi ek başvurular hariç); tüm ders/notlar ve AP/uluslararası sınavlar öz beyan (self-report) edilir, kabul sonrası resmî belgeler 1 Temmuz'a (AP/IB skorları 15 Temmuz'a) kadar teslim edilir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_and_strongly_recommended_for_rigor",
+    "min_ap_count": "Zorunlu asgari AP sayısı yoktur (bütünsel değerlendirmede okulun sunduğu AP/ileri derslerde yüksek başarı beklenir)",
+    "min_ap_scores": "AP zorunlu değildir; kredi ve yerleşim için genelde en az 3/5, ders eşdeğerliği (muafiyet) için çoğunlukla 4–5/5 aranır",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu değil; rekabetçilik ve yerleşim için AP Calculus BC (5 → MATH 31A+31B), AP Physics C: Mechanics (4–5 → Samueli PT kodu ile PHYSICS 1A) ve AP Computer Science A önerilir"
+      ],
+      "core_engineering": [
+        "Zorunlu değil; Samueli için AP Calculus BC (5), AP Physics C: Mechanics (4–5), AP Chemistry (4–5 → CT kodu ile CHEM 20A) güçlü avantaj sağlar"
+      ],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [
+        "Zorunlu değil; AP Calculus BC, AP Chemistry (4–5), AP Physics C: Mechanics (4–5), AP Biology önerilir"
+      ],
+      "molecular_compbio": [
+        "Zorunlu değil; AP Biology, AP Chemistry, AP Calculus AB/BC, AP Statistics önerilir"
+      ],
+      "medicine_health": [
+        "Nursing (doğrudan kabul): zorunlu AP yok ancak güçlü fen/matematik (AP Chemistry, AP Biology, AP Calculus/Stats) kritiktir"
+      ],
+      "econ_business_finance": [
+        "Zorunlu değil; AP Calculus AB/BC, AP Microeconomics (5 → ECON 1), AP Macroeconomics (5 → ECON 2), AP Statistics önerilir"
+      ],
+      "law_ir_politics": [],
+      "psychology_cogsci": [
+        "Zorunlu değil; AP Psychology (4–5 → PSYCH 10), AP Statistics, AP Biology önerilir"
+      ],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (UCLA'da kredi verilmez — College tablosunda açık not)",
+      "AP Research (UCLA'da kredi verilmez — College tablosunda açık not)",
+      "AP Precalculus (UC genel politikası: 2024 ve sonrası sınavlara kredi verilmez)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "College of Letters & Science ve Samueli School of Engineering AP kredi tabloları farklıdır; AP birimleri Genel Eğitim (GE) gereksinimlerini KARŞILAMAZ ancak mezuniyet toplam kredisine eklenir ve azami kredi limitine (unit max) sayılmaz (çakışan AP/IB/üniversite derslerinden yalnız biri sayılır). Kritik farklar: (1) AP Calculus AB: College'da 3–4 = MATH Calculus (4 kredi, QR), 5 = MATH 31A (4 kredi, QR); Samueli'de 3–5 = MATH Calculus (4 kredi, MT: 5 alan MATH 31A seçebilir). (2) AP Calculus BC: College'da 3 = Calculus (8, QR), 4 = 31A/Calculus (8, QR), 5 = 31A+31B (8, QR); Samueli'de 4 alan MATH 31A (+4 title), 5 alan MATH 31A+31B (toplam 8 kredi) seçebilir. (3) AP Chemistry: College'da 3 = Introductory (8), 4–5 = General (8); Samueli'de 4–5 (CT kodu) = CHEM 20A (4 kredi) + 4 title kredi! (4) AP Physics C: Mechanics (3–5 = 4 kredi; E&M ayrı 4 kredi; tüm fizik sınavları toplam max 8 kredi): Samueli'de 4–5 (PT kodu) = PHYSICS 1A (4 kredi) seçilebilir! (5) AP Biology: her iki okulda 3–5 = LIFE SCI Unassigned 8 kredi. (6) AP Computer Science A: her iki okulda 3–5 = COM SCI Unassigned 8 kredi (CSP: 8 kredi). (7) AP Microeconomics / Macroeconomics (Mayıs 2021+): 3–4 = Unassigned 4, 5 = ECON 1 / ECON 2 (4 kredi). (8) AP Psychology: 3 = Unassigned 4, 4–5 = PSYCH 10 (4 kredi). (9) AP English Lang/Lit (ikisi toplam max 8 kredi): 3 = EW (Entry Level Writing), 4–5 = ENGCOMP 3 (EW + W1). (10) AP Foreign Languages (Çince/Fransızca/Almanca/İtalyanca/Japonca/İspanyolca/Latince 4–5): College'da FL şartını karşılar, Samueli'de yalnız İspanyolca FL etiketi taşır. (11) AP Research ve AP Seminar: UCLA kredi/birim VERMEZ."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TAMAMEN TEST-FREE: UCLA kabul veya burs değerlendirmesinde SAT ve ACT puanlarını KESİNLİKLE DİKKATE ALMAZ (başvuruda sorulmaz ve incelenmez). Yalnız kabul sonrası asgari uygunluk veya ders yerleşimi (course placement) için alternatif olarak sunulabilir. (UCLA ACT: 0448, SAT/College Board: 4837.)",
+    "subject_entrance_tests": [],
+    "interview_required": "Genel kabulde mülakat YOKTUR. İstisnalar: School of Theater, Film and Television (Film & TV ek başvurusunda max 3 dakikalık video mülakat) ve Herb Alpert School of Music (ön eleme sonrası Ocak sonu audition/mülakat)."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "UCLA rekabetçi eşikler (admission.ucla.edu/apply/international-applicants ve International Admission Guide 2026): TOEFL iBT yeni 1–6 ölçeği (21 Ocak 2026 sonrası) 5 veya üzeri (tüm alt skorlar 5+) | TOEFL iBT eski 0–120 ölçeği 100 üzeri (tüm alt skorlar 24+; Fall 2026 kabul edilen uluslararası ortalaması: 114!) | IELTS Academic 7.5+ | Duolingo English Test (DET) 135+. (Karşılaştırma — UC sistem geneli asgari eşikler: TOEFL iBT yeni 4.5 / eski 80; IELTS 6.5; DET 115.) 'MyBest Scores', superscore ve IELTS One Skill Retake KABUL EDİLMEZ. Testlerin başvuru son tarihine (30 Kasım) kadar alınmış olması gerekir; skorlar UC portalında en geç Ocak ayına kadar güncellenip öz beyan edilebilir.",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": null,
+    "notes": "UCLA politikasına göre lise eğitiminin TAMAMINI İngilizce alanlar İngilizce yeterliğini sağlamış sayılır; ancak İngilizcenin resmî eğitim dili olmadığı bir ülkede (ör. Türkiye) lise okuyan adaylar 3 yıldan AZ İngilizce eğitim gördüyse TOEFL/IELTS/DET sunmak zorundadır. Ayrıca UC sistem genelinde AP English Language/Literature (3–5) veya IB English A (SL 6–7 / HL 5–7) yeterlik sağlar. Buna karşın, UCLA uluslararası kılavuzu ve Fall 2026 kabul edilen uluslararası öğrencilerin 114 TOEFL ortalaması göz önüne alındığında, İngilizce eğitim veren özel Türk liselerinden başvuran adayların bile rekabetçilik için yüksek TOEFL/IELTS/DET skoru alması ve kabul sonrası ESLPE (English-as-a-Second-Language Placement Exam) sınavına girebileceğini bilmesi önerilir."
+  },
+  "application_process": {
+    "portal": "University of California (UC) Application (admission.universityofcalifornia.edu/apply-now.html). Uluslararası (ABD dışı okulda okuyan) başvuru ücreti: kampüs başına $95 (iade edilmez; ABD kurumunda okuyan uluslararasılar $80 ödeyebilir). ERKEN BAŞVURU (EA/ED) YOKTUR. Yalnız Fall (Güz) dönemi kabulü vardır. UCLA 1. sınıf adaylarını YALNIZCA ilk tercih bölümü (first-choice major) için değerlendirir; alternatif bölüm dikkate alınmaz!",
+    "deadlines": [
+      { "round": "UC Başvuru Açılışı (Fall 2027)", "date": "1 Ağustos 2026", "note": "Başvuru doldurulmaya açılır" },
+      { "round": "UC Başvuru Gönderim Penceresi (Tek Dönem)", "date": "1 Ekim – 30 Kasım 2026", "note": "EA/ED yoktur; admission.ucla.edu/apply/first-year bir satırda 1 Aralık da zikreder ancak resmî pencere ve son tarih 30 Kasım'dır" },
+      { "round": "Herb Alpert School of Music Ek Başvuru", "date": "4 Aralık 2026 23:59 PST", "note": "Acceptd üzerinden; ön eleme kayıtları / kompozisyon portfolyosu" },
+      { "round": "TFT Film & TV ve Theater Ek Başvuru", "date": "7 Aralık 2026 (FTVDM bölüm sayfasında uzatılmış 9 Aralık 2026)", "note": "Acceptd; güvenli erken teslim 7 Aralık 2026" },
+      { "round": "SOAA: Computational Art, Games, Dance, World Arts & Cultures", "date": "15 Aralık 2026", "note": "Portfolyo / ek başvuru" },
+      { "round": "Joe C. Wen School of Nursing Ek Başvuru", "date": "15 Ocak 2027 (tavsiye formları 25 Ocak 2027)", "note": "apply.nursing.ucla.edu" },
+      { "round": "SOAA: Art ve Architectural Studies (transfer) Ek Başvuru", "date": "20 Ocak 2027", "note": "Portfolyo (Architectural Studies 1. sınıfa kapalı)" },
+      { "round": "Kabul Karar Bildirimi (First-Year)", "date": "Mart sonu (2027)", "note": "Transfer bildirimi Nisan sonu" },
+      { "round": "Kayıt Onayı (SIR Deposit) & Kampüs Yurdu Başvurusu", "date": "1 Mayıs 2027", "note": "Transfer SIR: 1 Haziran 2027" },
+      { "round": "Resmî Final Transkript & AP/IB Skorları", "date": "Transkript: 1 Temmuz 2027 | AP/IB: 15 Temmuz 2027", "note": "Kabul edilen öğrenciler için zorunlu teslim tarihleri" }
+    ],
+    "reference_letters_count": "Genel UCLA/UC lisans başvurusunda tavsiye mektubu İSTENMEZ ve kabul edilmez. İstisnalar (yalnız ek başvuru): Film & Television (Acceptd, 2 mektup) ve Nursing (2 tavsiye formu, 25 Ocak 2027).",
+    "essays_or_personal_statement": "UC Personal Insight Questions (PIQs): 8 sorudan seçilen 4 soruya yanıt; her biri en fazla 350 kelime (tüm sorular eşit ağırlıklıdır).",
+    "portfolio_or_maker_supplement": "College of Letters & Science, Samueli School of Engineering, Luskin Public Affairs ve Fielding Public Health için YOKTUR. Yalnız 4 sanat/meslek okulunda zorunludur: School of the Arts & Architecture (Art, Design, Computational Art, Games, Dance, WAC, Architectural Studies [transfer]), Herb Alpert School of Music (Acceptd + audition/portfolyo), School of Theater, Film and Television (Acceptd + yazılar + 3 dk video) ve School of Nursing (Statement of Purpose + resume + 2 tavsiye).",
+    "required_documents_checklist": [
+      "UC Application (1 Ekim – 30 Kasım 2026) ve kampüs başına $95 uluslararası başvuru ücreti",
+      "4 adet UC Personal Insight Question (PIQ) yanıtı (8 sorudan 4'ü, her biri max 350 kelime)",
+      "Eksiksiz öz beyan akademik geçmiş (9–12. sınıf Türk MEB transkriptindeki tüm dersler ve notlar birebir)",
+      "AP ve diğer uluslararası/harici sınav sonuçları ve girilecek sınav planı (International External Exams bölümü; varsa tahmini notlar)",
+      "İngilizce yeterlik testi skorları (TOEFL iBT / IELTS Academic / DET — 30 Kasım'a kadar sınava girilmesi ve en geç Ocak'ta öz beyan edilmesi; kabul sonrası resmi gönderim)",
+      "Etkinlikler, ödüller, gönüllülük ve iş deneyimleri bölümü (6 kategoride)",
+      "Özel okullar için zorunlu ek başvuru / portfolyo / audition (Arts, DMA, Music, TFT, Nursing — 4 Aralık – 20 Ocak tarihleri arası)",
+      "Kabul sonrası: I-20 / F-1 vizesi için yeterli mali kaynak kanıtı (Dashew Center — Fall 2026 min ~$80.739 + $5.000 önerilen ek pay)",
+      "Kabul sonrası: Resmî final transkriptler (orijinal + İngilizce çeviri, 1 Temmuz'a kadar) ve resmî AP/IB skor raporları (15 Temmuz'a kadar)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026–2027 UCLA resmî lisans maliyet tablosu (Temmuz 2026 güncellemesi, admission.ucla.edu & financialaid.ucla.edu/go/coa): University Fees $16.430 (UC Systemwide Tuition $15.588 + Campus Fees $842) + Nonresident Supplemental Tuition (NRST) $39.270 = TOPLAM HARÇ VE ÜCRET $55.700/yıl. Sağlık sigortası (UC SHIP, eşdeğer sigorta ile feragat edilebilir): $3.885. UC Tuition Stability Plan uyarınca giriş kohortunun temel Tuition, Student Services Fee ve NRST tutarı 6 akademik yıla kadar sabit kalır (2021–22'de $12.570+$29.754 → 2025–26'da $14.934+$37.602 → 2026–27'de $15.588+$39.270). Karşılaştırma: 2027–2028 UC sistem geneli ortalama eyalet-dışı TAHMİNİ (admission.universityofcalifornia.edu): UC Tuition (NRST dahil) $57.300 + Campus Fees $1.900 + Housing/Meals $21.700 + Health Insurance $3.900 + Books $1.400 + Personal/Transp $3.900 = $90.100/yıl kampüs içi ($89.700 kampüs dışı).",
+    "annual_tuition_eu": "ABD vatandaşları için de Kaliforniya dışı (out-of-state) ücret aynıdır ($55.700/yıl + yaşam). Yalnız Kaliforniya eyaletinde ikamet edenler (CA residents) NRST ($39.270) ödemez ve 2026–2027 kampüs içi toplam COA'sı $45.500'dür.",
+    "estimated_annual_living_cost": "2026–2027 UCLA resmî kampüs içi (Residence Halls, 9 ay): Konaklama $12.299 + Yemek $7.568 = $19.867 + Kitap/Malzeme $1.588 + Ulaşım $969 + Kişisel $2.761 + UC SHIP Sağlık Sigortası $3.885 → TOPLAM EYALET-DIŞI / ULUSLARARASI COA: $84.770/yıl (kampüs dışı daire: $87.056/yıl; commuter: $75.977/yıl).",
+    "visa_blocked_account_or_proof": "F-1 öğrenci vizesi ve I-20 için UCLA Dashew Center'a yeterli finansal kaynak kanıtı zorunludur. Resmî admission.ucla.edu/apply/international-applicants sayfasına göre Fall 2026 kabul edilen uluslararası öğrenciler için asgari kanıt tutarı yaklaşık $80.739 (kişisel/beklenmedik/yaz giderleri için ek $5.000 önerilir) olup bu rakam her yıl artmaktadır. Tüm F-1 öğrencileri için sağlık sigortası zorunludur.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "UCLA Uluslararası Lisans Mali Yardım / Burs Politikası",
+        "coverage": "$0 — UCLA ABD vatandaşı veya daimi oturum sahibi (permanent resident) OLMAYAN lisans öğrencilerine İHTİYAÇ TEMELLİ VEYA KURUMSAL BURS / MALİ YARDIM VERMEZ.",
+        "criteria": "Resmî admission.ucla.edu/apply/international-applicants metni: 'UCLA does not award scholarships or financial aid to undergraduate students who are not citizens or permanent residents of the United States.' UC Regents Bursu gibi okul içi ödüller de Kaliforniya ikamet şartı taşır.",
+        "deadline": "Uygulanamaz"
+      },
+      {
+        "name": "Dış / Özel veya Ülke Kaynaklı Burslar (ör. TEV, Fulbright dışı özel vakıflar, IEFA)",
+        "coverage": "Dış kaynağa göre değişir",
+        "criteria": "UCLA uluslararası adayları yalnızca dış/özel kaynaklara ve kendi ülkesinin konsolosluk/kurum burslarına yönlendirir.",
+        "deadline": "İlgili dış kurumun takvimine göre"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "UCLA'da lisans düzeyinde Tıp (MD), Diş Hekimliği (DDS) ve Hukuk (LLB/JD) yoktur; bu alanlar ABD'de yüksek lisans/mesleki doktora (grad) düzeyindedir. Uluslararası lisans öğrencileri tıp öncesi (pre-med) için Psychobiology, MCDB, MIMG veya Bioengineering; hukuk öncesi (pre-law) için Political Science, Economics, History veya Philosophy okuyabilir. Ayrıca UCLA'da klasik lisans İşletme (BBA) bulunmadığından Business Economics/Economics veya Financial Actuarial Math tercih edilip MBA'e köprü kurulur.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü ancak son derece rekabetçi doğrudan kabul: Samueli School of Engineering CS (%7,3, 4.64–4.92 wGPA), CSE (%7,2) ve Computer Engineering (%4,7). Dışarıdan sonradan geçiş 3.700 kesin hazırlık GPA + CS 31/32/33 ilk deneme B- barajıyla çok zordur. College'daki Data Theory, Stats & Data Science, Math of Computation ve Linguistics & CS ise majordan bağımsız College değerlendirmesiyle güçlü alternatiflerdir.",
+    "core_engineering": "ABD'nin ilk 10–15 mühendislik okullarından Samueli: MechE (%3,9!), AeroE (%4,7), Civil (%7,6), EE (%8,7), Materials (%11), ChemE (%12) ve 1. sınıfa özel Undeclared Engineering (%6,4). Tüm dallara doğrudan kabul esastır.",
+    "design_3d_modeling": "Architectural Studies (B.A.) 1. SINIFLARA KAPALIDIR (yalnız transfer/üst düzey, 2 yıl). Buna karşın DMA bölümünün yeni 4 yıllık B.A. Design, B.A. Computational Art ve B.A. Games (3B modelleme, oyun motoru, VR) programları olağanüstü güçlü fakat %3 civarı kabul oranıyla çok seçicidir (15 Aralık ek başvuru/portfolyo).",
+    "biomedical_bioeng": "Samueli B.S. Bioengineering (%8,1 kabul, 4.60–4.90 wGPA) Los Angeles biyoteknoloji/UCLA Health ekosistemiyle doğrudan bağlantılı, üst düzey bir lisans programıdır.",
+    "molecular_compbio": "Çok güçlü araştırma odaklı College Life Sciences alanı: MCDB, MIMG, Computational Biology, Biochemistry, Biology, Chemistry, Physics, Math/Applied Math (Fall 2025 Life Sciences %11, Physical Sciences %14; College'da major seçimi kabul şansını etkilemez).",
+    "medicine_health": "Lisans Tıp (MD) / Diş Hekimliği (DDS) YOKTUR. Joe C. Wen School of Nursing Prelicensure B.S. %0,5 kabul oranıyla (5.669 başvuruda 31 kabul!) aşırı seçicidir (ek başvuru 15 Ocak). Public Health (B.A./B.S.) 2. yılda yarışmalı iç başvuruyla alınan güçlü bir seçenektir.",
+    "econ_business_finance": "Klasik BBA yerine son derece saygın Business Economics (B.A.), Economics (B.A.), Math/Economics (B.S.) ve Financial Actuarial Math (B.S.) sunulur (College Social Sciences %9,3).",
+    "law_ir_politics": "Lisans Hukuk (LLB) YOKTUR. Political Science (B.A.), Global Studies, International Development Studies ve Luskin Public Affairs (2. yıl iç başvuru) güçlü sosyal bilim/kamu politikası rotalarıdır.",
+    "psychology_cogsci": "Çok güçlü: Psychology (B.A.), Psychobiology (B.S.), Cognitive Science (B.S.) ve Neuroscience (B.S.) — tamamı College içinde yer alır ve pre-med/araştırma için geniş laboratuvar imkânı sunar.",
+    "humanities_arts_media": "Dünya çapında ikonik: TFT Film & TV (%1,3 kabul! Acceptd + 2 tavsiye + video mülakat), Theater (%8,2; Film'e geçiş yasak!), SOAA Art (%3,3), Herb Alpert School of Music (7 farklı program, 4 Aralık Acceptd), History, English, Sociology. (Communication B.A. yalnız junior transferlere açıktır.)"
+  },
+  "general_notes": {
+    "advantages": [
+      "Dünya genelinde ilk 50'de (QS 2026: #46) ve ABD'nin en güçlü kamu araştırma üniversitelerinden biri; 140'tan fazla lisans programı ve geniş araştırma/staj (Los Angeles & UCLA Health) ekosistemi",
+      "Tamamen TEST-FREE politika: SAT/ACT puanları kabul veya burs kararında kesinlikle kullanılmaz",
+      "UC Tuition Stability Plan: giriş yılında belirlenen Tuition, Student Services Fee ve NRST 6 akademik yıla kadar sabit kalır (bütçe öngörülebilirliği!)",
+      "Tek UC başvurusuyla (4 PIQ, 1 Ekim – 30 Kasım) tüm UC kampüslerine aynı anda başvuru kolaylığı; erken karar (ED/EA) baskısı yok",
+      "College of Letters & Science başvurularında major seçiminin kabul olasılığını etkilememesi (veri bilimi, biyoloji, ekonomi, psikoloji ve beşeri bilimler için stratejik esneklik)",
+      "AP derslerinde yüksek kredi/muafiyet avantajı (özellikle Samueli'de CT/MT/PT kodlarıyla MATH 31A/31B, CHEM 20A, PHYSICS 1A muafiyeti; College'da ECON 1/2, PSYCH 10, ENGCOMP 3)"
+    ],
+    "risks_and_traps": [
+      "SIFIR ULUSLARARASI MALİ YARDIM (KRİTİK): UCLA ABD vatandaşı/daimi oturum sahibi olmayan lisans öğrencilerine ihtiyaç temelli veya kurumsal burs VERMEZ! 2026–27 kampüs içi tam COA $84.770/yıl (2027–28 UC tahmini ~$90.100/yıl); I-20 için min ~$80.739+ nakit/varlık kanıtı gerekir",
+      "AŞIRI DÜŞÜK KABUL ORANLARI: Fall 2026 uluslararası kabul oranı %8 (24.728 başvuru, ort. ağırlıksız GPA 3.97, ort. TOEFL 114!); Fall 2025 Nursing %0,5, Film & TV %1,3, DMA %3,1, Art %3,3, MechE %3,9, AeroE/CompE %4,7, CS %7,3",
+      "ALTERNATİF BÖLÜM DEĞERLENDİRİLMEZ: UC formunda yazılan 2. tercih (alternate major) UCLA 1. sınıf adayları için İNCELENMEZ; yalnız ilk tercih değerlendirilir!",
+      "MÜHENDİSLİĞE SONRADAN GEÇİŞ TUZAĞI: CS, CSE, CE, MechE ve AeroE için Fall 2025+ girenlerden 3.700 kesin hazırlık GPA ve CS 31/32/33 ilk denemede min B- istenir; junior transferlere tamamen kapalıdır",
+      "ARCHITECTURAL STUDIES & COMMUNICATION KAPALI: Architectural Studies (B.A.) ve Communication (B.A.) 1. sınıf lise mezunlarına KAPALIDIR (yalnız transfer/üst düzey); Theater'dan Film & TV'ye geçiş yasaktır",
+      "AP SEMINAR / RESEARCH KREDİ VERMEZ: UCLA College AP tablosu açıkça kredi verilmediğini belirtir; AP Precalculus da 2024+ kredisizdir",
+      "SÜRE ÇAKIŞMASI & EK BAŞVURULAR: Ana UC başvurusu 30 Kasım'da kapanır ama Music (4 Ara), TFT (7/9 Ara), DMA/CompArt/Games (15 Ara), Nursing (15 Oca) ve Art (20 Oca) ayrı portfolyo/Acceptd teslimi ister; genel başvuruda tavsiye mektubu gönderilmez!"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre UCLA hedefleyen adaylar için L11–L12 stratejisi: (1) SAT/ACT yerine tamamen A–G ders yükü, 10–11. sınıf GPA (hedef 3.95–4.00 ağırlıksız!) ve 4 güçlü PIQ yanıtına odaklanın; tek başvuru penceresi 1 Ekim – 30 Kasım'dır ve ilk tercih bölümünüzü (alternate major incelenmediği için!) stratejik seçin. (2) Mühendislik/CS/Biyomühendislik hedefliyorsanız College'dan sonradan geçmeye güvenmeyip doğrudan Samueli'ye başvurun; AP Calculus BC (hedef 5), AP Physics C: Mechanics (hedef 4–5), AP Chemistry (hedef 4–5) ve AP CS A ile hem dosya gücünü hem 1. sınıf muafiyetini (MT/PT/CT) garantileyin. (3) AP Seminar ve AP Research UCLA'da kredi vermediğinden çekirdek müfredat derslerinizi bunlara feda etmeyin. (4) Ekonomi/Veri/Psikoloji/Biyoloji/Siyaset/Beşeri alanlar için College'ın AP kredi getiren derslerini (Econ 5→ECON 1/2, Psych 4–5→PSYCH 10, English Lang/Lit 4–5→ENGCOMP 3, Stats, Bio, World/US History) dengeleyin. (5) Mimarlık için Architectural Studies'in 1. sınıfa kapalı olduğunu unutmayın; 3B/tasarım için Games/Computational Art/Design (15 Ara portfolyo) ve Film için Acceptd (7 Ara) hazırlığını L11 yazından başlatın. (6) İngilizce eğitim veren özel Türk liselerinde 3+ yıl İngilizce eğitim şartı muafiyet sağlasa da kabul edilen uluslararası öğrencilerin TOEFL ortalaması 114 olduğundan en geç Kasım sonuna kadar TOEFL iBT (hedef 5+/6 yeni veya 105–110+ eski) / IELTS (7.5+) / DET (135+) alın. (7) BÜTÇE GERÇEĞİ: Sıfır kurumsal burs nedeniyle 4 yıllık toplam maliyet $340.000–$380.000+ bandına ulaşır; ailenin bu bütçeyi karşılayıp karşılamayacağını başvuru öncesinde netleştirin."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sırası (#46; 2025: #42) arama özetinden teyit edilmiştir; resmî ucla.edu haber bülteninden doğrudan çekilemedi.",
+    "QS World University Rankings by Subject 2026 bireysel alan sıralamaları topuniversities.com / newsroom.ucla.edu üzerinden doğrudan çekilemediği için 'UNVERIFIED' olarak bırakılmıştır.",
+    "UCLA Academic Planning & Budget üzerindeki 'Common Data Set 2026-27' PDF dosyası (apb.ucla.edu/file/c4b5eb8d-4e2a-47d3-b381-8d3eed6e1b43) indirildi ancak boş/doldurulmamış metin şablonu döndürdü; bu nedenle tüm kabul ve GPA istatistikleri doğrudan canlı admission.ucla.edu/apply/first-year/first-year-profile/2025, /2025/major ve resmî UCLA-International-Admission-Guide-2026.pdf (Fall 2026 ara-yaz verileri) kaynaklarından alınmıştır.",
+    "2027–2028 yılına ait kesin UCLA'ya özel COA ve NRST rakamı henüz UCLA Financial Aid sayfasında yayımlanmamıştır (yalnız 2026–2027 UCLA kesin tablosu $84.770 ve UC sistem geneli 2027–2028 ortalama tahmini $90.100 mevcuttur).",
+    "AP Seminar ve AP Research'ün UCLA'da kredi vermediği resmî AP Credit - The College sayfasından doğrudan doğrulanmıştır; ancak bu sınavların UC/UCLA Entry Level Writing Requirement (ELWR) şartını 3+ puanla karşılayıp karşılamadığı wp.ucla.edu sayfasının dinamik yapısı nedeniyle doğrudan HTML'den doğrulanamamıştır (arama özetinde ELWR için kabul edildiği görülmüştür).",
+    "Film and Television (FTVDM) ek başvuru son tarihi merkezî admission.ucla.edu/apply/supplemental-applications tablosunda 7 Aralık 2026, bölümün kendi sayfasında (tft.ucla.edu) ise 'December 9, 2026 (EXTENDED)' olarak görünmektedir; tarih farkı kaydedilmiştir.",
+    "dma.ucla.edu, aud.ucla.edu, statistics.ucla.edu ve luskin.ucla.edu alan adlarında bu oturumda SSL sertifika veya HTTP 403 engeli yaşandığı için bu URL'ler source_urls listesine eklenmemiş; ilgili doğrulamalar arts.ucla.edu ve admission.ucla.edu canlı sayfalarından yapılmıştır."
+  ],
+  "source_urls": [
+    "https://admission.ucla.edu/apply/first-year",
+    "https://admission.ucla.edu/apply/first-year/first-year-requirements",
+    "https://admission.ucla.edu/apply/first-year/first-year-profile/2025",
+    "https://admission.ucla.edu/apply/first-year/first-year-profile/2025/major",
+    "https://admission.ucla.edu/apply/international-applicants",
+    "https://admission.ucla.edu/sites/default/files/documents/UCLA-International-Admission-Guide-2026.pdf",
+    "https://admission.ucla.edu/apply/supplemental-applications",
+    "https://admission.ucla.edu/apply/majors",
+    "https://admission.ucla.edu/admitted-students/ap-credit-the-college",
+    "https://admission.ucla.edu/admitted-students/ap-credit-engineering",
+    "https://admission.ucla.edu/tuition-aid/tuition-fees",
+    "https://admission.ucla.edu/tuition-aid/financial-aid-and-scholarships",
+    "https://admission.ucla.edu/explore/housing-dining",
+    "https://financialaid.ucla.edu/go/coa",
+    "https://financialaid.ucla.edu/types-of-aid/scholarships",
+    "https://registrar.ucla.edu/fees-residence/fee-descriptions",
+    "https://apb.ucla.edu/campus-statistics/common-data-set-undergraduate-profile",
+    "https://internationalcenter.ucla.edu/",
+    "https://www.seasoasa.ucla.edu/change-of-major-2/",
+    "https://www.cs.ucla.edu/undergraduate-requirements/",
+    "https://www.mae.ucla.edu/undergraduate-engineering/",
+    "https://www.college.ucla.edu/",
+    "https://samueli.ucla.edu/",
+    "https://economics.ucla.edu/undergraduate/",
+    "https://www.mcdb.ucla.edu/undergraduate/",
+    "https://mimg.ucla.edu/education/undergraduate",
+    "https://www.psych.ucla.edu/undergraduate/",
+    "https://polisci.ucla.edu/undergraduate/",
+    "https://history.ucla.edu/undergraduate/",
+    "https://english.ucla.edu/undergraduate/",
+    "https://arts.ucla.edu/resource/prospective-students/undergraduate-admission/",
+    "https://www.art.ucla.edu/undergraduate/",
+    "https://www.tft.ucla.edu/programs/film-television-digital-media-ba/apply-to-film-television-digital-media-ba/",
+    "https://www.tft.ucla.edu/programs/theater-ba/",
+    "https://schoolofmusic.ucla.edu/admissions/undergraduate/",
+    "https://www.nursing.ucla.edu/programs-admissions/academic-programs/bachelor-of-science/apply",
+    "https://ph.ucla.edu/degrees-programs/find-compare-degree-programs",
+    "https://admission.universityofcalifornia.edu/apply-now.html",
+    "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/",
+    "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/freshman-requirements-country.html",
+    "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
+    "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html",
+    "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/filling-out-the-application.html",
+    "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html",
+    "https://admission.universityofcalifornia.edu/admission-requirements/ap-exam-credits/ap-credits/",
+    "https://admission.universityofcalifornia.edu/tuition-financial-aid/tuition-cost-of-attendance/",
+    "https://admission.universityofcalifornia.edu/tuition-financial-aid/tuition-cost-of-attendance/tuition-stability-plan.html"
+  ],
+  "verified_date": "2026-12-21"
+}

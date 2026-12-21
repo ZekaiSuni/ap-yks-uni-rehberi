@@ -1,0 +1,581 @@
+{
+  "id": "us_umich",
+  "university_name": "University of Michigan, Ann Arbor (U-M / UMich)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "umich.edu",
+  "academic_year_checked": "2026-2027 akademik yılı (Fall 2026 / Fall 2027 ilk yıl başvuru döngüsü; 2025-2026 CDS verileriyle)",
+  "qs_2026_overall": "#45 dünya (QS World University Rankings 2026 — ikincil kaynak/QS verisi üzerinden; resmî umich.edu sayfasında doğrudan duyuru doğrulaması verification_gaps içinde not edilmiştir)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (QS/ikincil özetler): Psychology #14 dünya, Mechanical, Aeronautical & Manufacturing Engineering #21 (tied; skor 82.9), Economics & Econometrics #30, Engineering & Technology (genel) #49 (skor 79.3), Computer Science & Information Systems #52 (tied; skor 72.5), Data Science & Artificial Intelligence #51–100 bandı.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (CoE — B.S.E. / LSA — B.S.)",
+      "ucas_or_program_code": "CS-Eng / CS-LSA",
+      "degree_type": "B.S.E. (Engineering) / B.S. (LSA)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "KRİTİK GÜNCELLEME: Fall 2023'ten beri uygulanan 'CS Advance Selection' (başvuru anında ayrı CS seçimi) politikası hem College of Engineering (CoE) hem de LSA'da KALDIRILMIŞTIR (artan öğretim kapasitesi ve dengelenen talep nedeniyle).",
+        "CoE veya LSA'ya kabul edilen öğrenciler, standart ön-koşul derslerini ve not şartlarını tamamladıktan sonra CS bölümünü serbestçe beyan (declare) edebilirler.",
+        "CoE öğrencileri 1. sınıfa undeclared (bölümsüz) girer ve genellikle 3. döneme kadar bölüm beyan eder; LSA ve CoE CS çekirdek dersleri ortaktır (EECS 180/183, 280, 281 vb.).",
+        "AP Computer Science A (5 puan): 4 kredi EECS 180 verir ve doğrudan EECS 280'e yerleştirir; AP Calculus BC (5 puan): Math 120 + 121 (8 kredi)."
+      ],
+      "official_program_url": "https://cse.engin.umich.edu/academics/undergraduate/computer-science-lsa-vs-computer-science-eng/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering (CoE) — EECS bölümü; 1. sınıfa undeclared giriş, ön-koşul dersleri sonrası beyan.",
+        "Donanım + yazılım odaklı mühendislik çekirdeği; CS Advance Selection'a hiç tabi olmamıştır.",
+        "Güçlü lise matematik (AP Calculus BC) ve fizik (AP Physics C: Mechanics & E&M) hazırlığı önerilir."
+      ],
+      "official_program_url": "https://bulletin.engin.umich.edu/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Data Science (CoE — B.S.E. / LSA — B.S.)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E. (Engineering) / B.S. (LSA)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LSA (Department of Statistics ortaklığıyla) veya College of Engineering üzerinden sunulur.",
+        "Calculus I–III, lineer cebir, olasılık/istatistik ve programlama (EECS 280/281) temeli gerektirir.",
+        "AP Statistics (4/5): 3 kredi STATS 250x (bölüm kredisi); AP Calc BC (5) ve AP CS A (5) güçlü başlangıç sağlar."
+      ],
+      "official_program_url": "https://lsa.umich.edu/stats/undergraduate-students/undergraduate-programs/majordatascience.html"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Information (BSI — School of Information, UMSI)",
+      "ucas_or_program_code": "BSI-PA",
+      "degree_type": "B.S. in Information (BSI)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "DİKKAT: Lise son sınıf öğrencileri için doğrudan 1. sınıf girişli (direct-admit) bir program DEĞİLDİR; öğrenci okula 2. sınıfta (sophomore) geçer.",
+        "Başvuru anında Common App üzerinden 'Preferred Admission (PA)' seçilebilir (YALNIZCA Early Action ve Regular Decision; Early Decision'da PA YOKTUR!).",
+        "PA almak için önce LSA, CoE vb. bir temel 1. sınıf fakültesine kabul edilmek ve 1. sınıfta ön-koşul dersleri/GPA şartını tamamlamak gerekir. Alternatif olarak 1. sınıf sonunda cross-campus transfer mümkündür.",
+        "UX tasarımı, bilgi analitiği ve insan-bilgisayar etkileşimi odaklıdır."
+      ],
+      "official_program_url": "https://www.si.umich.edu/programs/bachelor-science-information"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering (CoE) — QS Subject 2026 Mechanical/Aeronautical & Manufacturing Engineering #21 (tied).",
+        "CoE'ye kabul edilen öğrenciler 1. sınıfa undeclared girer; ilk yıl mühendislik çekirdeği (matematik, fizik, kimya, ENGR 100/101) sonrası bölüm beyan edilir.",
+        "CoE AP Physics 1 ve 2'ye kredi VERMEZ; yalnızca Physics C: Mechanics (5) ve E&M (5) 5'er kredi (140/141 ve 240/241) verir."
+      ],
+      "official_program_url": "https://me.engin.umich.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering (CoE) — EECS bölümü; 1. sınıfa undeclared giriş.",
+        "AP Calculus BC (5), AP Physics C: Mechanics (5) ve E&M (5) önerilir."
+      ],
+      "official_program_url": "https://ece.engin.umich.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering (CoE) — 1. sınıfa undeclared giriş; güçlü matematik ve kalkülüs tabanlı fizik hazırlığı beklenir."
+      ],
+      "official_program_url": "https://aero.engin.umich.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering (CoE) — Civil and Environmental Engineering bölümü; 1. sınıfa undeclared giriş. Environmental Engineering ayrı B.S.E. olarak da mevcuttur."
+      ],
+      "official_program_url": "https://cee.engin.umich.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Science and Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering (CoE) — 1. sınıfa undeclared giriş; AP Chemistry (4/5 → Chem 130/125/126, 5 kredi) ve AP Physics C avantaj sağlar."
+      ],
+      "official_program_url": "https://mse.engin.umich.edu/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Robotics / Industrial & Operations / Chemical / Nuclear Engineering (ek CoE ana dalları)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering toplam 18 lisans B.S.E. programı sunar (ayrıca Naval Architecture & Marine, Engineering Physics, Climate & Meteorology, Space Science & Engineering).",
+        "Tümü 1. sınıfa undeclared giriş sonrası beyan edilir."
+      ],
+      "official_program_url": "https://www.engin.umich.edu/academics/undergraduate/majors-and-minors/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture (B.S. in Architecture — Taubman College)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Taubman College of Architecture & Urban Planning — doğrudan 1. sınıf girişi (ED/EA: 1 Kasım, RD: 1 Şubat) veya 'Preferred Admission' (2. sınıfa/upper-level geçiş) seçenekleri mevcuttur.",
+        "ZORUNLU PORTFOLYO: B.S. in Architecture doğrudan 1. sınıf başvuru sahipleri SlideRoom üzerinden portfolyo göndermek zorundadır (başvuru son tarihiyle aynı gün).",
+        "Not: Taubman bünyesindeki B.S. in Urban Technology programı için PORTFOLYO GEREKMEZ."
+      ],
+      "official_program_url": "https://taubmancollege.umich.edu/architecture/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Urban Technology (B.S. — Taubman College)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Taubman College — kent tasarımı, teknoloji ve veri bilimi kesişimi.",
+        "Doğrudan 1. sınıf girişi (ED/EA: 1 Kasım, RD: 1 Şubat); ilk yıl başvurularında PORTFOLYO İSTENMEZ."
+      ],
+      "official_program_url": "https://taubmancollege.umich.edu/urban-technology/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Art & Design (BFA / BA — Stamps School of Art & Design)",
+      "ucas_or_program_code": null,
+      "degree_type": "BFA / BA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Penny W. Stamps School of Art & Design — ED/EA (1 Kasım) ve RD (1 Şubat) dönemlerine katılır (ayrıca LSA, CoE veya SMTD ile çift anadal desteklenir).",
+        "ZORUNLU PORTFOLYO (SlideRoom): 12–15 güncel eser + her eser için açıklama ('Why did I create this?'); $10 SlideRoom ücreti (Common App fee waiver varsa muaf). Son tarih Common App ile aynıdır.",
+        "3B modelleme, endüstriyel/ürün tasarımı, illüstrasyon, dijital medya ve güzel sanatları kapsayan disiplinlerarası stüdyo yapısı."
+      ],
+      "official_program_url": "https://stamps.umich.edu/admissions/undergraduate"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.E.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Engineering (CoE) — 1. sınıfa undeclared giriş; Michigan Medicine ile güçlü klinik araştırma ekosistemi.",
+        "AP Calculus BC (5), AP Chemistry (4/5), AP Physics C (5) ve AP Biology (4/5) güçlü avantaj sağlar."
+      ],
+      "official_program_url": "https://bme.umich.edu/academics/undergraduate/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Molecular, Cellular, and Developmental Biology (MCDB)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LSA — Program in Biology bünyesinde; tıp öncesi (pre-med) ve yaşam bilimleri araştırmaları için en popüler ana dallardan biridir.",
+        "AP Biology: 3 → Bio 100 (4 cr); 4 → Bio 195 (5 cr); 5 → Bio 195 (5 cr) + Bio 196 (1 cr)."
+      ],
+      "official_program_url": "https://lsa.umich.edu/biology"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LSA — Department of Chemistry bünyesinde; AP Chemistry (4/5 → Chem 130/125/126, 5 kredi) ile doğrudan organik kimyaya (Chem 210/211) geçiş imkânı."
+      ],
+      "official_program_url": "https://lsa.umich.edu/chem"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Nursing (BSN — School of Nursing)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.N.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "DOĞRUDAN 1. SINIF GİRİŞİ (Direct Admission): 'pre-nursing' elemeli geçiş YOKTUR; kabul alan öğrenciler ilk günden BSN programına yerleşir.",
+        "ED (1 Kasım, bağlayıcı), EA (1 Kasım) ve RD (1 Şubat) dönemlerine katılır. Test-optional.",
+        "4 yıllık lock-step kohort, 1.000+ saat klinik deneyim. AP/IB/transfer kredileri en fazla 25 kredi ile sınırlıdır."
+      ],
+      "official_program_url": "https://nursing.umich.edu/academics/undergraduate/bsn"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Pharmaceutical Sciences (BSPS — College of Pharmacy)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.P.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Fall 2025 döngüsünden itibaren lise son sınıf öğrencileri için DOĞRUDAN 1. SINIF GİRİŞİ (Direct First-Year Admission) açılmıştır; ayrıca cross-campus/external transfer yolu da vardır.",
+        "İlaç bilimi, biyofarmasötik ve sağlık bilimleri odaklıdır; U-M PharmD programına 'fast-track' geçiş ve tıp/diş/doktora hazırlığı sunar.",
+        "Not: ABD sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir; lisansta doğrudan Tıp/Hukuk yoktur."
+      ],
+      "official_program_url": "https://pharmacy.umich.edu/bsps"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Administration (BBA — Stephen M. Ross School of Business)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Doğrudan 1. sınıf girişi (ED/EA: 1 Kasım, RD: 1 Şubat) + ZORUNLU 'Ross Admissions Portfolio' (SlideRoom: Bölüm 1 Business Case Discussion + Bölüm 2 Artifact and Reflection).",
+        "KRİTİK AYRIM: 'Preferred Admission (PA)' yalnızca belirli fakültelerden (ör. SMTD, Stamps, Kinesiology Sport Management) seçilebilir; LSA'dan Ross'a PA YOKTUR ve Early Decision'da PA KULLANILAMAZ!",
+        "Ön-üniversite (AP/IB/transfer) kredi sınırı: Ross'ta en fazla 30 kredi sayılır (1. sınıf IBE dışı öğrenciler LSA AP tablosuna tabidir).",
+        "İkinci yılda önemli harç artışı (Upper Division 55+ kredi): 2026-2027'de $67,730 → $75,836/yıl!"
+      ],
+      "official_program_url": "https://michiganross.umich.edu/undergraduate/bba"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Integrated Business and Engineering (IBE — Ross + CoE Çift Anadal)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Degree (B.B.A. + B.S.E.)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Michigan Ross ve College of Engineering ortak çift anadal programı; ED, EA ve RD'de başvurulabilir.",
+        "Common App yanında Ross Admissions Portfolio zorunludur; AP kredilerinde Engineering (CoE) kuralları uygulanır."
+      ],
+      "official_program_url": "https://michiganross.umich.edu/undergraduate/bba/admissions"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics (LSA)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LSA — QS Subject 2026 Economics & Econometrics #30 dünya!",
+        "KRİTİK AP NOTU: AP Microeconomics (4/5) → 2 cr ECON 101x; AP Macroeconomics (4/5) → 2 cr ECON 102x. Bu bölüm kredileri ECON 101 ve ECON 102'ye EŞDEĞER DEĞİLDİR ve ana dal ön-koşulunu tek başına karşılamaz!"
+      ],
+      "official_program_url": "https://lsa.umich.edu/econ"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science (LSA)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LSA — ABD sisteminde hukuk (JD) lisansüstü olduğundan siyaset bilimi en yaygın pre-law rotalarından biridir.",
+        "AP U.S. Government & Politics (4/5): 4 kredi POLSCI 111 eşdeğerliği verir."
+      ],
+      "official_program_url": "https://lsa.umich.edu/polisci"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology & Biopsychology, Cognition, and Neuroscience (BCN)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LSA — QS Subject 2026 Psychology #14 dünya!",
+        "AP Psychology (4/5): 4 kredi Psychology 111 eşdeğerliği verir ve 200 seviye Psychology derslerine giriş hakkı tanır."
+      ],
+      "official_program_url": "https://lsa.umich.edu/psych"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Cognitive Science (Weinberg Institute — LSA)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LSA Weinberg Institute for Cognitive Science — Computation & Cognition, Decision & Cognition, Language & Cognition, Philosophy & Cognition alt dalları."
+      ],
+      "official_program_url": "https://lsa.umich.edu/weinberginstitute"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film, Television, and Media (FTVM) / History / Humanities (LSA)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LSA — ekran çalışmaları + uygulamalı prodüksiyon (FTVM), Tarih, Edebiyat ve Beşeri Bilimler.",
+        "Not: AP European History / AP US History / AP World History 4–5 puanları 100-level History kredisi verir (History ana dalına sayılmaz); AP English Lang/Lit 4–5 puanları 3 kredi English 101x verir (First-Year Writing şartını karşılamaz)."
+      ],
+      "official_program_url": "https://lsa.umich.edu/ftvm"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Music, Theatre & Dance (BM / BFA / BA — SMTD)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.M. / B.F.A. / B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "KRİTİK TAKVİM FARKI: School of Music, Theatre & Dance (SMTD) Early Decision (ED) ve Early Action (EA) dönemlerine KATILMAZ!",
+        "Yalnızca tek Regular Decision son tarihi vardır: 1 ARALIK (Common App + Artistic Profile + ön eleme/prescreening materyalleri).",
+        "Seçme/mülakat (audition/interview) zorunludur. Çift anadal (dual degree) durumunda SMTD'nin 1 Aralık takvimi SMTD incelemesi için belirleyicidir."
+      ],
+      "official_program_url": "https://smtd.umich.edu/admissions/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no",
+    "minimum_gpa_percent": null,
+    "details": "University of Michigan, Türkiye'de tamamlanan 12 yıllık lise eğitiminde standart mezuniyet belgesi olarak Türk MEB Lise Diploması'nı tanır; YKS (TYT/AYT) yerleştirmesi veya hazırlık/foundation yılı gerekmez. Bütüncül (holistic) değerlendirme uygulanır; 2025-2026 Common Data Set (CDS C7) tablosunda 'Rigor of secondary school record' ve 'Academic GPA' 'Very Important' olarak sınıflandırılmıştır (resmî sabit bir % taban notu yoktur; kabul edilenlerin ağırlıksız GPA ortalaması tarihsel olarak ~3.9/4.0 civarındadır). Türkçe transkript ve diploma belgelerine resmî onaylı İngilizce çeviri eklenmelidir. IB veya A-Level müfredatı izleniyorsa ilgili tahminî/kesin sonuçlar da gönderilir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_but_strongly_recommended_for_rigor_and_credit",
+    "min_ap_count": "Zorunlu asgari sayı yok (ders zorluğu/rigor 'Very Important')",
+    "min_ap_scores": "4–5 (ders kredisi için çoğu AP'de 4 veya 5 gerekir; Biology 3 → Bio 100; CoE fizik/kalkülüs/CS A'da 5 şarttır)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu değil ancak CoE/LSA CS için AP Calculus BC (5 → Math 120+121), AP Computer Science A (5 → EECS 180) ve CoE için AP Physics C (5) şiddetle önerilir."
+      ],
+      "core_engineering": [
+        "Zorunlu değil; AP Calculus BC (5), AP Physics C: Mechanics (5), AP Physics C: E&M (5) ve AP Chemistry (4/5) önerilir. AP Physics 1 & 2 CoE'de kredi VERMEZ."
+      ],
+      "design_3d_modeling": [
+        "Zorunlu AP yok; Taubman Architecture ve Stamps için portfolyo asıl belirleyicidir."
+      ],
+      "biomedical_bioeng": [
+        "AP Calculus BC (5), AP Chemistry (4/5), AP Physics C (5) ve AP Biology (4/5) önerilir."
+      ],
+      "molecular_compbio": [
+        "AP Chemistry (4/5 → Chem 130/125/126) ve AP Biology (4/5 → Bio 195/196) önerilir."
+      ],
+      "medicine_health": [
+        "Nursing BSN için AP/IB/transfer max 25 kredi sınırı vardır; Chemistry/Biology/Calculus/Statistics faydalıdır."
+      ],
+      "econ_business_finance": [
+        "Ross için pre-matriculation AP/transfer max 30 kredi. Economics için dikkat: AP Micro/Macro (4/5) yalnızca ECON 101x/102x bölüm kredisi verir, ECON 101/102 yerine geçmez."
+      ],
+      "law_ir_politics": [
+        "AP U.S. Government (4/5 → POLSCI 111) ve güçlü beşeri bilimler AP dersleri önerilir."
+      ],
+      "psychology_cogsci": [
+        "AP Psychology (4/5 → Psych 111) ve AP Statistics (4/5 → STATS 250x) önerilir."
+      ],
+      "humanities_arts_media": [
+        "AP English Lang/Lit (4/5 → 3 cr English 101x; First-Year Writing şartını karşılamaz) ve tarih AP dersleri (100-level History, ana dala sayılmaz)."
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (merkezî U-M AP tablosunda otomatik kredi verilmez)",
+      "AP Research (merkezî U-M AP tablosunda otomatik kredi verilmez)",
+      "AP Precalculus (merkezî U-M AP tablosunda otomatik kredi verilmez)",
+      "AP Physics 1 & AP Physics 2 (College of Engineering'de kredi VERMEZ; LSA'da 5 puanla giriş kredisi verir)",
+      "AP Calculus BC içindeki AB alt skoru (AB subscore) kredi için KABUL EDİLMEZ"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Resmî College Board kurum kodu: 1839. Çoğu fakülte LSA tablosunu varsayılan olarak kullanır (Ross BBA pre-matriculation limiti 30 kredi, Nursing BSN limiti 25 kredi, IBE ise CoE tablosunu izler). Genel eşdeğerlikler: Calculus AB (5 → 4 cr Math 120 / eq. 115); Calculus BC (4 → 4 cr Math 120; 5 → 8 cr Math 120+121); Physics C Mechanics (5 → 5 cr Physics 140+141); Physics C E&M (5 → 5 cr Physics 240+241); Chemistry (4/5 → 5 cr Chem 130+125+126; LSA 3 puan koşullu); Biology (3 → 4 cr Bio 100; 4 → 5 cr Bio 195; 5 → 6 cr Bio 195+196); Computer Science A (5 → 4 cr EECS 180, EECS 280'e yerleşim); CS Principles (4/5 → 4 cr EECS 101x); Microeconomics (4/5 → 2 cr ECON 101x, ECON 101 yerine GEÇMEZ); Macroeconomics (4/5 → 2 cr ECON 102x, ECON 102 yerine GEÇMEZ); Psychology (4/5 → 4 cr Psych 111); English Lang/Lit (4/5 → 3 cr English 101x); Statistics (4/5 → 3 cr STATS 250x); Environmental Science (4/5 → 4 cr EARTH 219+218); European History (4/5 → 4 cr 100-level History); U.S. Gov & Politics (4/5 → 4 cr POLSCI 111). AP kredileri LSA alan dağılım (area distribution) veya beceri (skills) şartlarını karşılamaz. DİKKAT: AP/transfer kredileri 55 kredi barajını erken aşmaya yol açarak Upper Division (daha yüksek!) öğrenim ücreti dilimine erken geçmenize sebep olabilir!"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-OPTIONAL (SAT veya ACT göndermek zorunlu değildir; göndermeyen adaylar dezavantajlı sayılmaz). Gönderen adaylarda superscoring uygulanır; başvuru sırasında self-report yapılabilir, kabul sonrası kayıt olunursa resmî kurum skoru zorunludur. CDS 2025-2026 (Fall 2025): 109.112 başvuru, 17.915 kabul (%16,4 kabul oranı), 8.178 kayıt; SAT orta %50: 1370–1530 (ERW 690–750, Math 680–780; %55 gönderen); ACT orta %50: 32–34 (%18 gönderen). (Karşılaştırma Fall 2024: 98.310 başvuru, 15.373 kabul, %15,6; SAT ERW 680–750 / Math 680–780; ACT 31–34.)",
+    "subject_entrance_tests": [],
+    "interview_required": "Standart lisans programlarında mülakat yoktur (CDS C7: 'Not Considered'). İstisna: SMTD (Music, Theatre & Dance) programlarında seçme/mülakat (audition/interview) ve ön eleme (prescreen) zorunludur."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Ana dili İngilizce olmayan adaylar için resmî kabul edilen sınavlar (Ann Arbor): TOEFL iBT (21 Ocak 2026 öncesi eski ölçek) 100 aralığı (Listening/Reading 23+, Speaking/Writing 21+; Home & Paper Edition kabul edilir) | TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği) 5–6 aralığı (CEFR C1; her alt skor 5+) | TOEFL Essentials 10 (alt 10+) | IELTS / IELTS Indicator 7.0 aralığı (her alt skor 6.5+) | PTE Academic 68 (dengeli alt skorlar) | Cambridge C1 Advanced (CAE) / C2 Proficiency (CPE) 185 (her alt 180+) | MET (4-skill digital) 64 (alt 59+) | ECPE (tüm bölümler min C). DİKKAT: DUOLINGO ENGLISH TEST (DET) U-M Ann Arbor lisans kabullerinde KABUL EDİLMEZ!",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezuniyet U-M'de İngilizce yeterlik sınavı muafiyeti SAĞLAMAZ. Muafiyet için İKİ ŞARTIN BİRLİKTE sağlanması gerekir: (1) SAT Evidence-Based Reading & Writing ≥650 (eski SAT CR ≥600) VEYA ACT Reading ve English'in ikisi de ≥27; VE (2) onaylı İngilizce konuşulan bir ülkede (Avustralya, Quebec hariç Kanada, Birleşik Krallık vb.) son 4 yılda kesintisiz akademik eğitim almış olmak. Türkiye bu onaylı muaf ülke listesinde DEĞİLDİR."
+  },
+  "application_process": {
+    "portal": "Common Application (commonapp.org) — $75 başvuru ücreti (uygunsa fee waiver). Portfolyo gerektiren programlarda (Ross, Taubman Architecture, Stamps) SlideRoom; SMTD'de Artistic Profile.",
+    "deadlines": [
+      { "round": "Early Decision (ED — BAĞLAYICI!)", "date": "1 Kasım", "note": "Öğrenci, veli ve danışman imzalı ED Agreement zorunlu. Karar: 24 Aralık'a kadar. Kayıt/depozito son tarihi: 6 Ocak. Ertelenirse (Postpone) EA havuzuna aktarılır ve bağlayıcılık kalkar. SMTD katılmaz; Ross/UMSI Preferred Admission ED'de kullanılamaz." },
+      { "round": "Early Action (EA — Bağlayıcı Değil)", "date": "1 Kasım", "note": "Karar: Ocak sonu (tarihsel olarak ~29 Ocak). Kayıt/depozito son tarihi: 1 Mayıs. SMTD katılmaz." },
+      { "round": "SMTD Regular Decision (Tek Dönem)", "date": "1 Aralık", "note": "School of Music, Theatre & Dance özel son tarihi (Common App + Artistic Profile + prescreen materyalleri)." },
+      { "round": "Regular Decision (RD — Bağlayıcı Değil)", "date": "1 Şubat", "note": "Tüm diğer fakülteler (LSA, CoE, Ross, Taubman, Stamps, Nursing, Pharmacy, Kinesiology). Karar: Nisan başı. Kayıt/depozito: 1 Mayıs." }
+    ],
+    "reference_letters_count": "Common App School Report (rehber danışman + danışman tavsiyesi güçlü şekilde önerilir) + 1 zorunlu akademik öğretmen değerlendirmesi (matematik, fen, İngilizce, sosyal bilimler veya dünya dili; mümkünse son 12 ayda ders vermiş ve akraba olmayan bir eğitimci).",
+    "essays_or_personal_statement": "Common App Personal Essay (250–650 kelime) + 2 zorunlu U-M ek denemesi: (1) Leadership & Contribution ('developing leaders and citizens who will challenge the present and enrich the future', 100–300 kelime); (2) Why Specific College/School & Curriculum (100–550 kelime; Preferred Admission / dual degree dahil). Ayrıca isteğe bağlı Common App Challenges & Circumstances sorusu (max 250 kelime).",
+    "portfolio_or_maker_supplement": "Ross BBA & IBE: ZORUNLU Ross Admissions Portfolio (SlideRoom — Bölüm 1 Business Case Discussion + Bölüm 2 Artifact & Reflection; başvuru tarihiyle aynı gün). Taubman B.S. Architecture: ZORUNLU SlideRoom portfolyosu (Urban Technology için portfolyo YOK). Stamps BFA/BA: ZORUNLU SlideRoom portfolyosu (12–15 eser + açıklamalar, $10 ücret). SMTD: ZORUNLU Artistic Profile + prescreen/audition.",
+    "required_documents_checklist": [
+      "Common Application (U-M ek soruları ve 2 zorunlu ek deneme dahil)",
+      "$75 iade edilmeyen başvuru ücreti (veya Common App fee waiver)",
+      "Resmî lise transkriptleri (Türkçe ise onaylı İngilizce çevirisiyle) + kabul/mezuniyet sonrası final transkript ve Türk MEB Lise Diploması",
+      "Varsa dual-enrollment üniversite transkriptleri veya IB/A-Level tahminî/kesin sonuçları",
+      "Common App School Report (danışman tarafından yüklenir; tavsiye mektubu önerilir)",
+      "1 zorunlu akademik öğretmen değerlendirmesi (core academic teacher)",
+      "İngilizce yeterlik skoru (TOEFL iBT / IELTS / PTE / Cambridge / MET / ECPE — Duolingo KABUL EDİLMEZ)",
+      "İsteğe bağlı SAT/ACT skorları (test-optional; başvuru anında self-report, kayıtta resmî gönderim)",
+      "Varsa AP skorları (kayıt/kredi için College Board kodu 1839)",
+      "ED başvurusunda imzalı Early Decision Agreement (öğrenci + veli + danışman)",
+      "Bölüme özel ekler: Ross Admissions Portfolio (SlideRoom) / Taubman Architecture Portfolio / Stamps Portfolio (12–15 eser) / SMTD Artistic Profile & prescreen",
+      "Kabul sonrası F-1 / J-1 vizesi (Form I-20 / DS-2019) için tam yıllık mali yeterlik kanıtı (banka mektubu / sponsorluk belgesi)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 Eyalet-dışı / Uluslararası öğrenim ücreti ve zorunlu harçlar (12–18 kredi tam zamanlı sabit ücret; 55 kredi üzeri 'Upper Division'da BÜYÜK ARTIŞ vardır!): (1) LSA & standart birimler (Taubman, Stamps, Information, Nursing, Pharmacy, Education): Lower Division (0–54 kredi) $67,096/yıl → Upper Division (55+ kredi) $71,798/yıl (+$4,702 artış!). (2) College of Engineering (CoE): Lower ~$33,497/dönem (~$66,994/yıl) → Upper ~$37,612/dönem (~$75,224/yıl; +$8,230 artış!). (3) Ross School of Business (BBA): Lower $67,730/yıl → Upper $75,836/yıl (+$8,106 artış!). SMTD ayrı uzmanlık tarife tablosuna tabidir. EK ZORUNLU ÜCRET: Tüm F/J vizeli uluslararası öğrencilere dönemlik $500 ($1,000/yıl; yarım dönem $250) International Student Fee eklenir.",
+    "annual_tuition_eu": "Geçerli değil (ABD devlet üniversitesi: Michigan eyalet-içi 'in-state' vs eyalet-dışı/uluslararası 'non-resident' ayrımı uygulanır; T.C. ve AB vatandaşları aynı non-resident ücretini öder).",
+    "estimated_annual_living_cost": "2026-2027 U-M Office of Financial Aid tahmini yaşam/yan giderler (LSA bütçesi): Barınma ve yemek $17,220/yıl (2026-2027 yurt + Basic Unlimited meal plan resmî tarifeleri: Tek $19,695, Çift $16,502, Üçlü $14,586 + $75 computing + $24.75 RHA ücreti) + Kitap/materyal $1,220 + Ulaşım $400 + Kişisel gider $2,458. ZORUNLU SAĞLIK SİGORTASI (IHI — Blue Care Network): 2026-2027'de tek öğrenci için $308.72/ay (~$3,704.64/yıl). TOPLAM TAHMİNÎ BÜTÇE (LSA I-20 tabanı): Lower Division $88,394/yıl → Upper Division $93,096/yıl (sigorta ve $1,000 uluslararası ücretle CoE/Ross upper division'da $100,000+/yıl seviyesine ulaşır!). Not: 1. sınıfta kampüs içi yaşam zorunlu değildir ancak öğrencilerin ~%96–97'si kampüste yaşar (2026-27'de Wolverine Village ile +2.300 yeni yatak eklendi).",
+    "visa_blocked_account_or_proof": "F-1 / J-1 vizesi (Form I-20 / DS-2019) düzenlenebilmesi için öğrencinin ilk akademik yılın TAM maliyetini (2026-2027 LSA tabanı $88,394 Lower / $93,096 Upper + bağımlı varsa ek tutar) kapsayan kişisel/aile banka dökümü veya resmî sponsorluk belgesi sunması zorunludur.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "LSA International Student Scholarships",
+        "coverage": "Değişken (Cost of Attendance'a katkı); akademik şartlar sağlandığında 4 yıla kadar yenilenebilir.",
+        "criteria": "Yalnızca LSA lisans programlarına yeni kabul edilen, ABD vatandaşı/daimi ikamet sahibi OLMAYAN tam zamanlı öğrenciler; akademik başarı + ailenin finansal destek ihtiyacı birlikte değerlendirilir.",
+        "deadline": "Kabul kararının açıklanmasının ardından LSA burs portalı üzerinden başvuru (kesin tarih dönemsel güncellenir)."
+      },
+      {
+        "name": "Merkezî / Fakülte İçi Sınırlı Burslar (CoE vb.)",
+        "coverage": "Çok sınırlı; çoğu fakülte içi ödül en az 1 dönem tamamlayan mevcut öğrencilere veya özel ortak programlara yöneliktir.",
+        "criteria": "Merkezî U-M need-based finansal yardım ve federal yardımlar uluslararası lisans öğrencilerine KAPALIDIR.",
+        "deadline": "UNVERIFIED (bölüme göre değişir; varsa otomatik değerlendirme)."
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir. U-M'de bu alanları hedefleyen lisans öğrencileri MCDB, Biochemistry, BME, BSPS (Pharmacy) veya Political Science/Economics üzerinden pre-med / pre-law danışmanlığı alır (uluslararası öğrencilerin ABD tıp fakültelerine kabul kontenjanlarının çok kısıtlı olduğu ayrıca göz önünde bulundurulmalıdır).",
+  "fit_by_field": {
+    "cs_software": "Dünya çapında çok güçlü (QS Subject 2026 CS #52, Data Science & AI #51–100). KRİTİK GÜNCELLEME: CS Advance Selection hem CoE hem LSA'da kaldırıldı! CoE (B.S.E. CS, Computer Engineering, Data Science) ve LSA (B.S. CS, Data Science) + sophomore geçişli UMSI BSI güçlü seçeneklerdir.",
+    "core_engineering": "U-M'nin amiral gemisi alanı: QS Subject 2026 Mechanical/Aeronautical & Manufacturing #21, Engineering & Technology #49. 18 B.S.E. ana dalı (MechE, EE, Aero, Civil, MSE, Robotics, ChemE, Nuclear vb.) undeclared 1. sınıf girişiyle çok esnektir.",
+    "design_3d_modeling": "Taubman College B.S. in Architecture (portfolyolu) ve B.S. in Urban Technology (portfolyosuz) ile Stamps School of Art & Design BFA/BA (12–15 eser SlideRoom portfolyo) yüksek kaliteli stüdyo ve 3B tasarım imkânı sunar.",
+    "biomedical_bioeng": "College of Engineering BME bölümü ve Michigan Medicine hastane/araştırma kampüsü entegrasyonu sayesinde ABD'nin en güçlü biyomedikal mühendisliği ekosistemlerinden biridir.",
+    "molecular_compbio": "LSA MCDB ve Biochemistry programları güçlü laboratuvar ve lisans araştırma (UROP vb.) olanakları sunar.",
+    "medicine_health": "ABD sisteminde MD/DDS lisansüstüdür. Lisansta doğrudan 1. sınıf girişli Nursing (BSN, max 25 AP/transfer kredisi) ve Fall 2025'te doğrudan girişe açılan Pharmaceutical Sciences (BSPS) mevcuttur.",
+    "econ_business_finance": "Çok güçlü: Michigan Ross BBA (doğrudan giriş + portfolyo; üst düzey işletme/finans yerleştirme), Ross+CoE IBE çift anadal ve LSA Economics (QS Subject 2026 #30!). AP Micro/Macro'nun ECON 101/102'ye sayılmadığına dikkat.",
+    "law_ir_politics": "Klasik LLB yoktur (JD lisansüstüdür). LSA Political Science ve disiplinlerarası sosyal bilimler güçlü pre-law tabanı oluşturur.",
+    "psychology_cogsci": "Dünya zirvesinde: QS Subject 2026 Psychology #14! LSA Psychology, Biopsychology/Cognition/Neuroscience (BCN) ve Weinberg Institute Cognitive Science öne çıkar.",
+    "humanities_arts_media": "LSA Film, Television & Media (FTVM), History, Edebiyat ve dünyada saygın SMTD (Music, Theatre & Dance — tek son tarih 1 Aralık, ED/EA yok, seçmeli/audition)."
+  },
+  "general_notes": {
+    "advantages": [
+      "CS ADVANCE SELECTION KALDIRILDI: Artık hem CoE hem LSA'ya kabul edilen öğrenciler standart ders/not şartını sağlayarak Computer Science beyan edebiliyor.",
+      "Bağlayıcı olmayan Early Action (1 Kasım) yanında yeni bağlayıcı Early Decision (1 Kasım → 24 Aralık karar) seçeneği eklendi.",
+      "Tüm 10 alanda üst düzey genişlik: CoE (18 B.S.E. mühendislik, #21 Mech/Aero), Ross BBA & IBE, LSA (#14 Psychology, #30 Economics), Taubman Architecture/Urban Tech, Stamps Art & Design, SMTD, Nursing BSN (direct) ve BSPS (direct).",
+      "Test-optional SAT/ACT politikası (gönderilirse superscoring) ve Türk MEB diplomasına YKS'siz doğrudan kabul.",
+      "Kapsamlı AP kredi tablosu (Calc BC 5 → 8 kredi, Physics C 5+5 → 10 kredi, Chem 4/5 → 5 kredi, CS A 5 → EECS 180).",
+      "2026-2027'de açılan Wolverine Village ile ~2.300 yeni yatak kapasitesi; 1. sınıfların ~%96–97'si kampüste yaşıyor."
+    ],
+    "risks_and_traps": [
+      "ULUSLARARASI İHTİYAÇ BURSU (NEED-BASED AID) YOK: U-M uluslararası lisans öğrencilerine federal veya merkezî need-based finansal yardım VERMEZ; I-20 için tam yıl fon kanıtı ($88K–$93K+ LSA tabanı) şarttır.",
+      "UPPER DIVISION (55+ KREDİ) HARÇ SIÇRAMASI & AP TUZAĞI: 55 kredi barajını geçtiğiniz anda harç ciddi biçimde artar (2026-27: LSA +$4,702, Ross +$8,106, CoE +$8,230/yıl!). Yüksek AP kredisi getirmek bu yüksek ücrete daha erken geçmenize yol açabilir; ayrıca her dönem $500 uluslararası ücret ve ~$3,705/yıl zorunlu BCN sağlık sigortası eklenir (toplam $93K–$100K+/yıl!).",
+      "DUOLINGO KABUL EDİLMEZ & İNGİLİZCE MUAFİYETİ YOK: Ann Arbor DET skorunu kabul etmez; İngilizce eğitim veren özel Türk liseleri muafiyet sağlamaz (Türkiye onaylı muaf ülke listesinde değildir). 21 Ocak 2026 sonrası TOEFL yeni 1–6 ölçeğinde 5–6 (alt 5+) gerekir.",
+      "ROSS & UMSI & SMTD TAKVİM/KURAL TUZAKLARI: Ross'a LSA üzerinden Preferred Admission YOKTUR; Preferred Admission (Ross/UMSI) ED döneminde seçilemez! SMTD ED ve EA'ya KATILMAZ (tek tarih 1 ARALIK!).",
+      "AP EQUIVALENCY SINIRLARI: AP Micro/Macro (ECON 101x/102x) ECON 101/102 yerine geçmez; AP Physics 1 & 2 CoE'de kredi vermez; AP Seminar, AP Research ve AP Precalculus merkezî AP tablosunda otomatik kredi sağlamaz; AP kredileri LSA dağıtım şartlarını karşılamaz.",
+      "Seçicilik artışı: 2025-2026 CDS'te 109.112 başvuru ve %16,4 kabul oranı (eyalet-dışı/uluslararası kabul oranı toplam ortalamadan daha seçici olabilir)."
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre U-M hedefleyen adaylar için L11–L12 stratejisi: (1) Bütçe gerçekçiliği ilk adımdır: merkezî need-based yardım olmadığından 4 yıllık toplam ~$370K–$400K+ (Upper Division sıçraması + sigorta + yıllık artışlar dahil) aile bütçesi veya dış burs planlamadan ED (bağlayıcı!) başvurusu yapılmamalıdır. (2) Mühendislik/CS/BME/Veri için L11–L12'de AP Calculus BC (hedef 5), AP Physics C: Mechanics & E&M (hedef 5), AP Chemistry (4/5) ve AP Computer Science A (hedef 5) önceliklidir (AP Physics 1/2 CoE'de kredi vermez). (3) Ekonomi/Ross için AP Calculus BC + AP Statistics + AP Micro/Macro güçlü ders zorluğu gösterir; ancak Micro/Macro'nun ECON 101/102 yerine geçmeyeceğini bilin. (4) Mimarlık/Tasarım için SlideRoom portfolyosuna (Taubman Architecture; Stamps 12–15 eser) L11'de başlayın; Urban Technology'de portfolyo gerekmez. (5) SMTD düşünüyorsanız 1 Aralık tek son tarihini kaçırmayın. (6) İngilizce eğitim veren özel Türk liselerinden muafiyet olmadığı ve Duolingo kabul edilmediği için L11 sonunda IELTS Academic 7.0+ (alt 6.5+) veya TOEFL iBT (21 Ocak 2026 sonrası yeni 1–6 ölçeğinde 5–6, alt 5+) skorunu hazırlayın. (7) AP Seminar/Research otomatik kredi getirmediğinden çekirdek akademik AP derslerini ihmal etmeyin; ayrıca yüksek AP kredisiyle 55 kredi barajını erken aşmanın Upper Division harcını öne çekeceğini unutmayın."
+  },
+  "verification_gaps": [
+    "admissions.umich.edu ve finaid.umich.edu sunucuları otomatik HTTP istemcilerine 403 Forbidden döndürdüğünden sayfaların ham HTML'i yerine dizinlenmiş resmî umich.edu arama çıktıları üzerinden doğrulama yapılmıştır; başvuru öncesinde ilgili canlı bağlantılar tarayıcıdan tekrar kontrol edilmelidir.",
+    "QS World University Rankings 2026 genel sırası (#45) ve QS Subject 2026 sıralamaları (Psychology #14, Mech/Aero #21, Economics #30, Eng & Tech #49, CS #52, Data Science & AI #51–100) umich.edu yerine QS/ikincil özet kaynaklarından alınmıştır; resmî U-M sıralama duyurusu bu turda doğrudan teyit edilememiştir.",
+    "Fall 2026 (2026–2027) Common Data Set henüz yayımlanmadığından veya erişilemediğinden 2025–2026 CDS (Fall 2025: 109.112 başvuru, 17.915 kabul, %16,4; SAT 1370–1530; ACT 32–34) esas alınmıştır; eyalet-dışı/uluslararası ayrı kabul oranı CDS'te verilmez.",
+    "2026–2027 School of Music, Theatre & Dance (SMTD) kesin dolar öğrenim ücreti ve College of Engineering toplam yıllık Cost of Attendance (ro.umich.edu dönemlik $33,497 / $37,612 baz ücrete ek tüm zorunlu kampüs harçlarıyla nihai fatura) dinamik Tuition & Fees Search aracı üzerinden teyit edilmelidir.",
+    "AP World History ve AP U.S. History kesin kredi saatleri ile LSA AP Physics 1/2 (5 puan → Physics 125/127, 126/128) güncel ders kodları resmî admissions.umich.edu/apply/first-year-applicants/ap-ib-credit tablosundan kayıt öncesinde son kez doğrulanmalıdır.",
+    "LSA International Student Scholarships için 2026–2027 kesin burs son tarihi ve ortalama burs tutarı resmî sayfada dönemsel güncellendiğinden kabul sonrası portal üzerinden kontrol edilmelidir."
+  ],
+  "source_urls": [
+    "https://admissions.umich.edu/apply/first-year-applicants/requirements-deadlines",
+    "https://admissions.umich.edu/apply/first-year-applicants/application-changes",
+    "https://admissions.umich.edu/apply/first-year-applicants/requirements-deadlines/required-tests",
+    "https://admissions.umich.edu/apply/first-year-applicants/selection-process",
+    "https://admissions.umich.edu/apply/first-year-applicants/ap-ib-credit",
+    "https://admissions.umich.edu/apply/international-applicants/international-first-year-applicants",
+    "https://admissions.umich.edu/apply/international-applicants/requirements-deadlines/english-proficiency",
+    "https://admissions.umich.edu/apply/first-year-applicants/selection-process/computer-science",
+    "https://finaid.umich.edu/getting-started/international-students",
+    "https://finaid.umich.edu/getting-started/estimating-costs",
+    "https://ro.umich.edu/tuition-residency/tuition-fees",
+    "https://obp.umich.edu/campus-statistics/common-data-set/",
+    "https://internationalcenter.umich.edu/healthins/coverage-and-rates",
+    "https://housing.umich.edu/",
+    "https://www.engin.umich.edu/academics/undergraduate/majors-and-minors/",
+    "https://cse.engin.umich.edu/academics/undergraduate/computer-science-lsa-vs-computer-science-eng/",
+    "https://me.engin.umich.edu/",
+    "https://ece.engin.umich.edu/",
+    "https://aero.engin.umich.edu/",
+    "https://cee.engin.umich.edu/",
+    "https://mse.engin.umich.edu/",
+    "https://bme.umich.edu/academics/undergraduate/",
+    "https://lsa.umich.edu/lsa/scholarships.html",
+    "https://lsa.umich.edu/stats/undergraduate-students/undergraduate-programs/majordatascience.html",
+    "https://lsa.umich.edu/biology",
+    "https://lsa.umich.edu/chem",
+    "https://lsa.umich.edu/econ",
+    "https://lsa.umich.edu/polisci",
+    "https://lsa.umich.edu/psych",
+    "https://lsa.umich.edu/weinberginstitute",
+    "https://lsa.umich.edu/ftvm",
+    "https://michiganross.umich.edu/undergraduate/bba",
+    "https://michiganross.umich.edu/undergraduate/bba/admissions",
+    "https://taubmancollege.umich.edu/architecture/",
+    "https://taubmancollege.umich.edu/urban-technology/",
+    "https://stamps.umich.edu/admissions/undergraduate",
+    "https://www.si.umich.edu/programs/bachelor-science-information",
+    "https://smtd.umich.edu/admissions/",
+    "https://nursing.umich.edu/academics/undergraduate/bsn",
+    "https://pharmacy.umich.edu/bsps",
+    "https://bulletin.engin.umich.edu/"
+  ],
+  "verified_date": "2026-12-21"
+}

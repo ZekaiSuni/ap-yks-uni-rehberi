@@ -2210,5 +2210,139 @@
       "C1 Almanca sertifikanızı L12 Şubat ayından önce alın; vize için kendi adınıza FINMA bankada CHF 21.000 planlayın.",
       "Çekirdek mühendislik/mimarlık için ETH Zurich, tıp için Almanya/İtalya/İngiltere/TR alternatiflerini değerlendirin."
     ]
+  },
+  {
+    "id": "comm_us_caltech_all",
+    "dossierId": "us_caltech",
+    "region": "US",
+    "country": "ABD",
+    "university": "California Institute of Technology (Caltech)",
+    "program": "CS / ACM / EE / ME / Bioeng. / CNS / Kimya / Biyoloji / Fizik / BEM",
+    "qsRankLabel": "QS 2026 #10",
+    "qsRankNumeric": 10,
+    "title": "Caltech — SAT/ACT Zorunlu, REA, AP Kredisiz & Need-Aware %100 İhtiyaç Karşılama",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 COA $98.622 (sigorta hariç) • Kabulde belgelenmiş ihtiyacın %100'ü karşılanır",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "biomed_medtech", "molbio_compbio", "econ_business_finance"],
+    "examplePrograms": [
+      "Computer Science, Applied & Computational Mathematics, Electrical/Mechanical Engineering",
+      "Bioengineering, Computation & Neural Systems, Chemistry/Chemical Eng., Biology",
+      "Physics, Astrophysics, Planetary Science, Business/Economics & Management"
+    ],
+    "requiredExams": [
+      "SAT veya ACT ZORUNLU (Fall 2025+; superscore; Bucket sistemi) + lise Calculus, Fizik, Kimya",
+      "Tüm AP/IB skorları beyan edilir; Caltech AP/IB'ye otomatik kredi VERMEZ",
+      "IELTS 7.0 / TOEFL 100 (yeni 5.0) / DET 130 — İngilizce eğitim veren lise teknik muaf, test güçlü önerilir"
+    ],
+    "deadlineNote": "REA: 1 Kasım • RD: 4 Ocak • CSS Profile: 15 Kas (REA) / 15 Şub (RD)",
+    "sourceNote": "Resmî caltech.edu (34 canlı URL, 2026/27 COA, FY2025-26 CDS) doğrulandı.",
+    "rules": {
+      "minGpa": 92,
+      "minCoreAp": 3,
+      "requiresCalcAny": true,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Dünyanın en seçkin STEM okullarından (QS #10); küçük sınıf ve araştırma erişimi.",
+      "Uluslararası öğrenciler dahil kabul edilen ve yardım isteyenlerin ihtiyacının %100'ü karşılanır."
+    ],
+    "risks": [
+      "Uluslararası adaylar için need-aware: yardım talebi kabulü etkileyebilir; REA kısıtlayıcıdır.",
+      "Mimarlık, tasarım, tıp, hukuk ve klasik beşeri bilim lisansı yoktur; çok küçük sınıf (~240)."
+    ],
+    "bridgeActions": [
+      "SAT Math 790–800 / ERW 760+ bandını hedefleyin; AP Calc BC, Physics C ve AP Kimya ile güçlü temel kurun.",
+      "Yardım için başvuru anında CSS Profile'ı (15 Kas / 15 Şub) tamamlayın."
+    ]
+  },
+  {
+    "id": "comm_us_umich_all",
+    "dossierId": "us_umich",
+    "region": "US",
+    "country": "ABD",
+    "university": "University of Michigan–Ann Arbor",
+    "program": "CoE / LSA / Ross BBA / Taubman / Stamps / UMSI / Nursing (10 Alan)",
+    "qsRankLabel": "QS 2026 #45",
+    "qsRankNumeric": 45,
+    "title": "Michigan — Test-Optional, Yeni Bağlayıcı ED, Ross & Taubman (Uluslararası Yardım Yok)",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "LSA $67.096 → $71.798/yıl (upper-div) • I-20 bütçe $88.394+ • Need-based yardım yok",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "design_3d_industrial", "biomed_medtech", "molbio_compbio", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "CoE: CS, ME, EE, Aero, Civil, MSE, BME • LSA: CS, Data Science, Econ, Psych, PolSci, MCDB",
+      "Ross BBA (doğrudan giriş + portfolyo) • Taubman B.S. Architecture (portfolyo) • Stamps BFA/BA (12–15 eser)",
+      "UMSI BSI (sophomore girişi) • Nursing BSN • Pharmacy BSPS (doğrudan)"
+    ],
+    "requiredExams": [
+      "Test-optional (superscore); CDS 2025-26: SAT orta %50 1370–1530, kabul %16,4",
+      "IELTS 7.0 / TOEFL 100 (yeni 5–6) / PTE 68; Duolingo kabul edilmez — TR özel lise muafiyet yok",
+      "AP: Calc AB yalnız 5 kredi; AP Seminar/Research otomatik kredi vermez"
+    ],
+    "deadlineNote": "ED (bağlayıcı): 1 Kas • EA: 1 Kas • RD: 1 Şub • SMTD: 1 Ara",
+    "sourceNote": "Resmî umich.edu (41 URL, CDS 2025-26, 2026-27 harçlar) doğrulandı; admissions/finaid siteleri 403 verdiği için dizinlenmiş özetlerden derlendi.",
+    "rules": {
+      "minGpa": 90,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "10/10 alanda geniş program yelpazesi; CS Advance Selection kaldırıldı (başvuruda CS seçme zorunluluğu yok).",
+      "Test-optional ve EA ile erken sonuç (ED bağlayıcıdır)."
+    ],
+    "risks": [
+      "Uluslararası lisans öğrencilerine need-based merkezî yardım yoktur; upper-division harç sıçraması (~+$4.7k–$8k/yıl).",
+      "Ross ve Taubman doğrudan başvuru + portfolyo; UMSI yalnız sophomore girişli."
+    ],
+    "bridgeActions": [
+      "Tam bütçe planı yapın (I-20 kanıtı ~$88k–$93k/yıl); ED yerine EA ile esnek kalın.",
+      "Ross/Taubman/Stamps için SlideRoom portfolyosunu ve yazma örneklerini erken hazırlayın."
+    ]
+  },
+  {
+    "id": "comm_us_ucla_all",
+    "dossierId": "us_ucla",
+    "region": "US",
+    "country": "ABD",
+    "university": "University of California, Los Angeles (UCLA)",
+    "program": "Samueli Eng. / L&S / TFT / Arts & Arch. / Müzik / Hemşirelik",
+    "qsRankLabel": "QS 2026 #46",
+    "qsRankNumeric": 46,
+    "title": "UCLA — UC Test-Free, Tek Pencere 1 Eki–30 Kas, Samueli Eng. & Film/TV (Yardım Yok)",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 harç+ücret $55.700 (UC $16.430 + NRST $39.270) + sigorta $3.885 • Need-based yardım yok",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "design_3d_industrial", "biomed_medtech", "molbio_compbio", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "Samueli: CS, CS&Eng., Comp. Eng., ME, EE, Aero, Civil, ChemE, Materials, Bioengineering",
+      "L&S: Business Economics, Econ, Math/Data, MCDB, Psychobiology, Psych, PolSci, History",
+      "TFT Film & TV / Theater • Arts & Architecture (DMA, Fine Art) • Alpert School of Music • Nursing"
+    ],
+    "requiredExams": [
+      "TEST-FREE: SAT/ACT dikkate alınmaz • UC Application + 4 PIQ ($95/kampüs) • EA/ED yok",
+      "Yalnız İLK TERCİH bölüm değerlendirilir • TFT/Müzik/Sanat ek başvuru, portfolyo veya audition",
+      "IELTS 7.5+ / TOEFL yeni 5+ (eski 100+; kabul ort. 114) / DET 135+; 3+ yıl İngilizce eğitim yolu"
+    ],
+    "deadlineNote": "UC başvuru: 1 Ekim – 30 Kasım 2026 (tek pencere; Güz yalnız)",
+    "sourceNote": "Resmî ucla.edu & universityofcalifornia.edu (47 canlı URL, 2026-27 COA) doğrulandı; QS 2026 alt sıraları UNVERIFIED.",
+    "rules": {
+      "minGpa": 94,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Test-free (SAT/ACT yükü yok); UC Tuition Stability Plan ile harç ve NRST giriş kohortu için 6 yıla kadar sabit.",
+      "Samueli, L&S, TFT, Arts & Arch. ile 10 alanda güçlü seçenekler."
+    ],
+    "risks": [
+      "Uluslararasılara need-based/kurumsal yardım yok; kabul ortalamaları aşırı yüksek (ağırlıksız 3.97).",
+      "Yalnız ilk tercih bölüm değerlendirilir; Samueli'de sonradan bölüm değiştirmek zordur."
+    ],
+    "bridgeActions": [
+      "Hedef bölümü 30 Kasım öncesi net seçin; PIQ'ları ve TFT/Sanat ek materyallerini erken hazırlayın.",
+      "Yıllık ~$90k bütçe ve IELTS 7.5 / TOEFL yeni 5+ hedefini planlayın."
+    ]
   }
 ]
