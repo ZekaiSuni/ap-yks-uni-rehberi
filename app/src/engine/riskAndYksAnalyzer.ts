@@ -309,58 +309,63 @@ export function buildTwoYearTimeline(
   const l10Exams: string[] = [];
   if (l10Course?.apExams.length) l10Exams.push(...l10Course.apExams);
   if (profile.tookApSeminarL10) l10Exams.push('AP Seminar');
-  if (l10Exams.length > 0) {
+  if (l10Exams.length > 0 && profile.currentGrade !== 'L12') {
     items.push({
-      period: 'Mayıs (L10 Sonu)',
+      period: profile.currentGrade === 'L11' ? 'Geçmiş • Mayıs (L10 Sonu)' : 'Mayıs (L10 Sonu)',
       title: `L10 AP Sınavları: ${l10Exams.join(', ')}`,
       category: 'AP',
-      detail: 'İlk AP skorlarını L10 sonunda tamamlamak L11–L12 sınav ve başvuru yoğunluğunu azaltır.',
+      detail:
+        profile.currentGrade === 'L11'
+          ? 'Bu adım L10 sonunda tamamlandı; resmî skorların başvuruda kullanılması için College Board hesabınızda saklayın.'
+          : 'İlk AP skorlarını L10 sonunda tamamlamak L11–L12 sınav ve başvuru yoğunluğunu azaltır.',
       appliesTo: ['İngiltere', 'Avrupa', 'ABD', 'TR Muafiyet'],
     });
   }
 
-  items.push({
-    period: 'Ekim (L11 Başı)',
-    title: 'PSAT / Pre-ACT Denemesi & L11 1. Dönem Not Sıralaması',
-    category: 'OKUL',
-    detail: 'Örnek katalogda sınıf sıralaması L11 1. dönem sonunda bildirilir (s. 6). Ağırlıksız GPA’yı korumak hem YKS OBP hem yurtdışı için kritiktir.',
-    appliesTo: ['Okul', 'OBP', 'Yurtdışı'],
-  });
-
-  if (euActive || usActive || ukActive) {
+  if (profile.currentGrade !== 'L12') {
     items.push({
-      period: 'Mart – Haziran (L11 2. Dönem)',
-      title: 'Digital SAT / Bocconi Test & IELTS Academic / TOEFL',
-      category: 'EU_IT',
-      detail: 'Güçlü bir SAT skoru ve güncel IELTS 6.5–7.5 sertifikası Avrupa, İngiltere ve ABD başvurularında ortak geçerlidir (Oxford TOEFL kabul etmez!).',
-      appliesTo: ['Avrupa', 'İngiltere', 'ABD'],
+      period: 'Ekim (L11 Başı)',
+      title: 'PSAT / Pre-ACT Denemesi & L11 1. Dönem Not Sıralaması',
+      category: 'OKUL',
+      detail: 'Örnek katalogda sınıf sıralaması L11 1. dönem sonunda bildirilir (s. 6). Ağırlıksız GPA’yı korumak hem YKS OBP hem yurtdışı için kritiktir.',
+      appliesTo: ['Okul', 'OBP', 'Yurtdışı'],
+    });
+
+    if (euActive || usActive || ukActive) {
+      items.push({
+        period: 'Mart – Haziran (L11 2. Dönem)',
+        title: 'Digital SAT / Bocconi Test & IELTS Academic / TOEFL',
+        category: 'EU_IT',
+        detail: 'Güçlü bir SAT skoru ve güncel IELTS 6.5–7.5 sertifikası Avrupa, İngiltere ve ABD başvurularında ortak geçerlidir (Oxford TOEFL kabul etmez!).',
+        appliesTo: ['Avrupa', 'İngiltere', 'ABD'],
+      });
+    }
+
+    if (l11Aps.length > 0) {
+      items.push({
+        period: 'Mayıs (L11 Sonu)',
+        title: `L11 AP Sınavları (${l11Aps.length} sınav): ${l11Aps.join(', ')}`,
+        category: 'AP',
+        detail: 'Başvuru öncesinde resmi skoru çıkan en stratejik AP dönemidir.',
+        appliesTo: ['İngiltere', 'Hollanda', 'ABD', 'TR Muafiyet'],
+      });
+    }
+
+    items.push({
+      period: 'Yaz (L11 → L12 Geçiş)',
+      title: 'Stratejik Yaz Penceresi: Alan Sınavları, Portfolyo & YKS Temeli',
+      category: 'YKS',
+      detail: [
+        trActive ? 'TYT düzenli deneme + seçili puan türündeki (SAY/EA/SÖZ) AYT eksikleri' : '',
+        ukActive ? 'Bölüme göre ESAT / TMUA / UCAT / LNAT pratiği + UCAS Personal Statement taslağı' : '',
+        medActive ? 'İtalya IMAT veya UK UCAT sınav hazırlığı' : '',
+        lawActive ? 'UK Hukuk için LNAT argüman yazma pratiği' : '',
+      ]
+        .filter(Boolean)
+        .join(' • '),
+      appliesTo: ['Türkiye', 'İngiltere', 'Avrupa'],
     });
   }
-
-  if (l11Aps.length > 0) {
-    items.push({
-      period: 'Mayıs (L11 Sonu)',
-      title: `L11 AP Sınavları (${l11Aps.length} sınav): ${l11Aps.join(', ')}`,
-      category: 'AP',
-      detail: 'Başvuru öncesinde resmi skoru çıkan en stratejik AP dönemidir.',
-      appliesTo: ['İngiltere', 'Hollanda', 'ABD', 'TR Muafiyet'],
-    });
-  }
-
-  items.push({
-    period: 'Yaz (L11 → L12 Geçiş)',
-    title: 'Stratejik Yaz Penceresi: Alan Sınavları, Portfolyo & YKS Temeli',
-    category: 'YKS',
-    detail: [
-      trActive ? 'TYT düzenli deneme + seçili puan türündeki (SAY/EA/SÖZ) AYT eksikleri' : '',
-      ukActive ? 'Bölüme göre ESAT / TMUA / UCAT / LNAT pratiği + UCAS Personal Statement taslağı' : '',
-      medActive ? 'İtalya IMAT veya UK UCAT sınav hazırlığı' : '',
-      lawActive ? 'UK Hukuk için LNAT argüman yazma pratiği' : '',
-    ]
-      .filter(Boolean)
-      .join(' • '),
-    appliesTo: ['Türkiye', 'İngiltere', 'Avrupa'],
-  });
 
   if (ukActive) {
     items.push({

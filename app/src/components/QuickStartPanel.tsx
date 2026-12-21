@@ -49,11 +49,11 @@ const QUICK_EXAMPLES: Array<{
   dossierId?: string;
   region?: RegionId | 'ALL';
 }> = [
-  { label: 'Yale • Hukuk', mode: 'by_university', field: 'law_ir_politics', dossierId: 'us_yale' },
+  { label: 'LSE • Hukuk', mode: 'by_university', field: 'law_ir_politics', dossierId: 'uk_lse' },
+  { label: 'Sciences Po • Uİ', mode: 'by_university', field: 'law_ir_politics', dossierId: 'eu_sciencespo' },
   { label: 'Imperial • CS', mode: 'by_university', field: 'cs_software', dossierId: 'uk_imperial' },
   { label: 'Bocconi • Ekonomi', mode: 'by_university', field: 'econ_business_finance', dossierId: 'eu_bocconi' },
   { label: 'Tıp • Avrupa', mode: 'by_field', field: 'medicine_health', region: 'EU' },
-  { label: 'Tıp • Tüm Ülkeler', mode: 'by_field', field: 'medicine_health', region: 'ALL' },
   { label: 'RISD • Tasarım', mode: 'by_university', field: 'design_3d_modeling', dossierId: 'us_risd' },
 ];
 
@@ -76,7 +76,7 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
   const [selectedField, setSelectedField] = useState<DossierFieldCategory>('medicine_health');
   const [selectedRegion, setSelectedRegion] = useState<RegionId | 'ALL'>('ALL');
   const [uniQuery, setUniQuery] = useState<string>('');
-  const [selectedDossierId, setSelectedDossierId] = useState<string>('us_yale');
+  const [selectedDossierId, setSelectedDossierId] = useState<string>('uk_lse');
   const [modalDossier, setModalDossier] = useState<UniversityDossier | null>(null);
 
   const sortedDossiers = useMemo(
@@ -524,6 +524,15 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
                   <strong>Doğrudan lisans kaydı yok:</strong> {uniLookup.fitNote}
                 </>
               )}
+              {activeDossier.region === 'US' &&
+                (selectedField === 'law_ir_politics' || selectedField === 'medicine_health') && (
+                  <div style={{ marginTop: 6, fontSize: 12 }}>
+                    <strong>ABD Sistemi Notu:</strong> ABD’de{' '}
+                    {selectedField === 'law_ir_politics'
+                      ? 'Hukuk (JD / Law School) lisansüstüdür; lisans düzeyinde Political Science, Economics veya History gibi ön-hazırlık alanları seçilir.'
+                      : 'Tıp (MD / Medical School) lisansüstüdür; lisans düzeyinde Biology, Chemistry, Biomedical Engineering veya Pre-Med rotası izlenir.'}
+                  </div>
+                )}
             </div>
 
             <div

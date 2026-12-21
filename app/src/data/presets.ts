@@ -79,7 +79,7 @@ export const TEMPLATE_SOZ_ARTS_PROFILE: StudentProfile = {
   tookApSeminarL10: true,
   doesHandDrawing: true,
   hasTwoYearArtClub: true,
-  selectedTrackIds: ['humanities_arts_media', 'law_ir_politics', 'design_3d_industrial'],
+  selectedTrackIds: ['humanities_arts_media', 'law_ir_politics'],
 };
 
 export const PROFILE_TEMPLATES: Array<{

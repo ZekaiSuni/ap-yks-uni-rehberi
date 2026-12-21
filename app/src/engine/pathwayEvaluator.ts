@@ -187,5 +187,23 @@ export function evaluateAllPathways(
       ...base,
     };
   });
+
+  // Öğrencinin seçtiği alanlarla (selectedTrackIds) örtüşen yolları her durum grubunda öne al
+  const selectedSet = new Set(profile.selectedTrackIds);
+  const trackOverlap = (ev: PathwayEvaluation) =>
+    ev.pathway.relevantTrackIds.reduce((acc, tid) => acc + (selectedSet.has(tid) ? 1 : 0), 0);
+  const statusRank: Record<PathwayEvaluation['status'], number> = {
+    open: 0,
+    conditional: 1,
+    eliminated: 2,
+  };
+  evaluations.sort((a, b) => {
+    const sDiff = statusRank[a.status] - statusRank[b.status];
+    if (sDiff !== 0) return sDiff;
+    const oDiff = trackOverlap(b) - trackOverlap(a);
+    if (oDiff !== 0) return oDiff;
+    return a.pathway.qsRankNumeric - b.pathway.qsRankNumeric;
+  });
+
   return { ctx, evaluations };
 }
