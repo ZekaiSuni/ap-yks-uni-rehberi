@@ -1,0 +1,973 @@
+{
+  "id": "uk_nottingham",
+  "university_name": "University of Nottingham",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "nottingham.ac.uk",
+  "academic_year_checked": "2027/28 girişi (2026/27 karşılaştırmalı harç ve güncel 2026 UCAT/UCAS döngüsüyle)",
+  "qs_2026_overall": "UNVERIFIED (güncel resmî nottingham.ac.uk/about/facts/rankings-and-achievements.aspx sayfası artık QS World University Rankings 2027 sonucunu yayımlıyor: =97 dünya, #16 Birleşik Krallık)",
+  "qs_2026_engineering_or_subject": "Resmî UoN program sayfalarında yayımlanan QS World University Rankings by Subject 2026 bilgileri: Pharmacy & Pharmacology Birleşik Krallık #4 ve dünya ilk 100 (nottingham.ac.uk MPharm sayfası; dünya tam sırası için verification_gaps'e bakınız); Chemistry Birleşik Krallık ilk 10 ve dünya ilk 100 (Chemistry BSc sayfası). Diğer güncel resmî sıralamalar (rankings-and-achievements.aspx): QS Europe 2026 #25 (UK #14), QS Sustainability 2026 =37 dünya (UK #14), THE World University Rankings 2026 =145 dünya (UK #19), ARWU 2026 101-150 (UK 9-12), QS Best Student Cities 2027: Nottingham #48 dünya (#7 UK), REF 2021 Research Power UK #7, High Fliers Graduate Market 2026: en çok hedef alınan #3 UK üniversitesi, HESA Graduate Outcomes 2026: yüksek nitelikli istihdamda UK #1. Complete University Guide 2027: genel #26 UK (Computer Science ve Physics & Astronomy UK ilk 20). The Times & Sunday Times Good University Guide 2027: genel #24 UK (Physics & Astronomy UK ilk 10).",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science",
+      "ucas_or_program_code": "G400",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA (Computer Science A notu ile AAB); IB: 34 puan veya 666 HL (HL CS 6 ile 32 puan)",
+        "A-level Matematik ZORUNLU DEĞİLDİR (yalnız GCSE Maths 5/B ve English 4/C; IB Maths AA/AI HL4 veya SL5)",
+        "AP rotası (ABD sayfası üzerinden): en az 3 onaylı AP (genel eşik 5,5,5–4,4,4; ders bazlı yüksek eşik mümkün)",
+        "BCS (British Computer Society) akreditasyonu; Complete University Guide 2027 Computer Science UK ilk 20",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0) | TOEFL iBT yeni (Oca 2026 sonrası) 4.5 (min 4.5) / eski 90",
+        "2027/28 uluslararası harç: £33,500/yıl (2026/27: £33,000)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Computer-Science-BSc-Hons.html"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science with Artificial Intelligence",
+      "ucas_or_program_code": "G4G7",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA (Computer Science A ile AAB); IB: 34 puan veya 666 HL (HL CS 6 ile 32 puan)",
+        "A-level Matematik zorunlu değildir (GCSE Maths 5/B yeterli); 2. sınıf ortasına kadar CS / AI / Year in Industry hatları arası geçiş esnekliği",
+        "BCS akreditasyonu; ayrıca MSci (G4G1) ve Year in Industry (G4GB) seçenekleri mevcut",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0) | TOEFL iBT yeni 4.5 (min 4.5)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Computer-Science-with-Artificial-Intelligence-BSc-Hons.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering",
+      "ucas_or_program_code": "H300",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: A*AA — Matematik A + Fizik veya Further Maths (veya Kimya/Biyoloji/D&T/Elektronik arasından ikisi); IB: 36 puan (766 HL; Maths AA/AI HL6 veya AA SL7 + Physics HL6/SL7)",
+        "IMechE ve IED akreditasyonu onay sürecindedir (pending); BEng (H302, 3 yıl) seçeneği de mevcut",
+        "T.C. vatandaşları için MEng bütünleşik yüksek lisans rotasında ATAS belgesi gerekebilir (CAS üzerinde bildirilir)",
+        "İngilizce: IELTS Academic 6.0 (her alt 5.5) | TOEFL iBT yeni 4.5 (min 4.0) / eski 80",
+        "2027/28 uluslararası harç: £33,500/yıl (2026/27: £33,000)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Mechanical-Engineering-MEng-Hons.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace Engineering",
+      "ucas_or_program_code": "H400",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: A*AA — Matematik A + Fizik veya Further Maths (veya Kimya/Biyoloji/D&T/Elektronik arasından ikisi); IB: 36 puan (766 HL)",
+        "RAeS, IMechE ve IET üçlü akreditasyonu; BEng (H402, 3 yıl) seçeneği mevcut",
+        "T.C. vatandaşları için MEng rotasında ATAS güvenlik onayı gerekebilir",
+        "İngilizce: IELTS Academic 6.0 (her alt 5.5) | TOEFL iBT yeni 4.5 (min 4.0)",
+        "2027/28 uluslararası harç: £33,500/yıl (2026/27: £33,000)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Aerospace-Engineering-MEng-Hons.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil Engineering",
+      "ucas_or_program_code": "H200",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA — Matematik A + Fizik/Kimya/Biyoloji/D&T/Coğrafya/CS/Further Maths/3D Design/Ekonomi/Psikoloji'den biri; IB: 34 puan (666 HL)",
+        "Joint Board of Moderators (ICE, IStructE, CIHT, IHE, PWI) akreditasyonu — tam CEng eğitim temeli; BEng (H201, 3 yıl) mevcut",
+        "İngilizce: IELTS Academic 6.0 (her alt 5.5)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Civil-Engineering-MEng-Hons.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical and Electronic Engineering",
+      "ucas_or_program_code": "H600",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA — Matematik + Fizik/Biyoloji/Elektronik/Kimya/CS/Further Maths/D&T'den biri; IB: 34 puan (666 HL)",
+        "IET akreditasyonu; BEng (H603) ve Electronic and Computer Engineering (H613/H611) seçenekleri mevcut",
+        "İngilizce: IELTS Academic 6.0 (her alt 5.5)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Electrical-and-Electronic-Engineering-MEng-Hons.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Chemical Engineering",
+      "ucas_or_program_code": "H800",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA — Matematik A ve Kimya veya Fizik A; IB: 34 puan (666 HL; Maths AA/AI HL6 veya AA SL7 + Fizik/Kimya HL6)",
+        "IChemE ve IOM3 akreditasyonu; ayrıca Environmental Engineering (H805 MEng) ve BEng (H810) mevcut",
+        "İngilizce: IELTS Academic 6.0 (her alt 5.5)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Chemical-Engineering-MEng-Hons.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Environmental Engineering",
+      "ucas_or_program_code": "H805",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA — Matematik A ve Kimya veya Fizik A; IB: 34 puan (666 HL)",
+        "IChemE ve IOM3 akreditasyonu",
+        "İngilizce: IELTS Academic 6.0 (her alt 5.5)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Environmental-Engineering-MEng-Hons.html"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture",
+      "ucas_or_program_code": "K100",
+      "degree_type": "BArch (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA / A*AB (özel zorunlu A-level dersi yok); IB: 34 puan veya 666 HL; GCSE İngilizce, Matematik ve bir Fen dersi min 5 (B)",
+        "ZORUNLU 16 GÖRSELLİK PORTFOLYO (4 kategori × 4 görsel): (1) Bilgisayarsız el çizimi/eskiz/resim, (2) Fotoğrafçılık, (3) Heykel/mobilya/seramik/moda/maket gibi 3B nesne, (4) Serbest yaratıcı çalışma. Sanal 3B CAD tasarımları PORTFOLYODA KESİNLİKLE YASAKTIR",
+        "RIBA onaylı (Part I yolu; devamında 2 yıllık MArch ARB/RIBA Part II mevcut)",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0) | TOEFL iBT yeni 4.5 (min 4.5)",
+        "Ek giderler: 1. yıl çizim/maket malzemeleri £150–£200 + dönem sonu uygun dizüstü bilgisayar (£600+)",
+        "2027/28 uluslararası harç: £33,500/yıl (2026/27: £33,000)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Architecture-BArch-Hons.html"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture and Environmental Design",
+      "ucas_or_program_code": "K230",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA / A*AB — Matematik en az B; IB: 34 puan (Maths HL5 veya AA SL6)",
+        "ZORUNLU 16 GÖRSELLİK PORTFOLYO (BArch ile aynı 4 kategori; sanal 3B CAD yasak)",
+        "RIBA onaylı ve CIBSE akreditasyonlu mimarlık + sürdürülebilir çevre mühendisliği sentezi",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Architecture-and-Environmental-Design-MEng-Hons.html"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architectural Environment Engineering",
+      "ucas_or_program_code": "K241",
+      "degree_type": "MEng (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA — Matematik zorunlu; IB: 34 puan (Maths AA/AI HL6 veya AA SL7); portfolyo şartı görünmüyor",
+        "CIBSE / Engineering Council akreditasyonu; BEng (K240, 3 yıl) seçeneği mevcut",
+        "İngilizce: IELTS Academic 6.0 (her alt 5.5)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Architectural-Environment-Engineering-MEng-Hons.html"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Product Design and Manufacture",
+      "ucas_or_program_code": "H700",
+      "degree_type": "BEng (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB — Matematik B zorunlu (Art veya Design & Technology tercih edilir ama zorunlu değildir); IB: 30 puan (Maths AA/AI HL5 veya AA SL7)",
+        "IET akreditasyonlu (IED onayı bekliyor); MEng (H715, 4 yıl) ve Industrial/Study Abroad seçenekleri mevcut",
+        "İngilizce: IELTS Academic 6.0 (her alt 5.5)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Product-Design-and-Manufacture-BEng-Hons.html"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Sciences",
+      "ucas_or_program_code": "B930",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Not: Nottingham'da klasik Biomedical Engineering / Bioengineering veya Medical Engineering lisansı YOKTUR; bu program biyomedikal temel bilim odaklıdır",
+        "Tipik A-level teklifi: AAB–ABB — Biyoloji/İnsan Biyolojisi + ikinci bir fen dersi (Kimya, Fizik, Matematik, CS, Psikoloji vb.); IB: 32 puan (HL5 Biyoloji + ikinci fen)",
+        "İçerik: anatomi, genetik, farmakoloji, immünoloji, biyokimya ve Computational Biology/Bioinformatics",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl (MSci Placement Year B931 mevcut)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Biomedical-Sciences-BSc-Hons.html"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Physics with Medical Imaging",
+      "ucas_or_program_code": "F350",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "MRI'ın doğduğu üniversitede (Nobel Ödüllü Sir Peter Mansfield mirası) medikal görüntüleme ve biyomedikal fizik odaklı program",
+        "Tipik A-level teklifi: AAA — Matematik A ve Fizik A (AA); IB: 34 puan (HL6 Fizik + HL6 Maths AA)",
+        "IOP (Institute of Physics) akreditasyonu; MSci (F371, 4 yıl) seçeneği mevcut",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Physics-with-Medical-Imaging-BSc-Hons.html"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Cancer Sciences",
+      "ucas_or_program_code": "B131",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: BBB — Biyoloji veya Kimya + ikinci bir fen dersi; IB: 30 puan (yönergede 28 / 555 HL notu da yer alıyor — başvuru öncesi teyit edilmelidir)",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl (MSci B130 mevcut)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Cancer-Sciences-BSc-Hons.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB–ABB; IB: 32 puan (HL6 ve HL5: Kimya + Biyoloji/Fizik/Matematik'ten biri)",
+        "Royal Society of Biology (RSB) akreditasyonu; MSci (C703) mevcut",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Biochemistry-BSc-Hons.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biotechnology",
+      "ucas_or_program_code": "J700",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: BBB — Biyoloji zorunlu; IB: 30 puan (HL5 Biyoloji)",
+        "Royal Society of Biology (RSB) akreditasyonu; moleküler biyoloji, genetik, hücre kültürü ve gen klonlama/dizileme laboratuvarları; MSci (J703) mevcut",
+        "Not: Nottingham'da 2027 kataloğunda ayrı bir Genetics BSc lisansı yoktur; genetik eğitimi Biology/Biochemistry/Biotechnology içinde verilir",
+        "İngilizce: IELTS Academic 6.0 (her alt 5.5)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Biotechnology-BSc-Hons.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology",
+      "ucas_or_program_code": "C100",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB–ABB — Biyoloji/İnsan Biyolojisi + ikinci fen dersi; IB: 32 puan (HL6/HL5)",
+        "Royal Society of Biology (RSB) akreditasyonu; MSci (C101) mevcut",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Biology-BSc-Hons.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemistry",
+      "ucas_or_program_code": "F100",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Chemistry UK ilk 10 & dünya ilk 100! Carbon Neutral Laboratory",
+        "Tipik A-level teklifi: AAB–ABB — Kimya zorunlu; IB: 32–30 puan (HL6 Kimya); RSC akreditasyon süreci güncel müfredatla uyumlu yürütülüyor",
+        "İngilizce: IELTS Academic 6.0 (her alt 5.5)",
+        "2027/28 uluslararası harç: £33,500/yıl (MSci F101 mevcut)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Chemistry-BSc-Hons.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physics",
+      "ucas_or_program_code": "F300",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA — Matematik A ve Fizik A; IB: 34 puan (HL6 Fizik + HL6 Maths AA)",
+        "IOP akreditasyonu; CUG 2027 UK ilk 20 & Times Good University Guide 2027 UK ilk 10; MSci (F303) mevcut",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Physics-BSc-Hons.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Mathematics",
+      "ucas_or_program_code": "G100",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: A*AA–AAA — Matematik zorunlu (Further Maths durumuna göre teklif değişir); IB: 34 puan (HL6 Maths AA)",
+        "IMA (Institute of Mathematics and its Applications) akreditasyonu; MMath (G103, 4 yıl) mevcut",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £26,200/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Mathematics-BSc-Hons.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Natural Sciences",
+      "ucas_or_program_code": "FGC0",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: A*AA — seçilen stream'e göre en az iki fen dersi (Biyoloji/Kimya/Matematik/Fizik/Coğrafya/Psikoloji vb.); IB: 36 puan (iki fen HL6)",
+        "Society for Natural Sciences akreditasyonu (2027 sonrası yenileme sürecinde); MSci (GFC0) mevcut",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Natural-Sciences-BSc-Hons.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine",
+      "ucas_or_program_code": "A100",
+      "degree_type": "BMBS",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "UCAS 2027 son tarihi: 15 Ekim 2026! A100 ve A108'e (Foundation — uluslararasılara KAPALI!) aynı anda başvurulamaz",
+        "ULUSLARARASI KOTA & REKABET (resmî applying-to-medicine.aspx): ~20 uluslararası kontenjan (son yıllarda kriteri sağlayan 190–327 aday → 60–96 mülakat → 28–60 teklif); Home ~200 kontenjan",
+        "UCAT ZORUNLU: aynı başvuru yılında alınmalı; Verbal Reasoning 2× ağırlıklıdır! (Max 40 bilişsel + 10 SJT = 50 puan). SJT Band 4 OTOMATİK RET!",
+        "GCSE olmayan uluslararası adaylar yalnız UCAT ile değerlendirilir ve dezavantaj yaşamaz; öngörülen A-level notu puanlamada kullanılmaz",
+        "Teklifler YALNIZCA mülakat performansına göre verilir! Uluslararası mülakatlar çevrimiçi MS Teams, 6 istasyonlu MMI (2 rol yapma, ~1 saat; 2027 girişi: 16 Ara 2026 – 29 Oca 2027)",
+        "Akademik şart: AAA — Biyoloji/İnsan Biyolojisi ve Kimya zorunlu; IB: 34 puan (HL6 Biyoloji + HL6 Kimya); GMC akreditasyonu; DBS + iş sağlığı taraması",
+        "İngilizce: IELTS Academic 7.5 (HER ALT EN AZ 7.0!)",
+        "2027/28 uluslararası harç: £48,900/yıl (2026/27: £47,000); International UG Excellence £5,000 bursuna HARİÇTİR"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Medicine-BMBS.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Pharmacy",
+      "ucas_or_program_code": "B230",
+      "degree_type": "MPharm (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026 Pharmacy & Pharmacology: UK #4 ve dünya ilk 100 (resmî MPharm sayfası; dünya tam sırası için verification_gaps'e bakınız)",
+        "Tipik A-level teklifi: AAA — Kimya + Biyoloji/Matematik/Further Maths/Fizik'ten en az biri; IB: 34 puan (HL6 Kimya + HL6 ikinci fen)",
+        "Zorunlu mülakat: UCAS + notlarla ön eleme sonrası ~5 dakikalık istasyonlardan oluşan MMI (Multi-Mini Interview)",
+        "GPhC akreditasyonu (mezuniyet sonrası GPhC Foundation training ile eczacı kaydı); Fitness to Practise ve sağlık/DBS kontrolleri",
+        "İngilizce: IELTS Academic 7.0 (her alt min 6.0) | TOEFL iBT yeni 5.0 (min 4.5)",
+        "2027/28 uluslararası harç: £33,500/yıl (2026/27: £33,000); International UG Excellence £5,000 bursuna HARİÇTİR"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Pharmacy-MPharm.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Veterinary Medicine and Surgery",
+      "ucas_or_program_code": "D100",
+      "degree_type": "BVM BVS with BVMedSci",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "UCAS 2027 son tarihi: 15 Ekim 2026!",
+        "Tipik A-level teklifi: AAB — Biyoloji A, Kimya A, üçüncü ders B; IB: 32 puan (HL6 Biyoloji + HL6 Kimya)",
+        "Zorunlu ~30 dakikalık mülakat; RCVS ve EAEVE akreditasyonu",
+        "İngilizce: IELTS Academic 7.5 (HER ALT EN AZ 7.0!)",
+        "2027/28 uluslararası harç: £43,100/yıl (2026/27: £41,800); International UG Excellence £5,000 bursuna HARİÇTİR"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Nursing (Adult)",
+      "ucas_or_program_code": "B740",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: BBB; IB: 28 puan (555 HL); GCSE İngilizce ve Matematik min 4 (C)",
+        "Zorunlu mülakat + sağlık taraması + DBS; NMC (Nursing and Midwifery Council) onaylı",
+        "İngilizce: IELTS Academic 7.0 (Okuma/Dinleme/Konuşma 7.0, Yazma 6.5)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Nursing-Adult-BSc-Hons.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Midwifery",
+      "ucas_or_program_code": "B723",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB (Biyoloji/Kimya/Matematik/Fizik/Psikoloji/Sosyoloji vb. bir ders dahil); IB: 30 puan (HL5 ilgili ders)",
+        "Zorunlu mülakat + sağlık taraması + DBS; NMC onaylı",
+        "İngilizce: IELTS Academic 7.0 (Okuma/Dinleme/Konuşma 7.0, Yazma 6.5)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Midwifery-BSc-Hons.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Physiotherapy",
+      "ucas_or_program_code": "B160",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (Biyoloji veya Beden Eğitimi/İnsan Biyolojisi min B); IB: 32 puan (HL5 Biyoloji)",
+        "Zorunlu mülakat + sağlık taraması + DBS; HCPC ve CSP akreditasyonu",
+        "İngilizce: IELTS Academic 7.0 (Okuma/Dinleme/Konuşma 7.0, Yazma 6.5)",
+        "2027/28 uluslararası harç: £34,800/yıl (2026/27: £34,000)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Physiotherapy-BSc-Hons.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Pharmaceutical Sciences",
+      "ucas_or_program_code": "B313",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB — Kimya + Biyoloji/Matematik/Fizik/Further Maths'ten biri; IB: 30 puan (HL6 Kimya + HL5 ikinci fen)",
+        "Ayrıca Pharmacology BSc (B211, AAB–ABB, Kimya + ikinci fen) ve Pharmaceutical Sciences MSci (B23B) mevcuttur",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Pharmaceutical-Sciences-BSc-Hons.html"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics",
+      "ucas_or_program_code": "L100",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: A*AA / A*A*B (Matematik dersi alınmışsa 1 not düşüş: AAA / A*AB!); IB: 36 puan (HL Matematik ile 34 puan / 666 HL)",
+        "A-level Matematik ZORUNLU DEĞİLDİR (ancak Matematik alınmıyorsa GCSE Maths 7/A veya IB SL6/HL4 gerekir; 1. yılda iki ayrı kantitatif rota sunulur)",
+        "TMUA/TSA gibi ek giriş sınavı aranmamaktadır",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0) | TOEFL iBT yeni 4.5 (min 4.5)",
+        "2027/28 uluslararası harç: £27,600/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Economics-BSc-Hons.html"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics and Econometrics",
+      "ucas_or_program_code": "L140",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA / A*AB — MATEMATİK ZORUNLUDUR; IB: 34 puan (666 HL; HL Matematik zorunlu)",
+        "AP rotasında ekonometri hedefleyen adaylar için AP Calculus BC (veya AB) güçlü hazırlık sağlar (kesin AB/BC ayrımı için verification_gaps'e bakınız)",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £27,600/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Economics-and-Econometrics-BSc-Hons.html"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Finance, Accounting and Management",
+      "ucas_or_program_code": "NN34",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Triple Crown (EQUIS, AMBA, AACSB) akreditasyonlu Nottingham University Business School; ICAEW Partner in Learning ve ACCA tanınırlığı",
+        "Tipik A-level teklifi: AAA; IB: 34 puan (GCSE Maths 6/B veya IB SL5/HL4)",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £26,200/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Finance-Accounting-and-Management-BSc-Hons.html"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business and Management",
+      "ucas_or_program_code": "N200",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Triple Crown (EQUIS, AMBA, AACSB) akreditasyonlu Nottingham University Business School",
+        "Tipik A-level teklifi: AAA; IB: 34 puan (GCSE Maths 6/B veya IB SL5/HL4)",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £26,200/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Business-and-Management-BSc-Hons.html"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law",
+      "ucas_or_program_code": "M100",
+      "degree_type": "LLB (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LNAT GEREKTİRMEZ! (lnat.ac.uk resmî katılımcı listesinde Nottingham YOKTUR)",
+        "Tipik A-level teklifi: AAA; IB: 34 puan (666 HL); GCSE en az 5 ders 4/C (İngilizce dahil)",
+        "DERS KISITI (önemli!): 3 A-level içinden birden fazla geleneksel olmayan/pratik ders (Art/Art & Design, Computer Science, Dance, DT, Drama, Film Studies, Media Studies, Music, PE) normalde KABUL EDİLMEZ (IB HL'de de aynı kural geçerlidir)",
+        "Bar Standards Board (BSB) tanınırlığı; simülasyon hukuk kliniği ve mooting imkânı",
+        "İngilizce (STANDARTTAN DAHA SIKI!): IELTS Academic 6.5 (HER ALT EN AZ 6.5!)",
+        "2027/28 uluslararası harç: £27,600/yıl (2026/27: £26,800)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Law-LLB-Hons.html"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Politics and International Relations",
+      "ucas_or_program_code": "L290",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB; IB: 32 puan (665 HL); GCSE İngilizce min 4 (C)",
+        "Ayrıca Quantitative Methods (LX29 BSc) ve Politics & Economics (LL21) seçenekleri mevcut",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £26,200/yıl (2026/27: £24,700)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Politics-and-International-Relations-BA-Hons.html"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Philosophy, Politics and Economics",
+      "ucas_or_program_code": "VLL5",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: A*AA / A*A*B (Matematik dersi ile AAA / A*AB); IB: 36 puan (GCSE Maths 7/A veya IB SL6/HL4)",
+        "TSA gibi ek giriş sınavı yoktur",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £27,600/yıl (2026/27: £26,800)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Philosophy-Politics-and-Economics-BA-Hons.html"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology",
+      "ucas_or_program_code": "C800",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA; IB: 34 puan (666 HL); GCSE İngilizce ve Matematik min 5 (B)",
+        "BPS (British Psychological Society) akreditasyonu; MSci (C803, 4 yıl) seçeneği mevcut",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl (2026/27: £33,000)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Psychology-BSc-Hons.html"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology and Cognitive Neuroscience",
+      "ucas_or_program_code": "C850",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA; IB: 34 puan (666 HL); GCSE İngilizce ve Matematik min 5 (B)",
+        "BPS akreditasyonu; görsel psikofizik ve bilişsel sinirbilim deney odaklı",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Psychology-and-Cognitive-Neuroscience-BSc-Hons.html"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Neuroscience",
+      "ucas_or_program_code": "B140",
+      "degree_type": "BSc (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB–ABB — Biyoloji/İnsan Biyolojisi veya Kimya + ikinci fen dersi; IB: 32 puan (HL5 Biyoloji/Kimya + ikinci fen)",
+        "Royal Society of Biology (RSB) akreditasyonu; MSci Placement Year (B141) mevcut",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Neuroscience-BSc-Hons.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "International Media and Communications Studies",
+      "ucas_or_program_code": "P900",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB; IB: 30 puan",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £26,200/yıl (2026/27: £24,700)"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/International-Media-and-Communications-Studies-BA-Hons.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film and Screen Studies",
+      "ucas_or_program_code": "W630",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB; IB: 30 puan",
+        "Not: 2027 resmî lisans kataloğunda ayrı bir Music BA programı bulunmamaktadır",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £26,200/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/film-and-screen-studies-ba-hons.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English",
+      "ucas_or_program_code": "Q300",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB — İngiliz Edebiyatı/Dili, herhangi bir dil, Tarih, Coğrafya, Felsefe, Siyaset, Hukuk, Psikoloji veya Sosyoloji'den A; IB: 32 puan (HL6 ilgili ders)",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £26,200/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/English-BA-Hons.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History",
+      "ucas_or_program_code": "V100",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB; IB: 32 puan",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £26,200/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/History-BA-Hons.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Liberal Arts",
+      "ucas_or_program_code": "Y002",
+      "degree_type": "BA (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA; IB: 34 puan (İngilizce modülü için A/A* İngilizce, Matematik modülü için A/A* Matematik gerekir)",
+        "Ayrıca Art History and Visual Culture (V352, ABB) ve Cultural and Creative Industries (W900, AAB) mevcuttur",
+        "İngilizce: IELTS Academic 6.5 (her alt 6.0)",
+        "2027/28 uluslararası harç: £26,200/yıl"
+      ],
+      "official_program_url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Liberal-Arts-BA-Hons.html"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_selected_school_75pct_or_AP",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_no_ap_or_standard_tr_diploma",
+    "minimum_gpa_percent": "Standart Devlet Lise Diploması (Foundation rotası): %65–70 genel ortalama ve ilgili derslerde %60–65. Belirli okullardan doğrudan 1. sınıf girişi: son yıl ortalaması min %75.",
+    "details": "Resmî Türkiye sayfasına (nottingham.ac.uk/.../countryinformation/turkey.aspx) göre: (1) Türkiye'deki öğrencilerin çoğu University of Nottingham International College (Kaplan International Colleges ortaklığı, University Park Kampüsü yanında) bünyesindeki International Foundation Certificate programına yönlendirilir (Devlet Lise Diploması %65–70 ortalama, ilgili derslerde %60–65; 2 rota: Science & Engineering ve Social Sciences — Business/Law/Social Sciences/Arts/Humanities dahil). Üniversitenin kendi Foundation Year programları ise YALNIZ Home (Birleşik Krallık) statüsündeki öğrencilere açıktır! (2) Belirli liselerden mezun adaylar doğrudan lisans 1. sınıfa başvurabilir; bu durumda son yıl ortalamasının %75 veya üzerinde olması istenir. (3) AP veya SAT II alan adaylar doğrudan ABD giriş şartlarına (usa.aspx) yönlendirilir. (4) ÖNEMLİ AVANTAJ — International Contextual Offer: Türkiye, resmî international-contextual-admissions.html sayfasındaki uygun ülkeler listesinde YER ALMAKTADIR; Türkiye'de hem ikamet edip hem öğrenim gören uluslararası ücret statüsündeki adaylar ayrıca başvurmaksızın tipik olarak standart teklifin 1 not altında koşullu teklif için otomatik değerlendirilir (alan/ders şartlı notlar genelde korunur). YKS sonucu aranmamaktadır."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_and_referred_to_usa_requirements",
+    "min_ap_count": "3 onaylı AP sınavı (veya 3 AP / Honors / Dual Enrolment kombinasyonu)",
+    "min_ap_scores": "5,5,5 ile 4,4,4 arası (seçilen programa göre daha yüksek eşik ve belirli ders şartları uygulanabilir)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Belirli zorunlu AP dersi belirtilmemiş (A-level Matematik zorunlu değil; Computer Science A notu 1 not indirim sağlar)"
+      ],
+      "core_engineering": [
+        "Matematik (A-level Matematik A dengi) + programa göre Fizik/Kimya/Further Maths (Mechanical/Aerospace için A*AA; Chemical/Environmental için Matematik + Kimya veya Fizik)"
+      ],
+      "design_3d_modeling": [
+        "Architecture (K100): zorunlu ders yok + 16 görsellik portfolyo; Architecture & Environmental Design (K230) ve Product Design (H700): Matematik B dengi"
+      ],
+      "biomedical_bioeng": [
+        "Biomedical Sciences (B930): Biyoloji + ikinci fen; Physics with Medical Imaging (F350): Matematik + Fizik; Cancer Sciences (B131): Biyoloji/Kimya + ikinci fen"
+      ],
+      "molecular_compbio": [
+        "Biochemistry: Kimya + ikinci fen; Biotechnology/Biology: Biyoloji (+ ikinci fen); Chemistry: Kimya; Physics: Matematik + Fizik; Mathematics: Matematik"
+      ],
+      "medicine_health": [
+        "Medicine BMBS (A100): Biyoloji + Kimya (AAA dengi) + UCAT + MMI; Pharmacy (B230): Kimya + ikinci fen (AAA dengi) + MMI; Vet Med (D100): Biyoloji + Kimya (AAB dengi) + mülakat"
+      ],
+      "econ_business_finance": [
+        "Economics (L100) & PPE (VLL5): A-level Matematik zorunlu değil ama 1 not indirim sağlar; Economics & Econometrics (L140): Matematik zorunlu; Business/Finance: GCSE Maths 6/B dengi"
+      ],
+      "law_ir_politics": [
+        "Law (M100): özel zorunlu AP yok ancak 3 dersten birden fazlasının geleneksel olmayan/pratik olması kabul edilmiyor; LNAT yok"
+      ],
+      "psychology_cogsci": [
+        "Psychology/Cognitive Neuroscience: zorunlu fen yok (İngilizce ve Matematik temel şartı); Neuroscience (B140): Biyoloji veya Kimya + ikinci fen"
+      ],
+      "humanities_arts_media": [
+        "English (Q300): İngilizce/edebiyat/beşeri/sosyal bilimlerden biri A; diğerlerinde genelde zorunlu ders yok"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP ders bazında açık bir hariç tutma listesi usa.aspx ve turkey.aspx sayfalarında yayımlanmamıştır",
+      "Law LLB (M100) özel kısıtı: 3 dersten birden fazlasının geleneksel olmayan/pratik alan (Art/Art & Design, Computer Science, Dance, DT, Drama, Film Studies, Media Studies, Music, PE) olması normalde kabul edilmez"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "University of Nottingham AP dersleri için tekil ders/dönem muafiyeti (module waiver) VERMEMEKTEDİR. Resmî ABD sayfasına göre yalnızca ABD'de en az 1 yıl üniversite eğitimi tamamlanmışsa içerik denkliğine bağlı olarak doğrudan 2. sınıfa geçiş (tam yıl muafiyeti) değerlendirilebilir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Genel olarak zorunlu standart sınav (SAT/ACT) İSTENMEZ (usa.aspx: 'We do not generally require any standardised tests'). Ancak İngilizce yeterlik denkliği tablosunda (english-language-equivalencies.aspx — ABD bölümü) SAT Evidence-Based Reading & Writing (500 = IELTS 6.0/6.5; 600 = IELTS 7.0) ve ACT English (26 = IELTS 6.0/6.5; 27 = IELTS 7.0) listelenmektedir. Tıp adayları için UCAT zorunludur.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "UCAT (University Clinical Aptitude Test)",
+        "modules_or_topics": "4 alt test: Verbal Reasoning (Nottingham'da 2× AĞIRLIKLI! Max 20 puan), Quantitative Reasoning (max 10), Decision Making (max 10), Situational Judgement Test (Band 1=10, Band 2=6, Band 3=2, Band 4=0 ve OTOMATİK RET). Toplam max 50 puan; sabit baraj önceden açıklanmaz.",
+        "test_dates": "2026 döngüsü (2027 girişi için): kayıt 20 Mayıs 2026'da açıldı, randevu 23 Haziran–16 Eylül 2026 (15:00 UK), sınav 13 Temmuz–24 Eylül 2026, UCAS son tarihi 15 Ekim 2026, sonuçlar Kasım başında üniversitelere iletildi. (2027 döngüsü tarihleri Şubat 2027'ye kadar yayımlanacaktır.)",
+        "applies_to_programs": "Medicine BMBS (A100)"
+      },
+      {
+        "exam_name": "LNAT — GEREKMİYOR",
+        "modules_or_topics": "lnat.ac.uk resmî katılımcı listesinde University of Nottingham YER ALMAMAKTADIR (yalnızca Bristol, Durham, Glasgow, KCL, LSE, Oxford, SOAS, UCL ve 3 UK-dışı üniversite katılır).",
+        "test_dates": "Uygulanmaz",
+        "applies_to_programs": "Law LLB (M100) — LNAT istenmez"
+      }
+    ],
+    "interview_required": "Medicine BMBS (A100): ZORUNLU — uluslararası adaylara çevrimiçi MS Teams üzerinden 6 istasyonlu MMI (2 rol yapma senaryosu, ~1 saat; 2027 girişi: 16 Aralık 2026 – 29 Ocak 2027); teklifler YALNIZCA mülakat performansına göre verilir. Pharmacy MPharm (B230): ZORUNLU MMI (~5 dakikalık istasyonlar). Veterinary Medicine (D100): ZORUNLU (~30 dk mülakat). Nursing, Midwifery ve Physiotherapy: ZORUNLU mülakat + sağlık/DBS kontrolü. CS, Mühendislik, Ekonomi, İşletme, Hukuk, Psikoloji, Mimarlık ve Beşeri Bilimlerde standart mülakat yoktur."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Resmî tablo (english-language-equivalencies.aspx, Kasım 2025 güncellemesi; testler son 2 yıl içinde alınmış olmalı, 'MyBest'/en iyi alt skor birleştirmesi kabul edilmez): (1) IELTS Academic (IELTS Online ve One Skill Retake KABUL EDİLİR!): Bant 6.0 (alt 5.5) | Bant 6.5 (alt 6.0; Law LLB için alt 6.5!) | Bant 7.0 (alt 6.0; Nursing/Midwifery/Physio için R/L/S 7.0, W 6.5) | Bant 7.5 (alt 7.0 — Medicine & Vet Med). (2) TOEFL iBT & Home Edition (Ocak 2026 ÖNCESİ 0–120 ölçeği): 80 (W17, L17, R18, S20) | 90 (W19, L19, R20, S22) | 100 (W19, L19, R20, S22). (3) TOEFL iBT & Home Edition (Ocak 2026 SONRASI YENİ 1–6 ÖLÇEĞİ): IELTS 6.0 dengi 4.5 (her alt min 4.0) | IELTS 6.5 dengi 4.5 (her alt min 4.5) | IELTS 7.0 dengi 5.0 (her alt min 4.5). (4) PTE Academic: 65 (59) | 71 (65) | 76 (65) | 79 (76 — IELTS 7.5 dengi). (5) Cambridge CAE/CPE: 169 (162) | 184 (169) | 190 (169) | 191 (185 — IELTS 7.5 dengi). (6) IB English A: 4/4/5; IB English B HL: 4/4/5; IB English B SL: 5/5/6. (7) Foundation/pre-sessional İngilizce için UKVI onaylı SELT (IELTS for UKVI Academic, PTE Academic UKVI, LanguageCert Academic SELT veya Trinity ISE) zorunludur. (8) ABD bölümü tablosunda AP English Language/Literature: 3 (IELTS 6.0/6.5) veya 4 (IELTS 7.0) listelenmiştir.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Türkiye, resmî english-language-equivalencies.aspx ülke muafiyet tablosunda YER ALMAMAKTADIR. Bu nedenle İngilizce eğitim veren özel Türk liselerinden mezun T.C. vatandaşları için otomatik İngilizce sınav muafiyeti yoktur; IELTS/TOEFL/PTE/Cambridge/IB/IGCSE (veya CELE pre-sessional English) gerekir. AP English Language/Literature puanları (3 veya 4) ABD başlığı altında yer aldığı için Türk lise diplomasıyla birlikte kabulü başvuru öncesinde admissions@nottingham.ac.uk üzerinden teyit edilmelidir."
+  },
+  "application_process": {
+    "portal": "UCAS (kurum kodu: N84; en fazla 5 program tercihi; 2027 başvuru ücreti: £34.50). Başvuru sonrası takip ve belgeler NottinghamHub portalı üzerinden yürütülür. Uluslararası Foundation Certificate (Kaplan) başvuruları ise doğrudan Kaplan Pathways üzerinden yapılır.",
+    "deadlines": [
+      {
+        "round": "UCAT 2026 Kayıt ve Sınav Penceresi (2027 girişi)",
+        "date": "16 Eylül 2026 (randevu son tarihi) / 24 Eylül 2026 (son sınav günü)",
+        "note": "Kayıt 20 Mayıs 2026'da açıldı; sınavlar 13 Temmuz – 24 Eylül 2026; 2027 döngüsü tarihleri Şubat 2027'ye kadar yayımlanacak"
+      },
+      {
+        "round": "UCAS Erken Son Tarih (Medicine & Veterinary Medicine)",
+        "date": "15 Ekim 2026",
+        "note": "Medicine BMBS (A100) ve Veterinary Medicine and Surgery (D100); Medicine seçim değişikliği de 15 Ekim'den önce yapılmalıdır"
+      },
+      {
+        "round": "UCAS Fee Status Questionnaire (istenirse)",
+        "date": "30 Kasım 2026",
+        "note": "Medicine adaylarında ücret statüsü anketi istenirse doldurulmazsa başvuru geri çekilir"
+      },
+      {
+        "round": "Medicine BMBS (A100) Online MMI Mülakatları",
+        "date": "16 Aralık 2026 – 29 Ocak 2027",
+        "note": "Uluslararası adaylar için Microsoft Teams üzerinden; karar/teklifler tipik olarak Mart ayında"
+      },
+      {
+        "round": "UCAS Eşit Değerlendirme Son Tarihi (Diğer Tüm Lisanslar)",
+        "date": "13 Ocak 2027",
+        "note": "UCAS 2027 ana son tarihi; Mimarlık portfolyosu başvuru sonrası e-posta ve NottinghamHub üzerinden istenir"
+      },
+      {
+        "round": "International Sporting Excellence Award",
+        "date": "Başvurular her yıl Ocak ayında açılır",
+        "note": "İlk adım expression of interest formu"
+      }
+    ],
+    "reference_letters_count": "1 adet akademik referans (UCAS üzerinden; en son devam edilen lise/öğretmen tarafından, öngörülen notlarla birlikte).",
+    "essays_or_personal_statement": "Yeni UCAS 2027 Personal Statement formatı: toplam 4.000 karakter (her biri min 350 karakter) olmak üzere 3 yapılandırılmış soru — (1) Bu bölümü/alanı neden okumak istiyorsunuz? (2) Yeterlilikleriniz ve dersleriniz sizi nasıl hazırladı? (3) Örgün eğitim dışında ne yaptınız ve bunlar neden faydalı? (Not: Medicine A100'de personal statement ve referans puanlanmaz, yalnızca mülakat sonrası tatminkârlık kontrolü yapılır.)",
+    "portfolio_or_maker_supplement": "Yalnız Architecture BArch (K100) ve Architecture and Environmental Design MEng (K230) için ZORUNLU 16 görsellik portfolyo: 4 kategori × 4 görsel (bilgisayarsız el çizimi/eskiz/resim, fotoğraf, heykel/mobilya/seramik/moda/maket gibi 3B nesne, serbest yaratıcı çalışma). Sanal 3B CAD tasarımları KESİNLİKLE YASAKTIR. Başvuru sonrası e-posta ve NottinghamHub üzerinden teslim tarihi bildirilir.",
+    "required_documents_checklist": [
+      "UCAS hesabı ve başvurusu (Nottingham kurum kodu: N84; en fazla 5 tercih; £34.50 ücret)",
+      "Yeni 3 sorulu UCAS Personal Statement (toplam max 4.000 karakter, soru başı min 350 karakter)",
+      "1 adet akademik referans mektubu ve öngörülen notlar (predicted grades)",
+      "Türk MEB Lise Transkripti ve mezuniyette Lise Diploması + resmî İngilizce tercümesi",
+      "Alınmış ve alınacak College Board AP sınav skorları (veya IB/A-level sonuçları/öngörülen notları)",
+      "İngilizce yeterlik belgesi (IELTS Academic / TOEFL iBT yeni 1–6 ölçeği / PTE / Cambridge; Foundation/pre-sessional için UKVI onaylı SELT)",
+      "Medicine BMBS (A100) için: aynı yıl alınmış UCAT sonucu (Band 1–3; Band 4 ret) + çevrimiçi MMI katılımı + kabul sonrası DBS/sağlık taraması",
+      "Architecture (K100) ve Architecture & Environmental Design (K230) için: 16 görsellik portfolyo (3B CAD yasak)",
+      "Geçerli pasaport + NottinghamHub takibi + kabul sonrası CAS ve varsa depozito",
+      "UK Student Visa (gov.uk) için: CAS numarası, 28 ardışık gün hesapta tutulmuş finansal yeterlik belgesi (Türkiye differential evidence listesinde DEĞİL!), £558 vize ücreti, £776/yıl IHS sağlık ödemesi; MEng/MSci için gerekiyorsa ATAS belgesi (Türkiye TB testi listesinden MUAFTIR!)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/28 resmî uluslararası lisans harç tablosu (nottingham.ac.uk/fees/tuitionfees/202728/undergraduate.aspx): Band 1 (Sosyal/Beşeri/İşletme/Matematik/Medya/Tarih/Siyaset/Liberal Arts/Film/İngilizce) £26,200/yıl [2026/27: £24,700]; Band 2 (Law LLB, Economics, Economics & Econometrics, PPE, Accountancy, Archaeology) £27,600/yıl [2026/27: £26,800]; Band 3 (Mathematical Physics, Archaeology & Geography) £30,800/yıl [2026/27: £29,000]; Band 4 (CS, CS+AI, tüm Mühendislikler, Architecture, Product Design, Biochemistry, Biology, Biomedical, Biotech, Cancer Sciences, Chemistry, Physics, Neuroscience, Psychology, Pharmacy MPharm, Nursing, Midwifery, Pharmaceutical Sci) £33,500/yıl [2026/27: £33,000]; Physiotherapy BSc £34,800/yıl [2026/27: £34,000]; Veterinary Medicine & Surgery (D100) £43,100/yıl [2026/27: £41,800]; Medicine BMBS (A100) £48,900/yıl [2026/27: £47,000]. (Karşılaştırma UK Home: 2027/28 £10,050/yıl; 2026/27 £9,790/yıl.)",
+    "annual_tuition_eu": "Brexit sonrası AB/EEA vatandaşları da kural olarak uluslararası ücret bandına (£26,200–£48,900/yıl) tabidir (EU Settlement Scheme yerleşik statüsü olanlar hariç).",
+    "estimated_annual_living_cost": "UoN resmî tahminine göre Nottingham İngiltere'nin en uygun öğrenci şehirlerinden biridir (QS Best Student Cities 2027: #48 dünya, #7 UK): çoğu öğrenci konaklama, yemek ve ulaşım dahil ayda £800–£1,200 harcar (9 ayda ~£7,200–£10,800; 12 ayda ~£9,600–£14,400).",
+    "visa_blocked_account_or_proof": "UK Student Visa (gov.uk/student-visa/money — 30 Kasım 2026 sonrası güncel): Londra dışı (Nottingham) geçim kanıtı £1,203/ay × 9 ay = £10,827 (+ CAS üzerindeki ilk yıl ödenmemiş öğrenim ücreti). Başvurudan önceki 31 gün içinde sona eren ardışık 28 gün boyunca hesapta tutulmalıdır. T.C. vatandaşları 'differential evidence requirement' listesinde DEĞİLDİR, dolayısıyla finansal belgeleri yüklemek ZORUNLUDUR. Vize ücreti: £558 (güncel gov.uk; UoN finans sayfası eski £524 değerini gösteriyor). IHS (Immigration Health Surcharge): £776/yıl (gov.uk doğrulandı). TB testi: Türkiye zorunlu ülkeler listesinde DEĞİLDİR (gov.uk doğrulandı). ATAS: MEng/MSci gibi bütünleşik yüksek lisans programlarında T.C. vatandaşları muaf değildir ve CAS üzerinde belirtilirse zorunludur (ücretsiz, ~6 hafta sürer).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "International Undergraduate Excellence Scholarship",
+        "coverage": "İlk yıl öğrenim ücretinden OTOMATİK £5,000 indirim (burslar yalnız 1. yıl içindir)",
+        "criteria": "Uluslararası ücret statüsü + UK kampüsü tam zamanlı 1. sınıf giriş (BA, BSc/MSci, BEng/MEng, LLB, BArch, MMath, MNutr) + kabulde AAA veya uluslararası denkliği + öz-finansmanlı olmak. HARİÇ PROGRAMLAR: Medicine, Pharmacy, Veterinary Medicine & Surgery, Foundation Year ve Kaplan International College geçişleri! (Eski 'Middle East and Turkey Undergraduate Excellence Award' resmî olarak bu bursla değiştirilmiştir.)",
+        "deadline": "Ayrı başvuru gerekmez — otomatik değerlendirme"
+      },
+      {
+        "name": "International Sporting Excellence Award",
+        "coverage": "Tam zamanlı öğrenim ücretinden £1,000–£7,000 indirim",
+        "criteria": "Herhangi bir sporda akademi, ulusal veya uluslararası düzeyde üstün başarı veya güçlü potansiyel (BUCS, Olimpik, Paralimpik, Commonwealth öncelikli)",
+        "deadline": "Her yıl Ocak ayında açılır (önce expression of interest formu)"
+      },
+      {
+        "name": "Kaplan — University of Nottingham Özel Bursları",
+        "coverage": "Değişken (Kaplan üzerinden Foundation okuyanlar £5,000 Excellence bursuna uygun değildir; ayrı Kaplan burslarını kontrol ediniz)",
+        "criteria": "University of Nottingham International College (Kaplan) üzerinden ilerleyen uluslararası öğrenciler",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Developing Solutions Masters Scholarship yalnızca yüksek lisans (Masters) öğrencileri içindir, lisans adayları için geçerli değildir. MEng/MSci 4 yıllık bütünleşik programlarda T.C. vatandaşları ATAS kontrolüne dikkat etmelidir; Dentistry veya klasik Biomedical Engineering lisansı olmadığından ilgili hedefe sahip adaylar BSc Biomedical Sciences / Physics with Medical Imaging / Chemistry / Biochemistry sonrası ilgili yüksek lisanslara yönelebilir.",
+  "fit_by_field": {
+    "cs_software": "Güçlü ve erişilebilir! BCS akreditasyonlu CS (G400) ve CS+AI (G4G7) için A-level Matematik zorunlu değildir (GCSE Maths 5/B yeterli); CS A notu teklifi AAA'dan AAB'ye düşürür. CUG 2027 UK ilk 20; 2027/28 harç £33,500.",
+    "core_engineering": "Çok güçlü Russell Group mühendislik portföyü: Mechanical (H300), Aerospace (H400 — RAeS/IMechE/IET), Civil (H200 — JBM tam CEng), EEE (H600 — IET), Chemical & Environmental (H800/H805 — IChemE). Hepsi 2027/28 £33,500; IELTS 6.0 (alt 5.5). MEng'lerde ATAS kontrolü gerekir.",
+    "design_3d_modeling": "RIBA onaylı BArch Architecture (K100) ve MEng Architecture & Environmental Design (K230) güçlüdür; 16 görsellik el çizimi odaklı portfolyo ZORUNLU ve sanal 3B CAD yasaktır! Ayrıca portfolyosuz Architectural Environment Engineering (K241) ve Product Design & Manufacture (H700, ABB) seçenekleri vardır.",
+    "biomedical_bioeng": "Klasik Biomedical Engineering / Bioengineering veya Medical Engineering lisansı YOKTUR. En yakın seçenekler: BSc Biomedical Sciences (B930), MRI mirasına dayanan IOP akreditasyonlu Physics with Medical Imaging (F350) ve Cancer Sciences (B131).",
+    "molecular_compbio": "Çok geniş temel bilim seçenekleri: Chemistry (QS Subject 2026 UK ilk 10 & dünya ilk 100; Carbon Neutral Lab), Biochemistry (RSB), Biotechnology (RSB), Biology (RSB), Physics (CUG ilk 20 / Times ilk 10), Mathematics (£26,200) ve Natural Sciences. Ayrı bir Genetics BSc lisansı yoktur.",
+    "medicine_health": "Nottingham'ın amiral gemisi alanlarından biri! Pharmacy MPharm (B230): UK #4 & dünya ilk 100 (QS Subject 2026), GPhC, zorunlu MMI, £33,500. Medicine BMBS (A100): ~20 uluslararası kontenjan, UCAT (VR 2× ağırlıklı, Band 4 ret), online MMI, £48,900, 15 Ekim! Veterinary Medicine (D100): RCVS, 15 Ekim, £43,100. Nursing/Midwifery/Physiotherapy da mevcut; Dentistry YOKTUR.",
+    "econ_business_finance": "Çok güçlü: Economics (L100) A-level Matematik olmadan da başvuruya açıktır (Matematik varsa 1 not indirim: AAA/A*AB!), Economics & Econometrics (L140) Matematik ister (£27,600). Business School Triple Crown (EQUIS/AMBA/AACSB) akreditasyonludur (£26,200).",
+    "law_ir_politics": "LNAT İSTEMEYEN seçkin Russell Group hukuk okulu! Law LLB (M100 — BSB, AAA, £27,600) ancak IELTS 6.5 (HER ALT 6.5!) ve 'birden fazla pratik/geleneksel olmayan ders yasağı' vardır. Ayrıca Politics & IR (L290, AAB, £26,200) ve PPE (VLL5, £27,600) güçlüdür.",
+    "psychology_cogsci": "BPS akreditasyonlu Psychology (C800, AAA) ve Psychology & Cognitive Neuroscience (C850, AAA) ile RSB akreditasyonlu Neuroscience (B140, AAB–ABB) mevcuttur. Hepsi 2027/28 £33,500.",
+    "humanities_arts_media": "International Media & Communications Studies (P900, ABB), Film & Screen Studies (W630, ABB), English (Q300, AAB), History (V100, AAB), Liberal Arts (Y002, AAA), Art History & Visual Culture (V352) ve Cultural & Creative Industries (W900) — tamamı £26,200/yıl. Ayrı bir Music BA lisansı YOKTUR."
+  },
+  "general_notes": {
+    "advantages": [
+      "Dünya ilk 100 / Russell Group (QS 2027 =97, UK #16), yüksek nitelikli mezun istihdamında UK #1 (HESA 2026) ve işverenlerce en çok hedef alınan #3 UK üniversitesi (High Fliers 2026)",
+      "Pharmacy & Pharmacology UK #4 / dünya ilk 100 (QS Subject 2026); Chemistry UK ilk 10 / dünya ilk 100; Business School Triple Crown akreditasyonlu",
+      "Law LLB (M100) için LNAT gerekmez; Economics (L100) ve CS (G400) için A-level Matematik zorunlu değildir (varsa/CS varsa 1 not indirim avantajı!)",
+      "Türkiye, resmî International Contextual Offer listesinde yer alır — Türkiye'de ikamet edip okuyan adaylar otomatik ~1 not indirim için değerlendirilir",
+      "Otomatik £5,000 ilk yıl International Undergraduate Excellence Scholarship (AAA dengi; Medicine/Pharmacy/Vet Med hariç)",
+      "TOEFL iBT yeni 1–6 ölçeği (Oca 2026 sonrası) açıkça yayımlanmıştır ve IELTS Online / One Skill Retake kabul edilmektedir",
+      "Nottingham İngiltere'nin en ekonomik ve sevilen öğrenci şehirlerinden biridir (QS Best Student Cities 2027: UK #7, dünya #48; aylık ~£800–£1,200 yaşam gideri)"
+    ],
+    "risks_and_traps": [
+      "Eski 'Middle East and Turkey Undergraduate Excellence Award' kaldırılmış ve genel £5,000 ilk yıl International UG Excellence Scholarship ile değiştirilmiştir — burs YALNIZCA 1. yıl içindir ve Medicine, Pharmacy, Vet Med ile Kaplan Foundation geçişlerini kapsamaz",
+      "Üniversitenin kendi Foundation Year programları (Medicine A108 dahil) uluslararası öğrencilere KAPALIDIR; AP'siz standart Türk diploması çoğunlukla Kaplan International College'a yönlendirilir",
+      "Medicine BMBS (A100) çok seçicidir (~20 uluslararası kontenjan, 15 Ekim son tarih, UCAT Verbal Reasoning 2× ağırlıklı, SJT Band 4 otomatik ret, IELTS 7.5 alt 7.0, 2027/28 £48,900/yıl)",
+      "Law LLB (M100): LNAT olmasa da IELTS 6.5 (HER ALT 6.5!) şartı daha sıkıdır ve birden fazla pratik/geleneksel olmayan ders (CS, Art, Media, Film, DT vb. dahil) kabul edilmez",
+      "Architecture (K100 & K230): 16 görsellik el çizimi ağırlıklı portfolyoda sanal 3B CAD tasarımları KESİNLİKLE YASAKTIR",
+      "Nottingham'da klasik Biomedical Engineering/Bioengineering, Genetics BSc, Dentistry ve Music BA lisansları YOKTUR",
+      "İngilizce eğitim veren özel Türk liseleri otomatik dil muafiyeti sağlamaz; MEng/MSci 4 yıllık programlarda T.C. vatandaşları için ATAS gerekebilir",
+      "Nottingham'ın eski finans/vize sayfalarında küçük veri uyuşmazlıkları var: güncel gov.uk Student Visa ücreti £558 (UoN finans sayfası eski £524'ü gösteriyor); geçim kanıtı ise 30 Kasım 2026 sonrası her iki kaynakta da £1,203/ay × 9 ay = £10,827"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre University of Nottingham hedefleyen adaylar için L11–L12 AP ve ders dengesi: (1) AP rotası ABD sayfasındaki 'en az 3 onaylı AP (5,5,5–4,4,4)' eşiğine bağlandığından hedef en az 3–4 çekirdek AP'de 4–5/5 almaktır; AP Calculus AB/BC ayrımı açıkça yayımlanmadığından mühendislik, ekonometri ve fizik/matematik için AP Calculus BC + Physics/Chemistry tercih etmek en güvenli yoldur. (2) Tıp (A100) ve Veterinerlik (D100) için AP Biology + AP Chemistry zorunlu omurgadır, ayrıca 11. sınıf yazında (Temmuz–Eylül) UCAT (özellikle 2× ağırlıklı Verbal Reasoning + SJT Band 1–3!) hazırlanmalı ve 15 Ekim son tarihine uyulmalıdır. (3) Eczacılık (MPharm, B230) için AP Chemistry + 2. fen (Biology/Calculus/Physics) ve MMI mülakat hazırlığı gerekir. (4) CS/AI için AP Computer Science A (veya yüksek Matematik) teklif avantajı sağlar; Ekonomi (L100) ve PPE için Matematik 1 not indirim getirir. (5) Hukuk (M100) hedefleyenler L11–L12'de geleneksel beşeri/sosyal AP'lere (History, Government, Literature, Economics vb.) ağırlık verip birden fazla pratik/uygulamalı/CS/Sanat dersi birleştirmekten kaçınmalıdır. (6) Mimarlık (K100/K230) için dijital CAD yerine el çizimi, eskiz, fotoğraf ve fiziksel 3B maket portfolyosu (16 görsel) hazırlanmalıdır. (7) İngilizce eğitim veren özel Türk liselerinde otomatik muafiyet olmadığından L11 sonu/L12 başında IELTS Academic (çoğu bölüm için 6.5/6.0; Hukuk için 6.5/6.5; Eczacılık/Sağlık için 7.0; Tıp/Veterinerlik için 7.5/7.0) veya Ocak 2026 sonrası yeni 1–6 ölçeğinde TOEFL iBT tamamlanmalıdır."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sırası (#97?) artık resmî rankings-and-achievements.aspx sayfasında yer almıyor (sayfa QS 2027 =97 / UK #16 sürümüne güncellenmiştir); Pharmacy & Pharmacology QS Subject 2026 için de resmî MPharm sayfası yalnızca 'UK #4 ve top 100 world' ifadesini veriyor (arama sonuçlarında dünya #8 bilgisi harici basın kaynaklarında geçmekle birlikte nottingham.ac.uk üzerinde birebir doğrulanamadı).",
+    "AP Calculus AB ile BC ayrımı ve AP Seminar / AP Research (Capstone) derslerinin 3 onaylı AP sayısına girip girmediği nottingham.ac.uk üzerinde (turkey.aspx ve usa.aspx) açıkça belirtilmemiştir; ilgili fakülte kabul ofisinden yazılı teyit alınmalıdır.",
+    "Resmî english-language-equivalencies.aspx tablosunda AP English Language/Literature puanları (3 veya 4) ABD başlığı altında listelenmiştir; Türk lise diplomasıyla birlikte tek başına İngilizce muafiyeti sağlayıp sağlamadığı başvuru öncesinde admissions@nottingham.ac.uk'tan teyit edilmelidir.",
+    "Turkey ülke sayfası (turkey.aspx) hâlâ eski 'Middle East and Turkey Undergraduate Excellence Award' bağlantısını barındırmaktadır; o bağlantı açıldığında ödülün 'International Undergraduate Excellence Scholarship' (£5,000) ile değiştirildiği yazmaktadır. Türkiye için ayrıca ek/gizli bir bölgesel indirim olup olmadığı ile Kaplan International College güncel burs/harç tutarları teyit edilmelidir.",
+    "Cancer Sciences BSc (B131) resmî sayfasının üst özetinde IB 30 puan, alt ayrıntı bölümünde ise 28 puan / 5,5,5 HL yazmaktadır (küçük sayfa tutarsızlığı).",
+    "UoN finans/vize sayfası (scholarships-funding-and-finance.aspx) vize ücretini eski £524 olarak listelemekte iken güncel gov.uk/student-visa/money £558 göstermektedir; ayrıca 30 Kasım 2026 öncesi geçim tutarı iki UoN sayfasında £1,136 ve £1,171 olarak farklı yazılmıştır (30 Kasım 2026 sonrası her üç kaynakta da £1,203/ay × 9 ay = £10,827 olarak tutarlıdır).",
+    "Nottingham'ın hangi belirli Türk liselerini '%75+ ile doğrudan kabul' kapsamına aldığı kamuya açık turkey.aspx sayfasında listelenmemektedir; doğrudan Admissions Office teyidi gerekir.",
+    "2027 UCAT sınav tarihleri (2028 girişi için) Şubat 2027'ye kadar yayımlanacaktır; sonraki döngülerde harç ve tarihler yeniden kontrol edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.nottingham.ac.uk/about/facts/rankings-and-achievements.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/turkey.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/usa.aspx",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/applying.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/applying/entry-requirements.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/applying/international-contextual-admissions.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/See_all_courses.html",
+    "https://www.nottingham.ac.uk/study/foundation-courses.html",
+    "https://www.nottingham.ac.uk/study/foundation-courses/international-foundation-certificate.html",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/english-language/english-language-requirements.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/english-language/english-language-equivalencies.aspx",
+    "https://www.nottingham.ac.uk/fees/tuition-fees-student-services.aspx",
+    "https://www.nottingham.ac.uk/fees/tuitionfees/202627/undergraduate.aspx",
+    "https://www.nottingham.ac.uk/fees/tuitionfees/202728/undergraduate.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/scholarships-funding-and-finance.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/international-scholarships.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/undergraduate-scholarships.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/international-undergraduate-excellence-scholarship.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/middle-east-ug.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/sporting-excellence.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/termsconditions.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/faq.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/visa-help/apply-for-a-uk-student-visa-from-outside-the-uk.aspx",
+    "https://www.nottingham.ac.uk/studywithus/international-applicants/visa-help/atas.aspx",
+    "https://www.nottingham.ac.uk/medicine/study-with-us/undergraduate/undergraduate-medicine/applying-to-medicine.aspx",
+    "https://www.nottingham.ac.uk/medicine/study-with-us/undergraduate/undergraduate-medicine/undergraduate-selection-process.aspx",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Computer-Science-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Architecture-BArch-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Medicine-BMBS.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Pharmacy-MPharm.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Law-LLB-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Economics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Economics-and-Econometrics-BSc-Hons.html",
+    "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Psychology-BSc-Hons.html",
+    "https://www.gov.uk/student-visa/money",
+    "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+    "https://www.gov.uk/tb-test-visa/countries-where-you-need-a-tb-test-to-enter-the-uk",
+    "https://www.ucat.ac.uk/about-ucat/ucat-test-dates/",
+    "https://lnat.ac.uk/what-is-lnat/do-i-need-to-sit-the-test/"
+  ],
+  "verified_date": "2026-12-21"
+}

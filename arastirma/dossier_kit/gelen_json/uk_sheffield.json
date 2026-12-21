@@ -1,0 +1,925 @@
+{
+  "id": "uk_sheffield",
+  "university_name": "University of Sheffield",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "sheffield.ac.uk",
+  "academic_year_checked": "2027-2028 (Eylül 2027 girişi; 2026-2027 karşılaştırmalı ücret ve UCAT kesim verileriyle)",
+  "qs_2026_overall": "#92 dünya, #15 UK (QS World University Rankings 2026; Sheffield resmî 14 Aralık 2026 duyurusundaki '10 sıra yükselişle QS 2027 #82' bilgisiyle de birebir uyumludur; güncel QS World University Rankings 2027: #82 dünya, #14 UK)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (resmî arama özetleri / UNVERIFIED doğrudan haber sayfası): Library and Information Management #1 dünya, 20 alan dünya ilk 100 içinde (Architecture dünya ilk 30, Development Studies ilk 25, Mechanical Engineering ilk 70, Psychology ilk 90 — kesin tam sayısal sıralamalar topuniversities.com üzerinden teyit edilmelidir). Güncel diğer sıralamalar (sheffield.ac.uk/about/rankings): QS European 2026 #28 Avrupa / #15 UK; QS Sustainability 2027 #29 dünya / #11 UK; THE WUR 2027 #104 dünya / #12 UK; Times & Sunday Times 2027 #11 UK; Complete University Guide 2027 #13 UK; Guardian 2027 #15 UK; High Fliers 2026 en çok hedeflenen 20. UK üniversitesi.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science",
+      "ucas_or_program_code": "G402",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (EPQ veya ek koşulla AAB, Matematik A dahil) | IB: 36 (HL Maths 6) veya 34 (HL Maths 6 + EE A / HL CS 5)",
+        "Türk Lise Diploması (MEB e-Okul): 12. sınıf final ort. yaklaşık %85 (AAA dengi) | AP rotası: GPA 3.0+ ve 3 AP (5=A, 4=B, 3=C; Matematik şartı için AP Calculus gerekir — AB/BC ayrımı UNVERIFIED)",
+        "Akreditasyon: British Computer Society (BCS)",
+        "İngilizce: IELTS 6.5 (her alt bileşen min 6.0) / TOEFL iBT yeni (Ocak 2026+) 4.5 (L/S 4.5, R/W 4.0) / eski 88",
+        "Opsiyonel endüstri staj yılı (Placement Year) ve yurt dışı değişim yılı; 4 yıllık MComp seçeneği de mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (Artificial Intelligence)",
+      "ucas_or_program_code": "GG74",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (veya AAB, Matematik A dahil) | IB: 36 (HL Maths 6) veya 34 (HL Maths 6 + EE A / HL CS 5)",
+        "Akreditasyon: British Computer Society (BCS)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MComp seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-artificial-intelligence-bsc"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (Software Engineering)",
+      "ucas_or_program_code": "G600",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (veya AAB, Matematik A dahil) | IB: 36 (HL Maths 6) veya 34 (HL Maths 6 + EE A / HL CS 5)",
+        "Akreditasyon: British Computer Society (BCS)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MEng seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-software-engineering-beng"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Systems Engineering",
+      "ucas_or_program_code": "H130",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Matematik + bir fen dersi; 4. nitelikle ABB + Matematik/fen + B EPQ) | IB: 34 (HL Maths ve bir fende 6,5)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MEng seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-systems-engineering-beng"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Data Science",
+      "ucas_or_program_code": "I2L9",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (4. nitelikle ABB + A ilgili EPQ) | IB: 34 (veya 33 + fen temelli EE A)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | Opsiyonel staj yılı ve yurt dışı değişim"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/data-science-bsc"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace Engineering",
+      "ucas_or_program_code": "H402",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: A*AA (Matematik ve bir fen dahil; 4. nitelikle AAA + AS A veya A-Level B Further Maths) | IB: 38 (HL Maths ve fen 6)",
+        "Türk Lise Diploması (MEB e-Okul): 12. sınıf final ort. %88+ (A*AA dengi)",
+        "Akreditasyon: RAeS, IMechE, IET, IOM3 | AMRC (£54M COMPASS havacılık kompozit tesisi ile güçlü araştırma ekosistemi)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MEng seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering",
+      "ucas_or_program_code": "H302",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: A*AA (4. nitelikle AAA, Matematik + Fizik/Kimya vb. dahil) | IB: 34 (HL Maths 6 ve fen 5)",
+        "Akreditasyon: Institution of Mechanical Engineers (IMechE)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MEng seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical and Electronic Engineering",
+      "ucas_or_program_code": "H628",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Matematik + bir fen; 4. nitelikle ABB + B EPQ) | IB: 34 (HL Maths ve fen 6,5)",
+        "Akreditasyon: Institution of Engineering and Technology (IET)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MEng seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/electrical-and-electronic-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil Engineering",
+      "ucas_or_program_code": "H202",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (Matematik dahil; 4. nitelikle AAB, Matematik A + A EPQ) | IB: 36 (HL Maths 6)",
+        "Akreditasyon: ICE ve IStructE",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | Civil and Structural Engineering MEng (4 yıl) seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/civil-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Science and Engineering",
+      "ucas_or_program_code": "JH51",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Matematik, Fizik veya Kimya'dan 2'si; 4. nitelikle ABB + A EPQ) | IB: 34 (HL Maths/Phys/Chem'den ikisinde 6,5)",
+        "Akreditasyon: Institute of Materials, Minerals and Mining (IOM3)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MEng seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/materials-science-and-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Chemical Engineering",
+      "ucas_or_program_code": "H810",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (Matematik + bir fen/teknoloji dersi; 4. nitelikle AAB + A EPQ) | IB: 36 (HL Maths ve fen 6)",
+        "Akreditasyon: Institution of Chemical Engineers (IChemE)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MEng seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechatronic and Robotic Engineering",
+      "ucas_or_program_code": "H361",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Matematik + bir fen; 4. nitelikle ABB + B EPQ) | IB: 34 (HL Maths ve fen 6,5)",
+        "Not: 2027 kataloğunda ayrı bir 'Automatic Control and Systems Engineering BEng' başlığı yer almamaktadır; kontrol/sistem/robotik eğitimi bu program ve Computer Systems Engineering BEng (H130) altında sunulmaktadır.",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MEng seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/mechatronic-and-robotic-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "General Engineering",
+      "ucas_or_program_code": "H103",
+      "degree_type": "BEng (Hons)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: A*AA (Matematik + Fizik veya Further Maths; 4. nitelikle AAA) | IB: 38 (HL Maths ve Physics 6)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MEng (Hons) seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/general-engineering-beng-hons"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture",
+      "ucas_or_program_code": "K100",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (4. nitelikle AAB + A EPQ veya B Core Maths; max 2 Sanat/Tasarım dersi) | IB: 36 (veya 34 + EE A)",
+        "Türk Lise Diploması (MEB e-Okul): 12. sınıf final ort. %85 (AAA dengi)",
+        "Akreditasyon: RIBA Part 1 ve ARB (Architects Registration Board) tanınırlığı",
+        "Zorunlu dijital portfolyo: UCAS başvurusu sonrası seçilen adaylardan istenir (genellikle 4 hafta süre, max 6 MB, ZIP/RAR kabul edilmez, kapak sayfasında ad + UCAS ID). Resmî mülakat zorunlu değildir.",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | Not: Lisans sonrası MArch programı burs kurallarında PGT sayılır"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/architecture-ba"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture and Landscape",
+      "ucas_or_program_code": "KK13",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (4. nitelikle ABB + B EPQ / B Core Maths) | IB: 34 (veya 33 + EE A)",
+        "Akreditasyon: RIBA Part 1, ARB ve Landscape Institute (LI)",
+        "Zorunlu dijital portfolyo (UCAS sonrası davetle, max 6 MB)",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/architecture-and-landscape-ba"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Landscape Architecture",
+      "ucas_or_program_code": "K3K4",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: ABB (4. nitelikle BBB + B EPQ) | IB: 33 (veya 32 + EE B)",
+        "Akreditasyon: Landscape Institute (LI) | Ayrıca entegre MLA Landscape Architecture seçeneği mevcuttur",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/landscape-architecture-ba"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Urban Planning",
+      "ucas_or_program_code": "K400",
+      "degree_type": "MPlan(UG)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: ABB (4. nitelikle BBB + B sosyal bilim temelli EPQ veya Core Maths) | IB: 33 (veya 32 + EE B)",
+        "Akreditasyon: RICS (Royal Institution of Chartered Surveyors) ve Institute of Town Planners, India (not: 2027 ders sayfası metninde RTPI adı doğrudan geçmemiştir; teyit önerilir)",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/urban-planning-mplanug"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering",
+      "ucas_or_program_code": "H673",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Matematik + bir fen; 4. nitelikle ABB + B EPQ) | IB: 34 (HL Maths ve fen 6,5)",
+        "Akreditasyon: IET (2027 sayfasında geçen akreditasyon)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MEng seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-beng"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Science",
+      "ucas_or_program_code": "B900",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (2 fen dersi dahil; 4. nitelikle ABB + B EPQ) | IB: 34 (2 HL fen dersinde 6,5)",
+        "Akreditasyon: Royal Society of Biology (RSB) | 4 yıllık MBiomedSci seçeneği mevcuttur",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-science-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Kimya + 2. bir fen dersi; 4. nitelikle ABB) | 4 yıllık MBiolSci seçeneği mevcuttur",
+        "Not: 2027 kataloğunda ayrı 'BSc Genetics' veya 'BSc Molecular Biology' başlıkları bulunmamaktadır; ilgili içerik Biochemistry ve Biological Sciences altında yürütülmektedir.",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/biochemistry-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences",
+      "ucas_or_program_code": "C100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Biyoloji + 2. bir fen dersi; 4. nitelikle ABB) | 4 yıllık MBiolSci seçeneği mevcuttur",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/biological-sciences-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemistry with Biological and Medicinal Chemistry",
+      "ucas_or_program_code": "F112",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Kimya dahil; 4. nitelikle ABB + B EPQ) | Akreditasyon: Royal Society of Chemistry (RSC — CChem)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MChem seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-biological-and-medicinal-chemistry-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemistry",
+      "ucas_or_program_code": "F100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Kimya dahil; 4. nitelikle ABB + B EPQ) | Akreditasyon: Royal Society of Chemistry (RSC — CChem)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MChem seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/chemistry-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physics",
+      "ucas_or_program_code": "F300",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Matematik + Fizik + fen pratik geçer notu) | Akreditasyon: Institute of Physics (IOP — Chartered Physicist)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MPhys seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/physics-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Mathematics",
+      "ucas_or_program_code": "G100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (4. nitelikle AAB, Matematik A + A EPQ) | IB: 36 (HL Maths AA 6)",
+        "İngilizce: IELTS 6.5 (her alt 6.0) | 4 yıllık MMath seçeneği mevcuttur"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/mathematics-bsc"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine",
+      "ucas_or_program_code": "A100",
+      "degree_type": "MBChB",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SON TARİH: 15 Ekim 2026 18:00 UK (UCAS 2027 girişi; geç başvuru kabul edilmez!)",
+        "ULUSLARARASI KOTA: Toplam 291 kontenjanın yalnızca 18'i uluslararası öğrencilere ayrılmıştır (273 Home; ~%6,2 — UK %7,5 tavanı altında). A101 Graduate Entry Medicine (24 Home) uluslararası öğrenci ALMAMAKTADIR!",
+        "UCAT ZORUNLU: 2027 girişi minimum eşik 1800/2700 (40. yüzdelik); tarihsel A100 Overseas mülakat kesim puanı: 2026-27'de 2240/2700, 2025-26'da 2070/2700 (eski 3600 ölçeğinde 2024-25: 2590, 2023-24: 2870). SJT puanı mülakatta 5 üzerinden dönüştürülür.",
+        "MÜLAKAT: Home adaylar yüz yüze MMI (8 istasyon); ULUSLARARASI adaylar ÇEVRİMİÇİ PANEL MÜLAKAT (online panel interview) ile değerlendirilir.",
+        "A-Level: AAA (Kimya veya Biyoloji + 2. fen; 4. nitelikle AAB) | IB: 36 (3 HL dersin her biri 6, Kimya/Biyoloji + 2. fen dahil; SL min 4)",
+        "İngilizce: IELTS 7.5 (her alt bileşen min 7.0) — STANDARTTAN ÇOK YÜKSEK!",
+        "2026/27 uluslararası harç: £47,575/yıl | 2027/28: £51,380/yıl (5 yıl boyunca sabit garanti); International Undergraduate Scholarship (£2,500/yıl) HARİÇTİR!"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/medicine-mbchb"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Dental Surgery",
+      "ucas_or_program_code": "A200",
+      "degree_type": "BDS",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "SON TARİH: 15 Ekim 2026 18:00 UK (UCAS 2027 girişi; ~1.250 başvuru / ~71 toplam kontenjan; kesin uluslararası sayı 2027 sayfasında yayımlanmamış — UNVERIFIED)",
+        "UCAT ZORUNLU: Bilişsel bileşenlerde ortalama veya üstü puan + SJT'de MUTLAKA Band 1 veya Band 2 (Band 3 ve 4 elenir!). Kişisel beyan ve referanslar yalnızca ön eleme sonrası değerlendirilir.",
+        "KRİTİK MÜLAKAT KURALI: Tüm seçim günleri (yarı yapılandırılmış 15 dk panel mülakat + kişilerarası beceri testi) YALNIZCA KAMPÜSTE (yüz yüze) yapılır; ÇEVRİMİÇİ SEÇİM GÜNÜ YOKTUR!",
+        "A-Level: AAA (Kimya ve Biyoloji dahil; ilk girişte min B politikası) | IB: 36 (HL Kimya ve Biyoloji 6) | Akreditasyon: GDC",
+        "İngilizce: IELTS 7.0 (her alt bileşen min 6.5)",
+        "2026/27 uluslararası harç: £50,925/yıl | 2027/28: £55,000/yıl (5 yıl sabit garanti); International Undergraduate Scholarship (£2,500/yıl) HARİÇTİR!"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/dental-surgery-bds"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Pharmacy",
+      "ucas_or_program_code": "B230",
+      "degree_type": "MPharm",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Kimya + 2. fen; 4. nitelikle ABB) | IB: 34 (HL Kimya + 2. fen 5)",
+        "Akreditasyon: General Pharmaceutical Council (GPhC) | İngilizce: IELTS 7.0 (her alt 6.5)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/pharmacy-mpharm"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Orthoptics",
+      "ucas_or_program_code": "B520",
+      "degree_type": "BMedSci",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: BBB (bir fen dahil; 4. nitelikle BBC + B EPQ) | IB: 32 (HL fen 5)",
+        "Akreditasyon: HCPC | İngilizce: IELTS 7.0 (her alt 6.5)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/orthoptics-bmedsci"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Speech and Language Therapy",
+      "ucas_or_program_code": "B621",
+      "degree_type": "BMedSci",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (4. nitelikle ABB + B EPQ) | IB: 34 | Akreditasyon: HCPC ve RCSLT",
+        "İngilizce: IELTS 8.0 (her alt bileşen min 7.5) — ÜNİVERSİTENİN EN YÜKSEK DİL EŞİĞİ!"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/speech-and-language-therapy-bmedsci"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics",
+      "ucas_or_program_code": "L101",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Matematik dahil; 4. nitelikle ABB, Matematik + B EPQ) | IB: 34 (HL Maths 5) veya 33 (HL Maths 5 + EE B)",
+        "Not: Ayrıca matematik şartı farklı olabilen Economics BA seçeneği ve TMUA gerekmeden başvuru imkânı vardır",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/economics-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics with Finance",
+      "ucas_or_program_code": "L1N3",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (Matematik dahil; 4. nitelikle AAB + A EPQ) | IB: 36 (HL Maths 6)",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/economics-finance-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Financial Mathematics",
+      "ucas_or_program_code": "GN13",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (Matematik A dahil; 4. nitelikle AAB + A EPQ) | IB: 36 (HL Maths AA 6)",
+        "Triple Crown (AACSB/AMBA/EQUIS) işletme okulu bağlantılı | İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/financial-mathematics-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Accounting and Financial Management",
+      "ucas_or_program_code": "N420",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (4. nitelikle ABB + A EPQ / Core Maths) | IB: 34 (veya 33 + EE A)",
+        "Akreditasyon: Triple Crown (AACSB, AMBA, EQUIS) — Sheffield University Management School",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/accounting-and-financial-management-ba"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Management",
+      "ucas_or_program_code": "N200",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (4. nitelikle ABB + A EPQ / Core Maths) | IB: 34 (veya 33 + EE A)",
+        "Akreditasyon: Triple Crown (AACSB, AMBA, EQUIS) | İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/business-management-ba"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law",
+      "ucas_or_program_code": "M100",
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LNAT GEREKMEZ (Sheffield LLB programlarında LNAT giriş sınavı YOKTUR — 2027 ders sayfası doğrulandı!)",
+        "A-Level: AAA (4. nitelikle AAB + A EPQ) | IB: 36 (veya 34 + EE A) | Özel zorunlu lise dersi yok",
+        "Türk Lise Diploması (MEB e-Okul): 12. sınıf final ort. %85 (AAA dengi) | Bar Standards Board (BSB) tarafından tanınır",
+        "İngilizce: IELTS 7.0 (her alt bileşen min 6.5)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/law-llb"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law (European and International)",
+      "ucas_or_program_code": "M120",
+      "degree_type": "LLB",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LNAT GEREKMEZ | 4 yıllık (1 yıl yurt dışı değişim/Avrupa-uluslararası hukuk) LLB",
+        "A-Level: AAA (4. nitelikle AAB + A EPQ) | IB: 36 (veya 34 + EE A) | Bar Standards Board (BSB) tanınırlığı",
+        "İngilizce: IELTS 7.0 (her alt bileşen min 6.5)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/law-european-and-international-llb"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Politics and International Relations",
+      "ucas_or_program_code": "L201",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (4. nitelikle ABB + B EPQ / Core Maths) | IB: 34 (veya 33 + EE B)",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-international-relations-ba"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Philosophy, Politics and Economics",
+      "ucas_or_program_code": "L200",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (4. nitelikle AAB + B EPQ) | IB: 36 (veya 34 + EE B) | TSA/TMUA gerekmez",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/philosophy-politics-and-economics-ba"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology",
+      "ucas_or_program_code": "C800",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (4. nitelikle ABB + bir fen dersi + B Psikoloji/Biyoloji temelli EPQ) | IB: 34 (HL fen 5)",
+        "Akreditasyon: British Psychological Society (BPS) — GBC | İngilizce: IELTS 6.5 (her alt 6.0)",
+        "Not: 2027 kataloğunda ayrı 'BSc Neuroscience' başlığı yer almamaktadır; sinirbilim modülleri Psychology ve Biomedical Science bünyesinde sunulur."
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/psychology-bsc"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Education and Psychology",
+      "ucas_or_program_code": "C812",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: ABB (4. nitelikle BBB + A EPQ / B Core Maths) | IB: 33 (veya 32 + EE B)",
+        "Akreditasyon: BPS | İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/education-and-psychology-bsc"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Journalism Studies",
+      "ucas_or_program_code": "P500",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: ABB (4. nitelikle BBB + B EPQ) | IB: 33 (veya 32 + EE B)",
+        "Akreditasyon: NCTJ ve Professional Publishers Association (PPA)",
+        "İngilizce: IELTS 7.5 (her alt bileşen min 7.0) — Medicine ile aynı yüksek eşik!"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/journalism-studies-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Digital Media and Society",
+      "ucas_or_program_code": "L391",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: ABB (4. nitelikle BBB + B EPQ) | IB: 33 (veya 32 + EE B)",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/digital-media-and-society-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Music",
+      "ucas_or_program_code": "W302",
+      "degree_type": "BMus",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Müzik dahil) veya ABB + Practical/Performance Grade 8 (ABRSM/Trinity/Rockschool/LCME) | IB: 34 (HL Music 5) veya 33 + Grade 8",
+        "İngilizce: IELTS 6.5 (her alt 6.0)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/music-bmus"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History",
+      "ucas_or_program_code": "V100",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (4. nitelikle ABB + B EPQ) | IB: 34 (veya 33 + EE B)",
+        "İngilizce: IELTS 7.0 (her alt bileşen min 6.5)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/history-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English Literature",
+      "ucas_or_program_code": "Q306",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (4. nitelikle ABB + B EPQ) | IB: 34 (veya 33 + EE B)",
+        "İngilizce: IELTS 7.0 (her alt bileşen min 6.5)"
+      ],
+      "official_program_url": "https://sheffield.ac.uk/undergraduate/courses/2027/english-literature-ba"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "optional_usic_if_below_threshold",
+    "minimum_gpa_percent": "MEB e-Okul onaylı Türk Lise Diploması (12. sınıf final ortalaması): A*AA=%88, AAA=%85, AAB=%80, ABB=%75, BBB=%72",
+    "details": "University of Sheffield resmî Türkiye sayfasında (sheffield.ac.uk/international/entry-requirements/turkey) MEB e-Okul onaylı okullardan alınan Türk Lise Diploması'nı (Devlet Lise Diploması, Lise Bitirme Diploması, Anadolu Lisesi Diploması, Fen Lisesi Diploması) DOĞRUDAN lisans kabulü için tanıdığını açıkça belirtmektedir. Eşdeğerlik tablosu 12. sınıf final sınav notlarına göredir: A*AA = %88 | AAA = %85 | AAB = %80 | ABB = %75 | BBB = %72. Ayrıca Türkiye'den ABD müfredatı/AP ile başvuran adaylar ABD kabul eşiklerine (GPA 3.0+ ve 3 ilgili AP sınavı) tabidir; IB ve A-Level da kabul edilir. Doğrudan kabul eşiğini karşılamayan adaylar için University of Sheffield International College (USIC) bünyesinde International Foundation Year (Business, Social Sciences and Humanities veya Science and Engineering) rotası mevcuttur. YKS zorunlu değildir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_alternative_to_tr_diploma",
+    "min_ap_count": "3 AP (GPA 3.0+ ile — ABD/AP rotası için)",
+    "min_ap_scores": "5=A, 4=B, 3=C (A-Level eşdeğerliği; programın online prospectus eşiğine göre)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "AP Calculus (Matematik A-Level eşdeğeri; AB/BC ayrımı UNVERIFIED) + 2 ilgili AP"
+      ],
+      "core_engineering": [
+        "AP Calculus (Matematik) + AP Physics/Chemistry (mühendislik dalına göre) + 1 ek AP"
+      ],
+      "design_3d_modeling": [
+        "Belirli zorunlu AP dersi yok (max 2 Sanat/Tasarım); Architecture BA/KK13 için dijital portfolyo zorunlu"
+      ],
+      "biomedical_bioeng": [
+        "Biomedical Eng: AP Calculus + fen AP | Biomedical Science: 2 fen AP"
+      ],
+      "molecular_compbio": [
+        "Biochemistry: AP Chemistry + 2. fen | Biological Sciences: AP Biology + 2. fen | Chemistry: AP Chemistry | Physics: AP Calculus + AP Physics | Maths: AP Calculus (5)"
+      ],
+      "medicine_health": [
+        "Medicine A100: AP Chemistry veya AP Biology + 2. fen AP (AAA dengi 5,5,5) + UCAT | Dentistry A200: AP Chemistry + AP Biology (5,5) + 3. AP + UCAT | Pharmacy: AP Chemistry + 2. fen"
+      ],
+      "econ_business_finance": [
+        "Economics BSc / Econ with Finance / Financial Maths: AP Calculus dahil | Accounting & FM / Business Mgmt: zorunlu tekil AP dersi yok"
+      ],
+      "law_ir_politics": [
+        "Zorunlu tekil AP dersi yok (3 akademik AP; LNAT gerekmez)"
+      ],
+      "psychology_cogsci": [
+        "Psychology BSc: 1 fen AP dahil (3 AP)"
+      ],
+      "humanities_arts_media": [
+        "Music BMus: AP Music Theory veya Grade 8 sınavı | Journalism/Digital Media/History/English: zorunlu tekil AP dersi yok"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar",
+      "AP Research"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "ABD/AP sayfasında (sheffield.ac.uk/international/entry-requirements/usa) AP sınavları, College Board onaylı AP dersleri, üniversite akreditasyonlu Honors dersleri veya min 3 kredilik/1 dönemlik College/Dual Enrollment dersleri (11.–12. sınıf) A-Level eşdeğeri olarak kabul edilir. 'AP Seminar and AP Research are not accepted as A Level equivalent' ifadesiyle açıkça hariç tutulmuştur. AP'ler 1. sınıf ders muafiyeti yerine giriş koşulu için değerlendirilir; 2 yıllık ABD Associate's Degree (GPA 3.0+, 60 kredi) 1. veya 2. yıla doğrudan giriş için değerlendirilebilir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "ABD/AP giriş sayfasında SAT veya ACT zorunlu tutulmamakta ve AP sınavlarının yerine sayıldığı belirtilmemektedir (kabul ölçütü GPA 3.0+ ve 3 AP / AP dersleri / College Classes).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "UCAT (Medicine MBChB A100)",
+        "modules_or_topics": "Sözel akıl yürütme, karar verme, nicel akıl yürütme (2700 ölçeği) + SJT (mülakatta 5 üzerinden puanlanır)",
+        "test_dates": "Başvuru yılında, 15 Ekim 2026 UCAS son tarihinden önce",
+        "applies_to_programs": "Medicine MBChB (A100). 2027 girişi min eşik 1800/2700; 2026-27 Overseas mülakat kesim puanı 2240/2700 (2025-26: 2070/2700)."
+      },
+      {
+        "exam_name": "UCAT (Dental Surgery BDS A200)",
+        "modules_or_topics": "Bilişsel bileşenlerde ortalama/üstü puan + SJT'de MUTLAKA Band 1 veya Band 2 (Band 3 ve 4 otomatik elenir!)",
+        "test_dates": "Başvuru yılında, 15 Ekim 2026 UCAS son tarihinden önce",
+        "applies_to_programs": "Dental Surgery BDS (A200). Kısa liste davetleri Ocak, teklifler Mart sonunda açıklanır."
+      }
+    ],
+    "interview_required": "Medicine MBChB (A100): Home adaylar yüz yüze MMI (8 istasyon); ULUSLARARASI adaylar ÇEVRİMİÇİ PANEL MÜLAKAT. Dental Surgery BDS (A200): TÜM seçim günleri (15 dk yarı yapılandırılmış panel mülakat + kişilerarası beceri testi) YALNIZCA KAMPÜSTE yüz yüzedir (çevrimiçi seçenek YOKTUR). Law LLB (LNAT YOK), Economics/PPE (TMUA/TSA YOK) ve Architecture BA için resmî mülakat zorunlu değildir."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Resmî tablo (sheffield.ac.uk/undergraduate/apply/english-language; IELTS Online & One Skill Retake KABUL EDİLİR; TOEFL MyBest & PTE Academic Online kabul edilmez; geçerlilik max 2 yıl): (1) Standard (çoğu mühendislik, CS, mimarlık, ekonomi, işletme, psikoloji, siyaset): IELTS 6.5 (her alt 6.0) | TOEFL iBT yeni (Ocak 2026+) 4.5 (L/S 4.5, R/W 4.0) / eski 88 (L19, R20, S22, W19) | Cambridge C1 Advanced 176 (alt 169) | PTE 61 (alt 56) | LanguageCert Academic 70 (alt 65). (2) Good (Dentistry, Pharmacy, Orthoptics, Law LLB, History, English Literature): IELTS 7.0 (her alt 6.5) | TOEFL yeni 5.0 (L 5.0, diğerleri 4.5) / eski 95 (L21, R22, S23, W22) | Cambridge 185 (alt 176) | PTE 67 (alt 61) | LanguageCert 75 (alt 70). (3) Advanced (Medicine A100, Journalism Studies BA): IELTS 7.5 (her alt 7.0) | TOEFL yeni 5.5 (alt 5.0) / eski 103 (L22, R24, S25, W24) | Cambridge 191 (alt 185) | PTE 72 (alt 67) | LanguageCert 80 (alt 75). (4) Proficiency (Speech & Language Therapy BMedSci): IELTS 8.0 (her alt 7.5) | TOEFL yeni 6.0 (alt 5.5) / eski 110 (L24, R26, S27, W26) | Cambridge C2 200 (alt 191) | PTE 76 (alt 72) | LanguageCert 85 (alt 80).",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Türkiye ülke sayfası açıkça 'All applicants are required to have an internationally recognised English language qualification such as IELTS' ifadesini kullanır; İngilizce eğitim veren özel Türk liseleri otomatik muafiyet SAĞLAMAZ (ABD Lise Diploması 12. sınıf İngilizce muafiyeti YALNIZ ABD içinde tamamlanan diplomalar içindir). Not: Türkiye sayfasındaki eski 'minimum IELTS 6.0' ifadesine karşılık merkezî lisans tablosu ve tüm 2027 ders sayfalarında Standard eşik IELTS 6.5 (alt 6.0) olarak uygulanmaktadır."
+  },
+  "application_process": {
+    "portal": "UCAS (ucas.com) — tüm lisans programları için tek merkezî portal (en fazla 5 tercih; Tıp/Diş Hekimliği max 4).",
+    "deadlines": [
+      {
+        "round": "Medicine (A100) ve Dentistry (A200) — 2027 girişi",
+        "date": "15 Ekim 2026 18:00 UK",
+        "note": "Geç başvuru kabul edilmez; UCAT önceden tamamlanmış olmalıdır."
+      },
+      {
+        "round": "Diğer tüm lisans programları (Equal Consideration)",
+        "date": "13 Ocak 2027 18:00 UK",
+        "note": "UCAS 2027 resmî eşit değerlendirme son tarihi."
+      },
+      {
+        "round": "International Undergraduate Scholarship (£2,500/yıl)",
+        "date": "2 Haziran 2027 16:00 UK",
+        "note": "Sheffield'ı Firm veya Insurance tercih olarak seçme son tarihi (ayrı başvuru formu yok)."
+      }
+    ],
+    "reference_letters_count": "1 UCAS akademik referans (okul/danışman tarafından yüklenir)",
+    "essays_or_personal_statement": "UCAS Personal Statement (2027 döngüsü yapılandırılmış 3 soru formatı; Tıp ve Diş Hekimliği'nde ilk UCAT/akademik ön elemede okunmaz, mülakat/seçim aşamasında dikkate alınır).",
+    "portfolio_or_maker_supplement": "Architecture BA (K100) ve Architecture and Landscape BA (KK13): UCAS başvurusu sonrası davet edilen adaylardan 4 hafta içinde dijital portfolyo (max 6 MB, ZIP/RAR yasak, kapak sayfasında ad + UCAS ID) istenir.",
+    "required_documents_checklist": [
+      "UCAS çevrimiçi başvurusu + Personal Statement + 1 akademik referans",
+      "MEB e-Okul onaylı Türk Lise Diploması / ara transkript (12. sınıf tahmini veya final ortalamaları; varsa resmî İngilizce tercüme)",
+      "AP / ABD müfredatı kullanılıyorsa: GPA 3.0+ transkript ve College Board AP sınav skorları / öngörülen AP'ler (AP Seminar/Research hariç)",
+      "Geçerli uluslararası İngilizce sınav skoru (IELTS Academic / UKVI / Online / One Skill Retake, TOEFL iBT, Cambridge, PTE veya LanguageCert)",
+      "Medicine (A100) / Dentistry (A200): UCAT sonuçları (15 Ekim öncesi)",
+      "Architecture (K100 / KK13): Davet sonrası 4 hafta içinde ≤6 MB dijital portfolyo",
+      "Music (W302): Grade 8 Practical/Performance belgesi (ABB rotası için)",
+      "Vize (CAS) aşaması: Pasaport, 1 yıllık öğrenim ücreti + £10,827 (9 ay × £1,203) geçim fonunun 28 gün ardışık banka kanıtı (T.C. vatandaşları differential evidence kapsamında değildir!)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026/27 yeni uluslararası lisans harçları: standart £25,000–£32,100/yıl | Medicine £47,575/yıl | Dentistry £50,925/yıl. 2027/28 yeni uluslararası lisans harçları: standart £27,650–£34,670/yıl | Medicine £51,380/yıl | Dentistry £55,000/yıl. SABİT ÜCRET GARANTİSİ (Fixed Fee Guarantee): İlk yılda ödenen ücret aynı programda devam edildiği sürece mezuniyete kadar değişmez! Year Abroad: %15; Placement Year: 2026/27 başlayanlarda %13,33 (bazı Kimya/MBB MBiol istisnaları %20), 2027/28 başlayan tüm öğrencilerde %20.",
+    "annual_tuition_eu": "Brexit sonrası AB/EEA vatandaşları da uluslararası (overseas) harç tarifesine tabidir (settled/pre-settled statüsü yoksa). Home (UK) 2027/28 standart ücret: £10,050/yıl.",
+    "estimated_annual_living_cost": "Sheffield İngiltere'nin en uygun maliyetli Russell Group şehirlerinden biridir. Resmî aylık yaşam gideri tablosu (sheffield.ac.uk/money-matters/living-costs — kira HARİÇ): market £155, ulaşım £73, sosyalleşme £60, dışarıda yemek/paket £45, giyim/alışveriş £33, telefon £15, abonelikler £14 (toplam ~£395/ay kira hariç). Üniversite yurtları (faturalar/internet/sigorta dahil) yaklaşık £151–£240+/hafta (42 haftalık lisans kontratında ~£6,340–£10,080/yıl). KONUT GARANTİSİ: Zamanında başvuran (ör. 2026/27 döngüsü son tarih 3 Eylül 2026) tüm tam zamanlı 1. sınıf ve devam eden uluslararası öğrencilere üniversite yurdu GARANTİ edilir!",
+    "visa_blocked_account_or_proof": "UK Student Visa (gov.uk/student-visa/money — 30 Kasım 2026 itibarıyla güncel Londra dışı resmî tutar): £1,203/ay × 9 ay = £10,827 + CAS'ta görünen 1 yıllık öğrenim ücreti (11 Kasım 2025–29 Kasım 2026 arası eski tutar £1,171/ay idi). Tutar başvuru tarihinden en fazla 31 gün önce sona eren ardışık 28 gün boyunca hesapta bulunmalıdır. Türkiye 'differential evidence' ülkesi değildir.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "International Undergraduate Scholarship 2027 (Otomatik)",
+        "coverage": "£2,500/yıl öğrenim ücreti indirimi (4 yıllık programlarda max £10,000)",
+        "criteria": "Self-funded overseas öğrenci; ayrı başvuru formu YOK. Yenileme için her yıl min 120 kredi ve %60 ağırlıklı ortalama (wmg). HARİÇ: Medicine (A100/A101), Dentistry (A200), MArch (PGT sayılır), PGCE, staj/yurt dışı yılları ve non-USIC foundation öğrencileri.",
+        "deadline": "Sheffield'ı 2 Haziran 2027 saat 16:00 UK öncesi Firm veya Insurance choice olarak seçmek"
+      },
+      {
+        "name": "2026/2027 %50 Merit Bursu Notu",
+        "coverage": "YOK — Güncel resmî 2027 lisans bursları sayfasında genel uluslararası %50 Merit Bursu listelenmemektedir.",
+        "criteria": "Listelenen diğer yüksek tutarlı burslar yalnızca belirli partner okul/ağlara (NCUK, SABIS, GEMS, ESF, Oxbridge Tutorial College, IDA) özeldir.",
+        "deadline": "UNVERIFIED (genel açık %50 burs mevcut değildir)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Mimarlıkta (ARB/RIBA Part 2) MArch lisansüstü (PGT) statüsündedir ve lisans burslarına dahil değildir. USIC International Foundation Year mezunları Sheffield lisanslarına garantili geçiş ve uygunsa £2,500/yıl bursa erişim sağlayabilir.",
+  "fit_by_field": {
+    "cs_software": "Güçlü ve geniş yelpaze: BCS akreditasyonlu Computer Science (G402), AI (GG74), Software Engineering (G600), ayrıca Computer Systems Eng (H130) ve Data Science (I2L9); tümü IELTS 6.5/6.0 ve sabit ücret garantili.",
+    "core_engineering": "Sheffield'ın en güçlü omurgası (AMRC £54M havacılık kompozit tesisi dahil): Aerospace (H402, RAeS/IMechE/IET/IOM3), Mechanical (H302), EEE (H628), Civil (H202), Materials (JH51), Chemical (H810), Mechatronic & Robotic (H361) ve General Eng (H103).",
+    "design_3d_modeling": "Çok güçlü: RIBA Part 1 + ARB akreditasyonlu Architecture BA (K100, dijital portfolyo ≤6 MB) ve Architecture & Landscape BA (KK13), Landscape Architecture BA (K3K4, LI) ve Urban Planning MPlan(UG) (K400).",
+    "biomedical_bioeng": "Sağlam: Biomedical Engineering BEng (H673, IET) ve RSB akreditasyonlu Biomedical Science BSc (B900).",
+    "molecular_compbio": "Güçlü temel bilimler: Biochemistry (C700), Biological Sciences (C100), Chemistry / Medicinal Chemistry (RSC), Physics (IOP) ve Mathematics (G100). (2027 kataloğunda ayrı BSc Genetics / Molecular Biology yoktur.)",
+    "medicine_health": "Çok seçici: Medicine MBChB (A100, 18 uluslararası yer, 15 Ekim, UCAT, çevrimiçi panel mülakat, IELTS 7.5, £51,380/yıl) ve Dentistry BDS (A200, UCAT SJT Band 1–2, kampüste yüz yüze mülakat zorunlu, IELTS 7.0, £55,000/yıl); ayrıca MPharm Pharmacy (GPhC, £27k–34k bandı), Orthoptics ve Speech & Language Therapy (IELTS 8.0!).",
+    "econ_business_finance": "Çok güçlü ve erişilebilir (TMUA yok!): Economics BSc (L101), Economics with Finance (L1N3), Financial Maths (GN13) ve Triple Crown (AACSB/AMBA/EQUIS) işletme okulunda Accounting & FM (N420) ile Business Management (N200).",
+    "law_ir_politics": "LNAT'SIZ RUSSEL GROUP HUKUK! Law LLB (M100) ve European/International LLB (M120) BSB tanınırlığına sahiptir ve LNAT istemez (IELTS 7.0/6.5). Ayrıca Politics & IR (L201) ve TSA'sız PPE (L200) mevcuttur.",
+    "psychology_cogsci": "Güçlü: BPS akreditasyonlu Psychology BSc (C800, IELTS 6.5) ve Education & Psychology BSc (C812). (2027'de ayrı BSc Neuroscience başlığı yoktur.)",
+    "humanities_arts_media": "NCTJ/PPA akreditasyonlu Journalism Studies BA (P500, IELTS 7.5!), Digital Media & Society (L391), Music BMus (W302), History (V100, IELTS 7.0) ve English Literature (Q306, IELTS 7.0); Sheffield Library & Information Management alanında QS Subject 2026 #1 dünyadır."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS World University Rankings 2026 #92 (#15 UK) → QS 2027 #82 (#14 UK) ile güçlü yükseliş; QS Sustainability 2027 #29 dünya",
+      "MEB e-Okul onaylı Türk Lise Diploması'nı DOĞRUDAN kabul ediyor (A*AA=%88, AAA=%85, AAB=%80, ABB=%75, BBB=%72) — Foundation zorunlu değil!",
+      "LNAT YOK (Law LLB M100/M120), TMUA/TSA YOK (Economics/PPE) — ek giriş sınavı yükü olmadan Russell Group kabulü",
+      "Fixed Fee Guarantee: 1. yıl uluslararası ücret tüm lisans süresi boyunca sabit kalır",
+      "Otomatik £2,500/yıl International Undergraduate Scholarship (max £10,000; 2 Haziran 2027 Firm/Insurance; Med/Dent hariç)",
+      "İngiltere'nin en ekonomik büyük Russell Group şehirlerinden biri + zamanında başvuran uluslararası öğrencilere KONUT GARANTİSİ (devam eden yıllar dahil!)",
+      "IELTS Online ve IELTS One Skill Retake + Ocak 2026 sonrası yeni TOEFL iBT (1–6 ölçeği) resmen kabul ediliyor",
+      "Medicine (A100) uluslararası mülakatları çevrimiçi panel formatında yapılıyor (seyahat gerektirmez)"
+    ],
+    "risks_and_traps": [
+      "Genel %50 International Undergraduate Merit Scholarship artık sunulmuyor; ana burs otomatik £2,500/yıl indirimle sınırlıdır (Tıp/Diş/MArch hariç)",
+      "2027/28 harç artışı: standart uluslararası ücret aralığı 2026/27 £25,000–£32,100 iken 2027/28'de £27,650–£34,670'e (Medicine £47,575 → £51,380; Dentistry £50,925 → £55,000) yükseldi",
+      "Dentistry (A200) TUZAĞI: Çevrimiçi mülakat YOKTUR; tüm seçim günleri kampüste yüz yüze yapılır ve SJT Band 3–4 doğrudan elenir!",
+      "Medicine (A100) çok dar uluslararası kota (18 yer / 291 toplam; 2026-27 Overseas UCAT kesimi 2240/2700) ve IELTS 7.5 (alt 7.0) eşiği",
+      "Journalism Studies BA (P500) için IELTS 7.5 (alt 7.0) ve Speech & Language Therapy BMedSci (B621) için IELTS 8.0 (alt 7.5) gibi yüksek dil eşikleri",
+      "İngilizce eğitim veren özel Türk liseleri otomatik İngilizce muafiyeti sağlamaz",
+      "AP Seminar ve AP Research, A-Level eşdeğeri olarak kabul EDİLMEZ",
+      "Architecture BA/KK13 dijital portfolyo sınırı sıkıdır (davetten itibaren 4 hafta, max 6 MB, ZIP/RAR yasak)"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Sheffield hedefleyen adaylar için L11–L12 stratejisi: (1) Sheffield, MEB e-Okul onaylı Türk Lise Diploması'nı 12. sınıf final notlarıyla doğrudan kabul ettiğinden (%88 A*AA, %85 AAA, %80 AAB, %75 ABB) yüksek 12. sınıf ortalaması tek başına güçlü bir anahtardır; AP rotası kullanılacaksa en az 3 akademik AP (5=A, 4=B, 3=C; AP Seminar/Research hariç) alınmalıdır. (2) Mühendislik, CS/AI, Fizik, Matematik, Ekonomi BSc ve Biyomedikal için L11–L12'de güçlü Matematik (AP Calculus önerilir) ve ilgili fen derslerini (Fizik/Kimya/Biyoloji) koruyun; Medicine/Dentistry için Kimya + Biyoloji ve yaz döneminde UCAT (SJT Band 1–2 hedefiyle!) kritik olup 15 Ekim son tarihine dikkat edin. (3) Architecture BA hedefliyorsanız L11'den itibaren farklı tekniklerden oluşan (çizim, boya, 3B model, grafik) bir dijital portfolyo arşivi oluşturun (≤6 MB). (4) Law LLB (LNAT yok), PPE (TSA yok) veya Economics için güçlü İngilizce ve analitik yazma yeterlidir. (5) İngilizce eğitim veren özel Türk liseleri muafiyet sağlamadığından L11 sonu/L12 başında IELTS Academic (çoğu bölüm için 6.5/6.0; Law/Dentistry/Pharmacy/History/English 7.0/6.5; Medicine/Journalism 7.5/7.0) veya yeni TOEFL iBT (4.5–5.5) skorunu tamamlayın. (6) Otomatik £2,500/yıl bursu kaçırmamak için Firm/Insurance seçimini 2 Haziran 2027 16:00 UK öncesinde yapın."
+  },
+  "verification_gaps": [
+    "tools.sheffield.ac.uk/fees/ug/ departman bazlı ücret arama aracı bu ortamda SSL sertifika doğrulama hatası (unable to get local issuer certificate) verdiği için 2027/28 kesin bölüm bazlı ücretler (yalnız resmi aralık £27,650–£34,670 ile Medicine £51,380 ve Dentistry £55,000 doğrulandı) tek tek teyit edilememiştir.",
+    "AP Calculus AB ile AP Calculus BC arasında Sheffield'ın matematik şartı açısından bir ayrım yapıp yapmadığı sheffield.ac.uk/international/entry-requirements/usa sayfasında açıkça belirtilmemiştir (yalnız '3 AP exams in relevant subjects; 5=A, 4=B, 3=C' yazmaktadır).",
+    "Dental Surgery BDS (A200) için 2027 girişi kesin uluslararası kontenjan sayısı ve tarihsel Overseas UCAT kesim puanı resmî 2027 seçim sayfasında yayımlanmamıştır (yalnız ~1.250 başvuru / ~71 toplam kontenjan ve SJT Band 1–2 şartı doğrulanmıştır).",
+    "QS World University Rankings by Subject 2026'daki spesifik sayısal sıralamalar (Library & Information Management #1 dışında Architecture, Mechanical Eng, Psychology vb.) resmî sheffield.ac.uk haber URL'si üzerinden değil arama özetleri üzerinden görülmüştür; topuniversities.com üzerinden teyit önerilir.",
+    "Urban Planning MPlan(UG) (K400) 2027 ders sayfası metninde RICS ve Institute of Town Planners (India) akreditasyonları doğrulanmış, ancak RTPI adı sayfa metninde yakalanamamıştır.",
+    "Türkiye ülke sayfasında genel metin 'IELTS 6.0 or equivalent' derken merkezî lisans tablosu ve tüm 2027 ders sayfaları 'Standard = IELTS 6.5 (alt 6.0)' eşiği uygulamaktadır; adaylar 2027 ders sayfası eşiğini esas almalıdır.",
+    "Architecture BA dijital portfolyo kılavuzu (≤6 MB, 4 hafta, ZIP/RAR yok) arama sonuçlarındaki resmî sheffield.ac.uk yönlendirmelerinden okunmuş olup güncel canlı URL yolu bu oturumda 404 döndüğü için doğrudan URL listesine eklenmemiştir.",
+    "USIC (usic.sheffield.ac.uk) sayfası bot koruması (HTTP 403) nedeniyle doğrudan okunamamış; USIC bilgisi sheffield.ac.uk/international/entry-requirements/turkey üzerinden doğrulanmıştır."
+  ],
+  "source_urls": [
+    "https://sheffield.ac.uk/about/rankings",
+    "https://sheffield.ac.uk/news/university-sheffield-marks-year-success-global-and-national-rankings",
+    "https://sheffield.ac.uk/international/entry-requirements",
+    "https://sheffield.ac.uk/international/entry-requirements/turkey",
+    "https://sheffield.ac.uk/international/entry-requirements/usa",
+    "https://sheffield.ac.uk/international/entry-requirements/english-language-requirements",
+    "https://sheffield.ac.uk/undergraduate/apply/requirements",
+    "https://sheffield.ac.uk/undergraduate/apply/english-language",
+    "https://sheffield.ac.uk/undergraduate/courses/2027",
+    "https://sheffield.ac.uk/new-students/tuition-fees",
+    "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas",
+    "https://sheffield.ac.uk/undergraduate/fees-funding/tuition-fees-2027",
+    "https://sheffield.ac.uk/international/fees-and-funding/tuition-fees",
+    "https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate",
+    "https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027",
+    "https://sheffield.ac.uk/money-matters/living-costs",
+    "https://sheffield.ac.uk/accommodation",
+    "https://sheffield.ac.uk/accommodation/guarantee",
+    "https://sheffield.ac.uk/smph/undergraduate/medicine-admissions",
+    "https://sheffield.ac.uk/dentalschool/undergraduate/dental-surgery-admissions-and-selection-process-2027",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/medicine-mbchb",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/dental-surgery-bds",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/pharmacy-mpharm",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-artificial-intelligence-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-software-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/aerospace-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mechanical-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/electrical-and-electronic-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/civil-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/materials-science-and-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/chemical-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/mechatronic-and-robotic-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/architecture-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/architecture-and-landscape-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/landscape-architecture-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/urban-planning-mplanug",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-engineering-beng",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biomedical-science-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biochemistry-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/biological-sciences-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/economics-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/accounting-and-financial-management-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/business-management-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/law-llb",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-international-relations-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/psychology-bsc",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/journalism-studies-ba",
+    "https://sheffield.ac.uk/undergraduate/courses/2027/music-bmus",
+    "https://www.gov.uk/student-visa/money",
+    "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+    "https://www.ucat.ac.uk/"
+  ],
+  "verified_date": "2026-12-21"
+}

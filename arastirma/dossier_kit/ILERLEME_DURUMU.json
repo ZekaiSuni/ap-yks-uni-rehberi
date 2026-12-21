@@ -1274,7 +1274,7 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "southampton.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "core_engineering",
         "cs_software",
@@ -1283,8 +1283,8 @@
         "econ_business_finance",
         "law_ir_politics"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #87): Havacılık/EE/CS, Tıp (UCAT), Hukuk & Türk diploması/AP"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #87 (dizin). 38 program (10/10 alan), 62 resmî URL, 8 doğrulama boşluğu. Türk lise diploması tek başına yetersiz: Foundation (%80) veya AP rotası (3 AP: AAA=5,5,5, AAB=5,5,4, ABB=5,4,4; veya 2 AP+SAT 1350). Tıp BM5 (UCAT, 15 Eki, yüz yüze Selection Day, IELTS 7.0/7.0, £35.9k/£64.9k); Hukuk LLB'de LNAT yok. 2027/28 harç: £26.800–£34.100 (Tıp klinik £64.900). 75th Anniversary bursunda Türkiye YOK; Physics £5k/yıl ve Adult Nursing £5k/yıl açık. 1 Tem öncesi yurt garantisi."
     },
     {
       "order": 75,
@@ -1293,7 +1293,7 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "sheffield.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "core_engineering",
         "design_3d_modeling",
@@ -1302,8 +1302,8 @@
         "medicine_health",
         "law_ir_politics"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #92): Mimarlık, Makine/Havacılık/Biyomüh., Tıp (UCAT) & burslar"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #92 (QS 2027 #82; Library #1). 46 program (10/10 alan), 52 canlı URL, 8 doğrulama boşluğu. MEB e-Okul Türk diploması %72–88 ile doğrudan kabul (veya USIC Foundation); AP rotası GPA 3.0+ ve 3 ilgili AP (AP Seminar/Research hariç). Tıp MBChB (18 ulus., UCAT min 1800, 2026 kesim 2240, çevrimiçi MMI, IELTS 7.5/7.0); Diş BDS (SJT Band 1–2, yüz yüze); Hukuk LLB'de LNAT yok; Mimarlık RIBA/ARB (<=6 MB portfolyo). 2027/28 sabit harç: £27.650–£34.670 (Tıp £51.380, Diş £55.000). Otomatik £2.500/yıl burs (%50 Merit kaldırıldı)."
     },
     {
       "order": 76,
@@ -1312,7 +1312,7 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "nottingham.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "core_engineering",
@@ -1321,8 +1321,8 @@
         "law_ir_politics",
         "psychology_cogsci"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #97): Eczacılık/Tıp (UCAT), Mimarlık/Müh., Hukuk & Ekonomi"
+      "verified_date": "2026-12-21",
+      "notes": "UK 18/18 tamamlandı! 44 program (10/10 alan; QS 2026 genel UNVERIFIED, QS 2027 =#97, Pharmacy UK #4). 40 canlı URL, 8 doğrulama boşluğu. Türk Devlet Lisesi çoğunlukla Kaplan Foundation; belirli okullarda >=%75 doğrudan giriş veya 3 AP (5,5,5–4,4,4); Türkiye Contextual Offer uygun! Tıp BMBS (~20 ulus., UCAT VR 2x, SJT Band 4 ret, 15 Eki, £48.900); Eczacılık MPharm (MMI, £33.500); Hukuk LLB'de LNAT yok (IELTS 6.5/6.5). Mimarlık RIBA (16 görsel, CAD yasak). 2027/28 harç: £26.200–£34.800 (Vet £43.100, Tıp £48.900). Int. UG Excellence £5.000 (1. yıl)."
     },
     {
       "order": 77,

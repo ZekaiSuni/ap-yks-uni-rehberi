@@ -1,0 +1,830 @@
+{
+  "id": "uk_southampton",
+  "university_name": "University of Southampton",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "southampton.ac.uk",
+  "academic_year_checked": "2027-2028 girişi (güncel canlı ders sayfaları 'For Academic year 202728', 2026-2027 konaklama ücretleri ve 30 Kasım 2026 sonrası Birleşik Krallık Öğrenci Vizesi geçim eşikleriyle)",
+  "qs_2026_overall": "#87 dünya (QS World University Rankings 2026 — arama özetleri üzerinden teyitli; resmî southampton.ac.uk/about/rankings-reputation sayfası güncel olarak QS Europe 2026 #33 / UK #17 ve TIME 2026 #52 dünya sıralamalarını göstermekte, doğrudan genel QS 2026 sayısını içermemektedir)",
+  "qs_2026_engineering_or_subject": "Resmî southampton.ac.uk/about/rankings-reputation ve 28 Ocak 2026 tarihli resmî haber sayfası üzerinden doğrulanan sıralamalar: QS World University Rankings: Europe 2026 #33 (UK #17); QS World Rankings for Sustainability 2026 UK #9; TIME World's Top Universities 2026 #52 dünya / UK #8 (Ocak 2026 haberinde ilk yayım #39 / UK #7); THE World University Rankings 2026 #129 (UK #15); Complete University Guide 2027 UK #15; Guardian University Guide 2027 UK #18; The Times & Sunday Times Good University Guide 2027 UK #18; REF 2021 araştırmaların %92'si dünya lideri veya uluslararası mükemmel. Bireysel QS Subject 2026 tam sıra numaraları (Nursing, Engineering, Medicine, Psychology, Law vb.) resmî sayfada yer almadığından ve topuniversities.com doğrudan çekilemediğinden UNVERIFIED olarak kaydedilmiştir.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "BSc Computer Science",
+      "ucas_or_program_code": "G400",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (Mathematics minimum B dahil; General Studies ve Critical Thinking hariç)",
+        "IB: 34 puan (HL 17; Math AA veya AI HL 5; AA tercih edilir)",
+        "AP denkliği (ABD sayfası): 3 AP 5,5,4 veya 2 AP 5,5 + SAT 1300–1350 / ACT 27–29 (Matematik şartı SAT/ACT ile karşılanamaz; AP Calculus gerekir)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,000/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/computer-science-degree-bsc"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BEng Artificial Intelligence",
+      "ucas_or_program_code": "I400",
+      "degree_type": "B.Eng.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (Mathematics minimum B dahil; ayrıca 4 yıllık MEng I401 mevcuttur)",
+        "IB: 34 puan (HL 17; Math AA veya AI HL 5; AA tercih edilir)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,000/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/artificial-intelligence-degree-beng"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BEng Software Engineering",
+      "ucas_or_program_code": "G4G6",
+      "degree_type": "B.Eng.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (Mathematics minimum B dahil)",
+        "Matematik şartı yoksa Engineering/Physics/Mathematics Foundation Year üzerinden ilerlenebilir",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,000/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/software-engineering-degree-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Aeronautics and Astronautics",
+      "ucas_or_program_code": "H422",
+      "degree_type": "B.Eng.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: A*AA (Mathematics minimum A ve Physics minimum A; Physics practical endorsement pass)",
+        "AP denkliği (ABD sayfası): 3 AP 5,5,5 (Matematik ve Fizik şartı AP ile karşılanmalıdır; SAT/ACT ders şartı yerine geçmez)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/aeronautics-astronautics-degree-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "MEng Mechanical Engineering",
+      "ucas_or_program_code": "H301",
+      "degree_type": "M.Eng.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: A*AA (Mathematics minimum A ve Physics minimum A; Physics practical endorsement pass)",
+        "AP denkliği: 3 AP 5,5,5 (Matematik ve Fizik AP şart); ayrıca 3 yıllık BEng versiyonu da mevcuttur",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/mechanical-engineering-degree-meng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Electrical and Electronic Engineering",
+      "ucas_or_program_code": "H600",
+      "degree_type": "B.Eng.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA (Mathematics ve Physics, Further Mathematics, Electronics veya Computer Science'tan biri dahil)",
+        "AP denkliği: 3 AP 5,5,5 (veya 2 AP 5,5 + ACT 29 / SAT 1350; ders şartları AP ile karşılanmalıdır)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/electrical-electronic-engineering-degree-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Civil Engineering",
+      "ucas_or_program_code": "H200",
+      "degree_type": "B.Eng.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA (Mathematics dahil)",
+        "IB: 36 puan (HL 18; Math AA veya AI HL 6; AA tercih edilir)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/civil-engineering-degree-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Maritime Engineering (Ship Science)",
+      "ucas_or_program_code": "J640",
+      "degree_type": "B.Eng.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (Mathematics minimum A ve Physics, Chemistry veya Further Mathematics'ten biri)",
+        "IB: 34 puan (HL 17; Physics/Chemistry HL 5 ve Math HL 6)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/maritime-engineering-degree-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Acoustical Engineering",
+      "ucas_or_program_code": "HH72",
+      "degree_type": "B.Eng.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (Mathematics ve kabul edilen bir fen dersi: Physics, Chemistry, Biology, Further Maths vb.)",
+        "Institute of Sound and Vibration Research (ISVR) bünyesinde yürütülür",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/acoustical-engineering-degree-beng"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "MEng Civil Engineering with Architectural Design",
+      "ucas_or_program_code": "HK21",
+      "degree_type": "M.Eng.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: A*AA (Southampton'da bağımsız BA/BArch Architecture lisansı yoktur; mimari tasarım mühendislik çatısı altında bu 4 yıllık MEng programında sunulur)",
+        "Sayfadaki tam ders şartı alt satırları ve IELTS bandı otomatik ayrıştırmada eksik göründüğü için başvuruda resmî Course Description Document üzerinden teyit edilmelidir (UNVERIFIED)",
+        "2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/civil-engineering-architectural-design-degree-meng"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "BA Graphic Communication",
+      "ucas_or_program_code": "W211",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Winchester School of Art kampüsü — Tipik A-level teklifi: BBC (veya eşdeğer uluslararası nitelik)",
+        "PORTFOLYO ZORUNLU: Başvuru sonrası / teklif aşamasında istenir",
+        "İngilizce: Band A — IELTS Academic 6.0 (her alt 5.5); 2027/28 uluslararası harç: £33,000/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/graphic-communication-degree-ba"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "BA Fashion Design",
+      "ucas_or_program_code": "FD23",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Winchester School of Art kampüsü — Tipik A-level teklifi: BBC",
+        "PORTFOLYO ZORUNLU",
+        "İngilizce: Band A — IELTS Academic 6.0 (her alt 5.5); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/fashion-design-degree-ba"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "BA Games Design and Art",
+      "ucas_or_program_code": "1L6F",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Winchester School of Art kampüsü — Tipik A-level teklifi: BBC",
+        "PORTFOLYO ZORUNLU (oyun tasarımı, dijital sanat, AR/VR, 3B/interaktif medya odaklı)",
+        "İngilizce: Band A — IELTS Academic 6.0 (her alt 5.5); 2027/28 uluslararası harç: £33,000/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/games-design-art-degree-ba"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "BEng Biomedical Engineering",
+      "ucas_or_program_code": "BB95",
+      "degree_type": "B.Eng.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA (Mathematics ve Biology, Chemistry veya Physics'ten biri dahil)",
+        "IB: 36 puan (HL 18; Math HL 6 + Physics/Biology/Chemistry HL 6; Math AA tercih edilir)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,500/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/biomedical-engineering-degree-beng"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "BSc Biomedical Sciences",
+      "ucas_or_program_code": "B940",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB (Biology veya Chemistry ve bir ek fen dersi dahil)",
+        "IB: 32 puan (HL 16; Bio/Chem HL 5/6 + 1 fen dersi); RSB akreditasyonlu",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,900/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/biomedical-sciences-degree-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Biochemistry",
+      "ucas_or_program_code": "C700",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB (Chemistry ve bir ek fen dersi dahil; genetik/moleküler hastalık modülleri içerir)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,900/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/biochemistry-degree-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Biology",
+      "ucas_or_program_code": "C100",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB (Biology ve bir ek fen dersi dahil; Southampton'da bağımsız BSc Genetics yoktur, genetik bu program ile Biochemistry/Biomedical Sciences içinde seçilir)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,900/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/biology-degree-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Physics",
+      "ucas_or_program_code": "F300",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA–AAB (Physics minimum A ve Mathematics veya Further Mathematics minimum A)",
+        "Institute of Physics (IOP) akreditasyonlu; uluslararası öğrencilere açık £20,000'ye kadar Physics & Astronomy Achievement Scholarship (son tarih 13 Ocak 2027)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £34,100/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/physics-degree-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Chemistry",
+      "ucas_or_program_code": "F100",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (Chemistry ve varsa Practical exam pass dahil)",
+        "Royal Society of Chemistry (RSC) akreditasyonlu",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £34,100/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/chemistry-degree-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Mathematics",
+      "ucas_or_program_code": "G100",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA (veya AABB; Mathematics grade A dahil)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £29,800/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/mathematics-degree-bsc"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "BMBS Medicine (BM5)",
+      "ucas_or_program_code": "A100",
+      "degree_type": "BMBS",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA (Biology ve bir ek fen dersi dahil; practical pass gerekir; AAA altı eşdeğer/tarif kabul edilmez); IB: 36 puan (HL 18; Biology HL 6 + 1 fen HL 6)",
+        "UCAT ZORUNLU: Başvuru yılında ve 15 Ekim UCAS son tarihinden önce alınmalıdır (kesin taban puan önceden yayımlanmaz)",
+        "Mülakat / Selection Day: YÜZ YÜZE zorunludur (online mülakat alternatifi YOKTUR); bireysel mülakat (Personal Statement temelli) + gözlemlenen grup görevi; teklifler Selection Day performansına göre verilir, eşitlikte UCAT kullanılır",
+        "ULUSLARARASI HARÇ ŞOKU: 1–2. yıl (klinik öncesi) £35,900/yıl | 3–5. yıl (klinik yıllar) £64,900/yıl!",
+        "İngilizce: Band H — IELTS Academic 7.0 (her alt 7.0). Not: BM6 Widening Participation (A102) YALNIZ UK (Home) adaylarına açıktır, uluslararası adaylara KAPALIDIR."
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/medicine-bm5-degree-bmbs"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "BSc Nursing (Adult)",
+      "ucas_or_program_code": "B745",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: BBC",
+        "İngilizce: Band I — IELTS Academic 7.0 (Reading 7.0, Writing 6.5, Speaking 7.0, Listening 7.0)",
+        "2027/28 uluslararası harç: £26,800/yıl; Türkiye dahil uluslararası öğrencilere açık Global Talent in Adult Nursing Scholarship (£5,000/yıl × 3 yıl otomatik indirim)"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/nursing-adult-degree-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics",
+      "ucas_or_program_code": "L100",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (Mathematics dahil; General Studies, Use of Maths ve Critical Thinking hariç)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/economics-degree-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics and Finance",
+      "ucas_or_program_code": "L1NH",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (Mathematics dahil)",
+        "IB: 34 puan (HL 17; Math AA veya AI HL 5); FinLab / Bloomberg terminalleri erişimi",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/economics-finance-degree-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics with Data Science",
+      "ucas_or_program_code": "L115",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA (Mathematics dahil)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/economics-with-data-science-degree-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics and Actuarial Science",
+      "ucas_or_program_code": "L1N3",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAA (Mathematics dahil)",
+        "IB: 36 puan (HL 18; Math HL 6)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/economics-actuarial-science-degree-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Accounting and Finance",
+      "ucas_or_program_code": "N400",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB + GCSE Mathematics min grade 5/B ve English min 4/C (özel A-level Matematik zorunlu değildir)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/accounting-finance-degree-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Business Management",
+      "ucas_or_program_code": "N202",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB + GCSE Mathematics min grade 5/B ve English min 4/C",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/business-management-degree-bsc"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "LLB Law",
+      "ucas_or_program_code": "M100",
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (General Studies ve Critical Thinking hariç; GCSE English ve Maths min 4/C)",
+        "LNAT GEREKMEZ: Resmî sayfa açıkça 'LNAT is not required for our programmes.' ifadesini içerir",
+        "İngilizce: Band E — IELTS Academic 6.5 (her alt 6.5!); 2027/28 uluslararası harç: £28,400/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/law-degree-llb"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BSc Politics and International Relations",
+      "ucas_or_program_code": "L260",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB (GCSE English ve Maths min 4/C)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/politics-international-relations-degree-bsc"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "BSc Psychology",
+      "ucas_or_program_code": "C800",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: AAB (kabul edilen 1 fen dersi dahil: Biology, Chemistry, Physics, Maths, CS, Psychology, Statistics, Environmental Science, Geography, Geology); BPS akreditasyonlu",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,900/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/psychology-degree-bsc"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "BSc Neuroscience",
+      "ucas_or_program_code": "B141",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB (Biology veya Chemistry ve bir ek fen dersi dahil)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £33,900/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/neuroscience-degree-bsc"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Fine Art",
+      "ucas_or_program_code": "W190",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Winchester School of Art kampüsü — Tipik A-level teklifi: BBC; PORTFOLYO ZORUNLU (teklif sonrası talep edilir)",
+        "İngilizce: Band A — IELTS Academic 6.0 (her alt 5.5); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/fine-art-degree-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Film Studies",
+      "ucas_or_program_code": "P303",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: BBB",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £29,000/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/film-studies-degree-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Music",
+      "ucas_or_program_code": "W300",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB–BBB; mülakat/seçme değerlendirmesi mevcuttur (uzaktan çevrimiçi mülakat imkânı sağlanmaktadır)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/music-degree-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA History",
+      "ucas_or_program_code": "V100",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB (GCSE English ve Maths min 4/C)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/history-degree-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA English",
+      "ucas_or_program_code": "Q300",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB (GCSE English ve Maths min 4/C)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £27,500/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/english-degree-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Philosophy",
+      "ucas_or_program_code": "V500",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level teklifi: ABB (GCSE English ve Maths min 4/C)",
+        "İngilizce: Band C — IELTS Academic 6.5 (her alt 6.0); 2027/28 uluslararası harç: £28,300/yıl"
+      ],
+      "official_program_url": "https://www.southampton.ac.uk/courses/philosophy-degree-ba"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_AP_IB_Alevel_or_1yr_university",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_no_ap_ib_alevel_or_1yr_university",
+    "minimum_gpa_percent": "Foundation rotaları için en az %80 genel ortalama (Foundation Year for Engineering, Maths or Physics için ayrıca matematik ve fizik derslerinde en az %80). Doğrudan lisans için A-level eşdeğeri nitelik gerekir.",
+    "details": "Resmî Türkiye ülke sayfasına (southampton.ac.uk/international/entry-qualification-equivalencies/turkey) göre tek başına Türk Lise Diploması (Lise Bitirme Diplomasi) Southampton'da 3 yıllık lisans programlarına doğrudan kabul için yeterli DEĞİLDİR. Doğrudan lisans girişi için şu yollardan biri gerekir: (1) Lise Bitirme Diplomasi + Türkiye'de en az 1 yıl başarılı üniversite eğitimi, (2) UK A-levels, veya (3) Uluslararası tanınan nitelik (IB veya College Board AP sınavları). Bunlara sahip olmayan Türk adaylar için iki resmî hazırlık rotası tanımlıdır: (a) University of Southampton Foundation Year for Engineering, Maths or Physics — Lise Diploması min %80 genel, min %80 matematik ve fizik (19 mühendislik/matematik/fizik lisansına hazırlar); (b) OnCampus Undergraduate Foundation Programmes (Art & Design, Business/Economics/Finance/Management, Engineering & Physical Sciences, Humanities & Social Sciences, Life Sciences) — Lise Diploması min %80 genel."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_as_international_A_level_equivalent",
+    "min_ap_count": "3 AP sınavı (veya 2 AP + SAT/ACT kombinasyonu; ders şartları SAT/ACT ile karşılanamaz)",
+    "min_ap_scores": "5,5,5 (A*AA ve AAA) | 5,5,4 (AAB) | 5,4,4 (ABB) | 4,4,4 (BBB)",
+    "ap_calc_ab_accepted": "UNVERIFIED - Resmî ABD/AP sayfasında AP Calculus AB ile BC arasında açık bir yasak veya tercih satırı yer almamaktadır; ancak 'subject-specific requirements' (ör. Matematik) için ilgili AP sınavının alınması zorunludur ve SAT/ACT bu şartı yerine getiremez. Mühendislik (A*AA/AAA), CS ve Ekonomi için BC alınması ve Admissions teyidi önerilir.",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "AAB eşdeğeri (3 AP 5,5,4) + Matematik şartı (AP Calculus önerilir)"
+      ],
+      "core_engineering": [
+        "A*AA (Aero/Mech: 3 AP 5,5,5 — Matematik + Fizik şart) veya AAA (EEE/Civil: 3 AP 5,5,5) veya AAB (Maritime/Acoustical: 3 AP 5,5,4 — Matematik + Fen)"
+      ],
+      "design_3d_modeling": [
+        "WSA (Graphic/Fashion/Games): BBC eşdeğeri + portfolyo; MEng Civil & Architectural Design (HK21): A*AA eşdeğeri"
+      ],
+      "biomedical_bioeng": [
+        "BEng Biomedical Engineering: AAA (3 AP 5,5,5 — Matematik + Bio/Chem/Phys); BSc Biomedical Sciences: ABB (3 AP 5,4,4 — Bio/Chem + 1 fen)"
+      ],
+      "molecular_compbio": [
+        "Biochemistry/Biology: ABB (3 AP 5,4,4 — ilgili fen + 1 fen); Chemistry: AAB (3 AP 5,5,4 — Kimya); Physics: AAA–AAB (Fizik + Matematik); Mathematics: AAA (Matematik)"
+      ],
+      "medicine_health": [
+        "Medicine BM5 (A100): AAA eşdeğeri (3 AP 5,5,5 — Biyoloji + 1 ek fen; AAA altı eşdeğer kabul edilmez) + UCAT + yüz yüze Selection Day; Nursing Adult: BBC eşdeğeri"
+      ],
+      "econ_business_finance": [
+        "Economics / Econ & Finance: AAB (Matematik şart); Econ w/ Data Science / Actuarial: AAA (Matematik şart); Accounting & Finance / Business Management: AAB (GCSE Maths 5 dengi)"
+      ],
+      "law_ir_politics": [
+        "LLB Law: AAB (3 AP 5,5,4; özel ders şartı yok, LNAT yok); Politics & IR: ABB (3 AP 5,4,4)"
+      ],
+      "psychology_cogsci": [
+        "Psychology: AAB (1 kabul edilen fen dersi dahil); Neuroscience: ABB (Bio/Chem + 1 ek fen)"
+      ],
+      "humanities_arts_media": [
+        "Fine Art: BBC + portfolyo; Film Studies: BBB (3 AP 4,4,4); Music: ABB–BBB + mülakat; History/English/Philosophy: ABB (3 AP 5,4,4)"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "A-level düzeyinde General Studies ve Critical Thinking (ve Ekonomi bölümlerinde Use of Maths) hariç tutulur.",
+      "AP dersleri özelinde resmî dışlama listesi ABD sayfasında yayımlanmamıştır (UNVERIFIED)."
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED - Resmî southampton.ac.uk/international/entry-qualification-equivalencies/united-states sayfasında AP Seminar / AP Research (AP Capstone) için açık kabul veya red kuralı yayımlanmamıştır; kesin teyit için international@southampton.ac.uk adresine danışılmalıdır.",
+    "ap_credit_exemption_note": "Southampton'da AP sınavları 1. sınıf kredi muafiyeti veya ders atlatma amacıyla değil, Birleşik Krallık A-level giriş denkliği ve alan ön koşullarını sağlamak için kullanılır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Resmî ABD sayfasına göre 1 AP veya 1 Honors dersi yerine 1 SAT veya ACT skoru ikame edilebilir: A*AA için 2 AP (5,5) + ACT 31 veya SAT 1350; AAA için 2 AP (5,5) + ACT 29 veya SAT 1350; AAB için 2 AP (5,5) + ACT 27–29 veya SAT 1300–1350; ABB için 2 AP (5,4) + ACT 27–29 veya SAT 1300–1350; BBB için 2 AP (4,4) + ACT 27 veya SAT 1300. KRİTİK KURAL: SAT veya ACT, matematik ya da kimya gibi konuya özgü (subject-specific) şartları karşılamak için KULLANILAMAZ.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "UCAT (University Clinical Aptitude Test)",
+        "modules_or_topics": "Bilişsel alt testler üzerinden sıralama (kesin taban puan önceden yayımlanmaz; yıllık aday havuzuna göre değişir)",
+        "test_dates": "2026 döngüsü (2027 girişi): Kayıt açılışı 20 Mayıs 2026, rezervasyon 23 Haziran 2026, sınav penceresi 13 Temmuz – 24 Eylül 2026, son rezervasyon 16 Eylül 2026 15:00 UK, UCAS son tarihi 15 Ekim 2026 (2027 döngüsü kesin takvimi Şubat 2027'de yayımlanır)",
+        "applies_to_programs": "BMBS Medicine BM5 (A100)"
+      }
+    ],
+    "interview_required": "Tıp (BM5 A100) için YÜZ YÜZE Selection Day zorunludur (bireysel mülakat + gözlemlenen grup görevi; online mülakat alternatifi YOKTUR!). BA Music (W300) için mülakat/seçme vardır (çevrimiçi seçenek sunulur). Winchester School of Art programları (Graphic, Fashion, Games Design, Fine Art) portfolyo ister. Law LLB (M100) için LNAT veya mülakat YOKTUR. Diğer lisans programlarında standart mülakat yoktur."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Resmî test-band-scores tablosuna göre (sınav kurs başlangıcından önceki 2 yıl içinde alınmış olmalı; UKVI SELT gereken durumlarda sınav merkezinde yüz yüze): Band A (WSA: Graphic, Fashion, Games Design, Fine Art): IELTS 6.0 (her alt 5.5) | TOEFL iBT 21 Ocak 2026 sonrası yeni 1–6 ölçeği 4.0 (her alt 3.5; eski ölçek N/A). Band C (çoğu mühendislik, CS, AI, fen, ekonomi, işletme, psikoloji, sinirbilim, siyaset, film, müzik, tarih, İngilizce, felsefe): IELTS 6.5 (her alt 6.0) | TOEFL iBT yeni 4.5 (her alt 4.0) / eski 92 (L21, R22, W21, S23) | PTE 67 (her alt 64) | Cambridge C1 176 (alt 169) | DET 120 (L105, R110, W110, S110). Band E (LLB Law): IELTS 6.5 (her alt 6.5) | TOEFL iBT yeni 4.5 (her alt 4.5) / eski 92 (L23, R22, W24, S24) | PTE 67 (alt 67) | Cambridge C1 176 (alt 176). Band H (Medicine BM5): IELTS 7.0 (her alt 7.0) | TOEFL iBT yeni 5.0 (her alt 5.0) / eski 100 (L25, R26, W27, S25) | PTE 76 (alt 76) | Cambridge C1 185 (alt 185). Band I (BSc Nursing Adult): IELTS 7.0 (R7.0, W6.5, S7.0, L7.0) | TOEFL iBT yeni 5.0 (L5.0, R5.0, W4.5, S5.0) / eski 100 (L25, R26, W24, S25). Ayrıca resmî sayfada AP English Language & Composition / Literature & Composition Grade 3, SAT Reading & Writing 650 ve ACT English 26 da İngilizce kanıtı tablosunda listelenmektedir (bant uyumluluğu Admissions tarafından teklif mektubunda kesinleştirilir).",
+    "rc_english_medium_waiver_accepted": "KISMEN - Resmî english-language-requirements sayfasında 'If you completed your final 4 years of secondary school outside the UK, and you were taught and assessed in English, we may accept this.' ifadesi yer alır (antetli, imzalı, kaşeli, tarihli okul mektubu gerekir). Ancak bu otomatik/garanti bir muafiyet değildir ('may accept'); Türkiye'deki İngilizce eğitim veren özel Türk liselerinden mezun adaylar için de bireysel Admissions onayına tabidir, dolayısıyla IELTS/TOEFL veya onaylı bir sınavla başvurmak en güvenli yoldur.",
+    "local_language_requirement": null,
+    "notes": "TOEFL iBT Home Edition, IELTS Online, LanguageCert Academic Online, Duolingo English Test (DET) ve Oxford ELLT Digital tabloda listelenmiştir; ancak UKVI Student Visa için Pre-sessional English gibi SELT zorunlu senaryolarda mutlaka yüz yüze SELT (ör. IELTS Academic for UKVI, PTE Academic UKVI) gerekir."
+  },
+  "application_process": {
+    "portal": "UCAS (ucas.com) — University of Southampton kurum kodu: S27 (kısaltma: SOTON). 2027 girişi için resmî UCAS başvuru ücreti: £34.50 (en fazla 5 tercih).",
+    "deadlines": [
+      {
+        "round": "Tıp (Medicine BM5 A100) — UCAS & UCAT",
+        "date": "15 Ekim 2026 (18:00 UK saati)",
+        "note": "UCAT sınavının bu tarihten önce (2026 penceresi: 13 Temmuz – 24 Eylül 2026) tamamlanmış olması zorunludur."
+      },
+      {
+        "round": "Genel Eşit Değerlendirme (Equal Consideration) & Physics Bursu",
+        "date": "13 Ocak 2027 (18:00 UK saati)",
+        "note": "Tıp dışı tüm lisans programları için ana son tarih. Southampton Physics & Astronomy Achievement Scholarship için de bu tarihe kadar UCAS başvurusu yapılmalıdır."
+      },
+      {
+        "round": "UCAS Extra",
+        "date": "25 Şubat 2027",
+        "note": "Hiç teklifi olmayan veya tüm tekliflerini reddeden adaylar için ek tercih penceresi."
+      },
+      {
+        "round": "Uluslararası/Genel Geç Başvuru Kapanışı",
+        "date": "30 Haziran 2027 (18:00 UK saati)",
+        "note": "Bu tarihten sonraki başvurular doğrudan Clearing sürecine girer (2 Temmuz 2027)."
+      },
+      {
+        "round": "Yurt Garantisi (Accommodation Guarantee) Referans Tarihi",
+        "date": "1 Temmuz (ilgili giriş yılı; 2026 girişi için 1 Temmuz 2026)",
+        "note": "Firm/Insurance seçimi + 38+ hafta sözleşme başvurusu + 31 Ağustos'a kadar akademik teklif şartlarının sağlanması koşuluyla ilk yıl tek kişilik oda garantisi."
+      }
+    ],
+    "reference_letters_count": "1 adet akademik referans (UCAS üzerinden; okuldan bir öğretmen/danışman).",
+    "essays_or_personal_statement": "UCAS Personal Statement zorunludur (Medicine BM5 Selection Day mülakatında doğrudan Personal Statement üzerinden sorular yöneltilir).",
+    "portfolio_or_maker_supplement": "Winchester School of Art programlarında (BA Graphic Communication W211, BA Fashion Design FD23, BA Games Design and Art 1L6F, BA Fine Art W190) portfolyo ZORUNLUDUR (genellikle başvuru/teklif sonrası talep edilir). Diğer alanlarda portfolyo istenmez.",
+    "required_documents_checklist": [
+      "UCAS çevrimiçi başvuru formu (kurum kodu S27 / SOTON, £34.50 ücret, en fazla 5 tercih)",
+      "UCAS Personal Statement + 1 adet akademik referans",
+      "Türk MEB Lise Diploması / ara transkriptler + resmî İngilizce çeviri",
+      "College Board AP resmî skor raporları (ve varsa tahmini notlar / IB / A-level belgeleri veya 1 yıl üniversite transkripti)",
+      "Gerekiyorsa İngilizce yeterlik belgesi (IELTS Academic / TOEFL iBT / PTE / Cambridge vb.; son 2 yıl içinde)",
+      "Son 4 yılı İngilizce eğitim verilen lise muafiyet talebi yapılacaksa antetli, imzalı, kaşeli, tarihli resmî okul mektubu (onay garantili değildir)",
+      "Medicine BM5 (A100) için: 15 Ekim öncesi alınmış UCAT skoru + davet edilirse yüz yüze Selection Day katılımı + teklif sonrası sağlık/DBS taraması",
+      "Winchester School of Art programları için: istenen dijital portfolyo",
+      "UK Student Visa (CAS sonrası): Geçerli pasaport, 1 yıllık harç + £10,827 geçim fonunun 28 ardışık gün hesapta bulunduğunu gösterir banka dökümü"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027-2028 canlı ders sayfalarından doğrulanan uluslararası (overseas) yıllık öğrenim ücretleri (1 Ağustos 2026'dan itibaren başlayan uluslararası öğrencilerde harçlar HER YIL artmaktadır): Nursing Adult (B745) £26,800 | English (Q300) £27,500 | Economics / Econ & Finance / Econ w/ Data Science / Actuarial / Accounting & Finance / Business Mgmt / Politics & IR / Fashion / Fine Art / Music / History / Philosophy £28,300 | Law LLB (M100) £28,400 | Film Studies (P303) £29,000 | Mathematics (G100) £29,800 | CS / AI / Software Eng / Graphic Comm / Games Design £33,000 | Mühendislik (Aero, Mech, EEE, Civil, Maritime, Acoustical, Biomedical Eng, Civil & Arch) £33,500 | Biomedical Sciences / Biochemistry / Biology / Psychology / Neuroscience £33,900 | Physics / Chemistry £34,100 | Medicine BM5 (A100): 1–2. yıl (pre-clinical) £35,900/yıl, 3–5. yıl (clinical) £64,900/yıl! (Not: Employment/placement yılı tam yıl harcın %20'si; yurt dışı eğitim yılı %15'i.)",
+    "annual_tuition_eu": "Brexit sonrası AB öğrencileri de uluslararası (overseas) öğrenim ücretine tabidir. (UK Home öğrenciler için güncel sayfada görünen taban ücret: £10,050/yıl.)",
+    "estimated_annual_living_cost": "Southampton, diğer pek çok Russell Group şehrine göre görece uygun yaşam maliyetine sahiptir. 2026-2027 resmî yurt ücretleri (faturalar, Wi-Fi, içerik sigortası ve Southampton içi Unilink otobüs kartı DAHİL): paylaşımlı banyo £139.09–£185.92/hafta (Wessex Lane/Glen Eyre), en-suite £177.45–£234.85/hafta (Archers Road/City Gateway/Glen Eyre/Erasmus Park), stüdyo £252.56–£284.48/hafta (38 veya 41 haftalık lisans sözleşmesi ≈ £5,285–£9,629). Resmî haftalık gider ortalamaları: yurt £155–£236, market/gıda £50, sosyal/spor £30, giyim/kişisel £20, gezi £25, kitap/ders £14, ulaşım £15, telefon £10. Firm/Insurance tercih + 1 Temmuz son tarihine kadar başvuru + 31 Ağustos'a kadar şartları sağlama ile 1. yıl tek kişilik yurt GARANTİSİ vardır.",
+    "visa_blocked_account_or_proof": "GOV.UK resmî UK Student Visa kuralı (gov.uk/student-visa/money — 30 Kasım 2026 sonrası başvurular): Londra DIŞI şehirler (Southampton & Winchester dahil) için £1,203/ay × en fazla 9 ay = £10,827 geçim fonu + CAS belgesinde yer alan 1 akademik yıllık ödenmemiş öğrenim ücreti. Türkiye 'differential evidence requirement' muaf ülke listesinde DEĞİLDİR; bu nedenle paranın başvuru tarihinden önceki 31 gün içinde sona eren en az 28 ardışık gün boyunca banka hesabında kesintisiz bulunması kanıtlanmalıdır.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Southampton Physics and Astronomy Achievement Scholarship",
+        "coverage": "£5,000/yıl × en fazla 4 yıl (toplam £20,000'ye kadar; devam için her yıl min %70 / First-Class başarı şartı; en fazla 5 burs)",
+        "criteria": "Türkiye ('Türkiye') uygun ülkeler listesinde! Physics & Astronomy lisans teklifi + kendi kendini finanse eden (dış sponsorluğu olmayan) aday + 15 Nisan 2027'ye kadar çevrimiçi veya yüz yüze mülakat.",
+        "deadline": "13 Ocak 2027 18:00 UK saati (UCAS eşit değerlendirme tarihine kadar program başvurusu)"
+      },
+      {
+        "name": "Global Talent in Adult Nursing Scholarship",
+        "coverage": "£5,000/yıl × en fazla 3 yıl (toplam £15,000'ye kadar harç indirimi; otomatik verilir)",
+        "criteria": "Türkiye ('Türkiye') uygun ülkeler listesinde! Tam zamanlı BSc Nursing (Adult) (B745) teklifi + kendi kendini finanse eden uluslararası öğrenci + BBC veya eşdeğeri akademik not.",
+        "deadline": "Ayrı başvuru yok (program kapanış tarihine kadar başvuru)"
+      },
+      {
+        "name": "75th Anniversary Undergraduate Excellence Scholarships (UYARI: TÜRKİYE LİSTEDE YOK!)",
+        "coverage": "£3,000/yıl × en fazla 4 yıl (toplam £12,000'ye kadar harç indirimi; Tıp hariç)",
+        "criteria": "YALNIZCA şu ülkelerde son 3+ yıldır daimi ikamet eden öğrencilere otomatik verilir: Bangladesh, China, Hong Kong SAR, India, Malaysia, Nigeria, Pakistan, Taiwan, Thailand, UAE, USA, Vietnam. Türkiye listede yoktur.",
+        "deadline": "Ayrı başvuru yok"
+      },
+      {
+        "name": "Southampton Presidential Bursaries (UYARI: LİSANS DEĞİL!)",
+        "coverage": "UK ve uluslararası harç farkı (yalnızca PhD / doktora öğrencileri için)",
+        "criteria": "Türkiye PhD adayları için uygun listededir; ancak lisans (undergraduate) öğrencilerine KAPALIDIR.",
+        "deadline": "Lisans için geçerli değildir"
+      },
+      {
+        "name": "Engineering Excellence Scholarship (UYARI: YALNIZ UK HARÇ!)",
+        "coverage": "£2,000/yıl × 3 yıl (en fazla 10 burs)",
+        "criteria": "Widening Participation kapsamında 'pay UK tuition fees' şartı aranır; uluslararası harç ödeyen T.C. vatandaşlarına KAPALIDIR.",
+        "deadline": "30 Nisan 2026 (2026 döngüsü)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Southampton'da birçok mühendislik, fen ve bilişim lisansının 3 yıllık BEng/BSc seçeneğine ek olarak 4 yıllık bütünleşik yüksek lisans (MEng / MSci / MPhys / MChem / MMath / MNeurosci) alternatifleri mevcuttur; ayrıca tam zamanlı yerleştirme yılı (Year in Employment, harcın %20'si) veya yurt dışı değişim yılı (harç %15'i) eklenebilir.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü: BSc Computer Science (G400), BEng Artificial Intelligence (I400) ve BEng Software Engineering (G4G6) — tamamı £33,000/yıl, AAB (Matematik B), IELTS 6.5/6.0. NCSC Gold Award siber güvenlik eğitimi ve güçlü EPSRC araştırma altyapısına sahiptir.",
+    "core_engineering": "Üniversitenin amiral gemisi alanı: Aeronautics & Astronautics (H422, A*AA), Mechanical (H301, A*AA), Electrical & Electronic (H600, AAA), Civil (H200, AAA), dünyaca bilinen Maritime Engineering / Ship Science (J640, AAB) ve ISVR bünyesindeki Acoustical Engineering (HH72, AAB). Tamamı £33,500/yıl.",
+    "design_3d_modeling": "Bağımsız BA/BArch Architecture lisansı YOKTUR! Mimari tasarım yalnızca 4 yıllık MEng Civil Engineering with Architectural Design (HK21, A*AA, £33,500) içinde sunulur. Görsel/dijital tasarım için Winchester School of Art'ta portfolyolu BA Graphic Communication (W211, £33,000), BA Fashion Design (FD23, £28,300) ve BA Games Design and Art (1L6F, £33,000) mevcuttur (Band A: IELTS 6.0/5.5).",
+    "biomedical_bioeng": "Hem mühendislik hem fen kanadı güçlü: BEng Biomedical Engineering (BB95, AAA, £33,500) ve RSB akreditasyonlu BSc Biomedical Sciences (B940, ABB, £33,900).",
+    "molecular_compbio": "BSc Biochemistry (C700), BSc Biology (C100 — bağımsız Genetics lisansı yok, bu bölümde seçilir), BSc Chemistry (F100), BSc Mathematics (G100) ve özellikle Türkiye'ye de açık £20,000'ye kadar burs sunan BSc Physics (F300, £34,100) güçlüdür.",
+    "medicine_health": "BMBS Medicine BM5 (A100, AAA, UCAT, 15 Ekim, Band H IELTS 7.0/7.0) uluslararası öğrencilere açıktır ANCAK 3–5. klinik yıl harcı £64,900/yıl ile çok yüksektir ve mülakatlar YALNIZ yüz yüzedir (BM6 A102 uluslararası adaylara KAPALIDIR). BSc Nursing Adult (B745, £26,800) için Türkiye'ye açık £5,000/yıl burs mevcuttur.",
+    "econ_business_finance": "Ekonomi ve finans portföyü geniş ve mühendisliğe göre daha erişilebilir ücretli (£28,300/yıl): BSc Economics (L100), Economics & Finance (L1NH), Economics with Data Science (L115), Actuarial Science (L1N3), Accounting & Finance (N400) ve Business Management (N202). FinLab / Bloomberg terminalleri avantaj sağlar.",
+    "law_ir_politics": "LLB Law (M100, AAB, £28,400/yıl) için LNAT GEREKMİYOR — bu büyük bir avantaj! Ancak İngilizce eşiği Band E (IELTS 6.5, her alt 6.5) seviyesindedir. BSc Politics & International Relations (L260, ABB, £28,300) de mevcuttur.",
+    "psychology_cogsci": "BPS akreditasyonlu BSc Psychology (C800, AAB, £33,900) ve BSc Neuroscience (B141, ABB, £33,900) mevcuttur; ikisi de Band C (IELTS 6.5/6.0).",
+    "humanities_arts_media": "Winchester School of Art'ta BA Fine Art (W190, BBC + portfolyo, £28,300, Band A) ve ana/Avenue kampüslerinde BA Film Studies (P303, BBB, £29,000), BA Music (W300, ABB–BBB, £28,300, mülakatlı), BA History (V100, £28,300), BA English (Q300, £27,500) ve BA Philosophy (V500, £28,300) yer alır."
+  },
+  "general_notes": {
+    "advantages": [
+      "Kurucu Russell Group araştırma üniversitesi; QS 2026 #87 (arama özetli), QS Europe 2026 #33 / UK #17, TIME 2026 #52 dünya / UK #8, REF 2021 araştırmaların %92'si dünya lideri veya uluslararası mükemmel.",
+      "Hukuk (LLB M100) için LNAT sınavı GEREKMİYOR; uluslararası öğrenciler için güçlü bir Russell Group LLB seçeneği.",
+      "Havacılık/Uzay (Aeronautics & Astronautics), Gemi İnşaatı (Maritime Engineering / Ship Science), Akustik Mühendisliği (ISVR) ve CS/AI alanlarında Birleşik Krallık'ın en köklü kampüs ve laboratuvar altyapılarından birine sahip.",
+      "Londra dışındaki görece uygun yaşam maliyeti, faturalar + Unilink otobüs kartı dahil yurtlar ve koşulları sağlayan 1. sınıf öğrencilere tek kişilik YURT GARANTİSİ (1 Temmuz son tarih).",
+      "AP ile doğrudan girişte 3 AP (5,5,5 / 5,5,4 / 5,4,4 / 4,4,4) eşdeğerliği net yayımlanmış; ayrıca 2 AP + SAT/ACT kombinasyonuna izin veriliyor (ders şartları hariç).",
+      "Türkiye'deki adayların doğrudan başvurabileceği iki gerçek burs tespit edildi: Physics & Astronomy Achievement Scholarship (yıllık £5,000 × 4 = £20,000'ye kadar) ve Global Talent in Adult Nursing Scholarship (yıllık £5,000 × 3 = £15,000'ye kadar)."
+    ],
+    "risks_and_traps": [
+      "TIP (BM5) KLİNİK YIL HARÇ ŞOKU VE YÜZ YÜZE MÜLAKAT: 1–2. yıl £35,900/yıl iken 3–5. klinik yıllar £64,900/yıl! Ayrıca Selection Day mülakatları yalnız İngiltere'de yüz yüze yapılır (çevrimiçi alternatif yoktur). BM6 (A102) uluslararası öğrencilere tamamen kapalıdır.",
+      "BURS TUZAĞI (TÜRKİYE DIŞARIDA): Yaygın tanıtılan 75th Anniversary Undergraduate Excellence Scholarship (up to £12,000) listesinde TÜRKİYE YOKTUR! Presidential Bursaries yalnız doktora (PhD) içindir; Engineering Excellence Scholarship yalnız UK harcı ödeyenlere açıktır.",
+      "TEK BAŞINA TÜRK LİSE DİPLOMASI YETMEZ: Lise Bitirme Diploması yanında AP/IB/A-level veya 1 yıl üniversite yoksa zorunlu Foundation Year gerekir (min %80 genel; mühendislik rotasında mat/fizik %80).",
+      "SAT/ACT DERS ŞARTI YERİNE GEÇMEZ: Matematik, Fizik, Kimya veya Biyoloji ön koşulu SAT/ACT ile karşılanamaz; ilgili AP sınavı alınmalıdır.",
+      "HER YIL HARÇ ARTIŞI: 1 Ağustos 2026'dan itibaren başlayan uluslararası lisans öğrencilerinin öğrenim ücretleri her akademik yıl artırılır (sabit harç garantisi yoktur).",
+      "MİMARLIK YOK: Bağımsız BA/BArch Architecture (RIBA Part 1) lisansı yoktur; mimari tasarım yalnız MEng Civil Engineering with Architectural Design (HK21) olarak sunulur.",
+      "İNGİLİZCE MUAFİYETİ GARANTİLİ DEĞİL: Son 4 yılı İngilizce okunan lise mektubu 'we may accept this' şeklindedir; kesin güvenlik için IELTS Academic (6.0 / 6.5 / 7.0) veya onaylı test önerilir.",
+      "İngiltere vizesinde Türkiye differential evidence muaf listesinde değildir: £10,827 + 1 yıllık harç 28 ardışık gün hesapta tutulmalıdır."
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Southampton hedefleyen bir aday için L11–L12 stratejisi: (1) Türk MEB diploması tek başına yeterli olmadığından en az 3 güçlü akademik AP dersi (Mühendislik/Tıp/CS/Ekonomi için hedef 5,5,5 veya 5,5,4) planlayın; SAT/ACT yalnızca bir AP'nin genel notunu ikame edebilir, ders şartını (Matematik/Fizik/Biyoloji/Kimya) ASLA karşılamaz. (2) Mühendislik (Aero/Mech A*AA, EEE/Civil AAA) için AP Calculus BC + AP Physics C/1–2; Tıp (BM5 AAA) için AP Biology + AP Chemistry (+ 3. AP ve 15 Ekim öncesi UCAT); Ekonomi/Veri/Aktüerya için AP Calculus BC; Hukuk (LLB AAB) için LNAT gerekmediğinden güçlü sözel/analitik AP'ler + IELTS 6.5 (her alt 6.5) hedefleyin. (3) AP Seminar/Research sayım durumu resmî ABD sayfasında açık olmadığı için çekirdek 3 AP sayınızı bunların dışındaki akademik derslerle güvenceye alın. (4) Winchester School of Art (Graphic/Fashion/Games Design/Fine Art) hedefliyorsanız L11'den itibaren güçlü bir dijital/sanat portfolyosu hazırlayın. (5) İngilizce eğitim veren özel Türk liseleri için otomatik muafiyet garantisi olmadığından (yalnızca 'may accept'), L11 sonu veya L12 başında sınav merkezinde Band C (IELTS 6.5/6.0), Hukuk için Band E (6.5/6.5), Tıp için Band H (7.0/7.0) skorunuzu alın (TOEFL iBT alacaksanız 21 Ocak 2026 sonrası 1–6 ölçeğine dikkat edin). (6) Tıp için 15 Ekim 2026, Physics bursu ve diğer tüm lisanslar için 13 Ocak 2027 UCAS tarihlerine uyun ve 1 Temmuz yurt garantisi tarihini kaçırmayın."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sırası (#87) arama sonuçları üzerinden alınmıştır; resmî southampton.ac.uk/about/rankings-reputation sayfası güncel olarak QS Europe 2026 (#33) ve TIME 2026 (#52) gibi sıralamaları öne çıkarmakta, bireysel QS World Subject 2026 sayısal sıralamalarını (Nursing, Engineering, Medicine, Psychology, Law vb.) içermemektedir (topuniversities.com doğrudan okunamadığından subject rakamları UNVERIFIED).",
+    "AP Calculus AB vs BC kabul ayrımı resmî southampton.ac.uk/international/entry-qualification-equivalencies/united-states sayfasında açıkça belirtilmemektedir (Admissions teyidi gerekir).",
+    "AP Seminar ve AP Research (AP Capstone) sınavlarının 3 AP koşuluna dahil edilip edilmediği ve AP özelinde hariç tutulan ders listesi resmî ABD sayfasında yayımlanmamıştır.",
+    "MEng Civil Engineering with Architectural Design (HK21) ders sayfasında A*AA teklifi ve £33,500 harç doğrulanmış, ancak zorunlu ders alt satırları ve IELTS bandı HTML şablon ayrıştırmasında tam okunamadığından resmî Course Description Document üzerinden manuel teyit edilmelidir.",
+    "OnCampus International Foundation Programme ve Engineering/Physics/Maths/Geophysics Foundation Year için 2027-2028 kesin uluslararası yıllık öğrenim ücreti tutarları ilgili web sayfalarından ham olarak çekilememiştir (UNVERIFIED).",
+    "Medicine BM5 (A100) kesin uluslararası kontenjan sayısı ( Birleşik Krallık genel tıp kotası bağlamında) ve önceki yıllara ait kesin uluslararası UCAT kesim puanı resmî BM5 sayfasında yayımlanmamıştır (üniversite taban puanı önceden yayımlamadığını belirtmektedir).",
+    "AP English Language/Literature Grade 3 ve SAT Reading & Writing 650 skorlarının hangi yüksek İngilizce bantlarını (özellikle Band E Hukuk, Band H Tıp, Band I Hemşirelik) karşılayıp karşılamadığı resmî sayfada bant bazlı tabloda ayrılmamıştır; Admissions teyidi önerilir.",
+    "Türkiye dışındaki ülkelerden gelen 75th Anniversary Undergraduate Excellence Scholarship koşulları ile 2027-2028 sonrası yıllık uluslararası harç artış oranları sonraki başvuru döngülerinde yeniden kontrol edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.southampton.ac.uk/about/rankings-reputation",
+    "https://www.southampton.ac.uk/news/2026/01/rankings-success-highlights-southamptons-worldleading-position.page",
+    "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/turkey",
+    "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/united-states",
+    "https://www.southampton.ac.uk/international/english-language-requirements",
+    "https://www.southampton.ac.uk/international/english-language-requirements/test-band-scores",
+    "https://www.southampton.ac.uk/courses/fees/undergraduate.page",
+    "https://www.southampton.ac.uk/courses/foundation-programmes/international",
+    "https://www.southampton.ac.uk/courses/engineering-physics-maths-geophysics-foundation-year",
+    "https://www.southampton.ac.uk/study/undergraduate/foundation-years",
+    "https://www.southampton.ac.uk/study/undergraduate/apply/ucas",
+    "https://www.southampton.ac.uk/study/fees-funding/international/scholarships",
+    "https://www.southampton.ac.uk/study/fees-funding/scholarships/undergraduate-global-excellence",
+    "https://www.southampton.ac.uk/study/fees-funding/scholarships/southampton-physics-astronomy-achievement",
+    "https://www.southampton.ac.uk/study/fees-funding/scholarships/global-talent-adult-nursing",
+    "https://www.southampton.ac.uk/study/fees-funding/scholarships/presidential-bursaries",
+    "https://www.southampton.ac.uk/study/fees-funding/scholarships/engineering-excellence-scholarship",
+    "https://www.southampton.ac.uk/student-life/support-money/student-living-costs",
+    "https://www.southampton.ac.uk/student-life/accommodation/fees-contracts",
+    "https://www.southampton.ac.uk/student-life/accommodation/guarantee",
+    "https://www.southampton.ac.uk/courses/computer-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/artificial-intelligence-degree-beng",
+    "https://www.southampton.ac.uk/courses/software-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/aeronautics-astronautics-degree-beng",
+    "https://www.southampton.ac.uk/courses/mechanical-engineering-degree-meng",
+    "https://www.southampton.ac.uk/courses/electrical-electronic-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/civil-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/civil-engineering-architectural-design-degree-meng",
+    "https://www.southampton.ac.uk/courses/maritime-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/acoustical-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/biomedical-engineering-degree-beng",
+    "https://www.southampton.ac.uk/courses/biomedical-sciences-degree-bsc",
+    "https://www.southampton.ac.uk/courses/biochemistry-degree-bsc",
+    "https://www.southampton.ac.uk/courses/biology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/physics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/chemistry-degree-bsc",
+    "https://www.southampton.ac.uk/courses/mathematics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/medicine-bm5-degree-bmbs",
+    "https://www.southampton.ac.uk/courses/medicine-bm6-widening-participation-degree-bmbs",
+    "https://www.southampton.ac.uk/courses/nursing-adult-degree-bsc",
+    "https://www.southampton.ac.uk/courses/economics-degree-bsc",
+    "https://www.southampton.ac.uk/courses/economics-finance-degree-bsc",
+    "https://www.southampton.ac.uk/courses/economics-with-data-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/economics-actuarial-science-degree-bsc",
+    "https://www.southampton.ac.uk/courses/accounting-finance-degree-bsc",
+    "https://www.southampton.ac.uk/courses/business-management-degree-bsc",
+    "https://www.southampton.ac.uk/courses/law-degree-llb",
+    "https://www.southampton.ac.uk/courses/politics-international-relations-degree-bsc",
+    "https://www.southampton.ac.uk/courses/psychology-degree-bsc",
+    "https://www.southampton.ac.uk/courses/neuroscience-degree-bsc",
+    "https://www.southampton.ac.uk/courses/fine-art-degree-ba",
+    "https://www.southampton.ac.uk/courses/graphic-communication-degree-ba",
+    "https://www.southampton.ac.uk/courses/fashion-design-degree-ba",
+    "https://www.southampton.ac.uk/courses/games-design-art-degree-ba",
+    "https://www.southampton.ac.uk/courses/film-studies-degree-ba",
+    "https://www.southampton.ac.uk/courses/music-degree-ba",
+    "https://www.southampton.ac.uk/courses/history-degree-ba",
+    "https://www.southampton.ac.uk/courses/english-degree-ba",
+    "https://www.southampton.ac.uk/courses/philosophy-degree-ba",
+    "https://www.gov.uk/student-visa/money",
+    "https://www.ucat.ac.uk/",
+    "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+  ],
+  "verified_date": "2026-12-21"
+}

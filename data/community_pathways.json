@@ -1694,5 +1694,137 @@
       "IFY gerekirse otomatik £5.000 Türkiye indirimini değerlendirin; doğrudan giriş için 3 AP veya %85+ ortalama hedefleyin.",
       "Int. Excellence bursuna 11 Nisan 2027 öncesi, yurda 1 Temmuz öncesi başvurun."
     ]
+  },
+  {
+    "id": "comm_uk_southampton_direct",
+    "dossierId": "uk_southampton",
+    "region": "UK",
+    "country": "İngiltere",
+    "university": "University of Southampton",
+    "program": "Havacılık / EE / CS / Biyomüh. / Tıp BM5 (UCAT) / Hukuk (LNAT Yok) / WSA",
+    "qsRankLabel": "QS 2026 #87 • 10/10 Alan",
+    "qsRankNumeric": 87,
+    "title": "Southampton — 3 AP / Foundation (%80), LNAT'sız Hukuk & Winchester School of Art",
+    "degreeDuration": "3–5 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "£26.800–£34.100/yıl (2027/28; Tıp £35.9k/£64.9k) • TR Physics/Nursing £5k/yıl",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["core_engineering_cad", "cs_software_modeling", "design_3d_industrial", "biomed_medtech", "molbio_compbio", "medicine_health", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "Aeronautics & Astronautics, Mech, EEE, Civil (with Arch. Design), Ship Science, CS/AI, Biomedical Eng.",
+      "BMBS Medicine BM5 (UCAT, yüz yüze Selection Day, 15 Eki) • LLB Law (LNAT yok!)",
+      "Winchester School of Art: Graphic Comm., Fashion, Games Design & Art, Fine Art (portfolyolu)"
+    ],
+    "requiredExams": [
+      "Türk lise diploması tek başına yetersiz: Foundation (%80) veya AP rotası (3 AP: 5,5,5 / 5,5,4 / 5,4,4)",
+      "Tıp BM5: UCAT + 15 Eki + yüz yüze Selection Day • Hukuk LLB: LNAT gerekmez",
+      "IELTS Band A 6.0/5.5 — Band H 7.0/7.0 (TOEFL 2026 yeni 1–6 ölçeği geçerli)"
+    ],
+    "deadlineNote": "Tıp BM5: 15 Eki • UCAS: 13 Oca • Physics bursu: 13 Oca • Yurt garantisi: 1 Tem",
+    "sourceNote": "Resmî southampton.ac.uk (62 URL, 2027/28 harçlar, QS 2026 #87) doğrulandı.",
+    "rules": {
+      "minCoreAp": 3,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Mühendislik, CS/EE ve Winchester School of Art ile 10/10 alanda güçlü seçenekler; LNAT'sız Hukuk LLB.",
+      "Physics (£5k/yıl × 4) ve Adult Nursing (£5k/yıl × 3) bursları Türkiye'ye açık; 1 Tem öncesi yurt garantisi."
+    ],
+    "risks": [
+      "Türk lise diploması doğrudan lisans için kabul edilmez (AP veya Foundation şart); 75th Anniversary bursunda Türkiye yok.",
+      "Bağımsız BArch Mimarlık ve Tıp BM5'te çevrimiçi mülakat seçeneği yoktur; harçlar her yıl artabilir."
+    ],
+    "bridgeActions": [
+      "Doğrudan giriş için 3 AP (hedef 5,5,5 / 5,5,4) planlayın; SAT/ACT konu şartı yerine geçmez.",
+      "BM5 için UCAT'ı L11 yazında, WSA sanat başvuruları için portfolyoyu L12 sonbaharında hazırlayın."
+    ]
+  },
+  {
+    "id": "comm_uk_sheffield_direct",
+    "dossierId": "uk_sheffield",
+    "region": "UK",
+    "country": "İngiltere",
+    "university": "University of Sheffield",
+    "program": "Mimarlık (RIBA) / Mühendislik / CS / Tıp-Diş (UCAT) / Hukuk (LNAT Yok)",
+    "qsRankLabel": "QS 2026 #92 • QS27 #82",
+    "qsRankNumeric": 92,
+    "title": "Sheffield — TR Diploması (%72–88), Sabit Harç, Mimarlık & LNAT'sız Hukuk",
+    "degreeDuration": "3–5 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "£27.650–£34.670/yıl (2027/28 sabit; Tıp £51.4k, Diş £55k) • Oto. £2.500/yıl burs",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["core_engineering_cad", "design_3d_industrial", "cs_software_modeling", "biomed_medtech", "molbio_compbio", "medicine_health", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "BA Architecture & Landscape (RIBA/ARB, ≤6 MB portfolyo) • Aerospace/Mech/EEE/Civil/Materials/Bioeng.",
+      "MBChB Medicine (18 ulus., UCAT min 1800, online MMI) • BDS Dentistry (SJT Band 1–2, yüz yüze)",
+      "LLB Law (LNAT yok!) • CS/AI • Economics/Finance • Psychology • Journalism/Media"
+    ],
+    "requiredExams": [
+      "MEB e-Okul Türk Lise Diploması %72–88 doğrudan (veya 3 AP, AP Seminar/Research hariç; USIC Foundation)",
+      "Tıp/Diş: UCAT + 15 Eki (Tıp IELTS 7.5/7.0, Diş 7.0/6.5) • Hukuk: LNAT gerekmez",
+      "IELTS 6.5/6.0–7.5/7.0 (TOEFL 2026 yeni 1–6 ölçeği kabul)"
+    ],
+    "deadlineNote": "Tıp/Diş: 15 Eki • UCAS: 13 Oca • Oto. £2.5k burs (Firm/Ins.): 2 Haz 2027",
+    "sourceNote": "Resmî sheffield.ac.uk (52 canlı URL, 2027/28 sabit harçlar, QS 2026 #92 / QS 2027 #82) doğrulandı.",
+    "rules": {
+      "minGpa": 72,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "MEB Türk Lise Diplomasıyla doğrudan kabul, mezuniyete kadar sabit harç garantisi ve garantili yurt.",
+      "LNAT'sız Hukuk, RIBA/ARB Mimarlık ve otomatik £2.500/yıl uluslararası burs."
+    ],
+    "risks": [
+      "Genel %50 Merit bursu kaldırılmıştır; İngilizce özel Türk liseleri muafiyet sağlamaz.",
+      "BDS Diş seçim günleri yalnız kampüste yüz yüze (SJT Band 3–4 elenir)."
+    ],
+    "bridgeActions": [
+      "Doğrudan giriş için 12. sınıf ortalamasını ≥%85 hedefleyin; Mimarlık için ≤6 MB dijital portfolyo hazırlayın.",
+      "Tıp hedefinde UCAT 2240+ bandını hedefleyin (2026 Overseas kesimi)."
+    ]
+  },
+  {
+    "id": "comm_uk_nottingham_direct",
+    "dossierId": "uk_nottingham",
+    "region": "UK",
+    "country": "İngiltere",
+    "university": "University of Nottingham",
+    "program": "Eczacılık (UK #4) / Tıp (UCAT) / Mimarlık / Müh. / CS / Hukuk (LNAT Yok)",
+    "qsRankLabel": "QS27 =#97 • Pharm UK #4",
+    "qsRankNumeric": 97,
+    "title": "Nottingham — Eczacılık (#4 UK), Contextual Offer, Mimarlık & LNAT'sız Hukuk",
+    "degreeDuration": "3–5 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "£26.200–£34.800/yıl (2027/28; Vet £43.1k, Tıp £48.9k) • £5.000 UG Excellence",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["medicine_health", "core_engineering_cad", "design_3d_industrial", "molbio_compbio", "cs_software_modeling", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "MPharm Pharmacy (UK #4, zorunlu MMI) • BMBS Medicine (~20 ulus., UCAT VR 2×) • Vet Med (15 Eki)",
+      "BArch/MEng Architecture (RIBA, 16 görsel — CAD yasak!) • Mech/Aero/Civil/EEE/ChemEng/Product Design",
+      "LLB Law (LNAT yok, IELTS 6.5/6.5) • CS/AI & Economics (Matematik zorunlu değil!) • Psych/Media"
+    ],
+    "requiredExams": [
+      "Devlet Lisesi genelde Kaplan Foundation; belirli okullarda ≥%75 doğrudan veya 3 AP (5,5,5–4,4,4)",
+      "Türkiye International Contextual Offer uygun (~1 not esneklik!)",
+      "Tıp: UCAT (VR 2×, SJT Band 4 ret) • Hukuk: LNAT yok • IELTS 6.0–7.5 (yeni TOEFL 1–6 ölçeği)"
+    ],
+    "deadlineNote": "Tıp/Vet: 15 Eki • UCAS: 13 Oca • Int. UG Excellence: resmî takvimden kontrol",
+    "sourceNote": "Resmî nottingham.ac.uk (40 canlı URL, 2027/28 harçlar, QS 2027 =#97) doğrulandı. QS 2026 genel UNVERIFIED.",
+    "rules": {
+      "minGpa": 75,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Pharmacy & Pharmacology UK #4, International Contextual Offer'da Türkiye uygun ve LNAT'sız Hukuk LLB.",
+      "CS/AI ve Economics'te A-level Matematik zorunlu değil; 1. yıl otomatik £5.000 UG Excellence bursu."
+    ],
+    "risks": [
+      "Standart Türk Devlet Lisesi çoğunlukla Kaplan Foundation'a yönlendirilir; Mimarlık portfolyosunda sanal 3B CAD yasak.",
+      "Klasik Biyomedikal Mühendisliği, Genetics BSc, Dentistry ve Music BA 2027 kataloğunda yoktur."
+    ],
+    "bridgeActions": [
+      "Doğrudan giriş için 3 AP veya %80+ ortalama hedefleyin; Mimarlık için el çizimi/maket ağırlıklı 16 görsel hazırlayın.",
+      "Tıp BMBS için UCAT Verbal Reasoning (2× ağırlık) ve SJT Band 1–3 performansına odaklanın."
+    ]
   }
 ]
