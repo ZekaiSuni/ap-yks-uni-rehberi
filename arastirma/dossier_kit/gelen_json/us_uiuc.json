@@ -1,0 +1,483 @@
+{
+  "id": "us_uiuc",
+  "university_name": "University of Illinois Urbana-Champaign (UIUC / Illinois)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "illinois.edu",
+  "academic_year_checked": "2026-2027 akademik yılı (Fall 2026 / Fall 2027 ilk yıl başvuru döngüsü; 2026-2027 Illinois Tuition Guarantee ve resmî kabul profili verileriyle)",
+  "qs_2026_overall": "#70 dünya (QS World University Rankings 2026 — ikincil özet kaynak üzerinden; resmî illinois.edu duyurusu verification_gaps içinde not edilmiştir)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (QS verisi üzerinden): Computer Science & Information Systems skor 76.5 (dünya ~#32–35 bandı; kesin sıra teyidi verification_gaps içinde). Mühendislik (Grainger College of Engineering) ve CS alanlarında ABD'nin en güçlü kamu araştırma üniversitelerinden biridir.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (B.S. — Grainger College of Engineering / Siebel School of Computing and Data Science)",
+      "ucas_or_program_code": "CS-ENG",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "DOĞRUDAN BÖLÜME KABUL (Direct-Admit Only): UIUC öğrencileri doğrudan belirli bölüme kabul eder; Grainger B.S. Computer Science kampüs-içi/iç transfere (ICT) TAMAMEN KAPALIDIR (Fall 2022 ve sonrası girenler için; Engineering Undeclared dahil geçiş yolu yoktur!).",
+        "Çok yüksek seçicilik: Grainger genel ilk tercih kabul oranı %23,3 iken saf Computer Science kabul oranı tarihsel olarak tek haneli (~%7 altı) düzeydedir.",
+        "CS + X (ikinci tercih veya alternatif): Bazı CS + X programları LAS/ACES/Media içinde yer alır; ancak Grainger bünyesindeki CS + Physics ve CS + Bioengineering de iç transfere KAPALIDIR.",
+        "AP Calculus BC (4/5 → MATH 220+231, 8 cr) ve AP Physics C: Mechanics & E&M (5 → PHYS 211 / 212) önerilir. AP CS A (4/5) yalnızca CS 101 (3 cr) eşdeğerliği verir; CS ana dal zorunlu giriş dizisinin yerini tutmayabilir."
+      ],
+      "official_program_url": "https://siebelschool.illinois.edu/academics/undergraduate/degree-program-options/bs-computer-science"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "CS + X Programs (Mathematics & CS, Statistics & CS, CS + Physics, CS + Bioengineering, CS + Economics, CS + Linguistics vb.)",
+      "ucas_or_program_code": "CS+X",
+      "degree_type": "B.S. / B.S.L.A.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Disiplinlerarası CS dereceleri ilgili fakülteler bünyesinde (LAS, Grainger, ACES, Media, Education, FAA) sunulur ve Engineering harç dilimine ($47,800/yıl 2026-27 uluslararası) tabidir.",
+        "KRİTİK AYRIM: Grainger'daki CS + Physics ve CS + Bioengineering iç transfere (ICT) KAPALIDIR (yalnızca doğrudan 1. sınıf kabulü). LAS/diğer fakültelerdeki CS + X programlarında ICT son derece rekabetçidir (yüksek GPA/3.5+, zorunlu CS/Math dersleri ve en geç 6. döneme kadar kabul sınırı).",
+        "Başvuru anında 1. ve 2. tercih bölümü dikkatle seçilmelidir; seçici CS programları kolay yedek tercih olarak kullanılamaz."
+      ],
+      "official_program_url": "https://siebelschool.illinois.edu/academics/undergraduate/degree-program-options/cs-x-degree-programs"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Engineering (B.S. — Grainger College of Engineering / ECE)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Department of Electrical and Computer Engineering (ECE) — doğrudan 1. sınıf kabulü; donanım, gömülü sistemler ve yazılım kesişimi.",
+        "AP Calculus BC (4/5) ve AP Physics C: Mechanics & E&M (5 → PHYS 211 / 212) güçlü başlangıç sağlar."
+      ],
+      "official_program_url": "https://ece.illinois.edu/academics/ugrad"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering (B.S. — Grainger College of Engineering / ECE)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Grainger College of Engineering — doğrudan bölüme kabul. 2026-27 uluslararası Engineering garantili harç: $47,800/yıl.",
+        "AP Physics C (Mechanics & E&M, 5 puan) → PHYS 211 (4 cr) ve PHYS 212 (4 cr) doğrudan muafiyet sağlar."
+      ],
+      "official_program_url": "https://ece.illinois.edu/academics/ugrad"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering (B.S. — Grainger College of Engineering / MechSE)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Grainger College of Engineering (MechSE bölümü) — doğrudan kabul; robotik, termal/akışkanlar, üretim ve mekanik tasarım.",
+        "Güçlü lise kalkülüs (AP Calculus BC) ve fizik (AP Physics C) hazırlığı beklenir."
+      ],
+      "official_program_url": "https://mechanical.illinois.edu/undergraduate"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace Engineering (B.S. — Grainger College of Engineering)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Grainger College of Engineering — aerodinamik, uzay sistemleri, itki ve yapısal mekanik.",
+        "AP Calculus BC (4/5) ve AP Physics C (5) önerilir."
+      ],
+      "official_program_url": "https://aerospace.illinois.edu/academics/undergraduate"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil & Environmental Engineering (B.S. — Grainger College of Engineering)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Grainger College of Engineering — yapı, ulaştırma, geoteknik, su kaynakları ve çevre mühendisliği."
+      ],
+      "official_program_url": "https://cee.illinois.edu/academics/undergraduate-programs"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Science and Engineering (B.S. — Grainger College of Engineering)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Grainger College of Engineering — AP Chemistry (4/5 → CHEM 102+104 dersleri; laboratuvar kredisi verilmez) ve AP Physics C (5) avantaj sağlar."
+      ],
+      "official_program_url": "https://matse.illinois.edu/academics/undergraduate"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Industrial Engineering & Systems Engineering and Design (B.S. — Grainger College of Engineering)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Grainger College of Engineering — optimizasyon, yöneylem araştırması, sistem tasarımı ve mühendislik analitiği."
+      ],
+      "official_program_url": "https://ise.illinois.edu/undergraduate"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Bioengineering (B.S. — Grainger College of Engineering)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Grainger College of Engineering — biyomedikal görüntüleme, biyomalzemeler, hücre/doku mühendisliği ve hesaplamalı biyoloji.",
+        "Not: CS + Bioengineering versiyonu da mevcuttur ve iç transfere kapalı (direct-admit only) statüsündedir."
+      ],
+      "official_program_url": "https://bioengineering.illinois.edu/academics/undergraduate"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architectural Studies (BSAS — College of Fine & Applied Arts / School of Architecture)",
+      "ucas_or_program_code": "BSAS",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ÖNEMLİ AVANTAJ: 1. sınıf (first-year) BSAS başvurularında PORTFOLYO GEREKMEZ! Kabul kararları lise notları, matematik/fen zorluğu ve denemeler üzerinden verilir.",
+        "Yatay geçiş (transfer) öğrencileri için de ilk kabulde portfolyo şart değildir; kabul sonrası stüdyo yerleştirmesi için istenebilir."
+      ],
+      "official_program_url": "https://arch.illinois.edu/academics/undergraduate-programs/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Industrial Design / Graphic Design / Studio Art (BFA / BA — School of Art & Design, FAA)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.F.A. / B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ZORUNLU PORTFOLYO: College of Fine & Applied Arts — School of Art & Design (Graphic Design BFA, Industrial Design BFA, Studio Art BFA/BA ve hatta Art Undeclared dahil!) iki aşamalı değerlendirme yapar: üniversite başvurusu + çevrim içi portfolyo gönderimi.",
+        "Portfolyo içeriği: Genellikle 10 adet güncel özgün eser (çizim, 2B/3B tasarım, heykel, dijital sanat, fotoğraf vb.); gözlemsel çizim ve 3B form becerisi özellikle değerlidir.",
+        "Son tarihler üniversite takvimiyle hizalıdır (EA: ~1 Kasım, RD: ~5–15 Ocak arası; portal üzerinden teyit edilmelidir)."
+      ],
+      "official_program_url": "https://art.illinois.edu/admissions/undergraduate/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Molecular and Cellular Biology (MCB) & Integrative Biology (IB) (LAS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Liberal Arts & Sciences (LAS — genel ilk tercih kabul oranı %40,6). Tıp öncesi (pre-med) ve moleküler yaşam bilimleri araştırmaları için ana rotalardır.",
+        "AP Biology: 3 → IB 100 (3 cr); 5 → IB 150 + MCB 150 (8 cr). AP Chemistry: 3 → CHEM 102 (3 cr); 4/5 → CHEM 102+104 (6 cr, laboratuvar CHEM 103/105 hariç!)."
+      ],
+      "official_program_url": "https://mcb.illinois.edu/undergrad"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Statistics (B.S. — LAS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Liberal Arts & Sciences (LAS) — veri bilimi, olasılık, istatistiksel modelleme (ayrıca Statistics & CS alternatifi vardır)."
+      ],
+      "official_program_url": "https://stat.illinois.edu/academics/undergraduate-programs"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Applied Health Sciences Majors (Kinesiology, Community Health, Speech & Hearing Science, Recreation, Sport & Tourism — AHS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Applied Health Sciences (AHS) — halk sağlığı, kinesiyoloji, konuşma-işitme bilimleri ve sağlık yönetimi alanlarında lisans programları.",
+        "Not: ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir; lisansta doğrudan Tıp yoktur."
+      ],
+      "official_program_url": "https://ahs.illinois.edu/undergraduate-majors-and-minors"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Majors (Accountancy, Finance, Management, Marketing, Information Systems, Supply Chain Management vb. — Gies College of Business)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Gies College of Business — doğrudan 1. sınıf girişi; resmî ilk tercih kabul oranı %22,5.",
+        "2026-2027 uluslararası garantili harç: $47,800/yıl (Grainger Engineering ile aynı üst kademede!).",
+        "Çok güçlü muhasebe (Accountancy), finans ve iş analitiği yerleşim sonuçları; lise matematik hazırlığı ve ilgili etkinlik/deneyim denemeleri kritik önemdedir."
+      ],
+      "official_program_url": "https://giesbusiness.illinois.edu/undergraduate-hub"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics (B.A. / B.S. — LAS) & Agricultural and Consumer Economics (ACES)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LAS Economics (B.A. / B.S. in Econometrics & Quantitative Economics seçenekleriyle) ile College of ACES bünyesindeki Agricultural and Consumer Economics (ACE — finans/politika/çevre ekonomisi odaklı) güçlü alternatiflerdir."
+      ],
+      "official_program_url": "https://economics.illinois.edu/academics/undergraduate-program"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science (B.A. — LAS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Liberal Arts & Sciences (LAS) — ABD'de hukuk (JD) lisansüstü olduğundan siyaset bilimi, ekonomi ve tarih en yaygın pre-law rotalarıdır."
+      ],
+      "official_program_url": "https://pol.illinois.edu/academics/undergraduate-program"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology (B.S. — LAS)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Liberal Arts & Sciences (LAS) — bilişsel, klinik, gelişim ve davranışsal sinirbilim konsantrasyonları sunar."
+      ],
+      "official_program_url": "https://psychology.illinois.edu/academics/undergraduate-program"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Journalism (B.S. — College of Media)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Media — Department of Journalism; uygulamalı gazetecilik, yayıncılık, dijital medya ve veri gazeteciliği."
+      ],
+      "official_program_url": "https://www.media.illinois.edu/degrees-programs/undergraduate/journalism"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "ACES Undergraduate Programs (Food Science, Environmental Sciences, Animal Sciences vb. — College of ACES)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Agricultural, Consumer & Environmental Sciences (ACES) — 20'den fazla lisans programı (tarım ekonomisi, gıda bilimi, çevre bilimleri, insan gelişimi vb.)."
+      ],
+      "official_program_url": "https://aces.illinois.edu/academics/programs"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no",
+    "minimum_gpa_percent": null,
+    "details": "University of Illinois Urbana-Champaign (UIUC), Türkiye'den 12 yıllık lise eğitimi sonunda alınan Türk MEB Lise Diploması ile doğrudan 1. sınıf lisans başvurusu kabul eder; YKS yerleştirmesi veya hazırlık/foundation yılı gerekmez. Değerlendirme seçilen bölüme göre doğrudan (direct-admit) yapılır; lise ders zorluğu (AP/IB/Honors), not ortalaması ve bölüme özel kısa denemeler temel belirleyicilerdir. Türkçe transkript ve diplomalara resmî İngilizce çeviri eklenmelidir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_but_strongly_recommended_for_rigor_and_credit",
+    "min_ap_count": "Zorunlu asgari AP sayısı yoktur (mühendislik/CS için kalkülüs, fizik, kimya gibi çekirdek AP'ler şiddetle önerilir)",
+    "min_ap_scores": "3–5 (sınav bazında değişir: Physics C'de PHYS 211/212 doğrudan muafiyeti için 5 şarttır; Calculus BC'de 4/5 → MATH 220+231)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu değil; ancak AP Calculus BC (4/5 → MATH 220+231, 8 cr) ve AP Physics C: Mechanics & E&M (5 → PHYS 211/212) çok güçlü avantaj sağlar. AP CS A (4/5) yalnızca CS 101 verir."
+      ],
+      "core_engineering": [
+        "AP Calculus BC (4/5), AP Physics C: Mechanics (5 → PHYS 211), AP Physics C: E&M (5 → PHYS 212) ve AP Chemistry (4/5 → CHEM 102+104, lab hariç) önerilir."
+      ],
+      "design_3d_modeling": [
+        "Zorunlu AP yoktur. BSAS (Mimarlık) için güçlü matematik/fen, Art & Design (Industrial/Graphic Design, Studio Art) için 10 eserlik portfolyo esastır."
+      ],
+      "biomedical_bioeng": [
+        "AP Calculus BC (4/5), AP Physics C (5), AP Chemistry (4/5) ve AP Biology (5 → IB 150 + MCB 150) önerilir."
+      ],
+      "molecular_compbio": [
+        "AP Biology (5 → 8 cr IB 150 + MCB 150) ve AP Chemistry (4/5 → 6 cr CHEM 102 + 104; lab dersleri CHEM 103/105 verilmez)."
+      ],
+      "medicine_health": [
+        "Applied Health Sciences için AP Biology, AP Chemistry ve AP Psychology/Statistics faydalıdır."
+      ],
+      "econ_business_finance": [
+        "Gies Business ve LAS Economics için AP Calculus AB/BC, AP Statistics ve AP Micro/Macroeconomics güçlü ders zorluğu gösterir."
+      ],
+      "law_ir_politics": [
+        "Zorunlu AP yoktur; tarih, siyaset ve güçlü yazma/edebiyat dersleri önerilir."
+      ],
+      "psychology_cogsci": [
+        "AP Psychology, AP Statistics ve AP Biology faydalıdır."
+      ],
+      "humanities_arts_media": [
+        "Zorunlu AP yoktur; İngilizce/tarih/medya odaklı AP dersleri ve varsa yazma/üretim deneyimleri değer katar."
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Chemistry laboratuvar dersleri (CHEM 103 ve CHEM 105) AP ile verilmez; yalnızca teorik ders kredisi (CHEM 102/104) alınır.",
+      "AP Calculus AB 3 puanı MATH 234 (Business Calculus, 4 cr) verir; mühendislik/fen kalkülüs dizisi (MATH 220/221) yerine geçmez.",
+      "AP Physics C 3 veya 4 puanı PHYS 211/212 yerine geçmez; yalnızca PHYS 2-- genel seçmeli kredi verir (muafiyet için yeterlik sınavı gerekir)."
+    ],
+    "ap_seminar_research_counted": true,
+    "ap_credit_exemption_note": "Resmî College Board kurum kodu: 1836 (UIUC CITL / Office of Admissions AP politikası). Başlıca eşdeğerlikler: AP Calculus AB (3 → 4 cr MATH 234 Business Calculus; 4/5 → 5 cr MATH 220 Calc I); AP Calculus BC (3 + AB subscore 1–3 → 4 cr MATH 234; 3 + AB subscore 4–5 → 5 cr MATH 220; 4/5 → 8 cr MATH 220 + MATH 231 Calc I–II); AP Physics C: Mechanics (3 → 3 cr PHYS 2--; 4 → 4 cr PHYS 2--; 5 → 4 cr PHYS 211); AP Physics C: E&M (3 → 3 cr PHYS 2--; 4 → 4 cr PHYS 2--; 5 → 4 cr PHYS 212); AP Chemistry (3 → 3 cr CHEM 102; 4/5 → 6 cr CHEM 102 + CHEM 104, lab CHEM 103/105 VERİLMEZ); AP Biology (3 → 3 cr IB 100; 5 → 8 cr IB 150 + MCB 150); AP Computer Science A (4/5 → 3 cr CS 101); AP Seminar (3/4/5 → 3 cr LAS 1-- genel seçmeli kredi); AP Research (3/4/5 → 3 cr LAS 1-- genel seçmeli kredi). Kayıt sonrası DARS raporu ile kesin uygulama akademik danışman eşliğinde kontrol edilir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TEST-OPTIONAL (SAT veya ACT göndermek zorunlu değildir; başvuru gönderildikten sonra tercih değiştirilemez). SUPERSCORING YOKTUR (UIUC süper-skorlama yapmaz; gönderilirse en yüksek bileşik/toplam skor ve en yüksek alt skorlar bildirilir). Resmî UIUC kabul profili: genel kabul oranı ~%38,1 (ilk tercih bölüm kabul oranı %32,8; Grainger %23,3, Gies %22,5, LAS %40,6; saf CS <%7). SAT gönderen (%63 civarı) orta %50: 1440–1540; ACT orta %50: 31–35. Başvuruda self-report yeterlidir; yalnızca kabul alıp kayıt olunursa resmî skor gönderilir.",
+    "subject_entrance_tests": [],
+    "interview_required": "Standart lisans programlarında mülakat ve tavsiye mektubu YOKTUR (öneri mektubu kabul edilmez). İstisna: bazı Fine & Applied Arts programlarında (ör. müzik/tiyatro/dans) seçme (audition) veya Art & Design'da zorunlu portfolyo vardır."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Ana dili İngilizce olmayan ve 10–12. sınıflarını onaylı İngilizce konuşulan bir ülkede tamamlamayan tüm adaylar İngilizce yeterlik belgesi sunmalıdır (TOEFL iBT, IELTS Academic veya Duolingo English Test): (1) TOEFL iBT (21 Ocak 2026 öncesi 0–120 ölçeği): min 100 (her alt skor 20+) | TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği): min 5.0 (her alt skor 4.5+); (2) IELTS Academic: tipik kabul/rekabetçi aralık 7.5–8.0 (her modül en az 6.0–6.5); (3) Duolingo English Test (DET): tipik rekabetçi profil 135–145 aralığı. (Not: SAT EBRW / ACT English yüksek skorları bazı ilk yıl başvurularında bireysel olarak değerlendirilebilse de ayrı İngilizce testi sunulması şiddetle önerilir.)",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Türkiye, UIUC'nin onaylı İngilizce konuşulan ülkeler listesinde YER ALMAZ. Dolayısıyla İngilizce eğitim veren özel Türk liselerinden mezun olmak veya Türk MEB diploması taşımak otomatik İngilizce yeterlik muafiyeti SAĞLAMAZ; TOEFL iBT / IELTS Academic / DET skorlarından biri gönderilmelidir."
+  },
+  "application_process": {
+    "portal": "Common Application (commonapp.org) — $75 iade edilmeyen başvuru ücreti (fee waiver ağırlıklı olarak ABD içi/uygun adaylara tanımlanır). Başvuru açılışı: 1 Eylül.",
+    "deadlines": [
+      { "round": "Early Action (EA — Bağlayıcı Değil)", "date": "1 Kasım (ek belgeler 7 Kasım)", "note": "Karar açıklama: 29 Ocak. Grainger CS/Engineering ve Gies Business için EA şiddetle önerilir." },
+      { "round": "Regular Decision (RD — Bağlayıcı Değil)", "date": "5 Ocak (ek belgeler 11 Ocak)", "note": "Karar açıklama: 26 Şubat. Honors ve burs güncellemeleri: 1 Nisan'a kadar." },
+      { "round": "Kesin Kayıt / Decision Day", "date": "1 Mayıs", "note": "Kabul edilen öğrencilerin kayıt onayı son tarihi." }
+    ],
+    "reference_letters_count": "0 — UIUC lisans başvurularında TAVSİYE MEKTUBU KABUL ETMEZ (zorunlu portfolyo/audition isteyen özel FAA programları hariç).",
+    "essays_or_personal_statement": "Common App kişisel denemesine ek olarak UIUC BÖLÜME ÖZEL KISA YANITLAR (her biri max 150 kelime) ister: 1. Tercih Bölümü için 2 soru — (1) Son 3–4 yılda bölümle ilgili yaşadığınız ayrıntılı bir deneyim; (2) Mezuniyet sonrası kişisel/kariyer hedefleriniz ve bu bölümün sizi oraya nasıl taşıyacağı. İsteğe bağlı 2. Tercih Bölümü seçilirse +1 ek soru (150 kelime) zorunludur.",
+    "portfolio_or_maker_supplement": "School of Architecture (BSAS): 1. sınıf başvurularında PORTFOLYO YOKTUR. School of Art & Design (Graphic Design BFA, Industrial Design BFA, Studio Art BFA/BA ve Art Undeclared dahil): ZORUNLU çevrim içi portfolyo (~10 güncel özgün eser).",
+    "required_documents_checklist": [
+      "Common Application (1. ve varsa 2. tercih bölümü seçimi + bölüme özel 150 kelimelik kısa yanıtlar)",
+      "$75 iade edilmeyen başvuru ücreti",
+      "Lise not dökümleri / self-reported courses & grades (kayıt/mezuniyet sonrası resmî Türk MEB diploması ve İngilizce onaylı final transkript)",
+      "İngilizce yeterlik skoru (TOEFL iBT / IELTS Academic / Duolingo English Test — Türkiye'deki İngilizce eğitim veren özel liseler muafiyet sağlamaz)",
+      "İsteğe bağlı SAT/ACT skorları (test-optional; superscoring YOKTUR; başvuru sonrası tercih değiştirilemez)",
+      "Varsa AP skorları (kabul ve kayıt sonrası kredi için College Board kodu 1836)",
+      "School of Art & Design (Graphic/Industrial Design, Studio Art, Art Undeclared) başvurularında zorunlu çevrim içi portfolyo (~10 eser)",
+      "Kabul sonrası F-1 / J-1 vizesi (Form I-20) için tam yıllık mali yeterlik kanıtı (banka mektubu / sponsorluk belgesi)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 Uluslararası Lisans Garantili Öğrenim Ücreti (Illinois Undergraduate Guaranteed Tuition Program — UGTP, 4 yıl / 8 ardışık dönem sabit kur!): The Grainger College of Engineering, CS + X programları ve Gies College of Business: $47,800/yıl ($23,900/dönem, 12+ kredi tam zamanlı). Taban/Base Rate (LAS, AHS, ACES, Education, Social Work vb. — bölüm farkı olmayanlar) kesin yıllık kampüs-içi uluslararası tutarı dinamik hesaplayıcıdan teyit edilmelidir (verification_gaps içinde not edilmiştir). NOT: UGTP garantisi uluslararası lisans öğrencileri için de 4 yıl boyunca geçerlidir (yalnızca öğrenim ücretini kapsar; kampüs harçları, yurt/yemek ve sigorta yıllık güncellenebilir).",
+    "annual_tuition_eu": "Geçerli değil (ABD devlet üniversitesi: Illinois eyalet-içi 'resident' vs eyalet-dışı 'non-resident' vs 'international' ayrımı uygulanır; T.C. ve AB vatandaşları aynı uluslararası tarifeyi öder).",
+    "estimated_annual_living_cost": "2026-2027 tahmini yıllık yan giderler (OSFA / Admissions): Yurt ve yemek ~$15,858/yıl + Kitap ve materyal ~$1,200/yıl + Kişisel/ulaşım ~$2,840/yıl + Zorunlu kampüs harçları (~$3,500–$5,800 uluslararası/sağlık sigortası dahil). ZORUNLU ÖĞRENCİ SAĞLIK SİGORTASI (medical only): 2026-2027'de $876/dönem (Güz+Bahar = $1,752/yıl; Yaz dahilse +$876). TOPLAM TAHMİNÎ ULUSLARARASI COA (Grainger / Gies): ~$62,000–$73,000+/yıl.",
+    "visa_blocked_account_or_proof": "F-1 / J-1 vizesi (Form I-20 / DS-2019) düzenlenebilmesi için ilk akademik yılın toplam maliyetini (~$62,000–$73,000+ programına göre) kapsayan banka dökümü / resmî sponsorluk belgesi zorunludur.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Merkezî Need-Based Finansal Yardım (YOK)",
+        "coverage": "Yok ($0)",
+        "criteria": "UIUC, uluslararası lisans öğrencilerine federal, eyalet veya kurumsal need-based finansal yardım / burs VERMEZ.",
+        "deadline": "Uygun değil"
+      },
+      {
+        "name": "Sınırlı Başarı (Merit) ve Bölüm İçi Burslar",
+        "coverage": "Çok sınırlı ve kısmi; tam burs neredeyse yoktur.",
+        "criteria": "Kabul başvurusuyla bazı sınırlı merit burslara otomatik değerlendirme yapılabilir; gelen uluslararası 1. sınıf öğrencileri için kontenjan oldukça dardır. Dış burslar veya aile bütçesi planlanmalıdır.",
+        "deadline": "Başvuru son tarihiyle (EA 1 Kasım önerilir) otomatik değerlendirme; bazı fakülte ödülleri Nisan başına kadar bildirilir."
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir. UIUC'de bu hedefler için MCB/IB, Bioengineering, Applied Health Sciences, Political Science veya Economics üzerinden pre-med / pre-law rotaları izlenir.",
+  "fit_by_field": {
+    "cs_software": "ABD ve dünya zirvesi (QS Subject 2026 CS skor 76.5, ~#32–35 bandı). Grainger B.S. CS ve CS + Physics / CS + Bioengineering iç transfere TAMAMEN KAPALIDIR (direct-admit only); kabul oranı tek haneli (~%7 altı). LAS/diğer fakültelerdeki CS + X alternatifleri de çok seçicidir.",
+    "core_engineering": "Amiral gemisi alan (Grainger College of Engineering — %23,3 ilk tercih kabul oranı): ECE (EE/CompE), MechSE, Aerospace, Civil & Environmental, Materials Science, Industrial/Systems Engineering. 4 yıl sabit $47,800/yıl garantili uluslararası harç büyük öngörülebilirlik sağlar.",
+    "design_3d_modeling": "Çok dengeli seçenek: School of Architecture BSAS (1. sınıfta PORTFOLYO İSTENMEZ!) ve School of Art & Design Industrial Design / Graphic Design / Studio Art BFA/BA (10 eserlik zorunlu portfolyo).",
+    "biomedical_bioeng": "Grainger Bioengineering güçlü biyomühendislik eğitimi ve araştırma altyapısı sunar; CS + Bioengineering doğrudan kabul şartına tabidir.",
+    "molecular_compbio": "LAS MCB, Integrative Biology ve Statistics güçlü araştırma ve veri/yaşam bilimi tabanı sunar (LAS genel ilk tercih kabul oranı %40,6).",
+    "medicine_health": "ABD'de MD/DDS lisansüstüdür. Lisansta College of Applied Health Sciences (Kinesiology, Community Health, Speech & Hearing Science, Recreation/Sport/Tourism) sağlık bilimleri rotaları sunar.",
+    "econ_business_finance": "Çok güçlü: Gies College of Business (ilk tercih kabul %22,5; özellikle Accountancy ve Finance çok güçlü; $47,800/yıl garantili harç) ile LAS Economics ve ACES ACE alternatifleri.",
+    "law_ir_politics": "Klasik LLB yoktur (JD lisansüstüdür). LAS Political Science güçlü pre-law tabanı oluşturur.",
+    "psychology_cogsci": "LAS Psychology (B.S.) araştırma odaklı kapsamlı bir lisans programı sunar.",
+    "humanities_arts_media": "College of Media (Journalism B.S.), College of ACES (20+ uygulamalı fen/çevre/gıda/ekonomi programı) ve FAA sanat/tasarım programları geniş seçenekler sağlar."
+  },
+  "general_notes": {
+    "advantages": [
+      "4 YIL SABİT GARANTİLİ HARÇ (Illinois Tuition Guarantee — UGTP): Uluslararası lisans öğrencilerine de 8 ardışık dönem boyunca sabit öğrenim ücreti güvencesi sunar (2026-27 Grainger & Gies: $47,800/yıl).",
+      "Mühendislik ve CS'te dünya çapında marka gücü (Siebel School of Computing and Data Science; Grainger Engineering; CS + X disiplinlerarası ekosistemi).",
+      "Tavsiye mektubu gerekmez (sadece notlar, ders zorluğu, test tercihleri ve bölüme özel 150 kelimelik net kısa denemeler).",
+      "Architecture (BSAS) 1. sınıf başvurularında portfolyo şartı YOKTUR; Art & Design (Industrial/Graphic Design, Studio Art) için 10 eserlik çevrim içi portfolyo yeterlidir.",
+      "Duolingo English Test (DET) kabul edilir (TOEFL iBT ve IELTS Academic yanında).",
+      "AP Calculus BC (4/5 → 8 cr), Physics C (5 → PHYS 211/212), Biology (5 → 8 cr) ve AP Seminar/Research (3'er cr genel seçmeli) için şeffaf CITL kredi tablosu."
+    ],
+    "risks_and_traps": [
+      "ULUSLARARASI İHTİYAÇ BURSU (NEED-BASED AID) YOK: Kamu üniversitesi olduğundan uluslararası lisans öğrencilerine need-based yardım VERİLMEZ; I-20 için ~$62K–$73K+/yıl fon kanıtı şarttır.",
+      "GRAINGER CS İÇ TRANSFERRİ TAMAMEN KAPALI: B.S. Computer Science (ve CS + Physics / CS + Bioengineering) programlarına başka bir bölümden veya Engineering Undeclared'dan geçilemez! 1. tercih stratejisi hayatidir.",
+      "2. TERCİH & YEDEK STRATEJİSİ: Seçici CS ve Gies programları kolay 2. tercih olarak çalışmaz; denemelerde her iki tercih için de gerçekçi ve tutarlı ilgi gösterilmelidir.",
+      "SUPERSCORING YOK & TEST TERCİHİ KESİNDİR: SAT/ACT test-optional olsa da başvuru gönderildikten sonra tercih değiştirilemez ve UIUC süper-skorlama yapmaz.",
+      "İNGİLİZCE MUAFİYETİ YOK: Türkiye onaylı İngilizce konuşulan ülkeler listesinde olmadığından İngilizce eğitim veren özel Türk liseleri muafiyet sağlamaz; TOEFL (21 Ocak 2026 sonrası yeni 1–6 ölçeğinde 5.0, alt 4.5+), IELTS veya DET gönderilmelidir.",
+      "AP KREDİ TUZAKLARI: AP Chemistry laboratuvar (CHEM 103/105) kredisi vermez; AP Physics C 4 puanı PHYS 211/212 yerine geçmez (yalnızca 5!); AP CS A yalnızca CS 101 verir."
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre UIUC hedefleyen adaylar için L11–L12 stratejisi: (1) Bütçe planlamasını baştan yapın: need-based burs yoktur ancak 4 yıl sabit garantili harç (2026-27 Grainger/Gies $47,800/yıl; toplam COA ~$62K–$73K+/yıl) öngörülebilirlik sağlar. (2) Grainger CS, CS+X veya mühendislik hedefliyorsanız doğrudan 1. tercih olarak başvurun (iç transfer kapalıdır!) ve L11–L12'de AP Calculus BC (hedef 4–5), AP Physics C: Mechanics & E&M (PHYS 211/212 muafiyeti için hedef 5!) ve AP Chemistry (hedef 4–5; lab hariç) derslerine öncelik verin. (3) Gies Business veya LAS Economics için güçlü matematik + AP Micro/Macro + AP Statistics yanında 150 kelimelik bölüm denemelerinde somut proje/deneyim gösterin. (4) Tasarım/Mimarlık için BSAS'ta portfolyo gerekmediğini, ancak Industrial/Graphic Design ve Studio Art (Art Undeclared dahil) için 10 eserlik portfolyoya L11'de başlamanız gerektiğini unutmayın. (5) İngilizce eğitim veren özel Türk liselerinden muafiyet olmadığı için L11 sonunda TOEFL iBT (yeni 1–6 ölçeğinde 5.0, alt 4.5+), IELTS Academic (7.5+ hedef) veya Duolingo (135–145 hedef) skorunuzu hazırlayın. (6) Early Action (1 Kasım) özellikle CS, Grainger ve Gies için kritik önem taşır."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sırası (#70) ve QS Subject 2026 CS skoru (76.5; kesin sıra bandı ~#32–35) resmî illinois.edu duyurusu yerine QS/ikincil özet kaynaklarından alınmıştır.",
+    "2026-2027 'Base Rate' (LAS, AHS, ACES, Media, FAA) tam zamanlı kampüs-içi uluslararası yıllık öğrenim ücreti ($47,800/yıl Engineering/Gies garantili tarifesi teyit edildi, ancak taban kampüs-içi tutar yerine study-abroad dönemsel özet rakamları döndü); kesin dolar tutarı registrar.illinois.edu/tuition/tuition-fee-rates/ ve Illinois Cost Calculator üzerinden kontrol edilmelidir.",
+    "Common Data Set (CDS 2025-2026) toplam başvuru/kabul ham sayıları ve uluslararası ayrı kabul oranı bu turda PDF'ten doğrudan okunamamıştır; resmî admissions.illinois.edu kabul oranları (%38,1 genel, %32,8 ilk tercih, %23,3 Grainger, %22,5 Gies, %40,6 LAS; SAT 1440–1540, ACT 31–35) esas alınmıştır.",
+    "Grainger saf Computer Science kesin yüzdesi (ikincil kaynaklarda ~%7 altı olarak geçmektedir) resmî tekil sayfa tablosunda ayrı satır olarak teyit edilmelidir."
+  ],
+  "source_urls": [
+    "https://admissions.illinois.edu/",
+    "https://admissions.illinois.edu/apply/freshman/dates",
+    "https://admissions.illinois.edu/apply/freshman/process",
+    "https://admissions.illinois.edu/apply/freshman/admit-rate",
+    "https://admissions.illinois.edu/apply/freshman/profile",
+    "https://admissions.illinois.edu/apply/freshman/essays",
+    "https://admissions.illinois.edu/apply/freshman/test-optional",
+    "https://admissions.illinois.edu/apply/freshman/english-proficiency",
+    "https://admissions.illinois.edu/apply/international/requirements",
+    "https://admissions.illinois.edu/invest/tuition",
+    "https://admissions.illinois.edu/invest/financial-aid",
+    "https://registrar.illinois.edu/tuition/tuition-fee-rates/",
+    "https://osfa.illinois.edu/",
+    "https://si.illinois.edu/",
+    "https://siebelschool.illinois.edu/academics/undergraduate/degree-program-options/bs-computer-science",
+    "https://siebelschool.illinois.edu/academics/undergraduate/degree-program-options/cs-x-degree-programs",
+    "https://ece.illinois.edu/academics/ugrad",
+    "https://mechanical.illinois.edu/undergraduate",
+    "https://aerospace.illinois.edu/academics/undergraduate",
+    "https://cee.illinois.edu/academics/undergraduate-programs",
+    "https://matse.illinois.edu/academics/undergraduate",
+    "https://ise.illinois.edu/undergraduate",
+    "https://bioengineering.illinois.edu/academics/undergraduate",
+    "https://giesbusiness.illinois.edu/undergraduate-hub",
+    "https://economics.illinois.edu/academics/undergraduate-program",
+    "https://mcb.illinois.edu/undergrad",
+    "https://stat.illinois.edu/academics/undergraduate-programs",
+    "https://pol.illinois.edu/academics/undergraduate-program",
+    "https://psychology.illinois.edu/academics/undergraduate-program",
+    "https://arch.illinois.edu/academics/undergraduate-programs/",
+    "https://art.illinois.edu/admissions/undergraduate/",
+    "https://www.media.illinois.edu/degrees-programs/undergraduate/journalism",
+    "https://ahs.illinois.edu/undergraduate-majors-and-minors",
+    "https://aces.illinois.edu/academics/programs",
+    "https://catalog.illinois.edu/undergraduate/ugradmajors/"
+  ],
+  "verified_date": "2026-12-21"
+}

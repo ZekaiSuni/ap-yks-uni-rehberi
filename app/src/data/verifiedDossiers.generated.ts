@@ -41564,6 +41564,1580 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://admission.universityofcalifornia.edu/tuition-financial-aid/tuition-cost-of-attendance/tuition-stability-plan.html"
     ],
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_ucsd",
+    "university_name": "University of California, San Diego (UCSD)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "ucsd.edu",
+    "academic_year_checked": "2026-2027 (Fall 2027 başvuru döngüsü; CDS 2025-2026 resmî Fall 2025 profili ve 2026-2027 ücret verileriyle)",
+    "qs_2026_overall": "#66 dünya (QS World University Rankings 2026 — arama özetinden teyit; resmî ucsd.edu basın bülteni veya topuniversities.com üzerinden doğrudan çekilemedi, verification_gaps'te kayıtlı)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science",
+        "ucas_or_program_code": "CSE-BS-003",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Jacobs School of Engineering — SELECTIVE MAJOR (kontenjan sınırlı; 1. sınıfta doğrudan başvuru şiddetle önerilir)",
+          "Devam eden öğrenci geçişi (yılda 1 kez, 1 Eylül son tarih): en az 1 normal çeyrek kayıtlı olma (1–6 çeyrek aralığı), tarama derslerinde min C- ve 2.0 UC GPA gerekir; puan temelli yarışmalı değerlendirmede kabul GARANTİ DEĞİLDİR",
+          "Transfer öğrencilerinin kayıt sonrası seçici bölümlere geçişine kural olarak izin verilmez; çeyrek (quarter) sistemi"
+        ],
+        "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Artificial Intelligence",
+        "ucas_or_program_code": "CSE-BS-004",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Jacobs School of Engineering (Department of Computer Science and Engineering) — SELECTIVE MAJOR",
+          "Makine öğrenmesi, bilgisayarlı görü, doğal dil işleme, robotik ve veri etiği odaklı lisans programı",
+          "Aynı zamanda bölümde B.S. Computer Science with a Specialization in Bioinformatics seçeneği de sunulur"
+        ],
+        "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Engineering",
+        "ucas_or_program_code": "CSE-BS-001",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Jacobs School of Engineering (CSE ve ECE ortak programı) — SELECTIVE MAJOR",
+          "İlk tercih olarak seçildiğinde seçici olmayan bir alternatif bölüm (alternate major) yazılması resmî olarak önerilir"
+        ],
+        "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Data Science",
+        "ucas_or_program_code": "DSC-BS-001",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Halıcıoğlu Data Science Institute (HDSI) — SELECTIVE MAJOR",
+          "Tüm Data Science programları (ortak Business Data Science B.S. [DSC-BS-002] dahil) seçici/kontenjan sınırlı statüdedir",
+          "Sonradan geçiş için tarama dersleri (MATH 18/31AH, MATH 20C/31BH, DSC 10) ve yarışmalı Selective Major başvurusu (1 Eylül) gerekir"
+        ],
+        "official_program_url": "https://datascience.ucsd.edu/undergraduate/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Jacobs School of Engineering (MAE) — SELECTIVE MAJOR; 1. sınıfta doğrudan başvuru önerilir",
+          "AP Calculus BC (4–5 → MATH 20A/20B) ve AP Physics C: Mechanics (4–5 → PHYS 1A/2A) doğrudan ders muafiyeti sağlar"
+        ],
+        "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Aerospace Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Jacobs School of Engineering (MAE) — SELECTIVE MAJOR",
+          "Güçlü matematik ve fizik hazırlığı beklenir; sonradan geçiş yarışmalıdır ve garanti edilmez"
+        ],
+        "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Electrical Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Jacobs School of Engineering (ECE) — SELECTIVE MAJOR (bölüm ayrıca Engineering Physics B.S. sunar)"
+        ],
+        "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Chemical Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Jacobs School of Engineering (Chemical and Nano Engineering) — SELECTIVE MAJOR",
+          "Not: Aynı bölümdeki NanoEngineering B.S. ve Structural Engineering B.S. 'screened major' statüsündedir (tarama derslerini geçen öğrenciler ilan edebilir)"
+        ],
+        "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Structural Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Jacobs School of Engineering — SCREENED MAJOR (seçici kontenjan sınırı yerine belirlenen tarama kriterlerini sağlayan öğrenciler bölümü ilan edebilir)"
+        ],
+        "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "NanoEngineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Jacobs School of Engineering (Chemical and Nano Engineering) — SCREENED MAJOR"
+        ],
+        "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Visual Arts: Speculative Design",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Department of Visual Arts — geleneksel B.Arch Mimarlık veya Endüstriyel Tasarım yerine disiplinlerarası tasarım, dijital medya, arayüz ve gelecek senaryoları odaklı stüdyo/araştırma programı",
+          "Portfolyo ZORUNLU DEĞİLDİR (isteğe bağlı olarak sunulabilir; değerlendirmeye ek katkı sağlar)"
+        ],
+        "official_program_url": "https://visarts.ucsd.edu/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Visual Arts: Interdisciplinary Computing and the Arts (ICAM)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Department of Visual Arts (Müzik bölümü iş birliğiyle) — bilgisayar bilimi, dijital sanat, yazılım kültürü ve yaratıcı teknoloji kesişimi",
+          "Kentsel tasarım/mimarlık yüksek lisansına (M.Arch.) hazırlık için ayrıca Urban Studies and Planning (B.A.) programı mevcuttur"
+        ],
+        "official_program_url": "https://visarts.ucsd.edu/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Bioengineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Shu Chien-Gene Lay Department of Bioengineering (Jacobs School) — SELECTIVE MAJOR",
+          "Alt programlar: Bioengineering, Bioengineering: Biotechnology, Bioengineering: Bioinformatics ve Bioengineering: BioSystems"
+        ],
+        "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Molecular and Cell Biology",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "School of Biological Sciences — Bahar 2025 itibarıyla tüm Biyoloji bölümleri NON-SELECTIVE (seçici olmayan) statüye geçmiştir!",
+          "AP Biology (4–5) → BILD 1, 2, 3 muafiyeti sağlar; AP Chemistry (5) → CHEM 6A, 6B, 6C muafiyeti sağlar"
+        ],
+        "official_program_url": "https://biology.ucsd.edu/education/undergrad/maj-min/majors/index.html"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biology with Specialization in Bioinformatics",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "School of Biological Sciences — NON-SELECTIVE (biyoinformatik, hesaplamalı biyoloji ve nicel yaşam bilimleri)"
+        ],
+        "official_program_url": "https://biology.ucsd.edu/education/undergrad/maj-min/majors/index.html"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Public Health",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Herbert Wertheim School of Public Health — SELECTIVE MAJOR (tüm konsantrasyonlar dahil)",
+          "UCSD'de lisans düzeyinde Tıp (MD) veya Diş Hekimliği (DDS) yoktur (mesleki/yüksek lisans düzeyindedir)"
+        ],
+        "official_program_url": "https://ph.ucsd.edu/undergrad/index.html"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Global Health",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Global Health Program — disiplinlerarası sağlık ve tıp öncesi (pre-med) alternatifi; B.S. daha yoğun fen dersi içerir",
+          "100 saatlik Global Health Field Experience ve capstone proje zorunludur"
+        ],
+        "official_program_url": "https://globalhealthprogram.ucsd.edu/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business Economics",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Department of Economics & Rady School of Management ortak programı — klasik BBA yerine ekonomi + muhasebe/finans/yönetim birleşimi",
+          "AP Microeconomics (5 → ECON 1) ve AP Macroeconomics (5 → ECON 3) muafiyeti sağlar"
+        ],
+        "official_program_url": "https://economics.ucsd.edu/undergraduate-program/major-minor-requirements/index.html"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics / Mathematics-Economics",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Department of Economics — NON-SELECTIVE; nicel ekonomi ve ekonometri için Mathematics-Economics B.S. de mevcuttur",
+          "Not: Rady School ve HDSI ortak Business Data Science (B.S., DSC-BS-002) programı ise SELECTIVE statüdedir"
+        ],
+        "official_program_url": "https://rady.ucsd.edu/programs/undergraduate/index.html"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Department of Political Science — NON-SELECTIVE; odak alanları: International Relations, Public Law, Public Policy, Comparative Politics, Political Theory ve Data Analytics (B.S.)",
+          "UCSD'de lisans düzeyinde Hukuk (LLB) yoktur"
+        ],
+        "official_program_url": "https://polisci.ucsd.edu/undergrad/index.html"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "International Studies",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "International Studies Program (ISP) — NON-SELECTIVE; Political Science, Economics, International Business, History, Literature gibi disiplin hatları içerir",
+          "School of Global Policy and Strategy (GPS) ile 5 yıllık ortak BA/MIA (Master of International Affairs) programı mevcuttur"
+        ],
+        "official_program_url": "https://isp.ucsd.edu/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Cognitive Science",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Department of Cognitive Science (dünyanın ilk Bilişsel Bilim bölümü) — NON-SELECTIVE!",
+          "B.S. uzmanlıkları: Machine Learning & Neural Computation, Design & Interaction (UX/UI), Neuroscience, Clinical Aspects of Cognition, Language & Culture, Cognitive Behavioral Neuroscience"
+        ],
+        "official_program_url": "https://cogsci.ucsd.edu/undergraduates/major/index.html"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Department of Psychology — NON-SELECTIVE; Clinical Psychology gibi uzmanlık alanları içerir",
+          "AP Psychology (4–5) → PSYC 1 muafiyeti sağlar"
+        ],
+        "official_program_url": "https://psychology.ucsd.edu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Theatre",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Department of Theatre and Dance — oyunculuk, tasarım, yazarlık, yönetmenlik; isteğe bağlı portfolyo/audition videosu sunulabilir"
+        ],
+        "official_program_url": "https://theatre.ucsd.edu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Music",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Department of Music — isteğe bağlı audition/portfolyo değerlendirmeye ek katkı sağlar"
+        ],
+        "official_program_url": "https://music-cms.ucsd.edu/ugrad/index.html"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History / Literature",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "School of Arts and Humanities — NON-SELECTIVE; ayrıca Urban Studies and Planning (B.A., https://usp.ucsd.edu/) ve Visual Arts Studio/Media/Art History B.A. seçenekleri mevcuttur"
+        ],
+        "official_program_url": "https://history.ucsd.edu/undergrad/index.html"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": "UC asgari uluslararası/eyalet-dışı GPA: 3.40/4.00 (10. ve 11. sınıf A–G derslerinden); gerçek rekabet düzeyi çok daha yüksektir — CDS 2025–2026 (Fall 2025 kayıtlı 1. sınıf) ortalama ağırlıksız lise GPA: 3.88 (31%'i 4.00, 54%'ü 3.75–3.99); Fall 2026 ön profil ağırlıklı UC GPA %25–75: 4.12–4.28.",
+      "details": "Türkiye, UC sisteminin 'All other countries' kategorisindedir: 12 yıllık Türk MEB lise diploması + 15 yıllık A–G üniversite hazırlık ders örüntüsüyle (2 yıl tarih/sosyal bilim, 4 yıl İngilizce/edebiyat, 3 yıl [4 önerilir] matematik, 2 yıl [3 önerilir] laboratuvar bilimi, 2 yıl [3 önerilir] yabancı dil, 1 yıl görsel/sahne sanatları, 1 yıl seçmeli) doğrudan 1. sınıfa başvuru yapılır. YKS (TYT/AYT) zorunluluğu yoktur. Değerlendirme tamamen bütünseldir (akademik başarı, A–G ötesi AP/IB ders zorluğu, 4 PIQ ve kişisel nitelikler). Başvuruda transkript veya tavsiye mektubu gönderilmez; tüm ders/notlar ve AP/IB sınavları öz beyan (self-report) edilir. İlk tercih olarak seçici (selective) bir bölüm seçildiğinde, seçici olmayan bir alternatif bölüm (alternate major) belirtilmesi UCSD tarafından kuvvetle önerilir."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_and_strongly_recommended_for_rigor",
+      "min_ap_count": "Zorunlu asgari AP sayısı yoktur (bütünsel değerlendirmede okulun sunduğu AP/ileri derslerde yüksek başarı beklenir)",
+      "min_ap_scores": "AP zorunlu değildir; üniversite kredisi ve kolej GE muafiyeti için genelde 3/5, kritik bölüm dersi muafiyeti için çoğunlukla 4–5/5 aranır",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu değil; AP Calculus BC (4–5 → MATH 20A+20B), AP Physics C: Mechanics (4–5 → PHYS 1A/2A) ve AP Computer Science A (4–5 → CSE 8A) önerilir"
+        ],
+        "core_engineering": [
+          "Zorunlu değil; AP Calculus BC (4–5), AP Physics C: Mechanics & E&M (4–5) ve AP Chemistry (5 → CHEM 6A/6B/6C) güçlü avantaj sağlar"
+        ],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [
+          "Zorunlu değil; AP Calculus BC, AP Chemistry (4–5), AP Biology (4–5) ve AP Physics C: Mechanics önerilir"
+        ],
+        "molecular_compbio": [
+          "Zorunlu değil; AP Biology (4–5 → BILD 1,2,3), AP Chemistry (5 → CHEM 6A/6B/6C), AP Calculus AB/BC önerilir"
+        ],
+        "medicine_health": [
+          "Zorunlu değil; Public Health/Global Health ve pre-med yolu için AP Biology, AP Chemistry, AP Statistics/Calculus önerilir"
+        ],
+        "econ_business_finance": [
+          "Zorunlu değil; AP Calculus AB/BC, AP Microeconomics (5 → ECON 1), AP Macroeconomics (5 → ECON 3), AP Statistics önerilir"
+        ],
+        "law_ir_politics": [],
+        "psychology_cogsci": [
+          "Zorunlu değil; AP Psychology (4–5 → PSYC 1), AP Statistics, AP Biology ve (ML/Neural Computation için) AP Calculus BC önerilir"
+        ],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar (kredi/birim VERMEZ — yalnız 3–5 puanla UC Entry Level Writing Requirement [ELWR] şartını karşılar)",
+        "AP Research (kredi/birim VERMEZ — yalnız 3–5 puanla UC Entry Level Writing Requirement [ELWR] şartını karşılar)"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "Resmî UCSD AP Credit Chart PDF'sine (catalog.ucsd.edu/_files/advanced-placement-credit-chart.pdf, 2023–24 kataloğu) göre 3+ puanla kredi ve 8 kolej arasında değişen Genel Eğitim (GE) muafiyeti verilir (AP birimleri bölüm ilanı azami kredi limitine sayılmaz): (1) AP Calculus AB (4 kredi): 3 = MATH 10A; 4–5 = MATH 20A veya 10A. (2) AP Calculus BC (8 kredi; AB+BC toplam max 8): 3 = MATH 20A (veya 10A+10B); 4–5 = MATH 20A+20B (veya 10A+10B). (3) AP Physics 1 veya 2 (8 kredi): PHYS 10 muafiyeti; AP Physics C: Mechanics (4 kredi): 3 = PHYS 1A, 4–5 = PHYS 1A/2A; AP Physics C: E&M (4 kredi): 3 = PHYS 1B, 4–5 = PHYS 1B/2B (tüm fizik sınavları toplam max 8 kredi!). (4) AP Chemistry (8 kredi): 3 = CHEM 4; 4 = CHEM 6A; 5 = CHEM 6A, 6B, 6C. (5) AP Biology (8 kredi): 3 = BILD 10; 4–5 = BILD 1, 2, 3. (6) AP Computer Science A (8 kredi): 4–5 = CSE 8A (CSE 11 önerilir); AP CSP (8 kredi): 4–5 = CSE 3. (7) AP Microeconomics (4 kredi): 5 = ECON 1; AP Macroeconomics (4 kredi): 5 = ECON 3. (8) AP Psychology (4 kredi): 4–5 = PSYC 1. (9) AP Statistics (4 kredi): ders muafiyeti yok (seçmeli/kolej GE kredisi). (10) AP Seminar & AP Research: 0 kredi (not eligible for credit), ancak 3–5 puan UC Entry Level Writing Requirement (ELWR) şartını karşılar. (11) UCSD'nin Sekiz Kolej Sistemi (Revelle, Muir, Marshall, Warren, ERC, Sixth, Seventh, Eighth) birbirinden farklı GE kurallarına sahiptir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TAMAMEN TEST-FREE: UC San Diego kabul veya burs kararlarında SAT ve ACT puanlarını KESİNLİKLE DİKKATE ALMAZ (başvuruda kullanılmaz). Yalnız kayıt sonrası ders yerleşimi için alternatif olarak sunulabilir.",
+      "subject_entrance_tests": [],
+      "interview_required": "Genel kabulde mülakat YOKTUR. Music, Theatre & Dance ve Visual Arts adayları için portfolyo/audition videosu İSTEĞE BAĞLIDIR (optional; gönderilmemesi kabulü engellemez)."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "UCSD resmî uluslararası asgari eşikleri (admissions.ucsd.edu/international/index.html): TOEFL iBT yeni 1–6 ölçeği (Ocak 2026 ve sonrası) min 4.5 | TOEFL iBT eski 0–120 ölçeği (Ocak 2026 öncesi) min 83 | IELTS Academic min 7 | Duolingo English Test (DET) min 115. Alternatif olarak AP English Language & Composition veya AP English Literature & Composition (3, 4 veya 5) ya da IB English Language A (HL: 5–7 / SL: 6–7) İngilizce yeterliğini sağlar.",
+      "rc_english_medium_waiver_accepted": true,
+      "local_language_requirement": null,
+      "notes": "İngilizce yeterliği, ana dili İngilizce olmayan ve lise eğitimi İngilizcenin eğitim dili olmadığı bir ülkede tamamlanan adaylardan istenir. İngilizce eğitim veren özel Türk liselerinde tüm lise eğitiminin İngilizce görülmesi veya AP English (3–5) / IB English A (HL 5–7, SL 6–7) sunulması UC genelinde yeterlik yolu olarak kabul görür; ancak belirsizlik yaşamamak adına başvuru öncesinde resmî TOEFL iBT (yeni 4.5+ / önerilen 5+), IELTS (7+) veya DET (115+) skoru bulundurmak en güvenli stratejidir."
+    },
+    "application_process": {
+      "portal": "University of California (UC) Application (admission.universityofcalifornia.edu/apply-now.html). Uluslararası başvuru ücreti: kampüs başına $95 (ABD içi $80). ERKEN BAŞVURU (EA/ED) YOKTUR. Yalnız Fall (Güz) dönemi kabulü vardır (CDS C14–C15). UC başvurusunda 8 kolej (Revelle, Muir, Marshall, Warren, ERC, Sixth, Seventh, Eighth) sıralanır; kolej tercihi kabul şansını ETKİLEMEZ.",
+      "deadlines": [
+        {
+          "round": "UC Başvuru Açılışı (Fall 2027)",
+          "date": "1 Ağustos 2026",
+          "note": "Başvuru doldurulmaya açılır"
+        },
+        {
+          "round": "UC Başvuru Gönderim Penceresi (Tek Dönem)",
+          "date": "1 Ekim – 30 Kasım 2026",
+          "note": "EA/ED yoktur; CDS C14 son tarih 30 Kasım"
+        },
+        {
+          "round": "Kabul Karar Bildirimi (First-Year)",
+          "date": "15 Mart itibarıyla (rolling, Mart sonuna kadar)",
+          "note": "CDS C16 resmî tarihi: 3/15 başlangıç"
+        },
+        {
+          "round": "Kayıt Onayı (SIR Deposit)",
+          "date": "1 Mayıs 2027",
+          "note": "CDS C17 resmî tarihi: 5/1"
+        },
+        {
+          "round": "Resmî Final Transkript & AP/IB Skorları",
+          "date": "Transkript: 1 Temmuz 2027 | AP/IB: 15 Temmuz 2027",
+          "note": "Kabul edilen öğrenciler için zorunlu teslim"
+        }
+      ],
+      "reference_letters_count": "UCSD/UC genel lisans başvurusunda tavsiye mektubu İSTENMEZ ve kabul edilmez.",
+      "essays_or_personal_statement": "UC Personal Insight Questions (PIQs): 8 sorudan seçilen 4 soruya yanıt; her biri en fazla 350 kelime (tüm sorular eşit ağırlıklıdır).",
+      "portfolio_or_maker_supplement": "Genel başvurularda YOKTUR. Yalnız Music, Theatre & Dance ve Visual Arts adayları isterlerse isteğe bağlı (optional) portfolyo/audition videosu yükleyebilir.",
+      "required_documents_checklist": [
+        "UC Application (1 Ekim – 30 Kasım 2026) ve kampüs başına $95 uluslararası başvuru ücreti",
+        "4 adet UC Personal Insight Question (PIQ) yanıtı (8 sorudan 4'ü, her biri max 350 kelime)",
+        "Eksiksiz öz beyan akademik geçmiş (9–12. sınıf Türk MEB transkriptindeki tüm dersler ve notlar)",
+        "AP ve diğer uluslararası/harici sınav sonuçları ve planlanan sınavlar",
+        "İngilizce yeterlik belgesi (TOEFL iBT 4.5+/83+ / IELTS 7+ / DET 115+ / AP English 3–5 / IB English A)",
+        "8 kolej tercih sıralaması (Revelle, Muir, Marshall, Warren, ERC, Sixth, Seventh, Eighth) — kabul kararını etkilemez, GE yapısını belirler",
+        "Seçici bölüm tercihinde seçici olmayan alternatif bölüm (alternate major) seçimi",
+        "Kabul sonrası: I-20 / F-1 vizesi için yeterli mali kaynak kanıtı ve resmî final transkript/AP skor teslimi (1 Temmuz / 15 Temmuz)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026–2027 UCSD resmî lisans maliyetleri (CDS 2025–2026 Bölüm G1 & G5): Yeni 1. sınıf eyalet-dışı/uluslararası Tuition (NRST $39.270 dahil) $53.472 + Zorunlu Kampüs Ücretleri (Required Fees) $3.789 = $57.261/yıl (eski kohortlar: $49.280 + $3.713 = $52.993). UC Tuition Stability Plan uyarınca giriş kohortunun temel Tuition ve NRST tutarı 6 akademik yıla kadar sabit kalır.",
+      "annual_tuition_eu": "ABD vatandaşları için de Kaliforniya dışı (out-of-state) ücret aynıdır ($57.261/yıl harç + yaşam). Yalnız Kaliforniya eyaletinde ikamet edenler NRST ($39.270) ödemez (2026–27 1. sınıf in-state Tuition $14.202 + Required Fees $3.789 = $17.991).",
+      "estimated_annual_living_cost": "2026–2027 UCSD resmî kampüs içi (CDS G1 & G5, 9 ay): Konaklama + Yemek $20.443 + Kitap/Malzeme $1.203 + Ulaşım $921 + Kişisel $2.760 → TOPLAM EYALET-DIŞI / ULUSLARARASI COA (sağlık sigortası hariç veya ücret içi durumuna göre): ~$82.588/yıl (+ ayrı faturalandırılması hâlinde UC SHIP sağlık sigortası ve tek seferlik $200 vize yönetim ücreti).",
+      "visa_blocked_account_or_proof": "F-1 öğrenci vizesi ve I-20 için tüm tahmini eğitim ve yaşam giderlerini (2026–27 bandında ~$82.600+) karşılayacak mali kaynak kanıtı zorunludur (admissions.ucsd.edu/why/cost-aid/index.html).",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "UCSD Uluslararası Lisans İhtiyaç Temelli Mali Yardım Politikası",
+          "coverage": "$0 (Federal, eyalet veya kurumsal ihtiyaç temelli burs YOKTUR)",
+          "criteria": "Resmî admissions.ucsd.edu/why/cost-aid/index.html: 'International students are not eligible to receive federal or state financial aid.' CDS 2025–2026 H7'de de 'Not eligible' işaretlidir. (CDS H6 notu: 214 nonresident lisans öğrencisi ortalama $10.290, toplam $2.202.096 tutarında sınırlı kurumsal/spor/özel ödül almıştır; ancak yeni uluslararası adaylar finansman planını tamamen öz kaynak veya dış burs üzerine kurmalıdır.)",
+          "deadline": "Uygulanamaz"
+        },
+        {
+          "name": "Dış / Özel veya Ülke Kaynaklı Burslar",
+          "coverage": "Dış kaynağa göre değişir",
+          "criteria": "T.C. vatandaşları yalnızca dış vakıf ve uluslararası sponsorluk burslarına başvurabilir.",
+          "deadline": "İlgili dış kurumun takvimine göre"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "UCSD'de lisans düzeyinde Tıp (MD), Diş Hekimliği (DDS), Hukuk (LLB/JD), akredite Mimarlık (B.Arch.) veya klasik Endüstriyel Tasarım yoktur. Tıp öncesi (pre-med) için Biological Sciences (non-selective!), Global Health veya Bioengineering; hukuk öncesi (pre-law) için Political Science (Public Law odağı), Economics veya History; M.Arch. öncesi için Urban Studies and Planning (Urban Design) veya Structural Engineering; MBA öncesi için Business Economics veya Business Data Science güçlü köprülerdir. Ayrıca International Studies + GPS iş birliğinde 5 yıllık BA/MIA (Master of International Affairs) programı sunulur.",
+    "fit_by_field": {
+      "cs_software": "Çok güçlü: CSE bünyesinde B.S. Computer Science, yeni B.S. Artificial Intelligence, B.S. Computer Engineering ve HDSI bünyesinde B.S. Data Science — tamamı SELECTIVE (kontenjan sınırlı) statüdedir. İlk tercih olarak başvurulmalı ve mutlaka seçici olmayan bir alternatif bölüm (ör. Cognitive Science veya Math) eklenmelidir.",
+      "core_engineering": "Jacobs School of Engineering üst düzeydir: MechE, AeroE, EE ve ChemE SELECTIVE statüdedir; NanoEngineering ve Structural Engineering ise SCREENED MAJOR olup tarama derslerini sağlayanlar tarafından ilan edilebilir.",
+      "design_3d_modeling": "Geleneksel akredite Mimarlık (B.Arch.) veya Endüstriyel Tasarım YOKTUR. Bunun yerine Visual Arts bünyesinde Speculative Design (B.A.) ve ICAM (B.A.), Cognitive Science bünyesinde Design & Interaction (UX/UI) ve M.Arch. hazırlığı için Urban Studies and Planning (B.A.) güçlü alternatiflerdir.",
+      "biomedical_bioeng": "ABD'nin en güçlü biyomühendislik merkezlerinden biridir (San Diego biyoteknoloji ekosistemi): Shu Chien-Gene Lay Dept. of Bioengineering 4 alt hat sunar (Genel, Biotechnology, Bioinformatics, BioSystems); SELECTIVE statüdedir.",
+      "molecular_compbio": "Olağanüstü güçlü ve ERİŞİLEBİLİR: School of Biological Sciences (Molecular & Cell Biology, Bioinformatics dahil) Bahar 2025 itibarıyla NON-SELECTIVE statüye geçmiştir! AP Bio (4–5 → BILD 1–3) ve AP Chem (5 → CHEM 6A–6C) ciddi muafiyet sağlar.",
+      "medicine_health": "Lisans Tıp (MD) / Diş Hekimliği (DDS) YOKTUR. Public Health (B.S., SELECTIVE) ve Global Health (B.A./B.S., NON-SELECTIVE, 100 saat saha deneyimi) sağlık bilimleri ve pre-med rotalarıdır.",
+      "econ_business_finance": "Klasik BBA yerine Rady School & Economics ortaklığında Business Economics (B.S., non-selective), Economics (B.A./B.S.), Math-Economics (B.S.) ve Rady & HDSI ortaklığında Business Data Science (B.S., SELECTIVE) sunulur.",
+      "law_ir_politics": "Lisans Hukuk (LLB) YOKTUR. Political Science (B.A./B.S.; IR, Public Law, Data Analytics odakları) ve International Studies (5 yıllık BA/MIA köprüsüyle) son derece güçlü ve non-selective programlardır.",
+      "psychology_cogsci": "Dünyanın ilk Bilişsel Bilim bölümü (Cognitive Science B.A./B.S., NON-SELECTIVE!) ML/Neural Computation, Neuroscience ve UX/UI Design & Interaction uzmanlıklarıyla öne çıkar; Psychology (B.A./B.S.) de non-selective'dir.",
+      "humanities_arts_media": "Theatre (La Jolla Playhouse ortak ekosistemi), Music, History, Literature ve Visual Arts (Studio/Media/Art History) programlarının tamamı NON-SELECTIVE'dir; portfolyo/audition isteğe bağlıdır."
+    },
+    "general_notes": {
+      "advantages": [
+        "Dünya genelinde ilk 70'te (QS 2026: #66) ve San Diego biyoteknoloji/savunma/teknoloji ekosisteminin merkezinde; Fall 2025 uluslararası kabul oranı %30,9 (24.254 başvuru, 7.496 kabul — UCLA/UCB'ye göre çok daha erişilebilir!)",
+        "Tamamen TEST-FREE politika: SAT/ACT puanları kabul veya burs değerlendirmesinde kesinlikle kullanılmaz",
+        "UCLA'dan farklı olarak ALTERNATİF BÖLÜM (alternate major) değerlendirilir: seçici bir bölüme (CS/AI/DS/BioE) başvururken seçici olmayan güçlü bir alternatif (ör. Cognitive Science veya Molecular Biology) yazmak stratejik avantaj sağlar",
+        "Sekiz Kolej Sistemi (Revelle, Muir, Marshall, Warren, ERC, Sixth, Seventh, Eighth): tüm bölümler tüm kolejlerden okunabilir; kolej tercihi kabul şansını etkilemez",
+        "Bahar 2025 itibarıyla Biological Sciences (Molecular & Cell Biology, Bioinformatics) ve Cognitive Science'ın NON-SELECTIVE olması büyük esneklik sunar",
+        "Cömert AP kredi/muafiyet tablosu: Calc BC (4–5 → MATH 20A/20B), Bio (4–5 → BILD 1–3), Chem (5 → CHEM 6A–6C), Physics C (4–5 → PHYS 1A/2A & 1B/2B), CS A (4–5 → CSE 8A)",
+        "UC Tuition Stability Plan: giriş kohortunun temel Tuition ve NRST tutarı 6 yıla kadar sabit kalır"
+      ],
+      "risks_and_traps": [
+        "ULUSLARARASI İHTİYAÇ TEMELLİ MALİ YARDIM YOK: 2026–27 kampüs içi COA ~$82.588/yıl (+ olası UC SHIP sigortası); 4 yıllık toplam bütçe $330.000–$360.000+ bandına ulaşır",
+        "SELECTIVE MAJOR TUZAĞI: CS, AI, Computer Engineering, Data Science, Business Data Science, Bioengineering, MechE, AeroE, EE, ChemE ve Public Health seçici (selective) statüdedir; sonradan geçiş yılda 1 kez (1 Eylül) yarışmalı olup GARANTİ DEĞİLDİR",
+        "AP SEMINAR & RESEARCH KREDİ VERMEZ: 0 birim verir; yalnızca 3–5 puanla UC Entry Level Writing Requirement (ELWR) şartını karşılar",
+        "MİMARLIK (B.Arch.), ENDÜSTRİYEL TASARIM, HUKUK (LLB) VE TIP (MD) YOKTUR",
+        "KOLEJ GE FARKLILIKLARI: Revelle (ağır fen/beşeri/dil) ve ERC (MMW tarih/yazım serisi) çok daha yapılandırılmış GE yükü getirirken Muir daha esnektir; sıralamayı rastgele değil GE yapısına göre yapmak gerekir"
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre UCSD hedefleyen adaylar için L11–L12 stratejisi: (1) SAT/ACT yerine A–G ders yükü, ağırlıksız 3.85–4.00 GPA ve 4 güçlü PIQ yanıtına odaklanın; tek başvuru penceresi 1 Ekim – 30 Kasım'dır ($95 ücret). (2) CS/AI/Data Science/BioE/MechE/ECE gibi SELECTIVE bölümlere başvuracaksanız 1. tercih olarak doğrudan o bölümü, alternatif bölüm olarak ise kesinlikle non-selective bir seçeneği (ör. Cognitive Science, Structural Engineering veya Molecular & Cell Biology) yazın. (3) AP Calculus BC (hedef 4–5), AP Physics C: Mechanics & E&M (4–5), AP Chemistry (4–5), AP Biology (4–5) ve AP CS A (4–5) dersleri hem dosya gücünü artırır hem de ilk yıldan MATH 20A–B, PHYS 1A–B/2A–B, CHEM 6A–C, BILD 1–3 ve CSE 8A muafiyeti kazandırır. (4) Ekonomi/Psikoloji/Siyaset için AP Micro/Macro (5→ECON 1/3), AP Psychology (4–5→PSYC 1) ve AP Statistics uygundur. (5) AP Seminar ve AP Research'ün UCSD'de 0 kredi verdiğini (yalnız ELWR) unutmayın. (6) İngilizce yeterliği için en geç Kasım sonuna kadar TOEFL iBT (yeni 4.5+ / önerilen 5+), IELTS (7+) veya DET (115+) skoru alın (AP English 3–5 de kabul edilir). (7) 8 kolej sıralamanızı GE yüküne ve bölümünüzle örtüşmeye göre bilinçli yapın (esneklik için Muir/Sixth, uluslararası odak için ERC, ağır temel bilim için Revelle). (8) İhtiyaç temelli burs olmadığı için 4 yıllık ~$330K–$360K+ bütçeyi baştan planlayın."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 genel sırası (#66) arama özetinden teyit edilmiştir; resmî ucsd.edu basın bülteni veya topuniversities.com üzerinden doğrudan çekilememiştir.",
+      "QS World University Rankings by Subject 2026 bireysel alan sıralamaları bu oturumda doğrudan doğrulanamadığı için 'UNVERIFIED' olarak bırakılmıştır.",
+      "Fall 2026 ön kabul istatistikleri (~27,2% kabul, ~141.750 başvuru, ağırlıklı UC GPA %25–75: 4.12–4.28) arama özetinden alınmıştır; en güncel resmî tam istatistikler CDS 2025–2026 (Fall 2025) PDF'sinden (136.750 başvuru, 39.054 kabul, %28,6; uluslararası 24.254 / 7.496 / %30,9) doğrudan doğrulanmıştır.",
+      "CDS 2025–2026 G1'de listelenen 'Required Fees: $3.789' kaleminin zorunlu UC SHIP sağlık sigortasını içerip içermediği fas.ucsd.edu alt sayfasının dinamik yapısı nedeniyle kesinleştirilememiştir; bu nedenle COA ~$82.588 (olası ayrı UC SHIP hariç) olarak raporlanmıştır.",
+      "İndirilen resmî UCSD AP Credit Chart PDF'si 2023–24 Genel Katalog sürümüdür; AP Precalculus (2024+) veya 2026–27 katalog yılına ait küçük güncellemeler için kayıt sırasında güncel General Catalog teyidi önerilir.",
+      "jacobsschool.ucsd.edu, cse.ucsd.edu, bioengineering.ucsd.edu, ece.ucsd.edu, mae.ucsd.edu, cne.ucsd.edu ve structures.ucsd.edu alt alan adları bu oturumda TLS/bağlantı hatası (URLError) döndürdüğünden source_urls listesine eklenmemiş; ilgili bölüm doğrulamaları HTTP 200 dönen admissions.ucsd.edu, datascience.ucsd.edu ve diğer canlı resmî sayfalar üzerinden yapılmıştır."
+    ],
+    "source_urls": [
+      "https://admissions.ucsd.edu/first-year/index.html",
+      "https://admissions.ucsd.edu/first-year/application-review.html",
+      "https://admissions.ucsd.edu/international/index.html",
+      "https://admissions.ucsd.edu/why/colleges/index.html",
+      "https://admissions.ucsd.edu/why/cost-aid/index.html",
+      "https://admissions.ucsd.edu/why/majors/index.html",
+      "https://fas.ucsd.edu/cost-of-attendance/index.html",
+      "https://registrar.ucsd.edu/fees-and-payment/undergraduate.html",
+      "https://catalog.ucsd.edu/front/courses.html",
+      "https://catalog.ucsd.edu/_files/advanced-placement-credit-chart.pdf",
+      "https://ir.ucsd.edu/stats/undergrad/index.html",
+      "https://ir.ucsd.edu/stats/undergrad/CDS-2025-2026-Final4.pdf",
+      "https://colleges.ucsd.edu/",
+      "https://datascience.ucsd.edu/undergraduate/",
+      "https://biology.ucsd.edu/education/undergrad/maj-min/majors/index.html",
+      "https://ph.ucsd.edu/undergrad/index.html",
+      "https://globalhealthprogram.ucsd.edu/",
+      "https://economics.ucsd.edu/undergraduate-program/major-minor-requirements/index.html",
+      "https://rady.ucsd.edu/programs/undergraduate/index.html",
+      "https://polisci.ucsd.edu/undergrad/index.html",
+      "https://isp.ucsd.edu/",
+      "https://cogsci.ucsd.edu/undergraduates/major/index.html",
+      "https://psychology.ucsd.edu/",
+      "https://visarts.ucsd.edu/",
+      "https://usp.ucsd.edu/",
+      "https://music-cms.ucsd.edu/ugrad/index.html",
+      "https://theatre.ucsd.edu/",
+      "https://history.ucsd.edu/undergrad/index.html",
+      "https://literature.ucsd.edu/",
+      "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/freshman-requirements-country.html",
+      "https://admission.universityofcalifornia.edu/tuition-financial-aid/tuition-cost-of-attendance/tuition-stability-plan.html",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html",
+      "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_utaustin",
+    "university_name": "The University of Texas at Austin (UT Austin)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "utexas.edu",
+    "academic_year_checked": "2026-2027 akademik yılı (Fall 2027 ilk yıl başvuru döngüsü; 2025-2026 CDS verileriyle)",
+    "qs_2026_overall": "#68 dünya (QS World University Rankings 2026 — ikincil kaynak/QS özetleri üzerinden; resmî utexas.edu sıralama duyurusu verification_gaps içinde not edilmiştir)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (QS Subject 2026 kesin bölüm sıralamaları bu turda resmî utexas.edu veya doğrudan QS tablosundan teyit edilememiştir; genel geniş alanlarda Engineering & Technology, Social Sciences & Management/Business, Natural Sciences ve Arts & Humanities küresel güçlü alanlardır)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (B.S. / B.A. / Turing Scholars Honors — College of Natural Sciences)",
+        "ucas_or_program_code": "CS-EL",
+        "degree_type": "B.S. / B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YÜKSEK SEÇİCİLİK & KALKÜLÜS HAZIRLIĞI ZORUNLULUĞU: Computer Science ve disiplinlerarası CS çift/karma programları (Neuroscience+CS, Linguistics+CS, History+CS) başvuru son tarihine kadar 'Calculus Readiness' şartını ister (SAT Math ≥620, ACT Math ≥26, AP Calculus AB/BC ≥3, IB Math HL ≥4, üniversite düzeyi Calculus I B+ veya UTMA ≥70).",
+          "Turing Scholars Honors: CS bölümünün seçkin onur programıdır; Computer Science Entry-Level seçilerek ayrı honors başvurusu (10 Aralık son tarih, ek deneme/tavsiye mektubu) yapılır.",
+          "Texas CSB (Computer Science & Business): McCombs Canfield Business Honors ile ortak çift anadal honors programıdır; 1. ve 2. tercih ana dalların Unspecified Business ve CS Entry-Level olarak yapılandırılması gerekir.",
+          "AP Computer Science A (4/5 → C S 312, 3 kredi; 3 → C S 302). İç transfer (internal transfer) son derece seçicidir ve en az 24 UT içi kredi + ön-koşul dersleri + yüksek GPA gerektirir."
+        ],
+        "official_program_url": "https://cns.utexas.edu/academics/undergraduate-study"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Statistics and Data Sciences (B.S. — College of Natural Sciences)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Natural Sciences (CNS) — School of Computing bünyesinde istatistiksel çıkarım, makine öğrenmesi, veri modelleme ve hesaplamalı analiz odaklıdır.",
+          "Tüm yeni CNS öğrencileri kayıt sonrasında ders yerleşimi için UT Math Assessment (UTMA) sınavına girer.",
+          "Güçlü AP Calculus BC ve AP Statistics hazırlığı avantaj sağlar."
+        ],
+        "official_program_url": "https://stat.utexas.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Electrical and Computer Engineering (ECE — Cockrell School of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.E.E. / B.S.E.C.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Cockrell School of Engineering — Chandra Family Department of Electrical & Computer Engineering.",
+          "ZORUNLU KALKÜLÜS HAZIRLIĞI: Tüm Cockrell mühendislik başvurularında son başvuru tarihine kadar Calculus Readiness şarttır (SAT Math ≥620, ACT Math ≥26, AP Calc AB/BC ≥3 vb.).",
+          "Texas ECB (ECE & Business) ortak onur programı mevcuttur (McCombs Canfield Business Honors ortaklığıyla).",
+          "Cockrell eyalet-dışı/uluslararası öğrencilere dönemlik $1,100 ($2,200/yıl) diferansiyel harç uygular (düz ücret tablosuna dahildir)."
+        ],
+        "official_program_url": "https://www.ece.utexas.edu/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering (Walker Department — Cockrell School of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.M.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Cockrell School of Engineering — tüm mühendislik ana dallarında olduğu gibi Calculus Readiness zorunludur.",
+          "AP Calculus BC (5 → M 408C veya kombinasyon kredileri) ve AP Physics C: Mechanics / E&M (3–5 → mühendislik fizik paketleri PHY 303K/105M, 303L/103N) güçlü başlangıç sağlar.",
+          "İç transfer (internal transfer) sınırlı kontenjan ve yüksek UT içi GPA gerektirir."
+        ],
+        "official_program_url": "https://cockrell.utexas.edu/academics/undergraduate-education"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Aerospace Engineering & Computational Engineering (Cockrell School of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.A.S.E. / B.S.Comp.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Department of Aerospace Engineering & Engineering Mechanics — Calculus Readiness zorunludur.",
+          "Hesaplamalı mühendislik (Computational Engineering) ayrı lisans ana dalı olarak sunulur."
+        ],
+        "official_program_url": "https://cockrell.utexas.edu/academics/undergraduate-education"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Civil / Architectural / Environmental / Chemical / Petroleum / Materials Science / Geosystems Engineering",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Cockrell School of Engineering toplam 12 lisans mühendislik ana dalı sunar (Biomedical dahil).",
+          "Tümü başvuru anında doğrudan bölüme kabul (direct-to-major) ve Calculus Readiness gerektirir.",
+          "Energy/Petroleum mühendisliği (Hildebrand Department) UT Austin'in tarihsel ve küresel amiral gemisi alanlarındandır."
+        ],
+        "official_program_url": "https://cockrell.utexas.edu/academics/undergraduate-education"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architecture (B.Arch — 5 Yıl, NAAB Akredite — School of Architecture)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Arch.",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "School of Architecture (UTSOA) — NAAB akredite 5 yıllık profesyonel mimarlık derecesi (ABD'de mimarlık lisansı için gereken akademik eğitimi doğrudan tamamlar). Ayrıca 4 yıllık pre-professional B.S. in Architectural Studies (BSAS) da sunulur.",
+          "ZORUNLU EK MATERYAL: School of Architecture başvurularında kısa yanıtlar ve tek PDF hâlinde 3 görselden oluşan kişisel hikâye gönderilir; ayrıca en fazla 15 eserlik ek yaratıcı portfolyo İSTEĞE BAĞLIDIR.",
+          "Calculus Readiness şartı School of Architecture için aranmaz."
+        ],
+        "official_program_url": "https://soa.utexas.edu/academics/undergraduate"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Interior Design (B.S.I.D. — CIDA Akredite — School of Architecture)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.I.D.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "School of Architecture — CIDA akredite 4 yıllık iç mimarlık/iç mekân tasarımı programı.",
+          "Kısa yanıtlar + 3 görsellik tek PDF hikâye zorunlu; en fazla 15 eserlik genişletilmiş yaratıcı portfolyo isteğe bağlıdır."
+        ],
+        "official_program_url": "https://soa.utexas.edu/programs/interior-design"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Design (BFA / BA — School of Design and Creative Technologies, College of Fine Arts)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.F.A. / B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "DİKKAT: College of Fine Arts bünyesindeki Design (grafik/3B ürün tasarımı akışları) 1. sınıf başvurularında geleneksel sanat portfolyosu İSTEMEZ ve KABUL ETMEZ!",
+          "Bunun yerine MyStatus üzerinden (10 Aralık son tarih): (1) Creative Design Prompt yanıtı, (2) Behind-the-Scenes süreç videosu ve (3) 3 güncel çalışma örneği yüklenir."
+        ],
+        "official_program_url": "https://designcreativetech.utexas.edu/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedical Engineering (Cockrell School of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.B.M.E.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Cockrell School of Engineering — tüm mühendislik başvuruları gibi Calculus Readiness zorunludur.",
+          "AP Calculus BC, AP Chemistry (4/5 → CH 301/302/104M/104N, 8 kredi), AP Physics C ve AP Biology güçlü hazırlık sağlar; ancak tıp öncesi (pre-health) hedefliyorsanız fen AP kredilerini kullanmadan önce akademik danışmanla görüşülmesi önerilir."
+        ],
+        "official_program_url": "https://www.bme.utexas.edu/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biochemistry & Biology (Molecular Biosciences / Integrative Biology — CNS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S. / B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Natural Sciences (CNS) — Biochemistry ve Biology (moleküler/hücre biyolojisi, ekoloji/evrim, entegratif biyoloji opsiyonları).",
+          "AP Biology (3/4 → BIO 311C, 3 kredi; 5 → BIO 311C & 311D, 6 kredi) — DİKKAT: Biyoloji/pre-health öğrencilerinin BIO 311C kredisini talep ETMEMESİ güçlü biçimde tavsiye edilir."
+        ],
+        "official_program_url": "https://cns.utexas.edu/academics/undergraduate-study"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Nursing (B.S.N. — School of Nursing)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.N.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "School of Nursing — RN lisansına hazırlayan 4 yıllık klinik ağırlıklı hemşirelik programı.",
+          "Not: ABD sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD — UT College of Pharmacy'de profesyonel derece) ve Hukuk (JD) lisansüstü/profesyonel derecelerdir; lisansta doğrudan MD veya LLB yoktur."
+        ],
+        "official_program_url": "https://nursing.utexas.edu/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business Administration (BBA — McCombs School of Business; 10 Ana Dal + Canfield BHP)",
+        "ucas_or_program_code": "BBA-UNSP",
+        "degree_type": "B.B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Red McCombs School of Business — lise son sınıf öğrencileri 'Unspecified Business' olarak başvurur; 10 uzmanlık ana dalı: Accounting (5 yıllık entegre iMPA opsiyonuyla), Business Analytics, Canfield Business Honors Program (BHP), Finance, International Business, Management, MIS, Marketing, Science & Technology Management, Supply Chain Management.",
+          "Canfield Business Honors Program (BHP): Vaka analizi ağırlıklı seçkin onur programı; ayrı honors başvurusu (10 Aralık son tarih) gerektirir. Texas CSB ve Texas ECB ortak onur çift anadalları mevcuttur.",
+          "Doğrudan giriş çok seçicidir; iç transfer yüksek GPA ve UT içi ön-koşul dersleri gerektirir. McCombs eyalet-dışı/uluslararası dönemlik $1,100 diferansiyel harç uygular (düz ücrete dahildir)."
+        ],
+        "official_program_url": "https://www.mccombs.utexas.edu/undergraduate/bba/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (B.A. / B.S. — College of Liberal Arts)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Liberal Arts (COLA) — McCombs'tan bağımsız olarak ekonomi ve nicel/ekonometrik analiz (B.S.) rotası sunar.",
+          "B.S. opsiyonu matematik ve istatistik açısından daha yoğundur; AP Calculus BC avantaj sağlar."
+        ],
+        "official_program_url": "https://liberalarts.utexas.edu/economics/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Government / Political Science (B.A. — College of Liberal Arts)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Liberal Arts — ABD sisteminde hukuk (JD) lisansüstü olduğundan Government (Siyaset Bilimi) ve ilgili sosyal bilimler en yaygın pre-law rotasıdır."
+        ],
+        "official_program_url": "https://liberalarts.utexas.edu/government/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (B.A. / B.S. — College of Liberal Arts)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Liberal Arts — deneysel, klinik, gelişim ve sosyal psikoloji odaklı B.A. ve B.S. opsiyonları."
+        ],
+        "official_program_url": "https://liberalarts.utexas.edu/psychology/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Neuroscience (B.S. — College of Natural Sciences)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "College of Natural Sciences — hücresel, davranışsal ve bilişsel sinirbilim rotaları; ayrıca Neuroscience & Computer Science ortak programı (Calculus Readiness zorunlu!) sunulur."
+        ],
+        "official_program_url": "https://neuroscience.utexas.edu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Radio-Television-Film (RTF) / Journalism / Advertising / PR / Communication Studies (Moody College of Communication)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S. / B.J.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Moody College of Communication — RTF (B.S.), Journalism (B.J.), Advertising (B.S.Adv.), Public Relations (B.S.), Communication Studies (B.S.), Communication & Leadership (B.S.) ve Speech, Language & Hearing Sciences (B.S.).",
+          "UTLA (Los Angeles) ve UTNY (New York) uygulamalı medya/sinema dönem programları mevcuttur."
+        ],
+        "official_program_url": "https://moody.utexas.edu/academics"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Studio Art (BFA / BA) & Art History (BA — College of Fine Arts)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.F.A. / B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Department of Art and Art History — Studio Art için MyStatus üzerinden (10 Aralık son tarih) 12–15 eserlik geleneksel sanat portfolyosu (en az 2'si doğrudan gözlemden / direct observation) ve yazılı Artist Statement ZORUNLUDUR."
+        ],
+        "official_program_url": "https://art.utexas.edu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History / English / Philosophy / Plan II Honors (College of Liberal Arts)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Liberal Arts — geniş beşeri bilimler, edebiyat, tarih ve felsefe yelpazesi.",
+          "Plan II Honors: Disiplinlerarası seçkin beşeri bilimler onur programı (10 Aralık son tarih, ek honors başvurusu)."
+        ],
+        "official_program_url": "https://liberalarts.utexas.edu/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": null,
+      "details": "UT Austin, Türkiye'de tamamlanan 12 yıllık lise eğitiminde Türk MEB Lise Diploması'nı tanır; YKS (TYT/AYT) yerleştirmesi veya foundation/hazırlık yılı gerekmez. Başvuruda 9. sınıftan en az 11. sınıf sonuna (kabul sonrası final 12. sınıf transkripti ve diploma dahil) kadar tüm resmî lise transkriptleri/karne dökümleri istenir. Türkçe belgelerin tamamına resmî onaylı İngilizce çeviri eklenmelidir. UT Austin e-posta ile transkript kabul ETMEZ; belgeler başvuru sonrası açılan MyStatus Document Upload System üzerinden veya resmî kanallarla iletilir. Bütüncül (holistic) değerlendirme uygulanır; Texas eyalet-içi otomatik kabul yasası (Top 5% kuralı) uluslararası adaylara uygulanmaz."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_but_strongly_recommended_for_rigor_and_credit",
+      "min_ap_count": "Zorunlu asgari sayı yok (bütüncül değerlendirmede ders zorluğu/rigor önemlidir)",
+      "min_ap_scores": "3–5 (UT Austin çoğu AP sınavında 3 ve üzeri puana kredi verir; Calculus BC/CS A/Chemistry üst seviye kredi için 4–5 önerilir)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Calculus Readiness şartını sağlamak için AP Calculus AB veya BC (3+) bir yöntemdir (SAT Math ≥620 / ACT Math ≥26 da geçerlidir). AP Computer Science A (4/5 → C S 312) ve AP Calculus BC (5) güçlü avantaj sağlar."
+        ],
+        "core_engineering": [
+          "Calculus Readiness ZORUNLU. AP Calculus BC (5), AP Physics C: Mechanics & E&M (3–5), AP Chemistry (4/5 → 8 kredi) şiddetle önerilir."
+        ],
+        "design_3d_modeling": [
+          "Zorunlu AP yok; Architecture/Interior Design için 3 görsellik PDF hikâye (portfolyo opsiyonel), Fine Arts Design için Creative Design Prompt + süreç videosu belirleyicidir."
+        ],
+        "biomedical_bioeng": [
+          "Calculus Readiness ZORUNLU. AP Calculus BC, AP Chemistry (4/5), AP Physics C ve AP Biology önerilir (pre-health için fen kredisi talep etmeden önce danışman onayı önerilir)."
+        ],
+        "molecular_compbio": [
+          "AP Chemistry (4/5 → CH 301/302/104M/104N) ve AP Biology (3/4 → BIO 311C; 5 → BIO 311C+311D). Pre-health öğrencileri için BIO 311C kredisini talep etmemek tavsiye edilir."
+        ],
+        "medicine_health": [
+          "Nursing BSN için AP Biology, Chemistry ve Statistics faydalıdır; fen kredilerini talep etmeden önce danışman kontrolü gerekir."
+        ],
+        "econ_business_finance": [
+          "McCombs için zorunlu AP yok ancak AP Calculus BC, AP Statistics ve AP Micro/Macro ders zorluğu açısından çok güçlü sinyal verir."
+        ],
+        "law_ir_politics": [
+          "AP U.S. Gov / History / English Lang-Lit gibi güçlü okuma-yazma ve sosyal bilim AP dersleri önerilir."
+        ],
+        "psychology_cogsci": [
+          "AP Psychology, AP Statistics ve (Neuroscience+CS hedefleniyorsa) Calculus Readiness için AP Calculus AB/BC önerilir."
+        ],
+        "humanities_arts_media": [
+          "AP English Lang/Lit, tarih ve sanat AP dersleri faydalıdır; Studio Art için 12–15 eserlik portfolyo asıl belirleyicidir."
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar (UT Austin kredi VERMEZ — doğrudan eşdeğer lisans dersi yoktur)",
+        "AP Research (UT Austin kredi VERMEZ — doğrudan eşdeğer lisans dersi yoktur)",
+        "AP Comparative Government and Politics (UT Student Testing Services listesinde genel kredi istisnalarından biridir; teyit gerekir)"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "UT Austin Student Testing Services politikasına göre çoğu AP sınavında 3 veya üzeri puana kredi verilir (kayıt sonrası Student Testing Services üzerinden talep/claim edilir). Resmî temel eşdeğerlikler: Calculus AB (3/4 → 4 cr M 408K/N/R; 5 → 4 cr M 408C); Calculus BC (3/4 → 4 cr M 408C; 5 → 4 cr M 408C veya kombinasyon M 408K&L / N&S / R&L/S); Physics C: Mechanics (3–5 → 4 cr: PHY 301+101L / 302K+105M / 303K+105M / 317K+105M); Physics C: E&M (3–5 → 4 cr: PHY 302L+102N / 303L+103N / 316+116L / 317L+117N); Chemistry (3 → 3 cr CH 301N; 4/5 → 8 cr CH 301+302+104M+104N); Biology (3/4 → 3 cr BIO 311C; 5 → 6 cr BIO 311C+311D — pre-health/biyoloji öğrencilerine BIO 311C kredisini talep etmemeleri tavsiye edilir); Computer Science A (3 → 3 cr C S 302; 4/5 → 3 cr C S 312); AP Seminar & AP Research: 0 kredi (VERİLMEZ). Fen ve matematik kredilerini talep etmeden önce mutlaka akademik danışmanla görüşülmelidir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "ZORUNLU (TEST-REQUIRED)! Fall 2027 (ve Fall 2025 sonrası güncel döngü) için TÜM birinci sınıf (freshman) başvuru sahipleri — eyalet-içi otomatik kabul ve uluslararası adaylar dahil — en az bir resmî SAT veya ACT (CLT de kabul edilir) skorunu doğrudan test kurumundan son başvuru tarihine kadar göndermek ZORUNDADIR (SAT kodu: 6882; ACT kodu: 4240). UT Austin SUPERSCORING YAPMAZ! CDS 2025-2026 (Fall 2025): 90.690 başvuru, 20.154 kabul (%22,2 genel kabul oranı). KRİTİK: Eyalet-dışı ve uluslararası adaylarda kabul oranı toplam ortalamadan çok daha düşüktür (~%7,5–8 aralığında raporlanmıştır; Texas sakinleri ~%35,9). Orta %50 SAT aralığı (kurumsal/College Board özetleri): ~1230–1500 (ERW 620–730, Math 610–770); ACT orta %50: ~27–34.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Calculus Readiness (Kabul Ön-Koşulu — Cockrell, CS ve seçili CNS bölümleri)",
+          "modules_or_topics": "SAT Math ≥620, ACT Math ≥26, AP Calculus AB/BC ≥3, IB Math HL ≥4, üniversite düzeyi Calculus I (B+) veya UTMA ≥70 seçeneklerinden en az biriyle kalkülüs hazırlığının kanıtlanması.",
+          "test_dates": "Son başvuru tarihine kadar (EA: 15 Ekim / RD: 1 Aralık).",
+          "applies_to_programs": "Tüm Cockrell Engineering ana dalları, Computer Science, Neuroscience+CS, Linguistics+CS, History+CS ve Environmental Science (Biological Sciences)."
+        }
+      ],
+      "interview_required": "Standart lisans programlarında mülakat yoktur."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Ana dili İngilizce olmayan uluslararası lisans adayları için resmî asgari skorlar: TOEFL iBT (eski 0–120 ölçeği) ≥79 VEYA TOEFL iBT (21 Ocak 2026 sonrası yeni 1–6 ölçeği) ≥4 (Institutional TOEFL ITP ve TOEFL Essentials KABUL EDİLMEZ; kurum kodu 6882) | IELTS Academic ≥6.5 overall band (IELTS General Training KABUL EDİLMEZ; elektronik gönderim 'University of Texas at Austin') | Duolingo English Test (DET) ≥115 ('University of Texas at Austin – Undergraduate Admissions' olarak gönderilir).",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezuniyet UT Austin'de İngilizce yeterlik sınavı muafiyeti SAĞLAMAZ. Muafiyet yalnızca (1) onaylı İngilizce konuşulan ülkelerden birinin (Avustralya, Quebec hariç Kanada, İrlanda, Yeni Zelanda, Birleşik Krallık, Hindistan, Singapur vb. — Türkiye listede YOKTUR) vatandaşı olmak VEYA (2) ABD'de ya da bu onaylı ülkelerden birinde en az 3 yıl lise okuyup mezun olmak hâlinde verilir. Bireysel İngilizce kompozisyon veya ESL dersleri muafiyet sağlamaz."
+    },
+    "application_process": {
+      "portal": "Common Application (commonapp.org) veya ApplyTexas (applytexas.org) — uluslararası lisans başvuru ücreti $90 (iade edilmez; uluslararası adaylara FEE WAIVER VERİLMEZ!). Başvuru sonrası 24–48 saat içinde gönderilen UT EID ile MyStatus portalı üzerinden tüm belgeler takip edilir ve yüklenir.",
+      "deadlines": [
+        {
+          "round": "Early Action (EA — Bağlayıcı Değil)",
+          "date": "15 Ekim",
+          "note": "Ek materyaller (supplemental materials) son tarihi: 22 Ekim. Karar açıklama: 15 Ocak."
+        },
+        {
+          "round": "Regular Decision (RD — Bağlayıcı Değil)",
+          "date": "1 Aralık",
+          "note": "Ek materyaller son tarihi: 10 Aralık. Kalan tüm kararlar: 15 Şubat."
+        },
+        {
+          "round": "Honors Programları (Turing Scholars, Canfield BHP, Texas CSB, Texas ECB, Plan II)",
+          "date": "10 Aralık",
+          "note": "İlgili ana dala (1. veya 2. tercih) başvurduktan sonra ayrı honors başvurusu / ek kısa yanıtlar ve öneri mektupları (MyStatus) için son tarih."
+        },
+        {
+          "round": "Internal Transfer (Mevcut UT Öğrencileri — Fall)",
+          "date": "1 Mayıs",
+          "note": "Başvurular 1 Şubat'ta açılır. Spring dönemi iç transfer son tarihi genellikle 1 Aralık'tır."
+        }
+      ],
+      "reference_letters_count": "Genel lisans kabulünde İSTEĞE BAĞLIDIR (en fazla 2 tavsiye mektubu; öğretmen, danışman veya mentor — akraba olamaz). Ancak belirli onur programları (ör. Turing Scholars) tavsiye mektubu isteyebilir; MyStatus Document Upload System üzerinden yüklenir.",
+      "essays_or_personal_statement": "1 ana kişisel deneme (Common App Personal Essay, 500–650 kelime, serbest konu) + 2 zorunlu UT kısa yanıtı (her biri ~250–300 kelime / max 40 satır): (1) First-choice major ilginiz ('Why are you interested in the major you indicated as your first-choice major?'); (2) Lise boyunca en çok gurur duyduğunuz etkinlik ve nedeni. Ayrıca isteğe bağlı özel koşullar (special circumstances) kısa yanıtı mevcuttur.",
+      "portfolio_or_maker_supplement": "School of Architecture (B.Arch, BSAS, Interior Design): Kısa yanıtlar + 3 görsellik tek PDF hikâye zorunlu; max 15 eserlik ek yaratıcı portfolyo isteğe bağlı. College of Fine Arts — Studio Art (BFA/BA): MyStatus üzerinden 12–15 eser (en az 2'si doğrudan gözlemden) + Artist Statement ZORUNLU. College of Fine Arts — Design (BFA/BA): Geleneksel sanat portfolyosu YOK/KABUL EDİLMEZ; yerine Creative Design Prompt + süreç videosu + 3 güncel çalışma örneği (10 Aralık). Cockrell, McCombs ve CNS için yaratıcı portfolyo yoktur.",
+      "required_documents_checklist": [
+        "Common Application veya ApplyTexas başvurusu (1. ve 2. tercih ana dal seçimi dahil)",
+        "$90 iade edilmeyen uluslararası başvuru ücreti (fee waiver YOK)",
+        "Ana kişisel deneme (500–650 kelime) + 2 zorunlu UT kısa yanıtı (~250–300 kelime each)",
+        "Resmî lise transkriptleri (9–11. sınıf; kabul sonrası 12. sınıf final + Türk MEB Lise Diploması) — Türkçe ise onaylı İngilizce çevirisiyle (e-posta kabul edilmez; MyStatus Document Upload System)",
+        "Resmî SAT veya ACT skoru (ZORUNLU! Test kurumundan doğrudan gönderim: SAT 6882, ACT 4240; superscoring YOK)",
+        "Calculus Readiness kanıtı (Cockrell, CS ve seçili CNS bölümleri için — son başvuru tarihine kadar)",
+        "İngilizce yeterlik skoru (TOEFL iBT ≥79 veya yeni 1–6 ölçeğinde ≥4 / IELTS Academic ≥6.5 / DET ≥115)",
+        "İsteğe bağlı: en fazla 2 tavsiye mektubu (honors programlarında zorunlu olabilir) ve genişletilmiş özgeçmiş (expanded resume)",
+        "Honors başvurusu seçildiyse ilgili ek sorular/belgeler (son tarih: 10 Aralık)",
+        "Bölüme özel ekler: Architecture 3 görsellik PDF (+ isteğe bağlı portfolyo) / Studio Art 12–15 eser + Artist Statement / Design Creative Prompt + video + 3 çalışma örneği",
+        "Kabul sonrası F-1 vizesi (Form I-20) için Texas Global myIO portalına tam ilk yıl mali yeterlik belgesi (6 aydan yeni banka dökümü + sponsorluk yazısı)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 Eyalet-dışı / Uluslararası lisans öğrenim ücreti (düz/flat-rate 12+ kredi/dönem modeline göre yıllık Güz+Bahar): genel bant ~$42,554–$51,106/yıl (seçilen fakülteye ve Traditional vs Longhorn Fixed ücret planına göre değişir). Texas Global I-20 taban öğrenim+harç referansı: ~$49,912/yıl. Fakülte diferansiyel ek ücretleri (taban düz ücretlere dahildir): Cockrell School of Engineering ve McCombs School of Business dönemlik +$1,100 ($2,200/yıl); College of Natural Sciences dönemlik +$500 ($1,000/yıl). Kesin fakülte bazlı 2026-27 PDF matrisi Texas One Stop üzerinden yayımlanır (verification_gaps içinde belirtilmiştir).",
+      "annual_tuition_eu": "Geçerli değil (ABD devlet üniversitesi: Texas eyalet-içi 'resident' vs eyalet-dışı/uluslararası 'non-resident' ayrımı uygulanır; T.C. ve AB vatandaşları aynı non-resident ücretini öder).",
+      "estimated_annual_living_cost": "2026-2027 Texas One Stop tahmini toplam Cost of Attendance (COA — barınma, yemek, kitap, ulaşım ve kişisel giderler dahil): ~$64,204–$72,916/yıl (öğrenim hariç yaşam/yan giderler ~$21,650–$22,000/yıl; barınma & yemek ~$14,465–$15,580/yıl). DİKKAT: ZORUNLU ULUSLARARASI SAĞLIK SİGORTASI (AcademicBlue UT SHIP — BCBS Texas) standart COA tahminine DAHİL DEĞİLDİR ve F-1/J-1 öğrencilere otomatik faturalandırılır (2026-2027: Fall $1,297.80 + Spring $1,622.25; Yaz dahil yıllık tek öğrenci ~$3,893.40–$4,217.85 — erken Ağustos varış $324.45 dahil). Sigortayla birlikte uluslararası öğrencinin gerçekçi yıllık toplam bütçesi ~$68,000–$77,000+/yıl seviyesindedir.",
+      "visa_blocked_account_or_proof": "F-1 vizesi (Form I-20) düzenlenmesi için Texas Global myIO portalına ilk akademik yılın TAM maliyetini (~$71,500–$72,000+; öğrenim ~$49,912 + yaşam ~$21,650–$22,000 + bağımlı varsa eş için +$10,900, her çocuk için +$5,400) kapsayan 6 aydan yeni likit banka dökümü ve gerekirse imzalı Statement of Financial Support yüklenmesi zorunludur.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Forty Acres Scholars Program (Texas Exes)",
+          "coverage": "Tam öğrenim ücreti, zorunlu harçlar, yaşam bursu (stipend) ve zenginleştirme fonları (staj/yurtdışı eğitim).",
+          "criteria": "Son derece seçici liyakat (merit) bursu; Texas Exes mezunlar derneği tarafından yürütülür. Uluslararası adaylar kabul kriterlerini karşıladığında başvurabilir.",
+          "deadline": "UNVERIFIED (güncel döngü kesin son tarihi texasexes.org üzerinden kontrol edilmelidir; genellikle sonbahar/1 Aralık dönemi)."
+        },
+        {
+          "name": "Presidential Scholars / Üniversite ve Fakülte Liyakat Bursları",
+          "coverage": "Değişken ve son derece sınırlı (tam burs nadirdir).",
+          "criteria": "Kabul edilen birinci sınıf öğrencileri üniversite genel burslarına otomatik değerlendirilir; ancak uluslararası öğrencilerin payı küçüktür. İHTİYAÇ TEMELLİ (NEED-BASED) KURUMSAL VE FEDERAL YARDIM (FAFSA, TASFA, Texas Advance Commitment) ULUSLARARASI LİSANS ÖĞRENCİLERİNE KAPALIDIR.",
+          "deadline": "Başvuru döneminde otomatik değerlendirme / kayıt sonrası LASSO (Longhorn Awards and Student Scholarship Opportunities) portalı."
+        },
+        {
+          "name": "Texas Global / ISSS Bursları (Mevcut Öğrenciler)",
+          "coverage": "Tek seferlik / kısmi destek (4 yıllık tam paket değildir).",
+          "criteria": "Kayıtlı uluslararası öğrenciler için LASSO portalında 'ISSS' anahtar kelimesiyle aratılan dönemsel burslar.",
+          "deadline": "Dönemsel (LASSO üzerinden ilan edilir)."
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD — UT College of Pharmacy'de profesyonel doktora) ve Hukuk (JD) lisansüstü/profesyonel derecelerdir. UT Austin'de bu alanları hedefleyen lisans öğrencileri Biology/Biochemistry/BME/Neuroscience (pre-med/pre-health) veya Government/Economics (pre-law) üzerinden danışmanlık alır.",
+    "fit_by_field": {
+      "cs_software": "ABD'nin en güçlü kamu CS ekosistemlerinden biridir (CNS Computer Science, Turing Scholars Honors, Texas CSB ortak onur programı ve Statistics & Data Sciences). Ancak uluslararası kabul çok seçicidir ve Calculus Readiness şarttır.",
+      "core_engineering": "Cockrell School of Engineering UT Austin'in en güçlü amiral gemilerindendir (12 lisans ana dalı: ECE, Mechanical, Aerospace, Computational, Chemical, Petroleum, Civil, Architectural, Environmental, Materials Science, Geosystems, Biomedical; Texas ECB ortak onur programı).",
+      "design_3d_modeling": "School of Architecture'da NAAB akredite 5 yıllık B.Arch ve CIDA akredite Interior Design (B.S.I.D.) ile Fine Arts Design (BFA/BA — geleneksel portfolyo yok, Creative Design Prompt + video!) çok güçlü ve farklılaşmış seçeneklerdir.",
+      "biomedical_bioeng": "Cockrell School of Engineering bünyesindeki Biomedical Engineering güçlü araştırma ve Austin sağlık/teknoloji ekosistemi avantajı sunar (Calculus Readiness zorunlu).",
+      "molecular_compbio": "CNS Biochemistry ve Biology (moleküler/hücre/entegratif) güçlü laboratuvar altyapısına sahiptir. Pre-health hedefleniyorsa AP Biology kredisini (BIO 311C) talep etmemek önerilir.",
+      "medicine_health": "ABD sisteminde MD ve PharmD lisansüstüdür. Lisansta School of Nursing (B.S.N.) doğrudan klinik hemşirelik rotası sunar.",
+      "econ_business_finance": "McCombs School of Business (BBA — 10 ana dal, özellikle Finance ve Accounting/iMPA, Canfield BHP, Texas CSB & ECB) ABD'nin en saygın işletme okullarındandır. Alternatif olarak COLA Economics (B.A./B.S.) mevcuttur.",
+      "law_ir_politics": "Klasik LLB yoktur (JD lisansüstüdür). COLA Government (Siyaset Bilimi) ve ilişkili beşeri bilimler güçlü pre-law tabanı oluşturur.",
+      "psychology_cogsci": "COLA Psychology (B.A./B.S.) ve CNS Neuroscience (B.S. + Neuroscience/CS ortak yolu) dengeli ve güçlü seçenekler sunar.",
+      "humanities_arts_media": "Moody College of Communication (RTF/Film, Journalism, Advertising, PR — UTLA/UTNY programlarıyla), Fine Arts Studio Art (12–15 eserlik zorunlu portfolyo) ve COLA (History, English, Philosophy, Plan II Honors) çok güçlüdür."
+    },
+    "general_notes": {
+      "advantages": [
+        "U-M / UCLA / UC'lere kıyasla çok daha erişilebilir eyalet-dışı/uluslararası toplam maliyet (~$64K–$73K COA + ~$4K sigorta ≈ $68K–$77K/yıl; yıllık $90K–$100K+ bandının belirgin altında!).",
+        "Tüm 10 alanda dünya çapında saygınlık: Cockrell Engineering (12 ana dal + Texas ECB), McCombs BBA (10 ana dal + Canfield BHP + Texas CSB), CNS CS (Turing Scholars) & SDS, School of Architecture (5 yıllık NAAB B.Arch!), Moody College (RTF/Journalism) ve Plan II Honors.",
+        "Esnek AP kredi politikası: Çoğu AP sınavında 3 ve üzeri puana kredi verilir (Calc AB/BC, Physics C, Chemistry, Biology, CS A).",
+        "Bağlayıcı olmayan Early Action (15 Ekim → 15 Ocak karar) ve Regular Decision (1 Aralık → 15 Şubat karar) seçenekleri; genel kabullerde tavsiye mektubu isteğe bağlıdır.",
+        "Duolingo English Test (DET ≥115) kabul edilir (IELTS ≥6.5 ve TOEFL iBT ≥79 / yeni ölçek ≥4 ile birlikte)."
+      ],
+      "risks_and_traps": [
+        "SAT / ACT ZORUNLU & SUPERSCORING YOK: Fall 2027 dahil tüm birinci sınıf adayları resmî SAT/ACT (veya CLT) skorunu son başvuru tarihine kadar doğrudan kurumdan göndermek zorundadır; tek oturum skoru esastır.",
+        "EYALET-DIŞI / ULUSLARARASI KABUL ORANI ÇOK DÜŞÜK (~%7,5–8): Texas Top 5% otomatik kabul yasası nedeniyle genel %22,2 kabul oranı uluslararası adaylar için yanıltıcıdır; özellikle CS, Cockrell, McCombs ve Turing/Canfield aşırı seçicidir.",
+        "ULUSLARARASI İHTİYAÇ BURSU (NEED-BASED AID) YOK & FEE WAIVER YOK: Federal/eyalet/kurumsal need-based yardım ve $90 başvuru ücreti muafiyeti uluslararası adaylara kapalıdır. I-20 için ~$71.5K–$72K+ likit fon kanıtı gerekir.",
+        "CALCULUS READINESS TUZAĞI: Cockrell, Computer Science ve seçili CNS bölümlerine başvuranların son tarih itibarıyla Calculus Readiness kanıtlamaması hâlinde başvuru değerlendirme dışı kalır.",
+        "İÇ TRANSFER ÇOK ZOR & 2. TERCİH KISITI: 2. tercih ana dal genellikle yalnızca Texas otomatik kabul adaylarında kullanılır; rekabetçi bölümlere sonradan internal transfer son derece güçtür.",
+        "PORTFOLYO / AP KURALLARI: Fine Arts Design geleneksel portfolyo KABUL ETMEZ (Creative Design Prompt + video ister); Studio Art ise 12–15 eserlik portfolyo zorunlu kılar. AP Seminar ve AP Research'e HİÇ kredi verilmez. İngilizce eğitim veren özel Türk liselerinden mezuniyet İngilizce sınav muafiyeti SAĞLAMAZ.",
+        "ZORUNLU SAĞLIK SİGORTASI COA DIŞI: AcademicBlue UT SHIP (~$3,893–$4,218/yıl) standart COA tablosuna dahil değildir ve otomatik faturalandırılır."
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre UT Austin hedefleyen adaylar için L11–L12 stratejisi: (1) SAT/ACT zorunlu olduğu ve superscoring yapılmadığı için L11 içinde tek oturumda yüksek bir hedef skora (rekabetçi CS/Cockrell/McCombs için pratikte 1480–1550+ / ACT 33–35 bandı) odaklanın ve resmî gönderimi 15 Ekim (EA) veya 1 Aralık (RD) öncesinde planlayın. (2) Cockrell, CS veya Neuroscience+CS düşünüyorsanız AP Calculus BC (hedef 5), AP Physics C (Mechanics & E&M), AP Chemistry ve AP CS A ile hem Calculus Readiness şartını hem de güçlü kredi/rigor profilini sağlayın. (3) AP Seminar ve AP Research UT Austin'de 0 kredi getirdiğinden çekirdek akademik AP derslerini ihmal etmeyin; tıp öncesi (pre-health) hedefliyorsanız BIO 311C kredisini talep etmeden önce danışman onayı alın. (4) İkinci tercih ana dal uluslararası adaylara nadiren güvence sağladığından 1. tercih stratejisini net kurun; Turing Scholars, Canfield BHP, Texas CSB/ECB veya Plan II hedefliyorsanız 10 Aralık honours ek tarihini kaçırmayın. (5) Architecture (3 görsellik PDF hikâye + opsiyonel portfolyo), Studio Art (12–15 eser, 2'si gözlemden) ve Design (portfolyosuz, Creative Design Prompt + video) arasındaki keskin farklara göre L11 sonunda hazırlığa başlayın. (6) İngilizce eğitim veren özel Türk liselerinden muafiyet olmadığı için TOEFL iBT (eski ≥79 / yeni ≥4), IELTS Academic ≥6.5 veya DET ≥115 skorunu son tarihten önce hazırlayın."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 genel sırası (#68) ikincil kaynak/QS özetlerinden alınmıştır; resmî utexas.edu duyurusu ve QS Subject 2026 kesin bölüm sıralamaları bu turda doğrulanamamıştır.",
+      "2026–2027 akademik yılı için Cockrell, McCombs, CNS, Architecture, Liberal Arts, Moody, Fine Arts ve Nursing fakültelerinin kesin satır bazlı non-resident dolar öğrenim ücretleri Texas One Stop PDF matrislerinden (Traditional vs Longhorn Fixed kohortları) başvuru öncesinde tek tek teyit edilmelidir.",
+      "2025–2026 CDS (Fall 2025) toplam başvuru/kabul (90.690 / 20.154 = %22,2) doğrulanmış olup eyalet-dışı/uluslararası ayrı kesin kabul oranı (~%7,5–8 ikincil kaynak tahmini) ve CDS içindeki kesin SAT/ACT yüzdelik kırılımı resmî reports.utexas.edu/common-data-set PDF dosyasından doğrudan teyit edilmelidir.",
+      "AP Microeconomics, AP Macroeconomics, AP Psychology, AP Statistics ve AP Comparative Government sınavlarının kesin UT Austin ders eşdeğerlikleri ve kredi saatleri Student Testing Services resmî portalından kontrol edilmelidir.",
+      "Forty Acres Scholars Program (Texas Exes) güncel döngü kesin son tarihi ve uluslararası kontenjan bilgileri resmî texasexes.org sayfasından doğrulanmalıdır."
+    ],
+    "source_urls": [
+      "https://admissions.utexas.edu/apply/freshman/",
+      "https://admissions.utexas.edu/apply/freshman/deadlines/",
+      "https://admissions.utexas.edu/apply/international/",
+      "https://admissions.utexas.edu/apply/review-decision-process/",
+      "https://admissions.utexas.edu/apply/additional-materials/",
+      "https://admissions.utexas.edu/apply/test-scores/",
+      "https://admissions.utexas.edu/apply/international/english-proficiency/",
+      "https://admissions.utexas.edu/apply/freshman/calculus-readiness/",
+      "https://admissions.utexas.edu/apply/majors-honors/",
+      "https://admissions.utexas.edu/mystatus/",
+      "https://reports.utexas.edu/common-data-set",
+      "https://onestop.utexas.edu/managing-costs/cost-tuition-rates/tuition-rates/",
+      "https://onestop.utexas.edu/managing-costs/scholarships-financial-aid/",
+      "https://global.utexas.edu/isss/immigration/f-1/financial-info",
+      "https://global.utexas.edu/isss/life/insurance/cost",
+      "https://global.utexas.edu/isss/scholarships",
+      "https://testingservices.utexas.edu/credit",
+      "https://cns.utexas.edu/academics/undergraduate-study",
+      "https://stat.utexas.edu/",
+      "https://neuroscience.utexas.edu/",
+      "https://cockrell.utexas.edu/academics/undergraduate-education",
+      "https://www.ece.utexas.edu/",
+      "https://www.bme.utexas.edu/",
+      "https://www.mccombs.utexas.edu/undergraduate/bba/",
+      "https://soa.utexas.edu/academics/undergraduate",
+      "https://soa.utexas.edu/programs/interior-design",
+      "https://moody.utexas.edu/academics",
+      "https://liberalarts.utexas.edu/",
+      "https://liberalarts.utexas.edu/economics/",
+      "https://liberalarts.utexas.edu/government/",
+      "https://liberalarts.utexas.edu/psychology/",
+      "https://designcreativetech.utexas.edu/",
+      "https://art.utexas.edu/",
+      "https://nursing.utexas.edu/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "us_uiuc",
+    "university_name": "University of Illinois Urbana-Champaign (UIUC / Illinois)",
+    "country": "ABD",
+    "region": "US",
+    "official_domain": "illinois.edu",
+    "academic_year_checked": "2026-2027 akademik yılı (Fall 2026 / Fall 2027 ilk yıl başvuru döngüsü; 2026-2027 Illinois Tuition Guarantee ve resmî kabul profili verileriyle)",
+    "qs_2026_overall": "#70 dünya (QS World University Rankings 2026 — ikincil özet kaynak üzerinden; resmî illinois.edu duyurusu verification_gaps içinde not edilmiştir)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (QS verisi üzerinden): Computer Science & Information Systems skor 76.5 (dünya ~#32–35 bandı; kesin sıra teyidi verification_gaps içinde). Mühendislik (Grainger College of Engineering) ve CS alanlarında ABD'nin en güçlü kamu araştırma üniversitelerinden biridir.",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (B.S. — Grainger College of Engineering / Siebel School of Computing and Data Science)",
+        "ucas_or_program_code": "CS-ENG",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "DOĞRUDAN BÖLÜME KABUL (Direct-Admit Only): UIUC öğrencileri doğrudan belirli bölüme kabul eder; Grainger B.S. Computer Science kampüs-içi/iç transfere (ICT) TAMAMEN KAPALIDIR (Fall 2022 ve sonrası girenler için; Engineering Undeclared dahil geçiş yolu yoktur!).",
+          "Çok yüksek seçicilik: Grainger genel ilk tercih kabul oranı %23,3 iken saf Computer Science kabul oranı tarihsel olarak tek haneli (~%7 altı) düzeydedir.",
+          "CS + X (ikinci tercih veya alternatif): Bazı CS + X programları LAS/ACES/Media içinde yer alır; ancak Grainger bünyesindeki CS + Physics ve CS + Bioengineering de iç transfere KAPALIDIR.",
+          "AP Calculus BC (4/5 → MATH 220+231, 8 cr) ve AP Physics C: Mechanics & E&M (5 → PHYS 211 / 212) önerilir. AP CS A (4/5) yalnızca CS 101 (3 cr) eşdeğerliği verir; CS ana dal zorunlu giriş dizisinin yerini tutmayabilir."
+        ],
+        "official_program_url": "https://siebelschool.illinois.edu/academics/undergraduate/degree-program-options/bs-computer-science"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "CS + X Programs (Mathematics & CS, Statistics & CS, CS + Physics, CS + Bioengineering, CS + Economics, CS + Linguistics vb.)",
+        "ucas_or_program_code": "CS+X",
+        "degree_type": "B.S. / B.S.L.A.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Disiplinlerarası CS dereceleri ilgili fakülteler bünyesinde (LAS, Grainger, ACES, Media, Education, FAA) sunulur ve Engineering harç dilimine ($47,800/yıl 2026-27 uluslararası) tabidir.",
+          "KRİTİK AYRIM: Grainger'daki CS + Physics ve CS + Bioengineering iç transfere (ICT) KAPALIDIR (yalnızca doğrudan 1. sınıf kabulü). LAS/diğer fakültelerdeki CS + X programlarında ICT son derece rekabetçidir (yüksek GPA/3.5+, zorunlu CS/Math dersleri ve en geç 6. döneme kadar kabul sınırı).",
+          "Başvuru anında 1. ve 2. tercih bölümü dikkatle seçilmelidir; seçici CS programları kolay yedek tercih olarak kullanılamaz."
+        ],
+        "official_program_url": "https://siebelschool.illinois.edu/academics/undergraduate/degree-program-options/cs-x-degree-programs"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Engineering (B.S. — Grainger College of Engineering / ECE)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Department of Electrical and Computer Engineering (ECE) — doğrudan 1. sınıf kabulü; donanım, gömülü sistemler ve yazılım kesişimi.",
+          "AP Calculus BC (4/5) ve AP Physics C: Mechanics & E&M (5 → PHYS 211 / 212) güçlü başlangıç sağlar."
+        ],
+        "official_program_url": "https://ece.illinois.edu/academics/ugrad"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Electrical Engineering (B.S. — Grainger College of Engineering / ECE)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Grainger College of Engineering — doğrudan bölüme kabul. 2026-27 uluslararası Engineering garantili harç: $47,800/yıl.",
+          "AP Physics C (Mechanics & E&M, 5 puan) → PHYS 211 (4 cr) ve PHYS 212 (4 cr) doğrudan muafiyet sağlar."
+        ],
+        "official_program_url": "https://ece.illinois.edu/academics/ugrad"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Mechanical Engineering (B.S. — Grainger College of Engineering / MechSE)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Grainger College of Engineering (MechSE bölümü) — doğrudan kabul; robotik, termal/akışkanlar, üretim ve mekanik tasarım.",
+          "Güçlü lise kalkülüs (AP Calculus BC) ve fizik (AP Physics C) hazırlığı beklenir."
+        ],
+        "official_program_url": "https://mechanical.illinois.edu/undergraduate"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Aerospace Engineering (B.S. — Grainger College of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Grainger College of Engineering — aerodinamik, uzay sistemleri, itki ve yapısal mekanik.",
+          "AP Calculus BC (4/5) ve AP Physics C (5) önerilir."
+        ],
+        "official_program_url": "https://aerospace.illinois.edu/academics/undergraduate"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Civil & Environmental Engineering (B.S. — Grainger College of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Grainger College of Engineering — yapı, ulaştırma, geoteknik, su kaynakları ve çevre mühendisliği."
+        ],
+        "official_program_url": "https://cee.illinois.edu/academics/undergraduate-programs"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Materials Science and Engineering (B.S. — Grainger College of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Grainger College of Engineering — AP Chemistry (4/5 → CHEM 102+104 dersleri; laboratuvar kredisi verilmez) ve AP Physics C (5) avantaj sağlar."
+        ],
+        "official_program_url": "https://matse.illinois.edu/academics/undergraduate"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Industrial Engineering & Systems Engineering and Design (B.S. — Grainger College of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Grainger College of Engineering — optimizasyon, yöneylem araştırması, sistem tasarımı ve mühendislik analitiği."
+        ],
+        "official_program_url": "https://ise.illinois.edu/undergraduate"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Bioengineering (B.S. — Grainger College of Engineering)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Grainger College of Engineering — biyomedikal görüntüleme, biyomalzemeler, hücre/doku mühendisliği ve hesaplamalı biyoloji.",
+          "Not: CS + Bioengineering versiyonu da mevcuttur ve iç transfere kapalı (direct-admit only) statüsündedir."
+        ],
+        "official_program_url": "https://bioengineering.illinois.edu/academics/undergraduate"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architectural Studies (BSAS — College of Fine & Applied Arts / School of Architecture)",
+        "ucas_or_program_code": "BSAS",
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "ÖNEMLİ AVANTAJ: 1. sınıf (first-year) BSAS başvurularında PORTFOLYO GEREKMEZ! Kabul kararları lise notları, matematik/fen zorluğu ve denemeler üzerinden verilir.",
+          "Yatay geçiş (transfer) öğrencileri için de ilk kabulde portfolyo şart değildir; kabul sonrası stüdyo yerleştirmesi için istenebilir."
+        ],
+        "official_program_url": "https://arch.illinois.edu/academics/undergraduate-programs/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Industrial Design / Graphic Design / Studio Art (BFA / BA — School of Art & Design, FAA)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.F.A. / B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "ZORUNLU PORTFOLYO: College of Fine & Applied Arts — School of Art & Design (Graphic Design BFA, Industrial Design BFA, Studio Art BFA/BA ve hatta Art Undeclared dahil!) iki aşamalı değerlendirme yapar: üniversite başvurusu + çevrim içi portfolyo gönderimi.",
+          "Portfolyo içeriği: Genellikle 10 adet güncel özgün eser (çizim, 2B/3B tasarım, heykel, dijital sanat, fotoğraf vb.); gözlemsel çizim ve 3B form becerisi özellikle değerlidir.",
+          "Son tarihler üniversite takvimiyle hizalıdır (EA: ~1 Kasım, RD: ~5–15 Ocak arası; portal üzerinden teyit edilmelidir)."
+        ],
+        "official_program_url": "https://art.illinois.edu/admissions/undergraduate/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Molecular and Cellular Biology (MCB) & Integrative Biology (IB) (LAS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Liberal Arts & Sciences (LAS — genel ilk tercih kabul oranı %40,6). Tıp öncesi (pre-med) ve moleküler yaşam bilimleri araştırmaları için ana rotalardır.",
+          "AP Biology: 3 → IB 100 (3 cr); 5 → IB 150 + MCB 150 (8 cr). AP Chemistry: 3 → CHEM 102 (3 cr); 4/5 → CHEM 102+104 (6 cr, laboratuvar CHEM 103/105 hariç!)."
+        ],
+        "official_program_url": "https://mcb.illinois.edu/undergrad"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Statistics (B.S. — LAS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Liberal Arts & Sciences (LAS) — veri bilimi, olasılık, istatistiksel modelleme (ayrıca Statistics & CS alternatifi vardır)."
+        ],
+        "official_program_url": "https://stat.illinois.edu/academics/undergraduate-programs"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Applied Health Sciences Majors (Kinesiology, Community Health, Speech & Hearing Science, Recreation, Sport & Tourism — AHS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Applied Health Sciences (AHS) — halk sağlığı, kinesiyoloji, konuşma-işitme bilimleri ve sağlık yönetimi alanlarında lisans programları.",
+          "Not: ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir; lisansta doğrudan Tıp yoktur."
+        ],
+        "official_program_url": "https://ahs.illinois.edu/undergraduate-majors-and-minors"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business Majors (Accountancy, Finance, Management, Marketing, Information Systems, Supply Chain Management vb. — Gies College of Business)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Gies College of Business — doğrudan 1. sınıf girişi; resmî ilk tercih kabul oranı %22,5.",
+          "2026-2027 uluslararası garantili harç: $47,800/yıl (Grainger Engineering ile aynı üst kademede!).",
+          "Çok güçlü muhasebe (Accountancy), finans ve iş analitiği yerleşim sonuçları; lise matematik hazırlığı ve ilgili etkinlik/deneyim denemeleri kritik önemdedir."
+        ],
+        "official_program_url": "https://giesbusiness.illinois.edu/undergraduate-hub"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (B.A. / B.S. — LAS) & Agricultural and Consumer Economics (ACES)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. / B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "LAS Economics (B.A. / B.S. in Econometrics & Quantitative Economics seçenekleriyle) ile College of ACES bünyesindeki Agricultural and Consumer Economics (ACE — finans/politika/çevre ekonomisi odaklı) güçlü alternatiflerdir."
+        ],
+        "official_program_url": "https://economics.illinois.edu/academics/undergraduate-program"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (B.A. — LAS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Liberal Arts & Sciences (LAS) — ABD'de hukuk (JD) lisansüstü olduğundan siyaset bilimi, ekonomi ve tarih en yaygın pre-law rotalarıdır."
+        ],
+        "official_program_url": "https://pol.illinois.edu/academics/undergraduate-program"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (B.S. — LAS)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Liberal Arts & Sciences (LAS) — bilişsel, klinik, gelişim ve davranışsal sinirbilim konsantrasyonları sunar."
+        ],
+        "official_program_url": "https://psychology.illinois.edu/academics/undergraduate-program"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Journalism (B.S. — College of Media)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Media — Department of Journalism; uygulamalı gazetecilik, yayıncılık, dijital medya ve veri gazeteciliği."
+        ],
+        "official_program_url": "https://www.media.illinois.edu/degrees-programs/undergraduate/journalism"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "ACES Undergraduate Programs (Food Science, Environmental Sciences, Animal Sciences vb. — College of ACES)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "College of Agricultural, Consumer & Environmental Sciences (ACES) — 20'den fazla lisans programı (tarım ekonomisi, gıda bilimi, çevre bilimleri, insan gelişimi vb.)."
+        ],
+        "official_program_url": "https://aces.illinois.edu/academics/programs"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": null,
+      "details": "University of Illinois Urbana-Champaign (UIUC), Türkiye'den 12 yıllık lise eğitimi sonunda alınan Türk MEB Lise Diploması ile doğrudan 1. sınıf lisans başvurusu kabul eder; YKS yerleştirmesi veya hazırlık/foundation yılı gerekmez. Değerlendirme seçilen bölüme göre doğrudan (direct-admit) yapılır; lise ders zorluğu (AP/IB/Honors), not ortalaması ve bölüme özel kısa denemeler temel belirleyicilerdir. Türkçe transkript ve diplomalara resmî İngilizce çeviri eklenmelidir."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_but_strongly_recommended_for_rigor_and_credit",
+      "min_ap_count": "Zorunlu asgari AP sayısı yoktur (mühendislik/CS için kalkülüs, fizik, kimya gibi çekirdek AP'ler şiddetle önerilir)",
+      "min_ap_scores": "3–5 (sınav bazında değişir: Physics C'de PHYS 211/212 doğrudan muafiyeti için 5 şarttır; Calculus BC'de 4/5 → MATH 220+231)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu değil; ancak AP Calculus BC (4/5 → MATH 220+231, 8 cr) ve AP Physics C: Mechanics & E&M (5 → PHYS 211/212) çok güçlü avantaj sağlar. AP CS A (4/5) yalnızca CS 101 verir."
+        ],
+        "core_engineering": [
+          "AP Calculus BC (4/5), AP Physics C: Mechanics (5 → PHYS 211), AP Physics C: E&M (5 → PHYS 212) ve AP Chemistry (4/5 → CHEM 102+104, lab hariç) önerilir."
+        ],
+        "design_3d_modeling": [
+          "Zorunlu AP yoktur. BSAS (Mimarlık) için güçlü matematik/fen, Art & Design (Industrial/Graphic Design, Studio Art) için 10 eserlik portfolyo esastır."
+        ],
+        "biomedical_bioeng": [
+          "AP Calculus BC (4/5), AP Physics C (5), AP Chemistry (4/5) ve AP Biology (5 → IB 150 + MCB 150) önerilir."
+        ],
+        "molecular_compbio": [
+          "AP Biology (5 → 8 cr IB 150 + MCB 150) ve AP Chemistry (4/5 → 6 cr CHEM 102 + 104; lab dersleri CHEM 103/105 verilmez)."
+        ],
+        "medicine_health": [
+          "Applied Health Sciences için AP Biology, AP Chemistry ve AP Psychology/Statistics faydalıdır."
+        ],
+        "econ_business_finance": [
+          "Gies Business ve LAS Economics için AP Calculus AB/BC, AP Statistics ve AP Micro/Macroeconomics güçlü ders zorluğu gösterir."
+        ],
+        "law_ir_politics": [
+          "Zorunlu AP yoktur; tarih, siyaset ve güçlü yazma/edebiyat dersleri önerilir."
+        ],
+        "psychology_cogsci": [
+          "AP Psychology, AP Statistics ve AP Biology faydalıdır."
+        ],
+        "humanities_arts_media": [
+          "Zorunlu AP yoktur; İngilizce/tarih/medya odaklı AP dersleri ve varsa yazma/üretim deneyimleri değer katar."
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Chemistry laboratuvar dersleri (CHEM 103 ve CHEM 105) AP ile verilmez; yalnızca teorik ders kredisi (CHEM 102/104) alınır.",
+        "AP Calculus AB 3 puanı MATH 234 (Business Calculus, 4 cr) verir; mühendislik/fen kalkülüs dizisi (MATH 220/221) yerine geçmez.",
+        "AP Physics C 3 veya 4 puanı PHYS 211/212 yerine geçmez; yalnızca PHYS 2-- genel seçmeli kredi verir (muafiyet için yeterlik sınavı gerekir)."
+      ],
+      "ap_seminar_research_counted": true,
+      "ap_credit_exemption_note": "Resmî College Board kurum kodu: 1836 (UIUC CITL / Office of Admissions AP politikası). Başlıca eşdeğerlikler: AP Calculus AB (3 → 4 cr MATH 234 Business Calculus; 4/5 → 5 cr MATH 220 Calc I); AP Calculus BC (3 + AB subscore 1–3 → 4 cr MATH 234; 3 + AB subscore 4–5 → 5 cr MATH 220; 4/5 → 8 cr MATH 220 + MATH 231 Calc I–II); AP Physics C: Mechanics (3 → 3 cr PHYS 2--; 4 → 4 cr PHYS 2--; 5 → 4 cr PHYS 211); AP Physics C: E&M (3 → 3 cr PHYS 2--; 4 → 4 cr PHYS 2--; 5 → 4 cr PHYS 212); AP Chemistry (3 → 3 cr CHEM 102; 4/5 → 6 cr CHEM 102 + CHEM 104, lab CHEM 103/105 VERİLMEZ); AP Biology (3 → 3 cr IB 100; 5 → 8 cr IB 150 + MCB 150); AP Computer Science A (4/5 → 3 cr CS 101); AP Seminar (3/4/5 → 3 cr LAS 1-- genel seçmeli kredi); AP Research (3/4/5 → 3 cr LAS 1-- genel seçmeli kredi). Kayıt sonrası DARS raporu ile kesin uygulama akademik danışman eşliğinde kontrol edilir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "TEST-OPTIONAL (SAT veya ACT göndermek zorunlu değildir; başvuru gönderildikten sonra tercih değiştirilemez). SUPERSCORING YOKTUR (UIUC süper-skorlama yapmaz; gönderilirse en yüksek bileşik/toplam skor ve en yüksek alt skorlar bildirilir). Resmî UIUC kabul profili: genel kabul oranı ~%38,1 (ilk tercih bölüm kabul oranı %32,8; Grainger %23,3, Gies %22,5, LAS %40,6; saf CS <%7). SAT gönderen (%63 civarı) orta %50: 1440–1540; ACT orta %50: 31–35. Başvuruda self-report yeterlidir; yalnızca kabul alıp kayıt olunursa resmî skor gönderilir.",
+      "subject_entrance_tests": [],
+      "interview_required": "Standart lisans programlarında mülakat ve tavsiye mektubu YOKTUR (öneri mektubu kabul edilmez). İstisna: bazı Fine & Applied Arts programlarında (ör. müzik/tiyatro/dans) seçme (audition) veya Art & Design'da zorunlu portfolyo vardır."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Ana dili İngilizce olmayan ve 10–12. sınıflarını onaylı İngilizce konuşulan bir ülkede tamamlamayan tüm adaylar İngilizce yeterlik belgesi sunmalıdır (TOEFL iBT, IELTS Academic veya Duolingo English Test): (1) TOEFL iBT (21 Ocak 2026 öncesi 0–120 ölçeği): min 100 (her alt skor 20+) | TOEFL iBT (21 Ocak 2026 ve sonrası YENİ 1–6 ölçeği): min 5.0 (her alt skor 4.5+); (2) IELTS Academic: tipik kabul/rekabetçi aralık 7.5–8.0 (her modül en az 6.0–6.5); (3) Duolingo English Test (DET): tipik rekabetçi profil 135–145 aralığı. (Not: SAT EBRW / ACT English yüksek skorları bazı ilk yıl başvurularında bireysel olarak değerlendirilebilse de ayrı İngilizce testi sunulması şiddetle önerilir.)",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "Türkiye, UIUC'nin onaylı İngilizce konuşulan ülkeler listesinde YER ALMAZ. Dolayısıyla İngilizce eğitim veren özel Türk liselerinden mezun olmak veya Türk MEB diploması taşımak otomatik İngilizce yeterlik muafiyeti SAĞLAMAZ; TOEFL iBT / IELTS Academic / DET skorlarından biri gönderilmelidir."
+    },
+    "application_process": {
+      "portal": "Common Application (commonapp.org) — $75 iade edilmeyen başvuru ücreti (fee waiver ağırlıklı olarak ABD içi/uygun adaylara tanımlanır). Başvuru açılışı: 1 Eylül.",
+      "deadlines": [
+        {
+          "round": "Early Action (EA — Bağlayıcı Değil)",
+          "date": "1 Kasım (ek belgeler 7 Kasım)",
+          "note": "Karar açıklama: 29 Ocak. Grainger CS/Engineering ve Gies Business için EA şiddetle önerilir."
+        },
+        {
+          "round": "Regular Decision (RD — Bağlayıcı Değil)",
+          "date": "5 Ocak (ek belgeler 11 Ocak)",
+          "note": "Karar açıklama: 26 Şubat. Honors ve burs güncellemeleri: 1 Nisan'a kadar."
+        },
+        {
+          "round": "Kesin Kayıt / Decision Day",
+          "date": "1 Mayıs",
+          "note": "Kabul edilen öğrencilerin kayıt onayı son tarihi."
+        }
+      ],
+      "reference_letters_count": "0 — UIUC lisans başvurularında TAVSİYE MEKTUBU KABUL ETMEZ (zorunlu portfolyo/audition isteyen özel FAA programları hariç).",
+      "essays_or_personal_statement": "Common App kişisel denemesine ek olarak UIUC BÖLÜME ÖZEL KISA YANITLAR (her biri max 150 kelime) ister: 1. Tercih Bölümü için 2 soru — (1) Son 3–4 yılda bölümle ilgili yaşadığınız ayrıntılı bir deneyim; (2) Mezuniyet sonrası kişisel/kariyer hedefleriniz ve bu bölümün sizi oraya nasıl taşıyacağı. İsteğe bağlı 2. Tercih Bölümü seçilirse +1 ek soru (150 kelime) zorunludur.",
+      "portfolio_or_maker_supplement": "School of Architecture (BSAS): 1. sınıf başvurularında PORTFOLYO YOKTUR. School of Art & Design (Graphic Design BFA, Industrial Design BFA, Studio Art BFA/BA ve Art Undeclared dahil): ZORUNLU çevrim içi portfolyo (~10 güncel özgün eser).",
+      "required_documents_checklist": [
+        "Common Application (1. ve varsa 2. tercih bölümü seçimi + bölüme özel 150 kelimelik kısa yanıtlar)",
+        "$75 iade edilmeyen başvuru ücreti",
+        "Lise not dökümleri / self-reported courses & grades (kayıt/mezuniyet sonrası resmî Türk MEB diploması ve İngilizce onaylı final transkript)",
+        "İngilizce yeterlik skoru (TOEFL iBT / IELTS Academic / Duolingo English Test — Türkiye'deki İngilizce eğitim veren özel liseler muafiyet sağlamaz)",
+        "İsteğe bağlı SAT/ACT skorları (test-optional; superscoring YOKTUR; başvuru sonrası tercih değiştirilemez)",
+        "Varsa AP skorları (kabul ve kayıt sonrası kredi için College Board kodu 1836)",
+        "School of Art & Design (Graphic/Industrial Design, Studio Art, Art Undeclared) başvurularında zorunlu çevrim içi portfolyo (~10 eser)",
+        "Kabul sonrası F-1 / J-1 vizesi (Form I-20) için tam yıllık mali yeterlik kanıtı (banka mektubu / sponsorluk belgesi)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 Uluslararası Lisans Garantili Öğrenim Ücreti (Illinois Undergraduate Guaranteed Tuition Program — UGTP, 4 yıl / 8 ardışık dönem sabit kur!): The Grainger College of Engineering, CS + X programları ve Gies College of Business: $47,800/yıl ($23,900/dönem, 12+ kredi tam zamanlı). Taban/Base Rate (LAS, AHS, ACES, Education, Social Work vb. — bölüm farkı olmayanlar) kesin yıllık kampüs-içi uluslararası tutarı dinamik hesaplayıcıdan teyit edilmelidir (verification_gaps içinde not edilmiştir). NOT: UGTP garantisi uluslararası lisans öğrencileri için de 4 yıl boyunca geçerlidir (yalnızca öğrenim ücretini kapsar; kampüs harçları, yurt/yemek ve sigorta yıllık güncellenebilir).",
+      "annual_tuition_eu": "Geçerli değil (ABD devlet üniversitesi: Illinois eyalet-içi 'resident' vs eyalet-dışı 'non-resident' vs 'international' ayrımı uygulanır; T.C. ve AB vatandaşları aynı uluslararası tarifeyi öder).",
+      "estimated_annual_living_cost": "2026-2027 tahmini yıllık yan giderler (OSFA / Admissions): Yurt ve yemek ~$15,858/yıl + Kitap ve materyal ~$1,200/yıl + Kişisel/ulaşım ~$2,840/yıl + Zorunlu kampüs harçları (~$3,500–$5,800 uluslararası/sağlık sigortası dahil). ZORUNLU ÖĞRENCİ SAĞLIK SİGORTASI (medical only): 2026-2027'de $876/dönem (Güz+Bahar = $1,752/yıl; Yaz dahilse +$876). TOPLAM TAHMİNÎ ULUSLARARASI COA (Grainger / Gies): ~$62,000–$73,000+/yıl.",
+      "visa_blocked_account_or_proof": "F-1 / J-1 vizesi (Form I-20 / DS-2019) düzenlenebilmesi için ilk akademik yılın toplam maliyetini (~$62,000–$73,000+ programına göre) kapsayan banka dökümü / resmî sponsorluk belgesi zorunludur.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Merkezî Need-Based Finansal Yardım (YOK)",
+          "coverage": "Yok ($0)",
+          "criteria": "UIUC, uluslararası lisans öğrencilerine federal, eyalet veya kurumsal need-based finansal yardım / burs VERMEZ.",
+          "deadline": "Uygun değil"
+        },
+        {
+          "name": "Sınırlı Başarı (Merit) ve Bölüm İçi Burslar",
+          "coverage": "Çok sınırlı ve kısmi; tam burs neredeyse yoktur.",
+          "criteria": "Kabul başvurusuyla bazı sınırlı merit burslara otomatik değerlendirme yapılabilir; gelen uluslararası 1. sınıf öğrencileri için kontenjan oldukça dardır. Dış burslar veya aile bütçesi planlanmalıdır.",
+          "deadline": "Başvuru son tarihiyle (EA 1 Kasım önerilir) otomatik değerlendirme; bazı fakülte ödülleri Nisan başına kadar bildirilir."
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "ABD yükseköğretim sisteminde Tıp (MD), Diş Hekimliği (DDS), Eczacılık (PharmD) ve Hukuk (JD) lisansüstü (graduate/professional) derecelerdir. UIUC'de bu hedefler için MCB/IB, Bioengineering, Applied Health Sciences, Political Science veya Economics üzerinden pre-med / pre-law rotaları izlenir.",
+    "fit_by_field": {
+      "cs_software": "ABD ve dünya zirvesi (QS Subject 2026 CS skor 76.5, ~#32–35 bandı). Grainger B.S. CS ve CS + Physics / CS + Bioengineering iç transfere TAMAMEN KAPALIDIR (direct-admit only); kabul oranı tek haneli (~%7 altı). LAS/diğer fakültelerdeki CS + X alternatifleri de çok seçicidir.",
+      "core_engineering": "Amiral gemisi alan (Grainger College of Engineering — %23,3 ilk tercih kabul oranı): ECE (EE/CompE), MechSE, Aerospace, Civil & Environmental, Materials Science, Industrial/Systems Engineering. 4 yıl sabit $47,800/yıl garantili uluslararası harç büyük öngörülebilirlik sağlar.",
+      "design_3d_modeling": "Çok dengeli seçenek: School of Architecture BSAS (1. sınıfta PORTFOLYO İSTENMEZ!) ve School of Art & Design Industrial Design / Graphic Design / Studio Art BFA/BA (10 eserlik zorunlu portfolyo).",
+      "biomedical_bioeng": "Grainger Bioengineering güçlü biyomühendislik eğitimi ve araştırma altyapısı sunar; CS + Bioengineering doğrudan kabul şartına tabidir.",
+      "molecular_compbio": "LAS MCB, Integrative Biology ve Statistics güçlü araştırma ve veri/yaşam bilimi tabanı sunar (LAS genel ilk tercih kabul oranı %40,6).",
+      "medicine_health": "ABD'de MD/DDS lisansüstüdür. Lisansta College of Applied Health Sciences (Kinesiology, Community Health, Speech & Hearing Science, Recreation/Sport/Tourism) sağlık bilimleri rotaları sunar.",
+      "econ_business_finance": "Çok güçlü: Gies College of Business (ilk tercih kabul %22,5; özellikle Accountancy ve Finance çok güçlü; $47,800/yıl garantili harç) ile LAS Economics ve ACES ACE alternatifleri.",
+      "law_ir_politics": "Klasik LLB yoktur (JD lisansüstüdür). LAS Political Science güçlü pre-law tabanı oluşturur.",
+      "psychology_cogsci": "LAS Psychology (B.S.) araştırma odaklı kapsamlı bir lisans programı sunar.",
+      "humanities_arts_media": "College of Media (Journalism B.S.), College of ACES (20+ uygulamalı fen/çevre/gıda/ekonomi programı) ve FAA sanat/tasarım programları geniş seçenekler sağlar."
+    },
+    "general_notes": {
+      "advantages": [
+        "4 YIL SABİT GARANTİLİ HARÇ (Illinois Tuition Guarantee — UGTP): Uluslararası lisans öğrencilerine de 8 ardışık dönem boyunca sabit öğrenim ücreti güvencesi sunar (2026-27 Grainger & Gies: $47,800/yıl).",
+        "Mühendislik ve CS'te dünya çapında marka gücü (Siebel School of Computing and Data Science; Grainger Engineering; CS + X disiplinlerarası ekosistemi).",
+        "Tavsiye mektubu gerekmez (sadece notlar, ders zorluğu, test tercihleri ve bölüme özel 150 kelimelik net kısa denemeler).",
+        "Architecture (BSAS) 1. sınıf başvurularında portfolyo şartı YOKTUR; Art & Design (Industrial/Graphic Design, Studio Art) için 10 eserlik çevrim içi portfolyo yeterlidir.",
+        "Duolingo English Test (DET) kabul edilir (TOEFL iBT ve IELTS Academic yanında).",
+        "AP Calculus BC (4/5 → 8 cr), Physics C (5 → PHYS 211/212), Biology (5 → 8 cr) ve AP Seminar/Research (3'er cr genel seçmeli) için şeffaf CITL kredi tablosu."
+      ],
+      "risks_and_traps": [
+        "ULUSLARARASI İHTİYAÇ BURSU (NEED-BASED AID) YOK: Kamu üniversitesi olduğundan uluslararası lisans öğrencilerine need-based yardım VERİLMEZ; I-20 için ~$62K–$73K+/yıl fon kanıtı şarttır.",
+        "GRAINGER CS İÇ TRANSFERRİ TAMAMEN KAPALI: B.S. Computer Science (ve CS + Physics / CS + Bioengineering) programlarına başka bir bölümden veya Engineering Undeclared'dan geçilemez! 1. tercih stratejisi hayatidir.",
+        "2. TERCİH & YEDEK STRATEJİSİ: Seçici CS ve Gies programları kolay 2. tercih olarak çalışmaz; denemelerde her iki tercih için de gerçekçi ve tutarlı ilgi gösterilmelidir.",
+        "SUPERSCORING YOK & TEST TERCİHİ KESİNDİR: SAT/ACT test-optional olsa da başvuru gönderildikten sonra tercih değiştirilemez ve UIUC süper-skorlama yapmaz.",
+        "İNGİLİZCE MUAFİYETİ YOK: Türkiye onaylı İngilizce konuşulan ülkeler listesinde olmadığından İngilizce eğitim veren özel Türk liseleri muafiyet sağlamaz; TOEFL (21 Ocak 2026 sonrası yeni 1–6 ölçeğinde 5.0, alt 4.5+), IELTS veya DET gönderilmelidir.",
+        "AP KREDİ TUZAKLARI: AP Chemistry laboratuvar (CHEM 103/105) kredisi vermez; AP Physics C 4 puanı PHYS 211/212 yerine geçmez (yalnızca 5!); AP CS A yalnızca CS 101 verir."
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre UIUC hedefleyen adaylar için L11–L12 stratejisi: (1) Bütçe planlamasını baştan yapın: need-based burs yoktur ancak 4 yıl sabit garantili harç (2026-27 Grainger/Gies $47,800/yıl; toplam COA ~$62K–$73K+/yıl) öngörülebilirlik sağlar. (2) Grainger CS, CS+X veya mühendislik hedefliyorsanız doğrudan 1. tercih olarak başvurun (iç transfer kapalıdır!) ve L11–L12'de AP Calculus BC (hedef 4–5), AP Physics C: Mechanics & E&M (PHYS 211/212 muafiyeti için hedef 5!) ve AP Chemistry (hedef 4–5; lab hariç) derslerine öncelik verin. (3) Gies Business veya LAS Economics için güçlü matematik + AP Micro/Macro + AP Statistics yanında 150 kelimelik bölüm denemelerinde somut proje/deneyim gösterin. (4) Tasarım/Mimarlık için BSAS'ta portfolyo gerekmediğini, ancak Industrial/Graphic Design ve Studio Art (Art Undeclared dahil) için 10 eserlik portfolyoya L11'de başlamanız gerektiğini unutmayın. (5) İngilizce eğitim veren özel Türk liselerinden muafiyet olmadığı için L11 sonunda TOEFL iBT (yeni 1–6 ölçeğinde 5.0, alt 4.5+), IELTS Academic (7.5+ hedef) veya Duolingo (135–145 hedef) skorunuzu hazırlayın. (6) Early Action (1 Kasım) özellikle CS, Grainger ve Gies için kritik önem taşır."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 genel sırası (#70) ve QS Subject 2026 CS skoru (76.5; kesin sıra bandı ~#32–35) resmî illinois.edu duyurusu yerine QS/ikincil özet kaynaklarından alınmıştır.",
+      "2026-2027 'Base Rate' (LAS, AHS, ACES, Media, FAA) tam zamanlı kampüs-içi uluslararası yıllık öğrenim ücreti ($47,800/yıl Engineering/Gies garantili tarifesi teyit edildi, ancak taban kampüs-içi tutar yerine study-abroad dönemsel özet rakamları döndü); kesin dolar tutarı registrar.illinois.edu/tuition/tuition-fee-rates/ ve Illinois Cost Calculator üzerinden kontrol edilmelidir.",
+      "Common Data Set (CDS 2025-2026) toplam başvuru/kabul ham sayıları ve uluslararası ayrı kabul oranı bu turda PDF'ten doğrudan okunamamıştır; resmî admissions.illinois.edu kabul oranları (%38,1 genel, %32,8 ilk tercih, %23,3 Grainger, %22,5 Gies, %40,6 LAS; SAT 1440–1540, ACT 31–35) esas alınmıştır.",
+      "Grainger saf Computer Science kesin yüzdesi (ikincil kaynaklarda ~%7 altı olarak geçmektedir) resmî tekil sayfa tablosunda ayrı satır olarak teyit edilmelidir."
+    ],
+    "source_urls": [
+      "https://admissions.illinois.edu/",
+      "https://admissions.illinois.edu/apply/freshman/dates",
+      "https://admissions.illinois.edu/apply/freshman/process",
+      "https://admissions.illinois.edu/apply/freshman/admit-rate",
+      "https://admissions.illinois.edu/apply/freshman/profile",
+      "https://admissions.illinois.edu/apply/freshman/essays",
+      "https://admissions.illinois.edu/apply/freshman/test-optional",
+      "https://admissions.illinois.edu/apply/freshman/english-proficiency",
+      "https://admissions.illinois.edu/apply/international/requirements",
+      "https://admissions.illinois.edu/invest/tuition",
+      "https://admissions.illinois.edu/invest/financial-aid",
+      "https://registrar.illinois.edu/tuition/tuition-fee-rates/",
+      "https://osfa.illinois.edu/",
+      "https://si.illinois.edu/",
+      "https://siebelschool.illinois.edu/academics/undergraduate/degree-program-options/bs-computer-science",
+      "https://siebelschool.illinois.edu/academics/undergraduate/degree-program-options/cs-x-degree-programs",
+      "https://ece.illinois.edu/academics/ugrad",
+      "https://mechanical.illinois.edu/undergraduate",
+      "https://aerospace.illinois.edu/academics/undergraduate",
+      "https://cee.illinois.edu/academics/undergraduate-programs",
+      "https://matse.illinois.edu/academics/undergraduate",
+      "https://ise.illinois.edu/undergraduate",
+      "https://bioengineering.illinois.edu/academics/undergraduate",
+      "https://giesbusiness.illinois.edu/undergraduate-hub",
+      "https://economics.illinois.edu/academics/undergraduate-program",
+      "https://mcb.illinois.edu/undergrad",
+      "https://stat.illinois.edu/academics/undergraduate-programs",
+      "https://pol.illinois.edu/academics/undergraduate-program",
+      "https://psychology.illinois.edu/academics/undergraduate-program",
+      "https://arch.illinois.edu/academics/undergraduate-programs/",
+      "https://art.illinois.edu/admissions/undergraduate/",
+      "https://www.media.illinois.edu/degrees-programs/undergraduate/journalism",
+      "https://ahs.illinois.edu/undergraduate-majors-and-minors",
+      "https://aces.illinois.edu/academics/programs",
+      "https://catalog.illinois.edu/undergraduate/ugradmajors/"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -41573,7 +43147,7 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 88,
+  "verifiedCount": 91,
   "byRegion": {
     "EU": {
       "total": 39,
@@ -41585,7 +43159,7 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
     },
     "US": {
       "total": 28,
-      "done": 21
+      "done": 24
     },
     "TR": {
       "total": 10,
@@ -42480,8 +44054,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "ucsd.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 90,
@@ -42490,8 +44064,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "utexas.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 91,
@@ -42500,8 +44074,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "ABD",
       "region": "US",
       "official_domain": "illinois.edu",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 92,

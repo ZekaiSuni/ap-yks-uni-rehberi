@@ -1561,7 +1561,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "ucsd.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1570,8 +1570,8 @@
         "psychology_cogsci",
         "econ_business_finance"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #66): UC test-blind, Biyomühendislik/Bilişsel Bilim/CS/Jacobs Eng. & ücret"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #66 (dizin). 26 program (10/10 alan), 33 canlı URL, 6 doğrulama boşluğu. UC TEST-FREE; tek pencere 1 Eki–30 Kas (EA/ED yok; $95). CDS 2025-26: genel %28,6, uluslararası %30,9 (ort. GPA 3.88). Alternatif bölüm değerlendirilir! Seçici: CS/AI/Data Sci/Bioeng/ME/EE/ChemE/Public Health (Bio Sci & CogSci non-selective). 8 kolej sistemi (bölümden bağımsız GE). Uluslararasılara need-based yardım YOK; 2026-27 Nonresident harç+ücret $57.261 (NRST $39.270 dahil), COA ~$82.588 (6 yıl sabit). TOEFL yeni 4.5 (eski 83) / IELTS 7 / DET 115 / AP English 3+. AP Seminar/Research 0 kredi (ELWR karşılar). B.Arch/ID/MD/LLB yok."
     },
     {
       "order": 90,
@@ -1580,7 +1580,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "utexas.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1589,8 +1589,8 @@
         "biomedical_bioeng",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #68): McCombs, Cockrell Eng., CS, SAT/ACT zorunlu & uluslararası ücret/burs"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #68 (dizin). 20 program (10/10 alan), 34 canlı URL, 5 doğrulama boşluğu. SAT/ACT ZORUNLU (superscore yok); CDS 2025-26: genel %22,2 (SAT 1230–1500, ACT 27–34). ApplyTexas/Common App ($90, muafiyet yok); EA 15 Eki, RD 1 Ara, Honors 10 Ara. Calculus Readiness Cockrell/CS için zorunlu. B.Arch (5 yıl NAAB), Interior Design, Design (portfolyo yok; Creative Prompt), Studio Art (12–15 eser). Uluslararasılara need-based yardım YOK; 2026-27 NR harç ~$42.554–$51.106, COA ~$64.204–$72.916 (+sigorta). TOEFL >=79 (yeni 4) / IELTS 6.5 / DET 115; TR muafiyet yok. AP Seminar/Research 0 kredi."
     },
     {
       "order": 91,
@@ -1599,7 +1599,7 @@
       "country": "ABD",
       "region": "US",
       "official_domain": "illinois.edu",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1608,8 +1608,8 @@
         "design_3d_modeling",
         "psychology_cogsci"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #70): Grainger Eng. (CS + CS+X), Gies Business, EA/RD & uluslararası ücret"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #70 (dizin). 21 program, 35 resmî illinois.edu URL, 4 doğrulama boşluğu. Direct-admit: Grainger B.S. CS / CS+Physics / CS+Bioeng iç transfere (ICT) TAMAMEN KAPALI! Common App ($75, tavsiye mektubu kabul edilmez); EA 1 Kas, RD 5 Oca. Test-optional (superscore yok); genel %38,1, Grainger %23,3, Gies %22,5, LAS %40,6, saf CS <%7; SAT 1440–1540. Uluslararasılara need-based yardım YOK; Illinois Tuition Guarantee 4 yıl sabit (2026-27 Grainger/CS+X/Gies $47.800/yıl, COA ~$62k–$73k+). TOEFL 100 (yeni 5.0/alt 4.5+) / IELTS ~7.5–8.0; TR muafiyet yok. AP Seminar/Research 3'er cr genel seçmeli."
     },
     {
       "order": 92,

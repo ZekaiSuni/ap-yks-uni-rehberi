@@ -2725,6 +2725,167 @@ export const COMMUNITY_PATHWAY_ENTRIES: DeclarativePathwayEntry[] = [
       "Hedef bölümü 30 Kasım öncesi net seçin; PIQ'ları ve TFT/Sanat ek materyallerini erken hazırlayın.",
       "Yıllık ~$90k bütçe ve IELTS 7.5 / TOEFL yeni 5+ hedefini planlayın."
     ]
+  },
+  {
+    "id": "comm_us_ucsd_all",
+    "dossierId": "us_ucsd",
+    "region": "US",
+    "country": "ABD",
+    "university": "University of California, San Diego (UCSD)",
+    "program": "Jacobs Eng. (CS/Bioeng/ME/ECE) / Data Sci / Bio / CogSci / Econ (8 Kolej)",
+    "qsRankLabel": "QS 2026 #66",
+    "qsRankNumeric": 66,
+    "title": "UCSD — UC Test-Free, Alternatif Bölüm, Biyomüh./CS/CogSci (Yardım Yok)",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 Nonresident harç+ücret $57.261 (NRST $39.270 dahil) • COA ~$82.588 • Need-based yardım yok",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": [
+      "cs_software_modeling",
+      "core_engineering_cad",
+      "biomed_medtech",
+      "molbio_compbio",
+      "psychology_cogsci",
+      "econ_business_finance",
+      "law_ir_politics",
+      "humanities_arts_media"
+    ],
+    "examplePrograms": [
+      "Seçici (selective): CSE/CS/AI/CE, Data Science, Bioengineering, MechE/AeroE, EE, ChemE, Public Health",
+      "Seçici olmayan (non-selective): Biological Sciences, Cognitive Science, Economics/Math/Physics",
+      "8 Kolej sistemi (Revelle, Muir, Marshall, Warren, ERC, Sixth, Seventh, Eighth — GE farklı)"
+    ],
+    "requiredExams": [
+      "TEST-FREE: SAT/ACT dikkate alınmaz • UC Application + 4 PIQ ($95) • EA/ED yok",
+      "UCLA'dan farklı olarak ALTERNATİF BÖLÜM değerlendirilir (seçici bölümde yedek önerilir)",
+      "TOEFL yeni 4.5 (eski 83) / IELTS 7 / DET 115 / AP English Lang-Lit 3–5"
+    ],
+    "deadlineNote": "UC başvuru: 1 Ekim – 30 Kasım 2026 (tek pencere; Güz yalnız)",
+    "sourceNote": "Resmî ucsd.edu & universityofcalifornia.edu (33 canlı URL, CDS 2025-26) doğrulandı; QS 2026 #66 dizin.",
+    "rules": {
+      "minGpa": 90,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Test-free; CDS 2025-26 uluslararası kabul %30,9; UC Tuition Stability Plan ile 6 yıl sabit harç.",
+      "Biyomühendislik, Bilişsel Bilim, Veri Bilimi ve CS alanlarında çok güçlü araştırma."
+    ],
+    "risks": [
+      "Uluslararası lisanslara need-based yardım yok; yıllık COA ~$82.6k+.",
+      "Akredite Mimarlık (B.Arch), Endüstriyel Tasarım, lisans Hukuk ve Tıp yoktur."
+    ],
+    "bridgeActions": [
+      "Seçici CS/Mühendislik/Bioeng için seçici olmayan bir alternatif bölüm belirleyin.",
+      "AP Calculus BC, Physics C ve Chemistry ile ilk yıl ders muafiyeti (quarter units) kazanın."
+    ]
+  },
+  {
+    "id": "comm_us_utaustin_all",
+    "dossierId": "us_utaustin",
+    "region": "US",
+    "country": "ABD",
+    "university": "The University of Texas at Austin",
+    "program": "Cockrell Eng. / McCombs BBA / CNS (CS-Turing) / B.Arch / Moody / COLA",
+    "qsRankLabel": "QS 2026 #68",
+    "qsRankNumeric": 68,
+    "title": "UT Austin — SAT/ACT Zorunlu, Cockrell/McCombs/Turing CS & B.Arch (Yardım Yok)",
+    "degreeDuration": "4–5 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 NR harç ~$42.554–$51.106 • COA ~$64.204–$72.916 (+sigorta) • Need-based yardım yok",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": [
+      "cs_software_modeling",
+      "core_engineering_cad",
+      "design_3d_industrial",
+      "biomed_medtech",
+      "molbio_compbio",
+      "econ_business_finance",
+      "law_ir_politics",
+      "psychology_cogsci",
+      "humanities_arts_media"
+    ],
+    "examplePrograms": [
+      "Cockrell Engineering (12 dal + ECB) • CNS CS / Turing Scholars / Data Science / Neuroscience",
+      "McCombs BBA (Canfield BHP + CSB) • Architecture (5 yıl NAAB B.Arch + Interior Design)",
+      "Fine Arts Design (Creative Prompt) / Studio Art (12–15 eser) • Moody Comm./RTF • COLA Econ/Gov/Psych"
+    ],
+    "requiredExams": [
+      "SAT veya ACT ZORUNLU (superscoring yok!) • Calculus Readiness (Cockrell/CS)",
+      "EA: 15 Ekim • RD: 1 Aralık • Honors: 10 Aralık ($90, fee waiver yok)",
+      "TOEFL ≥79 (yeni 4) / IELTS 6.5 / DET 115 — TR özel lise muafiyet YOK"
+    ],
+    "deadlineNote": "EA: 15 Eki (karar 15 Oca) • RD: 1 Ara (karar 15 Şub) • Honors: 10 Ara",
+    "sourceNote": "Resmî utexas.edu (34 canlı URL, CDS 2025-26) doğrulandı; QS 2026 #68 dizin.",
+    "rules": {
+      "minGpa": 90,
+      "requiresCalcAny": true,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Önde gelen kamu okullarına kıyasla biraz daha düşük NR COA (~$64k–$73k) ve güçlü CS/Müh./İşletme/B.Arch.",
+      "Çoğu AP dersinde 3+ puanla geniş kredi muafiyeti imkânı."
+    ],
+    "risks": [
+      "Uluslararasılara need-based yardım yok; eyalet-dışı/uluslararası kabul çok seçici (~%7,5–8 tahmini).",
+      "SAT/ACT superscoring yok ve başvuru tarihleri erken (EA 15 Eki / RD 1 Ara); AP Seminar/Research 0 kredi."
+    ],
+    "bridgeActions": [
+      "Tek oturumda güçlü SAT/ACT skoru alın; Cockrell/CS için Calculus Readiness şartını belgeleyin.",
+      "Design için geleneksel portfolyo yerine Creative Design Prompt + video hazırlayın."
+    ]
+  },
+  {
+    "id": "comm_us_uiuc_all",
+    "dossierId": "us_uiuc",
+    "region": "US",
+    "country": "ABD",
+    "university": "University of Illinois Urbana-Champaign (UIUC)",
+    "program": "Grainger Eng. (CS / CS+X) / Gies Business / LAS / FAA Arch & Design",
+    "qsRankLabel": "QS 2026 #70",
+    "qsRankNumeric": 70,
+    "title": "UIUC — Direct-Admit CS (İç Transfer Kapalı!), 4 Yıl Sabit Harç (Yardım Yok)",
+    "degreeDuration": "4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "2026/27 Grainger/CS+X/Gies $47.800/yıl (4 yıl sabit) • COA ~$62k–$73k+ • Need-based yardım yok",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": [
+      "cs_software_modeling",
+      "core_engineering_cad",
+      "design_3d_industrial",
+      "biomed_medtech",
+      "molbio_compbio",
+      "econ_business_finance",
+      "psychology_cogsci",
+      "humanities_arts_media"
+    ],
+    "examplePrograms": [
+      "Grainger: CS, CS+Physics, CS+Bioeng. (İÇ TRANSFER KAPALI!), CompEng, ECE, ME, Aero, Bioeng, Civil",
+      "Gies College of Business • LAS: Statistics, Economics, Psychology, Biology/MCB, CS+X",
+      "FAA: Architecture BSAS (portfolyosuz!) • Graphic/Industrial Design BFA (~10 eser portfolyo)"
+    ],
+    "requiredExams": [
+      "Test-optional (superscoring yok) • Tavsiye mektubu kabul edilmez • 2×150 kelime bölüm yanıtı",
+      "TOEFL 100 (yeni 5.0/alt 4.5+) / IELTS ~7.5–8.0 / DET ~135–145 — TR muafiyet yok",
+      "AP: Calc BC 4/5 → 8 cr, Physics C yalnız 5, Seminar/Research 3'er cr genel seçmeli"
+    ],
+    "deadlineNote": "EA: 1 Kasım (karar 29 Oca) • RD: 5 Ocak (karar 26 Şub) • Decision: 1 May",
+    "sourceNote": "Resmî illinois.edu (35 canlı URL, 2026-27 garantili harç) doğrulandı; QS 2026 #70 dizin.",
+    "rules": {
+      "minGpa": 88,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Illinois Tuition Guarantee uluslararasılara da 4 yıl (8 dönem) sabit öğrenim ücreti güvencesi sunar.",
+      "CS+X çeşitliliği, portfolyosuz BSAS Mimarlık ve dünyada üst düzey Grainger Mühendislik."
+    ],
+    "risks": [
+      "Grainger B.S. CS / CS+Physics / CS+Bioeng iç transfere (ICT) tamamen kapalı; saf CS kabul <%7.",
+      "Uluslararası lisanslara need-based yardım yok; TR özel lise İngilizce muafiyeti yok."
+    ],
+    "bridgeActions": [
+      "CS hedefliyorsanız ilk tercihe doğrudan CS/CS+X yazın ve 2×150 kelimelik bölüm motivasyonunu özenle hazırlayın.",
+      "Industrial/Graphic Design için ~10 eserlik çevrim içi portfolyoyu EA (1 Kas) / RD (5 Oca) öncesi tamamlayın."
+    ]
   }
 ];
 

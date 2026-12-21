@@ -1,0 +1,548 @@
+{
+  "id": "us_ucsd",
+  "university_name": "University of California, San Diego (UCSD)",
+  "country": "ABD",
+  "region": "US",
+  "official_domain": "ucsd.edu",
+  "academic_year_checked": "2026-2027 (Fall 2027 başvuru döngüsü; CDS 2025-2026 resmî Fall 2025 profili ve 2026-2027 ücret verileriyle)",
+  "qs_2026_overall": "#66 dünya (QS World University Rankings 2026 — arama özetinden teyit; resmî ucsd.edu basın bülteni veya topuniversities.com üzerinden doğrudan çekilemedi, verification_gaps'te kayıtlı)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science",
+      "ucas_or_program_code": "CSE-BS-003",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Jacobs School of Engineering — SELECTIVE MAJOR (kontenjan sınırlı; 1. sınıfta doğrudan başvuru şiddetle önerilir)",
+        "Devam eden öğrenci geçişi (yılda 1 kez, 1 Eylül son tarih): en az 1 normal çeyrek kayıtlı olma (1–6 çeyrek aralığı), tarama derslerinde min C- ve 2.0 UC GPA gerekir; puan temelli yarışmalı değerlendirmede kabul GARANTİ DEĞİLDİR",
+        "Transfer öğrencilerinin kayıt sonrası seçici bölümlere geçişine kural olarak izin verilmez; çeyrek (quarter) sistemi"
+      ],
+      "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Artificial Intelligence",
+      "ucas_or_program_code": "CSE-BS-004",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Jacobs School of Engineering (Department of Computer Science and Engineering) — SELECTIVE MAJOR",
+        "Makine öğrenmesi, bilgisayarlı görü, doğal dil işleme, robotik ve veri etiği odaklı lisans programı",
+        "Aynı zamanda bölümde B.S. Computer Science with a Specialization in Bioinformatics seçeneği de sunulur"
+      ],
+      "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Engineering",
+      "ucas_or_program_code": "CSE-BS-001",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Jacobs School of Engineering (CSE ve ECE ortak programı) — SELECTIVE MAJOR",
+        "İlk tercih olarak seçildiğinde seçici olmayan bir alternatif bölüm (alternate major) yazılması resmî olarak önerilir"
+      ],
+      "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Data Science",
+      "ucas_or_program_code": "DSC-BS-001",
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Halıcıoğlu Data Science Institute (HDSI) — SELECTIVE MAJOR",
+        "Tüm Data Science programları (ortak Business Data Science B.S. [DSC-BS-002] dahil) seçici/kontenjan sınırlı statüdedir",
+        "Sonradan geçiş için tarama dersleri (MATH 18/31AH, MATH 20C/31BH, DSC 10) ve yarışmalı Selective Major başvurusu (1 Eylül) gerekir"
+      ],
+      "official_program_url": "https://datascience.ucsd.edu/undergraduate/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Jacobs School of Engineering (MAE) — SELECTIVE MAJOR; 1. sınıfta doğrudan başvuru önerilir",
+        "AP Calculus BC (4–5 → MATH 20A/20B) ve AP Physics C: Mechanics (4–5 → PHYS 1A/2A) doğrudan ders muafiyeti sağlar"
+      ],
+      "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Jacobs School of Engineering (MAE) — SELECTIVE MAJOR",
+        "Güçlü matematik ve fizik hazırlığı beklenir; sonradan geçiş yarışmalıdır ve garanti edilmez"
+      ],
+      "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electrical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Jacobs School of Engineering (ECE) — SELECTIVE MAJOR (bölüm ayrıca Engineering Physics B.S. sunar)"
+      ],
+      "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Chemical Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Jacobs School of Engineering (Chemical and Nano Engineering) — SELECTIVE MAJOR",
+        "Not: Aynı bölümdeki NanoEngineering B.S. ve Structural Engineering B.S. 'screened major' statüsündedir (tarama derslerini geçen öğrenciler ilan edebilir)"
+      ],
+      "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Structural Engineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Jacobs School of Engineering — SCREENED MAJOR (seçici kontenjan sınırı yerine belirlenen tarama kriterlerini sağlayan öğrenciler bölümü ilan edebilir)"
+      ],
+      "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "NanoEngineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Jacobs School of Engineering (Chemical and Nano Engineering) — SCREENED MAJOR"
+      ],
+      "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Visual Arts: Speculative Design",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Department of Visual Arts — geleneksel B.Arch Mimarlık veya Endüstriyel Tasarım yerine disiplinlerarası tasarım, dijital medya, arayüz ve gelecek senaryoları odaklı stüdyo/araştırma programı",
+        "Portfolyo ZORUNLU DEĞİLDİR (isteğe bağlı olarak sunulabilir; değerlendirmeye ek katkı sağlar)"
+      ],
+      "official_program_url": "https://visarts.ucsd.edu/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Visual Arts: Interdisciplinary Computing and the Arts (ICAM)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Department of Visual Arts (Müzik bölümü iş birliğiyle) — bilgisayar bilimi, dijital sanat, yazılım kültürü ve yaratıcı teknoloji kesişimi",
+        "Kentsel tasarım/mimarlık yüksek lisansına (M.Arch.) hazırlık için ayrıca Urban Studies and Planning (B.A.) programı mevcuttur"
+      ],
+      "official_program_url": "https://visarts.ucsd.edu/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Bioengineering",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Shu Chien-Gene Lay Department of Bioengineering (Jacobs School) — SELECTIVE MAJOR",
+        "Alt programlar: Bioengineering, Bioengineering: Biotechnology, Bioengineering: Bioinformatics ve Bioengineering: BioSystems"
+      ],
+      "official_program_url": "https://admissions.ucsd.edu/why/majors/index.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Molecular and Cell Biology",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "School of Biological Sciences — Bahar 2025 itibarıyla tüm Biyoloji bölümleri NON-SELECTIVE (seçici olmayan) statüye geçmiştir!",
+        "AP Biology (4–5) → BILD 1, 2, 3 muafiyeti sağlar; AP Chemistry (5) → CHEM 6A, 6B, 6C muafiyeti sağlar"
+      ],
+      "official_program_url": "https://biology.ucsd.edu/education/undergrad/maj-min/majors/index.html"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biology with Specialization in Bioinformatics",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "School of Biological Sciences — NON-SELECTIVE (biyoinformatik, hesaplamalı biyoloji ve nicel yaşam bilimleri)"
+      ],
+      "official_program_url": "https://biology.ucsd.edu/education/undergrad/maj-min/majors/index.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Public Health",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Herbert Wertheim School of Public Health — SELECTIVE MAJOR (tüm konsantrasyonlar dahil)",
+        "UCSD'de lisans düzeyinde Tıp (MD) veya Diş Hekimliği (DDS) yoktur (mesleki/yüksek lisans düzeyindedir)"
+      ],
+      "official_program_url": "https://ph.ucsd.edu/undergrad/index.html"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Global Health",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Global Health Program — disiplinlerarası sağlık ve tıp öncesi (pre-med) alternatifi; B.S. daha yoğun fen dersi içerir",
+        "100 saatlik Global Health Field Experience ve capstone proje zorunludur"
+      ],
+      "official_program_url": "https://globalhealthprogram.ucsd.edu/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Economics",
+      "ucas_or_program_code": null,
+      "degree_type": "B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Department of Economics & Rady School of Management ortak programı — klasik BBA yerine ekonomi + muhasebe/finans/yönetim birleşimi",
+        "AP Microeconomics (5 → ECON 1) ve AP Macroeconomics (5 → ECON 3) muafiyeti sağlar"
+      ],
+      "official_program_url": "https://economics.ucsd.edu/undergraduate-program/major-minor-requirements/index.html"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics / Mathematics-Economics",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Department of Economics — NON-SELECTIVE; nicel ekonomi ve ekonometri için Mathematics-Economics B.S. de mevcuttur",
+        "Not: Rady School ve HDSI ortak Business Data Science (B.S., DSC-BS-002) programı ise SELECTIVE statüdedir"
+      ],
+      "official_program_url": "https://rady.ucsd.edu/programs/undergraduate/index.html"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Department of Political Science — NON-SELECTIVE; odak alanları: International Relations, Public Law, Public Policy, Comparative Politics, Political Theory ve Data Analytics (B.S.)",
+        "UCSD'de lisans düzeyinde Hukuk (LLB) yoktur"
+      ],
+      "official_program_url": "https://polisci.ucsd.edu/undergrad/index.html"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "International Studies",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "International Studies Program (ISP) — NON-SELECTIVE; Political Science, Economics, International Business, History, Literature gibi disiplin hatları içerir",
+        "School of Global Policy and Strategy (GPS) ile 5 yıllık ortak BA/MIA (Master of International Affairs) programı mevcuttur"
+      ],
+      "official_program_url": "https://isp.ucsd.edu/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Cognitive Science",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Department of Cognitive Science (dünyanın ilk Bilişsel Bilim bölümü) — NON-SELECTIVE!",
+        "B.S. uzmanlıkları: Machine Learning & Neural Computation, Design & Interaction (UX/UI), Neuroscience, Clinical Aspects of Cognition, Language & Culture, Cognitive Behavioral Neuroscience"
+      ],
+      "official_program_url": "https://cogsci.ucsd.edu/undergraduates/major/index.html"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. / B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Department of Psychology — NON-SELECTIVE; Clinical Psychology gibi uzmanlık alanları içerir",
+        "AP Psychology (4–5) → PSYC 1 muafiyeti sağlar"
+      ],
+      "official_program_url": "https://psychology.ucsd.edu/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Theatre",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Department of Theatre and Dance — oyunculuk, tasarım, yazarlık, yönetmenlik; isteğe bağlı portfolyo/audition videosu sunulabilir"
+      ],
+      "official_program_url": "https://theatre.ucsd.edu/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Music",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Department of Music — isteğe bağlı audition/portfolyo değerlendirmeye ek katkı sağlar"
+      ],
+      "official_program_url": "https://music-cms.ucsd.edu/ugrad/index.html"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History / Literature",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "School of Arts and Humanities — NON-SELECTIVE; ayrıca Urban Studies and Planning (B.A., https://usp.ucsd.edu/) ve Visual Arts Studio/Media/Art History B.A. seçenekleri mevcuttur"
+      ],
+      "official_program_url": "https://history.ucsd.edu/undergrad/index.html"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no",
+    "minimum_gpa_percent": "UC asgari uluslararası/eyalet-dışı GPA: 3.40/4.00 (10. ve 11. sınıf A–G derslerinden); gerçek rekabet düzeyi çok daha yüksektir — CDS 2025–2026 (Fall 2025 kayıtlı 1. sınıf) ortalama ağırlıksız lise GPA: 3.88 (31%'i 4.00, 54%'ü 3.75–3.99); Fall 2026 ön profil ağırlıklı UC GPA %25–75: 4.12–4.28.",
+    "details": "Türkiye, UC sisteminin 'All other countries' kategorisindedir: 12 yıllık Türk MEB lise diploması + 15 yıllık A–G üniversite hazırlık ders örüntüsüyle (2 yıl tarih/sosyal bilim, 4 yıl İngilizce/edebiyat, 3 yıl [4 önerilir] matematik, 2 yıl [3 önerilir] laboratuvar bilimi, 2 yıl [3 önerilir] yabancı dil, 1 yıl görsel/sahne sanatları, 1 yıl seçmeli) doğrudan 1. sınıfa başvuru yapılır. YKS (TYT/AYT) zorunluluğu yoktur. Değerlendirme tamamen bütünseldir (akademik başarı, A–G ötesi AP/IB ders zorluğu, 4 PIQ ve kişisel nitelikler). Başvuruda transkript veya tavsiye mektubu gönderilmez; tüm ders/notlar ve AP/IB sınavları öz beyan (self-report) edilir. İlk tercih olarak seçici (selective) bir bölüm seçildiğinde, seçici olmayan bir alternatif bölüm (alternate major) belirtilmesi UCSD tarafından kuvvetle önerilir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_and_strongly_recommended_for_rigor",
+    "min_ap_count": "Zorunlu asgari AP sayısı yoktur (bütünsel değerlendirmede okulun sunduğu AP/ileri derslerde yüksek başarı beklenir)",
+    "min_ap_scores": "AP zorunlu değildir; üniversite kredisi ve kolej GE muafiyeti için genelde 3/5, kritik bölüm dersi muafiyeti için çoğunlukla 4–5/5 aranır",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu değil; AP Calculus BC (4–5 → MATH 20A+20B), AP Physics C: Mechanics (4–5 → PHYS 1A/2A) ve AP Computer Science A (4–5 → CSE 8A) önerilir"
+      ],
+      "core_engineering": [
+        "Zorunlu değil; AP Calculus BC (4–5), AP Physics C: Mechanics & E&M (4–5) ve AP Chemistry (5 → CHEM 6A/6B/6C) güçlü avantaj sağlar"
+      ],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [
+        "Zorunlu değil; AP Calculus BC, AP Chemistry (4–5), AP Biology (4–5) ve AP Physics C: Mechanics önerilir"
+      ],
+      "molecular_compbio": [
+        "Zorunlu değil; AP Biology (4–5 → BILD 1,2,3), AP Chemistry (5 → CHEM 6A/6B/6C), AP Calculus AB/BC önerilir"
+      ],
+      "medicine_health": [
+        "Zorunlu değil; Public Health/Global Health ve pre-med yolu için AP Biology, AP Chemistry, AP Statistics/Calculus önerilir"
+      ],
+      "econ_business_finance": [
+        "Zorunlu değil; AP Calculus AB/BC, AP Microeconomics (5 → ECON 1), AP Macroeconomics (5 → ECON 3), AP Statistics önerilir"
+      ],
+      "law_ir_politics": [],
+      "psychology_cogsci": [
+        "Zorunlu değil; AP Psychology (4–5 → PSYC 1), AP Statistics, AP Biology ve (ML/Neural Computation için) AP Calculus BC önerilir"
+      ],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (kredi/birim VERMEZ — yalnız 3–5 puanla UC Entry Level Writing Requirement [ELWR] şartını karşılar)",
+      "AP Research (kredi/birim VERMEZ — yalnız 3–5 puanla UC Entry Level Writing Requirement [ELWR] şartını karşılar)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "Resmî UCSD AP Credit Chart PDF'sine (catalog.ucsd.edu/_files/advanced-placement-credit-chart.pdf, 2023–24 kataloğu) göre 3+ puanla kredi ve 8 kolej arasında değişen Genel Eğitim (GE) muafiyeti verilir (AP birimleri bölüm ilanı azami kredi limitine sayılmaz): (1) AP Calculus AB (4 kredi): 3 = MATH 10A; 4–5 = MATH 20A veya 10A. (2) AP Calculus BC (8 kredi; AB+BC toplam max 8): 3 = MATH 20A (veya 10A+10B); 4–5 = MATH 20A+20B (veya 10A+10B). (3) AP Physics 1 veya 2 (8 kredi): PHYS 10 muafiyeti; AP Physics C: Mechanics (4 kredi): 3 = PHYS 1A, 4–5 = PHYS 1A/2A; AP Physics C: E&M (4 kredi): 3 = PHYS 1B, 4–5 = PHYS 1B/2B (tüm fizik sınavları toplam max 8 kredi!). (4) AP Chemistry (8 kredi): 3 = CHEM 4; 4 = CHEM 6A; 5 = CHEM 6A, 6B, 6C. (5) AP Biology (8 kredi): 3 = BILD 10; 4–5 = BILD 1, 2, 3. (6) AP Computer Science A (8 kredi): 4–5 = CSE 8A (CSE 11 önerilir); AP CSP (8 kredi): 4–5 = CSE 3. (7) AP Microeconomics (4 kredi): 5 = ECON 1; AP Macroeconomics (4 kredi): 5 = ECON 3. (8) AP Psychology (4 kredi): 4–5 = PSYC 1. (9) AP Statistics (4 kredi): ders muafiyeti yok (seçmeli/kolej GE kredisi). (10) AP Seminar & AP Research: 0 kredi (not eligible for credit), ancak 3–5 puan UC Entry Level Writing Requirement (ELWR) şartını karşılar. (11) UCSD'nin Sekiz Kolej Sistemi (Revelle, Muir, Marshall, Warren, ERC, Sixth, Seventh, Eighth) birbirinden farklı GE kurallarına sahiptir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "TAMAMEN TEST-FREE: UC San Diego kabul veya burs kararlarında SAT ve ACT puanlarını KESİNLİKLE DİKKATE ALMAZ (başvuruda kullanılmaz). Yalnız kayıt sonrası ders yerleşimi için alternatif olarak sunulabilir.",
+    "subject_entrance_tests": [],
+    "interview_required": "Genel kabulde mülakat YOKTUR. Music, Theatre & Dance ve Visual Arts adayları için portfolyo/audition videosu İSTEĞE BAĞLIDIR (optional; gönderilmemesi kabulü engellemez)."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "UCSD resmî uluslararası asgari eşikleri (admissions.ucsd.edu/international/index.html): TOEFL iBT yeni 1–6 ölçeği (Ocak 2026 ve sonrası) min 4.5 | TOEFL iBT eski 0–120 ölçeği (Ocak 2026 öncesi) min 83 | IELTS Academic min 7 | Duolingo English Test (DET) min 115. Alternatif olarak AP English Language & Composition veya AP English Literature & Composition (3, 4 veya 5) ya da IB English Language A (HL: 5–7 / SL: 6–7) İngilizce yeterliğini sağlar.",
+    "rc_english_medium_waiver_accepted": true,
+    "local_language_requirement": null,
+    "notes": "İngilizce yeterliği, ana dili İngilizce olmayan ve lise eğitimi İngilizcenin eğitim dili olmadığı bir ülkede tamamlanan adaylardan istenir. İngilizce eğitim veren özel Türk liselerinde tüm lise eğitiminin İngilizce görülmesi veya AP English (3–5) / IB English A (HL 5–7, SL 6–7) sunulması UC genelinde yeterlik yolu olarak kabul görür; ancak belirsizlik yaşamamak adına başvuru öncesinde resmî TOEFL iBT (yeni 4.5+ / önerilen 5+), IELTS (7+) veya DET (115+) skoru bulundurmak en güvenli stratejidir."
+  },
+  "application_process": {
+    "portal": "University of California (UC) Application (admission.universityofcalifornia.edu/apply-now.html). Uluslararası başvuru ücreti: kampüs başına $95 (ABD içi $80). ERKEN BAŞVURU (EA/ED) YOKTUR. Yalnız Fall (Güz) dönemi kabulü vardır (CDS C14–C15). UC başvurusunda 8 kolej (Revelle, Muir, Marshall, Warren, ERC, Sixth, Seventh, Eighth) sıralanır; kolej tercihi kabul şansını ETKİLEMEZ.",
+    "deadlines": [
+      { "round": "UC Başvuru Açılışı (Fall 2027)", "date": "1 Ağustos 2026", "note": "Başvuru doldurulmaya açılır" },
+      { "round": "UC Başvuru Gönderim Penceresi (Tek Dönem)", "date": "1 Ekim – 30 Kasım 2026", "note": "EA/ED yoktur; CDS C14 son tarih 30 Kasım" },
+      { "round": "Kabul Karar Bildirimi (First-Year)", "date": "15 Mart itibarıyla (rolling, Mart sonuna kadar)", "note": "CDS C16 resmî tarihi: 3/15 başlangıç" },
+      { "round": "Kayıt Onayı (SIR Deposit)", "date": "1 Mayıs 2027", "note": "CDS C17 resmî tarihi: 5/1" },
+      { "round": "Resmî Final Transkript & AP/IB Skorları", "date": "Transkript: 1 Temmuz 2027 | AP/IB: 15 Temmuz 2027", "note": "Kabul edilen öğrenciler için zorunlu teslim" }
+    ],
+    "reference_letters_count": "UCSD/UC genel lisans başvurusunda tavsiye mektubu İSTENMEZ ve kabul edilmez.",
+    "essays_or_personal_statement": "UC Personal Insight Questions (PIQs): 8 sorudan seçilen 4 soruya yanıt; her biri en fazla 350 kelime (tüm sorular eşit ağırlıklıdır).",
+    "portfolio_or_maker_supplement": "Genel başvurularda YOKTUR. Yalnız Music, Theatre & Dance ve Visual Arts adayları isterlerse isteğe bağlı (optional) portfolyo/audition videosu yükleyebilir.",
+    "required_documents_checklist": [
+      "UC Application (1 Ekim – 30 Kasım 2026) ve kampüs başına $95 uluslararası başvuru ücreti",
+      "4 adet UC Personal Insight Question (PIQ) yanıtı (8 sorudan 4'ü, her biri max 350 kelime)",
+      "Eksiksiz öz beyan akademik geçmiş (9–12. sınıf Türk MEB transkriptindeki tüm dersler ve notlar)",
+      "AP ve diğer uluslararası/harici sınav sonuçları ve planlanan sınavlar",
+      "İngilizce yeterlik belgesi (TOEFL iBT 4.5+/83+ / IELTS 7+ / DET 115+ / AP English 3–5 / IB English A)",
+      "8 kolej tercih sıralaması (Revelle, Muir, Marshall, Warren, ERC, Sixth, Seventh, Eighth) — kabul kararını etkilemez, GE yapısını belirler",
+      "Seçici bölüm tercihinde seçici olmayan alternatif bölüm (alternate major) seçimi",
+      "Kabul sonrası: I-20 / F-1 vizesi için yeterli mali kaynak kanıtı ve resmî final transkript/AP skor teslimi (1 Temmuz / 15 Temmuz)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026–2027 UCSD resmî lisans maliyetleri (CDS 2025–2026 Bölüm G1 & G5): Yeni 1. sınıf eyalet-dışı/uluslararası Tuition (NRST $39.270 dahil) $53.472 + Zorunlu Kampüs Ücretleri (Required Fees) $3.789 = $57.261/yıl (eski kohortlar: $49.280 + $3.713 = $52.993). UC Tuition Stability Plan uyarınca giriş kohortunun temel Tuition ve NRST tutarı 6 akademik yıla kadar sabit kalır.",
+    "annual_tuition_eu": "ABD vatandaşları için de Kaliforniya dışı (out-of-state) ücret aynıdır ($57.261/yıl harç + yaşam). Yalnız Kaliforniya eyaletinde ikamet edenler NRST ($39.270) ödemez (2026–27 1. sınıf in-state Tuition $14.202 + Required Fees $3.789 = $17.991).",
+    "estimated_annual_living_cost": "2026–2027 UCSD resmî kampüs içi (CDS G1 & G5, 9 ay): Konaklama + Yemek $20.443 + Kitap/Malzeme $1.203 + Ulaşım $921 + Kişisel $2.760 → TOPLAM EYALET-DIŞI / ULUSLARARASI COA (sağlık sigortası hariç veya ücret içi durumuna göre): ~$82.588/yıl (+ ayrı faturalandırılması hâlinde UC SHIP sağlık sigortası ve tek seferlik $200 vize yönetim ücreti).",
+    "visa_blocked_account_or_proof": "F-1 öğrenci vizesi ve I-20 için tüm tahmini eğitim ve yaşam giderlerini (2026–27 bandında ~$82.600+) karşılayacak mali kaynak kanıtı zorunludur (admissions.ucsd.edu/why/cost-aid/index.html).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "UCSD Uluslararası Lisans İhtiyaç Temelli Mali Yardım Politikası",
+        "coverage": "$0 (Federal, eyalet veya kurumsal ihtiyaç temelli burs YOKTUR)",
+        "criteria": "Resmî admissions.ucsd.edu/why/cost-aid/index.html: 'International students are not eligible to receive federal or state financial aid.' CDS 2025–2026 H7'de de 'Not eligible' işaretlidir. (CDS H6 notu: 214 nonresident lisans öğrencisi ortalama $10.290, toplam $2.202.096 tutarında sınırlı kurumsal/spor/özel ödül almıştır; ancak yeni uluslararası adaylar finansman planını tamamen öz kaynak veya dış burs üzerine kurmalıdır.)",
+        "deadline": "Uygulanamaz"
+      },
+      {
+        "name": "Dış / Özel veya Ülke Kaynaklı Burslar",
+        "coverage": "Dış kaynağa göre değişir",
+        "criteria": "T.C. vatandaşları yalnızca dış vakıf ve uluslararası sponsorluk burslarına başvurabilir.",
+        "deadline": "İlgili dış kurumun takvimine göre"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "UCSD'de lisans düzeyinde Tıp (MD), Diş Hekimliği (DDS), Hukuk (LLB/JD), akredite Mimarlık (B.Arch.) veya klasik Endüstriyel Tasarım yoktur. Tıp öncesi (pre-med) için Biological Sciences (non-selective!), Global Health veya Bioengineering; hukuk öncesi (pre-law) için Political Science (Public Law odağı), Economics veya History; M.Arch. öncesi için Urban Studies and Planning (Urban Design) veya Structural Engineering; MBA öncesi için Business Economics veya Business Data Science güçlü köprülerdir. Ayrıca International Studies + GPS iş birliğinde 5 yıllık BA/MIA (Master of International Affairs) programı sunulur.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü: CSE bünyesinde B.S. Computer Science, yeni B.S. Artificial Intelligence, B.S. Computer Engineering ve HDSI bünyesinde B.S. Data Science — tamamı SELECTIVE (kontenjan sınırlı) statüdedir. İlk tercih olarak başvurulmalı ve mutlaka seçici olmayan bir alternatif bölüm (ör. Cognitive Science veya Math) eklenmelidir.",
+    "core_engineering": "Jacobs School of Engineering üst düzeydir: MechE, AeroE, EE ve ChemE SELECTIVE statüdedir; NanoEngineering ve Structural Engineering ise SCREENED MAJOR olup tarama derslerini sağlayanlar tarafından ilan edilebilir.",
+    "design_3d_modeling": "Geleneksel akredite Mimarlık (B.Arch.) veya Endüstriyel Tasarım YOKTUR. Bunun yerine Visual Arts bünyesinde Speculative Design (B.A.) ve ICAM (B.A.), Cognitive Science bünyesinde Design & Interaction (UX/UI) ve M.Arch. hazırlığı için Urban Studies and Planning (B.A.) güçlü alternatiflerdir.",
+    "biomedical_bioeng": "ABD'nin en güçlü biyomühendislik merkezlerinden biridir (San Diego biyoteknoloji ekosistemi): Shu Chien-Gene Lay Dept. of Bioengineering 4 alt hat sunar (Genel, Biotechnology, Bioinformatics, BioSystems); SELECTIVE statüdedir.",
+    "molecular_compbio": "Olağanüstü güçlü ve ERİŞİLEBİLİR: School of Biological Sciences (Molecular & Cell Biology, Bioinformatics dahil) Bahar 2025 itibarıyla NON-SELECTIVE statüye geçmiştir! AP Bio (4–5 → BILD 1–3) ve AP Chem (5 → CHEM 6A–6C) ciddi muafiyet sağlar.",
+    "medicine_health": "Lisans Tıp (MD) / Diş Hekimliği (DDS) YOKTUR. Public Health (B.S., SELECTIVE) ve Global Health (B.A./B.S., NON-SELECTIVE, 100 saat saha deneyimi) sağlık bilimleri ve pre-med rotalarıdır.",
+    "econ_business_finance": "Klasik BBA yerine Rady School & Economics ortaklığında Business Economics (B.S., non-selective), Economics (B.A./B.S.), Math-Economics (B.S.) ve Rady & HDSI ortaklığında Business Data Science (B.S., SELECTIVE) sunulur.",
+    "law_ir_politics": "Lisans Hukuk (LLB) YOKTUR. Political Science (B.A./B.S.; IR, Public Law, Data Analytics odakları) ve International Studies (5 yıllık BA/MIA köprüsüyle) son derece güçlü ve non-selective programlardır.",
+    "psychology_cogsci": "Dünyanın ilk Bilişsel Bilim bölümü (Cognitive Science B.A./B.S., NON-SELECTIVE!) ML/Neural Computation, Neuroscience ve UX/UI Design & Interaction uzmanlıklarıyla öne çıkar; Psychology (B.A./B.S.) de non-selective'dir.",
+    "humanities_arts_media": "Theatre (La Jolla Playhouse ortak ekosistemi), Music, History, Literature ve Visual Arts (Studio/Media/Art History) programlarının tamamı NON-SELECTIVE'dir; portfolyo/audition isteğe bağlıdır."
+  },
+  "general_notes": {
+    "advantages": [
+      "Dünya genelinde ilk 70'te (QS 2026: #66) ve San Diego biyoteknoloji/savunma/teknoloji ekosisteminin merkezinde; Fall 2025 uluslararası kabul oranı %30,9 (24.254 başvuru, 7.496 kabul — UCLA/UCB'ye göre çok daha erişilebilir!)",
+      "Tamamen TEST-FREE politika: SAT/ACT puanları kabul veya burs değerlendirmesinde kesinlikle kullanılmaz",
+      "UCLA'dan farklı olarak ALTERNATİF BÖLÜM (alternate major) değerlendirilir: seçici bir bölüme (CS/AI/DS/BioE) başvururken seçici olmayan güçlü bir alternatif (ör. Cognitive Science veya Molecular Biology) yazmak stratejik avantaj sağlar",
+      "Sekiz Kolej Sistemi (Revelle, Muir, Marshall, Warren, ERC, Sixth, Seventh, Eighth): tüm bölümler tüm kolejlerden okunabilir; kolej tercihi kabul şansını etkilemez",
+      "Bahar 2025 itibarıyla Biological Sciences (Molecular & Cell Biology, Bioinformatics) ve Cognitive Science'ın NON-SELECTIVE olması büyük esneklik sunar",
+      "Cömert AP kredi/muafiyet tablosu: Calc BC (4–5 → MATH 20A/20B), Bio (4–5 → BILD 1–3), Chem (5 → CHEM 6A–6C), Physics C (4–5 → PHYS 1A/2A & 1B/2B), CS A (4–5 → CSE 8A)",
+      "UC Tuition Stability Plan: giriş kohortunun temel Tuition ve NRST tutarı 6 yıla kadar sabit kalır"
+    ],
+    "risks_and_traps": [
+      "ULUSLARARASI İHTİYAÇ TEMELLİ MALİ YARDIM YOK: 2026–27 kampüs içi COA ~$82.588/yıl (+ olası UC SHIP sigortası); 4 yıllık toplam bütçe $330.000–$360.000+ bandına ulaşır",
+      "SELECTIVE MAJOR TUZAĞI: CS, AI, Computer Engineering, Data Science, Business Data Science, Bioengineering, MechE, AeroE, EE, ChemE ve Public Health seçici (selective) statüdedir; sonradan geçiş yılda 1 kez (1 Eylül) yarışmalı olup GARANTİ DEĞİLDİR",
+      "AP SEMINAR & RESEARCH KREDİ VERMEZ: 0 birim verir; yalnızca 3–5 puanla UC Entry Level Writing Requirement (ELWR) şartını karşılar",
+      "MİMARLIK (B.Arch.), ENDÜSTRİYEL TASARIM, HUKUK (LLB) VE TIP (MD) YOKTUR",
+      "KOLEJ GE FARKLILIKLARI: Revelle (ağır fen/beşeri/dil) ve ERC (MMW tarih/yazım serisi) çok daha yapılandırılmış GE yükü getirirken Muir daha esnektir; sıralamayı rastgele değil GE yapısına göre yapmak gerekir"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre UCSD hedefleyen adaylar için L11–L12 stratejisi: (1) SAT/ACT yerine A–G ders yükü, ağırlıksız 3.85–4.00 GPA ve 4 güçlü PIQ yanıtına odaklanın; tek başvuru penceresi 1 Ekim – 30 Kasım'dır ($95 ücret). (2) CS/AI/Data Science/BioE/MechE/ECE gibi SELECTIVE bölümlere başvuracaksanız 1. tercih olarak doğrudan o bölümü, alternatif bölüm olarak ise kesinlikle non-selective bir seçeneği (ör. Cognitive Science, Structural Engineering veya Molecular & Cell Biology) yazın. (3) AP Calculus BC (hedef 4–5), AP Physics C: Mechanics & E&M (4–5), AP Chemistry (4–5), AP Biology (4–5) ve AP CS A (4–5) dersleri hem dosya gücünü artırır hem de ilk yıldan MATH 20A–B, PHYS 1A–B/2A–B, CHEM 6A–C, BILD 1–3 ve CSE 8A muafiyeti kazandırır. (4) Ekonomi/Psikoloji/Siyaset için AP Micro/Macro (5→ECON 1/3), AP Psychology (4–5→PSYC 1) ve AP Statistics uygundur. (5) AP Seminar ve AP Research'ün UCSD'de 0 kredi verdiğini (yalnız ELWR) unutmayın. (6) İngilizce yeterliği için en geç Kasım sonuna kadar TOEFL iBT (yeni 4.5+ / önerilen 5+), IELTS (7+) veya DET (115+) skoru alın (AP English 3–5 de kabul edilir). (7) 8 kolej sıralamanızı GE yüküne ve bölümünüzle örtüşmeye göre bilinçli yapın (esneklik için Muir/Sixth, uluslararası odak için ERC, ağır temel bilim için Revelle). (8) İhtiyaç temelli burs olmadığı için 4 yıllık ~$330K–$360K+ bütçeyi baştan planlayın."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sırası (#66) arama özetinden teyit edilmiştir; resmî ucsd.edu basın bülteni veya topuniversities.com üzerinden doğrudan çekilememiştir.",
+    "QS World University Rankings by Subject 2026 bireysel alan sıralamaları bu oturumda doğrudan doğrulanamadığı için 'UNVERIFIED' olarak bırakılmıştır.",
+    "Fall 2026 ön kabul istatistikleri (~27,2% kabul, ~141.750 başvuru, ağırlıklı UC GPA %25–75: 4.12–4.28) arama özetinden alınmıştır; en güncel resmî tam istatistikler CDS 2025–2026 (Fall 2025) PDF'sinden (136.750 başvuru, 39.054 kabul, %28,6; uluslararası 24.254 / 7.496 / %30,9) doğrudan doğrulanmıştır.",
+    "CDS 2025–2026 G1'de listelenen 'Required Fees: $3.789' kaleminin zorunlu UC SHIP sağlık sigortasını içerip içermediği fas.ucsd.edu alt sayfasının dinamik yapısı nedeniyle kesinleştirilememiştir; bu nedenle COA ~$82.588 (olası ayrı UC SHIP hariç) olarak raporlanmıştır.",
+    "İndirilen resmî UCSD AP Credit Chart PDF'si 2023–24 Genel Katalog sürümüdür; AP Precalculus (2024+) veya 2026–27 katalog yılına ait küçük güncellemeler için kayıt sırasında güncel General Catalog teyidi önerilir.",
+    "jacobsschool.ucsd.edu, cse.ucsd.edu, bioengineering.ucsd.edu, ece.ucsd.edu, mae.ucsd.edu, cne.ucsd.edu ve structures.ucsd.edu alt alan adları bu oturumda TLS/bağlantı hatası (URLError) döndürdüğünden source_urls listesine eklenmemiş; ilgili bölüm doğrulamaları HTTP 200 dönen admissions.ucsd.edu, datascience.ucsd.edu ve diğer canlı resmî sayfalar üzerinden yapılmıştır."
+  ],
+  "source_urls": [
+    "https://admissions.ucsd.edu/first-year/index.html",
+    "https://admissions.ucsd.edu/first-year/application-review.html",
+    "https://admissions.ucsd.edu/international/index.html",
+    "https://admissions.ucsd.edu/why/colleges/index.html",
+    "https://admissions.ucsd.edu/why/cost-aid/index.html",
+    "https://admissions.ucsd.edu/why/majors/index.html",
+    "https://fas.ucsd.edu/cost-of-attendance/index.html",
+    "https://registrar.ucsd.edu/fees-and-payment/undergraduate.html",
+    "https://catalog.ucsd.edu/front/courses.html",
+    "https://catalog.ucsd.edu/_files/advanced-placement-credit-chart.pdf",
+    "https://ir.ucsd.edu/stats/undergrad/index.html",
+    "https://ir.ucsd.edu/stats/undergrad/CDS-2025-2026-Final4.pdf",
+    "https://colleges.ucsd.edu/",
+    "https://datascience.ucsd.edu/undergraduate/",
+    "https://biology.ucsd.edu/education/undergrad/maj-min/majors/index.html",
+    "https://ph.ucsd.edu/undergrad/index.html",
+    "https://globalhealthprogram.ucsd.edu/",
+    "https://economics.ucsd.edu/undergraduate-program/major-minor-requirements/index.html",
+    "https://rady.ucsd.edu/programs/undergraduate/index.html",
+    "https://polisci.ucsd.edu/undergrad/index.html",
+    "https://isp.ucsd.edu/",
+    "https://cogsci.ucsd.edu/undergraduates/major/index.html",
+    "https://psychology.ucsd.edu/",
+    "https://visarts.ucsd.edu/",
+    "https://usp.ucsd.edu/",
+    "https://music-cms.ucsd.edu/ugrad/index.html",
+    "https://theatre.ucsd.edu/",
+    "https://history.ucsd.edu/undergrad/index.html",
+    "https://literature.ucsd.edu/",
+    "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/freshman-requirements-country.html",
+    "https://admission.universityofcalifornia.edu/tuition-financial-aid/tuition-cost-of-attendance/tuition-stability-plan.html",
+    "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html",
+    "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+  ],
+  "verified_date": "2026-12-21"
+}
