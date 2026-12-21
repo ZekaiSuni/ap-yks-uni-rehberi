@@ -1,0 +1,643 @@
+{
+  "id": "eu_heidelberg",
+  "university_name": "Heidelberg University (Ruprecht-Karls-Universität Heidelberg)",
+  "country": "Almanya",
+  "region": "EU",
+  "official_domain": "uni-heidelberg.de",
+  "academic_year_checked": "2026-2027 akademik yılı (WiSe 2026/27 & 2027 giriş döngüsü)",
+  "qs_2026_overall": "UNVERIFIED (ikincil kaynak özetlerinde #80 dünya olarak geçse de bu turda resmî uni-heidelberg.de sayfasında doğrudan teyit edilemedi)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (resmî uni-heidelberg.de 30 Mart 2026 duyurusu): Classics & Ancient History #8 dünya (#1 Almanya), Theology #11 dünya (#1 Almanya), Biological Sciences #28 dünya (#1 Almanya, +4), Archaeology #29 dünya (#4 Almanya), Philosophy #31 dünya (#4 Almanya, +18), Life Sciences & Medicine (geniş alan) #33 dünya (#2 Almanya), Medicine #34 dünya (#2 Almanya), Physics & Astronomy #43 dünya (#3 Almanya, +1), Law #49 dünya (#3 Almanya, +20), Arts & Humanities (geniş alan) #68 dünya (#4 Almanya), Pharmacy & Pharmacology İlk 100 dünya (#3 Almanya), Psychology İlk 100 dünya (#4 Almanya).",
+  "programs": [
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine — Study Location Heidelberg (Humanmedizin)",
+      "ucas_or_program_code": "Staatsexamen",
+      "degree_type": "State Examination (Staatsexamen)",
+      "duration_years": 6.25,
+      "language": "Almanca (DSH-3 başvuru anında şart)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "12,5 dönem (6,25 yıl); QS Subject 2026: Medicine #34 dünya (#2 Almanya); YALNIZ Kış Dönemi (WiSe) başlangıç",
+        "Ülke çapında NC (bundesweit zulassungsbeschränkt): AB-dışı adaylar için ayrı ön kota (Baden-Württemberg/HZVO uygulaması genelinde tipik %5; resmî Heidelberg tüzüğünde doğrudan %5 sayısı yerine HZG/HZVO atfı bulunur — UNVERIFIED)",
+        "AB-dışı başvuru doğrudan heiCO portalından (uni-assist veya hochschulstart.de DEĞİL!); kesin son tarih (Ausschlussfrist): 15 Temmuz (geç belge kabul edilmez)",
+        "Resmî 14 Haziran 2023 Senato Tüzüğü formülü: %51 HZB notu (Alman ölçeğinde min 4,0) + %49 TestAS (dijital/kâğıt Matematik-Bilişim-Fen modülü VEYA dijital Tıp/Yaşam Bilimleri modülü); sıralamaya girmek için toplam puanın min %75'i şart",
+        "Türkiye (Türkei), Ek 2 bölgesel kotasında 'Region 2: Europa mit Status Entwicklungsland' grubundadır",
+        "Dil (başvuru anında 15 Temmuz'a kadar!): DSH-3 (veya TestDaF min 2×TDN 4 + 2×TDN 5 / Goethe C2 ≥2 bölümde 82 puan / DSD II 4 bölüm C1 / FSP yazılı Almanca ≤2,5); telc C1 Hochschule bu listede DSH-3 eşdeğeri olarak YER ALMAZ",
+        "TMS (Test für medizinische Studiengänge) AB/Alman Abitur havuzu (hochschulstart.de) içindir; AB-dışı yabancı HZB havuzunda TestAS kullanılır"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-heidelberg/medicine-study-location-heidelberg-staatsexamen"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine — Study Location Mannheim (Humanmedizin, MaReCuM)",
+      "ucas_or_program_code": "Staatsexamen",
+      "degree_type": "State Examination (Staatsexamen)",
+      "duration_years": 6.25,
+      "language": "Almanca (DSH-3 başvuru anında şart)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "12,5 dönem (6,25 yıl); Mannheim Tıp Fakültesi entegre model müfredatı (MaReCuM); YALNIZ WiSe başlangıç",
+        "Heidelberg Tıp ile aynı AB-dışı ön kota tüzüğü: doğrudan heiCO, 15 Temmuz Ausschlussfrist, %51 HZB + %49 TestAS (MINT veya dijital Tıp/Yaşam Bilimleri), min %75 puan eşiği, Region 2 (Türkei)",
+        "Başvuru anında DSH-3 (veya eşdeğeri: TestDaF 2×TDN 4 + 2×TDN 5 / Goethe C2 / DSD II / FSP ≤2,5) zorunludur",
+        "AB-dışı başvuru öncesi uygun Studienkolleg kursu: M-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-mannheim/medicine-study-location-mannheim-staatsexamen"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Dentistry (Zahnmedizin, HeiCuDent)",
+      "ucas_or_program_code": "Staatsexamen",
+      "degree_type": "State Examination (Staatsexamen)",
+      "duration_years": 5.5,
+      "language": "Almanca (DSH-3 başvuru anında şart)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "11 dönem (5,5 yıl); uygulama ve hasta odaklı HeiCuDent müfredatı; YALNIZ WiSe başlangıç",
+        "Ülke çapında NC; AB-dışı doğrudan heiCO portalı, 15 Temmuz Ausschlussfrist",
+        "%51 HZB + %49 TestAS (MINT veya dijital Tıp/Yaşam Bilimleri modülü), min %75 eşik, Region 2 (Türkei)",
+        "Başvuru anında DSH-3 (veya TestDaF 2×TDN 4 + 2×TDN 5 / Goethe C2 / DSD II / FSP ≤2,5) zorunlu; Studienkolleg: M-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/dentistry/dentistry-state-examination"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Pharmacy (Pharmazie)",
+      "ucas_or_program_code": "Staatsexamen",
+      "degree_type": "State Examination (Staatsexamen)",
+      "duration_years": 4,
+      "language": "Almanca (DSH-3 başvuru anında şart)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "8 dönem (4 yıl); QS Subject 2026: Pharmacy & Pharmacology İlk 100 dünya (#3 Almanya); YALNIZ WiSe başlangıç",
+        "Ülke çapında NC; AB-dışı doğrudan heiCO portalı, 15 Temmuz Ausschlussfrist",
+        "%51 HZB + %49 TestAS (MINT veya dijital Tıp/Yaşam Bilimleri modülü), min %75 eşik, Region 2 (Türkei)",
+        "Başvuru anında DSH-3 (veya TestDaF 2×TDN 4 + 2×TDN 5 / Goethe C2 / DSD II / FSP ≤2,5) zorunlu; Studienkolleg: M-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/pharmacy/pharmacy-staatsexamen"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Molecular Biotechnology (100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (DSH-2 başvuru anında şart)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; biyoloji, kimya, fizik, bilişim ve proses teknolojisi sentezi; YALNIZ WiSe başlangıç",
+        "Yerel NC (DoSV / AB-dışı ön kota tüzüğüne dahil!): heiCO portalı, 15 Temmuz Ausschlussfrist",
+        "%51 HZB + %49 TestAS (MINT veya dijital Tıp/Yaşam Bilimleri modülü), min %75 eşik, Region 2 (Türkei)",
+        "Başvuru anında DSH-2 (veya eşdeğeri: TestDaF 4×4, telc C1 Hochschule, DSD II, Goethe C2) zorunlu; Studienkolleg: M-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-biotechnology/molecular-biotechnology-bachelor-100"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biosciences (Biowissenschaften, 100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (DSH-2 başvuru anında şart)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; QS Subject 2026: Biological Sciences #28 dünya (#1 Almanya!); YALNIZ WiSe başlangıç",
+        "Yerel NC (DoSV); son tarih 15 Temmuz (heiCO); başvuru anında DSH-2 zorunlu",
+        "Studienkolleg kursu: M-Kurs (ayrıca Biology %50 öğretmenlik/çift ana dal seçeneği de mevcuttur)"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/biosciences/biosciences-bachelor-100"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry (Biochemie, 100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca (DSH-2 başvuru anında şart)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; yerel NC (DoSV), son tarih 15 Temmuz (heiCO)",
+        "Başvuru anında DSH-2 zorunlu; Studienkolleg kursu: M-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/biochemistry/biochemistry-bachelor-100"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physics (Physik, 100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; QS Subject 2026: Physics & Astronomy #43 dünya (#3 Almanya); YALNIZ WiSe başlangıç",
+        "Giriş sınavı prosedürüne (AP — entrance examination) tabidir; son tarih 15 Temmuz (heiCO)",
+        "Standart kayıt aşamasında DSH-2 gerekir; Studienkolleg kursu: T-Kurs (ayrıca %50 seçeneği mevcut)"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-bachelor-100"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Mathematics (Mathematik, 100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei — 1 Haziran–31 Ekim başvuru penceresi, heiCO)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T-Kurs (ayrıca %50 seçeneği mevcut)"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-bachelor-100"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemistry (Chemie, 100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; giriş sınavı prosedürü (AP — entrance examination), son tarih 15 Temmuz (heiCO)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T-Kurs (ayrıca %50 seçeneği mevcut)"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-bachelor-100"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Earth Sciences (Geowissenschaften, 100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca ve İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei, 1 Haziran–31 Ekim, heiCO)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/earth-sciences/earth-sciences-bachelor-100"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (Informatik, 100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca ve kısmen İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; giriş sınavı prosedürüne (AP — entrance examination) tabidir, son tarih 15 Temmuz (heiCO)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T-Kurs (ayrıca %50 seçeneği mevcut)"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-bachelor-100"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Medical Informatics (Medizinische Informatik, 100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; Heilbronn University ile ortak yürütülen program (Deutschlandstipendium başvurusu Heilbronn Üniversitesi üzerinden yapılır!)",
+        "YALNIZ WiSe başlangıç; yerel NC (son tarih 15 Temmuz, heiCO); kayıt anında DSH-2 gerekir; Studienkolleg: T-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/medical-informatics/medical-informatics-bachelor-100"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computational Linguistics (Computerlinguistik, 100%)",
+      "ucas_or_program_code": "B.A. 100%",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca ve İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "6 dönem; WiSe VE SoSe başlangıç; NC YOK (zulassungsfrei: WiSe 1 Haz–31 Eki, SoSe 1 Ara–30 Nis, heiCO)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T-Kurs (ayrıca %75/%50/%25 seçenekleri mevcut)"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-bachelor-100"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics (Volkswirtschaftslehre — VWL, 100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; %100 ana dalda NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO); %50 ve %25 seçeneklerinde ise yerel NC uygulanır (15 Temmuz)",
+        "Klasik İşletme (BWL / Business Administration) lisansı Heidelberg'de YOKTUR; ekonomi yalnız VWL olarak sunulur",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: W-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-bachelor-100"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law (Rechtswissenschaft)",
+      "ucas_or_program_code": "Staatsexamen",
+      "degree_type": "State Examination (Staatsexamen)",
+      "duration_years": 5,
+      "language": "Almanca (DSH-3 başvuru anında şart)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "10 dönem (5 yıl); QS Subject 2026: Law #49 dünya (#3 Almanya, +20!); YALNIZ WiSe başlangıç",
+        "Yerel NC (DoSV); AB-dışı doğrudan heiCO portalı, kesin son tarih (Ausschlussfrist): 15 Temmuz",
+        "Resmî 20 Mart 2024 Hukuk Fakültesi Tüzüğü: %51 HZB notu (0–204 puan) + %49 Almanca Motivasyon Mektubu (maks. 4.000 karakter / 2 sayfa, 1–196 puan); bölgesel kota uygulanmaz",
+        "Başvuru anında DSH-3 (veya eşdeğeri) zorunludur; Studienkolleg kursu: S/W-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/law/law-staatsexamen"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Political Science (Politikwissenschaft, 75%)",
+      "ucas_or_program_code": "B.A. 75%",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca ve İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; yerel NC (son tarih 15 Temmuz, heiCO); %50 ve %25 seçenekleri de mevcut (%25 yan dalla kombinasyon)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: S/W-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-bachelor-75"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology (Psychologie, 100% — polivalent)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Ağırlıklı Almanca (bazı içerikler İngilizce; DSH-3 başvuru anında şart)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; QS Subject 2026: Psychology İlk 100 dünya (#4 Almanya); psikoterapistlik ruhsatına (Approbation/licensure) uygun polivalent yapı; YALNIZ WiSe başlangıç",
+        "Yerel NC (DoSV / AB-dışı ön kota tüzüğüne dahil!): doğrudan heiCO, 15 Temmuz Ausschlussfrist",
+        "%51 HZB + %49 TestAS (SADECE Matematik-Bilişim-Fen [MINT] modülü — Tıp/Yaşam Bilimleri değil!), min %75 eşik, Region 2 (Türkei)",
+        "Başvuru anında DSH-3 (veya TestDaF 2×TDN 4 + 2×TDN 5 / Goethe C2 / DSD II / FSP ≤2,5) zorunludur",
+        "Studienkolleg kursu: S-Kurs (M-Kurs DEĞİL — resmî eşleştirme tablosunda Psychologie = S!)"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/psychology/psychology-bachelor-100"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Translation Studies (Übersetzungswissenschaft, 100%)",
+      "ucas_or_program_code": "B.A. 100%",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca ve seçilen yabancı diller",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: S-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies/translation-studies-bachelor-100"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Translation and Communication Technologies (100%)",
+      "ucas_or_program_code": "B.A. 100%",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce ve Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "6 dönem; Heidelberg University & TH Mannheim ortak disiplinlerarası program; YALNIZ WiSe başlangıç",
+        "NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO); kayıt anında DSH-2 gerekir; Studienkolleg kursu: S-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies-for-information-technologies/translation-and-communication-technologies-bachelor-100"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History (Geschichte, 75%)",
+      "ucas_or_program_code": "B.A. 75%",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "6 dönem; WiSe VE SoSe başlangıç; %75 ve %50 ana dallarda NC YOK (zulassungsfrei: WiSe 1 Haz–31 Eki, SoSe 1 Ara–30 Nis); %25 yan dalda NC var (WiSe, 15 Tem)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: S-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-bachelor-75"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "European Art History (Europäische Kunstgeschichte, 75%)",
+      "ucas_or_program_code": "B.A. 75%",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca (istisnai olarak İngilizce, Fransızca)",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: S/G-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/european-art-history/european-art-history-bachelor-75"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "American Studies (100%)",
+      "ucas_or_program_code": "B.A. 100%",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce ve Almanca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO)",
+        "Genel lisans kabul sayfası tüm lisanslar için Almanca yeterliği (DSH-2) aramaktadır; Studienkolleg kursu: S-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/american-studies/american-studies-bachelor-100"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English Studies (Anglistik, 75%)",
+      "ucas_or_program_code": "B.A. 75%",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "İngilizce ve Almanca (sayfa notu: 'Can be completed entirely in English: Yes')",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; WiSe VE SoSe başlangıç; giriş sınavı prosedürüne (AP — entrance examination) tabidir (WiSe 15 Temmuz, SoSe 15 Ocak, heiCO)",
+        "DİKKAT: Resmî program kartında 'Can be completed entirely in English: Yes' işareti bulunsa da Heidelberg'in merkezi dil yeterliği sayfası tüm lisanslarda Almanca (DSH-2) şartını belirtmektedir — başvuru öncesi resmî teyit önerilir (verification_gaps)",
+        "Studienkolleg kursu: S-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-bachelor-75"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sociology (Soziologie, 100%)",
+      "ucas_or_program_code": "B.A. 100%",
+      "degree_type": "B.A.",
+      "duration_years": 3,
+      "language": "Almanca ve İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; yerel NC (DoSV, son tarih 15 Temmuz, heiCO)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: S/W-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/sociology/sociology-bachelor-100"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Geography (Geographie, 100%)",
+      "ucas_or_program_code": "B.Sc. 100%",
+      "degree_type": "B.Sc.",
+      "duration_years": 3,
+      "language": "Almanca ve İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO)",
+        "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T/W/S-Kurs"
+      ],
+      "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-bachelor-100"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_with_YKS_4yr_placement",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "if_no_direct_hzb_or_no_yks_4yr_placement",
+    "minimum_gpa_percent": "AB-dışı NC ön kota tüzüğüne göre (Medizin, Zahnmedizin, Pharmazie, Molekulare Biotechnologie, Psychologie) KMK/Bavyera formülüyle dönüştürülmüş Alman HZB notu en az 4,0 olmalıdır (pratikte yüksek rekabet nedeniyle ~1,0–1,5 bandı gerekir).",
+    "details": "Heidelberg Üniversitesi yabancı diplomaları doğrudan Baden-Württemberg Bilim Bakanlığı talimatı doğrultusunda ZAB/anabin değerlendirme çerçevesine göre inceler. Türkiye'de 12 yıllık genel lise diploması (Lise Diploması) + ÖSYM YKS ile Türkiye'de 4 yıllık bir lisans programına örgün yerleştirme belgesi (Yerleştirme Sonuç Belgesi), anabin/DAAD çerçevesinde genellikle alana bağlı doğrudan üniversite giriş yeterliği (fachgebundene HZB) sağlar; yerleştirme belgesi yoksa veya lise türü doğrudan denklik vermiyorsa önce 2 dönemlik Studienkolleg Heidelberg (T-, M-, W-, G- veya S-Kurs) ve Feststellungsprüfung (FSP) gerekir. ÖNEMLİ: Studienkolleg başvurusu Baden-Württemberg'de doğrudan Studienkolleg'e değil heiCO üzerinden Heidelberg Üniversitesi'ne yapılır (WiSe: 1 Mayıs–30 Haziran, SoSe: 1 Kasım–15 Aralık), başvuru anında B2+ Almanca belgesi ve ardından zorunlu Almanca giriş sınavı (Aufnahmeprüfung) şarttır. AP politikası: Almanya'da AP sınavları YALNIZ akredite bir ABD Lise Diploması (KMK/anabin'in 9–12. sınıf kesintisiz devam, 16 akademik unit ve min 3,0/4,0 GPA koşullarıyla) birlikte doğrudan HZB sağlar; standart Türk MEB Lise Diploması'nın tek başına AP'lerle birleştirilmesi ZAB/anabin tarafından ABD diploması gibi doğrudan kabul EDİLMEZ."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_tr_meb_diploma_only_us_hs_diploma",
+    "min_ap_count": "Türk MEB diploması rotasında AP şartı YOKTUR (YKS 4 yıllık yerleştirme esastır). Yalnız akredite ABD Lise Diploması rotasında KMK/anabin uyarınca genel HZB için 5 AP veya alana özel HZB için 4 AP (tümü lise bitmeden alınmış olmalı).",
+    "min_ap_scores": "Standart Türk MEB diplomasında AP kullanılmaz (YKS + anabin esaslıdır). Yalnız akredite ABD Lise Diploması (KMK/anabin) rotasında her AP sınavı min 3/5.",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "TR MEB rotasında AP yerine YKS 4 yıllık sayısal/eşdeğer yerleştirme; ABD HS Diploma rotasında AP Calculus AB/BC (min 3/5) + fen AP'si"
+      ],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [
+        "TR MEB rotasında YKS 4 yıllık yerleştirme (veya Studienkolleg M/T-Kurs); ABD HS Diploma rotasında AP Calculus AB/BC + AP Bio/Chem/Physics (min 3/5)"
+      ],
+      "medicine_health": [
+        "TR MEB rotasında YKS 4 yıllık Tıp/Diş/Eczacılık (veya ilgili sağlık/fen) yerleştirme + TestAS + DSH-3; ABD HS Diploma rotasında AP Calculus AB/BC + fen AP'leri (min 3/5)"
+      ],
+      "econ_business_finance": [
+        "TR MEB rotasında YKS 4 yıllık yerleştirme (veya Studienkolleg W-Kurs); VWL %100 NC'siz"
+      ],
+      "law_ir_politics": [
+        "TR MEB rotasında YKS 4 yıllık Hukuk/Siyaset yerleştirme (veya Studienkolleg S/W-Kurs); Hukuk için başvuru anında DSH-3 + Almanca motivasyon mektubu"
+      ],
+      "psychology_cogsci": [
+        "TR MEB rotasında YKS 4 yıllık yerleştirme (veya Studienkolleg S-Kurs); Psychology için başvuru anında DSH-3 + TestAS MINT modülü"
+      ],
+      "humanities_arts_media": [
+        "TR MEB rotasında YKS 4 yıllık yerleştirme (veya Studienkolleg S/G-Kurs)"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP dersleri standart Türk MEB Lise Diploması'yla tek başına Alman HZB denkliği oluşturmaz (KMK/anabin'in AP rotası yalnız ABD Lise Diploması için geçerlidir).",
+      "Mezuniyet sonrası (gap year) alınan AP sınavları KMK/anabin doğrudan HZB rotasında geçerli değildir."
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "Heidelberg Üniversitesi'nde AP sınavları 1. sınıf kredi/ders muafiyeti (credit exemption) sağlamaz; yalnız uygun ABD Lise Diploması sahiplerinde üniversite giriş denkliği (HZB) için kullanılır. (Türk MEB diploması adaylarında temel değerlendirme YKS + anabin/ZAB üzerinden yapılır.)"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT/ACT tek başına Heidelberg Üniversitesi veya Almanya ZAB/anabin doğrudan HZB denkliği sağlamaz. Türk MEB diploması için YKS yerleştirme belgesi ve NC ön kota bölümlerinde TestAS belirleyicidir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "TestAS (Test for Academic Studies — dijital veya kâğıt)",
+        "modules_or_topics": "Resmî 14 Haziran 2023 Heidelberg Senato Tüzüğü: Medicine (HD/MA), Dentistry, Pharmacy ve Molecular Biotechnology için dijital/kâğıt MINT (Mathematics, CS & Natural Sciences) VEYA dijital Medicine / Life Sciences modülü. Psychology için SADECE MINT modülü! Toplam dijital skor 200–400 ölçeğinde (kâğıt sınav Ek 1 tablosuyla dönüştürülür). Sıralamaya girmek için HZB (%51) + TestAS (%49) toplamının en az %75'i şarttır.",
+        "test_dates": "Yıl boyu testas.de takvimi; sonuç 15 Temmuz kesin son tarihine (Ausschlussfrist) kadar heiCO'ya yüklenmiş olmalıdır.",
+        "applies_to_programs": "Medicine (Heidelberg & Mannheim), Dentistry, Pharmacy, Molecular Biotechnology, Psychology (AB-dışı ön kota)"
+      },
+      {
+        "exam_name": "TMS (Test für medizinische Studiengänge)",
+        "modules_or_topics": "Alman/AB/EWR ve Alman Abitur sahibi adayların hochschulstart.de (AdH %60 / ZEQ %10) havuzunda kullanılır. AB-dışı yabancı HZB sahibi adaylar bu havuzda DEĞİL, TestAS esaslı %5'lik ön kotada yarışır.",
+        "test_dates": "hochschulstart.de / TMS resmî takvimi (yalnız AB/Alman HZB havuzu)",
+        "applies_to_programs": "Medicine, Dentistry (yalnız Alman/AB/EWR havuzu — Türk MEB + T.C. vatandaşı adaylara uygulanmaz!)"
+      },
+      {
+        "exam_name": "Üniversite İçi Giriş Sınavı (AP — Entrance Examination)",
+        "modules_or_topics": "Fakülteye özgü uygunluk/giriş değerlendirmesi (ör. Informatik, Physik, Chemie, English Studies); kesin ayrıntı ilgili bölüm tüzüğündedir.",
+        "test_dates": "Başvuru son tarihi: WiSe 15 Temmuz, SoSe 15 Ocak (heiCO)",
+        "applies_to_programs": "B.Sc. Computer Science, B.Sc. Physics, B.Sc. Chemistry, B.A. English Studies"
+      },
+      {
+        "exam_name": "Studienkolleg Heidelberg Aufnahmeprüfung (Giriş Sınavı)",
+        "modules_or_topics": "Zorunlu Almanca dil testi (muafiyet yoktur). Kabul alabilmek için başvuruda B2+ Almanca sertifikası gerekir.",
+        "test_dates": "Başvuru: WiSe 1 Mayıs–30 Haziran, SoSe 1 Kasım–15 Aralık; sınav tarihi kabul yazısıyla bildirilir (ör. ISZ takviminde dönem başı öncesi)",
+        "applies_to_programs": "Doğrudan HZB denkliği olmayan adaylar için 2 dönemlik Studienkolleg (T, M, W, G, S-Kurs)"
+      }
+    ],
+    "interview_required": "Standart AB-dışı lisans ve Staatsexamen başvurularında mülakat yoktur. (Law Staatsexamen'de mülakat yerine %49 ağırlıklı, maks. 4.000 karakterlik Almanca motivasyon mektubu değerlendirilir.)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Heidelberg'de düzenli lisans ve Staatsexamen programlarının ana dili ALMANCA olduğu için genel lisans kabulünde IELTS/TOEFL yerine Almanca (DSH-2 veya DSH-3) zorunludur. İngilizce yeterlik belgesi esas olarak İngilizce yüksek lisans (M.Sc./M.A.) programlarında aranır.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "ALMANCA ZORUNLU! Üç farklı düzey ve teslim zamanı vardır: (1) STANDART LİSANS (kayıt anında DSH-2 / C1): DSH-2, TestDaF (4×TDN 4), telc Deutsch C1 Hochschule, DSD II, Goethe-Zertifikat C2, ÖSD C2, Feststellungsprüfung (FSP) veya GIB (ISZ'de DSH sınav ücreti: €100, Eylül sonu/Mart sonu). (2) BAŞVURU ANINDA DSH-2 (15 Temmuz!): B.Sc. Molecular Biotechnology, Biosciences (100%), Biology (50%), Biochemistry, B.A. Philosophy. (3) BAŞVURU ANINDA DSH-3 (15 Temmuz — EN ZORLU KRİTER!): Medicine (HD & MA), Dentistry, Pharmacy, B.Sc. Psychology, Law (Staatsexamen), B.Sc. Physiotherapiewissenschaft. Resmî Med/Zahn/Pharm/Psych PDF'ine göre kabul edilen DSH-3 eşdeğerleri: DSH-3, TestDaF (min 2×TDN 4 + 2×TDN 5), Goethe-Zertifikat C2 (01.01.2012 sonrası, 4 bölümden en az 2'sinde ≥82 puan), DSD II (4 bölümde C1), FSP yazılı Almanca ≤2,5 — DİKKAT: telc Deutsch C1 Hochschule bu DSH-3 listesinde YER ALMAZ! (4) STUDIENKOLLEG BAŞVURUSU (B2+): DSD II, Goethe B2 (her bölüm ≥65 puan), telc B2 (≥240 puan) veya C1 Hochschule, TestDaF (4×TDN 3), ÖSD B2 (yazılı ≥53, sözlü ≥23), DSH-1 (≥%62), onSET B2.",
+    "notes": "Heidelberg Üniversitesi'nde tamamen İngilizce okutulan düzenli ve bağımsız bir lisans (Bachelor) programı pratikte YOKTUR (İngilizce öğretimli programlar yüksek lisans düzeyindedir). Tek istisna görünümü olarak B.A. English Studies (75%) sayfasında 'Can be completed entirely in English: Yes' ibaresi yer alsa da merkezi dil sayfası tüm lisanslar için Almanca (DSH-2) yeterliği şartını vurgulamaktadır; başvurmadan önce Service Portal üzerinden bireysel teyit önerilir. İngilizce eğitim veren özel Türk liselerinden mezuniyet Almanca şartını hiçbir şekilde kaldırmaz."
+  },
+  "application_process": {
+    "portal": "heiCO (heico.uni-heidelberg.de) — Heidelberg Üniversitesi'nin DOĞRUDAN çevrimiçi kampüs yönetim sistemi! ÖNEMLİ: AB-dışı adaylar Medicine, Dentistry, Pharmacy dahil TÜM lisans/Staatsexamen ve Studienkolleg başvurularını uni-assist veya hochschulstart.de yerine DOĞRUDAN heiCO üzerinden yapar (hochschulstart.de yalnız Alman/AB/EWR ve Alman HZB sahibi adaylar içindir). Not: heiCO bakım kesintisi 23 Aralık 2026 18:00 – 4 Ocak 2027 07:30 arasıdır.",
+    "deadlines": [
+      { "round": "Studienkolleg — Yaz Dönemi (SoSe)", "date": "1 Kasım – 15 Aralık", "note": "heiCO üzerinden; B2+ Almanca belgesi zorunlu, geç belge kabul edilmez" },
+      { "round": "NC'li / Giriş Sınavlı Lisans — Yaz Dönemi (SoSe)", "date": "1 Aralık – 15 Ocak", "note": "Ör. English Studies 75%; yalnız SoSe açılan bölümler için (Medicine/Dentistry/Pharmacy/Law/Psychology SoSe açılmaz!)" },
+      { "round": "NC'siz Lisans (ZG) — Yaz Dönemi (SoSe)", "date": "1 Aralık – 30 Nisan", "note": "Ör. Computational Linguistics, History 75%/50% (heiCO)" },
+      { "round": "Harç Muafiyeti (%5 Kota, § 6 LHGebG) — Yaz Dönemi", "date": "15 Ocak", "note": "studiengebuehren@zuv.uni-heidelberg.de (karar Mart'ta)" },
+      { "round": "EU/Alman HZB — Tıp/Diş/Eczacılık (hochschulstart.de)", "date": "31 Mayıs (eski mezunlar) / 15 Temmuz (yeni mezunlar)", "note": "Yalnız Alman/AB/EWR ve Alman HZB sahipleri içindir" },
+      { "round": "Studienkolleg — Kış Dönemi (WiSe)", "date": "1 Mayıs – 30 Haziran", "note": "heiCO üzerinden; B2+ Almanca belgesi zorunlu, geç belge kabul edilmez" },
+      { "round": "AB-dışı Tıp (HD/MA), Diş, Eczacılık, Mol. Biotech, Psikoloji, Hukuk — WiSe", "date": "1 Haziran – 15 Temmuz (Ausschlussfrist)", "note": "YALNIZ WiSe! Eksik/geç belge kesinlikle reddedilir; DSH-3 (Mol. Biotech DSH-2) + TestAS (Hukuk'ta motivasyon mektubu) 15 Temmuz'a kadar yüklenmelidir" },
+      { "round": "Diğer NC'li / Giriş Sınavlı Lisans (CS, Fizik, Kimya, Siyaset, Sosyoloji) — WiSe", "date": "1 Haziran – 15 Temmuz", "note": "heiCO üzerinden (Biosciences ve Biochemistry DSH-2 başvuru anında!)" },
+      { "round": "NC'siz Lisans (ZG: Matematik, VWL %100, Tarih, Sanat Tarihi vb.) — WiSe", "date": "1 Haziran – 31 Ekim", "note": "heiCO üzerinden" },
+      { "round": "Harç Muafiyeti (%5 Kota, § 6 LHGebG) — Kış Dönemi", "date": "15 Temmuz", "note": "studiengebuehren@zuv.uni-heidelberg.de (karar Ağustos'ta)" },
+      { "round": "Hans-Peter Wild Talent Bursu (MINT, €1.000/ay)", "date": "15 Mayıs – 31 Temmuz", "note": "Ayrı çevrimiçi burs portalı; kabul yazısı henüz gelmeden başvurulabilir" },
+      { "round": "Deutschlandstipendium (€300/ay)", "date": "1 Ağustos 2027 başlangıç (yıllık WiSe dönemi)", "note": "Kabul/kayıt öncesi başvuru mümkün; Medical Informatics adayları Heilbronn Üniv.'e başvurur" },
+      { "round": "Amirana Bursu (Tıp/Diş — acil ihtiyaç/son yıl)", "date": "15 Kasım", "note": "Sonraki yıl finansmanı için (DAC listesi şartı)" }
+    ],
+    "reference_letters_count": "Standart lisans ve Staatsexamen kabulünde tavsiye mektubu istenmez. (İstisna: Hans-Peter Wild Talent Bursu için MINT alanından en az 2 tavsiye mektubu zorunludur.)",
+    "essays_or_personal_statement": "Standart NC'siz/TestAS'lı bölümlerde motivasyon mektubu istenmez. KRİTİK İSTİSNA — Law (Rechtswissenschaft Staatsexamen): AB-dışı adaylar için Almanca yazılmış, en fazla 4.000 karakter / 2 sayfalık motivasyon mektubu ZORUNLU olup seçim puanının %49'unu (1–196 puan) oluşturur! (Ayrıca Hans-Peter Wild ve Deutschlandstipendium burslarında motivasyon beyanı istenir.)",
+    "portfolio_or_maker_supplement": "Yok (mimarlık, tasarım ve güzel sanatlar lisansı bulunmamaktadır).",
+    "required_documents_checklist": [
+      "heiCO (heico.uni-heidelberg.de) hesabı ve eksiksiz çevrimiçi başvuru formu",
+      "Türk MEB Lise Diploması (HZB) + lise dönem not dökümleri (transkript)",
+      "ÖSYM YKS Sonuç ve 4 yıllık örgün lisans Yerleştirme Sonuç Belgesi (anabin/ZAB doğrudan HZB kontrolü için)",
+      "Yeminli/resmî Almanca veya İngilizce tercümeler (Almanca/İngilizce dışındaki tüm belgeler için orijinal dil + resmî mühürlü/noterli tercüme — Heidelberg certification-of-documents standardı)",
+      "Almanca yeterlik belgesi: kayıt anında DSH-2; Mol. Biotech/Biosciences/Biochem/Philosophy için başvuru anında DSH-2; Med/Dent/Pharm/Psych/Law için başvuru anında DSH-3 (Studienkolleg için başvuru anında B2+)",
+      "TestAS sonuç belgesi (Medizin HD/MA, Zahnmedizin, Pharmazie, Molekulare Biotechnologie: MINT veya dijital Medicine/Life Sciences; Psychologie: yalnız MINT modülü)",
+      "Law (Rechtswissenschaft) için Almanca Motivasyon Mektubu (maks. 4.000 karakter / 2 sayfa)",
+      "Önceden üniversite eğitimi/kayıt varsa tüm üniversite transkriptleri / mezuniyet belgeleri (ve varsa Almanya Exmatrikulation belgesi)",
+      "ZImmO beyanı (ön kota başvurularında § 5 Abs. 2 Nr. 6 ZImmO)",
+      "Pasaport taraması ve biyometrik fotoğraf (kayıt/vize aşaması)",
+      "Kayıt/vize aşamasında: sağlık sigortası belgesi, €992/ay Sperrkonto veya finansal kanıt ve Semesterbeitrag (€189,80) + AB-dışı harç (€1.500) dekontu (APS sertifikası yalnız Çin, Moğolistan, Hindistan, Vietnam içindir — Türkiye için GEREKMEZ!)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "Baden-Württemberg eyalet yasası (LHGebG) uyarınca AB/EEA dışı yabancı HZB sahibi derece öğrencileri için: €1,500 / dönem (€3,000 / yıl) öğrenim ücreti + €189.80 / dönem (€379.60 / yıl) zorunlu Semesterbeitrag = toplam €3,379.60 / yıl. (Semesterbeitrag dökümü: €80.00 idari ücret + €95.00 Studierendenwerk sosyal katkısı + €10.00 öğrenci birliği + €2.30 nextbike + €2.50 tiyatro kartı). İSTİSNALAR: (1) AB/EEA vatandaşları ve Alman HZB (Abitur) sahipleri €1,500 harçtan muaftır; (2) Studienkolleg döneminde €1,500 harç alınmaz, yalnız Semesterbeitrag ödenir; (3) Değişim/exchange öğrencilerinin dönem katkısı €109.10'dur; (4) § 6 LHGebG uyarınca Heidelberg Üniversitesi ilk dönem öğrencilerinin en fazla %5'ini harçtan muaf tutabilir (son tarih: 15 Temmuz / 15 Ocak).",
+    "annual_tuition_eu": "€0 öğrenim ücreti (EU/EEA ve Alman Abitur sahipleri €1,500 eyalet harcından muaftır) + €189.80 / dönem (€379.60 / yıl) zorunlu Semesterbeitrag.",
+    "estimated_annual_living_cost": "Resmî uni-heidelberg.de/financial-matters aylık gider dökümü (~€1,000/ay ortalama; yaşam tarzı ve özel kiraya göre €1,000–€1,300/ay): Öğrenci yurdu kirası €270–€450/ay (iade edilebilir yurt depozitosu €650), zorunlu kamu öğrenci sağlık sigortası €140–€150/ay, Mensa sıcak yemek ~€150/ay (~€5/öğün), market €100–€200/ay, toplu taşıma ~€65/ay, Rundfunkbeitrag (TV/radyo vergisi) €18/ay, telefon €10–€20/ay. UYARI: Heidelberg'de tüm öğrencilerin yalnızca ~%15'i Studierendenwerk yurtlarına yerleşebilmektedir; özel oda/WG piyasası rekabetçidir.",
+    "visa_blocked_account_or_proof": "Almanya öğrenci vizesi / oturum izni için resmî asgari geçim kanıtı: €992 / ay (€11,904 / yıl) — tipik olarak Bloke Hesap (Sperrkonto), burs belgesi veya noterli taahhütname ile (resmî financial-matters sayfasından doğrulandı). T.C. vatandaşları Almanya'ya giriş öncesi eğitim vizesi almak zorundadır (Heidelberg, öğrencilerine ücretsiz VisaFlow uygulaması için UNIHEIDELBERG25 kodunu sunar). Öğrenim amaçlı vize turist/Schengen vizesinden dönüştürülemez.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Hans-Peter Wild Talent Scholarships (MINT)",
+        "coverage": "€1,000 / ay (ilk etapta 2 dönem; başarı şartıyla normal öğrenim süresi sonuna kadar)",
+        "criteria": "Tüm uyruklar; 1. dönemden başlayan (min %50 paylı) MINT/STEM lisans veya yüksek lisans öğrencileri; Alman ölçeğine çevrilmiş not + en az 2 MINT tavsiye mektubu + CV + motivasyon + ödül/proje kanıtları",
+        "deadline": "15 Mayıs – 31 Temmuz (her yıl WiSe için)"
+      },
+      {
+        "name": "Deutschlandstipendium (Germany Scholarship)",
+        "coverage": "€300 / ay (€3,600 / yıl; gelir testi YOK)",
+        "criteria": "Tüm uyruklar; üstün akademik başarı, gönüllülük/toplumsal katkı ve kişisel koşullar; 1. dönem yeni öğrencileri kabul yazısı gelmeden başvurabilir (Studienkolleg hariç; Medical Informatics öğrencileri Heilbronn Üniv.'e başvurur)",
+        "deadline": "Bir sonraki dönem: 1 Ağustos 2027'de açılır"
+      },
+      {
+        "name": "§ 6 LHGebG AB-dışı Harç Muafiyeti (%5 Kota)",
+        "coverage": "€1,500 / dönem Baden-Württemberg öğrenim ücretinden muafiyet (Semesterbeitrag zorunlu kalır)",
+        "criteria": "Heidelberg Üniversitesi tüzüğü uyarınca 1. dönemden başlayan AB-dışı öğrenciler (üniversitenin %5 kontenjanı dahilinde)",
+        "deadline": "15 Temmuz (WiSe) / 15 Ocak (SoSe)"
+      },
+      {
+        "name": "Amirana Scholarship (Tıp ve Diş Hekimliği)",
+        "coverage": "Geçici/kısa dönem (genellikle maks. 1 yıl; tüm öğrenimi kapsamaz)",
+        "criteria": "DAC Listesi'ndeki düşük-orta gelirli ülkelerden gelen ve kusuru olmaksızın ani mali zorluğa düşen veya son yılını tamamlayan kayıtlı Tıp/Diş öğrencileri (Türkiye'nin güncel DAC Listesi uygunluğu başvurudan önce teyit edilmelidir)",
+        "deadline": "15 Kasım (sonraki yıl fonlaması)"
+      },
+      {
+        "name": "STIBET Graduation Completion Grant (DAAD destekli)",
+        "coverage": "€500 / ay (maks. 6 ay — yalnız son dönem tamamlama desteği)",
+        "criteria": "İyi not ortalamasına sahip, son döneminde kusuru olmadan mali güçlük yaşayan uluslararası öğrenciler (€1,500 harç ödemek için kullanılamaz)",
+        "deadline": "1–31 Ağustos (WiSe) / 1–28 Şubat (SoSe)"
+      },
+      {
+        "name": "DAAD Bursları (genel veritabanı)",
+        "coverage": "Programa göre değişken (çoğunlukla yüksek lisans ve araştırma düzeyinde kapsamlı destek)",
+        "criteria": "T.C. vatandaşlarına uygun lisans öncesi/mezuniyet sonrası programlar daad.de üzerinden kontrol edilmelidir",
+        "deadline": "Programa göre değişir (UNVERIFIED)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Heidelberg Üniversitesi'nde İngilizce eğitim ağırlıklı olarak YÜKSEK LİSANS düzeyindedir: M.Sc. Biomedical Engineering (Mannheim Tıp Fakültesi — lisans düzeyi YOKTUR!), M.Sc. Molecular Systems Science and Engineering (MSSE), M.Sc. Computer Engineering, M.Sc. Data and Computer Science, M.Sc. Scientific Computing, M.Sc. Mathematics of Machine Learning and Data Science, M.Sc. Physics, M.Sc. Molecular Biosciences, M.Sc. Computational Linguistics, M.Sc. Matter to Life, M.Sc. Translational Medical Research ve M.A. Transcultural Studies. Almanca C1 bariyerini aşmak istemeyen adaylar lisansını başka bir ülkede veya Türkiye'de İngilizce tamamlayıp bu İngilizce Heidelberg yüksek lisanslarına başvurabilir.",
+  "fit_by_field": {
+    "cs_software": "B.Sc. Computer Science (Informatik, %100/%50 — giriş sınavlı, WiSe), B.Sc. Medical Informatics (Heilbronn ortak, yerel NC) ve B.A. Computational Linguistics (NC'siz, WiSe & SoSe, Almanca+İngilizce) mevcuttur; tümü Almanca yeterliği (DSH-2) gerektirir.",
+    "core_engineering": null,
+    "design_3d_modeling": null,
+    "biomedical_bioeng": "Klasik Biyomedikal/Biyomühendislik LİSANSI YOKTUR (M.Sc. Biomedical Engineering yalnız yüksek lisans düzeyindedir, Mannheim Tıp Fakültesi). En yakın lisans seçenekleri: B.Sc. Molecular Biotechnology (%100, DSH-2 başvuru anında + TestAS) ve B.Sc. Medical Informatics.",
+    "molecular_compbio": "Heidelberg'in EN GÜÇLÜ araştırma alanlarından biri! QS Subject 2026: Biological Sciences #28 dünya (#1 Almanya!), Physics & Astronomy #43 (#3 Almanya). Molecular Biotechnology (TestAS + DSH-2 başvuruda), Biosciences, Biochemistry (DSH-2 başvuruda), Physics (AP), Chemistry (AP), Mathematics (NC'siz) ve Earth Sciences (NC'siz) sunulur; tamamı Almanca (DSH-2) ister.",
+    "medicine_health": "Almanya'nın en prestijli tıp okullarından biri: Medicine Heidelberg & Mannheim MaReCuM (#34 dünya / #2 Almanya!), Dentistry (HeiCuDent) ve Pharmacy (İlk 100 / #3 Almanya). AB-dışı ön kota doğrudan heiCO üzerinden 15 Temmuz'a kadar: DSH-3 + %51 HZB + %49 TestAS (MINT veya dijital Tıp/Yaşam Bilimleri) + Region 2 (Türkei) kotası!",
+    "econ_business_finance": "B.Sc. Economics (VWL %100) NC'sizdir ve WiSe başlar (W-Kurs, Almanca DSH-2). Klasik İşletme (BWL / Business Administration) veya Finans lisansı YOKTUR.",
+    "law_ir_politics": "QS Subject 2026: Law #49 dünya (#3 Almanya, +20)! Klasik Hukuk (Rechtswissenschaft Staatsexamen, 10 dönem): AB-dışı heiCO 15 Temmuz, DSH-3 başvuru anında + %51 HZB + %49 Almanca motivasyon mektubu (maks. 4.000 karakter, bölgesel kota YOK!). B.A. Political Science (%75/%50/%25) yerel NC'lidir (DSH-2).",
+    "psychology_cogsci": "QS Subject 2026: Psychology İlk 100 dünya (#4 Almanya), psikoterapistliğe uygun polivalent B.Sc. Psychology (100%). AB-dışı çok sıkı: 15 Temmuz Ausschlussfrist + DSH-3 başvuru anında + %51 HZB + %49 TestAS (YALNIZ MINT modülü!) + Studienkolleg S-Kurs!",
+    "humanities_arts_media": "QS Subject 2026: Classics & Ancient History #8 (#1 Almanya), Theology #11 (#1 Almanya), Archaeology #29, Philosophy #31! Translation Studies, Translation & Communication Technologies (TH Mannheim ortak), History (NC'siz, WiSe & SoSe), European Art History (NC'siz), American Studies (NC'siz), English Studies (AP, WiSe & SoSe), Sociology (NC) ve Geography (NC'siz) güçlüdür. Güzel Sanatlar / Film / Medya Prodüksiyonu yoktur."
+  },
+  "general_notes": {
+    "advantages": [
+      "Almanya'nın en eski ve dünya çapında en güçlü araştırma üniversitelerinden biri: QS Subject 2026'da Biological Sciences #28 (#1 DE), Classics #8 (#1 DE), Theology #11 (#1 DE), Archaeology #29, Philosophy #31, Medicine #34 (#2 DE), Physics #43 (#3 DE), Law #49 (#3 DE)",
+      "UK/ABD ve hatta Hollanda'ya kıyasla çok düşük toplam maliyet: €3,000/yıl AB-dışı harç + €379.60/yıl Semesterbeitrag (toplam €3,379.60/yıl)",
+      "Doğrudan heiCO portalı — uni-assist ücreti veya aracı olmadan tüm lisans, Staatsexamen (Tıp/Diş/Eczacılık dahil) ve Studienkolleg başvuruları tek sistemden yürütülür",
+      "Matematik, VWL (%100), Computational Linguistics, Earth Sciences, Geography, History (%75/%50), European Art History, Translation Studies gibi güçlü bölümler NC'sizdir (zulassungsfrei)",
+      "MINT öğrencileri için olağanüstü €1,000/ay Hans-Peter Wild Talent Bursu (tüm uyruklara açık, 1. dönemden itibaren!) ve €300/ay Deutschlandstipendium imkânı",
+      "Tıp/Diş/Eczacılık/Mol. Biotech/Psikoloji AB-dışı seçim formülü tamamen şeffaf ve öngörülebilirdir (%51 HZB + %49 TestAS, TMS gerekmez!)"
+    ],
+    "risks_and_traps": [
+      "İNGİLİZCE LİSANS YOK: Düzenli tüm lisans ve Staatsexamen programları Almanca yeterliği (DSH-2 veya DSH-3) ister; İngilizce ağırlıklı eğitim yalnız yüksek lisans düzeyindedir",
+      "BAŞVURU ANINDA DSH-3 TUZAĞI: Medicine (HD/MA), Dentistry, Pharmacy, Psychology ve Law için 15 Temmuz kesin son tarihinde DSH-3 şarttır (kayıt anında değil!); telc Deutsch C1 Hochschule DSH-3 listesinde YER ALMAZ!",
+      "BAŞVURU ANINDA DSH-2 TUZAĞI: Molecular Biotechnology, Biosciences (100%), Biology (50%), Biochemistry ve Philosophy için de DSH-2 belgesi 15 Temmuz'da hazır olmalıdır",
+      "EKSİK BELGE = KESİN RED: 15 Temmuz (ve Studienkolleg için 30 Haz / 15 Ara) kesin son tarihtir (Ausschlussfrist); sonradan belge tamamlamaya izin verilmez",
+      "AP YANILGISI: Standart Türk MEB Lise Diploması + AP kombinasyonu Almanya'da doğrudan HZB sağlamaz; AP yalnız akredite ABD Lise Diploması ile geçerlidir",
+      "EKSİK ALANLAR: Klasik Çekirdek Mühendislik (Makine, İnşaat, EE, Havacılık, Mekatronik), Mimarlık, Endüstriyel Tasarım, BWL (İşletme) ve Biyomedikal Mühendisliği LİSANSI YOKTUR",
+      "PSİKOLOJİ MODÜL VE KURS TUZAĞI: Psychology için TestAS'ta Tıp/Yaşam Bilimleri değil MINT modülü şarttır ve Studienkolleg eşleşmesi M-Kurs değil S-Kurs'tur!",
+      "KONUT KISITI: Studierendenwerk yurtları öğrencilerin yalnız ~%15'ini barındırabilmektedir; erken başvuru ve özel piyasa B planı şarttır"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Heidelberg Üniversitesi hedefleyen L11–L12 adayları için yol haritası: (1) EN KRİTİK EKSEN ALMANCADIR: AP veya İngilizce testlere ek olarak L11–L12 boyunca Almancayı en az C1'e (hedef Tıp/Diş/Eczacılık/Psikoloji/Hukuk ise TestDaF 2×4+2×5 veya Goethe C2 ≥2 bölümde 82 puan / DSD II C1 — yani DSH-3 düzeyine!) ulaştırmadan 15 Temmuz başvurusunu yapamazsınız. Doğrudan HZB yoksa Studienkolleg için en az B2+ sertifikasını 30 Haziran'a kadar hazır edin. (2) AP DENGESİ: Türk MEB diplomasında Almanya'nın AP değil YKS 4 yıllık örgün lisans yerleştirmesine baktığını unutmayın; AP'leri yalnız ABD/UK/Hollanda/İtalya paralel başvuruları ve akademik altyapı (ör. TestAS MINT başarısı için Calculus/Physics/Chemistry/Bio) amacıyla planlayın. (3) ALAN UYUMU: Makine/EE/İnşaat mühendisliği, Mimarlık, Endüstriyel Tasarım, Biyomühendislik veya İşletme (BWL) lisansı Heidelberg'de YOKTUR — bu alanlar için Almanya'da TU Munich/RWTH/KIT/Mannheim'a yönelin; Heidelberg'i Tıp/Diş/Eczacılık, Moleküler Biyoteknoloji/Biyoloji/Biyokimya, Fizik/Matematik/CS, Ekonomi (VWL), Hukuk, Psikoloji ve Beşeri Bilimler için listeleyin. (4) TESTAS PLANLAMASI: Medicine/Dentistry/Pharmacy/Mol. Biotech veya Psychology düşünüyorsanız L12 bahar dönemi bitmeden doğru TestAS modülüne girin (%49 ağırlık!) ve 15 Temmuz'dan önce yükleyin. (5) BÜTÇE: €3,379.60/yıl okul ücreti + €992/ay Sperrkonto (~€15,300/yıl toplam ilk yıl nakit gereksinimi); MINT adayları 15 Mayıs–31 Temmuz arasında mutlaka €1,000/ay Hans-Peter Wild Talent Bursu'na başvursun."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 GENEL sırası ikincil arama özetlerinde #80 olarak görülse de bu turda canlı uni-heidelberg.de sayfasında doğrudan teyit edilemedi; qs_2026_overall alanı bu nedenle UNVERIFIED olarak işaretlendi (QS Subject 2026 rakamları ise 30 Mart 2026 tarihli resmî Heidelberg haber bülteninden doğrudan doğrulandı).",
+    "Tıp, Diş Hekimliği ve Eczacılıkta AB-dışı ön kota oranı Baden-Württemberg/HZVO uygulaması genelinde %5 olarak anılsa da indirilen 14 Haziran 2023 Heidelberg Ön Kota Tüzüğü (prelim_quota.pdf) kesin yüzdeyi doğrudan yazmayıp HZG/HZVO maddelerine atıf yapmaktadır; %5 oranı resmî eyalet mevzuat metninden ayrıca teyit edilmelidir.",
+    "B.A. English Studies (75%) resmî program kartında 'Can be completed entirely in English: Yes' yazarken, merkezi language-requirements sayfası tüm lisanslar için Almanca (DSH-2) yeterliği şartı koymaktadır; bu program için Almanca muafiyeti olup olmadığı Service Portal (studium@uni-heidelberg.de) üzerinden teyit edilmelidir.",
+    "Computer Science (Informatik), Physics, Chemistry ve English Studies için 'entrance examination procedure' (AP) kapsamındaki 2027 güncel sınav formatı ve takvimi ilgili fakülte tüzüklerinden ayrıca kontrol edilmelidir.",
+    "Türkiye'nin güncel OECD DAC Listesi kapsamında Amirana Scholarship (Tıp/Diş acil ihtiyaç/son yıl bursu) uygunluğu bu turda doğrulanamadı; başvuru öncesi stipendien@alumni.uni-heidelberg.de veya güncel DAC listesinden teyit edilmelidir.",
+    "Studierendenwerk Heidelberg dış sitesi (studentenwerk.uni-heidelberg.de) bu turda bağlantı zaman aşımına uğradığı için yurt bekleme süreleri ve oda tipi bazlı güncel 2026-2027 kira üst sınırları doğrudan teyit edilemedi (bütçe ve %15 yurt oranı doğrudan uni-heidelberg.de resmî sayfalarından alındı).",
+    "DAAD başvuru veritabanı (daad.de/en/studying-in-germany/requirements/admission-database/) bu turda HTTP 503 döndürdüğünden Türkiye satırının en güncel anabin/DAAD metni doğrudan ham HTML olarak okunamadı; ancak Heidelberg'in ZAB/anabin esaslı değerlendirme politikası resmî uni-heidelberg.de sayfalarından doğrulandı.",
+    "AP Seminar ve AP Research'ün (AP Capstone) KMK/anabin ABD Lise Diploması 4/5 AP rotasında sayılıp sayılmadığı bu turda resmî KMK belgesinde doğrudan doğrulanamadı."
+  ],
+  "source_urls": [
+    "https://www.uni-heidelberg.de/en/study/all-subjects",
+    "https://www.uni-heidelberg.de/en/newsroom/universitat-heidelberg-top-placements-in-qs-rankings-by-subject",
+    "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/tuition-fees-for-international-students",
+    "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/fees-for-study-at-heidelberg-university",
+    "https://www.uni-heidelberg.de/en/study/management-of-studies/key-dates-deadlines",
+    "https://www.uni-heidelberg.de/en/study/management-of-studies/key-dates-deadlines/application-deadlines-for-the-1st-semester-of-undergraduate-degree-programmes",
+    "https://www.uni-heidelberg.de/en/study/management-of-studies/certification-of-documents",
+    "https://www.uni-heidelberg.de/en/study/application-enrolment/study-requirements",
+    "https://www.uni-heidelberg.de/en/study/application-enrolment/requirements-for-enrolment/evaluation-of-foreign-certificates-of-education",
+    "https://www.uni-heidelberg.de/en/study/advisory-services/learning-languages/language-requirements-for-international-students",
+    "https://www.uni-heidelberg.de/en/study/application-enrolment/starting-the-first-academic-semester-of-your-degree-programme/procedure-for-subjects-with-nationwide-admission-restrictions",
+    "https://www.uni-heidelberg.de/en/study/application-enrolment/starting-the-first-academic-semester-of-your-degree-programme/procedure-for-subjects-with-nationwide-admission-restrictions/procedure-for-subjects-with-nationwide-admission-restrictions-0",
+    "https://www.uni-heidelberg.de/en/study/application-enrolment/starting-the-first-academic-semester-of-your-degree-programme/procedure-for-subjects-with-nationwide-admission-restrictions/subjects-with-nationwide-admission-restrictions",
+    "https://www.uni-heidelberg.de/en/study/application-enrolment/starting-the-first-academic-semester-of-your-degree-programme/internal-university-selection-procedure",
+    "https://www.uni-heidelberg.de/en/study/application-enrolment/study-requirements/studienkolleg-and-feststellungsprufung",
+    "https://www.uni-heidelberg.de/en/study/application-enrolment/study-requirements/studienkolleg-and-feststellungsprufung/admission-to-the-preparatory-course-studienkolleg-application-documents",
+    "https://www.isz.uni-heidelberg.de/en/studienkolleg",
+    "https://www.isz.uni-heidelberg.de/en/entrance-stk-ksk",
+    "https://www.uni-heidelberg.de/en/study/international-studies/studying-in-heidelberg/destination-heidelberg/financial-matters",
+    "https://www.uni-heidelberg.de/en/study/international-studies/studying-in-heidelberg/destination-heidelberg/housing",
+    "https://www.uni-heidelberg.de/en/study/international-studies/studying-in-heidelberg/destination-heidelberg/living-in-heidelberg",
+    "https://www.uni-heidelberg.de/en/study/application-enrolment/study-requirements/regulations-for-international-students-visa",
+    "https://www.uni-heidelberg.de/en/study/management-of-studies/funding-of-studies/scholarships-for-students",
+    "https://www.uni-heidelberg.de/en/friends-supporters/germany-scholarship/what-is-the-germany-scholarship",
+    "https://www.uni-heidelberg.de/en/friends-supporters/germany-scholarship/how-can-i-apply",
+    "https://www.uni-heidelberg.de/en/friends-supporters/hans-peter-wild-talent-scholarships",
+    "https://www.uni-heidelberg.de/en/friends-supporters/hans-peter-wild-talent-scholarships/application",
+    "https://www.uni-heidelberg.de/en/alumni/career/scholarships/amirana-scholarship",
+    "https://www.uni-heidelberg.de/en/study/management-of-studies/funding-of-studies/graduation-completion-grant-for-international-students",
+    "https://backend.uni-heidelberg.de/en/documents/statutes-preliminary-quota-medicine-dentistry-pharmacy-molecular-biotechnology-psychology-2023-06-14/download",
+    "https://backend.uni-heidelberg.de/de/dokumente/sprachanforderungen-medzahnpharmpsych/download",
+    "https://backend.uni-heidelberg.de/de/dokumente/satzung-rechtswissenschaft/download",
+    "https://backend.uni-heidelberg.de/en/documents/zuordnung-studienfach-studienkollegkurs/download",
+    "https://heico.uni-heidelberg.de/",
+    "https://anabin.kmk.org/cms/public/startseite",
+    "https://www.hochschulstart.de/",
+    "https://www.uni-assist.de/en/",
+    "https://www.testas.de/en/"
+  ],
+  "verified_date": "2026-12-21"
+}

@@ -1,6 +1,6 @@
 # AP–YKS Üniversite Rehberi — Faz 2 Çok-Alanlı LLM Araştırma Talimatı
 
-> **Amaç:** `ILERLEME_DURUMU.json` kuyruğundaki **#38–95 arası 58 yeni üniversiteyi** (Tam QS 2026 İlk 100 UK/Avrupa/ABD + Türkiye İlk 10; toplam 95 üniversite — 79 tamamlandı, 16 bekliyor) **yalnızca resmî web sitelerinden**, sıfır halüsinasyonla, **10 eşit alana tarafsız yaklaşarak** ve standart JSON formatında araştırmak için bağlayıcı yönergedir.
+> **Amaç:** `ILERLEME_DURUMU.json` kuyruğundaki **#38–95 arası 58 yeni üniversiteyi** (Tam QS 2026 İlk 100 UK/Avrupa/ABD + Türkiye İlk 10; toplam 95 üniversite — 82 tamamlandı, 13 bekliyor) **yalnızca resmî web sitelerinden**, sıfır halüsinasyonla, **10 eşit alana tarafsız yaklaşarak** ve standart JSON formatında araştırmak için bağlayıcı yönergedir.
 
 ---
 
@@ -196,8 +196,8 @@ Hata alınırsa **yalnızca kendi yazdığı JSON dosyasını** düzeltip yenide
 > `C:\Users\hukuk\.gemini\antigravity\scratch\ap-yks-uni-rehberi\arastirma\dossier_kit\FAZ2_LLM_TALIMATI.md` dosyasını oku. Tüm sınırlı iş, 10 alana eşit tarafsızlık, sıfır kişisel veri ve sıfır halüsinasyon kurallarına uyarak `ILERLEME_DURUMU.json` dosyasındaki sıradaki 3 `pending` üniversiteyi tek tek araştır, her birini `gelen_json/<id>.json` olarak kaydet, JSON doğrulaması yap ve 3. üniversiteden sonra durup bana rapor ver.
 
 ### 3 farklı LLM'i çakışmadan paralel çalıştırmak için (önerilen hızlı yöntem):
-- **LLM-1 (Avrupa İlk 100 devam):** `... yalnızca #80 eu_lund, #81 eu_tcd, #82 eu_heidelberg üniversitelerini araştır...`
-- **LLM-2 (Avrupa İlk 100 final):** `... yalnızca #83 eu_fuberlin, #84 eu_uppsala, #85 eu_uzh üniversitelerini araştır...`
-- **LLM-3 (ABD İlk 100):** `... yalnızca #86 us_caltech, #87 us_umich, #88 us_ucla üniversitelerini araştır...`
-- **LLM-4 (ABD İlk 100 devam):** `... yalnızca #89 us_ucsd, #90 us_utaustin, #91 us_uiuc üniversitelerini araştır...`
+- **LLM-1 (Avrupa İlk 100 final):** `... yalnızca #83 eu_fuberlin, #84 eu_uppsala, #85 eu_uzh üniversitelerini araştır...`
+- **LLM-2 (ABD İlk 100):** `... yalnızca #86 us_caltech, #87 us_umich, #88 us_ucla üniversitelerini araştır...`
+- **LLM-3 (ABD İlk 100 devam):** `... yalnızca #89 us_ucsd, #90 us_utaustin, #91 us_uiuc üniversitelerini araştır...`
+- **LLM-4 (ABD İlk 100 final):** `... yalnızca #92 us_uw, #93 us_pennstate, #94 us_bu, #95 us_purdue üniversitelerini araştır...`
 *(Not: Paralel çalıştırırsanız her LLM'in yalnızca kendi ID'lerinin `gelen_json/<id>.json` dosyasını yazmasını isteyin; `ILERLEME_DURUMU.json` dosyasını en son tek seferde ben birleştirip güncellerim — böylece çakışma olmaz!)*

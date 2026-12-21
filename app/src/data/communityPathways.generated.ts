@@ -2261,6 +2261,160 @@ export const COMMUNITY_PATHWAY_ENTRIES: DeclarativePathwayEntry[] = [
       "DELF B2 / DALF C1 (Sağlık için C1) sınavını L12 sonbaharında tamamlayıp 15 Oca öncesi DAP başvurusu yapın.",
       "Hukuk/Ekonomi hedefliyorsanız Paris 1/2 veya Sciences Po; çift lisans istiyorsanız ortak Sciences & Droit / Design yolunu inceleyin."
     ]
+  },
+  {
+    "id": "comm_eu_lund_sweden",
+    "dossierId": "eu_lund",
+    "region": "EU",
+    "country": "İsveç",
+    "university": "Lund University",
+    "program": "Int. Business / Economy & Society / Dev. Studies / Math / Physics / Biomedicine (EN)",
+    "qsRankLabel": "QS 2026 #72 • SE #1",
+    "qsRankNumeric": 72,
+    "title": "Lund (#1 İsveç) — 10 İngilizce Lisans, Yurt Garantisi & %25–100 Global Burs",
+    "degreeDuration": "3 Yıl • İngilizce (İsveç)",
+    "tuitionBand": "moderate",
+    "tuitionLabel": "AB-dışı SEK 125k–205k/yıl (2027; AB SEK 0) • LU Global burs (4 seçili program)",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": [
+      "econ_business_finance",
+      "law_ir_politics",
+      "molbio_compbio",
+      "biomed_medtech",
+      "humanities_arts_media"
+    ],
+    "examplePrograms": [
+      "International Business (SEK 130k), Economy and Society (SEK 130k), Development Studies (SEK 125k)",
+      "Mathematics, Physics, Physical Geography & Ecosystem Sci. (SEK 185k) • Biomedicine (SEK 205k)",
+      "Music Folk/World & Individual (SEK 195k) • Fine Arts (Malmö, yalnız yerel tur)"
+    ],
+    "requiredExams": [
+      "KRİTİK: Lise son sınıflara koşullu kabul YOK — final Türk Lise Diploması 1 Şubat'ta hazır olmalı!",
+      "YKS gerekmez • AP Calc AB/BC → Math 4 • UniversityAdmissions.se (SEK 900)",
+      "IELTS 6.5/5.5 veya TOEFL yeni 4.5/4.0 (eski 90/W20; TR özel lise muaf değil)"
+    ],
+    "deadlineNote": "Son başvuru: 15 Ocak • Ücret/belge: 1 Şubat • Sonuç: 8 Nisan • Burs: Şubat başı",
+    "sourceNote": "Resmî lunduniversity.lu.se & universityadmissions.se (40 canlı URL, QS 2026 #72 / QS 2027 #71) doğrulandı.",
+    "rules": {
+      "budgetGate": "moderate"
+    },
+    "advantages": [
+      "QS 2026 #72 (İsveç #1; Sustainability 2027 #1) ve AB-dışı harç ödeyenlere program boyunca konut garantisi.",
+      "YKS şartı yok; 4 lisansta %25–100 harç kapsamlı Lund Global bursu (AB vatandaşlığında SEK 0)."
+    ],
+    "risks": [
+      "Haziran mezunları aynı yılın 15 Ocak turuna başvuramaz (gap year gerekir — koşullu kabul yok!).",
+      "Tıp, Hukuk, Mimarlık ve çoğu mühendislik İsveççe; 11 Haz 2026+ izinlerde haftada max 15 saat çalışma sınırı."
+    ],
+    "bridgeActions": [
+      "L12 Haziran mezunuysanız mezuniyet sonrası takip eden 15 Ocak turu için GAP planı veya alternatif ülke yedekleyin.",
+      "IELTS 6.5/5.5 ve matematik denkliğini (AP Calc AB/BC) önceden tamamlayın."
+    ]
+  },
+  {
+    "id": "comm_eu_tcd_dublin",
+    "dossierId": "eu_tcd",
+    "region": "EU",
+    "country": "İrlanda",
+    "university": "Trinity College Dublin (TCD)",
+    "program": "CS / Mühendislik / Eczacılık / Hukuk (LNAT Yok) / BESS-PPES / Psikoloji / Beşeri",
+    "qsRankLabel": "QS 2026 #75 • IE #1",
+    "qsRankNumeric": 75,
+    "title": "Trinity Dublin (#1 İrlanda) — AB İçi %100 EN, LNAT'sız Hukuk & 5 Yıl Eczacılık",
+    "degreeDuration": "4–5 Yıl • İngilizce (İrlanda)",
+    "tuitionBand": "moderate",
+    "tuitionLabel": "2027/28 AB-dışı €21.240–€30.450/yıl (Tıp/Diş Max €62k) • Global Exc./E3 €2k–€5k",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": [
+      "cs_software_modeling",
+      "core_engineering_cad",
+      "biomed_medtech",
+      "molbio_compbio",
+      "medicine_health",
+      "econ_business_finance",
+      "law_ir_politics",
+      "psychology_cogsci",
+      "humanities_arts_media"
+    ],
+    "examplePrograms": [
+      "CS, CS & Business, MSISS, Ortak Mühendislik (Mech/EE/Civil/Biomed), Bio & Biomed Sciences (€30.450)",
+      "BESS, PPES, Global Business (€21.240–€23.250) • Law LLB (LNAT yok!) • Psychology • English/Film/Drama/Music",
+      "Pharmacy M.Pharm (5 yıl, €21.860) • Medicine & Dental Science (Special Band: IB 40 / A*A*A)"
+    ],
+    "requiredExams": [
+      "Türk lise diploması yalnız onaylı okullardan (%80–90) veya IFP Foundation; ABD SAT 1250–1400 / ACT 27–32 rotası",
+      "HPAT yalnız EU/CAO; LNAT aranmaz • Tıp/Diş Special Band Türk/SAT kabul etmez!",
+      "Band B: IELTS 6.5/6.0 / TOEFL yeni 4.5 (alt 4.0) / DET 120 • Band C: IELTS 7.0/6.5"
+    ],
+    "deadlineNote": "my.tcd.ie (€55): Tıp/Diş/Psych/Drama 1 Şub 2027 • Genel: 31 May • Burs: 15 Haz",
+    "sourceNote": "Resmî tcd.ie (41/41 canlı HTTP 200 URL, QS 2026 #75 / Nursing #10 / English #19) doğrulandı.",
+    "rules": {
+      "minGpa": 80,
+      "budgetGate": "moderate"
+    },
+    "advantages": [
+      "QS 2026 #75 (İrlanda #1, AB içi %100 İngilizce); 2 yıl mezuniyet sonrası çalışma izni ve LNAT'sız Hukuk.",
+      "İngiltere'ye kıyasla daha makul harç bandı (€21.2k–€30.5k) ve Global Excellence / E3 bursları (€2k–€5k)."
+    ],
+    "risks": [
+      "Tıp ve Diş Special Band'da Türk diploması ve ABD SAT/ACT kabul edilmez (IB 40 / A*A*A şart).",
+      "Mimarlık / Endüstriyel Ürün Tasarımı lisansı yoktur; onaylı Türk lise listesi kamuya açık değildir."
+    ],
+    "bridgeActions": [
+      "TCD'ye uygunluk için L11'de SAT 1300+/AP veya okulunuzun onaylı listede olduğunu study@tcd.ie ile teyit edin.",
+      "Psikoloji/Drama/Tıp için 1 Şubat, diğer bölümler için 31 Mayıs my.tcd.ie takvimini takip edin."
+    ]
+  },
+  {
+    "id": "comm_eu_heidelberg_de",
+    "dossierId": "eu_heidelberg",
+    "region": "EU",
+    "country": "Almanya",
+    "university": "Heidelberg University",
+    "program": "Tıp / Diş / Ecz. / Mol. Biotech / Hukuk / Psikoloji / Fizik / Beşeri (DE)",
+    "qsRankLabel": "QS Med #34 • Bio #28",
+    "qsRankNumeric": 80,
+    "title": "Heidelberg — BW €3.000/yıl, Doğrudan heiCO, DSH-3 & TestAS (%49)",
+    "degreeDuration": "3–6 Yıl • Almanca (DSH-2/3)",
+    "tuitionBand": "low_scholarship",
+    "tuitionLabel": "AB-dışı €1.500/dönem + €189,80 katkı (€3.379,60/yıl; %5 muafiyet) • Sperrkonto €992/ay",
+    "instructionLanguage": "DE_FR_NL",
+    "relevantTrackIds": [
+      "medicine_health",
+      "molbio_compbio",
+      "law_ir_politics",
+      "psychology_cogsci",
+      "econ_business_finance",
+      "cs_software_modeling",
+      "humanities_arts_media"
+    ],
+    "examplePrograms": [
+      "Medizin (HD & MA), Zahnmedizin, Pharmazie, Psychologie, Rechtswissenschaft (başvuruda DSH-3!)",
+      "Molecular Biotechnology, Biosciences, Biochemistry, Physics & Astronomy (#43), Informatik",
+      "Economics (VWL), Political Science, Classics (#8), Philosophy (#31), Archaeology (#29)"
+    ],
+    "requiredExams": [
+      "Türk MEB diploması + 4 yıllık YKS yerleşimi → doğrudan heiCO portalı (uni-assist/hochschulstart değil!)",
+      "Başvuru anında (15 Tem): Tıp/Diş/Ecz./Psikoloji/Hukuk DSH-3 (telc C1 yok!) + %49 TestAS (Türkiye Region 2)",
+      "Diğer lisanslar DSH-2 • AP yalnız ABD lise diplomasında geçerli"
+    ],
+    "deadlineNote": "WiSe (Tıp/Diş/Ecz./Psikoloji/Hukuk): 15 Temmuz • SoSe: 15 Ocak • Studienkolleg: 30 Haz",
+    "sourceNote": "Resmî uni-heidelberg.de (38 URL, Senato tüzükleri, QS Subject 2026) doğrulandı. Genel QS 2026 UNVERIFIED.",
+    "rules": {
+      "requiresYks": true
+    },
+    "advantages": [
+      "QS Subject 2026 Classics #8, Bio #28, Medicine #34, Physics #43, Law #49; uni-assist yerine doğrudan heiCO.",
+      "Hans-Peter Wild Talent Bursu (€1.000/ay MINT) ve %5 kurumsal harç muafiyeti kotası."
+    ],
+    "risks": [
+      "Tıp/Diş/Ecz./Psikoloji/Hukuk için başvuru anında (15 Tem) DSH-3 şartı çok yüksektir (telc C1 Hochschule geçmez).",
+      "Çekirdek mühendislik, mimarlık, ürün tasarımı, BWL ve lisans Biyomedikal Müh. yoktur; tam EN lisans yoktur."
+    ],
+    "bridgeActions": [
+      "Yüksek rekabetli bölümler için DSH-3 / TestDaF (2×4+2×5) / Goethe C2 ve TestAS MINT/Medicine hazırlığını L12 öncesi planlayın.",
+      "YKS 4 yıllık yerleşimini ilgili alana hizalayın ve €1.500/dönem BW harcını bütçeye dahil edin."
+    ]
   }
 ];
 

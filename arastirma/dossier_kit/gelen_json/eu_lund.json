@@ -1,0 +1,450 @@
+{
+  "id": "eu_lund",
+  "university_name": "Lund University",
+  "country": "İsveç",
+  "region": "EU",
+  "official_domain": "lunduniversity.lu.se",
+  "academic_year_checked": "2027-2028 akademik yılı (Güz 2027 girişi; 2026 Migrationsverket ve TOEFL yeni ölçek güncellemeleriyle)",
+  "qs_2026_overall": "#72 dünya (QS World University Rankings 2026 — resmî LU duyuru özetine göre İsveç #1); QS World University Rankings 2027: #71 dünya (İsveç'in en yüksek sıralamalı üniversitesi); QS World University Rankings: Sustainability 2027: #1 dünya (lund-university-rankings sayfasında doğrudan doğrulandı)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (resmî LU özetlerine göre): Geography dünya ilk 30; çok sayıda fen bilimleri (Science) alanı dünya ilk 100. THE ve U.S. News genel sıralamalarında da İsveç'in en üst sıradaki kapsamlı üniversitesidir. (Ayrıntılı tablo lund-university-rankings sayfasında dinamik yüklendiği için kesin tüm alt sıralamalar verification_gaps bölümünde işaretlenmiştir.)",
+  "programs": [
+    {
+      "field_category": "econ_business_finance",
+      "name": "International Business (BSc)",
+      "ucas_or_program_code": "EGIBU",
+      "degree_type": "BSc (180 ECTS)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Lund University School of Economics and Management (LUSEM) — Lund kampüsü; Güz 2027 dönemi: 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı: Genel şartlar + English 6 / English level 2 + Mathematics 3b veya 3c / Mathematics further level 1b veya 1c (polinom, rasyonel, üstel, logaritmik fonksiyonlar ve türev bilgisi) + Social Studies 1b veya 1a1+1a2 / Social Studies level 1b veya level 1a2",
+        "Seçim kriteri (1. uluslararası tur, 15 Ocak 2027 son tarih): Tamamen lise diploması genel not ortalamasına (GPA) göre sıralama — mülakat veya ek sınav yok",
+        "Lise son sınıf öğrencileri koşullu kabul ALAMAZ; mezuniyet ve final transkript 1 Şubat belge son tarihine kadar hazır olmalıdır",
+        "AB-dışı 2027/28 harç: ilk dönem SEK 65,000 (~SEK 130,000/yıl; tam 3 yıl program SEK 390,000). DİKKAT: Lund University Global Scholarship (LUGS) bu lisans programına AÇIK DEĞİLDİR"
+      ],
+      "official_program_url": "https://www.lunduniversity.lu.se/study/international-business-bachelors-programme-EGIBU"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economy and Society (BSc)",
+      "ucas_or_program_code": "EGESO",
+      "degree_type": "BSc (180 ECTS)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "LUSEM — Lund kampüsü; ekonomi tarihi, iktisat ve sosyal bilimleri birleştiren disiplinlerarası program; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı: Genel şartlar + English 6 / English level 2 + Mathematics 3b veya 3c / Mathematics further level 1b veya 1c + Social Studies 1b veya 1a1+1a2 / Social Studies level 1b veya level 1a2",
+        "Seçim kriteri (1. uluslararası tur, 15 Ocak 2027): Yalnız lise diploması genel not ortalaması (GPA)",
+        "AB-dışı 2027/28 harç: ilk dönem SEK 65,000 (~SEK 130,000/yıl; tam program SEK 390,000). DİKKAT: LUGS bursu bu lisans programına AÇIK DEĞİLDİR"
+      ],
+      "official_program_url": "https://www.lunduniversity.lu.se/study/economy-and-society-bachelors-programme-EGESO"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Development Studies (Bachelor of Science)",
+      "ucas_or_program_code": "SGUTV",
+      "degree_type": "BSc (180 ECTS)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Social Sciences — Lund kampüsü; küresel kalkınma, siyaset, ekonomi ve sürdürülebilirlik odağı; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı: Genel şartlar (İsveç Matematik 1a/1b/1c dahil) + English 6 / English level 2 + Social Studies 1b veya 1a1+1a2 / Social Studies level 1b veya level 1a2 (ileri matematik şartı yok!)",
+        "Seçim kriteri (1. uluslararası tur, 15 Ocak 2027): Yalnız lise diploması genel not ortalaması (GPA)",
+        "AB-dışı 2027/28 harç: ilk dönem SEK 62,500 (~SEK 125,000/yıl; tam program SEK 375,000). LUND UNIVERSITY GLOBAL SCHOLARSHIP (LUGS) KAPSAMINDAKİ 4 LİSANSTAN BİRİDİR"
+      ],
+      "official_program_url": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedicine (Bachelor's Programme)",
+      "ucas_or_program_code": "MGBIM",
+      "degree_type": "BSc (180 ECTS)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Medicine — Lund kampüsü; moleküler tıp ve insan hastalığı mekanizmaları (hekimlik/MD değil, araştırma odaklı biyomedikal bilim derecesidir); Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı: Genel şartlar + Biology 2 / Biology level 2 + Chemistry 2 / Chemistry level 2 + Mathematics 4 (eski Math D) / Mathematics further level 2",
+        "Koşullu kabul YOK: Final lise diploması ve transkript 1 Şubat son tarihine kadar teslim edilmelidir; son sınıf öğrencileri mezuniyet sonrası bir sonraki döngüde başvurmalıdır",
+        "AB-dışı 2027/28 harç: ilk dönem SEK 102,500 (~SEK 205,000/yıl; tam program SEK 615,000). DİKKAT: LUGS bursu bu lisans programına AÇIK DEĞİLDİR"
+      ],
+      "official_program_url": "https://www.lunduniversity.lu.se/study/biomedicine-bachelors-programme-MGBIM"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Mathematics (Bachelor's Programme)",
+      "ucas_or_program_code": "NGNAT-ENMA",
+      "degree_type": "BSc (180 ECTS)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Science — Lund kampüsü; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı: Genel şartlar + Mathematics 4 (eski Math D) / Mathematics further level 2 (ABD/AP eşdeğerlik tablosunda AP Calculus AB veya BC min 3/5)",
+        "Seçim kriteri (1. uluslararası tur, 15 Ocak 2027): Yalnız lise diploması genel not ortalaması (GPA)",
+        "AB-dışı 2027/28 harç: ilk dönem SEK 92,500 (~SEK 185,000/yıl; tam program SEK 555,000). LUGS BURSUNA UYGUN 4 LİSANSTAN BİRİDİR"
+      ],
+      "official_program_url": "https://www.lunduniversity.lu.se/study/sciences-mathematics-NGNAT-ENMA"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physics (Bachelor's Programme)",
+      "ucas_or_program_code": "NGNAT-ENFY",
+      "degree_type": "BSc (180 ECTS)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Science — Lund kampüsü; Güz 2027: 26 Ağustos 2027 – 2 Haziran 2030",
+        "Özel giriş şartı: Genel şartlar + Physics 2 / Physics level 2 + Chemistry 1 / Chemistry level 1 + Mathematics 4 (eski Math D) / Mathematics further level 2",
+        "Seçim kriteri (1. uluslararası tur, 15 Ocak 2027): Yalnız lise diploması genel not ortalaması (GPA)",
+        "AB-dışı 2027/28 harç: ilk dönem SEK 92,500 (~SEK 185,000/yıl; tam program SEK 555,000). LUGS BURSUNA UYGUN 4 LİSANSTAN BİRİDİR"
+      ],
+      "official_program_url": "https://www.lunduniversity.lu.se/study/sciences-physics-NGNAT-ENFY"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physical Geography and Ecosystem Science (Bachelor's Programme)",
+      "ucas_or_program_code": "NGNAT-INES",
+      "degree_type": "BSc (180 ECTS)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Science — Lund kampüsü; QS Subject 2026 Geography ilk 30 ve Sustainability #1 profiliyle uyumlu; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı (Rota A): Biology 1 + Physics 1a (veya 1b1+1b2) + Chemistry 1 + Mathematics 4 / Mathematics further level 2",
+        "Özel giriş şartı (Rota B): Mathematics 4 / Mathematics further level 2 + Biology 2, Physics 2 ve Chemistry 2 derslerinden en az İKİSİ",
+        "AB-dışı 2027/28 harç: ilk dönem SEK 92,500 (~SEK 185,000/yıl; tam program SEK 555,000). LUGS BURSUNA UYGUN 4 LİSANSTAN BİRİDİR"
+      ],
+      "official_program_url": "https://www.lunduniversity.lu.se/study/sciences-physical-geography-and-ecosystem-science-NGNAT-INES"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Fine Arts (Bachelor's Programme)",
+      "ucas_or_program_code": "KGFKO",
+      "degree_type": "BFA (180 ECTS)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Malmö Art Academy (Konsthögskolan i Malmö) — Malmö kampüsü; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+        "KRİTİK BAŞVURU FARKI: 15 Ocak yerine 20 Ocak – 1 Mart 2027 arasında (öncelikle Antagning.se üzerinden yerel/ulusal turda) açılır! Resmî sayfa zaman kısıtı nedeniyle AB-dışı adaylara bu turu tavsiye etmez (oturum izni süresi riski)",
+        "Özel şart & seçim: Genel giriş şartları + Work sample (portfolyo) + giriş sınavı ve mülakat",
+        "AB-dışı 2027/28 harç: ilk dönem SEK 102,500 (~SEK 205,000/yıl; tam program SEK 615,000). LUGS için özel koşullar geçerlidir (burs varsa e-posta ile bildirilir)"
+      ],
+      "official_program_url": "https://www.lunduniversity.lu.se/study/fine-arts-bachelors-programme-KGFKO"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Music, Performance Programme in Folk and World Music",
+      "ucas_or_program_code": "KGMUS-FOVÄ",
+      "degree_type": "BA/BMus (180 ECTS)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Malmö Academy of Music (Musikhögskolan i Malmö) — Malmö kampüsü; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı ve seçim: Genel şartlar + School of Music giriş sınavı ve canlı/kayıtlı performans seçmesi (audition); başvuru son tarihi 15 Ocak 2027",
+        "AB-dışı 2027/28 harç: ilk dönem SEK 97,500 (~SEK 195,000/yıl; tam program SEK 585,000). LUGS için özel koşullar geçerlidir"
+      ],
+      "official_program_url": "https://www.lunduniversity.lu.se/study/music-folk-and-world-music-bachelors-programme-KGMUS-FOV%C3%84"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Music, Individual Programme",
+      "ucas_or_program_code": "KGMUS-INST",
+      "degree_type": "BA/BMus (180 ECTS)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Malmö Academy of Music — Malmö kampüsü; öğrencinin bireysel müzikal uzmanlaşma tasarlayabildiği icra programı; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+        "Özel giriş şartı ve seçim: Genel şartlar + School of Music giriş sınavı ve seçme (audition); başvuru son tarihi 15 Ocak 2027",
+        "AB-dışı 2027/28 harç: ilk dönem SEK 97,500 (~SEK 195,000/yıl; tam program SEK 585,000). LUGS için özel koşullar geçerlidir"
+      ],
+      "official_program_url": "https://www.lunduniversity.lu.se/study/music-individual-programme-bachelors-programme-KGMUS-INST"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science and Engineering (Civilingenjörsutbildning i datateknik — İSVEÇÇE)",
+      "ucas_or_program_code": "TADAT",
+      "degree_type": "Civilingenjör (5 yıl bütünleşik)",
+      "duration_years": 5,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "LTH (Faculty of Engineering) — eğitim dili İSVEÇÇE! Lund'da İngilizce BSc Computer Science veya Yazılım Mühendisliği YOKTUR",
+        "İleri düzey İsveççe yeterliği (TISUS / Svenska 3) ve İsveç lise fen/matematik denkliği gerektirir (uluslararası adaylar için İngilizce yüksek lisans rotası uygundur)"
+      ],
+      "official_program_url": "https://www.lu.se/studera/civilingenjorsutbildning-i-datateknik-TADAT"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture (Arkitektutbildning — İSVEÇÇE)",
+      "ucas_or_program_code": "TAARK",
+      "degree_type": "Arkitektexamen (5 yıl bütünleşik)",
+      "duration_years": 5,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "LTH (Faculty of Engineering) — eğitim dili İSVEÇÇE! Lund'da İngilizce BSc Architecture veya Industrial Design lisansı yoktur",
+        "İsveççe yeterliği (TISUS / Svenska 3) ve LTH mimarlık yetenek/çizim değerlendirmesi gerektirir"
+      ],
+      "official_program_url": "https://www.lu.se/studera/arkitektutbildning-TAARK"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine (Läkarprogrammet — İSVEÇÇE)",
+      "ucas_or_program_code": null,
+      "degree_type": "Läkarexamen (6 yıl bütünleşik)",
+      "duration_years": 6,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Medicine — eğitim dili İSVEÇÇE (İngilizce Tıp lisansı Lund'da YOKTUR; İngilizce tek tıp fakültesi lisansı araştırma odaklı BSc Biomedicine'dir)",
+        "İsveççe (TISUS / Svenska 3) ve İsveç lise Matematik 4 + Biyoloji 2 + Fizik 2 + Kimya 2 denkliği gerekir"
+      ],
+      "official_program_url": "https://www.lu.se/studera/hitta-utbildning"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law (Juristprogrammet — İSVEÇÇE)",
+      "ucas_or_program_code": null,
+      "degree_type": "Juristexamen (4,5 yıl bütünleşik)",
+      "duration_years": 4.5,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Law — eğitim dili İSVEÇÇE (İngilizce LLB Lund'da YOKTUR; hukuk/siyaset alanında tek İngilizce lisans Development Studies'tir)",
+        "İsveççe (TISUS / Svenska 3) gerektirir"
+      ],
+      "official_program_url": "https://www.lu.se/studera/hitta-utbildning"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology (Psykologprogrammet — İSVEÇÇE)",
+      "ucas_or_program_code": null,
+      "degree_type": "Psykologexamen (5 yıl bütünleşik)",
+      "duration_years": 5,
+      "language": "İsveççe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Faculty of Social Sciences — eğitim dili İSVEÇÇE (İngilizce BSc Psychology Lund'da YOKTUR)",
+        "İsveççe (TISUS / Svenska 3) gerektirir"
+      ],
+      "official_program_url": "https://www.lu.se/studera/hitta-utbildning"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes_after_graduation_no_conditional",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "none_if_specific_subjects_met",
+    "minimum_gpa_percent": "UNVERIFIED (Sabit taban % barajı yayımlanmamıştır; 1. uluslararası turda seçim tamamen lise diploması GPA sıralamasıyla rekabetçi biçimde yapılır)",
+    "details": "Resmî University Admissions Sweden Türkiye sayfasına göre Türk Lise Diploması (Lise/Lisesi Diploması, Devlet Lise Diploması, Anadolu Lisesi Diploması, Devlet Teknik Lise Diploması, Devlet Meslek Lise Diploması) + final transkript GENEL giriş şartını karşılar; YKS zorunluluğu belirtilmemiştir. 31 Aralık 2009 sonrası mezunlar için genel giriş kapsamında İsveç Matematik 1a/1b/1c dengi zorunludur. ÇOK KRİTİK KURAL: İsveç lisans başvurularında lise son sınıf öğrencilerine 'koşullu kabul' (conditional admission) VERİLMEZ! Adayın 1 Şubat belge son tarihine kadar liseden mezun olup final diploması ile final transkriptini yüklemiş olması gerekir (yani Haziran ayında mezun olan bir 12. sınıf öğrencisi pratikte mezuniyetinden sonraki ilk 15 Ocak uluslararası turuna başvurabilir). Önceki üniversite transkriptleri lise diplomasının yerine geçmez ancak özel ders şartlarını (ör. Matematik 3b/4) tamamlamaya yardımcı olabilir. Not: Türkiye'nin resmî country-instructions sayfası Türk lise derslerinin Mathematics 3b/3c/4 ile kesin birebir eşlemesini tablo hâlinde yayımlamaz; değerlendirme dosya bazında UHR/University Admissions tarafından yapılır."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_supplement_for_specific_subjects",
+    "min_ap_count": "Türkiye diploması için sabit zorunlu AP sayısı yok (eksik özel ders şartı varsa ilgili AP dersi destekleyici kanıt olarak sunulur)",
+    "min_ap_scores": "3/5 (ABD diploma tablosundaki resmî College Board AP eşdeğerlik alt sınırı; Türkiye lise diploması sayfasında sabit AP puan barajı yayımlanmamıştır)",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "İngilizce BSc CS/Yazılım yoktur (TADAT İsveççe); Matematik 4 + Fizik 2 dengi gerekir"
+      ],
+      "core_engineering": [
+        "İngilizce çekirdek mühendislik lisansı yoktur (LTH İsveççe)"
+      ],
+      "design_3d_modeling": [
+        "İngilizce mimarlık veya endüstriyel tasarım lisansı yoktur (TAARK İsveççe)"
+      ],
+      "biomedical_bioeng": [
+        "Biomedicine (EN): İsveç Biyoloji 2 + Kimya 2 + Matematik 4 dengi (ABD AP tablosu eşdeğerleri: AP Biology, AP Chemistry + önceki yıllar biyoloji/kimya, AP Calculus AB veya BC min 3/5)"
+      ],
+      "molecular_compbio": [
+        "Mathematics (EN): Matematik 4 dengi (AP Calculus AB veya BC min 3/5)",
+        "Physics (EN): Fizik 2 + Kimya 1 + Matematik 4 dengi (AP Physics 2 veya Physics 1+C:E&M veya C:E&M+C:Mech; AP Chemistry; AP Calculus AB/BC min 3/5)",
+        "Physical Geography & Ecosystem Science (EN): Rota A (Bio 1 + Phys 1a + Chem 1 + Math 4) veya Rota B (Math 4 + Bio 2/Phys 2/Chem 2'den en az 2'si)"
+      ],
+      "medicine_health": [
+        "İngilizce Tıp (Läkarprogrammet) yoktur (İsveççe)"
+      ],
+      "econ_business_finance": [
+        "International Business & Economy and Society (EN): Matematik 3b veya 3c (AP Pre-calculus/Calculus AB/BC) + Social Studies 1b dengi (AP Calculus BC/AB doğrudan Matematik 4'ü de aşar)"
+      ],
+      "law_ir_politics": [
+        "Development Studies (EN): İleri matematik/AP zorunluluğu yok (genel Matematik 1 + Social Studies 1b dengi); Hukuk (Juristprogrammet) İsveççe"
+      ],
+      "psychology_cogsci": [
+        "İngilizce Psikoloji lisansı yoktur (Psykologprogrammet İsveççe)"
+      ],
+      "humanities_arts_media": [
+        "Fine Arts / Music (EN): Özel AP şartı yok (portfolyo / müzik seçme sınavı belirleyicidir)"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "Özel olarak dışlanan AP dersi listesi yayımlanmamıştır; ancak yalnız ilgili İsveç dersine (Matematik, Fizik, Kimya, Biyoloji, Tarih, Sosyal Bilimler, Modern Dil) birebir denk gelen AP sınavları (min 3/5) özel giriş şartı eşlemesinde kullanılır"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "University Admissions Sweden resmî ABD lise diploması tablosu (Güz 2026 ve sonrası, diploma 2024+) College Board AP sınavları için min 3/5 puanla İsveç ders denkliğini açıkça tanımlar: AP Pre-calculus → Matematik 3b (nivå 1b); AP Calculus AB veya BC → Matematik 4 (nivå 2); AP Physics 2 (veya Physics 1 + Physics C: E&M veya Physics C: E&M + Mechanics) → Fizik 2; AP Chemistry → Kimya 1 (önceki yıllar biyoloji+kimya ile birlikte → Kimya 2); AP Biology → Biyoloji 2; AP Comparative Government & Politics → Samhällskunskap 2. Türk lise diploması sahipleri için AP'nin 1. sınıf kredi muafiyeti (credit transfer) sağlaması genel bir hak olmayıp ancak kabul sonrası ilgili fakülte incelemesine tabidir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Lund University'nin 7 akademik İngilizce lisans programında (International Business, Economy & Society, Development Studies, Biomedicine, Mathematics, Physics, Physical Geography) SAT/ACT istenmez ve kullanılmaz; 1. uluslararası turda seçim tamamen lise diploması GPA sıralamasıyla yapılır.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Malmö Art Academy — Work Sample + Admission Exam & Interview",
+        "modules_or_topics": "Sanatsal portfolyo (work sample), giriş sınavı ve mülakat",
+        "test_dates": "Başvuru penceresi 20 Ocak – 1 Mart 2027 (khm.lu.se/en/; Antagning.se üzerinden — AB-dışı için önerilmez)",
+        "applies_to_programs": "BFA Fine Arts (KGFKO)"
+      },
+      {
+        "exam_name": "Malmö Academy of Music — Audition / Entrance Test",
+        "modules_or_topics": "İcra ve müzikal yeterlik seçme sınavı",
+        "test_dates": "Son başvuru 15 Ocak 2027; seçme takvimi Malmö Academy of Music tarafından duyurulur",
+        "applies_to_programs": "Music — Folk and World Music (KGMUS-FOVÄ) ve Music — Individual Programme (KGMUS-INST)"
+      }
+    ],
+    "interview_required": "7 akademik İngilizce lisans programında mülakat yoktur. Yalnız Malmö Art Academy BFA Fine Arts (KGFKO) programında mülakat ve giriş sınavı vardır; Müzik programlarında seçme (audition) uygulanır."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Genel lisans şartı: English 6 / English level 2 (2025 İsveç yeni ders adı). Resmî University Admissions Sweden eşikleri: (1) IELTS Academic (Academic, Online, UKVI Academic, One Skill Retake kabul; General Training/Indicator RED): genel 6.5, hiçbir alt bölüm 5.5 altı olamaz. (2) TOEFL iBT (iBT, Home Edition, Paper Edition kabul; ITP/MyBest/Essentials/Examinee Score Record RED) — YENİ 1–6 ÖLÇEĞİ (21 Ocak 2026 ve sonrası sınavlar): toplam 4.5 (1–6), hiçbir alt bölüm 4.0 altı olamaz! ESKİ 0–120 ÖLÇEĞİ (20 Ocak 2026 ve öncesi): toplam 90, Writing en az 20/30. (3) Pearson PTE Academic / Online: 62 (Writing 61). (4) Cambridge English: C1 Advanced (CAE) min 180 (First Certificate / FCE kabul edilmez). (5) University of Michigan: ECPE (ECCE kabul edilmez). [Not: English 7 / level 3 isteyen nadir programlarda IELTS 7.0/6.0, TOEFL yeni 5.0/4.5, eski 100/W20, PTE 68/W61, Cambridge C2 200.]",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "10 İngilizce lisans programı için İsveççe şartı yoktur. Ancak Tıp (Läkarprogrammet), Hukuk (Juristprogrammet), Psikoloji (Psykologprogrammet), Mimarlık (TAARK), Endüstriyel Tasarım ve LTH Bilgisayar/Mühendislik (TADAT vb.) programlarının tamamı İsveççe öğretimlidir ve ileri İsveççe yeterliği (TISUS / Svenska 3) gerektirir.",
+    "notes": "Resmî University Admissions Sweden Türkiye sayfasında açıkça: 'Upper secondary studies completed in this country do not meet the English requirement for studies in Sweden. Even if you studied English at your upper secondary school, it is not enough to give you eligibility in regard to English.' Bu nedenle İngilizce eğitim veren özel Türk liselerinden mezuniyet muafiyet SAĞLAMAZ; onaylı uluslararası sınav (IELTS/TOEFL/Cambridge/PTE) 1 Şubat belge son tarihine kadar yüklenmeli ve çevrimiçi doğrulanabilir olmalıdır. Not: lunduniversity.lu.se genel sayfası hâlâ eski TOEFL 90/W20 metnini göstermektedir; 21 Ocak 2026 sonrası yeni 1–6 ölçeği eşiği (4.5 / alt 4.0) doğrudan merkezi universityadmissions.se üzerinden teyit edilmiştir."
+  },
+  "application_process": {
+    "portal": "Ulusal merkezî portal: University Admissions in Sweden (universityadmissions.se). Başvuru başına değil dönem başına tek seferlik SEK 900 başvuru ücreti (AB-dışı). Lisans için en fazla 8 program (1 ana tercih + en fazla 7 yedek) seçilip öncelik sırasına konur; kabul yalnızca en yüksek yerleşilebilen 1 programa gelir (alt tercihler otomatik silinir!). Burs başvurusu için ayrı Lund University burs portalı (LUGS) kullanılır.",
+    "deadlines": [
+      { "round": "Güz 2027 — 1. Uluslararası Tur Açılış", "date": "16 Ekim 2026", "note": "AB-dışı ve vize/oturum izni gerektiren adaylar için tek güvenli tur" },
+      { "round": "Güz 2027 — Son Başvuru ve Tercih Sıralama", "date": "15 Ocak 2027", "note": "Tercih sıralaması bu tarihten sonra değiştirilemez! LUGS bursu için Lund programı 1. sırada olmalıdır" },
+      { "round": "Güz 2027 — Ücret ve Belge Son Tarihi", "date": "1 Şubat 2027", "note": "SEK 900 başvuru ücreti, mezuniyet diploması, final transkript, pasaport ve İngilizce sınav skorunun ulaşması gerekir" },
+      { "round": "Fine Arts (KGFKO — Malmö Art Academy) Özel Penceresi", "date": "20 Ocak – 1 Mart 2027", "note": "Antagning.se üzerinden yerel tur; AB-dışı adaylara oturum izni zaman kısıtı nedeniyle önerilmez" },
+      { "round": "Lund University Global Scholarship (LUGS)", "date": "Şubat başı (yıllık pencere)", "note": "15 Ocak sonrası universityadmissions.se başvurusu ve SEK 900 ücreti tamamlanınca ayrı portalda açılır; max 600 kelimelik motivasyon mektubu gerekir" },
+      { "round": "Güz 2027 — Kabul Sonuçları (Lisans)", "date": "8 Nisan 2027", "note": "Yüksek lisans sonuçları: 1 Nisan 2027" },
+      { "round": "İlk Dönem Harç Ödeme Son Tarihi", "date": "20 Mayıs 2027", "note": "Ödenmezse kabul düşer; ödeme sonrası Lund doğrudan Migrationsverket'e bildirim yapar (LU Accommodation garantisi için de zamanında ödeme şart!)" },
+      { "round": "2. Ulusal Tur (AB-dışı için ÖNERİLMEZ)", "date": "15 Mart – 15 Nisan 2027 (belge 21 Haz, sonuç 9 Tem)", "note": "Çoğu İngilizce program kapalıdır; oturum izni yetişmez" },
+      { "round": "Güz 2027 Ders Başlangıcı", "date": "30 Ağustos 2027 (Physics: 26 Ağustos 2027)", "note": "3 yıllık program bitişi Haziran 2030" }
+    ],
+    "reference_letters_count": "Standart lisans programları için tavsiye mektubu İSTENMEZ.",
+    "essays_or_personal_statement": "7 akademik İngilizce lisans programında motivasyon mektubu istenmez (seçim tamamen GPA). İstisna: Lund University Global Scholarship (LUGS) için ayrı en fazla 600 kelimelik 'Scholarship Motivation Letter' zorunludur.",
+    "portfolio_or_maker_supplement": "Yalnız Fine Arts (KGFKO): work sample (portfolyo) + giriş sınavı ve mülakat. Müzik programları (KGMUS-FOVÄ, KGMUS-INST): seçme/audition. Diğer 7 akademik programda yoktur.",
+    "required_documents_checklist": [
+      "universityadmissions.se çevrimiçi başvuru kaydı ve tercih sıralaması (15 Ocak 2027'ye kadar; burs için Lund 1. sırada!)",
+      "SEK 900 (~€80) iade edilmeyen başvuru ücreti makbuzu (1 Şubat 2027'ye kadar; AB/EEA/İsviçre muaf)",
+      "Geçerli pasaport kimlik ve fotoğraf sayfası taraması (tüm belgelerde ad-soyad ve doğum tarihi birebir aynı olmalı!)",
+      "Türk MEB Lise Diploması (mezuniyet tamamlanmış olmalı — son sınıflara koşullu kabul YOK!)",
+      "Lise final transkripti (orijinal Türkçe + okul İngilizce düzenlemiyorsa yeminli/kaşeli resmî İngilizce veya İsveççe çeviri)",
+      "Varsa College Board AP resmi skor raporu (özellikle Matematik 3b/4, Fizik 2, Kimya 1/2, Biyoloji 2 denkliğini desteklemek için) ve okul ders içerikleri/müfredatı",
+      "Sınav sonucuyla İngilizce 6 / level 2 kanıtı (IELTS Academic 6.5/5.5; TOEFL iBT yeni 4.5/4.0 veya eski 90/W20; PTE 62/W61; Cambridge C1 180) — çevrimiçi doğrulanabilir olmalı",
+      "Fine Arts için portfolyo (work sample); Müzik için seçme/audition kaydı/katılımı",
+      "Kabul sonrası: 20 Mayıs'a kadar ilk dönem harç ödemesi + LU Accommodation sırasına zamanında kayıt + Migrationsverket çevrimiçi oturum izni başvurusu (SEK 1,500 yetişkin ücreti, banka geçim kanıtı, biyometri/pasaport doğrulama)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/28 resmî Lund program sayfaları (dönem başına peşin ödenir; 1 yıl = 2 dönem): Development Studies (SGUTV): SEK 125,000/yıl (dönem SEK 62,500; 3 yıl toplam SEK 375,000); International Business (EGIBU) & Economy and Society (EGESO): SEK 130,000/yıl (dönem SEK 65,000; 3 yıl toplam SEK 390,000); Mathematics (NGNAT-ENMA), Physics (NGNAT-ENFY), Physical Geography & Ecosystem Science (NGNAT-INES): SEK 185,000/yıl (dönem SEK 92,500; 3 yıl toplam SEK 555,000); Music (KGMUS-FOVÄ & KGMUS-INST): SEK 195,000/yıl (dönem SEK 97,500; 3 yıl toplam SEK 585,000); Biomedicine (MGBIM) & Fine Arts (KGFKO): SEK 205,000/yıl (dönem SEK 102,500; 3 yıl toplam SEK 615,000).",
+    "annual_tuition_eu": "SEK 0 (EU/EEA ve İsviçre vatandaşları için başvuru ücreti ve öğrenim ücreti tamamen ücretsizdir; vatandaşlık kanıtı 1 Şubat'a kadar yüklenir).",
+    "estimated_annual_living_cost": "Lund University resmî aylık öğrenci bütçesi: ~SEK 9,000–12,000/ay (yemek ~SEK 3,000 + konaklama SEK 4,000–8,000 + ders materyali SEK 400–1,000 + diğer ~SEK 1,500). KONUT AVANTAJI: AB-dışı harç ödeyen öğrenciler LU Accommodation'dan (965 oda, 11 bölge) programın standart süresi boyunca KONUT GARANTİSİ alır! Koşullar: başvuru döneminde sıraya girmek, harcı son tarihten önce ödemek, verilen tek ilk teklifi kabul etmek ve kesintisiz sözleşme sürdürmek (kira: dönem başına SEK 26,000–54,000 — elektrik, su, ısınma, mobilya dahil; ayrıca depozito + tek seferlik temizlik ücreti). Alternatifler: AF Bostäder (~6.000 oda/daire) ve BoPoolen.nu.",
+    "visa_blocked_account_or_proof": "İsveç Göçmenlik Bürosu (Migrationsverket) resmî geçim şartı (2026 başvuruları): en az SEK 10,656/ay (2025: SEK 10,584/ay) — yıllık (~10–12 ay) toplam oturum izni süresi boyunca banka/burs/sponsor kanıtı gerekir! Ücretsiz yurt/yemek belgelendirilirse 2026'da konut için SEK 4,736/ay, yemek için SEK 2,960/ay indirim yapılabilir. Eşlik eden eş/partner: +SEK 4,440/ay; çocuk: +SEK 2,664/ay. Oturum izni ücreti: yetişkin SEK 1,500 (18 yaş altı SEK 750); güncel karar süresi (vakaların %75'i): 3 ay. YENİ 2026 ÇALIŞMA SINIRI: 11 Haziran 2026 ve sonrasında verilen lisans/yüksek lisans oturum izinlerinde öğrenciler haftada EN FAZLA 15 SAAT çalışabilir (aşım hâlinde izin iptal edilebilir!).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Lund University Global Scholarship (LUGS)",
+        "coverage": "Yalnız öğrenim ücretinin %25–%100 arası kısmi veya tam karşılanması (toplam yıllık bütçe ~SEK 26 milyon / €2,3M). Yaşam masrafları DAHİL DEĞİLDİR; öğrenci Migrationsverket geçim şartını bağımsız kanıtlamak zorundadır.",
+        "criteria": "AB/EEA/İsviçre dışı vatandaş, yüksek akademik başarı, Lund programının universityadmissions.se'de 1. TERCİH olması, SEK 900 ücretin ödenmiş olması + max 600 kelimelik motivasyon mektubu. KRİTİK LİSANS KISITI: Yalnız 4 İngilizce lisans uygundur — Development Studies, Mathematics, Physics, Physical Geography! (Biomedicine, International Business, Economy & Society UYGUN DEĞİLDİR! Fine Arts ve Müzik için özel koşullar/e-posta bildirimi geçerlidir.)",
+        "deadline": "Yıllık Şubat başı (15 Ocak ana başvurusu sonrası açılır)"
+      },
+      {
+        "name": "Swedish Institute (SI) Scholarships for Global Professionals",
+        "coverage": "Tam harç + yaşam giderleri",
+        "criteria": "Yalnız YÜKSEK LİSANS (Master's) öğrencileri içindir; lisans öğrencileri başvuramaz.",
+        "deadline": "Master döngüsü (lisans dışı)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Lund'da Bilgisayar Bilimi/Yazılım, Çekirdek Mühendislik (LTH), Mimarlık/Endüstriyel Tasarım, Tıp, Hukuk ve Psikoloji lisansları İsveççe olduğundan uluslararası İngilizce adaylar için en güçlü rota şudur: Lund'da İngilizce BSc Mathematics, Physics, Physical Geography, Biomedicine, International Business, Economy & Society veya Development Studies (ya da başka bir ülkede ilgili lisans) tamamlayıp ardından Lund'un 130+ İngilizce yüksek lisans programına (Master's) geçmek (bu aşamada hem LUGS hem SI burs havuzu çok daha geniştir).",
+  "fit_by_field": {
+    "cs_software": "İngilizce BSc Computer Science veya Yazılım Mühendisliği YOKTUR (LTH TADAT İsveççe!). En yakın İngilizce temel bilim rotası BSc Mathematics veya BSc Physics (SEK 185,000/yıl; LUGS uygun) olup ardından MSc CS/AI/Data Science köprüsü kurulabilir.",
+    "core_engineering": "Lund Faculty of Engineering (LTH) lisans programları (Civilingenjör) İSVEÇÇE'dir; İngilizce çekirdek mühendislik lisansı yoktur.",
+    "design_3d_modeling": "Mimarlık (TAARK) ve Endüstriyel Tasarım lisansları İSVEÇÇE'dir; İngilizce tek görsel/sanatsal lisans Malmö Art Academy'deki BFA Fine Arts (KGFKO)'tır (ancak başvuru penceresi 20 Ocak–1 Mart olup AB-dışı için önerilmemektedir).",
+    "biomedical_bioeng": "Klasik Biyomühendislik (Bioengineering) İngilizce lisansı yoktur (LTH İsveççe); ancak Faculty of Medicine altında İngilizce BSc Biomedicine (MGBIM, SEK 205,000/yıl) güçlü bir araştırma lisansıdır (Biyoloji 2 + Kimya 2 + Matematik 4 şart; LUGS dışı!).",
+    "molecular_compbio": "Lund'un en güçlü İngilizce STEM grubu: BSc Mathematics (NGNAT-ENMA), BSc Physics (NGNAT-ENFY) ve BSc Physical Geography & Ecosystem Science (NGNAT-INES — QS Geography ilk 30!). Tümü SEK 185,000/yıl ve tamamı LUGS bursuna UYGUNDUR!",
+    "medicine_health": "Klasik Tıp (Läkarprogrammet, 6 yıl) İSVEÇÇE'dir; İngilizce Tıp lisansı Lund'da yoktur (yalnız araştırma odaklı BSc Biomedicine İngilizcedir).",
+    "econ_business_finance": "Güçlü LUSEM ikilisi: BSc International Business (EGIBU) ve BSc Economy and Society (EGESO) — ikisi de SEK 130,000/yıl (AB/Avrupa'daki üst 100 okullara göre çok rekabetçi!), Matematik 3b/3c şartlı; ancak ikisi de LUGS bursuna uygun değildir.",
+    "law_ir_politics": "Klasik Hukuk (Juristprogrammet, 4,5 yıl) İSVEÇÇE'dir; İngilizce LLB yoktur. Siyaset/küresel kalkınma/politika için BSc Development Studies (SGUTV, SEK 125,000/yıl) ileri matematik şartı aramayan ve LUGS bursuna uygun güçlü bir seçenektir.",
+    "psychology_cogsci": "Psikoloji (Psykologprogrammet, 5 yıl) İSVEÇÇE'dir; İngilizce BSc Psychology Lund'da yoktur.",
+    "humanities_arts_media": "Malmö'de 3 İngilizce sanat/müzik lisansı mevcuttur: BFA Fine Arts (KGFKO, SEK 205,000/yıl — 20 Oca–1 Mar penceresi AB-dışı için riskli!) ve Malmö Academy of Music'te 2 Müzik lisansı (Folk & World Music, Individual Programme; SEK 195,000/yıl, audition/seçmeli)."
+  },
+  "general_notes": {
+    "advantages": [
+      "İsveç'in #1 kapsamlı araştırma üniversitesi: QS 2026 #72, QS 2027 #71, QS Sustainability 2027 #1 dünya!",
+      "1. uluslararası turda (15 Ocak 2027) seçim şeffaf ve öngörülebilir: 7 akademik İngilizce lisansta mülakat/essay/SAT yok, tamamen lise diploması GPA sıralaması",
+      "AB-dışı harç ödeyen öğrencilere LU Accommodation tarafından programın standart süresi boyunca KONUT GARANTİSİ verilir (Hollanda/İrlanda konut krizine kıyasla büyük avantaj!)",
+      "Çok makul AB-dışı harçlar: Development Studies SEK 125,000/yıl, LUSEM İşletme/Ekonomi SEK 130,000/yıl, Fen (Mat/Fiz/Coğrafya) SEK 185,000/yıl, Biomedicine SEK 205,000/yıl",
+      "4 İngilizce lisansta (Development Studies, Mathematics, Physics, Physical Geography) %25–%100 harç kapsamlı Lund University Global Scholarship (LUGS) imkânı var",
+      "EU/EEA/İsviçre çifte vatandaşları için SEK 0 başvuru ve öğrenim ücreti"
+    ],
+    "risks_and_traps": [
+      "LİSE SON SINIF KOŞULLU KABUL YASAĞI (EN BÜYÜK TUZAK): İsveç lisanslarında lise son sınıf öğrencilerine koşullu kabul VERİLMEZ! 1 Şubat belge son tarihine kadar mezuniyet diploması ve final transkript şarttır (Haziran mezunu bir aday doğrudan aynı yıl Eylül'e yetişemez; mezuniyet sonrası 15 Ocak döngüsüne başvurmalıdır!)",
+      "DAR İNGİLİZCE LİSANS YELPAZESİ: Yalnız 10 İngilizce lisans vardır. CS/Yazılım, Çekirdek Mühendislik (LTH), Mimarlık/Tasarım, Tıp, Hukuk ve Psikoloji lisanslarının TAMAMI İSVEÇÇE'dir!",
+      "LUGS BURS KISITI: International Business, Economy & Society ve Biomedicine lisansları LUGS bursuna UYGUN DEĞİLDİR (yalnız Development Studies, Mathematics, Physics, Physical Geography uygundur!)",
+      "FINE ARTS (KGFKO) AB-DIŞI RİSKİ: 20 Ocak – 1 Mart yerel turunda açılır; resmî sayfa oturum izni süresi nedeniyle AB-dışı adaylara önermemektedir",
+      "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liselerinden mezuniyet English 6 muafiyeti sağlamaz (IELTS 6.5/5.5 veya yeni TOEFL 4.5/4.0 gerekir)",
+      "YENİ 2026 ÇALIŞMA SAATİ SINIRI: 11 Haziran 2026 sonrası verilen öğrenci oturum izinlerinde haftada en fazla 15 saat çalışma sınırı getirildi (aşımı izin iptali riski doğurur!)",
+      "TÜRKIYE-MATEMATİK 3b/4 EŞLEME BELİRSİZLİĞİ: Resmî Türkiye sayfasında sabit ders-seviye eşleme tablosu yayımlanmadığından, Mathematics 4 / Biology 2 / Chemistry 2 / Physics 2 şartlarının Türk müfredatıyla karşılanıp karşılanmadığı AP veya ders içeriğiyle desteklenmelidir"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Lund hedefleyen adaylar için L11–L12 stratejisi: (1) Öncelikle zamanlama gerçeğini planlayın: İsveç 1. uluslararası turu lise son sınıf öğrencilerine koşullu kabul VERMEDİĞİNDEN, Haziran'da mezun olan bir öğrenci L12'de değil, mezuniyet sonrası (gap year) 15 Ocak turunda başvurabilir; bu yıl AP skorlarını tamamlamak, final GPA'yı maksimize etmek ve güçlü bir dil skoru almak için idealdir. (2) 7 akademik İngilizce lisansta seçim %100 lise GPA üzerinden yapıldığı için L9–L12 not ortalaması kritik önemdedir. (3) Özel ders eşlemesinde riske girmemek için: LUSEM (International Business / Economy & Society — Matematik 3b/3c) için AP Calculus AB veya BC (ya da AP Pre-calculus); Mathematics (Matematik 4) için AP Calculus AB/BC; Physics (Fizik 2 + Kimya 1 + Matematik 4) için AP Physics 2/C + AP Chemistry + AP Calculus AB/BC; Biomedicine (Biyoloji 2 + Kimya 2 + Matematik 4) için AP Biology + AP Chemistry + AP Calculus AB/BC alın (resmî ABD tablosunda AP alt sınırı 3/5'tir). (4) CS, Mühendislik, Mimarlık, Tıp, Hukuk veya Psikoloji hedefliyorsanız bu lisansların Lund'da İsveççe olduğunu unutmayın; Lund'u ya İngilizce Fen/Ekonomi/Kalkınma lisansı + Master köprüsü için ya da doğrudan Yüksek Lisans hedefi için listeleyin. (5) İngilizce muafiyeti olmadığından IELTS Academic (hedef 6.5/5.5+) veya TOEFL iBT (yeni ölçek 4.5/4.0+) sınavını 1 Şubat öncesi tamamlayın; LUGS bursu (yalnız Dev. Studies/Math/Physics/Phys. Geography) düşünüyorsanız universityadmissions.se'de Lund'u mutlaka 1. TERCİH olarak işaretleyin."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 (#72), QS 2027 (#71) ve QS Subject 2026 (Geography ilk 30; fen alanları ilk 100) rakamları resmî lunduniversity.lu.se arama/duyuru özetlerinden alınmıştır; lund-university-rankings sayfasındaki genel sıralama tablosu statik HTML'de doğrudan yüklenmediği (yalnız QS Sustainability 2027 #1 statik metinde doğrulandı) için ilgili alt sıralama listesi eksiksiz doğrulanamamıştır.",
+    "Resmî universityadmissions.se Türkiye lisans sayfasında (country-instructions/turkey) Türk Lise Diploması derslerinin İsveç özel ders şartlarıyla (Mathematics 3b/3c/4, Biology 2, Chemistry 2, Physics 2) birebir resmî eşleme tablosu yayımlanmamaktadır; AP eşdeğerlik tablosu yalnız ABD diploması sayfasından doğrudan doğrulanmıştır.",
+    "AP Seminar ve AP Research (AP Capstone) sınavlarının University Admissions Sweden tarafından özel ders eşdeğerliğinde veya genel kredi değerlendirmesinde sayılıp sayılmadığı incelenen resmî sayfalarda açıkça belirtilmemiştir.",
+    "İsveç 1. uluslararası turda Türk Lise Diploması için kesin minimum GPA yüzdesi veya son kabul taban notları Lund University tarafından resmî olarak yayımlanmamaktadır.",
+    "2027 yılı başvuruları için Migrationsverket aylık geçim şartı henüz yayımlanmamıştır; dosyadaki SEK 10,656/ay tutarı resmî 2026 başvuru kuralıdır (2027'de fiyat taban endeksine göre güncellenebilir).",
+    "Malmö Academy of Music (KGMUS-FOVÄ ve KGMUS-INST) ile Malmö Art Academy (KGFKO) programları için kesin 2027 seçme/audition/portfolyo teslim tarihleri ve varsa özel LUGS burs kotası ilgili fakülte duyurularından ayrıca teyit edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/bachelors-degree-studies",
+    "https://www.lunduniversity.lu.se/study/biomedicine-bachelors-programme-MGBIM",
+    "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV",
+    "https://www.lunduniversity.lu.se/study/economy-and-society-bachelors-programme-EGESO",
+    "https://www.lunduniversity.lu.se/study/fine-arts-bachelors-programme-KGFKO",
+    "https://www.lunduniversity.lu.se/study/international-business-bachelors-programme-EGIBU",
+    "https://www.lunduniversity.lu.se/study/sciences-mathematics-NGNAT-ENMA",
+    "https://www.lunduniversity.lu.se/study/music-folk-and-world-music-bachelors-programme-KGMUS-FOV%C3%84",
+    "https://www.lunduniversity.lu.se/study/music-individual-programme-bachelors-programme-KGMUS-INST",
+    "https://www.lunduniversity.lu.se/study/sciences-physical-geography-and-ecosystem-science-NGNAT-INES",
+    "https://www.lunduniversity.lu.se/study/sciences-physics-NGNAT-ENFY",
+    "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/masters-degree-studies",
+    "https://www.lunduniversity.lu.se/about-university/university-glance/facts-and-figures",
+    "https://www.lunduniversity.lu.se/about-university/university-glance/lund-university-rankings",
+    "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/application-checklist",
+    "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/application-fee",
+    "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/documentation",
+    "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/ranking-your-choices",
+    "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/tuition-fees",
+    "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/residence-permit-and-next-steps",
+    "https://www.lunduniversity.lu.se/study/admission-degree-studies/entry-requirements/english-requirements",
+    "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards",
+    "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+    "https://www.lunduniversity.lu.se/student-life/before-you-arrive/money-and-living-costs",
+    "https://www.lunduniversity.lu.se/student-life/housing",
+    "https://www.luaccommodation.lu.se/students/apply/queue/housing-guarantee",
+    "https://www.luaccommodation.lu.se/students",
+    "https://www.khm.lu.se/en/",
+    "https://www.mhm.lu.se/en/education/performance-programmes-music",
+    "https://www.lu.se/studera/hitta-utbildning",
+    "https://www.lu.se/studera/arkitektutbildning-TAARK",
+    "https://www.lu.se/studera/civilingenjorsutbildning-i-datateknik-TADAT",
+    "https://www.lth.se/english/",
+    "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+    "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/turkey/",
+    "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/united-states-of-america/",
+    "https://www.universityadmissions.se/en/entry-requirements/bachelors-requirements/",
+    "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+    "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/who-is-required-to-pay-fees/",
+    "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+  ],
+  "verified_date": "2026-12-21"
+}

@@ -35881,6 +35881,1900 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://cvec.etudiant.gouv.fr/"
     ],
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "eu_lund",
+    "university_name": "Lund University",
+    "country": "İsveç",
+    "region": "EU",
+    "official_domain": "lunduniversity.lu.se",
+    "academic_year_checked": "2027-2028 akademik yılı (Güz 2027 girişi; 2026 Migrationsverket ve TOEFL yeni ölçek güncellemeleriyle)",
+    "qs_2026_overall": "#72 dünya (QS World University Rankings 2026 — resmî LU duyuru özetine göre İsveç #1); QS World University Rankings 2027: #71 dünya (İsveç'in en yüksek sıralamalı üniversitesi); QS World University Rankings: Sustainability 2027: #1 dünya (lund-university-rankings sayfasında doğrudan doğrulandı)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (resmî LU özetlerine göre): Geography dünya ilk 30; çok sayıda fen bilimleri (Science) alanı dünya ilk 100. THE ve U.S. News genel sıralamalarında da İsveç'in en üst sıradaki kapsamlı üniversitesidir. (Ayrıntılı tablo lund-university-rankings sayfasında dinamik yüklendiği için kesin tüm alt sıralamalar verification_gaps bölümünde işaretlenmiştir.)",
+    "programs": [
+      {
+        "field_category": "econ_business_finance",
+        "name": "International Business (BSc)",
+        "ucas_or_program_code": "EGIBU",
+        "degree_type": "BSc (180 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Lund University School of Economics and Management (LUSEM) — Lund kampüsü; Güz 2027 dönemi: 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı: Genel şartlar + English 6 / English level 2 + Mathematics 3b veya 3c / Mathematics further level 1b veya 1c (polinom, rasyonel, üstel, logaritmik fonksiyonlar ve türev bilgisi) + Social Studies 1b veya 1a1+1a2 / Social Studies level 1b veya level 1a2",
+          "Seçim kriteri (1. uluslararası tur, 15 Ocak 2027 son tarih): Tamamen lise diploması genel not ortalamasına (GPA) göre sıralama — mülakat veya ek sınav yok",
+          "Lise son sınıf öğrencileri koşullu kabul ALAMAZ; mezuniyet ve final transkript 1 Şubat belge son tarihine kadar hazır olmalıdır",
+          "AB-dışı 2027/28 harç: ilk dönem SEK 65,000 (~SEK 130,000/yıl; tam 3 yıl program SEK 390,000). DİKKAT: Lund University Global Scholarship (LUGS) bu lisans programına AÇIK DEĞİLDİR"
+        ],
+        "official_program_url": "https://www.lunduniversity.lu.se/study/international-business-bachelors-programme-EGIBU"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economy and Society (BSc)",
+        "ucas_or_program_code": "EGESO",
+        "degree_type": "BSc (180 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "LUSEM — Lund kampüsü; ekonomi tarihi, iktisat ve sosyal bilimleri birleştiren disiplinlerarası program; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı: Genel şartlar + English 6 / English level 2 + Mathematics 3b veya 3c / Mathematics further level 1b veya 1c + Social Studies 1b veya 1a1+1a2 / Social Studies level 1b veya level 1a2",
+          "Seçim kriteri (1. uluslararası tur, 15 Ocak 2027): Yalnız lise diploması genel not ortalaması (GPA)",
+          "AB-dışı 2027/28 harç: ilk dönem SEK 65,000 (~SEK 130,000/yıl; tam program SEK 390,000). DİKKAT: LUGS bursu bu lisans programına AÇIK DEĞİLDİR"
+        ],
+        "official_program_url": "https://www.lunduniversity.lu.se/study/economy-and-society-bachelors-programme-EGESO"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Development Studies (Bachelor of Science)",
+        "ucas_or_program_code": "SGUTV",
+        "degree_type": "BSc (180 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Faculty of Social Sciences — Lund kampüsü; küresel kalkınma, siyaset, ekonomi ve sürdürülebilirlik odağı; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı: Genel şartlar (İsveç Matematik 1a/1b/1c dahil) + English 6 / English level 2 + Social Studies 1b veya 1a1+1a2 / Social Studies level 1b veya level 1a2 (ileri matematik şartı yok!)",
+          "Seçim kriteri (1. uluslararası tur, 15 Ocak 2027): Yalnız lise diploması genel not ortalaması (GPA)",
+          "AB-dışı 2027/28 harç: ilk dönem SEK 62,500 (~SEK 125,000/yıl; tam program SEK 375,000). LUND UNIVERSITY GLOBAL SCHOLARSHIP (LUGS) KAPSAMINDAKİ 4 LİSANSTAN BİRİDİR"
+        ],
+        "official_program_url": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedicine (Bachelor's Programme)",
+        "ucas_or_program_code": "MGBIM",
+        "degree_type": "BSc (180 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Faculty of Medicine — Lund kampüsü; moleküler tıp ve insan hastalığı mekanizmaları (hekimlik/MD değil, araştırma odaklı biyomedikal bilim derecesidir); Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı: Genel şartlar + Biology 2 / Biology level 2 + Chemistry 2 / Chemistry level 2 + Mathematics 4 (eski Math D) / Mathematics further level 2",
+          "Koşullu kabul YOK: Final lise diploması ve transkript 1 Şubat son tarihine kadar teslim edilmelidir; son sınıf öğrencileri mezuniyet sonrası bir sonraki döngüde başvurmalıdır",
+          "AB-dışı 2027/28 harç: ilk dönem SEK 102,500 (~SEK 205,000/yıl; tam program SEK 615,000). DİKKAT: LUGS bursu bu lisans programına AÇIK DEĞİLDİR"
+        ],
+        "official_program_url": "https://www.lunduniversity.lu.se/study/biomedicine-bachelors-programme-MGBIM"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Mathematics (Bachelor's Programme)",
+        "ucas_or_program_code": "NGNAT-ENMA",
+        "degree_type": "BSc (180 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Faculty of Science — Lund kampüsü; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı: Genel şartlar + Mathematics 4 (eski Math D) / Mathematics further level 2 (ABD/AP eşdeğerlik tablosunda AP Calculus AB veya BC min 3/5)",
+          "Seçim kriteri (1. uluslararası tur, 15 Ocak 2027): Yalnız lise diploması genel not ortalaması (GPA)",
+          "AB-dışı 2027/28 harç: ilk dönem SEK 92,500 (~SEK 185,000/yıl; tam program SEK 555,000). LUGS BURSUNA UYGUN 4 LİSANSTAN BİRİDİR"
+        ],
+        "official_program_url": "https://www.lunduniversity.lu.se/study/sciences-mathematics-NGNAT-ENMA"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Physics (Bachelor's Programme)",
+        "ucas_or_program_code": "NGNAT-ENFY",
+        "degree_type": "BSc (180 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Faculty of Science — Lund kampüsü; Güz 2027: 26 Ağustos 2027 – 2 Haziran 2030",
+          "Özel giriş şartı: Genel şartlar + Physics 2 / Physics level 2 + Chemistry 1 / Chemistry level 1 + Mathematics 4 (eski Math D) / Mathematics further level 2",
+          "Seçim kriteri (1. uluslararası tur, 15 Ocak 2027): Yalnız lise diploması genel not ortalaması (GPA)",
+          "AB-dışı 2027/28 harç: ilk dönem SEK 92,500 (~SEK 185,000/yıl; tam program SEK 555,000). LUGS BURSUNA UYGUN 4 LİSANSTAN BİRİDİR"
+        ],
+        "official_program_url": "https://www.lunduniversity.lu.se/study/sciences-physics-NGNAT-ENFY"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Physical Geography and Ecosystem Science (Bachelor's Programme)",
+        "ucas_or_program_code": "NGNAT-INES",
+        "degree_type": "BSc (180 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Faculty of Science — Lund kampüsü; QS Subject 2026 Geography ilk 30 ve Sustainability #1 profiliyle uyumlu; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı (Rota A): Biology 1 + Physics 1a (veya 1b1+1b2) + Chemistry 1 + Mathematics 4 / Mathematics further level 2",
+          "Özel giriş şartı (Rota B): Mathematics 4 / Mathematics further level 2 + Biology 2, Physics 2 ve Chemistry 2 derslerinden en az İKİSİ",
+          "AB-dışı 2027/28 harç: ilk dönem SEK 92,500 (~SEK 185,000/yıl; tam program SEK 555,000). LUGS BURSUNA UYGUN 4 LİSANSTAN BİRİDİR"
+        ],
+        "official_program_url": "https://www.lunduniversity.lu.se/study/sciences-physical-geography-and-ecosystem-science-NGNAT-INES"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Fine Arts (Bachelor's Programme)",
+        "ucas_or_program_code": "KGFKO",
+        "degree_type": "BFA (180 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Malmö Art Academy (Konsthögskolan i Malmö) — Malmö kampüsü; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+          "KRİTİK BAŞVURU FARKI: 15 Ocak yerine 20 Ocak – 1 Mart 2027 arasında (öncelikle Antagning.se üzerinden yerel/ulusal turda) açılır! Resmî sayfa zaman kısıtı nedeniyle AB-dışı adaylara bu turu tavsiye etmez (oturum izni süresi riski)",
+          "Özel şart & seçim: Genel giriş şartları + Work sample (portfolyo) + giriş sınavı ve mülakat",
+          "AB-dışı 2027/28 harç: ilk dönem SEK 102,500 (~SEK 205,000/yıl; tam program SEK 615,000). LUGS için özel koşullar geçerlidir (burs varsa e-posta ile bildirilir)"
+        ],
+        "official_program_url": "https://www.lunduniversity.lu.se/study/fine-arts-bachelors-programme-KGFKO"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Music, Performance Programme in Folk and World Music",
+        "ucas_or_program_code": "KGMUS-FOVÄ",
+        "degree_type": "BA/BMus (180 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Malmö Academy of Music (Musikhögskolan i Malmö) — Malmö kampüsü; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı ve seçim: Genel şartlar + School of Music giriş sınavı ve canlı/kayıtlı performans seçmesi (audition); başvuru son tarihi 15 Ocak 2027",
+          "AB-dışı 2027/28 harç: ilk dönem SEK 97,500 (~SEK 195,000/yıl; tam program SEK 585,000). LUGS için özel koşullar geçerlidir"
+        ],
+        "official_program_url": "https://www.lunduniversity.lu.se/study/music-folk-and-world-music-bachelors-programme-KGMUS-FOV%C3%84"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Music, Individual Programme",
+        "ucas_or_program_code": "KGMUS-INST",
+        "degree_type": "BA/BMus (180 ECTS)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Malmö Academy of Music — Malmö kampüsü; öğrencinin bireysel müzikal uzmanlaşma tasarlayabildiği icra programı; Güz 2027: 30 Ağustos 2027 – 9 Haziran 2030",
+          "Özel giriş şartı ve seçim: Genel şartlar + School of Music giriş sınavı ve seçme (audition); başvuru son tarihi 15 Ocak 2027",
+          "AB-dışı 2027/28 harç: ilk dönem SEK 97,500 (~SEK 195,000/yıl; tam program SEK 585,000). LUGS için özel koşullar geçerlidir"
+        ],
+        "official_program_url": "https://www.lunduniversity.lu.se/study/music-individual-programme-bachelors-programme-KGMUS-INST"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science and Engineering (Civilingenjörsutbildning i datateknik — İSVEÇÇE)",
+        "ucas_or_program_code": "TADAT",
+        "degree_type": "Civilingenjör (5 yıl bütünleşik)",
+        "duration_years": 5,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "LTH (Faculty of Engineering) — eğitim dili İSVEÇÇE! Lund'da İngilizce BSc Computer Science veya Yazılım Mühendisliği YOKTUR",
+          "İleri düzey İsveççe yeterliği (TISUS / Svenska 3) ve İsveç lise fen/matematik denkliği gerektirir (uluslararası adaylar için İngilizce yüksek lisans rotası uygundur)"
+        ],
+        "official_program_url": "https://www.lu.se/studera/civilingenjorsutbildning-i-datateknik-TADAT"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Architecture (Arkitektutbildning — İSVEÇÇE)",
+        "ucas_or_program_code": "TAARK",
+        "degree_type": "Arkitektexamen (5 yıl bütünleşik)",
+        "duration_years": 5,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "LTH (Faculty of Engineering) — eğitim dili İSVEÇÇE! Lund'da İngilizce BSc Architecture veya Industrial Design lisansı yoktur",
+          "İsveççe yeterliği (TISUS / Svenska 3) ve LTH mimarlık yetenek/çizim değerlendirmesi gerektirir"
+        ],
+        "official_program_url": "https://www.lu.se/studera/arkitektutbildning-TAARK"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Medicine (Läkarprogrammet — İSVEÇÇE)",
+        "ucas_or_program_code": null,
+        "degree_type": "Läkarexamen (6 yıl bütünleşik)",
+        "duration_years": 6,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Faculty of Medicine — eğitim dili İSVEÇÇE (İngilizce Tıp lisansı Lund'da YOKTUR; İngilizce tek tıp fakültesi lisansı araştırma odaklı BSc Biomedicine'dir)",
+          "İsveççe (TISUS / Svenska 3) ve İsveç lise Matematik 4 + Biyoloji 2 + Fizik 2 + Kimya 2 denkliği gerekir"
+        ],
+        "official_program_url": "https://www.lu.se/studera/hitta-utbildning"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Law (Juristprogrammet — İSVEÇÇE)",
+        "ucas_or_program_code": null,
+        "degree_type": "Juristexamen (4,5 yıl bütünleşik)",
+        "duration_years": 4.5,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Faculty of Law — eğitim dili İSVEÇÇE (İngilizce LLB Lund'da YOKTUR; hukuk/siyaset alanında tek İngilizce lisans Development Studies'tir)",
+          "İsveççe (TISUS / Svenska 3) gerektirir"
+        ],
+        "official_program_url": "https://www.lu.se/studera/hitta-utbildning"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (Psykologprogrammet — İSVEÇÇE)",
+        "ucas_or_program_code": null,
+        "degree_type": "Psykologexamen (5 yıl bütünleşik)",
+        "duration_years": 5,
+        "language": "İsveççe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Faculty of Social Sciences — eğitim dili İSVEÇÇE (İngilizce BSc Psychology Lund'da YOKTUR)",
+          "İsveççe (TISUS / Svenska 3) gerektirir"
+        ],
+        "official_program_url": "https://www.lu.se/studera/hitta-utbildning"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes_after_graduation_no_conditional",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "none_if_specific_subjects_met",
+      "minimum_gpa_percent": "UNVERIFIED (Sabit taban % barajı yayımlanmamıştır; 1. uluslararası turda seçim tamamen lise diploması GPA sıralamasıyla rekabetçi biçimde yapılır)",
+      "details": "Resmî University Admissions Sweden Türkiye sayfasına göre Türk Lise Diploması (Lise/Lisesi Diploması, Devlet Lise Diploması, Anadolu Lisesi Diploması, Devlet Teknik Lise Diploması, Devlet Meslek Lise Diploması) + final transkript GENEL giriş şartını karşılar; YKS zorunluluğu belirtilmemiştir. 31 Aralık 2009 sonrası mezunlar için genel giriş kapsamında İsveç Matematik 1a/1b/1c dengi zorunludur. ÇOK KRİTİK KURAL: İsveç lisans başvurularında lise son sınıf öğrencilerine 'koşullu kabul' (conditional admission) VERİLMEZ! Adayın 1 Şubat belge son tarihine kadar liseden mezun olup final diploması ile final transkriptini yüklemiş olması gerekir (yani Haziran ayında mezun olan bir 12. sınıf öğrencisi pratikte mezuniyetinden sonraki ilk 15 Ocak uluslararası turuna başvurabilir). Önceki üniversite transkriptleri lise diplomasının yerine geçmez ancak özel ders şartlarını (ör. Matematik 3b/4) tamamlamaya yardımcı olabilir. Not: Türkiye'nin resmî country-instructions sayfası Türk lise derslerinin Mathematics 3b/3c/4 ile kesin birebir eşlemesini tablo hâlinde yayımlamaz; değerlendirme dosya bazında UHR/University Admissions tarafından yapılır."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_supplement_for_specific_subjects",
+      "min_ap_count": "Türkiye diploması için sabit zorunlu AP sayısı yok (eksik özel ders şartı varsa ilgili AP dersi destekleyici kanıt olarak sunulur)",
+      "min_ap_scores": "3/5 (ABD diploma tablosundaki resmî College Board AP eşdeğerlik alt sınırı; Türkiye lise diploması sayfasında sabit AP puan barajı yayımlanmamıştır)",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "İngilizce BSc CS/Yazılım yoktur (TADAT İsveççe); Matematik 4 + Fizik 2 dengi gerekir"
+        ],
+        "core_engineering": [
+          "İngilizce çekirdek mühendislik lisansı yoktur (LTH İsveççe)"
+        ],
+        "design_3d_modeling": [
+          "İngilizce mimarlık veya endüstriyel tasarım lisansı yoktur (TAARK İsveççe)"
+        ],
+        "biomedical_bioeng": [
+          "Biomedicine (EN): İsveç Biyoloji 2 + Kimya 2 + Matematik 4 dengi (ABD AP tablosu eşdeğerleri: AP Biology, AP Chemistry + önceki yıllar biyoloji/kimya, AP Calculus AB veya BC min 3/5)"
+        ],
+        "molecular_compbio": [
+          "Mathematics (EN): Matematik 4 dengi (AP Calculus AB veya BC min 3/5)",
+          "Physics (EN): Fizik 2 + Kimya 1 + Matematik 4 dengi (AP Physics 2 veya Physics 1+C:E&M veya C:E&M+C:Mech; AP Chemistry; AP Calculus AB/BC min 3/5)",
+          "Physical Geography & Ecosystem Science (EN): Rota A (Bio 1 + Phys 1a + Chem 1 + Math 4) veya Rota B (Math 4 + Bio 2/Phys 2/Chem 2'den en az 2'si)"
+        ],
+        "medicine_health": [
+          "İngilizce Tıp (Läkarprogrammet) yoktur (İsveççe)"
+        ],
+        "econ_business_finance": [
+          "International Business & Economy and Society (EN): Matematik 3b veya 3c (AP Pre-calculus/Calculus AB/BC) + Social Studies 1b dengi (AP Calculus BC/AB doğrudan Matematik 4'ü de aşar)"
+        ],
+        "law_ir_politics": [
+          "Development Studies (EN): İleri matematik/AP zorunluluğu yok (genel Matematik 1 + Social Studies 1b dengi); Hukuk (Juristprogrammet) İsveççe"
+        ],
+        "psychology_cogsci": [
+          "İngilizce Psikoloji lisansı yoktur (Psykologprogrammet İsveççe)"
+        ],
+        "humanities_arts_media": [
+          "Fine Arts / Music (EN): Özel AP şartı yok (portfolyo / müzik seçme sınavı belirleyicidir)"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "Özel olarak dışlanan AP dersi listesi yayımlanmamıştır; ancak yalnız ilgili İsveç dersine (Matematik, Fizik, Kimya, Biyoloji, Tarih, Sosyal Bilimler, Modern Dil) birebir denk gelen AP sınavları (min 3/5) özel giriş şartı eşlemesinde kullanılır"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "University Admissions Sweden resmî ABD lise diploması tablosu (Güz 2026 ve sonrası, diploma 2024+) College Board AP sınavları için min 3/5 puanla İsveç ders denkliğini açıkça tanımlar: AP Pre-calculus → Matematik 3b (nivå 1b); AP Calculus AB veya BC → Matematik 4 (nivå 2); AP Physics 2 (veya Physics 1 + Physics C: E&M veya Physics C: E&M + Mechanics) → Fizik 2; AP Chemistry → Kimya 1 (önceki yıllar biyoloji+kimya ile birlikte → Kimya 2); AP Biology → Biyoloji 2; AP Comparative Government & Politics → Samhällskunskap 2. Türk lise diploması sahipleri için AP'nin 1. sınıf kredi muafiyeti (credit transfer) sağlaması genel bir hak olmayıp ancak kabul sonrası ilgili fakülte incelemesine tabidir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "Lund University'nin 7 akademik İngilizce lisans programında (International Business, Economy & Society, Development Studies, Biomedicine, Mathematics, Physics, Physical Geography) SAT/ACT istenmez ve kullanılmaz; 1. uluslararası turda seçim tamamen lise diploması GPA sıralamasıyla yapılır.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Malmö Art Academy — Work Sample + Admission Exam & Interview",
+          "modules_or_topics": "Sanatsal portfolyo (work sample), giriş sınavı ve mülakat",
+          "test_dates": "Başvuru penceresi 20 Ocak – 1 Mart 2027 (khm.lu.se/en/; Antagning.se üzerinden — AB-dışı için önerilmez)",
+          "applies_to_programs": "BFA Fine Arts (KGFKO)"
+        },
+        {
+          "exam_name": "Malmö Academy of Music — Audition / Entrance Test",
+          "modules_or_topics": "İcra ve müzikal yeterlik seçme sınavı",
+          "test_dates": "Son başvuru 15 Ocak 2027; seçme takvimi Malmö Academy of Music tarafından duyurulur",
+          "applies_to_programs": "Music — Folk and World Music (KGMUS-FOVÄ) ve Music — Individual Programme (KGMUS-INST)"
+        }
+      ],
+      "interview_required": "7 akademik İngilizce lisans programında mülakat yoktur. Yalnız Malmö Art Academy BFA Fine Arts (KGFKO) programında mülakat ve giriş sınavı vardır; Müzik programlarında seçme (audition) uygulanır."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Genel lisans şartı: English 6 / English level 2 (2025 İsveç yeni ders adı). Resmî University Admissions Sweden eşikleri: (1) IELTS Academic (Academic, Online, UKVI Academic, One Skill Retake kabul; General Training/Indicator RED): genel 6.5, hiçbir alt bölüm 5.5 altı olamaz. (2) TOEFL iBT (iBT, Home Edition, Paper Edition kabul; ITP/MyBest/Essentials/Examinee Score Record RED) — YENİ 1–6 ÖLÇEĞİ (21 Ocak 2026 ve sonrası sınavlar): toplam 4.5 (1–6), hiçbir alt bölüm 4.0 altı olamaz! ESKİ 0–120 ÖLÇEĞİ (20 Ocak 2026 ve öncesi): toplam 90, Writing en az 20/30. (3) Pearson PTE Academic / Online: 62 (Writing 61). (4) Cambridge English: C1 Advanced (CAE) min 180 (First Certificate / FCE kabul edilmez). (5) University of Michigan: ECPE (ECCE kabul edilmez). [Not: English 7 / level 3 isteyen nadir programlarda IELTS 7.0/6.0, TOEFL yeni 5.0/4.5, eski 100/W20, PTE 68/W61, Cambridge C2 200.]",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "10 İngilizce lisans programı için İsveççe şartı yoktur. Ancak Tıp (Läkarprogrammet), Hukuk (Juristprogrammet), Psikoloji (Psykologprogrammet), Mimarlık (TAARK), Endüstriyel Tasarım ve LTH Bilgisayar/Mühendislik (TADAT vb.) programlarının tamamı İsveççe öğretimlidir ve ileri İsveççe yeterliği (TISUS / Svenska 3) gerektirir.",
+      "notes": "Resmî University Admissions Sweden Türkiye sayfasında açıkça: 'Upper secondary studies completed in this country do not meet the English requirement for studies in Sweden. Even if you studied English at your upper secondary school, it is not enough to give you eligibility in regard to English.' Bu nedenle İngilizce eğitim veren özel Türk liselerinden mezuniyet muafiyet SAĞLAMAZ; onaylı uluslararası sınav (IELTS/TOEFL/Cambridge/PTE) 1 Şubat belge son tarihine kadar yüklenmeli ve çevrimiçi doğrulanabilir olmalıdır. Not: lunduniversity.lu.se genel sayfası hâlâ eski TOEFL 90/W20 metnini göstermektedir; 21 Ocak 2026 sonrası yeni 1–6 ölçeği eşiği (4.5 / alt 4.0) doğrudan merkezi universityadmissions.se üzerinden teyit edilmiştir."
+    },
+    "application_process": {
+      "portal": "Ulusal merkezî portal: University Admissions in Sweden (universityadmissions.se). Başvuru başına değil dönem başına tek seferlik SEK 900 başvuru ücreti (AB-dışı). Lisans için en fazla 8 program (1 ana tercih + en fazla 7 yedek) seçilip öncelik sırasına konur; kabul yalnızca en yüksek yerleşilebilen 1 programa gelir (alt tercihler otomatik silinir!). Burs başvurusu için ayrı Lund University burs portalı (LUGS) kullanılır.",
+      "deadlines": [
+        {
+          "round": "Güz 2027 — 1. Uluslararası Tur Açılış",
+          "date": "16 Ekim 2026",
+          "note": "AB-dışı ve vize/oturum izni gerektiren adaylar için tek güvenli tur"
+        },
+        {
+          "round": "Güz 2027 — Son Başvuru ve Tercih Sıralama",
+          "date": "15 Ocak 2027",
+          "note": "Tercih sıralaması bu tarihten sonra değiştirilemez! LUGS bursu için Lund programı 1. sırada olmalıdır"
+        },
+        {
+          "round": "Güz 2027 — Ücret ve Belge Son Tarihi",
+          "date": "1 Şubat 2027",
+          "note": "SEK 900 başvuru ücreti, mezuniyet diploması, final transkript, pasaport ve İngilizce sınav skorunun ulaşması gerekir"
+        },
+        {
+          "round": "Fine Arts (KGFKO — Malmö Art Academy) Özel Penceresi",
+          "date": "20 Ocak – 1 Mart 2027",
+          "note": "Antagning.se üzerinden yerel tur; AB-dışı adaylara oturum izni zaman kısıtı nedeniyle önerilmez"
+        },
+        {
+          "round": "Lund University Global Scholarship (LUGS)",
+          "date": "Şubat başı (yıllık pencere)",
+          "note": "15 Ocak sonrası universityadmissions.se başvurusu ve SEK 900 ücreti tamamlanınca ayrı portalda açılır; max 600 kelimelik motivasyon mektubu gerekir"
+        },
+        {
+          "round": "Güz 2027 — Kabul Sonuçları (Lisans)",
+          "date": "8 Nisan 2027",
+          "note": "Yüksek lisans sonuçları: 1 Nisan 2027"
+        },
+        {
+          "round": "İlk Dönem Harç Ödeme Son Tarihi",
+          "date": "20 Mayıs 2027",
+          "note": "Ödenmezse kabul düşer; ödeme sonrası Lund doğrudan Migrationsverket'e bildirim yapar (LU Accommodation garantisi için de zamanında ödeme şart!)"
+        },
+        {
+          "round": "2. Ulusal Tur (AB-dışı için ÖNERİLMEZ)",
+          "date": "15 Mart – 15 Nisan 2027 (belge 21 Haz, sonuç 9 Tem)",
+          "note": "Çoğu İngilizce program kapalıdır; oturum izni yetişmez"
+        },
+        {
+          "round": "Güz 2027 Ders Başlangıcı",
+          "date": "30 Ağustos 2027 (Physics: 26 Ağustos 2027)",
+          "note": "3 yıllık program bitişi Haziran 2030"
+        }
+      ],
+      "reference_letters_count": "Standart lisans programları için tavsiye mektubu İSTENMEZ.",
+      "essays_or_personal_statement": "7 akademik İngilizce lisans programında motivasyon mektubu istenmez (seçim tamamen GPA). İstisna: Lund University Global Scholarship (LUGS) için ayrı en fazla 600 kelimelik 'Scholarship Motivation Letter' zorunludur.",
+      "portfolio_or_maker_supplement": "Yalnız Fine Arts (KGFKO): work sample (portfolyo) + giriş sınavı ve mülakat. Müzik programları (KGMUS-FOVÄ, KGMUS-INST): seçme/audition. Diğer 7 akademik programda yoktur.",
+      "required_documents_checklist": [
+        "universityadmissions.se çevrimiçi başvuru kaydı ve tercih sıralaması (15 Ocak 2027'ye kadar; burs için Lund 1. sırada!)",
+        "SEK 900 (~€80) iade edilmeyen başvuru ücreti makbuzu (1 Şubat 2027'ye kadar; AB/EEA/İsviçre muaf)",
+        "Geçerli pasaport kimlik ve fotoğraf sayfası taraması (tüm belgelerde ad-soyad ve doğum tarihi birebir aynı olmalı!)",
+        "Türk MEB Lise Diploması (mezuniyet tamamlanmış olmalı — son sınıflara koşullu kabul YOK!)",
+        "Lise final transkripti (orijinal Türkçe + okul İngilizce düzenlemiyorsa yeminli/kaşeli resmî İngilizce veya İsveççe çeviri)",
+        "Varsa College Board AP resmi skor raporu (özellikle Matematik 3b/4, Fizik 2, Kimya 1/2, Biyoloji 2 denkliğini desteklemek için) ve okul ders içerikleri/müfredatı",
+        "Sınav sonucuyla İngilizce 6 / level 2 kanıtı (IELTS Academic 6.5/5.5; TOEFL iBT yeni 4.5/4.0 veya eski 90/W20; PTE 62/W61; Cambridge C1 180) — çevrimiçi doğrulanabilir olmalı",
+        "Fine Arts için portfolyo (work sample); Müzik için seçme/audition kaydı/katılımı",
+        "Kabul sonrası: 20 Mayıs'a kadar ilk dönem harç ödemesi + LU Accommodation sırasına zamanında kayıt + Migrationsverket çevrimiçi oturum izni başvurusu (SEK 1,500 yetişkin ücreti, banka geçim kanıtı, biyometri/pasaport doğrulama)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2027/28 resmî Lund program sayfaları (dönem başına peşin ödenir; 1 yıl = 2 dönem): Development Studies (SGUTV): SEK 125,000/yıl (dönem SEK 62,500; 3 yıl toplam SEK 375,000); International Business (EGIBU) & Economy and Society (EGESO): SEK 130,000/yıl (dönem SEK 65,000; 3 yıl toplam SEK 390,000); Mathematics (NGNAT-ENMA), Physics (NGNAT-ENFY), Physical Geography & Ecosystem Science (NGNAT-INES): SEK 185,000/yıl (dönem SEK 92,500; 3 yıl toplam SEK 555,000); Music (KGMUS-FOVÄ & KGMUS-INST): SEK 195,000/yıl (dönem SEK 97,500; 3 yıl toplam SEK 585,000); Biomedicine (MGBIM) & Fine Arts (KGFKO): SEK 205,000/yıl (dönem SEK 102,500; 3 yıl toplam SEK 615,000).",
+      "annual_tuition_eu": "SEK 0 (EU/EEA ve İsviçre vatandaşları için başvuru ücreti ve öğrenim ücreti tamamen ücretsizdir; vatandaşlık kanıtı 1 Şubat'a kadar yüklenir).",
+      "estimated_annual_living_cost": "Lund University resmî aylık öğrenci bütçesi: ~SEK 9,000–12,000/ay (yemek ~SEK 3,000 + konaklama SEK 4,000–8,000 + ders materyali SEK 400–1,000 + diğer ~SEK 1,500). KONUT AVANTAJI: AB-dışı harç ödeyen öğrenciler LU Accommodation'dan (965 oda, 11 bölge) programın standart süresi boyunca KONUT GARANTİSİ alır! Koşullar: başvuru döneminde sıraya girmek, harcı son tarihten önce ödemek, verilen tek ilk teklifi kabul etmek ve kesintisiz sözleşme sürdürmek (kira: dönem başına SEK 26,000–54,000 — elektrik, su, ısınma, mobilya dahil; ayrıca depozito + tek seferlik temizlik ücreti). Alternatifler: AF Bostäder (~6.000 oda/daire) ve BoPoolen.nu.",
+      "visa_blocked_account_or_proof": "İsveç Göçmenlik Bürosu (Migrationsverket) resmî geçim şartı (2026 başvuruları): en az SEK 10,656/ay (2025: SEK 10,584/ay) — yıllık (~10–12 ay) toplam oturum izni süresi boyunca banka/burs/sponsor kanıtı gerekir! Ücretsiz yurt/yemek belgelendirilirse 2026'da konut için SEK 4,736/ay, yemek için SEK 2,960/ay indirim yapılabilir. Eşlik eden eş/partner: +SEK 4,440/ay; çocuk: +SEK 2,664/ay. Oturum izni ücreti: yetişkin SEK 1,500 (18 yaş altı SEK 750); güncel karar süresi (vakaların %75'i): 3 ay. YENİ 2026 ÇALIŞMA SINIRI: 11 Haziran 2026 ve sonrasında verilen lisans/yüksek lisans oturum izinlerinde öğrenciler haftada EN FAZLA 15 SAAT çalışabilir (aşım hâlinde izin iptal edilebilir!).",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Lund University Global Scholarship (LUGS)",
+          "coverage": "Yalnız öğrenim ücretinin %25–%100 arası kısmi veya tam karşılanması (toplam yıllık bütçe ~SEK 26 milyon / €2,3M). Yaşam masrafları DAHİL DEĞİLDİR; öğrenci Migrationsverket geçim şartını bağımsız kanıtlamak zorundadır.",
+          "criteria": "AB/EEA/İsviçre dışı vatandaş, yüksek akademik başarı, Lund programının universityadmissions.se'de 1. TERCİH olması, SEK 900 ücretin ödenmiş olması + max 600 kelimelik motivasyon mektubu. KRİTİK LİSANS KISITI: Yalnız 4 İngilizce lisans uygundur — Development Studies, Mathematics, Physics, Physical Geography! (Biomedicine, International Business, Economy & Society UYGUN DEĞİLDİR! Fine Arts ve Müzik için özel koşullar/e-posta bildirimi geçerlidir.)",
+          "deadline": "Yıllık Şubat başı (15 Ocak ana başvurusu sonrası açılır)"
+        },
+        {
+          "name": "Swedish Institute (SI) Scholarships for Global Professionals",
+          "coverage": "Tam harç + yaşam giderleri",
+          "criteria": "Yalnız YÜKSEK LİSANS (Master's) öğrencileri içindir; lisans öğrencileri başvuramaz.",
+          "deadline": "Master döngüsü (lisans dışı)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Lund'da Bilgisayar Bilimi/Yazılım, Çekirdek Mühendislik (LTH), Mimarlık/Endüstriyel Tasarım, Tıp, Hukuk ve Psikoloji lisansları İsveççe olduğundan uluslararası İngilizce adaylar için en güçlü rota şudur: Lund'da İngilizce BSc Mathematics, Physics, Physical Geography, Biomedicine, International Business, Economy & Society veya Development Studies (ya da başka bir ülkede ilgili lisans) tamamlayıp ardından Lund'un 130+ İngilizce yüksek lisans programına (Master's) geçmek (bu aşamada hem LUGS hem SI burs havuzu çok daha geniştir).",
+    "fit_by_field": {
+      "cs_software": "İngilizce BSc Computer Science veya Yazılım Mühendisliği YOKTUR (LTH TADAT İsveççe!). En yakın İngilizce temel bilim rotası BSc Mathematics veya BSc Physics (SEK 185,000/yıl; LUGS uygun) olup ardından MSc CS/AI/Data Science köprüsü kurulabilir.",
+      "core_engineering": "Lund Faculty of Engineering (LTH) lisans programları (Civilingenjör) İSVEÇÇE'dir; İngilizce çekirdek mühendislik lisansı yoktur.",
+      "design_3d_modeling": "Mimarlık (TAARK) ve Endüstriyel Tasarım lisansları İSVEÇÇE'dir; İngilizce tek görsel/sanatsal lisans Malmö Art Academy'deki BFA Fine Arts (KGFKO)'tır (ancak başvuru penceresi 20 Ocak–1 Mart olup AB-dışı için önerilmemektedir).",
+      "biomedical_bioeng": "Klasik Biyomühendislik (Bioengineering) İngilizce lisansı yoktur (LTH İsveççe); ancak Faculty of Medicine altında İngilizce BSc Biomedicine (MGBIM, SEK 205,000/yıl) güçlü bir araştırma lisansıdır (Biyoloji 2 + Kimya 2 + Matematik 4 şart; LUGS dışı!).",
+      "molecular_compbio": "Lund'un en güçlü İngilizce STEM grubu: BSc Mathematics (NGNAT-ENMA), BSc Physics (NGNAT-ENFY) ve BSc Physical Geography & Ecosystem Science (NGNAT-INES — QS Geography ilk 30!). Tümü SEK 185,000/yıl ve tamamı LUGS bursuna UYGUNDUR!",
+      "medicine_health": "Klasik Tıp (Läkarprogrammet, 6 yıl) İSVEÇÇE'dir; İngilizce Tıp lisansı Lund'da yoktur (yalnız araştırma odaklı BSc Biomedicine İngilizcedir).",
+      "econ_business_finance": "Güçlü LUSEM ikilisi: BSc International Business (EGIBU) ve BSc Economy and Society (EGESO) — ikisi de SEK 130,000/yıl (AB/Avrupa'daki üst 100 okullara göre çok rekabetçi!), Matematik 3b/3c şartlı; ancak ikisi de LUGS bursuna uygun değildir.",
+      "law_ir_politics": "Klasik Hukuk (Juristprogrammet, 4,5 yıl) İSVEÇÇE'dir; İngilizce LLB yoktur. Siyaset/küresel kalkınma/politika için BSc Development Studies (SGUTV, SEK 125,000/yıl) ileri matematik şartı aramayan ve LUGS bursuna uygun güçlü bir seçenektir.",
+      "psychology_cogsci": "Psikoloji (Psykologprogrammet, 5 yıl) İSVEÇÇE'dir; İngilizce BSc Psychology Lund'da yoktur.",
+      "humanities_arts_media": "Malmö'de 3 İngilizce sanat/müzik lisansı mevcuttur: BFA Fine Arts (KGFKO, SEK 205,000/yıl — 20 Oca–1 Mar penceresi AB-dışı için riskli!) ve Malmö Academy of Music'te 2 Müzik lisansı (Folk & World Music, Individual Programme; SEK 195,000/yıl, audition/seçmeli)."
+    },
+    "general_notes": {
+      "advantages": [
+        "İsveç'in #1 kapsamlı araştırma üniversitesi: QS 2026 #72, QS 2027 #71, QS Sustainability 2027 #1 dünya!",
+        "1. uluslararası turda (15 Ocak 2027) seçim şeffaf ve öngörülebilir: 7 akademik İngilizce lisansta mülakat/essay/SAT yok, tamamen lise diploması GPA sıralaması",
+        "AB-dışı harç ödeyen öğrencilere LU Accommodation tarafından programın standart süresi boyunca KONUT GARANTİSİ verilir (Hollanda/İrlanda konut krizine kıyasla büyük avantaj!)",
+        "Çok makul AB-dışı harçlar: Development Studies SEK 125,000/yıl, LUSEM İşletme/Ekonomi SEK 130,000/yıl, Fen (Mat/Fiz/Coğrafya) SEK 185,000/yıl, Biomedicine SEK 205,000/yıl",
+        "4 İngilizce lisansta (Development Studies, Mathematics, Physics, Physical Geography) %25–%100 harç kapsamlı Lund University Global Scholarship (LUGS) imkânı var",
+        "EU/EEA/İsviçre çifte vatandaşları için SEK 0 başvuru ve öğrenim ücreti"
+      ],
+      "risks_and_traps": [
+        "LİSE SON SINIF KOŞULLU KABUL YASAĞI (EN BÜYÜK TUZAK): İsveç lisanslarında lise son sınıf öğrencilerine koşullu kabul VERİLMEZ! 1 Şubat belge son tarihine kadar mezuniyet diploması ve final transkript şarttır (Haziran mezunu bir aday doğrudan aynı yıl Eylül'e yetişemez; mezuniyet sonrası 15 Ocak döngüsüne başvurmalıdır!)",
+        "DAR İNGİLİZCE LİSANS YELPAZESİ: Yalnız 10 İngilizce lisans vardır. CS/Yazılım, Çekirdek Mühendislik (LTH), Mimarlık/Tasarım, Tıp, Hukuk ve Psikoloji lisanslarının TAMAMI İSVEÇÇE'dir!",
+        "LUGS BURS KISITI: International Business, Economy & Society ve Biomedicine lisansları LUGS bursuna UYGUN DEĞİLDİR (yalnız Development Studies, Mathematics, Physics, Physical Geography uygundur!)",
+        "FINE ARTS (KGFKO) AB-DIŞI RİSKİ: 20 Ocak – 1 Mart yerel turunda açılır; resmî sayfa oturum izni süresi nedeniyle AB-dışı adaylara önermemektedir",
+        "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liselerinden mezuniyet English 6 muafiyeti sağlamaz (IELTS 6.5/5.5 veya yeni TOEFL 4.5/4.0 gerekir)",
+        "YENİ 2026 ÇALIŞMA SAATİ SINIRI: 11 Haziran 2026 sonrası verilen öğrenci oturum izinlerinde haftada en fazla 15 saat çalışma sınırı getirildi (aşımı izin iptali riski doğurur!)",
+        "TÜRKIYE-MATEMATİK 3b/4 EŞLEME BELİRSİZLİĞİ: Resmî Türkiye sayfasında sabit ders-seviye eşleme tablosu yayımlanmadığından, Mathematics 4 / Biology 2 / Chemistry 2 / Physics 2 şartlarının Türk müfredatıyla karşılanıp karşılanmadığı AP veya ders içeriğiyle desteklenmelidir"
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre Lund hedefleyen adaylar için L11–L12 stratejisi: (1) Öncelikle zamanlama gerçeğini planlayın: İsveç 1. uluslararası turu lise son sınıf öğrencilerine koşullu kabul VERMEDİĞİNDEN, Haziran'da mezun olan bir öğrenci L12'de değil, mezuniyet sonrası (gap year) 15 Ocak turunda başvurabilir; bu yıl AP skorlarını tamamlamak, final GPA'yı maksimize etmek ve güçlü bir dil skoru almak için idealdir. (2) 7 akademik İngilizce lisansta seçim %100 lise GPA üzerinden yapıldığı için L9–L12 not ortalaması kritik önemdedir. (3) Özel ders eşlemesinde riske girmemek için: LUSEM (International Business / Economy & Society — Matematik 3b/3c) için AP Calculus AB veya BC (ya da AP Pre-calculus); Mathematics (Matematik 4) için AP Calculus AB/BC; Physics (Fizik 2 + Kimya 1 + Matematik 4) için AP Physics 2/C + AP Chemistry + AP Calculus AB/BC; Biomedicine (Biyoloji 2 + Kimya 2 + Matematik 4) için AP Biology + AP Chemistry + AP Calculus AB/BC alın (resmî ABD tablosunda AP alt sınırı 3/5'tir). (4) CS, Mühendislik, Mimarlık, Tıp, Hukuk veya Psikoloji hedefliyorsanız bu lisansların Lund'da İsveççe olduğunu unutmayın; Lund'u ya İngilizce Fen/Ekonomi/Kalkınma lisansı + Master köprüsü için ya da doğrudan Yüksek Lisans hedefi için listeleyin. (5) İngilizce muafiyeti olmadığından IELTS Academic (hedef 6.5/5.5+) veya TOEFL iBT (yeni ölçek 4.5/4.0+) sınavını 1 Şubat öncesi tamamlayın; LUGS bursu (yalnız Dev. Studies/Math/Physics/Phys. Geography) düşünüyorsanız universityadmissions.se'de Lund'u mutlaka 1. TERCİH olarak işaretleyin."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 (#72), QS 2027 (#71) ve QS Subject 2026 (Geography ilk 30; fen alanları ilk 100) rakamları resmî lunduniversity.lu.se arama/duyuru özetlerinden alınmıştır; lund-university-rankings sayfasındaki genel sıralama tablosu statik HTML'de doğrudan yüklenmediği (yalnız QS Sustainability 2027 #1 statik metinde doğrulandı) için ilgili alt sıralama listesi eksiksiz doğrulanamamıştır.",
+      "Resmî universityadmissions.se Türkiye lisans sayfasında (country-instructions/turkey) Türk Lise Diploması derslerinin İsveç özel ders şartlarıyla (Mathematics 3b/3c/4, Biology 2, Chemistry 2, Physics 2) birebir resmî eşleme tablosu yayımlanmamaktadır; AP eşdeğerlik tablosu yalnız ABD diploması sayfasından doğrudan doğrulanmıştır.",
+      "AP Seminar ve AP Research (AP Capstone) sınavlarının University Admissions Sweden tarafından özel ders eşdeğerliğinde veya genel kredi değerlendirmesinde sayılıp sayılmadığı incelenen resmî sayfalarda açıkça belirtilmemiştir.",
+      "İsveç 1. uluslararası turda Türk Lise Diploması için kesin minimum GPA yüzdesi veya son kabul taban notları Lund University tarafından resmî olarak yayımlanmamaktadır.",
+      "2027 yılı başvuruları için Migrationsverket aylık geçim şartı henüz yayımlanmamıştır; dosyadaki SEK 10,656/ay tutarı resmî 2026 başvuru kuralıdır (2027'de fiyat taban endeksine göre güncellenebilir).",
+      "Malmö Academy of Music (KGMUS-FOVÄ ve KGMUS-INST) ile Malmö Art Academy (KGFKO) programları için kesin 2027 seçme/audition/portfolyo teslim tarihleri ve varsa özel LUGS burs kotası ilgili fakülte duyurularından ayrıca teyit edilmelidir."
+    ],
+    "source_urls": [
+      "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/bachelors-degree-studies",
+      "https://www.lunduniversity.lu.se/study/biomedicine-bachelors-programme-MGBIM",
+      "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV",
+      "https://www.lunduniversity.lu.se/study/economy-and-society-bachelors-programme-EGESO",
+      "https://www.lunduniversity.lu.se/study/fine-arts-bachelors-programme-KGFKO",
+      "https://www.lunduniversity.lu.se/study/international-business-bachelors-programme-EGIBU",
+      "https://www.lunduniversity.lu.se/study/sciences-mathematics-NGNAT-ENMA",
+      "https://www.lunduniversity.lu.se/study/music-folk-and-world-music-bachelors-programme-KGMUS-FOV%C3%84",
+      "https://www.lunduniversity.lu.se/study/music-individual-programme-bachelors-programme-KGMUS-INST",
+      "https://www.lunduniversity.lu.se/study/sciences-physical-geography-and-ecosystem-science-NGNAT-INES",
+      "https://www.lunduniversity.lu.se/study/sciences-physics-NGNAT-ENFY",
+      "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/masters-degree-studies",
+      "https://www.lunduniversity.lu.se/about-university/university-glance/facts-and-figures",
+      "https://www.lunduniversity.lu.se/about-university/university-glance/lund-university-rankings",
+      "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/application-checklist",
+      "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/application-fee",
+      "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/documentation",
+      "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/ranking-your-choices",
+      "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/tuition-fees",
+      "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/residence-permit-and-next-steps",
+      "https://www.lunduniversity.lu.se/study/admission-degree-studies/entry-requirements/english-requirements",
+      "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards",
+      "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+      "https://www.lunduniversity.lu.se/student-life/before-you-arrive/money-and-living-costs",
+      "https://www.lunduniversity.lu.se/student-life/housing",
+      "https://www.luaccommodation.lu.se/students/apply/queue/housing-guarantee",
+      "https://www.luaccommodation.lu.se/students",
+      "https://www.khm.lu.se/en/",
+      "https://www.mhm.lu.se/en/education/performance-programmes-music",
+      "https://www.lu.se/studera/hitta-utbildning",
+      "https://www.lu.se/studera/arkitektutbildning-TAARK",
+      "https://www.lu.se/studera/civilingenjorsutbildning-i-datateknik-TADAT",
+      "https://www.lth.se/english/",
+      "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+      "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/turkey/",
+      "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/united-states-of-america/",
+      "https://www.universityadmissions.se/en/entry-requirements/bachelors-requirements/",
+      "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+      "https://www.universityadmissions.se/en/fees-scholarships-residence-permit/who-is-required-to-pay-fees/",
+      "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "eu_tcd",
+    "university_name": "Trinity College Dublin (TCD)",
+    "country": "İrlanda",
+    "region": "EU",
+    "official_domain": "tcd.ie",
+    "academic_year_checked": "2027-2028 akademik yılı (2026-2027 karşılaştırmalı ücret ve başvuru takvimiyle)",
+    "qs_2026_overall": "#75 dünya (İrlanda #1 — TCD resmî açıklamalarına göre 2025'te #87'den 12 sıra yükselerek #75; QS World University Rankings 2027'de de #75 dünya ve istihdam çıktılarında #63 dünya)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (TCD resmî verileri; 43 alanda sıralama, 22 alanda dünya ilk 100, 34 alanda İrlanda #1): Nursing #10 dünya (#1 İrlanda & AB), English Language and Literature #19 dünya, Pharmacy and Pharmacology #28 dünya, History #50 dünya, Modern Languages #53, Education and Training #66, Law and Legal Studies #73. Geniş alanlarda Arts & Humanities, Life Sciences & Medicine ve Social Sciences & Management dünya ilk 100 içindedir. Ayrıca THE 2026'da 'Most International University' #24 dünya.",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science",
+        "ucas_or_program_code": "CAO TR033",
+        "degree_type": "B.A. (Hons) / 5. yıl entegre M.C.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Resmî 2027 Admission Guide (Table 4): Competitive Admission Band 2 (IB 33, 3 A-Level AAA, ABD SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4, Türk Lise Diploması *yalnızca onaylı liseler* için %85)",
+          "Matematik: Subject Requirement Level 2 (IB HL 5 / A-Level C / ABD 12. sınıf C / Türk 12. sınıf %75)",
+          "100 kontenjan; 4 yıl B.A. (Hons) veya 5. yılı yüksek lisans olan entegre Master in Computer Science (MCS)",
+          "2027/28 AB-dışı harç: €30,450/yıl (2026/27: €29,570/yıl); AB-dışı son başvuru: 31 Mayıs 2027 (rolling — erken başvuru önerilir)",
+          "İngilizce: Band B (IELTS 6.5 / alt 6.0; TOEFL yeni ölçek 4.5 / alt 4.0); E3 Balanced Solutions bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/computer-science/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (Joint Honours: Computer Science and Business / Economics / Geography)",
+        "ucas_or_program_code": "CAO TR188 / TR197 / TR240 / TR241",
+        "degree_type": "B.A. (Joint Honours)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Table 4 (CS Joint Honours): Band 3 (IB 30, 3 A-Level ABB, SAT 1250 + GPA 3.2 / ACT 27 + GPA 3.2; Türk *onaylı lise* %80); ancak Business (JH) veya Economics (JH) ile birleştirildiğinde daha yüksek olan Band 2 (IB 33 / AAA / SAT 1350 + 3.4 / %85) uygulanır!",
+          "Matematik: CS (JH) ve Business (JH) Level 3 (IB HL 5 veya SL 7 / GCSE A/8 / ABD 11. sınıf A / Türk 10. sınıf %85)",
+          "2027/28 AB-dışı harç: Computer Science and Business & Economics and Computer Science €23,250/yıl | Computer Science and Geography €30,450/yıl",
+          "AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; E3 bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/computer-science-jh/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science, Linguistics and a Language (French / Spanish / Irish)",
+        "ucas_or_program_code": "CAO TR039",
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce + Seçilen Dil (Fransızca/İspanyolca/İrlandaca)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "20 kontenjan; Table 4: Band 3 (ortak alan eşikleri dikkate alınır)",
+          "Matematik Level 2 + seçilen dilde Level 1 (IB HL 6 / A-Level B)",
+          "2027/28 AB-dışı harç: €23,250/yıl; İngilizce Band B; E3 bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/computer-science-linguistics-and-a-language/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Management Science and Information Systems Studies (M.S.I.S.S.)",
+        "ucas_or_program_code": "CAO TR034",
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "27 kontenjan; veri analitiği, yöneylem araştırması, yazılım ve işletme bilimi birleşimi (School of Computer Science & Statistics)",
+          "Table 4: Band 2 (IB 33 / AAA / SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4 / Türk *onaylı lise* %85); Matematik Level 2",
+          "2027/28 AB-dışı harç: €30,450/yıl (2026/27: €29,570/yıl); AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; E3 bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/management-science-and-information-systems-studies/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Engineering (Common Entry → Civil/Structural/Env, Computer, Electronic, Electronic & Computer, Mechanical & Manufacturing, Biomedical)",
+        "ucas_or_program_code": "CAO TR032",
+        "degree_type": "B.A.I. (4 yıl) / M.A.I. (5 yıl entegre yüksek lisans)",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "195 kontenjan; ilk 2 yıl ortak mühendislik çekirdeği (Common Entry), 3. yıldan itibaren Biomedical, Civil/Structural & Environmental, Computer, Electronic, Electronic & Computer (JH) veya Mechanical & Manufacturing uzmanlaşması (5. yıl lisansüstü/M.A.I.)",
+          "Table 4: Band 3 (IB 30 / ABB / SAT 1250 + GPA 3.2 / ACT 27 + GPA 3.2 / Türk *onaylı lise* %80); Matematik Level 2 (IB HL 5 / A-Level C / ABD 12. sınıf C / Türk 12. sınıf %75)",
+          "Fitness to Practice şartı uygulanır; 2027/28 AB-dışı harç: €30,450/yıl; AB-dışı son başvuru: 31 Mayıs 2027",
+          "İngilizce Band B; Global Excellence hariçtir ancak E3 Balanced Solutions bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/engineering/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Engineering with Management",
+        "ucas_or_program_code": "CAO TR038",
+        "degree_type": "B.Sc. (Ing.) / M.A.I. (5 yıl)",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "27 kontenjan; Table 4: Band 3; Matematik Level 2; Fitness to Practice uygulanır",
+          "2027/28 AB-dışı harç: €30,450/yıl (5. yıl yüksek lisans); İngilizce Band B; E3 bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/engineering-with-management/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Environmental Science and Engineering",
+        "ucas_or_program_code": "CAO TR064",
+        "degree_type": "B.Sc. (Hons) / 5. yıl yüksek lisans",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "30 kontenjan; Table 4: Band 3; Matematik Level 2 + Group D (fen/matematik/coğrafya/CS) Level 2",
+          "2027/28 AB-dışı harç: €30,450/yıl; İngilizce Band B; E3 bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/environmental-science-and-engineering/"
+      },
+      {
+        "field_category": "biomedical_bioeng",
+        "name": "Biomedical Engineering (Engineering Common Entry uzmanlaşma yolu)",
+        "ucas_or_program_code": "CAO TR032",
+        "degree_type": "B.A.I. / M.A.I.",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Doğrudan ayrı 1. yıl giriş kodu yoktur; Engineering Common Entry (TR032) üzerinden 2 ortak yılın ardından 3. yılda seçilir",
+          "Table 4: Band 3; Matematik Level 2; Fitness to Practice; 2027/28 AB-dışı harç: €30,450/yıl (2026/27: €29,570/yıl)",
+          "İngilizce Band B; E3 bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/biomedical-engineering/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biological and Biomedical Sciences (Human Genetics, Genetics, Biochemistry, Molecular Medicine, Immunology, Microbiology, Neuroscience, Physiology vb.)",
+        "ucas_or_program_code": "CAO TR060",
+        "degree_type": "B.A. (Moderatorship)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "235 kontenjan; ilk 2 yıl ortak fen temeli sonrası 11 uzmanlaşma (Biochemistry, Botany, Environmental Sciences, Genetics, Human Genetics, Immunology, Microbiology, Molecular Medicine, Neuroscience, Physiology, Zoology)",
+          "Table 4: Band 2 (IB 33 / AAA / SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4 / Türk *onaylı lise* %85); Matematik Level 4 + Group D'den 2 ders Level 2",
+          "2027/28 AB-dışı harç: €30,450/yıl (2026/27: €29,570/yıl); AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; E3 bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/biological-and-biomedical-sciences/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Chemical Sciences (Chemistry / Chemistry with Molecular Modelling / Medicinal Chemistry / Nanoscience)",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. (Moderatorship)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Table 4: Band 2; Matematik Level 4 + Group D'den 2 ders Level 2",
+          "2027/28 AB-dışı harç: €30,450/yıl; İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/chemical-sciences/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Physical Sciences / Theoretical Physics / Mathematics",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. (Moderatorship)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Physical Sciences (Physics, Physics & Astrophysics, Nanoscience): Band 2; Matematik Level 1 + Group E Level 2",
+          "Theoretical Physics & Mathematics: Band 1 (IB 36 / A*AA / SAT 1400 + 3.5 / ACT 32 + 3.5 / Türk *onaylı lise* %90); Theoretical Physics için Matematik Level 1 + Physics Level 1",
+          "2027/28 AB-dışı harç: €30,450/yıl; İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/physical-sciences/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Medicine",
+        "ucas_or_program_code": "CAO TR051",
+        "degree_type": "MB, BCh, BAO",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "136 kontenjan; ÇOK KRİTİK — AB-dışı son başvuru: 1 Şubat 2027 (kesin kapanış!)",
+          "HPAT-Ireland KURALI: TCD resmî Medicine sayfası açıkça 'all EU applicants applying via CAO will be required to sit the admissions test (HPAT – Ireland)' demektedir; AB-dışı doğrudan (my.tcd.ie) başvurularda HPAT zorunlu değildir",
+          "Table 1 SPECIAL BAND (yalnız Medicine & Dental Science): IB 40 (no HL<5, SL<4) / 3 A-Level A*A*A / French Bac 17/20 — DİKKAT: Türk Lise Diploması ve ABD SAT/ACT için Special Band 'n/a' olarak listelenmiştir!",
+          "Ders şartı (Table 4): Group C'den 1 ders Level 1 + 1 ders Level 2 (Physics yoksa Matematik Level 4 gerekir); Garda Vetting, Health Screening ve Fitness to Practice zorunlu",
+          "2027/28 AB-dışı harç: Max €62,000/yıl (2026/27: Max €60,000/yıl); İngilizce Band B; Global Excellence bursu kapsamı DIŞINDADIR"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/medicine/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Dental Science",
+        "ucas_or_program_code": "CAO TR052",
+        "degree_type": "B.Dent.Sc.",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "32 kontenjan; AB-dışı son başvuru: 1 Şubat 2027 (kesin kapanış!); HPAT aranmaz",
+          "Table 1 SPECIAL BAND: IB 40 / A*A*A / French Bac 17/20 (Türk Lise Diploması ve ABD SAT/ACT: 'n/a')",
+          "Ders şartı (Table 4): Group B'den 1 ders Level 1 + 1 ders Level 2; Garda Vetting, Health Screening ve Fitness to Practice zorunlu",
+          "İngilizce: Band C (YÜKSEK — IELTS 7.0 / alt 6.5; TOEFL yeni 5.0 / alt 4.5; Duolingo 130 / alt 110; Cambridge 190 / alt 180)",
+          "2027/28 AB-dışı harç: Max €62,000/yıl (2026/27: Max €60,000/yıl); Global Excellence bursu kapsamı DIŞINDADIR"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/dental-science/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Pharmacy",
+        "ucas_or_program_code": "CAO TR072",
+        "degree_type": "B.Sc. (Pharm) / 5. yıl entegre M.Pharm",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "75 kontenjan; QS Subject 2026: Pharmacy & Pharmacology #28 dünya! 4 yıl B.Sc. (Pharm) + 5. yıl yüksek lisans (M.Pharm); HPAT aranmaz",
+          "Table 4: Band 1 (IB 36 / A*AA / SAT 1400 + GPA 3.5 / ACT 32 + GPA 3.5 / Türk *onaylı lise* %90); Matematik Level 4 + Chemistry Level 2 + Group D Level 2",
+          "Garda Vetting, Health Screening ve Fitness to Practice zorunlu; AB-dışı son başvuru: 31 Mayıs 2027 (erken başvuru önerilir)",
+          "2027/28 AB-dışı harç: €21,860/yıl (2026/27: €21,230/yıl — diğer Health Sciences/STEM'e göre belirgin şekilde daha düşük!); İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/pharmacy/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Human Health and Disease",
+        "ucas_or_program_code": "CAO TR056",
+        "degree_type": "B.Sc. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "35 kontenjan; Table 4: Band 1; Group A (Physics/Chemistry) Level 2 + Biology Level 2",
+          "2027/28 AB-dışı harç: €27,680/yıl (2026/27: €26,880/yıl); İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/human-health-and-disease/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Physiotherapy",
+        "ucas_or_program_code": "CAO TR053",
+        "degree_type": "B.Sc. (Physio.)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "50 kontenjan; Table 4: Band 1; Matematik Level 4 + Group C'den 2 ders Level 2; Garda Vetting/Health Screening/Fitness to Practice",
+          "2027/28 AB-dışı harç: €27,680/yıl; İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/physiotherapy/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Clinical Speech and Language Studies",
+        "ucas_or_program_code": "CAO TR007",
+        "degree_type": "B.Sc. (Clin. Lang.)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "34 kontenjan; Table 4: Band 3; Matematik Level 5 + Group C Level 2 + İngilizce/yabancı dil Level 2; Garda Vetting/Health Screening/Fitness to Practice",
+          "İngilizce: Band C (IELTS 7.0 / alt 6.5; TOEFL yeni 5.0 / alt 4.5); 2027/28 AB-dışı harç: €42,440/yıl (2026/27: €41,210/yıl)"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/clinical-speech-and-language-studies/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Nursing (General Nursing)",
+        "ucas_or_program_code": "CAO TR091",
+        "degree_type": "B.Sc. (Cur.)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: Nursing #10 DÜNYA (#1 İrlanda & AB)! 136 kontenjan; Garda Vetting/Health Screening/Fitness to Practice",
+          "2027/28 AB-dışı harç: €26,220/yıl; İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/nursing---general-nursing/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Business, Economics and Social Studies (BESS)",
+        "ucas_or_program_code": "CAO TR081",
+        "degree_type": "B.A. (Hons) / B.B.S.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "236 kontenjan; İrlanda'nın tek ortak Business + Economics + Political Science + Sociology lisans programı",
+          "Table 4: Band 1 (IB 36 / A*AA / SAT 1400 + GPA 3.5 / ACT 32 + GPA 3.5 / Türk *onaylı lise* %90); Matematik Level 3",
+          "2027/28 AB-dışı harç: €23,250/yıl; AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; Global Excellence bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/business-economics-and-social-studies/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Global and Sustainable Business (Bachelor in Business Studies)",
+        "ucas_or_program_code": "CAO TR080",
+        "degree_type": "B.B.S. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "40 kontenjan; Table 4: Band 1; Matematik Level 3",
+          "2027/28 AB-dışı harç: €21,240/yıl (diğer Business/Arts €23,250'den €2,010 daha düşük!); AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/global-and-sustainable-business-bachelor-in-business-studies/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Philosophy, Political Science, Economics and Sociology (P.P.E.S.)",
+        "ucas_or_program_code": "CAO TR015",
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "43 kontenjan; Table 4: Band 2 (IB 33 / AAA / SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4 / Türk *onaylı lise* %85); Matematik Level 4",
+          "2027/28 AB-dışı harç: €23,250/yıl; AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; Global Excellence bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/philosophy-political-science-economics-and-sociology/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Law",
+        "ucas_or_program_code": "CAO TR004",
+        "degree_type": "LL.B.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: Law & Legal Studies #73 dünya; 90 kontenjan; özel ders ön şartı yok (LNAT aranmaz!)",
+          "Table 4: Band 2 (IB 33 / AAA / SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4 / Türk *onaylı lise* %85)",
+          "2027/28 AB-dışı harç: €23,250/yıl (2026/27: €22,580/yıl); AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; Global Excellence bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/law/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Law (Joint Honours: Law and Political Science / Law and Business / Law and History)",
+        "ucas_or_program_code": "CAO TR018 / TR019 / TR580",
+        "degree_type": "LL.B. / B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "45 kontenjan; Table 4: Band 2 (Law & French/German için ayrıca ilgili dilde Level 1 gerekir)",
+          "2027/28 AB-dışı harç: €23,250/yıl; İngilizce Band B; Global Excellence bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/law-jh/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "European Studies",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce + 2 Avrupa Dili",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Table 4: Band 2; Irish/French/German/Italian/Polish/Russian/Spanish dillerinden birinde Level 1 veya iki dilde Level 2",
+          "2027/28 AB-dışı harç: €23,250/yıl; İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/european-studies/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology",
+        "ucas_or_program_code": "CAO TR006",
+        "degree_type": "B.A. (Moderatorship)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "50 kontenjan; DİKKAT — AB-dışı son başvuru: 1 ŞUBAT 2027 (diğer birçok Arts/Social Science'tan çok daha erken kapanır!)",
+          "Table 4: Band 1 (IB 36 / A*AA / SAT 1400 + GPA 3.5 / ACT 32 + GPA 3.5 / Türk *onaylı lise* %90); özel ders şartı yok; Fitness to Practice uygulanır",
+          "PSI ve BPS akreditasyonlu; 2027/28 AB-dışı harç: €23,250/yıl (2026/27: €22,580/yıl); İngilizce Band B; Global Excellence bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/psychology/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "English Studies",
+        "ucas_or_program_code": "CAO TR023",
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: English Language and Literature #19 DÜNYA! 45 kontenjan; Table 4: Band 1; English Level 2",
+          "2027/28 AB-dışı harç: €23,250/yıl; AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; Global Excellence bursu kapsamındadır"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/english-studies/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History",
+        "ucas_or_program_code": "CAO TR003",
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "QS Subject 2026: History #50 DÜNYA! 45 kontenjan; Table 4: Band 2; 2027/28 AB-dışı harç: €23,250/yıl; AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/history/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Film",
+        "ucas_or_program_code": "CAO TR042",
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "15 kontenjan; Table 4: Band 3; film teorisi, tarihi ve eleştirel analiz odağı (ayrıca Joint Honours mevcut); 2027/28 AB-dışı harç: €23,250/yıl; AB-dışı son başvuru: 31 Mayıs 2027"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/film/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Drama and Theatre Studies",
+        "ucas_or_program_code": "CAO TR025",
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "18 kontenjan; AB-dışı son başvuru: 1 ŞUBAT 2027; Table 4: Band 3 + ek değerlendirme (*Additional Assessment required — ders sayfasını kontrol edin)",
+          "2027/28 AB-dışı harç: €23,250/yıl (Not: The Lir Academy Acting / Stage Management non-CAO €26,080/yıl ve Global Excellence dışındadır)"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/drama-and-theatre-studies/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Music",
+        "ucas_or_program_code": "CAO TR002",
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "25 kontenjan; Table 4: Band 3 + ek değerlendirme (*Additional Assessment required); AB-dışı son başvuru: 31 Mayıs 2027 (Music Education ise 1 Şubat 2027!)",
+          "2027/28 AB-dışı harç: €23,250/yıl; İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/music/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History of Art and Architecture",
+        "ucas_or_program_code": "CAO TR043",
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "13 kontenjan; UYARI — profesyonel Mimarlık veya 3B Tasarım değil, sanat ve mimarlık tarihi lisansıdır",
+          "Table 4: Band 3; 2027/28 AB-dışı harç: €22,560/yıl; İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/history-of-art-and-architecture/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Classics, Ancient History and Archaeology",
+        "ucas_or_program_code": "CAO TR021",
+        "degree_type": "B.A. (Hons)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "23 kontenjan; Table 4: Band 3; İngilizce dışı dilde Level 2; 2027/28 AB-dışı harç: €23,250/yıl; İngilizce Band B"
+        ],
+        "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/classics-ancient-history-and-archaeology/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "conditional_only_from_specific_listed_schools_or_international_diploma",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "if_not_approved_school_or_no_ib_alevel_us_route",
+      "minimum_gpa_percent": "Resmî AdmissionGuideUGNonEUFinal.pdf (Table 1 — Türkiye Lise Diploması, *yalnızca onaylı liseler* için): Special Band (Medicine/Dental Science) n/a | Band 1: %90 | Band 2: %85 | Band 3: %80. (Table 3 ders eşikleri: Level 1 = 12. sınıf %80, Level 2 = 12. sınıf %75, Level 3 = 10. sınıf %85, Level 4 = 10. sınıf %80, Level 5 = 10. sınıf %75.)",
+      "details": "TCD'nin resmî Türkiye sayfası (tcd.ie/study/country/turkey/) doğrudan başvuru için öncelikle şu uluslararası diplomaları listeler: (1) GCE A Levels, (2) International Baccalaureate (IB), (3) US High School Diploma + SAT veya ACT. Bununla birlikte resmî Non-EU Undergraduate Admission Guide PDF'inin Table 1 ve Table 3 bölümlerinde 'Turkey – Lise Diplomasi' için önemli bir istisna yer alır: Türk Lise Diploması 'Accepted for direct admission from specific high schools only. For list of schools, contact study@tcd.ie' koşuluyla Band 1=%90, Band 2=%85, Band 3=%80 eşikleriyle doğrudan kabul edilebilir (Medicine ve Dental Science Special Band için 'n/a'dır!). Onaylı listede olmayan veya uluslararası diploması bulunmayan Türk adayların 1 yıllık Trinity International Foundation Programme (IFP — Marino Institute of Education kampüsü) üzerinden geçiş yapması gerekir. YKS (TYT/AYT) zorunlu tutulmamaktadır."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_as_supporting_evidence_under_us_route",
+      "min_ap_count": "Belirli bir zorunlu AP sayısı resmî olarak tanımlanmamıştır (UNVERIFIED)",
+      "min_ap_scores": "Belirli bir sayısal AP taban puanı resmî tabloda yayımlanmamıştır (AP skorları ABD müfredatında SAT/ACT'ye ek/tamamlayıcı akademik kanıt olarak değerlendirilir; UNVERIFIED)",
+      "ap_calc_ab_accepted": "UNVERIFIED",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Zorunlu AP listesi yayımlanmamıştır; Table 4 uyarınca Matematik Level 2 (ABD 12. sınıf C / Türk onaylı lise 12. sınıf %75) aranır; AP Calculus/CS destekleyici kanıttır"
+        ],
+        "core_engineering": [
+          "Zorunlu AP listesi yayımlanmamıştır; Matematik Level 2 aranır (Environmental Sci & Eng için ek Group D fen dersi Level 2)"
+        ],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [
+          "Engineering Common Entry (TR032) üzerinden Matematik Level 2; AP Physics/Calculus destekleyici kanıttır"
+        ],
+        "molecular_compbio": [
+          "Biological & Biomedical / Chemical Sciences: Matematik Level 4 + 2 adet Group D fen dersi Level 2; Physical Sciences: Matematik Level 1 + Group E Level 2; Theoretical Physics: Matematik Level 1 + Physics Level 1"
+        ],
+        "medicine_health": [
+          "DİKKAT: Medicine & Dental Science Special Band için Türk Lise Diploması ve ABD SAT/ACT 'n/a'dır (IB 40 / 3 A-Level A*A*A / French Bac 17/20 gerekir); Pharmacy için Band 1 + Matematik Level 4 + Chemistry Level 2 + Group D Level 2"
+        ],
+        "econ_business_finance": [
+          "BESS ve Global & Sustainable Business: Band 1 + Matematik Level 3; PPES: Band 2 + Matematik Level 4"
+        ],
+        "law_ir_politics": [
+          "Law & Law (JH): Band 2; özel ders şartı yok (Law & French/German için dil Level 1)"
+        ],
+        "psychology_cogsci": [
+          "Psychology: Band 1; özel ders şartı yok (AP Psychology/Statistics/Biology destekleyici kanıt olabilir)"
+        ],
+        "humanities_arts_media": [
+          "English Studies: Band 1 + English Level 2; History: Band 2; Film/Drama/Music/Classics/HA&A: Band 3 (Drama & Music ek değerlendirme içerir)"
+        ]
+      },
+      "excluded_ap_subjects": [],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "TCD'nin incelenen resmî lisans kabul sayfalarında ve AdmissionGuideUGNonEUFinal.pdf belgesinde AP sınavlarıyla 1. sınıf kredi/ders muafiyeti (advanced standing / credit exemption) tablosu yayımlanmamıştır. AP dersleri ve skorları ABD High School müfredatında SAT/ACT ile birlikte veya test-optional değerlendirmede 'additional evidence of academic merit' olarak dikkate alınır."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "US High School rotasında esnek (alternative evidence) değerlendirme 2027 girişi için devam etmektedir: SAT/ACT puanı yoksa GPA (3.2–3.5/4.0 unweighted), transkript, 2 tavsiye mektubu, 500 kelimelik kişisel beyan ve AP/honors dersleri birlikte değerlendirilir. Puan sunulacaksa resmî Table 1 eşikleri (no essay/writing): Band 1 = SAT 1400 + GPA 3.5 / ACT 32 + GPA 3.5 | Band 2 = SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4 | Band 3 = SAT 1250 + GPA 3.2 / ACT 27 + GPA 3.2 (her bölüm min 500 SAT). Kurum kodları: SAT College Board 2494, ACT 5230. UYARI: Medicine ve Dental Science (Special Band) için SAT/ACT 'n/a'dır.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "HPAT-Ireland",
+          "modules_or_topics": "Tıp kabul testi (ACER — hpat-ireland.acer.org); yalnız AB/EEA/UK/İsviçre CAO başvuruları için geçerlidir",
+          "test_dates": "Kayıt son tarihi tipik olarak 15 Ocak (sınav Şubat ortası); CAO son tarih 1 Şubat",
+          "applies_to_programs": "TR051 Medicine — YALNIZ EU/CAO başvuruları (TCD resmî Medicine sayfasına göre AB-dışı doğrudan my.tcd.ie başvurularında HPAT aranmaz)"
+        },
+        {
+          "exam_name": "Drama / Music Additional Assessment",
+          "modules_or_topics": "Ders sayfasında belirtilen ek değerlendirme / seçme / anket süreci",
+          "test_dates": "Drama & Theatre Studies ve Music Education AB-dışı kapanış: 1 Şubat 2027; Music: 31 Mayıs 2027",
+          "applies_to_programs": "Drama and Theatre Studies (TR025), Music (TR002), Music Education, The Lir Acting (non-CAO)"
+        }
+      ],
+      "interview_required": "Standart TCD lisans programlarında genel mülakat yoktur. Drama/Music/Acting gibi yaratıcı sanat programlarında ek değerlendirme/seçme istenebilir."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Resmî TCD tablosu (tcd.ie/study/english-language-requirements/ — sonuçlar ders başlangıcından en fazla 2 yıl önce alınmış olmalı; TOEFL iBT Home Edition ve IELTS single subject retake KABUL EDİLİR!): (1) Band B (Standart UG — çoğu lisans): IELTS Academic 6.5 (her alt 6.0) | Duolingo English Test 120 (her alt 100) | TOEFL iBT Ocak 2026 sonrası YENİ ölçek 4.5 (her alt 4.0) [Ocak 2026 öncesi: 90 / her alt 21] | Cambridge C1/C2 180 (min 170) | PTE Academic 69 (her alt 59). (2) Band C (Yüksek UG — Dental Science TR052, Clinical Speech & Language Studies TR007 vb.): IELTS Academic 7.0 (her alt 6.5) | Duolingo 130 (her alt 110) | TOEFL iBT Ocak 2026 sonrası YENİ ölçek 5.0 (her alt 4.5) [önceki: 100 / her alt 23] | Cambridge C1/C2 190 (min 180) | PTE Academic 75 (her alt 69). (3) Band A — IFP Presessional Entry 1: IELTS 5.0 (Writing 5.0, diğerleri 4.5) | Duolingo 80 (Literacy 80, diğerleri 65) | TOEFL yeni 3.5 (W 3.5, diğerleri 3.0) [eski 64/16] | Cambridge 160 (min 150) | PTE 45 (alt 40). (4) Band A — IFP Presessional Entry 2 (daha yüksek IFP): IELTS 6.0 (alt 5.5) | Duolingo 105 (alt 90) | TOEFL yeni 4.0 (alt 3.5) [eski 72/18] | Cambridge 170 (alt 165) | PTE 59 (alt 50).",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "İrlandaca (Irish) şartı yoktur; eğitim dili tamamen İngilizce'dir. Ancak tüm adaylar genel matrikülasyon kuralı olarak İngilizce dışı ikinci bir dil dersi sunmalıdır (resmî PDF notu: İngilizce konuşulmayan bir ülkede lise okuyup standart İngilizce sınavı sunan adaylarda bu şart esnetilebilmektedir; dil spesifik bölümlerde ör. Law & French, European Studies, CS & Linguistics ise ilgili dilde Level 1/2 zorunludur).",
+      "notes": "TCD'nin lise İngilizce muafiyet listesi yalnızca şunları kapsar: Irish Leaving Cert, GCSE, European Baccalaureate, QQI/FETAC, French Bac OIB/International Option, IB English A1/A2/B, HKDSE, Malaysia SPM ve US High School Curriculum ('entire second level education at a US High School' şartıyla!). Dolayısıyla Türkiye'de İngilizce eğitim veren özel Türk liselerinden alınan MEB diploması otomatik İngilizce muafiyeti SAĞLAMAZ; onaylı IELTS/TOEFL/Duolingo/Cambridge/PTE sınavı zorunludur."
+    },
+    "application_process": {
+      "portal": "AB-dışı doğrudan başvuru: my.tcd.ie (her programın kendi sayfasındaki Apply bağlantısından; AB/EEA/UK/İsviçre ikametlileri ise CAO — cao.ie kullanır; statü vatandaşlığa değil İKAMETE göre belirlenir!). Başvuru ücreti: her program başvurusu için €55 iade edilmez. (IFP için ayrı başvuru ücreti: €50.)",
+      "deadlines": [
+        {
+          "round": "AB-dışı Doğrudan Başvuru Açılışı",
+          "date": "1 Kasım (2027 girişi için 1 Kasım 2026)",
+          "note": "Rolling admissions; popüler programlar erken baharda dolabileceğinden erken başvuru önerilir"
+        },
+        {
+          "round": "Yüksek Talep / Özel Kapanış — Medicine, Dental Science, Psychology, Drama & Theatre Studies, Music Education",
+          "date": "1 Şubat 2027 (kesin kapanış!)",
+          "note": "Canlı ders sayfalarından (2027 girişi) doğrulanmıştır — Psychology (TR006) de 1 Şubat 2027 kapanışlıdır!"
+        },
+        {
+          "round": "E3 Balanced Solutions Bursu (1. / 2. / 3. Tur)",
+          "date": "1 Şubat 2027 / 15 Mart 2027 / 1 Mayıs 2027",
+          "note": "Sonuçlar sırasıyla 1 Mart, 15 Nisan ve 31 Mayıs 2027'de açıklanır (sonrası bütçe varsa rolling)"
+        },
+        {
+          "round": "Genel AB-dışı Lisans Kapanışı (2027 ders sayfaları)",
+          "date": "31 Mayıs 2027",
+          "note": "CS, Engineering, BESS, Global Business, PPES, Law, Pharmacy, Biological & Biomedical Sciences, English, History, Film, Music vb. (Not: eski direct-applications tablosu 2025/26 döngüsü için 30 Haziran 2026 tarihini göstermeye devam etmektedir — 31 Mayıs 2027 esas alınmalıdır!)"
+        },
+        {
+          "round": "Global Excellence Undergraduate Scholarship ('All other regions' — Türkiye dahil)",
+          "date": "15 Haziran 2027 23:59 GMT",
+          "note": "Rolling değerlendirildiğinden erken başvuru kritiktir (Amerika: 1 Nisan, Afrika: 1 Mayıs, GD Asya & Okyanusya: 15 Temmuz 2027)"
+        },
+        {
+          "round": "CAO (yalnız AB/EEA/UK/İsviçre ikametli adaylar)",
+          "date": "HPAT kayıt ~15 Ocak | CAO normal kapanış 1 Şubat (17:00)",
+          "note": "AB-dışı Türkiye ikametli adaylar CAO'ya DEĞİL my.tcd.ie'ye başvurur"
+        }
+      ],
+      "reference_letters_count": "2 adet akademik tavsiye mektubu (biri rehber öğretmen/okul müdürü/danışman, biri öğretmen — kurumsal e-posta adresi zorunludur; Gmail/Hotmail kabul edilmez!)",
+      "essays_or_personal_statement": "1 sayfa (~500 kelime) akademik kişisel beyan (neden Trinity, seçilen programdan beklenti ve kampüse katkı). Burslar için ek 200 kelimelik katkı beyanı (Global Excellence / E3).",
+      "portfolio_or_maker_supplement": "Genel programlarda yoktur. Drama & Theatre Studies (TR025), Music (TR002), Music Education ve The Lir Acting programlarında ek değerlendirme/seçme istenebilir.",
+      "required_documents_checklist": [
+        "my.tcd.ie çevrimiçi başvurusu + program başına €55 iade edilmeyen başvuru ücreti",
+        "Geçerli pasaport kopyası",
+        "Türk MEB Lise Diploması (veya güncel lise not/sınav belgesi) — onaylı İngilizce çeviri + mühürlü 'certified true copy'",
+        "Lise transkriptleri (onaylı İngilizce çeviri ile)",
+        "Varsa IB / A-Level tahmini veya resmî sonuçları ya da ABD müfredatı için SAT (kod 2494) / ACT (kod 5230) / AP skorları",
+        "2 adet akademik tavsiye mektubu (yalnızca resmî/kurumsal okul e-postası üzerinden!)",
+        "~500 kelimelik kişisel beyan (Personal Statement)",
+        "Resmî İngilizce yeterlik testi skoru (Band B veya C — IELTS / TOEFL / Duolingo / Cambridge / PTE; en fazla 2 yıl eski)",
+        "Teklif kabulünde non-refundable kabul depozitosu + AB-dışı vize aşaması (irishimmigration.ie) finansal yeterlik belgesi",
+        "Sağlık / Mühendislik / Psikoloji / Sosyal Hizmet programlarında kayıt sonrası Garda Vetting, Health Screening ve Fitness to Practice"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2027/28 resmî TCD lisans ücret tablosu (tcd.ie/courses/undergraduate/fees/ — Yıl 1; ayrıca yıllık €212.75 SLC eklenir): Global & Sustainable Business €21,240 | Pharmacy (5. yıl PG) €21,860 (2026/27: €21,230) | History of Art & Architecture €22,560 | Arts/Humanities/Social Sciences/Law/Psychology/BESS/PPES/CS & Business/CS & Linguistics/Econ & CS/Drama/Film/Music/English/History €23,250 (2026/27: €22,580) | The Lir Acting & Stage Mgmt €26,080 | Nursing/Midwifery €26,220 | Human Health & Disease / OT / Physiotherapy / Radiation Therapy €27,680 (2026/27: €26,880) | STEM/CS/MSISS/Engineering (Biomed/Civil/Mech/Elec/Comp)/Biological & Biomedical Sciences/Chem/Physics/Math/Social Work €30,450 (2026/27: €29,570) | Clinical Speech & Language Studies €42,440 (2026/27: €41,210) | Medicine & Dental Science (5 yıl UG): Max €62,000/yıl (2026/27: Max €60,000/yıl). Fee Certainty Policy (annual-fee-rate): 2027/28 yeni girişliler için sonraki yıllarda yıllık %3 artış uygulanır (2026/27 girişlileri için %2.33).",
+      "annual_tuition_eu": "AB/EEA/UK/İsviçre vatandaşlığı + son 5 yılın 3 yılında AB/EEA/UK/İsviçre ikameti olan ilk kez lisans okuyan öğrenciler HEA Free Fees Initiative kapsamındadır: devlet çekirdek öğrenim ücretini öder, öğrenci yalnız Student Contribution Fee (€2,350 — Budget 2027 ile €2,500'den €150 kalıcı düşürülmüştür) + Student Levies & Charges (€212.75, 4 yıllık UG için) öder. (Free Fees şartını sağlamayan AB öğrencileri için 2027/28 Arts/Business toplam €5,681, STEM/Pharmacy €7,332, Medicine €8,371, Dental Science €9,339.)",
+      "estimated_annual_living_cost": "Dublin konaklaması pahalı ve rekabetçidir. 1. sınıf öğrencileri için resmî yurt olan Trinity Hall (Dartry, Dublin 6 — 2026/27: 11 Eylül 2026–5 Mayıs 2027, 236 gece): haftalık €178'den başlar (~€6,000+ sadece konaklama; my.tcd.ie üzerinden başvuran AB-dışı öğrenciler ayrıca Yugo Kavanagh Court / 3. parti yurtlara da başvurabilir). Yıllık toplam geçim (kira + gıda + ulaşım + sağlık sigortası + kişisel giderler) Dublin'de genellikle €12,000–€16,000+ düzeyindedir. 2026/27 için tüm öğrencilere harçta 3 taksit (%50 + %25 + %25; SLC %100 peşin) hakkı tanınmıştır.",
+      "visa_blocked_account_or_proof": "İrlanda Göçmenlik (ISD) uzun dönem öğrenci vizesi (Non-EEA) için bloke hesap YOKTUR; ancak 6 aylık şeffaf banka dökümleriyle ilk yıl yaşam giderleri için en az €10,000/yıl (+ sonraki her yıl için €10,000/yıl) erişilebilir fon ve €6,000 üzeri harçlarda en az €6,000'nun okula ön ödemesinin yapıldığı kanıtlanmalıdır. Özel sağlık sigortası zorunludur. Mezuniyet sonrası Third Level Graduate Programme ile AB-dışı mezunlar 2 yıla kadar İrlanda'da çalışma izni alabilir.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Global Excellence Undergraduate Scholarship",
+          "coverage": "€2,000–€5,000 (tek seferlik, 1. yıl öğrenim ücretinden indirim)",
+          "criteria": "AB-dışı ücret statüsü + 2027/28 lisans teklifi (Çin hariç). ÖNEMLİ İSTİSNALAR: Medicine, Dentistry, Acting, Engineering, Natural Sciences ve Computer Science & Statistics programları bu bursun DIŞINDADIR! Akademik başarı + Trinity topluluğuna katkı beyanı.",
+          "deadline": "15 Haziran 2027 23:59 GMT ('All other regions' — Türkiye dahil; rolling olduğundan erken başvuru önerilir)"
+        },
+        {
+          "name": "E3 Balanced Solutions for a Better World Scholarship",
+          "coverage": "€2,000–€5,000 (1 yıllık öğrenim ücretinden indirim)",
+          "criteria": "AB-dışı ücret statüsü + 1. yıl teklifi: BAI Engineering, Engineering with Management, Environmental Science & Engineering, CS, CS & Business, CS Linguistics & Language, MSISS, CS & Geography/Economics JH, Biological & Biomedical Sciences, Geography & Geoscience. 200 kelimelik E3 katkı beyanı.",
+          "deadline": "1. Tur: 1 Şubat 2027 | 2. Tur: 15 Mart 2027 | 3. Tur: 1 Mayıs 2027 (sonrası bütçe varsa rolling)"
+        },
+        {
+          "name": "Foundation Scholarship (Schols — Devam Eden Öğrenciler)",
+          "coverage": "Üniversite içi önemli muafiyet ve ayrıcalıklar (yalnız kayıtlı 2. yıl öğrencileri sınava girebilir)",
+          "criteria": "1. yıl kabulünde verilmez; lisans sırasında girilen rekabetçi sınavla kazanılır",
+          "deadline": "Üniversite içi akademik takvime göre"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "TCD'de Engineering (TR032/TR038/TR064), Computer Science (TR033) ve Pharmacy (TR072) programlarının 5. yılları entegre yüksek lisans (M.A.I. / M.C.S. / M.Pharm) olarak yapılandırılmıştır; bu sayede tek bir lisans kabulüyle 5 yılda yüksek lisans derecesi ve İrlanda'da 2 yıl mezuniyet sonrası çalışma izni (Third Level Graduate Programme) elde edilebilir.",
+    "fit_by_field": {
+      "cs_software": "Çok güçlü: Silicon Docks ekosisteminin merkezinde Computer Science (TR033, 4/5 yıl MCS, €30,450), MSISS (TR034, analitik+IT+işletme, €30,450), Computer Science & Business/Economics JH (€23,250!) ve CS/Linguistics/Language (TR039, €23,250). Tamamı E3 bursu kapsamında!",
+      "core_engineering": "Çok güçlü: Engineering Common Entry (TR032, 195 kontenjan, 5 yıl M.A.I., €30,450) ile ilk 2 ortak yılın ardından Mechanical & Manufacturing, Electronic, Computer, Electronic & Computer, Civil/Structural/Environmental veya Biomedical seçilebilir. Engineering with Management (TR038) ve Environmental Science & Engineering (TR064) da mevcut.",
+      "design_3d_modeling": null,
+      "biomedical_bioeng": "Güçlü: Biomedical Engineering ayrı 1. yıl kodu yerine Engineering Common Entry (TR032) içinde uzmanlaşma olarak sunulur (5 yıl M.A.I., €30,450, E3 bursu). Yaşam bilimleri yönü için Biological & Biomedical Sciences (TR060) güçlü bir alternatiftir.",
+      "molecular_compbio": "Çok güçlü: Biological & Biomedical Sciences (TR060, 235 kontenjan, €30,450) altında Human Genetics, Genetics, Biochemistry, Molecular Medicine, Immunology, Microbiology, Neuroscience ve Physiology dahil 11 uzmanlaşma + Chemical Sciences (Molecular Modelling dahil) + Physical Sciences / Theoretical Physics.",
+      "medicine_health": "İrlanda #1 & çok yüksek sıralama (QS 2026 Nursing #10, Pharmacy #28!), ANCAK KRİTİK UYARI: Medicine (TR051) ve Dental Science (TR052) 1 Şubat 2027 kesin kapanışlıdır, yıllık Max €62,000 harçlıdır ve Special Band için Türk Lise Diploması ile ABD SAT/ACT 'n/a' kabul edilir (IB 40 / A*A*A gerekir). Buna karşın Pharmacy (TR072, 5 yıl M.Pharm, €21,860, HPAT yok, 31 Mayıs!) ve Human Health & Disease (€27,680) çok erişilebilir ve rekabetçidir.",
+      "econ_business_finance": "Çok güçlü: BESS (TR081, 236 kontenjan, €23,250), Global & Sustainable Business (TR080, €21,240 — en uygun harçlı lisanslardan!), PPES (TR015, €23,250) ve Economics & Computer Science JH (€23,250). Tamamı Global Excellence (€2,000–€5,000) kapsamında.",
+      "law_ir_politics": "Çok güçlü: QS Subject 2026 Law #73 dünya! Law (LL.B. TR004, €23,250, LNAT yok!), Law & Political Science / Law & Business / Law & History JH (TR018/019/580, €23,250), Law & French/German ve European Studies (€23,250). Global Excellence kapsamında.",
+      "psychology_cogsci": "Güçlü ancak erken tarih uyarısı: B.A. Psychology (TR006, 50 kontenjan, PSI & BPS akreditasyonlu, €23,250) Band 1 ister ve AB-dışı son başvuru tarihi 1 ŞUBAT 2027'dir (TR060 altında Neuroscience yolu da mevcut).",
+      "humanities_arts_media": "Dünya elit düzeyi: QS Subject 2026 English Literature #19 ve History #50! English Studies (€23,250), History (€23,250), Film (€23,250), Drama & Theatre Studies (1 Şub kapanış!, €23,250), Music (€23,250), Classics (€23,250) ve History of Art & Architecture (€22,560). Profesyonel Mimarlık/Ürün Tasarımı yoktur."
+    },
+    "general_notes": {
+      "advantages": [
+        "QS 2026 & 2027 genel sıralama #75 (İrlanda #1); QS Subject 2026'da Nursing #10, English Literature #19, Pharmacy #28, History #50, Law #73 ve toplam 22 alanda dünya ilk 100",
+        "AB-dışı başvurular CAO dışında my.tcd.ie üzerinden doğrudan ve rolling yapılır; LNAT veya AB-dışı Tıp için HPAT aranmaz",
+        "Duolingo English Test (120/100 Band B), IELTS single subject retake ve TOEFL iBT Home Edition kabul edilerek dil esnekliği sağlanır; yeni Ocak 2026 TOEFL ölçeği resmen yayımlanmıştır",
+        "Dublin 'Silicon Docks' (Meta, Google, Microsoft, Stripe, LinkedIn) merkezinde 500+ sanayi ortağı ve mezuniyet sonrası 2 yıl İrlanda çalışma izni (Third Level Graduate Programme)",
+        "UK Russell Group'a kıyasla belirgin biçimde daha makul 2027/28 AB-dışı harçları (Global Business €21,240, Pharmacy €21,860, Arts/Law/BESS/CS&Business €23,250, Engineering/CS/Bio €30,450) + Global Excellence ve E3 bursları (€2,000–€5,000)",
+        "1 yıllık Trinity International Foundation Programme (IFP), doğrudan kabul alamayan Türk lise diploması sahipleri için resmî köprü sunar"
+      ],
+      "risks_and_traps": [
+        "TÜRK DİPLOMASI KISITI: Türk MEB Lise Diploması yalnızca TCD'nin onayladığı belirli liselerden (liste için study@tcd.ie) doğrudan kabul edilir; diğer adaylar için IB / A-Level / ABD SAT-ACT rotası veya 1 yıllık IFP zorunludur",
+        "TIP VE DİŞ HEKİMLİĞİ TUZAĞI: Medicine (TR051) ve Dental Science (TR052) için Special Band tablosunda Türk Lise Diploması ve ABD SAT/ACT 'n/a'dır (IB 40 / A*A*A / French Bac 17/20 gerekir); ayrıca yıllık harç Max €62,000 ve kesin kapanış 1 Şubat 2027'dir",
+        "PSİKOLOJİ VE DRAMA ERKEN KAPANIŞI: Psychology (TR006), Drama & Theatre Studies (TR025) ve Music Education AB-dışı başvuruları genel tarih olan 31 Mayıs değil 1 ŞUBAT 2027'de kapanır!",
+        "GLOBAL EXCELLENCE İSTİSNALARI: Engineering, Natural Sciences, Computer Science & Statistics, Medicine, Dentistry ve Acting bu bursun dışındadır (STEM/CS/Müh için ayrı E3 bursuna başvurulmalıdır!)",
+        "DENTAL SCIENCE VE CLINICAL SPEECH YÜKSEK İNGİLİZCE: Band C gerekir (IELTS 7.0/6.5, TOEFL yeni 5.0/4.5, Duolingo 130/110); İngilizce eğitim veren özel Türk liselerinde muafiyet YOKTUR",
+        "MİMARLIK / ENDÜSTRİYEL TASARIM YOK: TCD'de profesyonel Mimarlık veya 3B Ürün/Endüstriyel Tasarım lisansı yoktur (yalnız History of Art and Architecture)",
+        "DUBLIN KONUT MALİYETİ & %3 HARÇ ARTIŞI: Trinity Hall rekabetçidir ve Dublin özel kiraları yüksektir; 2027/28 yeni girişliler için yıllık %3 harç artış politikası yürürlüktedir"
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre TCD hedefleyen adaylar için L11–L12 stratejisi: (1) Önce okulunuzun TCD'nin onaylı Türk liseleri listesinde olup olmadığını study@tcd.ie üzerinden teyit edin; değilse veya Tıp/Diş hedefliyorsanız IB/A-Level/SAT-ACT/IFP planını erken kurun. (2) ABD/AP + SAT/ACT rotası kullanacaksanız Band 1 (BESS, Global Business, Psychology, Pharmacy, Theoretical Physics, English Studies) için SAT 1400+ / ACT 32+ ve GPA 3.5+, Band 2 (CS, MSISS, PPES, Law, Bio&Biomed, History) için SAT 1350+ / ACT 30+ ve GPA 3.4+, Band 3 (Engineering, Film, Drama, Music) için SAT 1250+ / ACT 27+ ve GPA 3.2+ hedefleyin; CS, MSISS ve Engineering için güçlü matematik (AP Calculus AB/BC veya 12. sınıf ileri mat) omurgadır. (3) Medicine ve Dental Science'a Türk MEB veya SAT/ACT ile doğrudan başvuru yapılamadığını (Special Band 'n/a') unutmayın; sağlık bilimlerinde Pharmacy (€21,860, 5 yıl M.Pharm) veya Human Health & Disease çok daha gerçekçi hedeflerdir. (4) Psychology, Drama, Medicine ve Dental Science hedefliyorsanız 1 Şubat 2027 kapanışını ve 2 kurumsal e-postalı tavsiye mektubunu L12 sonbaharında hazır edin. (5) İngilizce eğitim veren özel Türk liselerinde otomatik muafiyet olmadığından L11 sonu/L12 başında IELTS 6.5/6.0 (Band C için 7.0/6.5), TOEFL yeni 4.5/4.0 (Band C için 5.0/4.5) veya Duolingo 120/100 tamamlayın. (6) Mimarlık/Ürün Tasarımı TCD'de olmadığından bu alanlar için UCD/TU Dublin/NCAD gibi alternatifleri listeye ekleyin."
+    },
+    "verification_gaps": [
+      "TCD'nin onaylı Türk liseleri listesi (AdmissionGuideUGNonEUFinal.pdf Table 1: 'Accepted for direct admission from specific high schools only. For list of schools, contact study@tcd.ie') kamuya açık sayfada yayımlanmamaktadır; okul bazlı teyit için study@tcd.ie ile iletişime geçilmelidir.",
+      "AP sınavları için kesin asgari AP sayısı, sayısal taban puanı, AP Calculus AB vs BC ayrımı, AP Seminar/Research sayımı ve 1. sınıf kredi muafiyeti tablosu TCD'nin resmî lisans kabul sayfalarında ve AdmissionGuideUGNonEUFinal.pdf belgesinde yayımlanmamıştır (UNVERIFIED).",
+      "2027/28 Medicine ve Dental Science resmî tablo satırları sabit rakam yerine 'Max €62,000' (2026/27: 'Max €60,000') olarak belirtilmiştir; kesin faturalama tutarı teklif mektubundan teyit edilmelidir.",
+      "Trinity International Foundation Programme (IFP) 2027/28 kesin yıllık öğrenim ücreti tutarı alt sayfalar 404 döndüğünden bu turda ham HTML'den doğrulanamamıştır (teklif depozitosu €2,000 ve başvuru ücreti €50 arama sonuçlarında görülmüştür; kesin tutar için IFP@tcd.ie teyidi gerekir).",
+      "Global Excellence Undergraduate Scholarship ve E3 Scholarships için yıllık kesin kontenjan sayısı ile Türkiye'ye özel sabit €2,000 vs €5,000 dağılımı kamuya açık sayfada belirtilmemiştir.",
+      "Resmî direct-applications web sayfasındaki tarih tablosu hâlen 2025/26 döngüsünü (30 Haziran 2026) gösterirken canlı 2027 lisans ders sayfaları genel AB-dışı kapanış tarihini 31 Mayıs 2027 (Medicine/Dentistry/Psychology/Drama/Music Education: 1 Şubat 2027) olarak vermektedir; güncel başvuru öncesinde my.tcd.ie portal tarihi yeniden kontrol edilmelidir.",
+      "irishimmigration.ie ve citizensinformation.ie siteleri otomatik isteklerde HTTP 403 döndürdüğünden vize finansal eşiği (€10,000/yıl yaşam gideri + €6,000 ön harç ödemesi) resmî arama özetlerinden derlenmiş ve source_urls listesine yalnızca doğrudan HTTP 200 açılan tcd.ie URL'leri eklenmiştir."
+    ],
+    "source_urls": [
+      "https://www.tcd.ie/study/country/turkey/",
+      "https://www.tcd.ie/study/country/usa/",
+      "https://www.tcd.ie/study/assets/PDF/AdmissionGuideUGNonEUFinal.pdf",
+      "https://www.tcd.ie/study/apply/admission-requirements/undergraduate/",
+      "https://www.tcd.ie/study/apply/making-an-application/undergraduate/",
+      "https://www.tcd.ie/study/apply/making-an-application/undergraduate/direct-applications/",
+      "https://www.tcd.ie/study/apply/alternative-paths-to-trinity/application-for-language-exemption/",
+      "https://www.tcd.ie/study/english-language-requirements/",
+      "https://www.tcd.ie/study/international/foundation-programme/",
+      "https://www.tcd.ie/study/international/scholarships/undergraduate/",
+      "https://www.tcd.ie/study/international/scholarships/undergraduate/geug.php",
+      "https://www.tcd.ie/e3/education/scholarships/",
+      "https://www.tcd.ie/courses/undergraduate/az/",
+      "https://www.tcd.ie/courses/undergraduate/fees/",
+      "https://www.tcd.ie/courses/undergraduate/fees/previous-undergraduate-fees/",
+      "https://www.tcd.ie/academicregistry/fees-and-payments/",
+      "https://www.tcd.ie/academicregistry/fees-and-payments/what-fees-do-I-need-to-pay/",
+      "https://www.tcd.ie/academicregistry/fees-and-payments/annual-fee-rate/",
+      "https://www.tcd.ie/academicregistry/fees-and-payments/free-fees-initiative/",
+      "https://www.tcd.ie/academicregistry/fees-and-payments/budget/",
+      "https://www.tcd.ie/accommodation/1st-year-students/",
+      "https://www.tcd.ie/courses/undergraduate/courses/computer-science/",
+      "https://www.tcd.ie/courses/undergraduate/courses/computer-science-jh/",
+      "https://www.tcd.ie/courses/undergraduate/courses/management-science-and-information-systems-studies/",
+      "https://www.tcd.ie/courses/undergraduate/courses/engineering/",
+      "https://www.tcd.ie/courses/undergraduate/courses/biomedical-engineering/",
+      "https://www.tcd.ie/courses/undergraduate/courses/biological-and-biomedical-sciences/",
+      "https://www.tcd.ie/courses/undergraduate/courses/medicine/",
+      "https://www.tcd.ie/courses/undergraduate/courses/dental-science/",
+      "https://www.tcd.ie/courses/undergraduate/courses/pharmacy/",
+      "https://www.tcd.ie/courses/undergraduate/courses/business-economics-and-social-studies/",
+      "https://www.tcd.ie/courses/undergraduate/courses/global-and-sustainable-business-bachelor-in-business-studies/",
+      "https://www.tcd.ie/courses/undergraduate/courses/philosophy-political-science-economics-and-sociology/",
+      "https://www.tcd.ie/courses/undergraduate/courses/law/",
+      "https://www.tcd.ie/courses/undergraduate/courses/psychology/",
+      "https://www.tcd.ie/courses/undergraduate/courses/english-studies/",
+      "https://www.tcd.ie/courses/undergraduate/courses/history/",
+      "https://www.tcd.ie/courses/undergraduate/courses/film/",
+      "https://www.tcd.ie/courses/undergraduate/courses/drama-and-theatre-studies/",
+      "https://www.tcd.ie/courses/undergraduate/courses/music/",
+      "https://www.tcd.ie/courses/undergraduate/courses/history-of-art-and-architecture/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "eu_heidelberg",
+    "university_name": "Heidelberg University (Ruprecht-Karls-Universität Heidelberg)",
+    "country": "Almanya",
+    "region": "EU",
+    "official_domain": "uni-heidelberg.de",
+    "academic_year_checked": "2026-2027 akademik yılı (WiSe 2026/27 & 2027 giriş döngüsü)",
+    "qs_2026_overall": "UNVERIFIED (ikincil kaynak özetlerinde #80 dünya olarak geçse de bu turda resmî uni-heidelberg.de sayfasında doğrudan teyit edilemedi)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (resmî uni-heidelberg.de 30 Mart 2026 duyurusu): Classics & Ancient History #8 dünya (#1 Almanya), Theology #11 dünya (#1 Almanya), Biological Sciences #28 dünya (#1 Almanya, +4), Archaeology #29 dünya (#4 Almanya), Philosophy #31 dünya (#4 Almanya, +18), Life Sciences & Medicine (geniş alan) #33 dünya (#2 Almanya), Medicine #34 dünya (#2 Almanya), Physics & Astronomy #43 dünya (#3 Almanya, +1), Law #49 dünya (#3 Almanya, +20), Arts & Humanities (geniş alan) #68 dünya (#4 Almanya), Pharmacy & Pharmacology İlk 100 dünya (#3 Almanya), Psychology İlk 100 dünya (#4 Almanya).",
+    "programs": [
+      {
+        "field_category": "medicine_health",
+        "name": "Medicine — Study Location Heidelberg (Humanmedizin)",
+        "ucas_or_program_code": "Staatsexamen",
+        "degree_type": "State Examination (Staatsexamen)",
+        "duration_years": 6.25,
+        "language": "Almanca (DSH-3 başvuru anında şart)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "12,5 dönem (6,25 yıl); QS Subject 2026: Medicine #34 dünya (#2 Almanya); YALNIZ Kış Dönemi (WiSe) başlangıç",
+          "Ülke çapında NC (bundesweit zulassungsbeschränkt): AB-dışı adaylar için ayrı ön kota (Baden-Württemberg/HZVO uygulaması genelinde tipik %5; resmî Heidelberg tüzüğünde doğrudan %5 sayısı yerine HZG/HZVO atfı bulunur — UNVERIFIED)",
+          "AB-dışı başvuru doğrudan heiCO portalından (uni-assist veya hochschulstart.de DEĞİL!); kesin son tarih (Ausschlussfrist): 15 Temmuz (geç belge kabul edilmez)",
+          "Resmî 14 Haziran 2023 Senato Tüzüğü formülü: %51 HZB notu (Alman ölçeğinde min 4,0) + %49 TestAS (dijital/kâğıt Matematik-Bilişim-Fen modülü VEYA dijital Tıp/Yaşam Bilimleri modülü); sıralamaya girmek için toplam puanın min %75'i şart",
+          "Türkiye (Türkei), Ek 2 bölgesel kotasında 'Region 2: Europa mit Status Entwicklungsland' grubundadır",
+          "Dil (başvuru anında 15 Temmuz'a kadar!): DSH-3 (veya TestDaF min 2×TDN 4 + 2×TDN 5 / Goethe C2 ≥2 bölümde 82 puan / DSD II 4 bölüm C1 / FSP yazılı Almanca ≤2,5); telc C1 Hochschule bu listede DSH-3 eşdeğeri olarak YER ALMAZ",
+          "TMS (Test für medizinische Studiengänge) AB/Alman Abitur havuzu (hochschulstart.de) içindir; AB-dışı yabancı HZB havuzunda TestAS kullanılır"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-heidelberg/medicine-study-location-heidelberg-staatsexamen"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Medicine — Study Location Mannheim (Humanmedizin, MaReCuM)",
+        "ucas_or_program_code": "Staatsexamen",
+        "degree_type": "State Examination (Staatsexamen)",
+        "duration_years": 6.25,
+        "language": "Almanca (DSH-3 başvuru anında şart)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "12,5 dönem (6,25 yıl); Mannheim Tıp Fakültesi entegre model müfredatı (MaReCuM); YALNIZ WiSe başlangıç",
+          "Heidelberg Tıp ile aynı AB-dışı ön kota tüzüğü: doğrudan heiCO, 15 Temmuz Ausschlussfrist, %51 HZB + %49 TestAS (MINT veya dijital Tıp/Yaşam Bilimleri), min %75 puan eşiği, Region 2 (Türkei)",
+          "Başvuru anında DSH-3 (veya eşdeğeri: TestDaF 2×TDN 4 + 2×TDN 5 / Goethe C2 / DSD II / FSP ≤2,5) zorunludur",
+          "AB-dışı başvuru öncesi uygun Studienkolleg kursu: M-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-mannheim/medicine-study-location-mannheim-staatsexamen"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Dentistry (Zahnmedizin, HeiCuDent)",
+        "ucas_or_program_code": "Staatsexamen",
+        "degree_type": "State Examination (Staatsexamen)",
+        "duration_years": 5.5,
+        "language": "Almanca (DSH-3 başvuru anında şart)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "11 dönem (5,5 yıl); uygulama ve hasta odaklı HeiCuDent müfredatı; YALNIZ WiSe başlangıç",
+          "Ülke çapında NC; AB-dışı doğrudan heiCO portalı, 15 Temmuz Ausschlussfrist",
+          "%51 HZB + %49 TestAS (MINT veya dijital Tıp/Yaşam Bilimleri modülü), min %75 eşik, Region 2 (Türkei)",
+          "Başvuru anında DSH-3 (veya TestDaF 2×TDN 4 + 2×TDN 5 / Goethe C2 / DSD II / FSP ≤2,5) zorunlu; Studienkolleg: M-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/dentistry/dentistry-state-examination"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Pharmacy (Pharmazie)",
+        "ucas_or_program_code": "Staatsexamen",
+        "degree_type": "State Examination (Staatsexamen)",
+        "duration_years": 4,
+        "language": "Almanca (DSH-3 başvuru anında şart)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "8 dönem (4 yıl); QS Subject 2026: Pharmacy & Pharmacology İlk 100 dünya (#3 Almanya); YALNIZ WiSe başlangıç",
+          "Ülke çapında NC; AB-dışı doğrudan heiCO portalı, 15 Temmuz Ausschlussfrist",
+          "%51 HZB + %49 TestAS (MINT veya dijital Tıp/Yaşam Bilimleri modülü), min %75 eşik, Region 2 (Türkei)",
+          "Başvuru anında DSH-3 (veya TestDaF 2×TDN 4 + 2×TDN 5 / Goethe C2 / DSD II / FSP ≤2,5) zorunlu; Studienkolleg: M-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/pharmacy/pharmacy-staatsexamen"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Molecular Biotechnology (100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca (DSH-2 başvuru anında şart)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; biyoloji, kimya, fizik, bilişim ve proses teknolojisi sentezi; YALNIZ WiSe başlangıç",
+          "Yerel NC (DoSV / AB-dışı ön kota tüzüğüne dahil!): heiCO portalı, 15 Temmuz Ausschlussfrist",
+          "%51 HZB + %49 TestAS (MINT veya dijital Tıp/Yaşam Bilimleri modülü), min %75 eşik, Region 2 (Türkei)",
+          "Başvuru anında DSH-2 (veya eşdeğeri: TestDaF 4×4, telc C1 Hochschule, DSD II, Goethe C2) zorunlu; Studienkolleg: M-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-biotechnology/molecular-biotechnology-bachelor-100"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biosciences (Biowissenschaften, 100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca (DSH-2 başvuru anında şart)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; QS Subject 2026: Biological Sciences #28 dünya (#1 Almanya!); YALNIZ WiSe başlangıç",
+          "Yerel NC (DoSV); son tarih 15 Temmuz (heiCO); başvuru anında DSH-2 zorunlu",
+          "Studienkolleg kursu: M-Kurs (ayrıca Biology %50 öğretmenlik/çift ana dal seçeneği de mevcuttur)"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/biosciences/biosciences-bachelor-100"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biochemistry (Biochemie, 100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca (DSH-2 başvuru anında şart)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; yerel NC (DoSV), son tarih 15 Temmuz (heiCO)",
+          "Başvuru anında DSH-2 zorunlu; Studienkolleg kursu: M-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/biochemistry/biochemistry-bachelor-100"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Physics (Physik, 100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; QS Subject 2026: Physics & Astronomy #43 dünya (#3 Almanya); YALNIZ WiSe başlangıç",
+          "Giriş sınavı prosedürüne (AP — entrance examination) tabidir; son tarih 15 Temmuz (heiCO)",
+          "Standart kayıt aşamasında DSH-2 gerekir; Studienkolleg kursu: T-Kurs (ayrıca %50 seçeneği mevcut)"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-bachelor-100"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Mathematics (Mathematik, 100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei — 1 Haziran–31 Ekim başvuru penceresi, heiCO)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T-Kurs (ayrıca %50 seçeneği mevcut)"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-bachelor-100"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Chemistry (Chemie, 100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; giriş sınavı prosedürü (AP — entrance examination), son tarih 15 Temmuz (heiCO)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T-Kurs (ayrıca %50 seçeneği mevcut)"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/chemistry/chemistry-bachelor-100"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Earth Sciences (Geowissenschaften, 100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca ve İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei, 1 Haziran–31 Ekim, heiCO)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/earth-sciences/earth-sciences-bachelor-100"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computer Science (Informatik, 100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca ve kısmen İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; giriş sınavı prosedürüne (AP — entrance examination) tabidir, son tarih 15 Temmuz (heiCO)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T-Kurs (ayrıca %50 seçeneği mevcut)"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/computer-science-bachelor-100"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Medical Informatics (Medizinische Informatik, 100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; Heilbronn University ile ortak yürütülen program (Deutschlandstipendium başvurusu Heilbronn Üniversitesi üzerinden yapılır!)",
+          "YALNIZ WiSe başlangıç; yerel NC (son tarih 15 Temmuz, heiCO); kayıt anında DSH-2 gerekir; Studienkolleg: T-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/medical-informatics/medical-informatics-bachelor-100"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Computational Linguistics (Computerlinguistik, 100%)",
+        "ucas_or_program_code": "B.A. 100%",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca ve İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "6 dönem; WiSe VE SoSe başlangıç; NC YOK (zulassungsfrei: WiSe 1 Haz–31 Eki, SoSe 1 Ara–30 Nis, heiCO)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T-Kurs (ayrıca %75/%50/%25 seçenekleri mevcut)"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/computational-linguistics/computational-linguistics-bachelor-100"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Economics (Volkswirtschaftslehre — VWL, 100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; %100 ana dalda NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO); %50 ve %25 seçeneklerinde ise yerel NC uygulanır (15 Temmuz)",
+          "Klasik İşletme (BWL / Business Administration) lisansı Heidelberg'de YOKTUR; ekonomi yalnız VWL olarak sunulur",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: W-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-bachelor-100"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Law (Rechtswissenschaft)",
+        "ucas_or_program_code": "Staatsexamen",
+        "degree_type": "State Examination (Staatsexamen)",
+        "duration_years": 5,
+        "language": "Almanca (DSH-3 başvuru anında şart)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "10 dönem (5 yıl); QS Subject 2026: Law #49 dünya (#3 Almanya, +20!); YALNIZ WiSe başlangıç",
+          "Yerel NC (DoSV); AB-dışı doğrudan heiCO portalı, kesin son tarih (Ausschlussfrist): 15 Temmuz",
+          "Resmî 20 Mart 2024 Hukuk Fakültesi Tüzüğü: %51 HZB notu (0–204 puan) + %49 Almanca Motivasyon Mektubu (maks. 4.000 karakter / 2 sayfa, 1–196 puan); bölgesel kota uygulanmaz",
+          "Başvuru anında DSH-3 (veya eşdeğeri) zorunludur; Studienkolleg kursu: S/W-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/law/law-staatsexamen"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Political Science (Politikwissenschaft, 75%)",
+        "ucas_or_program_code": "B.A. 75%",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca ve İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; yerel NC (son tarih 15 Temmuz, heiCO); %50 ve %25 seçenekleri de mevcut (%25 yan dalla kombinasyon)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: S/W-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/political-science/political-science-bachelor-75"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psychology (Psychologie, 100% — polivalent)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Ağırlıklı Almanca (bazı içerikler İngilizce; DSH-3 başvuru anında şart)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; QS Subject 2026: Psychology İlk 100 dünya (#4 Almanya); psikoterapistlik ruhsatına (Approbation/licensure) uygun polivalent yapı; YALNIZ WiSe başlangıç",
+          "Yerel NC (DoSV / AB-dışı ön kota tüzüğüne dahil!): doğrudan heiCO, 15 Temmuz Ausschlussfrist",
+          "%51 HZB + %49 TestAS (SADECE Matematik-Bilişim-Fen [MINT] modülü — Tıp/Yaşam Bilimleri değil!), min %75 eşik, Region 2 (Türkei)",
+          "Başvuru anında DSH-3 (veya TestDaF 2×TDN 4 + 2×TDN 5 / Goethe C2 / DSD II / FSP ≤2,5) zorunludur",
+          "Studienkolleg kursu: S-Kurs (M-Kurs DEĞİL — resmî eşleştirme tablosunda Psychologie = S!)"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/psychology/psychology-bachelor-100"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Translation Studies (Übersetzungswissenschaft, 100%)",
+        "ucas_or_program_code": "B.A. 100%",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca ve seçilen yabancı diller",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: S-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies/translation-studies-bachelor-100"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Translation and Communication Technologies (100%)",
+        "ucas_or_program_code": "B.A. 100%",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "İngilizce ve Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "6 dönem; Heidelberg University & TH Mannheim ortak disiplinlerarası program; YALNIZ WiSe başlangıç",
+          "NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO); kayıt anında DSH-2 gerekir; Studienkolleg kursu: S-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/translation-studies-for-information-technologies/translation-and-communication-technologies-bachelor-100"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "History (Geschichte, 75%)",
+        "ucas_or_program_code": "B.A. 75%",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "6 dönem; WiSe VE SoSe başlangıç; %75 ve %50 ana dallarda NC YOK (zulassungsfrei: WiSe 1 Haz–31 Eki, SoSe 1 Ara–30 Nis); %25 yan dalda NC var (WiSe, 15 Tem)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: S-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/history/history-bachelor-75"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "European Art History (Europäische Kunstgeschichte, 75%)",
+        "ucas_or_program_code": "B.A. 75%",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca (istisnai olarak İngilizce, Fransızca)",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: S/G-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/european-art-history/european-art-history-bachelor-75"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "American Studies (100%)",
+        "ucas_or_program_code": "B.A. 100%",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "İngilizce ve Almanca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO)",
+          "Genel lisans kabul sayfası tüm lisanslar için Almanca yeterliği (DSH-2) aramaktadır; Studienkolleg kursu: S-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/american-studies/american-studies-bachelor-100"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "English Studies (Anglistik, 75%)",
+        "ucas_or_program_code": "B.A. 75%",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "İngilizce ve Almanca (sayfa notu: 'Can be completed entirely in English: Yes')",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; WiSe VE SoSe başlangıç; giriş sınavı prosedürüne (AP — entrance examination) tabidir (WiSe 15 Temmuz, SoSe 15 Ocak, heiCO)",
+          "DİKKAT: Resmî program kartında 'Can be completed entirely in English: Yes' işareti bulunsa da Heidelberg'in merkezi dil yeterliği sayfası tüm lisanslarda Almanca (DSH-2) şartını belirtmektedir — başvuru öncesi resmî teyit önerilir (verification_gaps)",
+          "Studienkolleg kursu: S-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/english-studies/english-studies-bachelor-75"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sociology (Soziologie, 100%)",
+        "ucas_or_program_code": "B.A. 100%",
+        "degree_type": "B.A.",
+        "duration_years": 3,
+        "language": "Almanca ve İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; yerel NC (DoSV, son tarih 15 Temmuz, heiCO)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: S/W-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/sociology/sociology-bachelor-100"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Geography (Geographie, 100%)",
+        "ucas_or_program_code": "B.Sc. 100%",
+        "degree_type": "B.Sc.",
+        "duration_years": 3,
+        "language": "Almanca ve İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "6 dönem; YALNIZ WiSe başlangıç; NC YOK (zulassungsfrei, 1 Haz–31 Eki, heiCO)",
+          "Kayıt anında DSH-2 gerekir; Studienkolleg kursu: T/W/S-Kurs"
+        ],
+        "official_program_url": "https://www.uni-heidelberg.de/en/study/all-subjects/geography/geography-bachelor-100"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "conditional_with_YKS_4yr_placement",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "if_no_direct_hzb_or_no_yks_4yr_placement",
+      "minimum_gpa_percent": "AB-dışı NC ön kota tüzüğüne göre (Medizin, Zahnmedizin, Pharmazie, Molekulare Biotechnologie, Psychologie) KMK/Bavyera formülüyle dönüştürülmüş Alman HZB notu en az 4,0 olmalıdır (pratikte yüksek rekabet nedeniyle ~1,0–1,5 bandı gerekir).",
+      "details": "Heidelberg Üniversitesi yabancı diplomaları doğrudan Baden-Württemberg Bilim Bakanlığı talimatı doğrultusunda ZAB/anabin değerlendirme çerçevesine göre inceler. Türkiye'de 12 yıllık genel lise diploması (Lise Diploması) + ÖSYM YKS ile Türkiye'de 4 yıllık bir lisans programına örgün yerleştirme belgesi (Yerleştirme Sonuç Belgesi), anabin/DAAD çerçevesinde genellikle alana bağlı doğrudan üniversite giriş yeterliği (fachgebundene HZB) sağlar; yerleştirme belgesi yoksa veya lise türü doğrudan denklik vermiyorsa önce 2 dönemlik Studienkolleg Heidelberg (T-, M-, W-, G- veya S-Kurs) ve Feststellungsprüfung (FSP) gerekir. ÖNEMLİ: Studienkolleg başvurusu Baden-Württemberg'de doğrudan Studienkolleg'e değil heiCO üzerinden Heidelberg Üniversitesi'ne yapılır (WiSe: 1 Mayıs–30 Haziran, SoSe: 1 Kasım–15 Aralık), başvuru anında B2+ Almanca belgesi ve ardından zorunlu Almanca giriş sınavı (Aufnahmeprüfung) şarttır. AP politikası: Almanya'da AP sınavları YALNIZ akredite bir ABD Lise Diploması (KMK/anabin'in 9–12. sınıf kesintisiz devam, 16 akademik unit ve min 3,0/4,0 GPA koşullarıyla) birlikte doğrudan HZB sağlar; standart Türk MEB Lise Diploması'nın tek başına AP'lerle birleştirilmesi ZAB/anabin tarafından ABD diploması gibi doğrudan kabul EDİLMEZ."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "not_used_for_tr_meb_diploma_only_us_hs_diploma",
+      "min_ap_count": "Türk MEB diploması rotasında AP şartı YOKTUR (YKS 4 yıllık yerleştirme esastır). Yalnız akredite ABD Lise Diploması rotasında KMK/anabin uyarınca genel HZB için 5 AP veya alana özel HZB için 4 AP (tümü lise bitmeden alınmış olmalı).",
+      "min_ap_scores": "Standart Türk MEB diplomasında AP kullanılmaz (YKS + anabin esaslıdır). Yalnız akredite ABD Lise Diploması (KMK/anabin) rotasında her AP sınavı min 3/5.",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "TR MEB rotasında AP yerine YKS 4 yıllık sayısal/eşdeğer yerleştirme; ABD HS Diploma rotasında AP Calculus AB/BC (min 3/5) + fen AP'si"
+        ],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [
+          "TR MEB rotasında YKS 4 yıllık yerleştirme (veya Studienkolleg M/T-Kurs); ABD HS Diploma rotasında AP Calculus AB/BC + AP Bio/Chem/Physics (min 3/5)"
+        ],
+        "medicine_health": [
+          "TR MEB rotasında YKS 4 yıllık Tıp/Diş/Eczacılık (veya ilgili sağlık/fen) yerleştirme + TestAS + DSH-3; ABD HS Diploma rotasında AP Calculus AB/BC + fen AP'leri (min 3/5)"
+        ],
+        "econ_business_finance": [
+          "TR MEB rotasında YKS 4 yıllık yerleştirme (veya Studienkolleg W-Kurs); VWL %100 NC'siz"
+        ],
+        "law_ir_politics": [
+          "TR MEB rotasında YKS 4 yıllık Hukuk/Siyaset yerleştirme (veya Studienkolleg S/W-Kurs); Hukuk için başvuru anında DSH-3 + Almanca motivasyon mektubu"
+        ],
+        "psychology_cogsci": [
+          "TR MEB rotasında YKS 4 yıllık yerleştirme (veya Studienkolleg S-Kurs); Psychology için başvuru anında DSH-3 + TestAS MINT modülü"
+        ],
+        "humanities_arts_media": [
+          "TR MEB rotasında YKS 4 yıllık yerleştirme (veya Studienkolleg S/G-Kurs)"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP dersleri standart Türk MEB Lise Diploması'yla tek başına Alman HZB denkliği oluşturmaz (KMK/anabin'in AP rotası yalnız ABD Lise Diploması için geçerlidir).",
+        "Mezuniyet sonrası (gap year) alınan AP sınavları KMK/anabin doğrudan HZB rotasında geçerli değildir."
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "Heidelberg Üniversitesi'nde AP sınavları 1. sınıf kredi/ders muafiyeti (credit exemption) sağlamaz; yalnız uygun ABD Lise Diploması sahiplerinde üniversite giriş denkliği (HZB) için kullanılır. (Türk MEB diploması adaylarında temel değerlendirme YKS + anabin/ZAB üzerinden yapılır.)"
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "SAT/ACT tek başına Heidelberg Üniversitesi veya Almanya ZAB/anabin doğrudan HZB denkliği sağlamaz. Türk MEB diploması için YKS yerleştirme belgesi ve NC ön kota bölümlerinde TestAS belirleyicidir.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "TestAS (Test for Academic Studies — dijital veya kâğıt)",
+          "modules_or_topics": "Resmî 14 Haziran 2023 Heidelberg Senato Tüzüğü: Medicine (HD/MA), Dentistry, Pharmacy ve Molecular Biotechnology için dijital/kâğıt MINT (Mathematics, CS & Natural Sciences) VEYA dijital Medicine / Life Sciences modülü. Psychology için SADECE MINT modülü! Toplam dijital skor 200–400 ölçeğinde (kâğıt sınav Ek 1 tablosuyla dönüştürülür). Sıralamaya girmek için HZB (%51) + TestAS (%49) toplamının en az %75'i şarttır.",
+          "test_dates": "Yıl boyu testas.de takvimi; sonuç 15 Temmuz kesin son tarihine (Ausschlussfrist) kadar heiCO'ya yüklenmiş olmalıdır.",
+          "applies_to_programs": "Medicine (Heidelberg & Mannheim), Dentistry, Pharmacy, Molecular Biotechnology, Psychology (AB-dışı ön kota)"
+        },
+        {
+          "exam_name": "TMS (Test für medizinische Studiengänge)",
+          "modules_or_topics": "Alman/AB/EWR ve Alman Abitur sahibi adayların hochschulstart.de (AdH %60 / ZEQ %10) havuzunda kullanılır. AB-dışı yabancı HZB sahibi adaylar bu havuzda DEĞİL, TestAS esaslı %5'lik ön kotada yarışır.",
+          "test_dates": "hochschulstart.de / TMS resmî takvimi (yalnız AB/Alman HZB havuzu)",
+          "applies_to_programs": "Medicine, Dentistry (yalnız Alman/AB/EWR havuzu — Türk MEB + T.C. vatandaşı adaylara uygulanmaz!)"
+        },
+        {
+          "exam_name": "Üniversite İçi Giriş Sınavı (AP — Entrance Examination)",
+          "modules_or_topics": "Fakülteye özgü uygunluk/giriş değerlendirmesi (ör. Informatik, Physik, Chemie, English Studies); kesin ayrıntı ilgili bölüm tüzüğündedir.",
+          "test_dates": "Başvuru son tarihi: WiSe 15 Temmuz, SoSe 15 Ocak (heiCO)",
+          "applies_to_programs": "B.Sc. Computer Science, B.Sc. Physics, B.Sc. Chemistry, B.A. English Studies"
+        },
+        {
+          "exam_name": "Studienkolleg Heidelberg Aufnahmeprüfung (Giriş Sınavı)",
+          "modules_or_topics": "Zorunlu Almanca dil testi (muafiyet yoktur). Kabul alabilmek için başvuruda B2+ Almanca sertifikası gerekir.",
+          "test_dates": "Başvuru: WiSe 1 Mayıs–30 Haziran, SoSe 1 Kasım–15 Aralık; sınav tarihi kabul yazısıyla bildirilir (ör. ISZ takviminde dönem başı öncesi)",
+          "applies_to_programs": "Doğrudan HZB denkliği olmayan adaylar için 2 dönemlik Studienkolleg (T, M, W, G, S-Kurs)"
+        }
+      ],
+      "interview_required": "Standart AB-dışı lisans ve Staatsexamen başvurularında mülakat yoktur. (Law Staatsexamen'de mülakat yerine %49 ağırlıklı, maks. 4.000 karakterlik Almanca motivasyon mektubu değerlendirilir.)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Heidelberg'de düzenli lisans ve Staatsexamen programlarının ana dili ALMANCA olduğu için genel lisans kabulünde IELTS/TOEFL yerine Almanca (DSH-2 veya DSH-3) zorunludur. İngilizce yeterlik belgesi esas olarak İngilizce yüksek lisans (M.Sc./M.A.) programlarında aranır.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "ALMANCA ZORUNLU! Üç farklı düzey ve teslim zamanı vardır: (1) STANDART LİSANS (kayıt anında DSH-2 / C1): DSH-2, TestDaF (4×TDN 4), telc Deutsch C1 Hochschule, DSD II, Goethe-Zertifikat C2, ÖSD C2, Feststellungsprüfung (FSP) veya GIB (ISZ'de DSH sınav ücreti: €100, Eylül sonu/Mart sonu). (2) BAŞVURU ANINDA DSH-2 (15 Temmuz!): B.Sc. Molecular Biotechnology, Biosciences (100%), Biology (50%), Biochemistry, B.A. Philosophy. (3) BAŞVURU ANINDA DSH-3 (15 Temmuz — EN ZORLU KRİTER!): Medicine (HD & MA), Dentistry, Pharmacy, B.Sc. Psychology, Law (Staatsexamen), B.Sc. Physiotherapiewissenschaft. Resmî Med/Zahn/Pharm/Psych PDF'ine göre kabul edilen DSH-3 eşdeğerleri: DSH-3, TestDaF (min 2×TDN 4 + 2×TDN 5), Goethe-Zertifikat C2 (01.01.2012 sonrası, 4 bölümden en az 2'sinde ≥82 puan), DSD II (4 bölümde C1), FSP yazılı Almanca ≤2,5 — DİKKAT: telc Deutsch C1 Hochschule bu DSH-3 listesinde YER ALMAZ! (4) STUDIENKOLLEG BAŞVURUSU (B2+): DSD II, Goethe B2 (her bölüm ≥65 puan), telc B2 (≥240 puan) veya C1 Hochschule, TestDaF (4×TDN 3), ÖSD B2 (yazılı ≥53, sözlü ≥23), DSH-1 (≥%62), onSET B2.",
+      "notes": "Heidelberg Üniversitesi'nde tamamen İngilizce okutulan düzenli ve bağımsız bir lisans (Bachelor) programı pratikte YOKTUR (İngilizce öğretimli programlar yüksek lisans düzeyindedir). Tek istisna görünümü olarak B.A. English Studies (75%) sayfasında 'Can be completed entirely in English: Yes' ibaresi yer alsa da merkezi dil sayfası tüm lisanslar için Almanca (DSH-2) yeterliği şartını vurgulamaktadır; başvurmadan önce Service Portal üzerinden bireysel teyit önerilir. İngilizce eğitim veren özel Türk liselerinden mezuniyet Almanca şartını hiçbir şekilde kaldırmaz."
+    },
+    "application_process": {
+      "portal": "heiCO (heico.uni-heidelberg.de) — Heidelberg Üniversitesi'nin DOĞRUDAN çevrimiçi kampüs yönetim sistemi! ÖNEMLİ: AB-dışı adaylar Medicine, Dentistry, Pharmacy dahil TÜM lisans/Staatsexamen ve Studienkolleg başvurularını uni-assist veya hochschulstart.de yerine DOĞRUDAN heiCO üzerinden yapar (hochschulstart.de yalnız Alman/AB/EWR ve Alman HZB sahibi adaylar içindir). Not: heiCO bakım kesintisi 23 Aralık 2026 18:00 – 4 Ocak 2027 07:30 arasıdır.",
+      "deadlines": [
+        {
+          "round": "Studienkolleg — Yaz Dönemi (SoSe)",
+          "date": "1 Kasım – 15 Aralık",
+          "note": "heiCO üzerinden; B2+ Almanca belgesi zorunlu, geç belge kabul edilmez"
+        },
+        {
+          "round": "NC'li / Giriş Sınavlı Lisans — Yaz Dönemi (SoSe)",
+          "date": "1 Aralık – 15 Ocak",
+          "note": "Ör. English Studies 75%; yalnız SoSe açılan bölümler için (Medicine/Dentistry/Pharmacy/Law/Psychology SoSe açılmaz!)"
+        },
+        {
+          "round": "NC'siz Lisans (ZG) — Yaz Dönemi (SoSe)",
+          "date": "1 Aralık – 30 Nisan",
+          "note": "Ör. Computational Linguistics, History 75%/50% (heiCO)"
+        },
+        {
+          "round": "Harç Muafiyeti (%5 Kota, § 6 LHGebG) — Yaz Dönemi",
+          "date": "15 Ocak",
+          "note": "studiengebuehren@zuv.uni-heidelberg.de (karar Mart'ta)"
+        },
+        {
+          "round": "EU/Alman HZB — Tıp/Diş/Eczacılık (hochschulstart.de)",
+          "date": "31 Mayıs (eski mezunlar) / 15 Temmuz (yeni mezunlar)",
+          "note": "Yalnız Alman/AB/EWR ve Alman HZB sahipleri içindir"
+        },
+        {
+          "round": "Studienkolleg — Kış Dönemi (WiSe)",
+          "date": "1 Mayıs – 30 Haziran",
+          "note": "heiCO üzerinden; B2+ Almanca belgesi zorunlu, geç belge kabul edilmez"
+        },
+        {
+          "round": "AB-dışı Tıp (HD/MA), Diş, Eczacılık, Mol. Biotech, Psikoloji, Hukuk — WiSe",
+          "date": "1 Haziran – 15 Temmuz (Ausschlussfrist)",
+          "note": "YALNIZ WiSe! Eksik/geç belge kesinlikle reddedilir; DSH-3 (Mol. Biotech DSH-2) + TestAS (Hukuk'ta motivasyon mektubu) 15 Temmuz'a kadar yüklenmelidir"
+        },
+        {
+          "round": "Diğer NC'li / Giriş Sınavlı Lisans (CS, Fizik, Kimya, Siyaset, Sosyoloji) — WiSe",
+          "date": "1 Haziran – 15 Temmuz",
+          "note": "heiCO üzerinden (Biosciences ve Biochemistry DSH-2 başvuru anında!)"
+        },
+        {
+          "round": "NC'siz Lisans (ZG: Matematik, VWL %100, Tarih, Sanat Tarihi vb.) — WiSe",
+          "date": "1 Haziran – 31 Ekim",
+          "note": "heiCO üzerinden"
+        },
+        {
+          "round": "Harç Muafiyeti (%5 Kota, § 6 LHGebG) — Kış Dönemi",
+          "date": "15 Temmuz",
+          "note": "studiengebuehren@zuv.uni-heidelberg.de (karar Ağustos'ta)"
+        },
+        {
+          "round": "Hans-Peter Wild Talent Bursu (MINT, €1.000/ay)",
+          "date": "15 Mayıs – 31 Temmuz",
+          "note": "Ayrı çevrimiçi burs portalı; kabul yazısı henüz gelmeden başvurulabilir"
+        },
+        {
+          "round": "Deutschlandstipendium (€300/ay)",
+          "date": "1 Ağustos 2027 başlangıç (yıllık WiSe dönemi)",
+          "note": "Kabul/kayıt öncesi başvuru mümkün; Medical Informatics adayları Heilbronn Üniv.'e başvurur"
+        },
+        {
+          "round": "Amirana Bursu (Tıp/Diş — acil ihtiyaç/son yıl)",
+          "date": "15 Kasım",
+          "note": "Sonraki yıl finansmanı için (DAC listesi şartı)"
+        }
+      ],
+      "reference_letters_count": "Standart lisans ve Staatsexamen kabulünde tavsiye mektubu istenmez. (İstisna: Hans-Peter Wild Talent Bursu için MINT alanından en az 2 tavsiye mektubu zorunludur.)",
+      "essays_or_personal_statement": "Standart NC'siz/TestAS'lı bölümlerde motivasyon mektubu istenmez. KRİTİK İSTİSNA — Law (Rechtswissenschaft Staatsexamen): AB-dışı adaylar için Almanca yazılmış, en fazla 4.000 karakter / 2 sayfalık motivasyon mektubu ZORUNLU olup seçim puanının %49'unu (1–196 puan) oluşturur! (Ayrıca Hans-Peter Wild ve Deutschlandstipendium burslarında motivasyon beyanı istenir.)",
+      "portfolio_or_maker_supplement": "Yok (mimarlık, tasarım ve güzel sanatlar lisansı bulunmamaktadır).",
+      "required_documents_checklist": [
+        "heiCO (heico.uni-heidelberg.de) hesabı ve eksiksiz çevrimiçi başvuru formu",
+        "Türk MEB Lise Diploması (HZB) + lise dönem not dökümleri (transkript)",
+        "ÖSYM YKS Sonuç ve 4 yıllık örgün lisans Yerleştirme Sonuç Belgesi (anabin/ZAB doğrudan HZB kontrolü için)",
+        "Yeminli/resmî Almanca veya İngilizce tercümeler (Almanca/İngilizce dışındaki tüm belgeler için orijinal dil + resmî mühürlü/noterli tercüme — Heidelberg certification-of-documents standardı)",
+        "Almanca yeterlik belgesi: kayıt anında DSH-2; Mol. Biotech/Biosciences/Biochem/Philosophy için başvuru anında DSH-2; Med/Dent/Pharm/Psych/Law için başvuru anında DSH-3 (Studienkolleg için başvuru anında B2+)",
+        "TestAS sonuç belgesi (Medizin HD/MA, Zahnmedizin, Pharmazie, Molekulare Biotechnologie: MINT veya dijital Medicine/Life Sciences; Psychologie: yalnız MINT modülü)",
+        "Law (Rechtswissenschaft) için Almanca Motivasyon Mektubu (maks. 4.000 karakter / 2 sayfa)",
+        "Önceden üniversite eğitimi/kayıt varsa tüm üniversite transkriptleri / mezuniyet belgeleri (ve varsa Almanya Exmatrikulation belgesi)",
+        "ZImmO beyanı (ön kota başvurularında § 5 Abs. 2 Nr. 6 ZImmO)",
+        "Pasaport taraması ve biyometrik fotoğraf (kayıt/vize aşaması)",
+        "Kayıt/vize aşamasında: sağlık sigortası belgesi, €992/ay Sperrkonto veya finansal kanıt ve Semesterbeitrag (€189,80) + AB-dışı harç (€1.500) dekontu (APS sertifikası yalnız Çin, Moğolistan, Hindistan, Vietnam içindir — Türkiye için GEREKMEZ!)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "Baden-Württemberg eyalet yasası (LHGebG) uyarınca AB/EEA dışı yabancı HZB sahibi derece öğrencileri için: €1,500 / dönem (€3,000 / yıl) öğrenim ücreti + €189.80 / dönem (€379.60 / yıl) zorunlu Semesterbeitrag = toplam €3,379.60 / yıl. (Semesterbeitrag dökümü: €80.00 idari ücret + €95.00 Studierendenwerk sosyal katkısı + €10.00 öğrenci birliği + €2.30 nextbike + €2.50 tiyatro kartı). İSTİSNALAR: (1) AB/EEA vatandaşları ve Alman HZB (Abitur) sahipleri €1,500 harçtan muaftır; (2) Studienkolleg döneminde €1,500 harç alınmaz, yalnız Semesterbeitrag ödenir; (3) Değişim/exchange öğrencilerinin dönem katkısı €109.10'dur; (4) § 6 LHGebG uyarınca Heidelberg Üniversitesi ilk dönem öğrencilerinin en fazla %5'ini harçtan muaf tutabilir (son tarih: 15 Temmuz / 15 Ocak).",
+      "annual_tuition_eu": "€0 öğrenim ücreti (EU/EEA ve Alman Abitur sahipleri €1,500 eyalet harcından muaftır) + €189.80 / dönem (€379.60 / yıl) zorunlu Semesterbeitrag.",
+      "estimated_annual_living_cost": "Resmî uni-heidelberg.de/financial-matters aylık gider dökümü (~€1,000/ay ortalama; yaşam tarzı ve özel kiraya göre €1,000–€1,300/ay): Öğrenci yurdu kirası €270–€450/ay (iade edilebilir yurt depozitosu €650), zorunlu kamu öğrenci sağlık sigortası €140–€150/ay, Mensa sıcak yemek ~€150/ay (~€5/öğün), market €100–€200/ay, toplu taşıma ~€65/ay, Rundfunkbeitrag (TV/radyo vergisi) €18/ay, telefon €10–€20/ay. UYARI: Heidelberg'de tüm öğrencilerin yalnızca ~%15'i Studierendenwerk yurtlarına yerleşebilmektedir; özel oda/WG piyasası rekabetçidir.",
+      "visa_blocked_account_or_proof": "Almanya öğrenci vizesi / oturum izni için resmî asgari geçim kanıtı: €992 / ay (€11,904 / yıl) — tipik olarak Bloke Hesap (Sperrkonto), burs belgesi veya noterli taahhütname ile (resmî financial-matters sayfasından doğrulandı). T.C. vatandaşları Almanya'ya giriş öncesi eğitim vizesi almak zorundadır (Heidelberg, öğrencilerine ücretsiz VisaFlow uygulaması için UNIHEIDELBERG25 kodunu sunar). Öğrenim amaçlı vize turist/Schengen vizesinden dönüştürülemez.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Hans-Peter Wild Talent Scholarships (MINT)",
+          "coverage": "€1,000 / ay (ilk etapta 2 dönem; başarı şartıyla normal öğrenim süresi sonuna kadar)",
+          "criteria": "Tüm uyruklar; 1. dönemden başlayan (min %50 paylı) MINT/STEM lisans veya yüksek lisans öğrencileri; Alman ölçeğine çevrilmiş not + en az 2 MINT tavsiye mektubu + CV + motivasyon + ödül/proje kanıtları",
+          "deadline": "15 Mayıs – 31 Temmuz (her yıl WiSe için)"
+        },
+        {
+          "name": "Deutschlandstipendium (Germany Scholarship)",
+          "coverage": "€300 / ay (€3,600 / yıl; gelir testi YOK)",
+          "criteria": "Tüm uyruklar; üstün akademik başarı, gönüllülük/toplumsal katkı ve kişisel koşullar; 1. dönem yeni öğrencileri kabul yazısı gelmeden başvurabilir (Studienkolleg hariç; Medical Informatics öğrencileri Heilbronn Üniv.'e başvurur)",
+          "deadline": "Bir sonraki dönem: 1 Ağustos 2027'de açılır"
+        },
+        {
+          "name": "§ 6 LHGebG AB-dışı Harç Muafiyeti (%5 Kota)",
+          "coverage": "€1,500 / dönem Baden-Württemberg öğrenim ücretinden muafiyet (Semesterbeitrag zorunlu kalır)",
+          "criteria": "Heidelberg Üniversitesi tüzüğü uyarınca 1. dönemden başlayan AB-dışı öğrenciler (üniversitenin %5 kontenjanı dahilinde)",
+          "deadline": "15 Temmuz (WiSe) / 15 Ocak (SoSe)"
+        },
+        {
+          "name": "Amirana Scholarship (Tıp ve Diş Hekimliği)",
+          "coverage": "Geçici/kısa dönem (genellikle maks. 1 yıl; tüm öğrenimi kapsamaz)",
+          "criteria": "DAC Listesi'ndeki düşük-orta gelirli ülkelerden gelen ve kusuru olmaksızın ani mali zorluğa düşen veya son yılını tamamlayan kayıtlı Tıp/Diş öğrencileri (Türkiye'nin güncel DAC Listesi uygunluğu başvurudan önce teyit edilmelidir)",
+          "deadline": "15 Kasım (sonraki yıl fonlaması)"
+        },
+        {
+          "name": "STIBET Graduation Completion Grant (DAAD destekli)",
+          "coverage": "€500 / ay (maks. 6 ay — yalnız son dönem tamamlama desteği)",
+          "criteria": "İyi not ortalamasına sahip, son döneminde kusuru olmadan mali güçlük yaşayan uluslararası öğrenciler (€1,500 harç ödemek için kullanılamaz)",
+          "deadline": "1–31 Ağustos (WiSe) / 1–28 Şubat (SoSe)"
+        },
+        {
+          "name": "DAAD Bursları (genel veritabanı)",
+          "coverage": "Programa göre değişken (çoğunlukla yüksek lisans ve araştırma düzeyinde kapsamlı destek)",
+          "criteria": "T.C. vatandaşlarına uygun lisans öncesi/mezuniyet sonrası programlar daad.de üzerinden kontrol edilmelidir",
+          "deadline": "Programa göre değişir (UNVERIFIED)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Heidelberg Üniversitesi'nde İngilizce eğitim ağırlıklı olarak YÜKSEK LİSANS düzeyindedir: M.Sc. Biomedical Engineering (Mannheim Tıp Fakültesi — lisans düzeyi YOKTUR!), M.Sc. Molecular Systems Science and Engineering (MSSE), M.Sc. Computer Engineering, M.Sc. Data and Computer Science, M.Sc. Scientific Computing, M.Sc. Mathematics of Machine Learning and Data Science, M.Sc. Physics, M.Sc. Molecular Biosciences, M.Sc. Computational Linguistics, M.Sc. Matter to Life, M.Sc. Translational Medical Research ve M.A. Transcultural Studies. Almanca C1 bariyerini aşmak istemeyen adaylar lisansını başka bir ülkede veya Türkiye'de İngilizce tamamlayıp bu İngilizce Heidelberg yüksek lisanslarına başvurabilir.",
+    "fit_by_field": {
+      "cs_software": "B.Sc. Computer Science (Informatik, %100/%50 — giriş sınavlı, WiSe), B.Sc. Medical Informatics (Heilbronn ortak, yerel NC) ve B.A. Computational Linguistics (NC'siz, WiSe & SoSe, Almanca+İngilizce) mevcuttur; tümü Almanca yeterliği (DSH-2) gerektirir.",
+      "core_engineering": null,
+      "design_3d_modeling": null,
+      "biomedical_bioeng": "Klasik Biyomedikal/Biyomühendislik LİSANSI YOKTUR (M.Sc. Biomedical Engineering yalnız yüksek lisans düzeyindedir, Mannheim Tıp Fakültesi). En yakın lisans seçenekleri: B.Sc. Molecular Biotechnology (%100, DSH-2 başvuru anında + TestAS) ve B.Sc. Medical Informatics.",
+      "molecular_compbio": "Heidelberg'in EN GÜÇLÜ araştırma alanlarından biri! QS Subject 2026: Biological Sciences #28 dünya (#1 Almanya!), Physics & Astronomy #43 (#3 Almanya). Molecular Biotechnology (TestAS + DSH-2 başvuruda), Biosciences, Biochemistry (DSH-2 başvuruda), Physics (AP), Chemistry (AP), Mathematics (NC'siz) ve Earth Sciences (NC'siz) sunulur; tamamı Almanca (DSH-2) ister.",
+      "medicine_health": "Almanya'nın en prestijli tıp okullarından biri: Medicine Heidelberg & Mannheim MaReCuM (#34 dünya / #2 Almanya!), Dentistry (HeiCuDent) ve Pharmacy (İlk 100 / #3 Almanya). AB-dışı ön kota doğrudan heiCO üzerinden 15 Temmuz'a kadar: DSH-3 + %51 HZB + %49 TestAS (MINT veya dijital Tıp/Yaşam Bilimleri) + Region 2 (Türkei) kotası!",
+      "econ_business_finance": "B.Sc. Economics (VWL %100) NC'sizdir ve WiSe başlar (W-Kurs, Almanca DSH-2). Klasik İşletme (BWL / Business Administration) veya Finans lisansı YOKTUR.",
+      "law_ir_politics": "QS Subject 2026: Law #49 dünya (#3 Almanya, +20)! Klasik Hukuk (Rechtswissenschaft Staatsexamen, 10 dönem): AB-dışı heiCO 15 Temmuz, DSH-3 başvuru anında + %51 HZB + %49 Almanca motivasyon mektubu (maks. 4.000 karakter, bölgesel kota YOK!). B.A. Political Science (%75/%50/%25) yerel NC'lidir (DSH-2).",
+      "psychology_cogsci": "QS Subject 2026: Psychology İlk 100 dünya (#4 Almanya), psikoterapistliğe uygun polivalent B.Sc. Psychology (100%). AB-dışı çok sıkı: 15 Temmuz Ausschlussfrist + DSH-3 başvuru anında + %51 HZB + %49 TestAS (YALNIZ MINT modülü!) + Studienkolleg S-Kurs!",
+      "humanities_arts_media": "QS Subject 2026: Classics & Ancient History #8 (#1 Almanya), Theology #11 (#1 Almanya), Archaeology #29, Philosophy #31! Translation Studies, Translation & Communication Technologies (TH Mannheim ortak), History (NC'siz, WiSe & SoSe), European Art History (NC'siz), American Studies (NC'siz), English Studies (AP, WiSe & SoSe), Sociology (NC) ve Geography (NC'siz) güçlüdür. Güzel Sanatlar / Film / Medya Prodüksiyonu yoktur."
+    },
+    "general_notes": {
+      "advantages": [
+        "Almanya'nın en eski ve dünya çapında en güçlü araştırma üniversitelerinden biri: QS Subject 2026'da Biological Sciences #28 (#1 DE), Classics #8 (#1 DE), Theology #11 (#1 DE), Archaeology #29, Philosophy #31, Medicine #34 (#2 DE), Physics #43 (#3 DE), Law #49 (#3 DE)",
+        "UK/ABD ve hatta Hollanda'ya kıyasla çok düşük toplam maliyet: €3,000/yıl AB-dışı harç + €379.60/yıl Semesterbeitrag (toplam €3,379.60/yıl)",
+        "Doğrudan heiCO portalı — uni-assist ücreti veya aracı olmadan tüm lisans, Staatsexamen (Tıp/Diş/Eczacılık dahil) ve Studienkolleg başvuruları tek sistemden yürütülür",
+        "Matematik, VWL (%100), Computational Linguistics, Earth Sciences, Geography, History (%75/%50), European Art History, Translation Studies gibi güçlü bölümler NC'sizdir (zulassungsfrei)",
+        "MINT öğrencileri için olağanüstü €1,000/ay Hans-Peter Wild Talent Bursu (tüm uyruklara açık, 1. dönemden itibaren!) ve €300/ay Deutschlandstipendium imkânı",
+        "Tıp/Diş/Eczacılık/Mol. Biotech/Psikoloji AB-dışı seçim formülü tamamen şeffaf ve öngörülebilirdir (%51 HZB + %49 TestAS, TMS gerekmez!)"
+      ],
+      "risks_and_traps": [
+        "İNGİLİZCE LİSANS YOK: Düzenli tüm lisans ve Staatsexamen programları Almanca yeterliği (DSH-2 veya DSH-3) ister; İngilizce ağırlıklı eğitim yalnız yüksek lisans düzeyindedir",
+        "BAŞVURU ANINDA DSH-3 TUZAĞI: Medicine (HD/MA), Dentistry, Pharmacy, Psychology ve Law için 15 Temmuz kesin son tarihinde DSH-3 şarttır (kayıt anında değil!); telc Deutsch C1 Hochschule DSH-3 listesinde YER ALMAZ!",
+        "BAŞVURU ANINDA DSH-2 TUZAĞI: Molecular Biotechnology, Biosciences (100%), Biology (50%), Biochemistry ve Philosophy için de DSH-2 belgesi 15 Temmuz'da hazır olmalıdır",
+        "EKSİK BELGE = KESİN RED: 15 Temmuz (ve Studienkolleg için 30 Haz / 15 Ara) kesin son tarihtir (Ausschlussfrist); sonradan belge tamamlamaya izin verilmez",
+        "AP YANILGISI: Standart Türk MEB Lise Diploması + AP kombinasyonu Almanya'da doğrudan HZB sağlamaz; AP yalnız akredite ABD Lise Diploması ile geçerlidir",
+        "EKSİK ALANLAR: Klasik Çekirdek Mühendislik (Makine, İnşaat, EE, Havacılık, Mekatronik), Mimarlık, Endüstriyel Tasarım, BWL (İşletme) ve Biyomedikal Mühendisliği LİSANSI YOKTUR",
+        "PSİKOLOJİ MODÜL VE KURS TUZAĞI: Psychology için TestAS'ta Tıp/Yaşam Bilimleri değil MINT modülü şarttır ve Studienkolleg eşleşmesi M-Kurs değil S-Kurs'tur!",
+        "KONUT KISITI: Studierendenwerk yurtları öğrencilerin yalnız ~%15'ini barındırabilmektedir; erken başvuru ve özel piyasa B planı şarttır"
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre Heidelberg Üniversitesi hedefleyen L11–L12 adayları için yol haritası: (1) EN KRİTİK EKSEN ALMANCADIR: AP veya İngilizce testlere ek olarak L11–L12 boyunca Almancayı en az C1'e (hedef Tıp/Diş/Eczacılık/Psikoloji/Hukuk ise TestDaF 2×4+2×5 veya Goethe C2 ≥2 bölümde 82 puan / DSD II C1 — yani DSH-3 düzeyine!) ulaştırmadan 15 Temmuz başvurusunu yapamazsınız. Doğrudan HZB yoksa Studienkolleg için en az B2+ sertifikasını 30 Haziran'a kadar hazır edin. (2) AP DENGESİ: Türk MEB diplomasında Almanya'nın AP değil YKS 4 yıllık örgün lisans yerleştirmesine baktığını unutmayın; AP'leri yalnız ABD/UK/Hollanda/İtalya paralel başvuruları ve akademik altyapı (ör. TestAS MINT başarısı için Calculus/Physics/Chemistry/Bio) amacıyla planlayın. (3) ALAN UYUMU: Makine/EE/İnşaat mühendisliği, Mimarlık, Endüstriyel Tasarım, Biyomühendislik veya İşletme (BWL) lisansı Heidelberg'de YOKTUR — bu alanlar için Almanya'da TU Munich/RWTH/KIT/Mannheim'a yönelin; Heidelberg'i Tıp/Diş/Eczacılık, Moleküler Biyoteknoloji/Biyoloji/Biyokimya, Fizik/Matematik/CS, Ekonomi (VWL), Hukuk, Psikoloji ve Beşeri Bilimler için listeleyin. (4) TESTAS PLANLAMASI: Medicine/Dentistry/Pharmacy/Mol. Biotech veya Psychology düşünüyorsanız L12 bahar dönemi bitmeden doğru TestAS modülüne girin (%49 ağırlık!) ve 15 Temmuz'dan önce yükleyin. (5) BÜTÇE: €3,379.60/yıl okul ücreti + €992/ay Sperrkonto (~€15,300/yıl toplam ilk yıl nakit gereksinimi); MINT adayları 15 Mayıs–31 Temmuz arasında mutlaka €1,000/ay Hans-Peter Wild Talent Bursu'na başvursun."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 GENEL sırası ikincil arama özetlerinde #80 olarak görülse de bu turda canlı uni-heidelberg.de sayfasında doğrudan teyit edilemedi; qs_2026_overall alanı bu nedenle UNVERIFIED olarak işaretlendi (QS Subject 2026 rakamları ise 30 Mart 2026 tarihli resmî Heidelberg haber bülteninden doğrudan doğrulandı).",
+      "Tıp, Diş Hekimliği ve Eczacılıkta AB-dışı ön kota oranı Baden-Württemberg/HZVO uygulaması genelinde %5 olarak anılsa da indirilen 14 Haziran 2023 Heidelberg Ön Kota Tüzüğü (prelim_quota.pdf) kesin yüzdeyi doğrudan yazmayıp HZG/HZVO maddelerine atıf yapmaktadır; %5 oranı resmî eyalet mevzuat metninden ayrıca teyit edilmelidir.",
+      "B.A. English Studies (75%) resmî program kartında 'Can be completed entirely in English: Yes' yazarken, merkezi language-requirements sayfası tüm lisanslar için Almanca (DSH-2) yeterliği şartı koymaktadır; bu program için Almanca muafiyeti olup olmadığı Service Portal (studium@uni-heidelberg.de) üzerinden teyit edilmelidir.",
+      "Computer Science (Informatik), Physics, Chemistry ve English Studies için 'entrance examination procedure' (AP) kapsamındaki 2027 güncel sınav formatı ve takvimi ilgili fakülte tüzüklerinden ayrıca kontrol edilmelidir.",
+      "Türkiye'nin güncel OECD DAC Listesi kapsamında Amirana Scholarship (Tıp/Diş acil ihtiyaç/son yıl bursu) uygunluğu bu turda doğrulanamadı; başvuru öncesi stipendien@alumni.uni-heidelberg.de veya güncel DAC listesinden teyit edilmelidir.",
+      "Studierendenwerk Heidelberg dış sitesi (studentenwerk.uni-heidelberg.de) bu turda bağlantı zaman aşımına uğradığı için yurt bekleme süreleri ve oda tipi bazlı güncel 2026-2027 kira üst sınırları doğrudan teyit edilemedi (bütçe ve %15 yurt oranı doğrudan uni-heidelberg.de resmî sayfalarından alındı).",
+      "DAAD başvuru veritabanı (daad.de/en/studying-in-germany/requirements/admission-database/) bu turda HTTP 503 döndürdüğünden Türkiye satırının en güncel anabin/DAAD metni doğrudan ham HTML olarak okunamadı; ancak Heidelberg'in ZAB/anabin esaslı değerlendirme politikası resmî uni-heidelberg.de sayfalarından doğrulandı.",
+      "AP Seminar ve AP Research'ün (AP Capstone) KMK/anabin ABD Lise Diploması 4/5 AP rotasında sayılıp sayılmadığı bu turda resmî KMK belgesinde doğrudan doğrulanamadı."
+    ],
+    "source_urls": [
+      "https://www.uni-heidelberg.de/en/study/all-subjects",
+      "https://www.uni-heidelberg.de/en/newsroom/universitat-heidelberg-top-placements-in-qs-rankings-by-subject",
+      "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/tuition-fees-for-international-students",
+      "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/fees-for-study-at-heidelberg-university",
+      "https://www.uni-heidelberg.de/en/study/management-of-studies/key-dates-deadlines",
+      "https://www.uni-heidelberg.de/en/study/management-of-studies/key-dates-deadlines/application-deadlines-for-the-1st-semester-of-undergraduate-degree-programmes",
+      "https://www.uni-heidelberg.de/en/study/management-of-studies/certification-of-documents",
+      "https://www.uni-heidelberg.de/en/study/application-enrolment/study-requirements",
+      "https://www.uni-heidelberg.de/en/study/application-enrolment/requirements-for-enrolment/evaluation-of-foreign-certificates-of-education",
+      "https://www.uni-heidelberg.de/en/study/advisory-services/learning-languages/language-requirements-for-international-students",
+      "https://www.uni-heidelberg.de/en/study/application-enrolment/starting-the-first-academic-semester-of-your-degree-programme/procedure-for-subjects-with-nationwide-admission-restrictions",
+      "https://www.uni-heidelberg.de/en/study/application-enrolment/starting-the-first-academic-semester-of-your-degree-programme/procedure-for-subjects-with-nationwide-admission-restrictions/procedure-for-subjects-with-nationwide-admission-restrictions-0",
+      "https://www.uni-heidelberg.de/en/study/application-enrolment/starting-the-first-academic-semester-of-your-degree-programme/procedure-for-subjects-with-nationwide-admission-restrictions/subjects-with-nationwide-admission-restrictions",
+      "https://www.uni-heidelberg.de/en/study/application-enrolment/starting-the-first-academic-semester-of-your-degree-programme/internal-university-selection-procedure",
+      "https://www.uni-heidelberg.de/en/study/application-enrolment/study-requirements/studienkolleg-and-feststellungsprufung",
+      "https://www.uni-heidelberg.de/en/study/application-enrolment/study-requirements/studienkolleg-and-feststellungsprufung/admission-to-the-preparatory-course-studienkolleg-application-documents",
+      "https://www.isz.uni-heidelberg.de/en/studienkolleg",
+      "https://www.isz.uni-heidelberg.de/en/entrance-stk-ksk",
+      "https://www.uni-heidelberg.de/en/study/international-studies/studying-in-heidelberg/destination-heidelberg/financial-matters",
+      "https://www.uni-heidelberg.de/en/study/international-studies/studying-in-heidelberg/destination-heidelberg/housing",
+      "https://www.uni-heidelberg.de/en/study/international-studies/studying-in-heidelberg/destination-heidelberg/living-in-heidelberg",
+      "https://www.uni-heidelberg.de/en/study/application-enrolment/study-requirements/regulations-for-international-students-visa",
+      "https://www.uni-heidelberg.de/en/study/management-of-studies/funding-of-studies/scholarships-for-students",
+      "https://www.uni-heidelberg.de/en/friends-supporters/germany-scholarship/what-is-the-germany-scholarship",
+      "https://www.uni-heidelberg.de/en/friends-supporters/germany-scholarship/how-can-i-apply",
+      "https://www.uni-heidelberg.de/en/friends-supporters/hans-peter-wild-talent-scholarships",
+      "https://www.uni-heidelberg.de/en/friends-supporters/hans-peter-wild-talent-scholarships/application",
+      "https://www.uni-heidelberg.de/en/alumni/career/scholarships/amirana-scholarship",
+      "https://www.uni-heidelberg.de/en/study/management-of-studies/funding-of-studies/graduation-completion-grant-for-international-students",
+      "https://backend.uni-heidelberg.de/en/documents/statutes-preliminary-quota-medicine-dentistry-pharmacy-molecular-biotechnology-psychology-2023-06-14/download",
+      "https://backend.uni-heidelberg.de/de/dokumente/sprachanforderungen-medzahnpharmpsych/download",
+      "https://backend.uni-heidelberg.de/de/dokumente/satzung-rechtswissenschaft/download",
+      "https://backend.uni-heidelberg.de/en/documents/zuordnung-studienfach-studienkollegkurs/download",
+      "https://heico.uni-heidelberg.de/",
+      "https://anabin.kmk.org/cms/public/startseite",
+      "https://www.hochschulstart.de/",
+      "https://www.uni-assist.de/en/",
+      "https://www.testas.de/en/"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -35890,11 +37784,11 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 79,
+  "verifiedCount": 82,
   "byRegion": {
     "EU": {
       "total": 39,
-      "done": 33
+      "done": 36
     },
     "UK": {
       "total": 18,
@@ -36707,8 +38601,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "İsveç",
       "region": "EU",
       "official_domain": "lunduniversity.lu.se",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 81,
@@ -36717,8 +38611,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "İrlanda",
       "region": "EU",
       "official_domain": "tcd.ie",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 82,
@@ -36727,8 +38621,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Almanya",
       "region": "EU",
       "official_domain": "uni-heidelberg.de",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 83,

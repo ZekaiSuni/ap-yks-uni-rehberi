@@ -1386,7 +1386,7 @@
       "country": "İsveç",
       "region": "EU",
       "official_domain": "lunduniversity.lu.se",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "law_ir_politics",
@@ -1395,8 +1395,8 @@
         "core_engineering",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #72): İngilizce lisanslar, UniversityAdmissions.se & burslar"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #72 (İsveç #1; QS 2027 #71; Sustainability 2027 #1). 15 program (10 tam EN lisans), 40 canlı URL, 6 doğrulama boşluğu. Kritik: lise son sınıflara koşullu kabul YOK — final diploma 1 Şub 2027'de hazır olmalı (Haziran mezunları bir sonraki 15 Oca turuna!). YKS yok; AP Calc AB/BC Math 4 sayılır. AB-dışı Güz 2027 harç: SEK 125k–205k/yıl (AB SEK 0). LU Global Scholarship yalnız 4 lisans programına açık. Konut garantisi var. Vize (2026): SEK 10.656/ay + 15 saat/hafta çalışma sınırı. IELTS 6.5/5.5 (TOEFL yeni 4.5/4.0)."
     },
     {
       "order": 81,
@@ -1405,7 +1405,7 @@
       "country": "İrlanda",
       "region": "EU",
       "official_domain": "tcd.ie",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "cs_software",
         "core_engineering",
@@ -1415,8 +1415,8 @@
         "psychology_cogsci",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #75): AB içi %100 İngilizce 10 alan, Türk diploması + AP/SAT, Tıp & harç"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #75 (İrlanda #1; Nursing #10, English #19, Pharmacy #28). 32 program (9 alan; Mimarlık/Ürün Tas. yok), 41 canlı URL, 7 doğrulama boşluğu. Türk lise diploması yalnız onaylı okullardan (%80–90) veya IFP Foundation; ABD SAT 1250–1400/ACT 27–32 rotası; YKS yok. Tıp/Diş Special Band: Türk/SAT kabul edilmez (IB 40/A*A*A). HPAT yalnız EU/CAO; LNAT yok. 2027/28 AB-dışı harç: €21.240–€30.450 (Tıp/Diş Max €62k, Ecz. 5 yıl €21.860). Global Excellence & E3 bursları €2k–€5k. my.tcd.ie (€55): Tıp/Diş/Psych/Drama 1 Şub, diğerleri 31 May."
     },
     {
       "order": 82,
@@ -1425,7 +1425,7 @@
       "country": "Almanya",
       "region": "EU",
       "official_domain": "uni-heidelberg.de",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "molecular_compbio",
@@ -1434,8 +1434,8 @@
         "psychology_cogsci",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #80): BW €1.500/dönem harç, Tıp/Moleküler Biyoloji/Hukuk, C1 Almanca + YKS"
+      "verified_date": "2026-12-21",
+      "notes": "QS Subject 2026: Classics #8, Bio #28, Medicine #34, Law #49 (genel QS 2026 UNVERIFIED). 26 program, 38 resmî URL, 8 doğrulama boşluğu. BW AB-dışı harç: €1.500/dönem + €189,80 katkı (€3.379,60/yıl; %5 muafiyet kotası). Doğrudan heiCO portalı (uni-assist/hochschulstart değil!). Türk MEB + 4 yıllık YKS yerleşimi şart (AP yalnız ABD diplomasında). Tamamen İngilizce standart lisans yok; Tıp/Diş/Ecz./Psikoloji/Hukuk için başvuru anında DSH-3 (telc C1 kabul edilmez!) + TestAS (%49) + HZB (%51). Sperrkonto €992/ay; Hans-Peter Wild €1.000/ay MINT."
     },
     {
       "order": 83,

@@ -1,0 +1,713 @@
+{
+  "id": "eu_tcd",
+  "university_name": "Trinity College Dublin (TCD)",
+  "country": "İrlanda",
+  "region": "EU",
+  "official_domain": "tcd.ie",
+  "academic_year_checked": "2027-2028 akademik yılı (2026-2027 karşılaştırmalı ücret ve başvuru takvimiyle)",
+  "qs_2026_overall": "#75 dünya (İrlanda #1 — TCD resmî açıklamalarına göre 2025'te #87'den 12 sıra yükselerek #75; QS World University Rankings 2027'de de #75 dünya ve istihdam çıktılarında #63 dünya)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (TCD resmî verileri; 43 alanda sıralama, 22 alanda dünya ilk 100, 34 alanda İrlanda #1): Nursing #10 dünya (#1 İrlanda & AB), English Language and Literature #19 dünya, Pharmacy and Pharmacology #28 dünya, History #50 dünya, Modern Languages #53, Education and Training #66, Law and Legal Studies #73. Geniş alanlarda Arts & Humanities, Life Sciences & Medicine ve Social Sciences & Management dünya ilk 100 içindedir. Ayrıca THE 2026'da 'Most International University' #24 dünya.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science",
+      "ucas_or_program_code": "CAO TR033",
+      "degree_type": "B.A. (Hons) / 5. yıl entegre M.C.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Resmî 2027 Admission Guide (Table 4): Competitive Admission Band 2 (IB 33, 3 A-Level AAA, ABD SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4, Türk Lise Diploması *yalnızca onaylı liseler* için %85)",
+        "Matematik: Subject Requirement Level 2 (IB HL 5 / A-Level C / ABD 12. sınıf C / Türk 12. sınıf %75)",
+        "100 kontenjan; 4 yıl B.A. (Hons) veya 5. yılı yüksek lisans olan entegre Master in Computer Science (MCS)",
+        "2027/28 AB-dışı harç: €30,450/yıl (2026/27: €29,570/yıl); AB-dışı son başvuru: 31 Mayıs 2027 (rolling — erken başvuru önerilir)",
+        "İngilizce: Band B (IELTS 6.5 / alt 6.0; TOEFL yeni ölçek 4.5 / alt 4.0); E3 Balanced Solutions bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/computer-science/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (Joint Honours: Computer Science and Business / Economics / Geography)",
+      "ucas_or_program_code": "CAO TR188 / TR197 / TR240 / TR241",
+      "degree_type": "B.A. (Joint Honours)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Table 4 (CS Joint Honours): Band 3 (IB 30, 3 A-Level ABB, SAT 1250 + GPA 3.2 / ACT 27 + GPA 3.2; Türk *onaylı lise* %80); ancak Business (JH) veya Economics (JH) ile birleştirildiğinde daha yüksek olan Band 2 (IB 33 / AAA / SAT 1350 + 3.4 / %85) uygulanır!",
+        "Matematik: CS (JH) ve Business (JH) Level 3 (IB HL 5 veya SL 7 / GCSE A/8 / ABD 11. sınıf A / Türk 10. sınıf %85)",
+        "2027/28 AB-dışı harç: Computer Science and Business & Economics and Computer Science €23,250/yıl | Computer Science and Geography €30,450/yıl",
+        "AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; E3 bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/computer-science-jh/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science, Linguistics and a Language (French / Spanish / Irish)",
+      "ucas_or_program_code": "CAO TR039",
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce + Seçilen Dil (Fransızca/İspanyolca/İrlandaca)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "20 kontenjan; Table 4: Band 3 (ortak alan eşikleri dikkate alınır)",
+        "Matematik Level 2 + seçilen dilde Level 1 (IB HL 6 / A-Level B)",
+        "2027/28 AB-dışı harç: €23,250/yıl; İngilizce Band B; E3 bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/computer-science-linguistics-and-a-language/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Management Science and Information Systems Studies (M.S.I.S.S.)",
+      "ucas_or_program_code": "CAO TR034",
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "27 kontenjan; veri analitiği, yöneylem araştırması, yazılım ve işletme bilimi birleşimi (School of Computer Science & Statistics)",
+        "Table 4: Band 2 (IB 33 / AAA / SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4 / Türk *onaylı lise* %85); Matematik Level 2",
+        "2027/28 AB-dışı harç: €30,450/yıl (2026/27: €29,570/yıl); AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; E3 bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/management-science-and-information-systems-studies/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Engineering (Common Entry → Civil/Structural/Env, Computer, Electronic, Electronic & Computer, Mechanical & Manufacturing, Biomedical)",
+      "ucas_or_program_code": "CAO TR032",
+      "degree_type": "B.A.I. (4 yıl) / M.A.I. (5 yıl entegre yüksek lisans)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "195 kontenjan; ilk 2 yıl ortak mühendislik çekirdeği (Common Entry), 3. yıldan itibaren Biomedical, Civil/Structural & Environmental, Computer, Electronic, Electronic & Computer (JH) veya Mechanical & Manufacturing uzmanlaşması (5. yıl lisansüstü/M.A.I.)",
+        "Table 4: Band 3 (IB 30 / ABB / SAT 1250 + GPA 3.2 / ACT 27 + GPA 3.2 / Türk *onaylı lise* %80); Matematik Level 2 (IB HL 5 / A-Level C / ABD 12. sınıf C / Türk 12. sınıf %75)",
+        "Fitness to Practice şartı uygulanır; 2027/28 AB-dışı harç: €30,450/yıl; AB-dışı son başvuru: 31 Mayıs 2027",
+        "İngilizce Band B; Global Excellence hariçtir ancak E3 Balanced Solutions bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Engineering with Management",
+      "ucas_or_program_code": "CAO TR038",
+      "degree_type": "B.Sc. (Ing.) / M.A.I. (5 yıl)",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "27 kontenjan; Table 4: Band 3; Matematik Level 2; Fitness to Practice uygulanır",
+        "2027/28 AB-dışı harç: €30,450/yıl (5. yıl yüksek lisans); İngilizce Band B; E3 bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/engineering-with-management/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Environmental Science and Engineering",
+      "ucas_or_program_code": "CAO TR064",
+      "degree_type": "B.Sc. (Hons) / 5. yıl yüksek lisans",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "30 kontenjan; Table 4: Band 3; Matematik Level 2 + Group D (fen/matematik/coğrafya/CS) Level 2",
+        "2027/28 AB-dışı harç: €30,450/yıl; İngilizce Band B; E3 bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/environmental-science-and-engineering/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering (Engineering Common Entry uzmanlaşma yolu)",
+      "ucas_or_program_code": "CAO TR032",
+      "degree_type": "B.A.I. / M.A.I.",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Doğrudan ayrı 1. yıl giriş kodu yoktur; Engineering Common Entry (TR032) üzerinden 2 ortak yılın ardından 3. yılda seçilir",
+        "Table 4: Band 3; Matematik Level 2; Fitness to Practice; 2027/28 AB-dışı harç: €30,450/yıl (2026/27: €29,570/yıl)",
+        "İngilizce Band B; E3 bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/biomedical-engineering/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological and Biomedical Sciences (Human Genetics, Genetics, Biochemistry, Molecular Medicine, Immunology, Microbiology, Neuroscience, Physiology vb.)",
+      "ucas_or_program_code": "CAO TR060",
+      "degree_type": "B.A. (Moderatorship)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "235 kontenjan; ilk 2 yıl ortak fen temeli sonrası 11 uzmanlaşma (Biochemistry, Botany, Environmental Sciences, Genetics, Human Genetics, Immunology, Microbiology, Molecular Medicine, Neuroscience, Physiology, Zoology)",
+        "Table 4: Band 2 (IB 33 / AAA / SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4 / Türk *onaylı lise* %85); Matematik Level 4 + Group D'den 2 ders Level 2",
+        "2027/28 AB-dışı harç: €30,450/yıl (2026/27: €29,570/yıl); AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; E3 bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/biological-and-biomedical-sciences/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemical Sciences (Chemistry / Chemistry with Molecular Modelling / Medicinal Chemistry / Nanoscience)",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. (Moderatorship)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Table 4: Band 2; Matematik Level 4 + Group D'den 2 ders Level 2",
+        "2027/28 AB-dışı harç: €30,450/yıl; İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/chemical-sciences/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physical Sciences / Theoretical Physics / Mathematics",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. (Moderatorship)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Physical Sciences (Physics, Physics & Astrophysics, Nanoscience): Band 2; Matematik Level 1 + Group E Level 2",
+        "Theoretical Physics & Mathematics: Band 1 (IB 36 / A*AA / SAT 1400 + 3.5 / ACT 32 + 3.5 / Türk *onaylı lise* %90); Theoretical Physics için Matematik Level 1 + Physics Level 1",
+        "2027/28 AB-dışı harç: €30,450/yıl; İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/physical-sciences/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine",
+      "ucas_or_program_code": "CAO TR051",
+      "degree_type": "MB, BCh, BAO",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "136 kontenjan; ÇOK KRİTİK — AB-dışı son başvuru: 1 Şubat 2027 (kesin kapanış!)",
+        "HPAT-Ireland KURALI: TCD resmî Medicine sayfası açıkça 'all EU applicants applying via CAO will be required to sit the admissions test (HPAT – Ireland)' demektedir; AB-dışı doğrudan (my.tcd.ie) başvurularda HPAT zorunlu değildir",
+        "Table 1 SPECIAL BAND (yalnız Medicine & Dental Science): IB 40 (no HL<5, SL<4) / 3 A-Level A*A*A / French Bac 17/20 — DİKKAT: Türk Lise Diploması ve ABD SAT/ACT için Special Band 'n/a' olarak listelenmiştir!",
+        "Ders şartı (Table 4): Group C'den 1 ders Level 1 + 1 ders Level 2 (Physics yoksa Matematik Level 4 gerekir); Garda Vetting, Health Screening ve Fitness to Practice zorunlu",
+        "2027/28 AB-dışı harç: Max €62,000/yıl (2026/27: Max €60,000/yıl); İngilizce Band B; Global Excellence bursu kapsamı DIŞINDADIR"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/medicine/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Dental Science",
+      "ucas_or_program_code": "CAO TR052",
+      "degree_type": "B.Dent.Sc.",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "32 kontenjan; AB-dışı son başvuru: 1 Şubat 2027 (kesin kapanış!); HPAT aranmaz",
+        "Table 1 SPECIAL BAND: IB 40 / A*A*A / French Bac 17/20 (Türk Lise Diploması ve ABD SAT/ACT: 'n/a')",
+        "Ders şartı (Table 4): Group B'den 1 ders Level 1 + 1 ders Level 2; Garda Vetting, Health Screening ve Fitness to Practice zorunlu",
+        "İngilizce: Band C (YÜKSEK — IELTS 7.0 / alt 6.5; TOEFL yeni 5.0 / alt 4.5; Duolingo 130 / alt 110; Cambridge 190 / alt 180)",
+        "2027/28 AB-dışı harç: Max €62,000/yıl (2026/27: Max €60,000/yıl); Global Excellence bursu kapsamı DIŞINDADIR"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/dental-science/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Pharmacy",
+      "ucas_or_program_code": "CAO TR072",
+      "degree_type": "B.Sc. (Pharm) / 5. yıl entegre M.Pharm",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "75 kontenjan; QS Subject 2026: Pharmacy & Pharmacology #28 dünya! 4 yıl B.Sc. (Pharm) + 5. yıl yüksek lisans (M.Pharm); HPAT aranmaz",
+        "Table 4: Band 1 (IB 36 / A*AA / SAT 1400 + GPA 3.5 / ACT 32 + GPA 3.5 / Türk *onaylı lise* %90); Matematik Level 4 + Chemistry Level 2 + Group D Level 2",
+        "Garda Vetting, Health Screening ve Fitness to Practice zorunlu; AB-dışı son başvuru: 31 Mayıs 2027 (erken başvuru önerilir)",
+        "2027/28 AB-dışı harç: €21,860/yıl (2026/27: €21,230/yıl — diğer Health Sciences/STEM'e göre belirgin şekilde daha düşük!); İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/pharmacy/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Human Health and Disease",
+      "ucas_or_program_code": "CAO TR056",
+      "degree_type": "B.Sc. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "35 kontenjan; Table 4: Band 1; Group A (Physics/Chemistry) Level 2 + Biology Level 2",
+        "2027/28 AB-dışı harç: €27,680/yıl (2026/27: €26,880/yıl); İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/human-health-and-disease/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Physiotherapy",
+      "ucas_or_program_code": "CAO TR053",
+      "degree_type": "B.Sc. (Physio.)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "50 kontenjan; Table 4: Band 1; Matematik Level 4 + Group C'den 2 ders Level 2; Garda Vetting/Health Screening/Fitness to Practice",
+        "2027/28 AB-dışı harç: €27,680/yıl; İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/physiotherapy/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Clinical Speech and Language Studies",
+      "ucas_or_program_code": "CAO TR007",
+      "degree_type": "B.Sc. (Clin. Lang.)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "34 kontenjan; Table 4: Band 3; Matematik Level 5 + Group C Level 2 + İngilizce/yabancı dil Level 2; Garda Vetting/Health Screening/Fitness to Practice",
+        "İngilizce: Band C (IELTS 7.0 / alt 6.5; TOEFL yeni 5.0 / alt 4.5); 2027/28 AB-dışı harç: €42,440/yıl (2026/27: €41,210/yıl)"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/clinical-speech-and-language-studies/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Nursing (General Nursing)",
+      "ucas_or_program_code": "CAO TR091",
+      "degree_type": "B.Sc. (Cur.)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Nursing #10 DÜNYA (#1 İrlanda & AB)! 136 kontenjan; Garda Vetting/Health Screening/Fitness to Practice",
+        "2027/28 AB-dışı harç: €26,220/yıl; İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/nursing---general-nursing/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business, Economics and Social Studies (BESS)",
+      "ucas_or_program_code": "CAO TR081",
+      "degree_type": "B.A. (Hons) / B.B.S.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "236 kontenjan; İrlanda'nın tek ortak Business + Economics + Political Science + Sociology lisans programı",
+        "Table 4: Band 1 (IB 36 / A*AA / SAT 1400 + GPA 3.5 / ACT 32 + GPA 3.5 / Türk *onaylı lise* %90); Matematik Level 3",
+        "2027/28 AB-dışı harç: €23,250/yıl; AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; Global Excellence bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/business-economics-and-social-studies/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Global and Sustainable Business (Bachelor in Business Studies)",
+      "ucas_or_program_code": "CAO TR080",
+      "degree_type": "B.B.S. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "40 kontenjan; Table 4: Band 1; Matematik Level 3",
+        "2027/28 AB-dışı harç: €21,240/yıl (diğer Business/Arts €23,250'den €2,010 daha düşük!); AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/global-and-sustainable-business-bachelor-in-business-studies/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Philosophy, Political Science, Economics and Sociology (P.P.E.S.)",
+      "ucas_or_program_code": "CAO TR015",
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "43 kontenjan; Table 4: Band 2 (IB 33 / AAA / SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4 / Türk *onaylı lise* %85); Matematik Level 4",
+        "2027/28 AB-dışı harç: €23,250/yıl; AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; Global Excellence bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/philosophy-political-science-economics-and-sociology/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law",
+      "ucas_or_program_code": "CAO TR004",
+      "degree_type": "LL.B.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Law & Legal Studies #73 dünya; 90 kontenjan; özel ders ön şartı yok (LNAT aranmaz!)",
+        "Table 4: Band 2 (IB 33 / AAA / SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4 / Türk *onaylı lise* %85)",
+        "2027/28 AB-dışı harç: €23,250/yıl (2026/27: €22,580/yıl); AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; Global Excellence bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/law/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law (Joint Honours: Law and Political Science / Law and Business / Law and History)",
+      "ucas_or_program_code": "CAO TR018 / TR019 / TR580",
+      "degree_type": "LL.B. / B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "45 kontenjan; Table 4: Band 2 (Law & French/German için ayrıca ilgili dilde Level 1 gerekir)",
+        "2027/28 AB-dışı harç: €23,250/yıl; İngilizce Band B; Global Excellence bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/law-jh/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "European Studies",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce + 2 Avrupa Dili",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Table 4: Band 2; Irish/French/German/Italian/Polish/Russian/Spanish dillerinden birinde Level 1 veya iki dilde Level 2",
+        "2027/28 AB-dışı harç: €23,250/yıl; İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/european-studies/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology",
+      "ucas_or_program_code": "CAO TR006",
+      "degree_type": "B.A. (Moderatorship)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "50 kontenjan; DİKKAT — AB-dışı son başvuru: 1 ŞUBAT 2027 (diğer birçok Arts/Social Science'tan çok daha erken kapanır!)",
+        "Table 4: Band 1 (IB 36 / A*AA / SAT 1400 + GPA 3.5 / ACT 32 + GPA 3.5 / Türk *onaylı lise* %90); özel ders şartı yok; Fitness to Practice uygulanır",
+        "PSI ve BPS akreditasyonlu; 2027/28 AB-dışı harç: €23,250/yıl (2026/27: €22,580/yıl); İngilizce Band B; Global Excellence bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/psychology/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English Studies",
+      "ucas_or_program_code": "CAO TR023",
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: English Language and Literature #19 DÜNYA! 45 kontenjan; Table 4: Band 1; English Level 2",
+        "2027/28 AB-dışı harç: €23,250/yıl; AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B; Global Excellence bursu kapsamındadır"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/english-studies/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History",
+      "ucas_or_program_code": "CAO TR003",
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: History #50 DÜNYA! 45 kontenjan; Table 4: Band 2; 2027/28 AB-dışı harç: €23,250/yıl; AB-dışı son başvuru: 31 Mayıs 2027; İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/history/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film",
+      "ucas_or_program_code": "CAO TR042",
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "15 kontenjan; Table 4: Band 3; film teorisi, tarihi ve eleştirel analiz odağı (ayrıca Joint Honours mevcut); 2027/28 AB-dışı harç: €23,250/yıl; AB-dışı son başvuru: 31 Mayıs 2027"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/film/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Drama and Theatre Studies",
+      "ucas_or_program_code": "CAO TR025",
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "18 kontenjan; AB-dışı son başvuru: 1 ŞUBAT 2027; Table 4: Band 3 + ek değerlendirme (*Additional Assessment required — ders sayfasını kontrol edin)",
+        "2027/28 AB-dışı harç: €23,250/yıl (Not: The Lir Academy Acting / Stage Management non-CAO €26,080/yıl ve Global Excellence dışındadır)"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/drama-and-theatre-studies/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Music",
+      "ucas_or_program_code": "CAO TR002",
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "25 kontenjan; Table 4: Band 3 + ek değerlendirme (*Additional Assessment required); AB-dışı son başvuru: 31 Mayıs 2027 (Music Education ise 1 Şubat 2027!)",
+        "2027/28 AB-dışı harç: €23,250/yıl; İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/music/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History of Art and Architecture",
+      "ucas_or_program_code": "CAO TR043",
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "13 kontenjan; UYARI — profesyonel Mimarlık veya 3B Tasarım değil, sanat ve mimarlık tarihi lisansıdır",
+        "Table 4: Band 3; 2027/28 AB-dışı harç: €22,560/yıl; İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/history-of-art-and-architecture/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Classics, Ancient History and Archaeology",
+      "ucas_or_program_code": "CAO TR021",
+      "degree_type": "B.A. (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "23 kontenjan; Table 4: Band 3; İngilizce dışı dilde Level 2; 2027/28 AB-dışı harç: €23,250/yıl; İngilizce Band B"
+      ],
+      "official_program_url": "https://www.tcd.ie/courses/undergraduate/courses/classics-ancient-history-and-archaeology/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_only_from_specific_listed_schools_or_international_diploma",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_not_approved_school_or_no_ib_alevel_us_route",
+    "minimum_gpa_percent": "Resmî AdmissionGuideUGNonEUFinal.pdf (Table 1 — Türkiye Lise Diploması, *yalnızca onaylı liseler* için): Special Band (Medicine/Dental Science) n/a | Band 1: %90 | Band 2: %85 | Band 3: %80. (Table 3 ders eşikleri: Level 1 = 12. sınıf %80, Level 2 = 12. sınıf %75, Level 3 = 10. sınıf %85, Level 4 = 10. sınıf %80, Level 5 = 10. sınıf %75.)",
+    "details": "TCD'nin resmî Türkiye sayfası (tcd.ie/study/country/turkey/) doğrudan başvuru için öncelikle şu uluslararası diplomaları listeler: (1) GCE A Levels, (2) International Baccalaureate (IB), (3) US High School Diploma + SAT veya ACT. Bununla birlikte resmî Non-EU Undergraduate Admission Guide PDF'inin Table 1 ve Table 3 bölümlerinde 'Turkey – Lise Diplomasi' için önemli bir istisna yer alır: Türk Lise Diploması 'Accepted for direct admission from specific high schools only. For list of schools, contact study@tcd.ie' koşuluyla Band 1=%90, Band 2=%85, Band 3=%80 eşikleriyle doğrudan kabul edilebilir (Medicine ve Dental Science Special Band için 'n/a'dır!). Onaylı listede olmayan veya uluslararası diploması bulunmayan Türk adayların 1 yıllık Trinity International Foundation Programme (IFP — Marino Institute of Education kampüsü) üzerinden geçiş yapması gerekir. YKS (TYT/AYT) zorunlu tutulmamaktadır."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_as_supporting_evidence_under_us_route",
+    "min_ap_count": "Belirli bir zorunlu AP sayısı resmî olarak tanımlanmamıştır (UNVERIFIED)",
+    "min_ap_scores": "Belirli bir sayısal AP taban puanı resmî tabloda yayımlanmamıştır (AP skorları ABD müfredatında SAT/ACT'ye ek/tamamlayıcı akademik kanıt olarak değerlendirilir; UNVERIFIED)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Zorunlu AP listesi yayımlanmamıştır; Table 4 uyarınca Matematik Level 2 (ABD 12. sınıf C / Türk onaylı lise 12. sınıf %75) aranır; AP Calculus/CS destekleyici kanıttır"
+      ],
+      "core_engineering": [
+        "Zorunlu AP listesi yayımlanmamıştır; Matematik Level 2 aranır (Environmental Sci & Eng için ek Group D fen dersi Level 2)"
+      ],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [
+        "Engineering Common Entry (TR032) üzerinden Matematik Level 2; AP Physics/Calculus destekleyici kanıttır"
+      ],
+      "molecular_compbio": [
+        "Biological & Biomedical / Chemical Sciences: Matematik Level 4 + 2 adet Group D fen dersi Level 2; Physical Sciences: Matematik Level 1 + Group E Level 2; Theoretical Physics: Matematik Level 1 + Physics Level 1"
+      ],
+      "medicine_health": [
+        "DİKKAT: Medicine & Dental Science Special Band için Türk Lise Diploması ve ABD SAT/ACT 'n/a'dır (IB 40 / 3 A-Level A*A*A / French Bac 17/20 gerekir); Pharmacy için Band 1 + Matematik Level 4 + Chemistry Level 2 + Group D Level 2"
+      ],
+      "econ_business_finance": [
+        "BESS ve Global & Sustainable Business: Band 1 + Matematik Level 3; PPES: Band 2 + Matematik Level 4"
+      ],
+      "law_ir_politics": [
+        "Law & Law (JH): Band 2; özel ders şartı yok (Law & French/German için dil Level 1)"
+      ],
+      "psychology_cogsci": [
+        "Psychology: Band 1; özel ders şartı yok (AP Psychology/Statistics/Biology destekleyici kanıt olabilir)"
+      ],
+      "humanities_arts_media": [
+        "English Studies: Band 1 + English Level 2; History: Band 2; Film/Drama/Music/Classics/HA&A: Band 3 (Drama & Music ek değerlendirme içerir)"
+      ]
+    },
+    "excluded_ap_subjects": [],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "TCD'nin incelenen resmî lisans kabul sayfalarında ve AdmissionGuideUGNonEUFinal.pdf belgesinde AP sınavlarıyla 1. sınıf kredi/ders muafiyeti (advanced standing / credit exemption) tablosu yayımlanmamıştır. AP dersleri ve skorları ABD High School müfredatında SAT/ACT ile birlikte veya test-optional değerlendirmede 'additional evidence of academic merit' olarak dikkate alınır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "US High School rotasında esnek (alternative evidence) değerlendirme 2027 girişi için devam etmektedir: SAT/ACT puanı yoksa GPA (3.2–3.5/4.0 unweighted), transkript, 2 tavsiye mektubu, 500 kelimelik kişisel beyan ve AP/honors dersleri birlikte değerlendirilir. Puan sunulacaksa resmî Table 1 eşikleri (no essay/writing): Band 1 = SAT 1400 + GPA 3.5 / ACT 32 + GPA 3.5 | Band 2 = SAT 1350 + GPA 3.4 / ACT 30 + GPA 3.4 | Band 3 = SAT 1250 + GPA 3.2 / ACT 27 + GPA 3.2 (her bölüm min 500 SAT). Kurum kodları: SAT College Board 2494, ACT 5230. UYARI: Medicine ve Dental Science (Special Band) için SAT/ACT 'n/a'dır.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "HPAT-Ireland",
+        "modules_or_topics": "Tıp kabul testi (ACER — hpat-ireland.acer.org); yalnız AB/EEA/UK/İsviçre CAO başvuruları için geçerlidir",
+        "test_dates": "Kayıt son tarihi tipik olarak 15 Ocak (sınav Şubat ortası); CAO son tarih 1 Şubat",
+        "applies_to_programs": "TR051 Medicine — YALNIZ EU/CAO başvuruları (TCD resmî Medicine sayfasına göre AB-dışı doğrudan my.tcd.ie başvurularında HPAT aranmaz)"
+      },
+      {
+        "exam_name": "Drama / Music Additional Assessment",
+        "modules_or_topics": "Ders sayfasında belirtilen ek değerlendirme / seçme / anket süreci",
+        "test_dates": "Drama & Theatre Studies ve Music Education AB-dışı kapanış: 1 Şubat 2027; Music: 31 Mayıs 2027",
+        "applies_to_programs": "Drama and Theatre Studies (TR025), Music (TR002), Music Education, The Lir Acting (non-CAO)"
+      }
+    ],
+    "interview_required": "Standart TCD lisans programlarında genel mülakat yoktur. Drama/Music/Acting gibi yaratıcı sanat programlarında ek değerlendirme/seçme istenebilir."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Resmî TCD tablosu (tcd.ie/study/english-language-requirements/ — sonuçlar ders başlangıcından en fazla 2 yıl önce alınmış olmalı; TOEFL iBT Home Edition ve IELTS single subject retake KABUL EDİLİR!): (1) Band B (Standart UG — çoğu lisans): IELTS Academic 6.5 (her alt 6.0) | Duolingo English Test 120 (her alt 100) | TOEFL iBT Ocak 2026 sonrası YENİ ölçek 4.5 (her alt 4.0) [Ocak 2026 öncesi: 90 / her alt 21] | Cambridge C1/C2 180 (min 170) | PTE Academic 69 (her alt 59). (2) Band C (Yüksek UG — Dental Science TR052, Clinical Speech & Language Studies TR007 vb.): IELTS Academic 7.0 (her alt 6.5) | Duolingo 130 (her alt 110) | TOEFL iBT Ocak 2026 sonrası YENİ ölçek 5.0 (her alt 4.5) [önceki: 100 / her alt 23] | Cambridge C1/C2 190 (min 180) | PTE Academic 75 (her alt 69). (3) Band A — IFP Presessional Entry 1: IELTS 5.0 (Writing 5.0, diğerleri 4.5) | Duolingo 80 (Literacy 80, diğerleri 65) | TOEFL yeni 3.5 (W 3.5, diğerleri 3.0) [eski 64/16] | Cambridge 160 (min 150) | PTE 45 (alt 40). (4) Band A — IFP Presessional Entry 2 (daha yüksek IFP): IELTS 6.0 (alt 5.5) | Duolingo 105 (alt 90) | TOEFL yeni 4.0 (alt 3.5) [eski 72/18] | Cambridge 170 (alt 165) | PTE 59 (alt 50).",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "İrlandaca (Irish) şartı yoktur; eğitim dili tamamen İngilizce'dir. Ancak tüm adaylar genel matrikülasyon kuralı olarak İngilizce dışı ikinci bir dil dersi sunmalıdır (resmî PDF notu: İngilizce konuşulmayan bir ülkede lise okuyup standart İngilizce sınavı sunan adaylarda bu şart esnetilebilmektedir; dil spesifik bölümlerde ör. Law & French, European Studies, CS & Linguistics ise ilgili dilde Level 1/2 zorunludur).",
+    "notes": "TCD'nin lise İngilizce muafiyet listesi yalnızca şunları kapsar: Irish Leaving Cert, GCSE, European Baccalaureate, QQI/FETAC, French Bac OIB/International Option, IB English A1/A2/B, HKDSE, Malaysia SPM ve US High School Curriculum ('entire second level education at a US High School' şartıyla!). Dolayısıyla Türkiye'de İngilizce eğitim veren özel Türk liselerinden alınan MEB diploması otomatik İngilizce muafiyeti SAĞLAMAZ; onaylı IELTS/TOEFL/Duolingo/Cambridge/PTE sınavı zorunludur."
+  },
+  "application_process": {
+    "portal": "AB-dışı doğrudan başvuru: my.tcd.ie (her programın kendi sayfasındaki Apply bağlantısından; AB/EEA/UK/İsviçre ikametlileri ise CAO — cao.ie kullanır; statü vatandaşlığa değil İKAMETE göre belirlenir!). Başvuru ücreti: her program başvurusu için €55 iade edilmez. (IFP için ayrı başvuru ücreti: €50.)",
+    "deadlines": [
+      {
+        "round": "AB-dışı Doğrudan Başvuru Açılışı",
+        "date": "1 Kasım (2027 girişi için 1 Kasım 2026)",
+        "note": "Rolling admissions; popüler programlar erken baharda dolabileceğinden erken başvuru önerilir"
+      },
+      {
+        "round": "Yüksek Talep / Özel Kapanış — Medicine, Dental Science, Psychology, Drama & Theatre Studies, Music Education",
+        "date": "1 Şubat 2027 (kesin kapanış!)",
+        "note": "Canlı ders sayfalarından (2027 girişi) doğrulanmıştır — Psychology (TR006) de 1 Şubat 2027 kapanışlıdır!"
+      },
+      {
+        "round": "E3 Balanced Solutions Bursu (1. / 2. / 3. Tur)",
+        "date": "1 Şubat 2027 / 15 Mart 2027 / 1 Mayıs 2027",
+        "note": "Sonuçlar sırasıyla 1 Mart, 15 Nisan ve 31 Mayıs 2027'de açıklanır (sonrası bütçe varsa rolling)"
+      },
+      {
+        "round": "Genel AB-dışı Lisans Kapanışı (2027 ders sayfaları)",
+        "date": "31 Mayıs 2027",
+        "note": "CS, Engineering, BESS, Global Business, PPES, Law, Pharmacy, Biological & Biomedical Sciences, English, History, Film, Music vb. (Not: eski direct-applications tablosu 2025/26 döngüsü için 30 Haziran 2026 tarihini göstermeye devam etmektedir — 31 Mayıs 2027 esas alınmalıdır!)"
+      },
+      {
+        "round": "Global Excellence Undergraduate Scholarship ('All other regions' — Türkiye dahil)",
+        "date": "15 Haziran 2027 23:59 GMT",
+        "note": "Rolling değerlendirildiğinden erken başvuru kritiktir (Amerika: 1 Nisan, Afrika: 1 Mayıs, GD Asya & Okyanusya: 15 Temmuz 2027)"
+      },
+      {
+        "round": "CAO (yalnız AB/EEA/UK/İsviçre ikametli adaylar)",
+        "date": "HPAT kayıt ~15 Ocak | CAO normal kapanış 1 Şubat (17:00)",
+        "note": "AB-dışı Türkiye ikametli adaylar CAO'ya DEĞİL my.tcd.ie'ye başvurur"
+      }
+    ],
+    "reference_letters_count": "2 adet akademik tavsiye mektubu (biri rehber öğretmen/okul müdürü/danışman, biri öğretmen — kurumsal e-posta adresi zorunludur; Gmail/Hotmail kabul edilmez!)",
+    "essays_or_personal_statement": "1 sayfa (~500 kelime) akademik kişisel beyan (neden Trinity, seçilen programdan beklenti ve kampüse katkı). Burslar için ek 200 kelimelik katkı beyanı (Global Excellence / E3).",
+    "portfolio_or_maker_supplement": "Genel programlarda yoktur. Drama & Theatre Studies (TR025), Music (TR002), Music Education ve The Lir Acting programlarında ek değerlendirme/seçme istenebilir.",
+    "required_documents_checklist": [
+      "my.tcd.ie çevrimiçi başvurusu + program başına €55 iade edilmeyen başvuru ücreti",
+      "Geçerli pasaport kopyası",
+      "Türk MEB Lise Diploması (veya güncel lise not/sınav belgesi) — onaylı İngilizce çeviri + mühürlü 'certified true copy'",
+      "Lise transkriptleri (onaylı İngilizce çeviri ile)",
+      "Varsa IB / A-Level tahmini veya resmî sonuçları ya da ABD müfredatı için SAT (kod 2494) / ACT (kod 5230) / AP skorları",
+      "2 adet akademik tavsiye mektubu (yalnızca resmî/kurumsal okul e-postası üzerinden!)",
+      "~500 kelimelik kişisel beyan (Personal Statement)",
+      "Resmî İngilizce yeterlik testi skoru (Band B veya C — IELTS / TOEFL / Duolingo / Cambridge / PTE; en fazla 2 yıl eski)",
+      "Teklif kabulünde non-refundable kabul depozitosu + AB-dışı vize aşaması (irishimmigration.ie) finansal yeterlik belgesi",
+      "Sağlık / Mühendislik / Psikoloji / Sosyal Hizmet programlarında kayıt sonrası Garda Vetting, Health Screening ve Fitness to Practice"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/28 resmî TCD lisans ücret tablosu (tcd.ie/courses/undergraduate/fees/ — Yıl 1; ayrıca yıllık €212.75 SLC eklenir): Global & Sustainable Business €21,240 | Pharmacy (5. yıl PG) €21,860 (2026/27: €21,230) | History of Art & Architecture €22,560 | Arts/Humanities/Social Sciences/Law/Psychology/BESS/PPES/CS & Business/CS & Linguistics/Econ & CS/Drama/Film/Music/English/History €23,250 (2026/27: €22,580) | The Lir Acting & Stage Mgmt €26,080 | Nursing/Midwifery €26,220 | Human Health & Disease / OT / Physiotherapy / Radiation Therapy €27,680 (2026/27: €26,880) | STEM/CS/MSISS/Engineering (Biomed/Civil/Mech/Elec/Comp)/Biological & Biomedical Sciences/Chem/Physics/Math/Social Work €30,450 (2026/27: €29,570) | Clinical Speech & Language Studies €42,440 (2026/27: €41,210) | Medicine & Dental Science (5 yıl UG): Max €62,000/yıl (2026/27: Max €60,000/yıl). Fee Certainty Policy (annual-fee-rate): 2027/28 yeni girişliler için sonraki yıllarda yıllık %3 artış uygulanır (2026/27 girişlileri için %2.33).",
+    "annual_tuition_eu": "AB/EEA/UK/İsviçre vatandaşlığı + son 5 yılın 3 yılında AB/EEA/UK/İsviçre ikameti olan ilk kez lisans okuyan öğrenciler HEA Free Fees Initiative kapsamındadır: devlet çekirdek öğrenim ücretini öder, öğrenci yalnız Student Contribution Fee (€2,350 — Budget 2027 ile €2,500'den €150 kalıcı düşürülmüştür) + Student Levies & Charges (€212.75, 4 yıllık UG için) öder. (Free Fees şartını sağlamayan AB öğrencileri için 2027/28 Arts/Business toplam €5,681, STEM/Pharmacy €7,332, Medicine €8,371, Dental Science €9,339.)",
+    "estimated_annual_living_cost": "Dublin konaklaması pahalı ve rekabetçidir. 1. sınıf öğrencileri için resmî yurt olan Trinity Hall (Dartry, Dublin 6 — 2026/27: 11 Eylül 2026–5 Mayıs 2027, 236 gece): haftalık €178'den başlar (~€6,000+ sadece konaklama; my.tcd.ie üzerinden başvuran AB-dışı öğrenciler ayrıca Yugo Kavanagh Court / 3. parti yurtlara da başvurabilir). Yıllık toplam geçim (kira + gıda + ulaşım + sağlık sigortası + kişisel giderler) Dublin'de genellikle €12,000–€16,000+ düzeyindedir. 2026/27 için tüm öğrencilere harçta 3 taksit (%50 + %25 + %25; SLC %100 peşin) hakkı tanınmıştır.",
+    "visa_blocked_account_or_proof": "İrlanda Göçmenlik (ISD) uzun dönem öğrenci vizesi (Non-EEA) için bloke hesap YOKTUR; ancak 6 aylık şeffaf banka dökümleriyle ilk yıl yaşam giderleri için en az €10,000/yıl (+ sonraki her yıl için €10,000/yıl) erişilebilir fon ve €6,000 üzeri harçlarda en az €6,000'nun okula ön ödemesinin yapıldığı kanıtlanmalıdır. Özel sağlık sigortası zorunludur. Mezuniyet sonrası Third Level Graduate Programme ile AB-dışı mezunlar 2 yıla kadar İrlanda'da çalışma izni alabilir.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Global Excellence Undergraduate Scholarship",
+        "coverage": "€2,000–€5,000 (tek seferlik, 1. yıl öğrenim ücretinden indirim)",
+        "criteria": "AB-dışı ücret statüsü + 2027/28 lisans teklifi (Çin hariç). ÖNEMLİ İSTİSNALAR: Medicine, Dentistry, Acting, Engineering, Natural Sciences ve Computer Science & Statistics programları bu bursun DIŞINDADIR! Akademik başarı + Trinity topluluğuna katkı beyanı.",
+        "deadline": "15 Haziran 2027 23:59 GMT ('All other regions' — Türkiye dahil; rolling olduğundan erken başvuru önerilir)"
+      },
+      {
+        "name": "E3 Balanced Solutions for a Better World Scholarship",
+        "coverage": "€2,000–€5,000 (1 yıllık öğrenim ücretinden indirim)",
+        "criteria": "AB-dışı ücret statüsü + 1. yıl teklifi: BAI Engineering, Engineering with Management, Environmental Science & Engineering, CS, CS & Business, CS Linguistics & Language, MSISS, CS & Geography/Economics JH, Biological & Biomedical Sciences, Geography & Geoscience. 200 kelimelik E3 katkı beyanı.",
+        "deadline": "1. Tur: 1 Şubat 2027 | 2. Tur: 15 Mart 2027 | 3. Tur: 1 Mayıs 2027 (sonrası bütçe varsa rolling)"
+      },
+      {
+        "name": "Foundation Scholarship (Schols — Devam Eden Öğrenciler)",
+        "coverage": "Üniversite içi önemli muafiyet ve ayrıcalıklar (yalnız kayıtlı 2. yıl öğrencileri sınava girebilir)",
+        "criteria": "1. yıl kabulünde verilmez; lisans sırasında girilen rekabetçi sınavla kazanılır",
+        "deadline": "Üniversite içi akademik takvime göre"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "TCD'de Engineering (TR032/TR038/TR064), Computer Science (TR033) ve Pharmacy (TR072) programlarının 5. yılları entegre yüksek lisans (M.A.I. / M.C.S. / M.Pharm) olarak yapılandırılmıştır; bu sayede tek bir lisans kabulüyle 5 yılda yüksek lisans derecesi ve İrlanda'da 2 yıl mezuniyet sonrası çalışma izni (Third Level Graduate Programme) elde edilebilir.",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü: Silicon Docks ekosisteminin merkezinde Computer Science (TR033, 4/5 yıl MCS, €30,450), MSISS (TR034, analitik+IT+işletme, €30,450), Computer Science & Business/Economics JH (€23,250!) ve CS/Linguistics/Language (TR039, €23,250). Tamamı E3 bursu kapsamında!",
+    "core_engineering": "Çok güçlü: Engineering Common Entry (TR032, 195 kontenjan, 5 yıl M.A.I., €30,450) ile ilk 2 ortak yılın ardından Mechanical & Manufacturing, Electronic, Computer, Electronic & Computer, Civil/Structural/Environmental veya Biomedical seçilebilir. Engineering with Management (TR038) ve Environmental Science & Engineering (TR064) da mevcut.",
+    "design_3d_modeling": null,
+    "biomedical_bioeng": "Güçlü: Biomedical Engineering ayrı 1. yıl kodu yerine Engineering Common Entry (TR032) içinde uzmanlaşma olarak sunulur (5 yıl M.A.I., €30,450, E3 bursu). Yaşam bilimleri yönü için Biological & Biomedical Sciences (TR060) güçlü bir alternatiftir.",
+    "molecular_compbio": "Çok güçlü: Biological & Biomedical Sciences (TR060, 235 kontenjan, €30,450) altında Human Genetics, Genetics, Biochemistry, Molecular Medicine, Immunology, Microbiology, Neuroscience ve Physiology dahil 11 uzmanlaşma + Chemical Sciences (Molecular Modelling dahil) + Physical Sciences / Theoretical Physics.",
+    "medicine_health": "İrlanda #1 & çok yüksek sıralama (QS 2026 Nursing #10, Pharmacy #28!), ANCAK KRİTİK UYARI: Medicine (TR051) ve Dental Science (TR052) 1 Şubat 2027 kesin kapanışlıdır, yıllık Max €62,000 harçlıdır ve Special Band için Türk Lise Diploması ile ABD SAT/ACT 'n/a' kabul edilir (IB 40 / A*A*A gerekir). Buna karşın Pharmacy (TR072, 5 yıl M.Pharm, €21,860, HPAT yok, 31 Mayıs!) ve Human Health & Disease (€27,680) çok erişilebilir ve rekabetçidir.",
+    "econ_business_finance": "Çok güçlü: BESS (TR081, 236 kontenjan, €23,250), Global & Sustainable Business (TR080, €21,240 — en uygun harçlı lisanslardan!), PPES (TR015, €23,250) ve Economics & Computer Science JH (€23,250). Tamamı Global Excellence (€2,000–€5,000) kapsamında.",
+    "law_ir_politics": "Çok güçlü: QS Subject 2026 Law #73 dünya! Law (LL.B. TR004, €23,250, LNAT yok!), Law & Political Science / Law & Business / Law & History JH (TR018/019/580, €23,250), Law & French/German ve European Studies (€23,250). Global Excellence kapsamında.",
+    "psychology_cogsci": "Güçlü ancak erken tarih uyarısı: B.A. Psychology (TR006, 50 kontenjan, PSI & BPS akreditasyonlu, €23,250) Band 1 ister ve AB-dışı son başvuru tarihi 1 ŞUBAT 2027'dir (TR060 altında Neuroscience yolu da mevcut).",
+    "humanities_arts_media": "Dünya elit düzeyi: QS Subject 2026 English Literature #19 ve History #50! English Studies (€23,250), History (€23,250), Film (€23,250), Drama & Theatre Studies (1 Şub kapanış!, €23,250), Music (€23,250), Classics (€23,250) ve History of Art & Architecture (€22,560). Profesyonel Mimarlık/Ürün Tasarımı yoktur."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS 2026 & 2027 genel sıralama #75 (İrlanda #1); QS Subject 2026'da Nursing #10, English Literature #19, Pharmacy #28, History #50, Law #73 ve toplam 22 alanda dünya ilk 100",
+      "AB-dışı başvurular CAO dışında my.tcd.ie üzerinden doğrudan ve rolling yapılır; LNAT veya AB-dışı Tıp için HPAT aranmaz",
+      "Duolingo English Test (120/100 Band B), IELTS single subject retake ve TOEFL iBT Home Edition kabul edilerek dil esnekliği sağlanır; yeni Ocak 2026 TOEFL ölçeği resmen yayımlanmıştır",
+      "Dublin 'Silicon Docks' (Meta, Google, Microsoft, Stripe, LinkedIn) merkezinde 500+ sanayi ortağı ve mezuniyet sonrası 2 yıl İrlanda çalışma izni (Third Level Graduate Programme)",
+      "UK Russell Group'a kıyasla belirgin biçimde daha makul 2027/28 AB-dışı harçları (Global Business €21,240, Pharmacy €21,860, Arts/Law/BESS/CS&Business €23,250, Engineering/CS/Bio €30,450) + Global Excellence ve E3 bursları (€2,000–€5,000)",
+      "1 yıllık Trinity International Foundation Programme (IFP), doğrudan kabul alamayan Türk lise diploması sahipleri için resmî köprü sunar"
+    ],
+    "risks_and_traps": [
+      "TÜRK DİPLOMASI KISITI: Türk MEB Lise Diploması yalnızca TCD'nin onayladığı belirli liselerden (liste için study@tcd.ie) doğrudan kabul edilir; diğer adaylar için IB / A-Level / ABD SAT-ACT rotası veya 1 yıllık IFP zorunludur",
+      "TIP VE DİŞ HEKİMLİĞİ TUZAĞI: Medicine (TR051) ve Dental Science (TR052) için Special Band tablosunda Türk Lise Diploması ve ABD SAT/ACT 'n/a'dır (IB 40 / A*A*A / French Bac 17/20 gerekir); ayrıca yıllık harç Max €62,000 ve kesin kapanış 1 Şubat 2027'dir",
+      "PSİKOLOJİ VE DRAMA ERKEN KAPANIŞI: Psychology (TR006), Drama & Theatre Studies (TR025) ve Music Education AB-dışı başvuruları genel tarih olan 31 Mayıs değil 1 ŞUBAT 2027'de kapanır!",
+      "GLOBAL EXCELLENCE İSTİSNALARI: Engineering, Natural Sciences, Computer Science & Statistics, Medicine, Dentistry ve Acting bu bursun dışındadır (STEM/CS/Müh için ayrı E3 bursuna başvurulmalıdır!)",
+      "DENTAL SCIENCE VE CLINICAL SPEECH YÜKSEK İNGİLİZCE: Band C gerekir (IELTS 7.0/6.5, TOEFL yeni 5.0/4.5, Duolingo 130/110); İngilizce eğitim veren özel Türk liselerinde muafiyet YOKTUR",
+      "MİMARLIK / ENDÜSTRİYEL TASARIM YOK: TCD'de profesyonel Mimarlık veya 3B Ürün/Endüstriyel Tasarım lisansı yoktur (yalnız History of Art and Architecture)",
+      "DUBLIN KONUT MALİYETİ & %3 HARÇ ARTIŞI: Trinity Hall rekabetçidir ve Dublin özel kiraları yüksektir; 2027/28 yeni girişliler için yıllık %3 harç artış politikası yürürlüktedir"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre TCD hedefleyen adaylar için L11–L12 stratejisi: (1) Önce okulunuzun TCD'nin onaylı Türk liseleri listesinde olup olmadığını study@tcd.ie üzerinden teyit edin; değilse veya Tıp/Diş hedefliyorsanız IB/A-Level/SAT-ACT/IFP planını erken kurun. (2) ABD/AP + SAT/ACT rotası kullanacaksanız Band 1 (BESS, Global Business, Psychology, Pharmacy, Theoretical Physics, English Studies) için SAT 1400+ / ACT 32+ ve GPA 3.5+, Band 2 (CS, MSISS, PPES, Law, Bio&Biomed, History) için SAT 1350+ / ACT 30+ ve GPA 3.4+, Band 3 (Engineering, Film, Drama, Music) için SAT 1250+ / ACT 27+ ve GPA 3.2+ hedefleyin; CS, MSISS ve Engineering için güçlü matematik (AP Calculus AB/BC veya 12. sınıf ileri mat) omurgadır. (3) Medicine ve Dental Science'a Türk MEB veya SAT/ACT ile doğrudan başvuru yapılamadığını (Special Band 'n/a') unutmayın; sağlık bilimlerinde Pharmacy (€21,860, 5 yıl M.Pharm) veya Human Health & Disease çok daha gerçekçi hedeflerdir. (4) Psychology, Drama, Medicine ve Dental Science hedefliyorsanız 1 Şubat 2027 kapanışını ve 2 kurumsal e-postalı tavsiye mektubunu L12 sonbaharında hazır edin. (5) İngilizce eğitim veren özel Türk liselerinde otomatik muafiyet olmadığından L11 sonu/L12 başında IELTS 6.5/6.0 (Band C için 7.0/6.5), TOEFL yeni 4.5/4.0 (Band C için 5.0/4.5) veya Duolingo 120/100 tamamlayın. (6) Mimarlık/Ürün Tasarımı TCD'de olmadığından bu alanlar için UCD/TU Dublin/NCAD gibi alternatifleri listeye ekleyin."
+  },
+  "verification_gaps": [
+    "TCD'nin onaylı Türk liseleri listesi (AdmissionGuideUGNonEUFinal.pdf Table 1: 'Accepted for direct admission from specific high schools only. For list of schools, contact study@tcd.ie') kamuya açık sayfada yayımlanmamaktadır; okul bazlı teyit için study@tcd.ie ile iletişime geçilmelidir.",
+    "AP sınavları için kesin asgari AP sayısı, sayısal taban puanı, AP Calculus AB vs BC ayrımı, AP Seminar/Research sayımı ve 1. sınıf kredi muafiyeti tablosu TCD'nin resmî lisans kabul sayfalarında ve AdmissionGuideUGNonEUFinal.pdf belgesinde yayımlanmamıştır (UNVERIFIED).",
+    "2027/28 Medicine ve Dental Science resmî tablo satırları sabit rakam yerine 'Max €62,000' (2026/27: 'Max €60,000') olarak belirtilmiştir; kesin faturalama tutarı teklif mektubundan teyit edilmelidir.",
+    "Trinity International Foundation Programme (IFP) 2027/28 kesin yıllık öğrenim ücreti tutarı alt sayfalar 404 döndüğünden bu turda ham HTML'den doğrulanamamıştır (teklif depozitosu €2,000 ve başvuru ücreti €50 arama sonuçlarında görülmüştür; kesin tutar için IFP@tcd.ie teyidi gerekir).",
+    "Global Excellence Undergraduate Scholarship ve E3 Scholarships için yıllık kesin kontenjan sayısı ile Türkiye'ye özel sabit €2,000 vs €5,000 dağılımı kamuya açık sayfada belirtilmemiştir.",
+    "Resmî direct-applications web sayfasındaki tarih tablosu hâlen 2025/26 döngüsünü (30 Haziran 2026) gösterirken canlı 2027 lisans ders sayfaları genel AB-dışı kapanış tarihini 31 Mayıs 2027 (Medicine/Dentistry/Psychology/Drama/Music Education: 1 Şubat 2027) olarak vermektedir; güncel başvuru öncesinde my.tcd.ie portal tarihi yeniden kontrol edilmelidir.",
+    "irishimmigration.ie ve citizensinformation.ie siteleri otomatik isteklerde HTTP 403 döndürdüğünden vize finansal eşiği (€10,000/yıl yaşam gideri + €6,000 ön harç ödemesi) resmî arama özetlerinden derlenmiş ve source_urls listesine yalnızca doğrudan HTTP 200 açılan tcd.ie URL'leri eklenmiştir."
+  ],
+  "source_urls": [
+    "https://www.tcd.ie/study/country/turkey/",
+    "https://www.tcd.ie/study/country/usa/",
+    "https://www.tcd.ie/study/assets/PDF/AdmissionGuideUGNonEUFinal.pdf",
+    "https://www.tcd.ie/study/apply/admission-requirements/undergraduate/",
+    "https://www.tcd.ie/study/apply/making-an-application/undergraduate/",
+    "https://www.tcd.ie/study/apply/making-an-application/undergraduate/direct-applications/",
+    "https://www.tcd.ie/study/apply/alternative-paths-to-trinity/application-for-language-exemption/",
+    "https://www.tcd.ie/study/english-language-requirements/",
+    "https://www.tcd.ie/study/international/foundation-programme/",
+    "https://www.tcd.ie/study/international/scholarships/undergraduate/",
+    "https://www.tcd.ie/study/international/scholarships/undergraduate/geug.php",
+    "https://www.tcd.ie/e3/education/scholarships/",
+    "https://www.tcd.ie/courses/undergraduate/az/",
+    "https://www.tcd.ie/courses/undergraduate/fees/",
+    "https://www.tcd.ie/courses/undergraduate/fees/previous-undergraduate-fees/",
+    "https://www.tcd.ie/academicregistry/fees-and-payments/",
+    "https://www.tcd.ie/academicregistry/fees-and-payments/what-fees-do-I-need-to-pay/",
+    "https://www.tcd.ie/academicregistry/fees-and-payments/annual-fee-rate/",
+    "https://www.tcd.ie/academicregistry/fees-and-payments/free-fees-initiative/",
+    "https://www.tcd.ie/academicregistry/fees-and-payments/budget/",
+    "https://www.tcd.ie/accommodation/1st-year-students/",
+    "https://www.tcd.ie/courses/undergraduate/courses/computer-science/",
+    "https://www.tcd.ie/courses/undergraduate/courses/computer-science-jh/",
+    "https://www.tcd.ie/courses/undergraduate/courses/management-science-and-information-systems-studies/",
+    "https://www.tcd.ie/courses/undergraduate/courses/engineering/",
+    "https://www.tcd.ie/courses/undergraduate/courses/biomedical-engineering/",
+    "https://www.tcd.ie/courses/undergraduate/courses/biological-and-biomedical-sciences/",
+    "https://www.tcd.ie/courses/undergraduate/courses/medicine/",
+    "https://www.tcd.ie/courses/undergraduate/courses/dental-science/",
+    "https://www.tcd.ie/courses/undergraduate/courses/pharmacy/",
+    "https://www.tcd.ie/courses/undergraduate/courses/business-economics-and-social-studies/",
+    "https://www.tcd.ie/courses/undergraduate/courses/global-and-sustainable-business-bachelor-in-business-studies/",
+    "https://www.tcd.ie/courses/undergraduate/courses/philosophy-political-science-economics-and-sociology/",
+    "https://www.tcd.ie/courses/undergraduate/courses/law/",
+    "https://www.tcd.ie/courses/undergraduate/courses/psychology/",
+    "https://www.tcd.ie/courses/undergraduate/courses/english-studies/",
+    "https://www.tcd.ie/courses/undergraduate/courses/history/",
+    "https://www.tcd.ie/courses/undergraduate/courses/film/",
+    "https://www.tcd.ie/courses/undergraduate/courses/drama-and-theatre-studies/",
+    "https://www.tcd.ie/courses/undergraduate/courses/music/",
+    "https://www.tcd.ie/courses/undergraduate/courses/history-of-art-and-architecture/"
+  ],
+  "verified_date": "2026-12-21"
+}
