@@ -66,9 +66,9 @@ export function validateCoursePlan(
         severity: 'warning',
         grade,
         code: 'T2',
-        title: `${grade} Tek İngilizce Olarak "AP Araştırma" Seçildi (Danışman Teyidi Gerekir — T2)`,
-        detail: 'AP Araştırma tabloda English Lang. and Lit. altında yer alsa da (sadece Dilbilimi hariç tutulmuş), tek başına zorunlu İngilizce yerine sayıldığı okul danışmanlığı ile teyit edilmelidir.',
-        actionHint: 'Danışman Teyit Formu madde T2’yi doğrulayın.',
+        title: `${grade} Tek İngilizce Olarak "AP Araştırma" Seçildi (Bölüm Teyidi Gerekir — T2)`,
+        detail: 'AP Araştırma tabloda English Lang. and Lit. altında yer alsa da (sadece Dilbilimi hariç tutulmuş), tek başına zorunlu İngilizce yerine sayıldığı okul yönetimi / İngilizce bölüm başkanlığı ile teyit edilmelidir.',
+        actionHint: 'Teknik Teyit Listesi madde T2’yi doğrulayın.',
       });
     }
   };
@@ -158,7 +158,7 @@ export function validateCoursePlan(
         grade: 'GENEL',
         code: 'T3',
         title: 'Modern Tiyatro Çift Sayım Teyidi Gerekli (T3)',
-        detail: 'Modern Tiyatro’nun aynı anda hem zorunlu İngilizce hem de mezuniyet sanat şartını tek başına kapatıp kapatmadığı okul danışmanlığıyla teyit edilmelidir.',
+        detail: 'Modern Tiyatro’nun aynı anda hem zorunlu İngilizce hem de mezuniyet sanat şartını tek başına kapatıp kapatmadığı okul yönetimi / ilgili bölüm başkanlığıyla teyit edilmelidir.',
       });
     }
   }

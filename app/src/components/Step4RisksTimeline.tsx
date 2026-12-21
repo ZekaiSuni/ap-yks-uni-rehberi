@@ -269,7 +269,7 @@ export const Step4RisksTimeline: React.FC<Step4RisksTimelineProps> = ({
         </div>
       </div>
 
-      {/* 4. Ders Açılmama / Yerleşememe Riskine Karşı B-Planı + Danışman Teyit Listesi */}
+      {/* 4. Ders Açılmama / Yerleşememe Riskine Karşı B-Planı + Teknik Teyit Listesi */}
       <div className="form-grid">
         <div className="card">
           <div className="card-header">
@@ -297,7 +297,7 @@ export const Step4RisksTimeline: React.FC<Step4RisksTimelineProps> = ({
                   <td>
                     {f.fallbacks.length > 0
                       ? f.fallbacks.map((x) => x.name).join(' veya ')
-                      : 'Bölüm danışmanıyla alternatif belirleyin'}
+                      : 'İlgili bölüm başkanlığıyla alternatif belirleyin'}
                   </td>
                 </tr>
               ))}
@@ -310,10 +310,10 @@ export const Step4RisksTimeline: React.FC<Step4RisksTimelineProps> = ({
             <div>
               <h3 className="card-title" style={{ fontSize: 17, display: 'flex', alignItems: 'center', gap: 7 }}>
                 <ClipboardCheck size={17} color="#b58d3d" />
-                Okul Danışmanlığı Teknik Teyit Listesi (T1–T6)
+                Okul Yönetimi / Bölüm Başkanlığı Teknik Teyit Listesi (T1–T6)
               </h3>
               <p className="card-desc">
-                Kesin teslimden önce okul danışmanlığı / bölüm başkanlarıyla doğrulanması önerilen noktalar:
+                Kesin teslimden önce okul yönetimi / ilgili bölüm başkanlıklarıyla doğrulanması önerilen noktalar:
               </p>
             </div>
           </div>
