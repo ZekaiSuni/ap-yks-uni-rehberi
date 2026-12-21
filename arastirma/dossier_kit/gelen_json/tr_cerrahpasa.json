@@ -1,0 +1,593 @@
+{
+  "id": "tr_cerrahpasa",
+  "university_name": "İstanbul Üniversitesi-Cerrahpaşa",
+  "country": "Türkiye",
+  "region": "TR",
+  "official_domain": "iuc.edu.tr",
+  "academic_year_checked": "2026-2027 akademik yılı (2026 ve 2025 YKS yerleştirme verileri ve güncel İÜC YDYO muafiyet kuralları; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "UNVERIFIED (QS World University Rankings 2026 genel dünya sıralamasında bağımsız bir global sıra yerine bölgesel ve alan bazlı sıralamalarda yer almaktadır; QS Europe 2026 bölgesel sıralamasında #541-550 bandında listelenmiştir)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject: Nursing (Hemşirelik) #151-225 bandı; Medicine (Tıp) #351-400 bandı (topuniversities.com). Mühendislik alanı için QS 2026 Subject tekil sırası doğrulanamadı (UNVERIFIED)",
+  "programs": [
+    {
+      "field_category": "medicine_health",
+      "name": "Tıp (İngilizce) — Cerrahpaşa Tıp Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "MD",
+      "duration_years": 6,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+        "2026 YKS (Devlet, Örgün): Taban puan 542,97 — Başarı sırası 728 — Kontenjan 65 (2025 YKS karşılaştırması: taban puan 533,47, başarı sırası 1.391, kontenjan 65)",
+        "Zorunlu İngilizce Hazırlık muafiyeti için İÜC YDYO Yabancı Dil Yeterlilik Sınavından en az 70/100 veya ÖSYM eşdeğerlik yönergesine göre denk sınav skoru (örn. YDS/e-YDS 70, TOEFL iBT 84, PTE Academic 71; devlet üniversitesi sınav merkezi şartı) gerekir; aksi hâlde 1 yıl hazırlık uygulanır",
+        "Lise AP skorları YKS yerleştirmesinde puan getirmez"
+      ],
+      "official_program_url": "https://cerrahpasa.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Tıp (Türkçe) — Cerrahpaşa Tıp Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "MD",
+      "duration_years": 6,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+        "2026 YKS (Devlet, Örgün): Taban puan 535,36 — Başarı sırası 2.067 — Kontenjan 270 (2025 YKS karşılaştırması: taban puan 524,07, başarı sırası 3.082, kontenjan 270)",
+        "Türkçe programda zorunlu İngilizce hazırlık yoktur; müfredattaki ortak zorunlu/kredili Yabancı Dil I–II derslerinden muafiyet için dönem başındaki çevrimiçi muafiyet sınavından en az 50/100 gerekir",
+        "Lise AP skorları YKS yerleştirmesinde puan getirmez"
+      ],
+      "official_program_url": "https://cerrahpasa.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Diş Hekimliği (İngilizce) — Diş Hekimliği Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "DDS",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+        "2026 YKS (Devlet, Örgün, Cerrahpaşa Yerleşkesi): Taban puan 493,62 — Başarı sırası 24.508 — Kontenjan 27 (2025 YKS karşılaştırması: taban puan 476,22, başarı sırası 24.907, kontenjan 30)",
+        "Eğitim dili %100 İngilizce: Hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavından 70/100 veya ÖSYM eşdeğerlik sınavı (YDS 70 / TOEFL iBT 84 / PTE Academic 71) gerekir"
+      ],
+      "official_program_url": "https://dentistry.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Eczacılık (İngilizce) — Eczacılık Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Pharm.",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+        "2026 YKS (Devlet, Örgün, Büyükçekmece Yerleşkesi): Taban puan 475,77 — Başarı sırası 39.662 — Kontenjan 36 (2025 YKS karşılaştırması: taban puan 475,76, başarı sırası 41.457, kontenjan 40)",
+        "Zorunlu İngilizce hazırlık sınıfı vardır; muafiyet için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+      ],
+      "official_program_url": "https://eczacilik.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Veteriner (İngilizce) — Veteriner Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "DVM",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+        "2026 YKS (Devlet, Örgün): Taban puan 453,57 — Başarı sırası 60.301 — Kontenjan 27 (2025 YKS karşılaştırması: taban puan 429,56, başarı sırası 65.896, kontenjan 30)",
+        "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri (YDS 70 / TOEFL iBT 84 / PTE Academic 71) gerekir"
+      ],
+      "official_program_url": "https://veteriner.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Veteriner (Türkçe) — Veteriner Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "DVM",
+      "duration_years": 5,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+        "2026 YKS (Devlet, Örgün): Taban puan 450,50 — Başarı sırası 63.196 — Kontenjan 63 (2025 YKS karşılaştırması: taban puan 424,86, başarı sırası 70.808, kontenjan 70)"
+      ],
+      "official_program_url": "https://veteriner.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Hemşirelik (İngilizce) — Florence Nightingale Hemşirelik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+        "2026 YKS (Devlet, Örgün): Taban puan 454,84 — Başarı sırası 59.054 (2025 YKS karşılaştırması: taban puan 426,50, başarı sırası 69.043)",
+        "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+      ],
+      "official_program_url": "https://florencenightingale.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Hemşirelik (Türkçe) — Florence Nightingale Hemşirelik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+        "2026 YKS (Devlet, Örgün): Taban puan 435,22 — Başarı sırası 78.178 (2025 YKS karşılaştırması: taban puan 404,36, başarı sırası 93.598)"
+      ],
+      "official_program_url": "https://florencenightingale.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Fizyoterapi ve Rehabilitasyon — Sağlık Bilimleri Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 383,23 — Başarı sırası 138.460 (2025 YKS karşılaştırması: taban puan 360,73, başarı sırası 154.690)"
+      ],
+      "official_program_url": "https://sabif.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Odyoloji — Sağlık Bilimleri Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 343,40 — Başarı sırası 203.839 (2025 YKS karşılaştırması: taban puan 324,50, başarı sırası 231.925)"
+      ],
+      "official_program_url": "https://sabif.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Bilgisayar Mühendisliği (%30 İngilizce) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%30 İngilizce / %70 Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+        "2026 YKS (Devlet, Örgün): Taban puan 462,28 — Başarı sırası 52.074 — Kontenjan 95 (2025 YKS karşılaştırması: taban puan 455,66, başarı sırası 41.051, kontenjan 95)",
+        "Zorunlu İngilizce hazırlık sınıfı vardır (%30 İngilizce program); muafiyet için İÜC YDYO Yeterlilik Sınavından 70/100 veya ÖSYM eşdeğeri (YDS 70 / TOEFL iBT 84 / PTE Academic 71) gerekir"
+      ],
+      "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Elektrik-Elektronik Mühendisliği (%30 İngilizce) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%30 İngilizce / %70 Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 472,49 — Başarı sırası 42.633 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 449,02, başarı sırası 47.099, kontenjan 60)",
+        "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+      ],
+      "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Endüstri Mühendisliği (%30 İngilizce) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "%30 İngilizce / %70 Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 469,77 — Başarı sırası 45.099 — Kontenjan 75 (2025 YKS karşılaştırması: taban puan 449,24, başarı sırası 46.877, kontenjan 75)",
+        "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+      ],
+      "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Makine Mühendisliği — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 464,30 — Başarı sırası 50.131 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 441,24, başarı sırası 54.297, kontenjan 60)"
+      ],
+      "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Kimya Mühendisliği — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 456,73 — Başarı sırası 57.254 — Kontenjan 40 (2025 YKS karşılaştırması: taban puan 432,99, başarı sırası 62.394, kontenjan 50)"
+      ],
+      "official_program_url": "https://kmuh.iuc.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Deniz Ulaştırma İşletme Mühendisliği — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "UNVERIFIED (Türkçe / %30 İngilizce dağılımı ÖSYM Tablo 4'ten teyit edilmelidir)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 441,15 — Başarı sırası 72.199 — Kontenjan 40 (2025 YKS karşılaştırması: taban puan 414,45, başarı sırası 82.283, kontenjan 75)"
+      ],
+      "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Metalurji ve Malzeme Mühendisliği — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "UNVERIFIED (Türkçe / %30 İngilizce dağılımı ÖSYM Tablo 4'ten teyit edilmelidir)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 432,79 — Başarı sırası 80.654 — Kontenjan 75 (2025 YKS karşılaştırması: taban puan 408,07, başarı sırası 89.301, kontenjan 75)"
+      ],
+      "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "İnşaat Mühendisliği — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 417,27 — Başarı sırası 97.107 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 392,38, başarı sırası 108.366, kontenjan 70)"
+      ],
+      "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Çevre Mühendisliği (İngilizce) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 399,56 — Başarı sırası 117.476 — Kontenjan 30 (2025 YKS karşılaştırması: taban puan 377,09, başarı sırası 129.190, kontenjan 30)",
+        "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+      ],
+      "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Çevre Mühendisliği (Türkçe) — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 385,17 — Başarı sırası 135.823 — Kontenjan 50 (2025 YKS karşılaştırması: taban puan 361,32, başarı sırası 153.638, kontenjan 50)"
+      ],
+      "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Orman Mühendisliği — Orman Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 323,74 — Başarı sırası 247.011 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 308,17, başarı sırası 280.315, kontenjan 60)"
+      ],
+      "official_program_url": "https://orman.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Peyzaj Mimarlığı — Orman Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (özel yetenek sınavı veya portfolyo şartı yoktur)",
+        "2026 YKS (Devlet, Örgün): Taban puan 327,86 — Başarı sırası 237.269 — Kontenjan 40 (2025 YKS karşılaştırması: taban puan 321,62, başarı sırası 239.791, kontenjan 40)"
+      ],
+      "official_program_url": "https://orman.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Kimya — Mühendislik Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 398,65 — Başarı sırası 118.579 — Kontenjan 50 (2025 YKS karşılaştırması: taban puan 381,22, başarı sırası 123.302, kontenjan 50)"
+      ],
+      "official_program_url": "https://kimyabolumumuhendislik.iuc.edu.tr/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Sağlık Yönetimi — Sağlık Bilimleri Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 339,71 — Başarı sırası 180.285 — Kontenjan 54 (2025 YKS karşılaştırması: taban puan 325,36, başarı sırası 212.245, kontenjan 60)"
+      ],
+      "official_program_url": "https://sabif.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Rehberlik ve Psikolojik Danışmanlık — Hasan Âli Yücel Eğitim Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Ed.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 381,58 — Başarı sırası 74.018 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 371,22, başarı sırası 74.441, kontenjan 40)"
+      ],
+      "official_program_url": "https://hayef.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "İngilizce Öğretmenliği (İngilizce) — Hasan Âli Yücel Eğitim Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Ed.",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 445,88 — Başarı sırası 8.281 — Kontenjan 45 (2025 YKS karşılaştırması: taban puan 444,44, başarı sırası 7.678)",
+        "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+      ],
+      "official_program_url": "https://hayef.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Türkçe Öğretmenliği — Hasan Âli Yücel Eğitim Fakültesi",
+      "ucas_or_program_code": "111610485",
+      "degree_type": "B.Ed.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 395,82 — Başarı sırası 18.255 — Kontenjan 35 (2025 YKS karşılaştırması: taban puan 372,38, başarı sırası 25.841, kontenjan 50)"
+      ],
+      "official_program_url": "https://hayef.iuc.edu.tr/tr/_"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sosyal Hizmet — Sağlık Bilimleri Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 331,05 — Başarı sırası 211.507 — Kontenjan 38 (2025 YKS karşılaştırması: taban puan 313,95, başarı sırası 266.275, kontenjan 50)"
+      ],
+      "official_program_url": "https://sabif.iuc.edu.tr/tr/_"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yks_only",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "if_no_english_waiver_prep_year",
+    "minimum_gpa_percent": null,
+    "details": "T.C. vatandaşları için İstanbul Üniversitesi-Cerrahpaşa örgün lisans programlarına kabul yalnızca ÖSYM tarafından yürütülen merkezi YKS (TYT + AYT/YDT) yerleştirmesi ile yapılır (ÖSYM kurum kodu: 1116). Türk MEB lise diploması (İngilizce eğitim veren özel Türk liselerinden mezuniyet dâhil) ve College Board AP skorları YKS yerleştirmesinde alternatif giriş yolu oluşturmaz; lise OBP'si yalnızca ÖSYM'nin standart yerleştirme puanı hesabına girer."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_yks_admission",
+    "min_ap_count": "0 (YKS kabulünde AP şartı yoktur)",
+    "min_ap_scores": "Uygulanmaz (kabulde kullanılmaz; merkezi AP muafiyet tablosu bulunmamaktadır)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "YKS kabulünde hiçbir AP dersi yerleştirme puanına doğrudan eklenmez",
+      "İÜ-Cerrahpaşa resmî web sitesinde (iuc.edu.tr) AP dersleri için yayımlanmış merkezi bir muafiyet/intibak tablosu bulunmamaktadır"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "iuc.edu.tr kamuya açık sayfalarında AP (Advanced Placement) sınav skorlarının lisans 1. sınıf ders muafiyetinde veya intibak işleminde kullanılabileceğine dair merkezi bir yönerge ya da eşdeğerlik tablosu bulunmamaktadır (UNVERIFIED). İÜC İntibak ve Muafiyet İşlemleri Yönergesi esas olarak daha önce bir yükseköğretim kurumunda alınıp başarılmış derslerin intibakını düzenler. AP skoru ile istisnai değerlendirme ihtimali için kesin kayıt sonrası ilgili fakültenin Öğrenci İşleri birimi ve Muafiyet-İntibak Komisyonu ile doğrudan iletişime geçilmesi gerekir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde SAT/ACT geçerli değildir. Uluslararası/yabancı uyruklu öğrenci kontenjanlarında farklı kabul kriterleri uygulanır.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "YKS (TYT + AYT / YDT) — ÖSYM Merkezi Yerleştirme",
+        "modules_or_topics": "SAY (Tıp, Diş Hekimliği, Eczacılık, Veteriner, Hemşirelik, Fizyoterapi, Odyoloji, Mühendislik bölümleri, Kimya, Peyzaj Mimarlığı): TYT + AYT Matematik/Fen; EA (PDR, Sağlık Yönetimi, Sosyal Hizmet): TYT + AYT Matematik/Edebiyat/Sosyal-1; SÖZ (Türkçe Öğretmenliği): TYT + AYT Edebiyat/Sosyal-1/Sosyal-2; DİL (İngilizce Öğretmenliği): TYT + YDT",
+        "test_dates": "Her yıl Haziran ayında ÖSYM takviminde uygulanır; tercih dönemi Temmuz sonu – Ağustos başı",
+        "applies_to_programs": "T.C. vatandaşlarının İÜC tüm örgün lisans programlarına yerleşimi"
+      },
+      {
+        "exam_name": "İÜC YDYO Yabancı Dil Yeterlilik Sınavı",
+        "modules_or_topics": "Yabancı Diller Yüksekokulu (yabancidiller.iuc.edu.tr) tarafından yürütülen zorunlu hazırlık muafiyet sınavı (en az 70/100; geçerlilik 2 yıl). Zorunlu hazırlığı olmayan programlardaki ortak kredili Yabancı Dil I–II dersleri için ayrıca çevrimiçi muafiyet sınavı uygulanır (en az 50/100).",
+        "test_dates": "Akademik yıl başında ve YDYO duyuru takviminde ilan edilen tarihlerde",
+        "applies_to_programs": "Zorunlu İngilizce hazırlık sınıfı olan tüm İngilizce ve %30 İngilizce lisans programları (Tıp İng., Diş İng., Eczacılık İng., Veteriner İng., Hemşirelik İng., Bilgisayar/EE/Endüstri/Çevre İng., İngilizce Öğretmenliği)"
+      }
+    ],
+    "interview_required": "Hayır (YKS merkezi yerleştirme ile alınan bu dosyadaki lisans programlarında mülakat uygulanmaz)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Zorunlu hazırlık sınıfı öngören İngilizce ve %30 İngilizce lisans programlarında muafiyet barajı: İÜC YDYO Yabancı Dil Yeterlilik Sınavı 70/100 veya ÖSYM Yabancı Dil Sınavları Eşdeğerlik Yönergesi kapsamındaki eşdeğer puan. ÖSYM güncel eşdeğerlik tablosuna göre 70 YDS/e-YDS karşılığı: TOEFL iBT 84, PTE Academic 71. ÖSYM kuralları gereği Türkiye'de girilen uluslararası sınavların (TOEFL iBT / PTE Academic) devlet üniversitelerine ait binalarda yapılmış olması gerekir (evden/Home Edition sınavlar kabul edilmez); geçerlilik süresi 2 yıldır. Muafiyet belgeleri genellikle yeterlilik sınavından en geç iki gün önce ydyogr@iuc.edu.tr adresine veya ilan edilen sisteme iletilir. Hazırlık zorunlu olmayan Türkçe programlarda ortak Yabancı Dil I–II ders muafiyeti için çevrimiçi sınavda 50/100 yeterlidir.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "Türkçe ve %30 İngilizce programlar için yeterli düzeyde Türkçe akademik yetkinlik gerekir (T.C. lise mezunları için otomatik).",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak İÜC YDYO hazırlık muafiyeti sağlamaz; aday ya İÜC YDYO Yeterlilik Sınavı'ndan en az 70/100 almalı ya da ÖSYM eşdeğeri geçerli bir sınav belgesini (YDS 70, TOEFL iBT 84, PTE Academic 71) süresi içinde sunmalıdır. İÜC YDYO yeterlilik sınavı 70+ sonucu 2 yıl geçerlidir."
+  },
+  "application_process": {
+    "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve merkezi tercih; yerleşme sonrası e-Devlet / İÜC AKSİS Öğrenci Bilgi Sistemi ve ilgili fakülte Öğrenci İşleri kayıt işlemleri",
+    "deadlines": [
+      {
+        "round": "YKS Sınav Başvurusu",
+        "date": "Genellikle Şubat – Mart (her yıl ÖSYM kılavuzunda ilan edilir)",
+        "note": "TYT + ilgili AYT/YDT oturum seçimi zorunludur"
+      },
+      {
+        "round": "YKS Sınavı ve Tercih Dönemi",
+        "date": "Haziran sınav; Temmuz sonu – Ağustos başı tercih",
+        "note": "Yerleştirme sonuçları Ağustos ayında açıklanır"
+      },
+      {
+        "round": "Kesin Kayıt ve YDYO İngilizce Muafiyet Belge Teslimi",
+        "date": "Ağustos sonu – Eylül ayı (İÜC akademik takvimine göre)",
+        "note": "Eşdeğer yabancı dil sınav belgeleri yeterlilik sınavından en geç iki gün önceye kadar ydyogr@iuc.edu.tr adresine / sisteme sunulmalıdır"
+      }
+    ],
+    "reference_letters_count": "0 (YKS merkezi yerleştirmesinde tavsiye mektubu gerekmez)",
+    "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmesinde niyet mektubu/essay istenmez)",
+    "portfolio_or_maker_supplement": "Yok (Peyzaj Mimarlığı dahil listelenen tüm programlar merkezi YKS puanı ile öğrenci alır; portfolyo şartı yoktur)",
+    "required_documents_checklist": [
+      "ÖSYM YKS Sonuç ve Yerleştirme Belgesi (e-Devlet / ais.osym.gov.tr)",
+      "Lise Diploması aslı veya e-Devlet üzerinden alınan mezuniyet belgesi",
+      "T.C. Kimlik Kartı bilgileri (e-Devlet elektronik kayıt veya kampüs kayıt işlemleri)",
+      "Askerlik durum belgesi (ilgili yaş ve cinsiyetteki adaylar için e-Devlet sorgusu)",
+      "Hazırlık muafiyeti talep ediliyorsa: Geçerli YDS/e-YDS (70+), TOEFL iBT (84+) veya PTE Academic (71+) resmi sonuç belgesi (Türkiye'de alındıysa devlet üniversitesi sınav merkezi şartı ve 2 yıl geçerlilik)",
+      "Burs başvurusu yapılacaksa: İÜC-AKSİS üzerinden doldurulan İÜC Geliştirme Vakfı / SKS yemek ve yurt bursu başvuru belgeleri"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; uluslararası/YÖS harçları ayrıdır)",
+    "annual_tuition_eu": "0 TRY (T.C. vatandaşları için örgün lisans ücretsiz; yabancı uyruklu/uluslararası kontenjanlar için 2025-2026 yılında örn. Cerrahpaşa Tıp Fakültesi yıllık 12.000 USD olarak ilan edilmiş olup Güz/Bahar iki taksitte ve Ağustos ayı TCMB efektif satış kuruyla TL karşılığı tahsil edilmektedir; diğer fakültelerin kesin güncel tabloları iuc.edu.tr üzerinden yayımlanır)",
+    "estimated_annual_living_cost": "İstanbul içi ulaşım, barınma ve yemek giderlerine göre değişir. Kampüs yemekhanesinde İÜC Kampüs Kart (kampuskart.iuc.edu.tr) ile önceden rezervasyon zorunludur; 2025 yılı başında öğrenci yemekhane ücretleri ~49 TL düzeyinde güncellenmiş olup güncel 2026-2027 yemek/yurt tarifeleri SKS ve KYK/GSB duyurularından teyit edilmelidir (kesin yıllık toplam yaşam maliyeti UNVERIFIED).",
+    "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "İstanbul Üniversitesi-Cerrahpaşa Geliştirme Vakfı Öğrenim Bursu",
+        "coverage": "Karşılıksız aylık nakit desteği (Ekim–Haziran). Referans tutarlar: 2024-2025 güz 2.500 TL / bahar 3.750 TL; 2025-2026 güz dönemi aylık 4.000 TL (2026 yılı içinde güncellenmektedir; ayrıca dönemsel tek seferlik eğitim destekleri sağlanabilmektedir)",
+        "criteria": "Akademik başarı (AGNO), aile ve maddi imkân değerlendirmesi",
+        "deadline": "Genellikle Eylül – Ekim (İÜC-AKSİS Öğrenci Bilgi Sistemi üzerinden)"
+      },
+      {
+        "name": "İÜC SKS Yemek ve Yurt Bursları",
+        "coverage": "İhtiyaç sahibi öğrencilere kampüs yemekhanelerinde ücretsiz yemek hakkı (Kampüs Kart ile rezervasyon zorunludur) ve SKS yönergesi kapsamındaki barınma destekleri",
+        "criteria": "İÜC Yemek ve Yurt Bursları Yönergesi (normal öğrenim süresinde olmak, disiplin cezası almamış olmak, maddi ihtiyaç)",
+        "deadline": "Her akademik yıl başında SKS duyurusu ile"
+      },
+      {
+        "name": "Devlet Destekleri (KYK Burs/Kredi ve YKS Derece Bursları)",
+        "coverage": "KYK karşılıksız burs veya öğrenim kredisi; ayrıca uygun puan türünde üst dereceye girenlere ulusal destekler",
+        "criteria": "İlgili kamu kurumunun yıllık mevzuatı ve gelir/başarı şartları",
+        "deadline": "Her yıl Ekim–Kasım (e-Devlet / GSB takvimine göre)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "İstanbul Üniversitesi-Cerrahpaşa Çift Anadal (ÇAP) ve Yandal yönergeleri kapsamında öğrenciler ilgili fakülteler arasında başvuru yapabilir (başvurular genellikle Ağustos ayında basvuru.iuc.edu.tr üzerinden alınır). Biyomedikal mühendisliği ve adli bilimler gibi disiplinler arası alanlara Lisansüstü Eğitim Enstitüsü ve Adli Tıp ve Adli Bilimler Enstitüsü üzerinden Mühendislik, Kimya veya Tıp/Sağlık lisans mezuniyetinden geçiş mümkündür.",
+  "fit_by_field": {
+    "cs_software": "Mühendislik Fakültesi'nde Bilgisayar Mühendisliği (%30 İngilizce; SAY 2026: 52.074, 2025: 41.051) mevcuttur. %100 İngilizce değildir; %30 İngilizce müfredat ve zorunlu hazırlık uygulanır.",
+    "core_engineering": "Mühendislik Fakültesi'nde Elektrik-Elektronik (%30 İng., 2026: 42.633), Endüstri (%30 İng., 2026: 45.099), Makine (50.131), Kimya Müh. (57.254), Deniz Ulaştırma İşletme (72.199), Metalurji ve Malzeme (80.654), İnşaat (97.107), Çevre İng./TR (117.476 / 135.823) ve Orman Fakültesi'nde Orman Mühendisliği (247.011) bulunur. Ayrıca Jeoloji, Maden ve Jeofizik Mühendisliği bölümleri de mevcuttur.",
+    "design_3d_modeling": "Klasik Mimarlık, İç Mimarlık veya Endüstriyel Tasarım lisans programı YOKTUR. Bu alana en yakın örgün lisans programı Orman Fakültesi altındaki Peyzaj Mimarlığı'dır (SAY, 2026: 237.269, portfolyosuz).",
+    "biomedical_bioeng": "Bağımsız Biyomedikal Mühendisliği veya Biyomühendislik LİSANS programı YOKTUR. İÜC'de bu alan Teknik Bilimler MYO'da ön lisans (Biyomedikal Cihaz Teknolojisi) ve Lisansüstü Eğitim Enstitüsü düzeyinde yer alır.",
+    "molecular_compbio": "Bağımsız Moleküler Biyoloji ve Genetik veya Biyoinformatik lisans programı doğrulanamadı (iuc.edu.tr kayıtlarında bu başlıklar ağırlıkla lisansüstü düzeyde geçer). Temel bilim tarafında Mühendislik Fakültesi bünyesindeki Kimya bölümü (SAY, 2026: 118.579) mevcuttur.",
+    "medicine_health": "İÜ-Cerrahpaşa'nın amiral gemisi alanı: Cerrahpaşa Tıp İngilizce (SAY, 2026: 728) ve Tıp Türkçe (2.067), Diş Hekimliği İngilizce (24.508), Eczacılık İngilizce (39.662), Veteriner İngilizce/Türkçe (60.301 / 63.196), Florence Nightingale Hemşirelik İngilizce/Türkçe (59.054 / 78.178 — QS Subject #151-225), Fizyoterapi ve Rehabilitasyon (138.460) ve Odyoloji (203.839).",
+    "econ_business_finance": "2018 bölünmesiyle klasik İktisat ve İşletme lisans fakülteleri kök İstanbul Üniversitesi'nde kalmıştır; İÜ-Cerrahpaşa'da bu alanda aktif örgün lisans olarak yalnızca Sağlık Bilimleri Fakültesi'ndeki Sağlık Yönetimi (EA, 2026: 180.285) yer almaktadır.",
+    "law_ir_politics": "İÜ-Cerrahpaşa'da Hukuk Fakültesi, Siyaset Bilimi veya Uluslararası İlişkiler lisans programı YOKTUR (bu fakülteler 2018 bölünmesi sonrası kök İstanbul Üniversitesi bünyesinde kalmıştır).",
+    "psychology_cogsci": "Bağımsız Psikoloji, Bilişsel Bilim veya Sinirbilim lisans programı YOKTUR. En yakın örgün lisans programı Hasan Âli Yücel Eğitim Fakültesi'ndeki Rehberlik ve Psikolojik Danışmanlık (PDR; EA, 2026: 74.018) bölümüdür.",
+    "humanities_arts_media": "Klasik Edebiyat, Tarih, Sinema/Medya veya Güzel Sanatlar lisans fakülteleri yoktur. Eğitim ve sosyal uygulama tarafında İngilizce Öğretmenliği (DİL, 2026: 8.281), Türkçe Öğretmenliği (SÖZ, 2026: 18.255) ve Sosyal Hizmet (EA, 2026: 211.507) lisans programları yer alır."
+  },
+  "general_notes": {
+    "advantages": [
+      "Devlet üniversitesi: T.C. vatandaşları için örgün lisans eğitim ücreti 0 TRY",
+      "Cerrahpaşa Tıp Fakültesi Türkiye'nin en köklü ve en yüksek SAY sıralamalı tıp fakültelerinden biridir (2026: İngilizce 728., Türkçe 2.067.)",
+      "QS World University Rankings by Subject sıralamasında Hemşirelik #151-225 ve Tıp #351-400 bandında güçlü uluslararası bilinirlik",
+      "Tıp, Diş Hekimliği, Eczacılık, Veteriner ve Hemşirelik fakültelerinin tamamında İngilizce eğitim seçeneği",
+      "İÜC Geliştirme Vakfı karşılıksız öğrenim bursları ve SKS yemek/yurt burslarıyla öğrenci desteği",
+      "Geniş kampüs ağı ve İstanbul içinde köklü klinik uygulama/hastane altyapısı"
+    ],
+    "risks_and_traps": [
+      "AP skorları ve İngilizce eğitim veren özel Türk lisesi diploması YKS kabulünde kullanılamaz; iuc.edu.tr'de yayımlanmış merkezi bir AP 1. sınıf ders muafiyet tablosu da bulunmamaktadır",
+      "İngilizce liseden mezun olmak İÜC YDYO hazırlık muafiyeti sağlamaz; TOEFL iBT (84+) veya PTE Academic (71+) skorları Türkiye'de alındıysa devlet üniversitesi sınav merkezi şartına tabidir",
+      "2018 bölünmesi nedeniyle Hukuk, İktisat, İşletme, Siyaset Bilimi, Psikoloji, Edebiyat ve Tarih gibi fakülteler kök İstanbul Üniversitesi ile sıkça karıştırılır — bu fakülteler İÜ-Cerrahpaşa'da yoktur",
+      "Mühendislik Fakültesi'ndeki Bilgisayar, Elektrik-Elektronik ve Endüstri Mühendisliği programları %100 değil %30 İngilizcedir; Makine ve Kimya Müh. gibi bölümler Türkçedir",
+      "İÜC yerleşkeleri İstanbul içinde farklı kampüslere dağılmıştır (Cerrahpaşa/Fatih, Avcılar, Büyükçekmece, Bahçeköy); tercih öncesi yerleşke ulaşımı mutlaka kontrol edilmelidir"
+    ],
+    "rk_l11_l12_course_advice": "İÜ-Cerrahpaşa hedefleyen ve aynı zamanda yurt dışı başvurularını açık tutmak isteyen bir aday için L11–L12 planı net bir ayrım gerektirmektedir: (1) Cerrahpaşa Tıp, Diş Hekimliği, Eczacılık, Veteriner, Hemşirelik ve Mühendislik için tüm odak AYT Matematik ve Fen (SAY) olmalıdır; PDR/Sağlık Yönetimi/Sosyal Hizmet için EA, Türkçe Öğretmenliği için SÖZ ve İngilizce Öğretmenliği için YDT hazırlığı yürütülmelidir. (2) AP dersleri İÜC kabulünde puan getirmez ve merkezi bir muafiyet tablosu doğrulanamamıştır; bu nedenle AP Biology, AP Chemistry, AP Calculus BC veya AP Physics C dersleri yalnızca hem yurt dışı seçeneklerini korumak hem de AYT Fen/Matematik temelini güçlendirmek amacıyla seçilmelidir. (3) İngilizce eğitim veren lise mezuniyeti İÜC YDYO hazırlık muafiyeti sağlamadığı için, İngilizce veya %30 İngilizce program hedefleyen adaylar ya İÜC YDYO Yeterlilik Sınavı'na (70+) hazırlanmalı ya da ÖSYM eşdeğerlik şartına uygun devlet üniversitesi merkezinde alınan TOEFL iBT (84+) / PTE Academic (71+) belgesini kayıt öncesi hazır bulundurmalıdır."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel dünya sıralamasında İÜ-Cerrahpaşa için tekil global sıra doğrulanamadı (QS Europe 2026 #541-550 ve QS Subject Nursing #151-225 / Medicine #351-400 bilgileri topuniversities.com / QS Yearbook 2026 kaynaklıdır)",
+    "iuc.edu.tr kamuya açık sayfalarında merkezi bir AP 1. sınıf ders muafiyet / kredi dönüşüm tablosu bulunamadı; AP Calculus AB ve AP Seminar/Research politikaları UNVERIFIED bırakıldı",
+    "Diş Hekimliği ve Eczacılık fakültelerinde Türkçe lisans kontenjanlarının 2025-2026 YKS kılavuzundaki güncel durumu ÖSYM Tablo 4 üzerinden canlı teyit edilmelidir (arama verilerinde aktif yerleştirme İngilizce programlar için raporlanmıştır)",
+    "Deniz Ulaştırma İşletme Mühendisliği ile Metalurji ve Malzeme Mühendisliği bölümlerinin kesin Türkçe/%30 İngilizce eğitim dili oranları ÖSYM Tablo 4'ten doğrulanmalıdır",
+    "Mühendislik Fakültesi ve diğer fakültelerin (Tıp dışındaki) 2025-2026 / 2026-2027 yabancı uyruklu öğrenci USD öğrenim ücreti tabloları tekil PDF olarak açılamadı",
+    "2026-2027 akademik yılı için kesin SKS yemekhane ücreti, İÜC Geliştirme Vakfı aylık burs tutarı ve yurt/yaşam maliyeti rakamları resmi duyurulardan son kontrole tabidir"
+  ],
+  "source_urls": [
+    "https://www.iuc.edu.tr/",
+    "https://cerrahpasa.iuc.edu.tr/tr/_",
+    "https://dentistry.iuc.edu.tr/tr/_",
+    "https://eczacilik.iuc.edu.tr/tr/_",
+    "https://veteriner.iuc.edu.tr/tr/_",
+    "https://florencenightingale.iuc.edu.tr/tr/_",
+    "https://sabif.iuc.edu.tr/tr/_",
+    "https://muhendislik.iuc.edu.tr/tr/_",
+    "https://kmuh.iuc.edu.tr/",
+    "https://kimyabolumumuhendislik.iuc.edu.tr/",
+    "https://orman.iuc.edu.tr/tr/_",
+    "https://hayef.iuc.edu.tr/tr/_",
+    "https://sporbilimleri.iuc.edu.tr/tr/_",
+    "https://yabancidiller.iuc.edu.tr",
+    "https://basvuru.iuc.edu.tr",
+    "https://kampuskart.iuc.edu.tr",
+    "https://sks.iuc.edu.tr/",
+    "https://iucerrahpasavakfi.org.tr/",
+    "https://www.topuniversities.com/universities/istanbul-university-cerrahpasa",
+    "https://yokatlas.yok.gov.tr/",
+    "https://www.osym.gov.tr/"
+  ],
+  "verified_date": "2026-12-21"
+}

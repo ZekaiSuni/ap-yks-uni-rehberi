@@ -1146,7 +1146,7 @@
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "gsu.edu.tr",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "law_ir_politics",
         "econ_business_finance",
@@ -1154,8 +1154,8 @@
         "cs_software",
         "core_engineering"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Hukuk, Uİ, Ekonomi, İletişim & Fransızca kontenjan/YKS"
+      "verified_date": "2026-12-21",
+      "notes": "QS Europe 2026 #561-570 (Western Asia #50; küresel tekil sıra UNVERIFIED). 12 Fransızca lisans programı (devlet 0 TRY; tıp/psikoloji/mimarlık/biyomedikal yok). YKS 2026: Hukuk EA 305, İletişim SÖZ 441, İktisat 1.189, İşletme 1.247, Uİ 1.635, Siyaset 2.301, Dilbilim DİL 3.164, Sosyoloji 5.916, Endüstri SAY 11.570, CS 15.032, Matematik 31.317. Kontenjan %50 YKS / %25 Galatasaray Lisesi / %25 belirli Frankofon liseler (GSÜÖSYS 17 May 2026). DELF B2 (>=80) / DALF C1 (>=50) muafiyet veya FSTS + hazırlık. Merkezi AP tablosu yok."
     },
     {
       "order": 68,
@@ -1164,7 +1164,7 @@
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "hacettepe.edu.tr",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "cs_software",
@@ -1173,8 +1173,8 @@
         "psychology_cogsci",
         "econ_business_finance"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: İngilizce/Türkçe Tıp, Diş, CS, Biyoloji & YKS"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #571 (Life Sci & Medicine #308 — TR #1, Eng&Tech #364, Arts #305). 21 lisans programı (devlet 0 TRY; lisans biyomedikal yok). YKS 2026: Tıp İng. SAY 965, Tıp TR (%30 İng.) 1.586, CS İng. 15.957, Yapay Zeka & Veri 23.269, Hukuk (%30 İng.) EA 2.941, Psikoloji 5.478. HÜ YDYO 65+ / TOEFL iBT / PTE / CAE (IELTS ve YDS kabul edilmez). Merkezi AP tablosu yok (kayıt sonrası ilk 5 iş günü komisyon başvurusu)."
     },
     {
       "order": 69,
@@ -1183,15 +1183,15 @@
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "iuc.edu.tr",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "core_engineering",
         "cs_software",
         "molecular_compbio"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: İngilizce/Türkçe Tıp & Mühendislik YÖK Atlas"
+      "verified_date": "2026-12-21",
+      "notes": "QS Europe 2026 #541-550 (QS Subject Medicine #351-400, Nursing #151-225; küresel tekil sıra UNVERIFIED). 28 lisans programı (devlet 0 TRY; hukuk/ekonomi/mimarlık/psikoloji/MBG/lisans biyomedikal yok). YKS 2026 SAY: Cerrahpaşa Tıp İng. 728, Tıp TR 2.067, Diş İng. 24.508, Eczacılık İng. 39.662, EE %30 İng. 42.633, Endüstri 45.099, Makine 50.131, CS %30 İng. 52.074, Veteriner 60.301. İÜC YDYO 70+ / YDS 70 / TOEFL 84 / PTE 71. Merkezi AP tablosu yok."
     },
     {
       "order": 70,

@@ -1,0 +1,406 @@
+{
+  "id": "tr_galatasaray",
+  "university_name": "Galatasaray Üniversitesi",
+  "country": "Türkiye",
+  "region": "TR",
+  "official_domain": "gsu.edu.tr",
+  "academic_year_checked": "2026-2027 akademik yılı (2026 YKS ve 2025 YKS yerleştirme verileri, 2026 GSÜÖSYS takvimi ve güncel YDYO Fransızca/İngilizce muafiyet kuralları; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "UNVERIFIED (QS World University Rankings 2026 küresel genel sıralamasında doğrulanmış tekil sıra bulunamadı; bölgesel QS World University Rankings: Europe 2026 sıralamasında #561–570 bandında ve QS Europe – Western Asia 2026 sıralamasında #50. sıradadır)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (QS World University Rankings by Subject 2026 kapsamında doğrulanmış tekil alan sıralaması bulunamadı)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Bilgisayar Mühendisliği (Fransızca) — Mühendislik ve Teknoloji Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040; Mühendislik için YÖK ilk 300.000 başarı sırası barajı uygulanır)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 506,71 — Başarı sırası 15.032 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 509,93, başarı sırası 7.113, kontenjan 30)",
+        "Eğitim dili Fransızcadır: Kayıt sırasında DELF B2 (en az 80 puan) veya DALF C1 (en az 50 puan) ya da eşdeğer resmî belge sunulmazsa Yabancı Diller Yüksekokulu Fransızca Seviye Tespit Sınavı (FSTS) uygulanır; başarısız olunursa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+        "Ek/Özel Kontenjan: Lisans kontenjanlarının %25'i Galatasaray Lisesi, %25'i Türkiye'deki belirli Frankofon liselerin son sınıf öğrencilerine GSÜÖSYS iç sınavı ile ayrılır; %50'si YKS ile doldurulur",
+        "Çift Diploma: PolyTech Angers Üniversitesi (Fransa) ile lisans düzeyinde çift diploma programı yürütülmektedir"
+      ],
+      "official_program_url": "https://bm.gsu.edu.tr/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Endüstri Mühendisliği (Fransızca) — Mühendislik ve Teknoloji Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040; Mühendislik için YÖK ilk 300.000 başarı sırası barajı uygulanır)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 512,12 — Başarı sırası 11.570 — Kontenjan 35 (2025 YKS karşılaştırması: taban puan 507,59, başarı sırası 7.934, kontenjan 30)",
+        "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya YDYO Fransızca Seviye Tespit Sınavı (FSTS) muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+        "Çift Diploma: PolyTech Angers Üniversitesi (Fransa) ile lisans düzeyinde çift diploma programı yürütülmektedir; Bilgisayar Mühendisliği ile karşılıklı ÇAP/YAP olanağı vardır"
+      ],
+      "official_program_url": "https://em.gsu.edu.tr/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Matematik (Fransızca) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.Sc.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 485,38 — Başarı sırası 31.317 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 471,58, başarı sırası 28.217, kontenjan 30)",
+        "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+        "Not: Üniversitede Fizik, Kimya, Moleküler Biyoloji/Genetik veya Biyoinformatik lisans programı yoktur; temel bilimler alanında tek lisans programı Matematiktir"
+      ],
+      "official_program_url": "https://matematik.gsu.edu.tr/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "İktisat (Fransızca) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 488,73 — Başarı sırası 1.189 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 476,31, başarı sırası 1.282, kontenjan 30)",
+        "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+        "Çift Diploma: Paris I Panthéon-Sorbonne Üniversitesi (Fransa) ile lisans düzeyinde çift diploma programı yürütülmektedir"
+      ],
+      "official_program_url": "https://iktisat.gsu.edu.tr/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "İşletme (Fransızca) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 487,62 — Başarı sırası 1.247 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 475,83, başarı sırası 1.303, kontenjan 30)",
+        "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+        "Çift Diploma: Paris I Panthéon-Sorbonne Üniversitesi (Fransa) ile lisans düzeyinde çift diploma programı yürütülmektedir (Licence mention Gestion)"
+      ],
+      "official_program_url": "https://isletme.gsu.edu.tr/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Hukuk (Fransızca) — Hukuk Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "LL.B.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040; Hukuk için YÖK/ÖSYM başarı sırası barajı: 2026 güncel düzenlemesinde 100.000; 2025 tercih döneminde Danıştay yürütmeyi durdurma kararıyla 125.000 olarak uygulanmıştır)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 514,68 — Başarı sırası 305 — Kontenjan 35 (2025 YKS karşılaştırması: taban puan 502,13, başarı sırası 426, kontenjan 35)",
+        "Eğitim dili Fransızcadır (Türk hukuk dersleri ile Fransızca hukuk/karşılaştırmalı hukuk dersleri birlikte yürütülür): DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+        "Türkiye'de YKS EA ile en yüksek sıralamadan öğrenci alan devlet hukuk fakültesidir; Paris I ile lisans çift diploma çalışmaları resmi sayfada 'devam ediyor' statüsündedir"
+      ],
+      "official_program_url": "https://hukuk.gsu.edu.tr/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Uluslararası İlişkiler (Fransızca) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 481,24 — Başarı sırası 1.635 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 468,98, başarı sırası 1.688, kontenjan 30)",
+        "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur"
+      ],
+      "official_program_url": "https://ui.gsu.edu.tr/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Siyaset Bilimi (Fransızca) — İktisadi ve İdari Bilimler Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 472,03 — Başarı sırası 2.301 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 459,92, başarı sırası 2.400, kontenjan 35)",
+        "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur"
+      ],
+      "official_program_url": "https://siyaset.gsu.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "İletişim (Fransızca) — İletişim Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 476,66 — Başarı sırası 441 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 468,54, başarı sırası 283, kontenjan 30)",
+        "Eğitim dili Fransızcadır; bünyesinde Genel Gazetecilik, Halkla İlişkiler, Reklamcılık ve Tanıtım, Radyo ve Televizyon, Sinema ile Fotoğrafçılık ve Grafik gibi anabilim dalları yer alır",
+        "Çift Diploma: Bordeaux Montaigne Üniversitesi (Fransa) ile lisans düzeyinde çift diploma programı yürütülmektedir",
+        "DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur"
+      ],
+      "official_program_url": "https://iletisim.gsu.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sosyoloji (Fransızca) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 447,08 — Başarı sırası 5.916 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 445,67, başarı sırası 4.000, kontenjan 25)",
+        "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur"
+      ],
+      "official_program_url": "https://sosyoloji.gsu.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Felsefe (Fransızca) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+        "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 421,33 — Başarı sırası 18.353 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 418,33, başarı sırası 14.257, kontenjan 25)",
+        "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+        "Çift Diploma: Paris I Panthéon-Sorbonne Üniversitesi (Fransa) ile 2012'den beri lisans düzeyinde çift diploma programı yürütülmektedir"
+      ],
+      "official_program_url": "https://felsefe.gsu.edu.tr/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Karşılaştırmalı Dilbilim ve Uygulamalı Yabancı Diller (Fransız Dili ve Edebiyatı) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "B.A.",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+        "2026 YKS (Devlet, Örgün, İstanbul — Fransız Dili ve Edebiyatı): Taban puan 479,89 — Başarı sırası 3.164 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 478,45, başarı sırası 2.565; 2025 kesin kontenjan sayısı UNVERIFIED)",
+        "DİKKAT — İki Yıllık Fransızca Hazırlık: Yeterli Fransızca bilgisi (veya DALF sertifikası) bulunmayan öğrenciler için 1. yıl genel Fransızca + 2. yıl ileri düzey Fransızca hazırlık eğitimi uygulanır; ileri hazırlıktan muafiyet için yazılı ve sözlü 'İleri Fransızca Muafiyet Sınavı' yapılır",
+        "Programda Fransızca ve İngilizcenin yanı sıra III. yarıyıldan itibaren İspanyolca zorunlu olarak okutulur"
+      ],
+      "official_program_url": "https://kdb.gsu.edu.tr/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "false (T.C. vatandaşları için lise diploması veya AP/SAT ile sınavsız doğrudan kayıt yoktur; ÖSYM YKS merkezi yerleştirmesi zorunludur; yalnız Galatasaray Lisesi ve belirli Frankofon liselerin son sınıf öğrencileri GSÜÖSYS iç sınavı ek kontenjanından yararlanabilir)",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "Fransızca yeterliği (DELF B2 ≥80 / DALF C1 ≥50 veya YDYO FSTS) sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık eğitimi zorunludur; Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı programında ileri hazırlıkla birlikte 2 yıla kadar çıkabilir. Akademik foundation yoktur.",
+    "minimum_gpa_percent": null,
+    "details": "Galatasaray Üniversitesi, Türkiye ve Fransa arasındaki 1992 ikili anlaşması temelinde faaliyet gösteren Frankofon bir devlet üniversitesidir. Lisans kontenjanlarının %50'si ÖSYM merkezi YKS yerleştirmesiyle doldurulur; %25'i Galatasaray Lisesi son sınıfındaki T.C. uyruklu öğrencilere, %25'i ise Türkiye'de Fransızca eğitim veren belirli resmî ve özel Frankofon liselerin son sınıf öğrencilerine ayrılan GSÜÖSYS iç sınavı kontenjanıdır. İngilizce eğitim veren özel Türk liselerinden mezun T.C. vatandaşı genel bir aday GSÜÖSYS'ye başvuramaz; yalnızca YKS (%50'lik genel kontenjan) üzerinden yerleşebilir. Lise diploması asgari yüzdelik barajı yoktur. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission — Galatasaray Üniversitesi'nin YKS veya GSÜÖSYS giriş süreçlerinde AP skorları kullanılmaz; resmî web sitesinde (gsu.edu.tr) lisans düzeyinde AP ders muafiyeti/kredi dönüşümüne ilişkin merkezi bir yönerge veya tablo yayımlanmamıştır.",
+    "min_ap_count": "YKS kabulünde AP şartı yok (0 AP)",
+    "min_ap_scores": "UNVERIFIED (gsu.edu.tr üzerinde kamuya açık merkezi AP muafiyet puan tablosu bulunmamaktadır)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "YKS kabulünde hiçbir AP dersi yerleştirme puanına eklenmez",
+      "AP Seminar ve AP Research dahil olmak üzere AP dersleri için gsu.edu.tr üzerinde yayımlanmış bir lisans muafiyet/intibak tablosu bulunmamaktadır"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "gsu.edu.tr ve mevzuat sayfalarında (https://gsu.edu.tr/tr/akademik/yonergeler) yapılan taramada Advanced Placement (AP) sertifikalarının 1. sınıf ders muafiyetinde doğrudan sayıldığına dair kurumsal bir yönerge veya kredi dönüşüm tablosu bulunmamaktadır (UNVERIFIED). GSÜ'de ders muafiyeti ve intibak işlemleri temel olarak 'Yatay ve Dikey Geçiş, Öğrenci Değişim Programları ve İntibak Yönergesi' ile fakülte eğitim-öğretim yönetmelikleri kapsamında yürütülür. Yerleşme sonrası bireysel intibak talebi ihtimali için doğrudan ilgili fakülte/bölüm başkanlığından resmî teyit alınması gerekir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde ve GSÜÖSYS iç sınavında SAT/ACT geçerli değildir. Uluslararası/yabancı uyruklu öğrenci kabulü GSÜYÖS sistemi üzerinden yürütülür (https://international.gsu.edu.tr/).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "YKS (TYT + AYT / YDT) — ÖSYM Merkezi Yerleştirme (%50 Genel Kontenjan)",
+        "modules_or_topics": "SAY (Bilgisayar Müh., Endüstri Müh., Matematik): TYT + AYT Matematik/Fen; EA (Hukuk, İktisat, İşletme, Uİ, Siyaset Bilimi, Sosyoloji, Felsefe): TYT + AYT Matematik/Edebiyat/Sosyal-1; SÖZ (İletişim): TYT + AYT Edebiyat/Sosyal-1/Sosyal-2; DİL (Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı): TYT + YDT",
+        "test_dates": "Her yıl Haziran ayında ÖSYM tarafından yayımlanan takvimde uygulanır; tercih dönemi Temmuz sonu / Ağustos başı",
+        "applies_to_programs": "T.C. vatandaşlarının GSÜ lisans programlarına genel kontenjandan (%50) yerleşimi"
+      },
+      {
+        "exam_name": "GSÜÖSYS (Galatasaray Üniversitesi Öğrenci Seçme ve Yerleştirme Sınavı — %25 Galatasaray Lisesi + %25 Frankofon Liseler Ek/İç Kontenjan)",
+        "modules_or_topics": "İki aşamalı kurum içi sınav: I. Aşama (Türkçe, Matematik ve Fransızca ortak çoktan seçmeli oturum) ve II. Aşama (Sosyal Bilimler veya Sayısal Bilimler alan sınavı). Yalnızca o yıl son sınıfta okuyan ve ilk kez mezun olacak öğrenciler başvurabilir; önceki yıl mezunları başvuramaz. Kapsamdaki liseler arasında Galatasaray Lisesi, Saint-Joseph, Saint-Benoit, Notre-Dame de Sion, Saint-Michel, Sainte-Pulchérie, Pierre Loti, Charles de Gaulle, Tevfik Fikret, Burak Bora Anadolu, Ankara Anadolu, Küçük Prens, İzmir Atatürk, Bornova Anadolu, Buca Anadolu ve Kağıthane Profilo MTAL yer alır. Adayların YKS'ye girmesi ve kılavuzdaki baraj şartlarını sağlaması gerekir (Bakalorya ile başvuranlarda YKS sonuç belgesi istenmez).",
+        "test_dates": "2026 döngüsü sınav tarihi: 17 Mayıs 2026 Pazar. Asil liste kayıtları 10–12 Ağustos 2026; ilk yedek liste ilanı 13 Ağustos 2026; yedek kayıtlar 14–28 Ağustos 2026 (açık kontenjan ilanı 27 Ağustos, isim okuma 28 Ağustos 2026 saat 10:00). Başvuru ve sonuç portalı: https://gsuosys.gsu.edu.tr/",
+        "applies_to_programs": "GSÜ'nün 12 lisans programının tamamı (yalnızca Galatasaray Lisesi ve listedeki Frankofon liselerin son sınıf öğrencileri için; İngilizce eğitim veren özel Türk liseleri kapsam dışıdır)"
+      },
+      {
+        "exam_name": "YDYO Fransızca Seviye Tespit Sınavı (FSTS) ve İleri Fransızca Muafiyet Sınavı",
+        "modules_or_topics": "FSTS, CEFR düzeyine göre Fransızca yeterliğini ve 1. sınıftaki B2 Akademik Fransızca ders muafiyetini ölçer. İleri Fransızca Muafiyet Sınavı ise Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı programına yönelik yazılı + sözlü (mülakat) iki aşamalı sınavdır.",
+        "test_dates": "Her akademik yılın başında (Eylül) Yabancı Diller Yüksekokulu tarafından gsu.edu.tr üzerinden ilan edilir",
+        "applies_to_programs": "Geçerli DELF B2 (≥80) / DALF C1 (≥50) belgesi sunamayan tüm yeni kayıtlı lisans öğrencileri"
+      }
+    ],
+    "interview_required": "Hayır (YKS merkezi yerleştirmede mülakat yoktur). İstisna: İleri Fransızca Muafiyet Sınavı (Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı programı için) yazılı + sözlü (mülakat) olarak uygulanır."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "GSÜ'de eğitim dili İngilizce değil Fransızcadır. Ancak lisans programlarındaki zorunlu/seçmeli İngilizce derslerinden muafiyet ve seviye belirleme için YDYO tarafından CEFR B2 hedefli İngilizce Seviye Tespit Sınavı uygulanır (yazılı bölüm 120 dk: Reading 20, Use of English 30, Listening 10, toplam 90 çoktan seçmeli soru + 1 kompozisyon; ayrıca sözlü bölüm — her beceri %20 ağırlıklı). YÖK ve Senato esaslarına göre CEFR B2 eşdeğeri TOEFL/IELTS/YDS belgeleri ile ders muafiyeti değerlendirilebilir; kesin güncel puan eşdeğerlik tablosu UNVERIFIED.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "Fransızca (zorunlu eğitim dili). Doğrudan muafiyet için DELF B2 (genellikle en az 80/100) veya DALF C1 (genellikle en az 50/100) ya da DALF C2 belgesi istenir; belge sunmayanlar YDYO Fransızca Seviye Tespit Sınavı'na (FSTS) girer. 2547 sayılı Kanun m.44 gereği standart hazırlık süresi 1 yıl, azami süre 2 yıldır (başarısız olunursa ilişik kesilir). Karşılaştırmalı Dilbilim ve Uygulamalı Yabancı Diller / Fransız Dili ve Edebiyatı programında 1. yıl genel + 2. yıl ileri Fransızca olmak üzere 2 yıllık hazırlık uygulanır; ayrıca uluslararası öğrenci (GSÜYÖS) başvurularında DELF B2 diploması (veya Fransız Bakaloryası / Frankofon ülke lise diploması istisnası) aranır.",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak Fransızca hazırlık muafiyeti sağlamaz; ayrıca İngilizce dersleri için de YDYO seviye tespit sınavı veya geçerli uluslararası eşdeğer belge süreci uygulanır. Fransızca bilmeyen YKS adayları için hazırlık eğitimi fiilen 1 yıl (ileri hazırlık gerektiren dil programında 2 yıla kadar) sürer."
+  },
+  "application_process": {
+    "portal": "YKS (%50 genel kontenjan): ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) ve e-Devlet (turkiye.gov.tr) e-kayıt; GSÜÖSYS (%50 özel kontenjan — yalnız Frankofon liseler): https://gsuosys.gsu.edu.tr/; Uluslararası adaylar (GSÜYÖS): https://international.gsu.edu.tr/",
+    "deadlines": [
+      {
+        "round": "GSÜÖSYS 2026 Sınav Tarihi (yalnız Galatasaray Lisesi ve Frankofon liseler)",
+        "date": "2026-05-17",
+        "note": "Başvuru ve katkı payı dekont yükleme işlemleri gsuosys.gsu.edu.tr üzerinden yürütülür"
+      },
+      {
+        "round": "GSÜÖSYS 2026 Asil ve Yedek Liste Kayıtları",
+        "date": "2026-08-10 – 2026-08-28",
+        "note": "Asil: 10–12 Ağustos 2026; ilk yedek ilan: 13 Ağustos; yedek kayıtlar: 14–28 Ağustos 2026 (açık kontenjan ilanı 27 Ağustos, isim okuma 28 Ağustos 10:00)"
+      },
+      {
+        "round": "YKS 2026 Elektronik Kayıt (e-Devlet)",
+        "date": "2026-08-24 – 2026-08-26",
+        "note": "e-Kayıt yaptıranların fiziksel belgeleri 14–18 Eylül 2026 tarihleri arasında Öğrenci İşleri Daire Başkanlığına teslim etmesi gerekir"
+      },
+      {
+        "round": "YKS 2026 Şahsen Kayıt (Fakülte Bazlı Takvim)",
+        "date": "2026-08-24 – 2026-08-28",
+        "note": "24 Ağustos Hukuk, 25 Ağustos İİBF, 26 Ağustos MTF, 27 Ağustos FEF, 28 Ağustos İletişim (saat 17:00'ye kadar)"
+      },
+      {
+        "round": "YKS 2026 Ek Yerleştirme Kayıtları",
+        "date": "2026-10-02 – 2026-10-09",
+        "note": "e-Kayıt: 2–4 Ekim 2026; şahsen kayıt: 2–9 Ekim 2026 (resmî iş günleri ve çalışma saatlerinde)"
+      }
+    ],
+    "reference_letters_count": "0 (YKS ve GSÜÖSYS yerleştirmesinde referans mektubu istenmez)",
+    "essays_or_personal_statement": "İstenmez (YKS ve GSÜÖSYS yerleştirmesinde niyet mektubu veya essay yoktur)",
+    "portfolio_or_maker_supplement": "İstenmez (İletişim Fakültesi dahil tüm lisans programları merkezi YKS/GSÜÖSYS puanıyla öğrenci alır; portfolyo veya özel yetenek sınavı yoktur)",
+    "required_documents_checklist": [
+      "Lise diplomasının veya Bakaloryanın onaylı örneği ya da yeni tarihli e-Devlet lise mezuniyet belgesi",
+      "Nüfus cüzdanı / T.C. kimlik kartı aslı ve fotokopisi",
+      "Vesikalık fotoğraf (2 adet)",
+      "DELF-B2 / DALF-C1 / DALF-C2 belgesine sahip olanlar için belgenin aslı ve fotokopisi (hazırlık muafiyeti için)",
+      "Öğrenci Bilgi Formu çıktısı (https://basvuru.gsu.edu.tr üzerinden T.C. kimlik no ile doldurulur)",
+      "2026-YKS Yerleştirme Sonuç Belgesi (GSÜÖSYS adayları için ayrıca 2026-GSÜÖSYS Sınav Sonuç Belgesi ve Bakalorya dışı adaylarda 2026-YKS Sonuçları Belgesi)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; uluslararası/YÖS harçları ayrıdır)",
+    "annual_tuition_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsizdir; yabancı uyruklu/GSÜYÖS öğrencileri için yıllık öğrenim ücreti Cumhurbaşkanlığı Kararnamesi ile bölüm bazlı belirlenir ve Ziraat Bankası üzerinden tahsil edilir; 2026-2027 yabancı uyruklu kesin tutar tablosu bu turda UNVERIFIED)",
+    "estimated_annual_living_cost": "UNVERIFIED (Resmî gsu.edu.tr üzerinde yıllık İstanbul yaşam maliyeti tahmini yayımlanmamıştır; GSÜ'nün resmî öğrenci yurdu bulunmadığından konaklama öğrencinin sorumluluğundadır)",
+    "visa_blocked_account_or_proof": "T.C. vatandaşları için vize veya bloke hesap gerekmez. Uluslararası öğrenci (GSÜYÖS) başvurularında ise Türkiye'deki öğrenimlerini sürdürebilecek maddi imkâna sahip olduklarına dair 'Geçim Güvencesi Beyanı' talep edilmektedir.",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Galatasaray Eğitim Vakfı (GEV) Başarı Bursu (İlk 1000 Öğrencileri)",
+        "coverage": "İki seçenekten biri: (1) GEV anlaşmalı özel yurtlarda konaklama desteği (İstanbul ili dışında ikamet şartı) veya (2) 12 ay boyunca aylık nakit burs desteği. Süre: hazırlıkta en fazla 1 yıl, lisansta en fazla 4 yıl.",
+        "criteria": "YKS'de ilgili puan türünde ilk 1.000 başarı sırası ile GSÜ lisans programına kayıt; hazırlık sonunda en az 75/100 (veya DELF en az 70); lisansta yıllık AGNO en az 3,00/4,00",
+        "deadline": "YKS yerleştirme sonuçlarının açıklanmasını takip eden 1 hafta içinde GSÜ Öğrenci İşleri Daire Başkanlığına başvuru"
+      },
+      {
+        "name": "GEV GSÜ Öğrencileri Yükseköğretim İhtiyaç Burs Fonu",
+        "coverage": "Ekim–Haziran arası 9 ay süreyle harçlık niteliğinde aylık ihtiyaç bursu (güncel aylık tutar gev.org.tr duyurusuna göre değişir)",
+        "criteria": "Maddi imkânı kısıtlı GSÜ lisans öğrencileri (her akademik yıl yeniden değerlendirilir)",
+        "deadline": "Akademik yıl başındaki GEV / GSÜ duyuru takvimi"
+      },
+      {
+        "name": "KYK Burs/Kredi ve GSÜMED / TEV İş Birliği Destekleri",
+        "coverage": "Devlet öğrenim kredisi/bursu ile mezunlar derneği (GSÜMED) ve vakıf iş birliği kapsamında nakit, yemek veya konaklama destekleri",
+        "criteria": "KYK ve ilgili vakıf/dernek kriterleri",
+        "deadline": "Her akademik yıl güz dönemi duyuruları"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "GSÜ lisans programlarından mezun olan öğrenciler Sosyal Bilimler Enstitüsü ve Fen Bilimleri Enstitüsü bünyesindeki yüksek lisans/doktora programlarına başvurabilir; ayrıca Paris-Est Créteil (Fransız Dili ve Edebiyatı), Bordeaux Üniversitesi (Uluslararası İlişkiler) ve Grenoble INP (Endüstri Mühendisliği) ile yüksek lisans düzeyinde çift diploma anlaşmaları mevcuttur.",
+  "fit_by_field": {
+    "cs_software": "Bilgisayar Mühendisliği (SAY 2026: 15.032, 2025: 7.113) küçük kontenjanlı (25), Fransızca eğitimli ve PolyTech Angers çift diploma imkânlı güçlü bir butik programdır; yazılım/yapay zekâ/ağ dersleri içerir.",
+    "core_engineering": "Endüstri Mühendisliği (SAY 2026: 11.570, 2025: 7.934) PolyTech Angers çift diploması ve Bilgisayar Mühendisliği ile ÇAP/YAP olanağıyla öne çıkar; ancak Makine, Elektrik-Elektronik, Havacılık veya İnşaat Mühendisliği lisans programları yoktur.",
+    "design_3d_modeling": null,
+    "biomedical_bioeng": null,
+    "molecular_compbio": "Yalnızca Matematik (SAY 2026: 31.317, 2025: 28.217) lisans programı mevcuttur; Moleküler Biyoloji, Genetik, Biyoinformatik, Fizik veya Kimya lisans programları yoktur.",
+    "medicine_health": null,
+    "econ_business_finance": "İktisat (EA 2026: 1.189) ve İşletme (EA 2026: 1.247), Paris I Panthéon-Sorbonne Üniversitesi ile lisans düzeyinde çift diploma imkânı sunan, Türkiye'nin en seçkin ve butik EA programlarındandır.",
+    "law_ir_politics": "GSÜ'nün amiral gemisi alanıdır: Hukuk (EA 2026: 305 — Türkiye devlet hukuk fakültelerinde zirve), Uluslararası İlişkiler (EA 2026: 1.635) ve Siyaset Bilimi (EA 2026: 2.301). Fransızca/Türkçe karşılaştırmalı perspektif ve güçlü akademik kadro sunar.",
+    "psychology_cogsci": null,
+    "humanities_arts_media": "İletişim (SÖZ 2026: 441 — Bordeaux Montaigne çift diploma, gazetecilik/PR/RTS/sinema alt dalları), Sosyoloji (EA 2026: 5.916), Felsefe (EA 2026: 18.353 — Paris I Panthéon-Sorbonne çift diploma) ve Fransız Dili ve Edebiyatı (DİL 2026: 3.164 — İspanyolca zorunlu 3. dil)."
+  },
+  "general_notes": {
+    "advantages": [
+      "Devlet üniversitesi statüsünde ücretsiz örgün lisans eğitimi ve İstanbul Ortaköy Boğaz kıyısında butik (toplam 12 lisans programı, 25–35 kişilik kontenjanlar) akademik ortam",
+      "6 farklı lisans programında Fransa'nın köklü üniversiteleriyle aktif çift diploma: Paris I Panthéon-Sorbonne (İktisat, İşletme, Felsefe), PolyTech Angers (Bilgisayar Müh., Endüstri Müh.) ve Bordeaux Montaigne (İletişim)",
+      "Özellikle Hukuk (EA 305), İletişim (SÖZ 441), İktisat (EA 1.189), İşletme (EA 1.247) ve Uluslararası İlişkiler (EA 1.635) alanlarında Türkiye'nin en yüksek rekabetli mezun ağlarından biri",
+      "Mezuniyet sonrası Avrupa / Frankofon yüksek lisans (Master) ve Erasmus+ hareketliliğinde Fransızca eğitim altyapısı sayesinde güçlü avantaj",
+      "YKS'de ilk 1.000'den yerleşen öğrenciler için GEV tarafından hazırlık + 4 yıl boyunca yurt veya 12 ay nakit burs desteği"
+    ],
+    "risks_and_traps": [
+      "GSÜÖSYS iç sınavı (%50 ek kontenjan: %25 Galatasaray Lisesi + %25 belirli Frankofon liseler) İngilizce eğitim veren özel Türk liselerine KAPALIDIR; bu liselerden gelen adaylar yalnızca %50'lik YKS genel kontenjanı için yarışır",
+      "Tüm lisans programlarında eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) belgesi olmayan adaylar için 1 yıl (Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı programında 2 yıla kadar) Fransızca Hazırlık fiilen zorunludur; 2 yıl içinde hazırlık geçilemezse ilişik kesilir (2547 m.44)",
+      "Tıp/Diş/Sağlık, Psikoloji/Sinirbilim, Mimarlık/3B Tasarım, Biyomedikal/Biyomüh., Makine/EE/Havacılık Mühendisliği ve Moleküler Biyoloji gibi pek çok alan GSÜ'de hiç bulunmamaktadır",
+      "Galatasaray Üniversitesi'nin kendi resmî öğrenci yurdu yoktur; barınma İstanbul'da öğrencinin kendi planlamasına (veya ilk 1.000 bursu alırsa GEV anlaşmalı yurtlara) bırakılır",
+      "Merkezi bir AP ders muafiyet/kredi dönüşüm tablosu yayımlanmamıştır; AP skorları YKS yerleştirmesinde hiçbir avantaj sağlamaz",
+      "Düşük kontenjanlar (25–35 kişi) nedeniyle YKS sıralamalarında yıldan yıla oynaklık görülebilir (örn. Bilgisayar Müh. 2025'te 7.113 iken 2026'da 15.032)"
+    ],
+    "rk_l11_l12_course_advice": "İngilizce eğitim veren özel Türk liselerinden (AP seçmeli programlı) GSÜ hedefleyen adaylar için L11–L12 planı tamamen YKS ağırlıklı kurulmalıdır: GSÜ kabulünde AP skoru kullanılmaz ve GSÜÖSYS iç sınavına başvuru hakkı yoktur. Alanlara göre odak: (1) SAY (Bilgisayar Müh., Endüstri Müh., Matematik): AYT Matematik + Fen disiplinini güçlendirmek (ilk 11–31 bin bandı); (2) EA (Hukuk, İktisat, İşletme, Uİ, Siyaset Bilimi, Sosyoloji, Felsefe): AYT Matematik + Edebiyat/Sosyal-1 (Hukuk için ilk 305–430, İİBF için ilk 1.200–2.400 bandı); (3) SÖZ (İletişim): ilk 300–450 bandı; (4) DİL (Fransız Dili ve Edebiyatı): YDT Fransızca/dil hazırlığı + ilk 3.200 bandı. AP dersleri (örn. Calculus BC, Microeconomics, Macroeconomics, Computer Science A, Comparative Government) GSÜ'de kredi muafiyeti garanti etmese de üniversite 1. sınıf akademik temeli ve yurt dışı alternatif başvurular için seçilebilir; ayrıca lise döneminde dışarıdan Fransızca öğrenip DELF B2 (≥80) almak hazırlık yılını atlatma avantajı sağlar. Mimarlık, Tıp, Psikoloji, Biyomedikal veya Makine/EE hedefleyen adaylar başka üniversitelere yönelmelidir."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 küresel genel sıralamasında Galatasaray Üniversitesi için tekil bir dünya sırası doğrulanamadı (yalnız bölgesel QS Europe 2026 #561–570 ve QS Europe – Western Asia 2026 #50 verisi doğrulandı).",
+    "QS World University Rankings by Subject 2026 kapsamında doğrulanmış tekil alan sıralaması bulunamadı.",
+    "gsu.edu.tr üzerinde kamuya açık, üniversite geneli bir AP (Advanced Placement) 1. sınıf ders muafiyeti / kredi dönüşüm tablosu veya yönergesi bulunmamaktadır.",
+    "Yabancı uyruklu / GSÜYÖS öğrencileri için 2026–2027 akademik yılı bölüm bazlı kesin yıllık öğrenim ücreti tablosu bu turda tekil canlı sayfadan doğrulanamadı.",
+    "YDYO İngilizce ders muafiyeti için TOEFL iBT / IELTS / YDS kesin güncel asgari puan eşdeğerlik tablosu gsu.edu.tr üzerinde tekil güncel PDF'ten doğrulanamadı (yalnız CEFR B2 hedefi ve iç sınav yapısı doğrulandı).",
+    "Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı programının 2025 YKS kesin kontenjan sayısı bu turda doğrulanamadı (2026 kontenjanı: 25, taban puan/sıra 2025 ve 2026 olarak doğrulandı).",
+    "YKS 2025 ve 2026 taban puan/başarı sıralaması verileri YÖK Atlas/ÖSYM kaynaklı yansıtma sitelerinden derlenmiş olup, yokatlas.yok.gov.tr ve topuniversities.com otomatik HTTP isteklerini WAF (418/403) ile engellediğinden kullanıcı tarafından tercih öncesi doğrudan YÖK Atlas üzerinden teyit edilmesi önerilir."
+  ],
+  "source_urls": [
+    "https://gsu.edu.tr/tr/",
+    "https://gsu.edu.tr/tr/ogrenci/ogrenci-kabul",
+    "https://gsu.edu.tr/tr/ogrenci/ogrenci-kabul/osym-olcme-secme-ve-yerlestirme-merkezi",
+    "https://gsu.edu.tr/tr/ogrenci/ogrenci-kabul/gsuosys-galatasaray-universitesi-ogrenci-secme-ve-yerlestirme-sinavi",
+    "https://gsu.edu.tr/tr/akademik/yonergeler",
+    "https://gsu.edu.tr/tr/uluslararasi/cift-diploma",
+    "https://gsu.edu.tr/tr/egitim/akademik-takvim/2026-2027-akademik-takvimi",
+    "https://gsu.edu.tr/tr/ogrenciler/uluslararasi-ogrenciler",
+    "https://gsuosys.gsu.edu.tr/",
+    "https://international.gsu.edu.tr/",
+    "https://erasmus.gsu.edu.tr/",
+    "https://ects.gsu.edu.tr/",
+    "https://hukuk.gsu.edu.tr/",
+    "https://iibf.gsu.edu.tr/",
+    "https://mtf.gsu.edu.tr/",
+    "https://fef.gsu.edu.tr/",
+    "https://iletisim.gsu.edu.tr/",
+    "https://bm.gsu.edu.tr/",
+    "https://em.gsu.edu.tr/",
+    "https://matematik.gsu.edu.tr/",
+    "https://iktisat.gsu.edu.tr/",
+    "https://isletme.gsu.edu.tr/",
+    "https://ui.gsu.edu.tr/",
+    "https://siyaset.gsu.edu.tr/",
+    "https://sosyoloji.gsu.edu.tr/",
+    "https://felsefe.gsu.edu.tr/",
+    "https://kdb.gsu.edu.tr/",
+    "https://www.osym.gov.tr/",
+    "https://yokatlas.yok.gov.tr/lisans-univ.php?u=1040",
+    "https://www.topuniversities.com/universities/galatasaray-university",
+    "https://gev.org.tr/"
+  ],
+  "verified_date": "2026-12-21"
+}

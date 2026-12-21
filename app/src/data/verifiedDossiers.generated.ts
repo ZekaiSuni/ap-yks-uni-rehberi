@@ -20000,6 +20000,1524 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://www.osym.gov.tr/"
     ],
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "tr_galatasaray",
+    "university_name": "Galatasaray Üniversitesi",
+    "country": "Türkiye",
+    "region": "TR",
+    "official_domain": "gsu.edu.tr",
+    "academic_year_checked": "2026-2027 akademik yılı (2026 YKS ve 2025 YKS yerleştirme verileri, 2026 GSÜÖSYS takvimi ve güncel YDYO Fransızca/İngilizce muafiyet kuralları; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "UNVERIFIED (QS World University Rankings 2026 küresel genel sıralamasında doğrulanmış tekil sıra bulunamadı; bölgesel QS World University Rankings: Europe 2026 sıralamasında #561–570 bandında ve QS Europe – Western Asia 2026 sıralamasında #50. sıradadır)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (QS World University Rankings by Subject 2026 kapsamında doğrulanmış tekil alan sıralaması bulunamadı)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Bilgisayar Mühendisliği (Fransızca) — Mühendislik ve Teknoloji Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040; Mühendislik için YÖK ilk 300.000 başarı sırası barajı uygulanır)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 506,71 — Başarı sırası 15.032 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 509,93, başarı sırası 7.113, kontenjan 30)",
+          "Eğitim dili Fransızcadır: Kayıt sırasında DELF B2 (en az 80 puan) veya DALF C1 (en az 50 puan) ya da eşdeğer resmî belge sunulmazsa Yabancı Diller Yüksekokulu Fransızca Seviye Tespit Sınavı (FSTS) uygulanır; başarısız olunursa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+          "Ek/Özel Kontenjan: Lisans kontenjanlarının %25'i Galatasaray Lisesi, %25'i Türkiye'deki belirli Frankofon liselerin son sınıf öğrencilerine GSÜÖSYS iç sınavı ile ayrılır; %50'si YKS ile doldurulur",
+          "Çift Diploma: PolyTech Angers Üniversitesi (Fransa) ile lisans düzeyinde çift diploma programı yürütülmektedir"
+        ],
+        "official_program_url": "https://bm.gsu.edu.tr/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Endüstri Mühendisliği (Fransızca) — Mühendislik ve Teknoloji Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040; Mühendislik için YÖK ilk 300.000 başarı sırası barajı uygulanır)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 512,12 — Başarı sırası 11.570 — Kontenjan 35 (2025 YKS karşılaştırması: taban puan 507,59, başarı sırası 7.934, kontenjan 30)",
+          "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya YDYO Fransızca Seviye Tespit Sınavı (FSTS) muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+          "Çift Diploma: PolyTech Angers Üniversitesi (Fransa) ile lisans düzeyinde çift diploma programı yürütülmektedir; Bilgisayar Mühendisliği ile karşılıklı ÇAP/YAP olanağı vardır"
+        ],
+        "official_program_url": "https://em.gsu.edu.tr/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Matematik (Fransızca) — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 485,38 — Başarı sırası 31.317 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 471,58, başarı sırası 28.217, kontenjan 30)",
+          "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+          "Not: Üniversitede Fizik, Kimya, Moleküler Biyoloji/Genetik veya Biyoinformatik lisans programı yoktur; temel bilimler alanında tek lisans programı Matematiktir"
+        ],
+        "official_program_url": "https://matematik.gsu.edu.tr/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "İktisat (Fransızca) — İktisadi ve İdari Bilimler Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 488,73 — Başarı sırası 1.189 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 476,31, başarı sırası 1.282, kontenjan 30)",
+          "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+          "Çift Diploma: Paris I Panthéon-Sorbonne Üniversitesi (Fransa) ile lisans düzeyinde çift diploma programı yürütülmektedir"
+        ],
+        "official_program_url": "https://iktisat.gsu.edu.tr/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "İşletme (Fransızca) — İktisadi ve İdari Bilimler Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 487,62 — Başarı sırası 1.247 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 475,83, başarı sırası 1.303, kontenjan 30)",
+          "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+          "Çift Diploma: Paris I Panthéon-Sorbonne Üniversitesi (Fransa) ile lisans düzeyinde çift diploma programı yürütülmektedir (Licence mention Gestion)"
+        ],
+        "official_program_url": "https://isletme.gsu.edu.tr/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Hukuk (Fransızca) — Hukuk Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "LL.B.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040; Hukuk için YÖK/ÖSYM başarı sırası barajı: 2026 güncel düzenlemesinde 100.000; 2025 tercih döneminde Danıştay yürütmeyi durdurma kararıyla 125.000 olarak uygulanmıştır)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 514,68 — Başarı sırası 305 — Kontenjan 35 (2025 YKS karşılaştırması: taban puan 502,13, başarı sırası 426, kontenjan 35)",
+          "Eğitim dili Fransızcadır (Türk hukuk dersleri ile Fransızca hukuk/karşılaştırmalı hukuk dersleri birlikte yürütülür): DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+          "Türkiye'de YKS EA ile en yüksek sıralamadan öğrenci alan devlet hukuk fakültesidir; Paris I ile lisans çift diploma çalışmaları resmi sayfada 'devam ediyor' statüsündedir"
+        ],
+        "official_program_url": "https://hukuk.gsu.edu.tr/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Uluslararası İlişkiler (Fransızca) — İktisadi ve İdari Bilimler Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 481,24 — Başarı sırası 1.635 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 468,98, başarı sırası 1.688, kontenjan 30)",
+          "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur"
+        ],
+        "official_program_url": "https://ui.gsu.edu.tr/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Siyaset Bilimi (Fransızca) — İktisadi ve İdari Bilimler Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 472,03 — Başarı sırası 2.301 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 459,92, başarı sırası 2.400, kontenjan 35)",
+          "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur"
+        ],
+        "official_program_url": "https://siyaset.gsu.edu.tr/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "İletişim (Fransızca) — İletişim Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 476,66 — Başarı sırası 441 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 468,54, başarı sırası 283, kontenjan 30)",
+          "Eğitim dili Fransızcadır; bünyesinde Genel Gazetecilik, Halkla İlişkiler, Reklamcılık ve Tanıtım, Radyo ve Televizyon, Sinema ile Fotoğrafçılık ve Grafik gibi anabilim dalları yer alır",
+          "Çift Diploma: Bordeaux Montaigne Üniversitesi (Fransa) ile lisans düzeyinde çift diploma programı yürütülmektedir",
+          "DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur"
+        ],
+        "official_program_url": "https://iletisim.gsu.edu.tr/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sosyoloji (Fransızca) — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 447,08 — Başarı sırası 5.916 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 445,67, başarı sırası 4.000, kontenjan 25)",
+          "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur"
+        ],
+        "official_program_url": "https://sosyoloji.gsu.edu.tr/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Felsefe (Fransızca) — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+          "2026 YKS (Devlet, Örgün, İstanbul): Taban puan 421,33 — Başarı sırası 18.353 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 418,33, başarı sırası 14.257, kontenjan 25)",
+          "Eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS muafiyeti sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık zorunludur",
+          "Çift Diploma: Paris I Panthéon-Sorbonne Üniversitesi (Fransa) ile 2012'den beri lisans düzeyinde çift diploma programı yürütülmektedir"
+        ],
+        "official_program_url": "https://felsefe.gsu.edu.tr/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Karşılaştırmalı Dilbilim ve Uygulamalı Yabancı Diller (Fransız Dili ve Edebiyatı) — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1040)",
+          "2026 YKS (Devlet, Örgün, İstanbul — Fransız Dili ve Edebiyatı): Taban puan 479,89 — Başarı sırası 3.164 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 478,45, başarı sırası 2.565; 2025 kesin kontenjan sayısı UNVERIFIED)",
+          "DİKKAT — İki Yıllık Fransızca Hazırlık: Yeterli Fransızca bilgisi (veya DALF sertifikası) bulunmayan öğrenciler için 1. yıl genel Fransızca + 2. yıl ileri düzey Fransızca hazırlık eğitimi uygulanır; ileri hazırlıktan muafiyet için yazılı ve sözlü 'İleri Fransızca Muafiyet Sınavı' yapılır",
+          "Programda Fransızca ve İngilizcenin yanı sıra III. yarıyıldan itibaren İspanyolca zorunlu olarak okutulur"
+        ],
+        "official_program_url": "https://kdb.gsu.edu.tr/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "false (T.C. vatandaşları için lise diploması veya AP/SAT ile sınavsız doğrudan kayıt yoktur; ÖSYM YKS merkezi yerleştirmesi zorunludur; yalnız Galatasaray Lisesi ve belirli Frankofon liselerin son sınıf öğrencileri GSÜÖSYS iç sınavı ek kontenjanından yararlanabilir)",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "Fransızca yeterliği (DELF B2 ≥80 / DALF C1 ≥50 veya YDYO FSTS) sağlanamazsa 1 yıl (azami 2 yıl) Fransızca Hazırlık eğitimi zorunludur; Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı programında ileri hazırlıkla birlikte 2 yıla kadar çıkabilir. Akademik foundation yoktur.",
+      "minimum_gpa_percent": null,
+      "details": "Galatasaray Üniversitesi, Türkiye ve Fransa arasındaki 1992 ikili anlaşması temelinde faaliyet gösteren Frankofon bir devlet üniversitesidir. Lisans kontenjanlarının %50'si ÖSYM merkezi YKS yerleştirmesiyle doldurulur; %25'i Galatasaray Lisesi son sınıfındaki T.C. uyruklu öğrencilere, %25'i ise Türkiye'de Fransızca eğitim veren belirli resmî ve özel Frankofon liselerin son sınıf öğrencilerine ayrılan GSÜÖSYS iç sınavı kontenjanıdır. İngilizce eğitim veren özel Türk liselerinden mezun T.C. vatandaşı genel bir aday GSÜÖSYS'ye başvuramaz; yalnızca YKS (%50'lik genel kontenjan) üzerinden yerleşebilir. Lise diploması asgari yüzdelik barajı yoktur. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "not_used_for_admission — Galatasaray Üniversitesi'nin YKS veya GSÜÖSYS giriş süreçlerinde AP skorları kullanılmaz; resmî web sitesinde (gsu.edu.tr) lisans düzeyinde AP ders muafiyeti/kredi dönüşümüne ilişkin merkezi bir yönerge veya tablo yayımlanmamıştır.",
+      "min_ap_count": "YKS kabulünde AP şartı yok (0 AP)",
+      "min_ap_scores": "UNVERIFIED (gsu.edu.tr üzerinde kamuya açık merkezi AP muafiyet puan tablosu bulunmamaktadır)",
+      "ap_calc_ab_accepted": "UNVERIFIED",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "YKS kabulünde hiçbir AP dersi yerleştirme puanına eklenmez",
+        "AP Seminar ve AP Research dahil olmak üzere AP dersleri için gsu.edu.tr üzerinde yayımlanmış bir lisans muafiyet/intibak tablosu bulunmamaktadır"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "gsu.edu.tr ve mevzuat sayfalarında (https://gsu.edu.tr/tr/akademik/yonergeler) yapılan taramada Advanced Placement (AP) sertifikalarının 1. sınıf ders muafiyetinde doğrudan sayıldığına dair kurumsal bir yönerge veya kredi dönüşüm tablosu bulunmamaktadır (UNVERIFIED). GSÜ'de ders muafiyeti ve intibak işlemleri temel olarak 'Yatay ve Dikey Geçiş, Öğrenci Değişim Programları ve İntibak Yönergesi' ile fakülte eğitim-öğretim yönetmelikleri kapsamında yürütülür. Yerleşme sonrası bireysel intibak talebi ihtimali için doğrudan ilgili fakülte/bölüm başkanlığından resmî teyit alınması gerekir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde ve GSÜÖSYS iç sınavında SAT/ACT geçerli değildir. Uluslararası/yabancı uyruklu öğrenci kabulü GSÜYÖS sistemi üzerinden yürütülür (https://international.gsu.edu.tr/).",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "YKS (TYT + AYT / YDT) — ÖSYM Merkezi Yerleştirme (%50 Genel Kontenjan)",
+          "modules_or_topics": "SAY (Bilgisayar Müh., Endüstri Müh., Matematik): TYT + AYT Matematik/Fen; EA (Hukuk, İktisat, İşletme, Uİ, Siyaset Bilimi, Sosyoloji, Felsefe): TYT + AYT Matematik/Edebiyat/Sosyal-1; SÖZ (İletişim): TYT + AYT Edebiyat/Sosyal-1/Sosyal-2; DİL (Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı): TYT + YDT",
+          "test_dates": "Her yıl Haziran ayında ÖSYM tarafından yayımlanan takvimde uygulanır; tercih dönemi Temmuz sonu / Ağustos başı",
+          "applies_to_programs": "T.C. vatandaşlarının GSÜ lisans programlarına genel kontenjandan (%50) yerleşimi"
+        },
+        {
+          "exam_name": "GSÜÖSYS (Galatasaray Üniversitesi Öğrenci Seçme ve Yerleştirme Sınavı — %25 Galatasaray Lisesi + %25 Frankofon Liseler Ek/İç Kontenjan)",
+          "modules_or_topics": "İki aşamalı kurum içi sınav: I. Aşama (Türkçe, Matematik ve Fransızca ortak çoktan seçmeli oturum) ve II. Aşama (Sosyal Bilimler veya Sayısal Bilimler alan sınavı). Yalnızca o yıl son sınıfta okuyan ve ilk kez mezun olacak öğrenciler başvurabilir; önceki yıl mezunları başvuramaz. Kapsamdaki liseler arasında Galatasaray Lisesi, Saint-Joseph, Saint-Benoit, Notre-Dame de Sion, Saint-Michel, Sainte-Pulchérie, Pierre Loti, Charles de Gaulle, Tevfik Fikret, Burak Bora Anadolu, Ankara Anadolu, Küçük Prens, İzmir Atatürk, Bornova Anadolu, Buca Anadolu ve Kağıthane Profilo MTAL yer alır. Adayların YKS'ye girmesi ve kılavuzdaki baraj şartlarını sağlaması gerekir (Bakalorya ile başvuranlarda YKS sonuç belgesi istenmez).",
+          "test_dates": "2026 döngüsü sınav tarihi: 17 Mayıs 2026 Pazar. Asil liste kayıtları 10–12 Ağustos 2026; ilk yedek liste ilanı 13 Ağustos 2026; yedek kayıtlar 14–28 Ağustos 2026 (açık kontenjan ilanı 27 Ağustos, isim okuma 28 Ağustos 2026 saat 10:00). Başvuru ve sonuç portalı: https://gsuosys.gsu.edu.tr/",
+          "applies_to_programs": "GSÜ'nün 12 lisans programının tamamı (yalnızca Galatasaray Lisesi ve listedeki Frankofon liselerin son sınıf öğrencileri için; İngilizce eğitim veren özel Türk liseleri kapsam dışıdır)"
+        },
+        {
+          "exam_name": "YDYO Fransızca Seviye Tespit Sınavı (FSTS) ve İleri Fransızca Muafiyet Sınavı",
+          "modules_or_topics": "FSTS, CEFR düzeyine göre Fransızca yeterliğini ve 1. sınıftaki B2 Akademik Fransızca ders muafiyetini ölçer. İleri Fransızca Muafiyet Sınavı ise Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı programına yönelik yazılı + sözlü (mülakat) iki aşamalı sınavdır.",
+          "test_dates": "Her akademik yılın başında (Eylül) Yabancı Diller Yüksekokulu tarafından gsu.edu.tr üzerinden ilan edilir",
+          "applies_to_programs": "Geçerli DELF B2 (≥80) / DALF C1 (≥50) belgesi sunamayan tüm yeni kayıtlı lisans öğrencileri"
+        }
+      ],
+      "interview_required": "Hayır (YKS merkezi yerleştirmede mülakat yoktur). İstisna: İleri Fransızca Muafiyet Sınavı (Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı programı için) yazılı + sözlü (mülakat) olarak uygulanır."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "GSÜ'de eğitim dili İngilizce değil Fransızcadır. Ancak lisans programlarındaki zorunlu/seçmeli İngilizce derslerinden muafiyet ve seviye belirleme için YDYO tarafından CEFR B2 hedefli İngilizce Seviye Tespit Sınavı uygulanır (yazılı bölüm 120 dk: Reading 20, Use of English 30, Listening 10, toplam 90 çoktan seçmeli soru + 1 kompozisyon; ayrıca sözlü bölüm — her beceri %20 ağırlıklı). YÖK ve Senato esaslarına göre CEFR B2 eşdeğeri TOEFL/IELTS/YDS belgeleri ile ders muafiyeti değerlendirilebilir; kesin güncel puan eşdeğerlik tablosu UNVERIFIED.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "Fransızca (zorunlu eğitim dili). Doğrudan muafiyet için DELF B2 (genellikle en az 80/100) veya DALF C1 (genellikle en az 50/100) ya da DALF C2 belgesi istenir; belge sunmayanlar YDYO Fransızca Seviye Tespit Sınavı'na (FSTS) girer. 2547 sayılı Kanun m.44 gereği standart hazırlık süresi 1 yıl, azami süre 2 yıldır (başarısız olunursa ilişik kesilir). Karşılaştırmalı Dilbilim ve Uygulamalı Yabancı Diller / Fransız Dili ve Edebiyatı programında 1. yıl genel + 2. yıl ileri Fransızca olmak üzere 2 yıllık hazırlık uygulanır; ayrıca uluslararası öğrenci (GSÜYÖS) başvurularında DELF B2 diploması (veya Fransız Bakaloryası / Frankofon ülke lise diploması istisnası) aranır.",
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak Fransızca hazırlık muafiyeti sağlamaz; ayrıca İngilizce dersleri için de YDYO seviye tespit sınavı veya geçerli uluslararası eşdeğer belge süreci uygulanır. Fransızca bilmeyen YKS adayları için hazırlık eğitimi fiilen 1 yıl (ileri hazırlık gerektiren dil programında 2 yıla kadar) sürer."
+    },
+    "application_process": {
+      "portal": "YKS (%50 genel kontenjan): ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) ve e-Devlet (turkiye.gov.tr) e-kayıt; GSÜÖSYS (%50 özel kontenjan — yalnız Frankofon liseler): https://gsuosys.gsu.edu.tr/; Uluslararası adaylar (GSÜYÖS): https://international.gsu.edu.tr/",
+      "deadlines": [
+        {
+          "round": "GSÜÖSYS 2026 Sınav Tarihi (yalnız Galatasaray Lisesi ve Frankofon liseler)",
+          "date": "2026-05-17",
+          "note": "Başvuru ve katkı payı dekont yükleme işlemleri gsuosys.gsu.edu.tr üzerinden yürütülür"
+        },
+        {
+          "round": "GSÜÖSYS 2026 Asil ve Yedek Liste Kayıtları",
+          "date": "2026-08-10 – 2026-08-28",
+          "note": "Asil: 10–12 Ağustos 2026; ilk yedek ilan: 13 Ağustos; yedek kayıtlar: 14–28 Ağustos 2026 (açık kontenjan ilanı 27 Ağustos, isim okuma 28 Ağustos 10:00)"
+        },
+        {
+          "round": "YKS 2026 Elektronik Kayıt (e-Devlet)",
+          "date": "2026-08-24 – 2026-08-26",
+          "note": "e-Kayıt yaptıranların fiziksel belgeleri 14–18 Eylül 2026 tarihleri arasında Öğrenci İşleri Daire Başkanlığına teslim etmesi gerekir"
+        },
+        {
+          "round": "YKS 2026 Şahsen Kayıt (Fakülte Bazlı Takvim)",
+          "date": "2026-08-24 – 2026-08-28",
+          "note": "24 Ağustos Hukuk, 25 Ağustos İİBF, 26 Ağustos MTF, 27 Ağustos FEF, 28 Ağustos İletişim (saat 17:00'ye kadar)"
+        },
+        {
+          "round": "YKS 2026 Ek Yerleştirme Kayıtları",
+          "date": "2026-10-02 – 2026-10-09",
+          "note": "e-Kayıt: 2–4 Ekim 2026; şahsen kayıt: 2–9 Ekim 2026 (resmî iş günleri ve çalışma saatlerinde)"
+        }
+      ],
+      "reference_letters_count": "0 (YKS ve GSÜÖSYS yerleştirmesinde referans mektubu istenmez)",
+      "essays_or_personal_statement": "İstenmez (YKS ve GSÜÖSYS yerleştirmesinde niyet mektubu veya essay yoktur)",
+      "portfolio_or_maker_supplement": "İstenmez (İletişim Fakültesi dahil tüm lisans programları merkezi YKS/GSÜÖSYS puanıyla öğrenci alır; portfolyo veya özel yetenek sınavı yoktur)",
+      "required_documents_checklist": [
+        "Lise diplomasının veya Bakaloryanın onaylı örneği ya da yeni tarihli e-Devlet lise mezuniyet belgesi",
+        "Nüfus cüzdanı / T.C. kimlik kartı aslı ve fotokopisi",
+        "Vesikalık fotoğraf (2 adet)",
+        "DELF-B2 / DALF-C1 / DALF-C2 belgesine sahip olanlar için belgenin aslı ve fotokopisi (hazırlık muafiyeti için)",
+        "Öğrenci Bilgi Formu çıktısı (https://basvuru.gsu.edu.tr üzerinden T.C. kimlik no ile doldurulur)",
+        "2026-YKS Yerleştirme Sonuç Belgesi (GSÜÖSYS adayları için ayrıca 2026-GSÜÖSYS Sınav Sonuç Belgesi ve Bakalorya dışı adaylarda 2026-YKS Sonuçları Belgesi)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; uluslararası/YÖS harçları ayrıdır)",
+      "annual_tuition_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsizdir; yabancı uyruklu/GSÜYÖS öğrencileri için yıllık öğrenim ücreti Cumhurbaşkanlığı Kararnamesi ile bölüm bazlı belirlenir ve Ziraat Bankası üzerinden tahsil edilir; 2026-2027 yabancı uyruklu kesin tutar tablosu bu turda UNVERIFIED)",
+      "estimated_annual_living_cost": "UNVERIFIED (Resmî gsu.edu.tr üzerinde yıllık İstanbul yaşam maliyeti tahmini yayımlanmamıştır; GSÜ'nün resmî öğrenci yurdu bulunmadığından konaklama öğrencinin sorumluluğundadır)",
+      "visa_blocked_account_or_proof": "T.C. vatandaşları için vize veya bloke hesap gerekmez. Uluslararası öğrenci (GSÜYÖS) başvurularında ise Türkiye'deki öğrenimlerini sürdürebilecek maddi imkâna sahip olduklarına dair 'Geçim Güvencesi Beyanı' talep edilmektedir.",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Galatasaray Eğitim Vakfı (GEV) Başarı Bursu (İlk 1000 Öğrencileri)",
+          "coverage": "İki seçenekten biri: (1) GEV anlaşmalı özel yurtlarda konaklama desteği (İstanbul ili dışında ikamet şartı) veya (2) 12 ay boyunca aylık nakit burs desteği. Süre: hazırlıkta en fazla 1 yıl, lisansta en fazla 4 yıl.",
+          "criteria": "YKS'de ilgili puan türünde ilk 1.000 başarı sırası ile GSÜ lisans programına kayıt; hazırlık sonunda en az 75/100 (veya DELF en az 70); lisansta yıllık AGNO en az 3,00/4,00",
+          "deadline": "YKS yerleştirme sonuçlarının açıklanmasını takip eden 1 hafta içinde GSÜ Öğrenci İşleri Daire Başkanlığına başvuru"
+        },
+        {
+          "name": "GEV GSÜ Öğrencileri Yükseköğretim İhtiyaç Burs Fonu",
+          "coverage": "Ekim–Haziran arası 9 ay süreyle harçlık niteliğinde aylık ihtiyaç bursu (güncel aylık tutar gev.org.tr duyurusuna göre değişir)",
+          "criteria": "Maddi imkânı kısıtlı GSÜ lisans öğrencileri (her akademik yıl yeniden değerlendirilir)",
+          "deadline": "Akademik yıl başındaki GEV / GSÜ duyuru takvimi"
+        },
+        {
+          "name": "KYK Burs/Kredi ve GSÜMED / TEV İş Birliği Destekleri",
+          "coverage": "Devlet öğrenim kredisi/bursu ile mezunlar derneği (GSÜMED) ve vakıf iş birliği kapsamında nakit, yemek veya konaklama destekleri",
+          "criteria": "KYK ve ilgili vakıf/dernek kriterleri",
+          "deadline": "Her akademik yıl güz dönemi duyuruları"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "GSÜ lisans programlarından mezun olan öğrenciler Sosyal Bilimler Enstitüsü ve Fen Bilimleri Enstitüsü bünyesindeki yüksek lisans/doktora programlarına başvurabilir; ayrıca Paris-Est Créteil (Fransız Dili ve Edebiyatı), Bordeaux Üniversitesi (Uluslararası İlişkiler) ve Grenoble INP (Endüstri Mühendisliği) ile yüksek lisans düzeyinde çift diploma anlaşmaları mevcuttur.",
+    "fit_by_field": {
+      "cs_software": "Bilgisayar Mühendisliği (SAY 2026: 15.032, 2025: 7.113) küçük kontenjanlı (25), Fransızca eğitimli ve PolyTech Angers çift diploma imkânlı güçlü bir butik programdır; yazılım/yapay zekâ/ağ dersleri içerir.",
+      "core_engineering": "Endüstri Mühendisliği (SAY 2026: 11.570, 2025: 7.934) PolyTech Angers çift diploması ve Bilgisayar Mühendisliği ile ÇAP/YAP olanağıyla öne çıkar; ancak Makine, Elektrik-Elektronik, Havacılık veya İnşaat Mühendisliği lisans programları yoktur.",
+      "design_3d_modeling": null,
+      "biomedical_bioeng": null,
+      "molecular_compbio": "Yalnızca Matematik (SAY 2026: 31.317, 2025: 28.217) lisans programı mevcuttur; Moleküler Biyoloji, Genetik, Biyoinformatik, Fizik veya Kimya lisans programları yoktur.",
+      "medicine_health": null,
+      "econ_business_finance": "İktisat (EA 2026: 1.189) ve İşletme (EA 2026: 1.247), Paris I Panthéon-Sorbonne Üniversitesi ile lisans düzeyinde çift diploma imkânı sunan, Türkiye'nin en seçkin ve butik EA programlarındandır.",
+      "law_ir_politics": "GSÜ'nün amiral gemisi alanıdır: Hukuk (EA 2026: 305 — Türkiye devlet hukuk fakültelerinde zirve), Uluslararası İlişkiler (EA 2026: 1.635) ve Siyaset Bilimi (EA 2026: 2.301). Fransızca/Türkçe karşılaştırmalı perspektif ve güçlü akademik kadro sunar.",
+      "psychology_cogsci": null,
+      "humanities_arts_media": "İletişim (SÖZ 2026: 441 — Bordeaux Montaigne çift diploma, gazetecilik/PR/RTS/sinema alt dalları), Sosyoloji (EA 2026: 5.916), Felsefe (EA 2026: 18.353 — Paris I Panthéon-Sorbonne çift diploma) ve Fransız Dili ve Edebiyatı (DİL 2026: 3.164 — İspanyolca zorunlu 3. dil)."
+    },
+    "general_notes": {
+      "advantages": [
+        "Devlet üniversitesi statüsünde ücretsiz örgün lisans eğitimi ve İstanbul Ortaköy Boğaz kıyısında butik (toplam 12 lisans programı, 25–35 kişilik kontenjanlar) akademik ortam",
+        "6 farklı lisans programında Fransa'nın köklü üniversiteleriyle aktif çift diploma: Paris I Panthéon-Sorbonne (İktisat, İşletme, Felsefe), PolyTech Angers (Bilgisayar Müh., Endüstri Müh.) ve Bordeaux Montaigne (İletişim)",
+        "Özellikle Hukuk (EA 305), İletişim (SÖZ 441), İktisat (EA 1.189), İşletme (EA 1.247) ve Uluslararası İlişkiler (EA 1.635) alanlarında Türkiye'nin en yüksek rekabetli mezun ağlarından biri",
+        "Mezuniyet sonrası Avrupa / Frankofon yüksek lisans (Master) ve Erasmus+ hareketliliğinde Fransızca eğitim altyapısı sayesinde güçlü avantaj",
+        "YKS'de ilk 1.000'den yerleşen öğrenciler için GEV tarafından hazırlık + 4 yıl boyunca yurt veya 12 ay nakit burs desteği"
+      ],
+      "risks_and_traps": [
+        "GSÜÖSYS iç sınavı (%50 ek kontenjan: %25 Galatasaray Lisesi + %25 belirli Frankofon liseler) İngilizce eğitim veren özel Türk liselerine KAPALIDIR; bu liselerden gelen adaylar yalnızca %50'lik YKS genel kontenjanı için yarışır",
+        "Tüm lisans programlarında eğitim dili Fransızcadır: DELF B2 (≥80) / DALF C1 (≥50) belgesi olmayan adaylar için 1 yıl (Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı programında 2 yıla kadar) Fransızca Hazırlık fiilen zorunludur; 2 yıl içinde hazırlık geçilemezse ilişik kesilir (2547 m.44)",
+        "Tıp/Diş/Sağlık, Psikoloji/Sinirbilim, Mimarlık/3B Tasarım, Biyomedikal/Biyomüh., Makine/EE/Havacılık Mühendisliği ve Moleküler Biyoloji gibi pek çok alan GSÜ'de hiç bulunmamaktadır",
+        "Galatasaray Üniversitesi'nin kendi resmî öğrenci yurdu yoktur; barınma İstanbul'da öğrencinin kendi planlamasına (veya ilk 1.000 bursu alırsa GEV anlaşmalı yurtlara) bırakılır",
+        "Merkezi bir AP ders muafiyet/kredi dönüşüm tablosu yayımlanmamıştır; AP skorları YKS yerleştirmesinde hiçbir avantaj sağlamaz",
+        "Düşük kontenjanlar (25–35 kişi) nedeniyle YKS sıralamalarında yıldan yıla oynaklık görülebilir (örn. Bilgisayar Müh. 2025'te 7.113 iken 2026'da 15.032)"
+      ],
+      "rk_l11_l12_course_advice": "İngilizce eğitim veren özel Türk liselerinden (AP seçmeli programlı) GSÜ hedefleyen adaylar için L11–L12 planı tamamen YKS ağırlıklı kurulmalıdır: GSÜ kabulünde AP skoru kullanılmaz ve GSÜÖSYS iç sınavına başvuru hakkı yoktur. Alanlara göre odak: (1) SAY (Bilgisayar Müh., Endüstri Müh., Matematik): AYT Matematik + Fen disiplinini güçlendirmek (ilk 11–31 bin bandı); (2) EA (Hukuk, İktisat, İşletme, Uİ, Siyaset Bilimi, Sosyoloji, Felsefe): AYT Matematik + Edebiyat/Sosyal-1 (Hukuk için ilk 305–430, İİBF için ilk 1.200–2.400 bandı); (3) SÖZ (İletişim): ilk 300–450 bandı; (4) DİL (Fransız Dili ve Edebiyatı): YDT Fransızca/dil hazırlığı + ilk 3.200 bandı. AP dersleri (örn. Calculus BC, Microeconomics, Macroeconomics, Computer Science A, Comparative Government) GSÜ'de kredi muafiyeti garanti etmese de üniversite 1. sınıf akademik temeli ve yurt dışı alternatif başvurular için seçilebilir; ayrıca lise döneminde dışarıdan Fransızca öğrenip DELF B2 (≥80) almak hazırlık yılını atlatma avantajı sağlar. Mimarlık, Tıp, Psikoloji, Biyomedikal veya Makine/EE hedefleyen adaylar başka üniversitelere yönelmelidir."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 küresel genel sıralamasında Galatasaray Üniversitesi için tekil bir dünya sırası doğrulanamadı (yalnız bölgesel QS Europe 2026 #561–570 ve QS Europe – Western Asia 2026 #50 verisi doğrulandı).",
+      "QS World University Rankings by Subject 2026 kapsamında doğrulanmış tekil alan sıralaması bulunamadı.",
+      "gsu.edu.tr üzerinde kamuya açık, üniversite geneli bir AP (Advanced Placement) 1. sınıf ders muafiyeti / kredi dönüşüm tablosu veya yönergesi bulunmamaktadır.",
+      "Yabancı uyruklu / GSÜYÖS öğrencileri için 2026–2027 akademik yılı bölüm bazlı kesin yıllık öğrenim ücreti tablosu bu turda tekil canlı sayfadan doğrulanamadı.",
+      "YDYO İngilizce ders muafiyeti için TOEFL iBT / IELTS / YDS kesin güncel asgari puan eşdeğerlik tablosu gsu.edu.tr üzerinde tekil güncel PDF'ten doğrulanamadı (yalnız CEFR B2 hedefi ve iç sınav yapısı doğrulandı).",
+      "Karşılaştırmalı Dilbilim / Fransız Dili ve Edebiyatı programının 2025 YKS kesin kontenjan sayısı bu turda doğrulanamadı (2026 kontenjanı: 25, taban puan/sıra 2025 ve 2026 olarak doğrulandı).",
+      "YKS 2025 ve 2026 taban puan/başarı sıralaması verileri YÖK Atlas/ÖSYM kaynaklı yansıtma sitelerinden derlenmiş olup, yokatlas.yok.gov.tr ve topuniversities.com otomatik HTTP isteklerini WAF (418/403) ile engellediğinden kullanıcı tarafından tercih öncesi doğrudan YÖK Atlas üzerinden teyit edilmesi önerilir."
+    ],
+    "source_urls": [
+      "https://gsu.edu.tr/tr/",
+      "https://gsu.edu.tr/tr/ogrenci/ogrenci-kabul",
+      "https://gsu.edu.tr/tr/ogrenci/ogrenci-kabul/osym-olcme-secme-ve-yerlestirme-merkezi",
+      "https://gsu.edu.tr/tr/ogrenci/ogrenci-kabul/gsuosys-galatasaray-universitesi-ogrenci-secme-ve-yerlestirme-sinavi",
+      "https://gsu.edu.tr/tr/akademik/yonergeler",
+      "https://gsu.edu.tr/tr/uluslararasi/cift-diploma",
+      "https://gsu.edu.tr/tr/egitim/akademik-takvim/2026-2027-akademik-takvimi",
+      "https://gsu.edu.tr/tr/ogrenciler/uluslararasi-ogrenciler",
+      "https://gsuosys.gsu.edu.tr/",
+      "https://international.gsu.edu.tr/",
+      "https://erasmus.gsu.edu.tr/",
+      "https://ects.gsu.edu.tr/",
+      "https://hukuk.gsu.edu.tr/",
+      "https://iibf.gsu.edu.tr/",
+      "https://mtf.gsu.edu.tr/",
+      "https://fef.gsu.edu.tr/",
+      "https://iletisim.gsu.edu.tr/",
+      "https://bm.gsu.edu.tr/",
+      "https://em.gsu.edu.tr/",
+      "https://matematik.gsu.edu.tr/",
+      "https://iktisat.gsu.edu.tr/",
+      "https://isletme.gsu.edu.tr/",
+      "https://ui.gsu.edu.tr/",
+      "https://siyaset.gsu.edu.tr/",
+      "https://sosyoloji.gsu.edu.tr/",
+      "https://felsefe.gsu.edu.tr/",
+      "https://kdb.gsu.edu.tr/",
+      "https://www.osym.gov.tr/",
+      "https://yokatlas.yok.gov.tr/lisans-univ.php?u=1040",
+      "https://www.topuniversities.com/universities/galatasaray-university",
+      "https://gev.org.tr/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "tr_hacettepe",
+    "university_name": "Hacettepe Üniversitesi",
+    "country": "Türkiye",
+    "region": "TR",
+    "official_domain": "hacettepe.edu.tr",
+    "academic_year_checked": "2026-2027 akademik yılı (2025/2026 YKS yerleştirme verileri ve güncel HÜ YDYO/ÖİDB kuralları; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "#571 dünya (QS World University Rankings 2026; 1.501 üniversite arasında)",
+    "qs_2026_engineering_or_subject": "QS 2026 Broad Subject Areas: Arts & Humanities =#305; Life Sciences & Medicine =#308 (Tıp, Hemşirelik, Eczacılık ve Biyolojik Bilimlerde Türkiye 1.'si); Engineering & Technology =#364; Social Sciences & Management 401-450; Natural Sciences 451-500. 43 alt alandan 19'unda sıralamada ve 3 alt alanda dünya ilk 100'de yer almıştır (English Language & Literature 301-350; Politics & International Studies 301-400).",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "Bilgisayar Mühendisliği (Computer Engineering) — Bilgisayar ve Bilişim Bilimleri Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 505,35 — Başarı sırası 15.957 — Kontenjan 120 (2025 YKS karşılaştırması: taban puan 513,70, başarı sırası 5.923, kontenjan 120)",
+          "Eğitim dili %100 İngilizce: Lisans derslerine doğrudan başlangıç için HÜ YDYO İngilizce Muafiyet Sınavı (genellikle 65/100 barajı) veya Senato onaylı eşdeğer sınav (TOEFL iBT / PTE Academic / Cambridge CAE-CPE; IELTS ve YDS hazırlık muafiyetinde geçerli değildir) gerekir; aksi hâlde 1 yıl zorunlu İngilizce Hazırlık Programı uygulanır",
+          "Lise AP skorları YKS yerleştirmesinde puan getirmez; kayıt sonrası ilk 5 iş günü içinde bölüm Muafiyet ve İntibak Komisyonuna resmi skor raporu ve ders içerikleriyle başvurulabilir"
+        ],
+        "official_program_url": "https://www.cs.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Yapay Zekâ ve Veri Mühendisliği (Artificial Intelligence and Data Engineering) — Bilgisayar ve Bilişim Bilimleri Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 495,24 — Başarı sırası 23.269 — Kontenjan 40 (2019'da kurulan Yapay Zekâ Mühendisliği birikimiyle 2026'da yeni yapılandırıldı; 2025 Yapay Zekâ Mühendisliği karşılaştırması: taban puan 505,29, başarı sırası 8.836, kontenjan 45)",
+          "Eğitim dili %100 İngilizce: HÜ YDYO İngilizce Muafiyet Sınavı veya eşdeğer TOEFL iBT / PTE Academic / CAE-CPE gerekir; sağlanamazsa 1 yıl zorunlu İngilizce Hazırlık Programı uygulanır",
+          "Lise AP skorları YKS kabulünde kullanılmaz; kayıt sonrası bölüm intibak değerlendirmesine sunulabilir"
+        ],
+        "official_program_url": "https://www.ai.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Elektrik ve Elektronik Mühendisliği (Electrical and Electronics Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 517,24 — Başarı sırası 8.761 — Kontenjan 85 (2025 YKS karşılaştırması: taban puan 512,92, başarı sırası 6.141, kontenjan 85)",
+          "Eğitim dili %100 İngilizce: HÜ YDYO İngilizce Muafiyet Sınavı veya eşdeğer TOEFL iBT / PTE Academic / CAE-CPE gerekir"
+        ],
+        "official_program_url": "https://www.ee.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Makina Mühendisliği (Mechanical Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 502,88 — Başarı sırası 17.584 — Kontenjan 70 (2025 YKS karşılaştırması: taban puan 493,68, başarı sırası 14.114, kontenjan 75)",
+          "Eğitim dili %100 İngilizce: HÜ YDYO İngilizce Muafiyet Sınavı veya eşdeğer TOEFL iBT / PTE Academic / CAE-CPE gerekir"
+        ],
+        "official_program_url": "https://www.me.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Endüstri Mühendisliği (Industrial Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 497,89 — Başarı sırası 21.192 — Kontenjan 75 (2025 YKS karşılaştırması: taban puan 493,44, başarı sırası 14.236, kontenjan 75)",
+          "Eğitim dili %100 İngilizce: HÜ YDYO İngilizce Muafiyet Sınavı veya eşdeğer TOEFL iBT / PTE Academic / CAE-CPE gerekir"
+        ],
+        "official_program_url": "https://ie.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Kimya Mühendisliği (Chemical Engineering) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 483,58 — Başarı sırası 32.854 — Kontenjan 50 (2025 YKS karşılaştırması: taban puan 466,10, başarı sırası 32.370, kontenjan 50)",
+          "Eğitim dili %100 İngilizce (1997'den beri): HÜ YDYO İngilizce Muafiyet Sınavı veya eşdeğer TOEFL iBT / PTE Academic / CAE-CPE gerekir"
+        ],
+        "official_program_url": "https://www.cheng.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "İç Mimarlık ve Çevre Tasarımı (Interior Architecture and Environmental Design) — Güzel Sanatlar Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (özel yetenek sınavı veya portfolyo şartı yoktur)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 393,89 — Başarı sırası 52.295 — Kontenjan 36 (2025 YKS karşılaştırması: taban puan 383,84, başarı sırası 51.641, kontenjan 38)",
+          "Eğitim dili Türkçedir; zorunlu İngilizce hazırlık sınıfı yoktur"
+        ],
+        "official_program_url": "https://ict.hacettepe.edu.tr/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Grafik (Graphic Design) — Güzel Sanatlar Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Özel Yetenek Sınavı ile öğrenci alır (TYT taban puan şartı ve Hacettepe GSF uygulama sınavları gerekir; merkezi YKS AYT taban puanı/sıralaması yoktur)",
+          "Eğitim dili Türkçedir; yıllık sınav takvimi ve portfolyo/uygulama detayları GSF web sitesinde yayımlanır"
+        ],
+        "official_program_url": "https://gsf.hacettepe.edu.tr/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Biyoloji (Biology) — Fen Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 401,33 — Başarı sırası 115.301 — Kontenjan 50 (2025 YKS karşılaştırması: taban puan 384,98, başarı sırası 118.204)",
+          "Not: Hacettepe'de ayrı bir Moleküler Biyoloji ve Genetik lisans bölümü yoktur; Moleküler Biyoloji Anabilim Dalı bu bölüm bünyesinde yer alır",
+          "Eğitim dili Türkçedir; kontenjan dâhilinde isteğe bağlı İngilizce hazırlık imkânı sunulabilir"
+        ],
+        "official_program_url": "https://biyoloji.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Tıp (İngilizce) (Medicine — English) — Tıp Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "M.D.",
+        "duration_years": 6,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Sıhhiye Kampüsü): Taban puan 541,38 — Başarı sırası 965 — Kontenjan 175 (2025 YKS karşılaştırması: taban puan 534,82, başarı sırası 1.169, kontenjan 175)",
+          "TEPDAD akreditasyonlu 6 yıllık tıp programı; eğitim dili %100 İngilizce (HÜ YDYO muafiyeti sağlanamazsa +1 yıl İngilizce Hazırlık zorunludur)"
+        ],
+        "official_program_url": "https://tip.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Tıp (Türkçe / %30 İngilizce) (Medicine — Turkish / 30% English) — Tıp Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "M.D.",
+        "duration_years": 6,
+        "language": "%30 İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Sıhhiye Kampüsü): Taban puan 537,81 — Başarı sırası 1.586 — Kontenjan 230 (2025 YKS karşılaştırması: taban puan 530,59, başarı sırası 1.836, kontenjan 230)",
+          "Resmî program tanımında derslerin en az %30'u İngilizce yürütülen Tıp (%30 İngilizce) programıdır ve TEPDAD akreditasyonludur; HÜ YDYO muafiyet şartını sağlamayan öğrenciler için zorunlu İngilizce Hazırlık uygulanır"
+        ],
+        "official_program_url": "https://tip.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Diş Hekimliği (Dentistry) — Diş Hekimliği Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "D.D.S.",
+        "duration_years": 5,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Sıhhiye Kampüsü): Taban puan 493,50 — Başarı sırası 24.599 — Kontenjan 81 (2025 YKS karşılaştırması: taban puan 490,45, başarı sırası 15.895)",
+          "Eğitim dili Türkçedir; kontenjan dâhilinde 1 yıl isteğe bağlı yabancı dil hazırlık imkânı bulunur"
+        ],
+        "official_program_url": "https://dishekimligi.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Eczacılık (Pharmacy) — Eczacılık Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Pharm.",
+        "duration_years": 5,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Sıhhiye Kampüsü): Taban puan 486,11 — Başarı sırası 30.718 — Kontenjan 72 (2025 YKS karşılaştırması: taban puan 465,95, başarı sırası 32.521)",
+          "Eğitim dili Türkçedir; kontenjan dâhilinde 1 yıl isteğe bağlı yabancı dil hazırlık imkânı bulunur"
+        ],
+        "official_program_url": "https://eczacilik.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "İşletme (İngilizce) (Business Administration) — İktisadi ve İdari Bilimler Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 447,03 — Başarı sırası 5.924 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 430,61, başarı sırası 7.904)",
+          "Eğitim dili %100 İngilizce: HÜ YDYO İngilizce Muafiyet Sınavı veya eşdeğer TOEFL iBT / PTE Academic / CAE-CPE gerekir"
+        ],
+        "official_program_url": "https://isletme.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "İktisat (İngilizce) (Economics — English) — İktisadi ve İdari Bilimler Fakültesi",
+        "ucas_or_program_code": "104810414",
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 104810414)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 443,84 — Başarı sırası 6.679 — Kontenjan 60",
+          "Eğitim dili %100 İngilizce: HÜ YDYO İngilizce Muafiyet Sınavı veya eşdeğer TOEFL iBT / PTE Academic / CAE-CPE gerekir"
+        ],
+        "official_program_url": "https://iktisat.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "İktisat (Türkçe) (Economics — Turkish) — İktisadi ve İdari Bilimler Fakültesi",
+        "ucas_or_program_code": "104810405",
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 104810405)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 423,29 — Başarı sırası 16.822 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 404,67, başarı sırası 25.066)",
+          "Eğitim dili Türkçedir; zorunlu İngilizce hazırlık sınıfı yoktur"
+        ],
+        "official_program_url": "https://iktisat.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Hukuk (Law — %30 İngilizce) — Hukuk Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "LL.B.",
+        "duration_years": 4,
+        "language": "%30 İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 465,85 — Başarı sırası 2.941 — Kontenjan 120 (2025 YKS karşılaştırması: taban puan 454,98, başarı sırası 2.877, kontenjan 120)",
+          "ÖNEMLİ GÜNCELLEME: 2025-2026 akademik yılından itibaren tamamen Türkçe Hukuk programı kapatılarak tüm lisans eğitimi %30 İngilizce yapısına geçmiştir; 1 yıllık İngilizce hazırlık sınıfı zorunludur (YDYO muafiyet sınavı veya eşdeğer belgeyle atlanabilir)"
+        ],
+        "official_program_url": "https://hukuk.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Uluslararası İlişkiler (İngilizce) (International Relations) — İktisadi ve İdari Bilimler Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 430,03 — Başarı sırası 12.345 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 418,60, başarı sırası 14.097)",
+          "Eğitim dili %100 İngilizce: HÜ YDYO İngilizce Muafiyet Sınavı veya eşdeğer TOEFL iBT / PTE Academic / CAE-CPE gerekir"
+        ],
+        "official_program_url": "https://iibf.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psikoloji (Psychology) — Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 449,13 — Başarı sırası 5.478 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 441,11, başarı sırası 4.871)",
+          "Eğitim dili Türkçedir; Türk Psikologlar Derneği (TPD) tarafından akreditedir"
+        ],
+        "official_program_url": "https://psikoloji.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "İngiliz Dili ve Edebiyatı (English Language and Literature) — Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 467,28 — Başarı sırası 4.614 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 470,82, başarı sırası 3.410, kontenjan 60)",
+          "Eğitim dili %100 İngilizce: HÜ YDYO İngilizce Muafiyet Sınavı (filoloji/İNG 160 grubuna göre daha yüksek eşik olabilir) veya eşdeğer TOEFL iBT / PTE Academic / CAE-CPE gerekir"
+        ],
+        "official_program_url": "https://ide.hacettepe.edu.tr"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "İletişim Bilimleri (Communication Sciences) — İletişim Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1048)",
+          "2026 YKS (Devlet, Örgün, Beytepe Kampüsü): Taban puan 407,57 — Başarı sırası 11.292 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 384,55, başarı sırası 15.772, kontenjan 75)",
+          "Eğitim dili Türkçedir; zorunlu İngilizce hazırlık sınıfı yoktur"
+        ],
+        "official_program_url": "https://iletisim.hacettepe.edu.tr"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "false (T.C. vatandaşları için lise diploması veya AP/SAT ile doğrudan sınavsız kayıt yoktur; ÖSYM YKS merkezi yerleştirmesi zorunludur; yalnız GSF Grafik gibi özel yetenek programları TYT taban + özel yetenek sınavıyla alır)",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "İngilizce veya %30 İngilizce eğitim veren programlarda (Tıp İNG, Tıp %30 İNG, Hukuk %30 İNG, Mühendislik, İktisat İNG, İşletme İNG, Uİ, İDE) HÜ YDYO muafiyet koşulu sağlanamazsa 1 yıllık zorunlu İngilizce Hazırlık Programı uygulanır; akademik foundation yoktur",
+      "minimum_gpa_percent": null,
+      "details": "T.C. vatandaşları (İngilizce eğitim veren özel Türk liselerinden mezun adaylar dahil) Hacettepe Üniversitesi lisans programlarına yalnızca ÖSYM tarafından düzenlenen YKS (TYT + AYT/YDT) merkezi yerleştirme puanı ve OBP katkısıyla (GSF Grafik gibi özel yetenek bölümleri hariç) yerleşebilir. Lise diploması asgari yüzdelik barajı yoktur; belirleyici olan ilgili puan türündeki (SAY/EA/SÖZ/DİL) YKS başarı sırasıdır. Genel aday bağlamı: Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "not_used_for_admission — T.C. vatandaşları için YKS kabulünde AP skorları kullanılmaz. AP yalnızca kayıt sonrasında ilgili bölümün Muafiyet ve İntibak Komisyonu değerlendirmesine sunulabilir.",
+      "min_ap_count": "YKS kabulünde AP şartı yok (0 AP)",
+      "min_ap_scores": "UNVERIFIED (Hacettepe Üniversitesi için üniversite genelinde yayımlanmış merkezi bir AP puan-ders eşdeğerlik tablosu doğrulanamadı; bölüm bazlı değerlendirme uygulanır)",
+      "ap_calc_ab_accepted": "UNVERIFIED",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "YKS kabulünde hiçbir AP dersi yerleştirme puanına doğrudan eklenmez",
+        "Hacettepe Üniversitesi ÖİDB sayfalarında AP Seminar veya AP Research için yayımlanmış merkezi bir kredi/muafiyet tablosu bulunmamaktadır"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "Hacettepe Üniversitesi Öğrenci İşleri Daire Başkanlığı (oidb.hacettepe.edu.tr) kamuya açık web sayfalarında merkezi bir AP 1. sınıf ders muafiyet / kredi dönüşüm tablosu bulunmamaktadır (UNVERIFIED). Genel ders muafiyeti ve intibak süreçleri 'Hacettepe Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği' ile 'Ders Saydırma, Not ve Kredi Transferine Yönelik Akademik Tanınma Yönergesi' kapsamında yürütülür: ilk kayıt yaptıran öğrenciler kayıt tarihinden itibaren İLK 5 İŞ GÜNÜ içinde dilekçe, resmi College Board AP skor raporu ve detaylı ders içerikleriyle (syllabus) bölüm sekreterliğine başvurmalıdır. Akademik tanınmada içerik/öğrenme kazanımlarında en az %90 benzerlik aranır; onaylanan dersler Fakülte Yönetim Kurulu kararıyla transkripte 'M' (Muaf) olarak işlenir. Kesin eşdeğerlik için yerleşme sonrası doğrudan ilgili bölüm sekreterliğinden teyit alınmalıdır."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde SAT/ACT geçerli değildir. SAT ve benzeri uluslararası sınavlar yalnızca yurtdışından öğrenci kabul kontenjanları (internationalstudents.hacettepe.edu.tr) kapsamında değerlendirilir.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "YKS (TYT + AYT / YDT) — ÖSYM Merkezi Yerleştirme",
+          "modules_or_topics": "SAY (Tıp, Diş, Eczacılık, Bilgisayar Müh., Yapay Zekâ ve Veri Müh., EEE, Makina, Endüstri, Kimya Müh., Biyoloji): TYT + AYT Mat/Fen; EA (Hukuk, Psikoloji, İşletme, İktisat, Uİ, İç Mimarlık ve Çevre Tasarımı): TYT + AYT Mat/Edebiyat-Sosyal-1; SÖZ (İletişim Bilimleri): TYT + AYT Edebiyat/Sosyal-1/Sosyal-2; DİL (İngiliz Dili ve Edebiyatı): TYT + YDT",
+          "test_dates": "Her yıl Haziran ayında ÖSYM takviminde uygulanır; tercih dönemi Temmuz sonu / Ağustos başı",
+          "applies_to_programs": "T.C. vatandaşlarının Hacettepe Üniversitesi tüm merkezi yerleştirmeli örgün lisans programları"
+        },
+        {
+          "exam_name": "HÜ YDYO İngilizce Muafiyet Sınavı (Düzey Belirleme + Muafiyet)",
+          "modules_or_topics": "Önce Düzey Belirleme Sınavı (B1+ ve üzeri alanlar hak kazanır), ardından okuma, dinleme, dil kullanımı, yazma ve konuşma becerilerini ölçen çok aşamalı Muafiyet Sınavı",
+          "test_dates": "Her akademik yıl başında (genellikle Eylül ayının ilk haftası; kesin takvim ydyo.hacettepe.edu.tr üzerinde ilan edilir)",
+          "applies_to_programs": "Tüm %100 İngilizce ve %30 İngilizce (Tıp %30 İNG ve Hukuk %30 İNG dahil) lisans programları"
+        },
+        {
+          "exam_name": "GSF Özel Yetenek Sınavı",
+          "modules_or_topics": "Güzel Sanatlar Fakültesi Grafik Bölümü için TYT taban puan şartıyla yürütülen uygulamalı yetenek sınavı",
+          "test_dates": "Her yıl Ağustos-Eylül döneminde GSF tarafından ilan edilir",
+          "applies_to_programs": "Grafik (Güzel Sanatlar Fakültesi)"
+        }
+      ],
+      "interview_required": "Hayır (YKS merkezi yerleştirme ile alınan programlarda mülakat yoktur; GSF Grafik gibi özel yetenek bölümleri kendi uygulama sınavını uygular)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "İngilizce (%100) ve %30 İngilizce (Tıp %30 İNG, Hukuk %30 İNG) programlarda zorunlu İngilizce hazırlık sınıfından muafiyet için: (1) HÜ YDYO İngilizce Muafiyet Sınavı (program grubuna göre ING 150 / ING 160; genel başarı/muafiyet eşiği 100 üzerinden genellikle 65) veya (2) Senato tarafından kabul edilen uluslararası dış sınavlar: TOEFL iBT (ETS kurum kodu: 8812; MyBest Scores, ITP, CBT ve PBT kabul edilmez), PTE Academic ve Cambridge CAE / CPE. ÖNEMLİ: YDS, KPDS ve ÜDS sınavları dört beceriyi ölçmediği için hazırlık muafiyetinde KABUL EDİLMEZ. IELTS Academic de HÜ YDYO'nun güncel hazırlık muafiyeti eşdeğerlik listesinde yer almamaktadır. Bölüm/program grubuna göre (ING 150 vs ING 160) kesin sayısal TOEFL iBT / PTE Academic taban puanları dönemsel Senato tablosuna bağlı olup bu turda tekil canlı tablodan doğrulanamadığından UNVERIFIED olarak not edilmiştir.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak HÜ YDYO hazırlık muafiyeti sağlamaz; aday ya YDYO Muafiyet Sınavına girmeli ya da güncel geçerlilik süresi içinde (genellikle son 2-3 yıl; kesin süre YDYO duyurusundan teyit edilmelidir) kabul edilen dış sınav sonucunu sunmalıdır. Türkçe programlarda (Diş Hekimliği, Eczacılık, Psikoloji, İktisat TR, İç Mimarlık, İletişim Bilimleri, Biyoloji) zorunlu hazırlık yoktur; bazı bölümlerde kontenjan dâhilinde isteğe bağlı hazırlık imkânı bulunur."
+    },
+    "application_process": {
+      "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve merkezi tercih; yerleşme sonrası e-Devlet veya Hacettepe ÖİDB (oidb.hacettepe.edu.tr) kayıt işlemleri; GSF Grafik için gsf.hacettepe.edu.tr özel yetenek başvurusu",
+      "deadlines": [
+        {
+          "round": "YKS Sınav Başvurusu",
+          "date": "Genellikle Şubat – Mart (her yıl ÖSYM kılavuzunda ilan edilir)",
+          "note": "TYT + ilgili AYT/YDT oturum seçimi zorunludur"
+        },
+        {
+          "round": "YKS Sınavı ve Merkezi Tercih Dönemi",
+          "date": "Haziran sınav; Temmuz sonu – Ağustos başı tercih",
+          "note": "Yerleştirme sonuçları Ağustos ayında açıklanır"
+        },
+        {
+          "round": "Kesin Kayıt, Ders Muafiyeti (AP) ve YDYO Sınav Süreci",
+          "date": "Ağustos sonu – Eylül başı (Hacettepe akademik takvimine göre)",
+          "note": "DİKKAT: Ders muafiyeti/intibak (AP dahil) başvuruları kesin kayıt tarihinden itibaren İLK 5 İŞ GÜNÜ içinde yapılmalıdır; YDYO Muafiyet Sınavı genellikle Eylül ilk haftasında uygulanır"
+        }
+      ],
+      "reference_letters_count": "0 (YKS merkezi yerleştirmesinde tavsiye mektubu gerekmez)",
+      "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmesinde niyet mektubu/essay istenmez)",
+      "portfolio_or_maker_supplement": "Yalnızca Güzel Sanatlar Fakültesi Grafik Bölümü (ve diğer GSF özel yetenek bölümleri) için Özel Yetenek Sınavı uygulanır; İç Mimarlık ve Çevre Tasarımı dahil diğer tüm programlarda portfolyo veya yetenek sınavı yoktur",
+      "required_documents_checklist": [
+        "ÖSYM YKS Sonuç ve Yerleştirme Belgesi (e-Devlet / ais.osym.gov.tr)",
+        "Lise Diploması aslı veya e-Devlet üzerinden alınan mezuniyet belgesi",
+        "T.C. Kimlik Kartı bilgileri (e-Devlet elektronik kayıt veya kampüs kesin kayıt işlemleri)",
+        "Askerlik durum belgesi (ilgili yaş ve cinsiyetteki adaylar için e-Devlet sorgusu)",
+        "İngilizce hazırlık muafiyet talebi varsa: Geçerli TOEFL iBT (kurum kodu 8812), PTE Academic veya Cambridge CAE/CPE resmi sonuç belgesi (IELTS ve YDS hazırlık muafiyetinde kabul edilmez)",
+        "Bölüm bazlı ders muafiyeti / intibak (AP) başvurusu yapılacaksa: Muafiyet dilekçesi, College Board resmi AP skor raporu ve detaylı ders içerikleri (syllabus) — kayıt tarihinden itibaren ilk 5 iş günü içinde",
+        "Yurt veya burs başvurusu yapılacaksa: SKS Barınma Birimleri / ÖİDB Burs Koordinatörlüğü çevrim içi başvuru formları ve gelir/durum belgeleri"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; uluslararası/YÖS harçları ayrıdır)",
+      "annual_tuition_eu": "0 TRY (T.C. vatandaşları için örgün lisans ücretsiz; yurtdışından öğrenci kontenjanı/uluslararası öğrenci harçları fakülte ve programa göre Üniversite Yönetim Kurulu kararıyla internationalstudents.hacettepe.edu.tr üzerinden ayrıca ilan edilir)",
+      "estimated_annual_living_cost": "2025-2026 resmi SKS barınma tarifesi (1 Eylül 2025 – 31 Ağustos 2026): Sıhhiye ve Beytepe yurtlarında 4 kişilik odalar aylık 2.090 TRY (balkonlu/2 kişilik Sıhhiye 2.690 TRY); Öğrenci Evleri 1-3 kişilik aylık 5.270 – 8.490 TRY (Beytepe 1+1 stüdyo 19.000 TRY); Konukevleri aylık 8.280 – 11.680 TRY. Yemekhane öğrenci öğün ücreti rezervasyonlu 40 TRY, rezervasyonsuz 50 TRY. Kişisel/ulaşım/kitap giderleri dahil kesin 2026-2027 toplam yıllık bütçe yaşam tarzına göre değişir (2026-2027 yurt tarifesi güncellemesi UNVERIFIED).",
+      "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Hacettepe Üniversitesi YKS Derece Destekleri (İlk 10 / İlk 100 / İlk 1000)",
+          "coverage": "Hacettepe'yi 1. sırada tercih ederek yerleşenlere: ilk 10'da konukevinde ücretsiz konaklama; ilk 100'de yurtlarda ücretsiz konaklama; ilk 1000'de ücretsiz barınma desteği; ayrıca yerleştirildikleri fakülte/MYO genel sıralamasında ilk 3'e girenlere ücretsiz üç öğün yemek desteği",
+          "criteria": "İlgili puan türünde (TYT hariç) Türkiye derecesi + Hacettepe Üniversitesi'ni 1. sırada tercih; devam için yıllık GNO en az 3.00/4.00",
+          "deadline": "YKS yerleştirmesiyle değerlendirme (SKS / ÖİDB duyuruları)"
+        },
+        {
+          "name": "ÖİDB Burs Koordinatörlüğü Aracılığıyla Vakıf ve Kurum Bursları",
+          "coverage": "TEV, Vehbi Koç Vakfı, Sabancı Vakfı, Tekfen Vakfı, Köksal Eğitim Vakfı (KEV), Rönesans Eğitim Vakfı (REV), MAN Türkiye Başarı Bursu ve benzeri kurum/vakıfların karşılıksız aylık destekleri",
+          "criteria": "Akademik başarı ve/veya hane gelir durumu (ilgili vakıf şartlarına göre)",
+          "deadline": "Her akademik yıl başında (genellikle Ekim ayı; oidb.hacettepe.edu.tr Burs Duyuruları)"
+        },
+        {
+          "name": "Devlet Destekleri (KYK Burs/Kredi ve YKS Derece Bursları)",
+          "coverage": "KYK karşılıksız burs veya öğrenim kredisi; ayrıca uygun derece öğrencilerine ulusal destekler",
+          "criteria": "İlgili kamu kurumunun yıllık mevzuatı ve gelir/başarı şartları",
+          "deadline": "Her yıl Ekim-Kasım (e-Devlet / GSB takvimine göre)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Hacettepe Üniversitesi'nde lisans düzeyinde Biyomühendislik veya Biyomedikal Mühendisliği bölümü yoktur; ancak Türkiye'nin ilk Biyomühendislik Anabilim Dalı Fen Bilimleri Enstitüsü bünyesinde yüksek lisans ve doktora düzeyinde eğitim vermektedir (biyomuhendislik.hacettepe.edu.tr). Benzer biçimde Moleküler Biyoloji alanında da yüksek lisans/doktora programları Biyoloji Bölümü üzerinden yürütülür. Çift Anadal (ÇAP) ve Yandal (Minor) yönergeleri oidb.hacettepe.edu.tr mevzuat sayfasında yayımlanır.",
+    "fit_by_field": {
+      "cs_software": "Bilgisayar ve Bilişim Bilimleri Fakültesi altında Bilgisayar Mühendisliği (SAY, 2026: 15.957) ve 2026'da yeni yapılandırılan Yapay Zekâ ve Veri Mühendisliği (SAY, 2026: 23.269) %100 İngilizce sunulur.",
+      "core_engineering": "Mühendislik Fakültesi'nde Elektrik-Elektronik (SAY, 2026: 8.761), Makina (17.584), Endüstri (21.192) ve Kimya Mühendisliği (32.854) %100 İngilizce eğitim verir. Ayrıca Gıda, Çevre, Geomatik, Maden, Nükleer Enerji, Fizik Mühendisliği gibi diğer mühendislik bölümleri de mevcuttur.",
+      "design_3d_modeling": "Güzel Sanatlar Fakültesi altında İç Mimarlık ve Çevre Tasarımı (EA, 2026: 52.295, Türkçe, merkezi YKS) ve Grafik (Türkçe, Özel Yetenek Sınavı) lisans programları yer alır. Bağımsız Mimarlık veya Endüstriyel Tasarım lisans bölümü yoktur.",
+      "biomedical_bioeng": "Hacettepe'de bağımsız Biyomedikal Mühendisliği veya Biyomühendislik LİSANS programı YOKTUR. Bu alan yalnızca Fen Bilimleri Enstitüsü bünyesinde lisansüstü (M.S./Ph.D.) düzeyde yürütülür; lisans hazırlığı EEE, Kimya Müh., Makina Müh. veya Biyoloji üzerinden yapılabilir.",
+      "molecular_compbio": "Bağımsız 'Moleküler Biyoloji ve Genetik' lisans bölümü yoktur; ancak Fen Fakültesi Biyoloji Bölümü (SAY, 2026: 115.301, Türkçe) bünyesinde Moleküler Biyoloji Anabilim Dalı bulunur ve lisans düzeyinde ilgili ders ve laboratuvar imkânları sunulur.",
+      "medicine_health": "Hacettepe'nin en güçlü amiral gemisi alanı (QS 2026 Life Sciences & Medicine =#308; Tıp, Eczacılık ve Hemşirelikte Türkiye 1.'si): Tıp İngilizce (SAY, 2026: 965), Tıp Türkçe/%30 İngilizce (1.586), Diş Hekimliği (24.599, Türkçe) ve Eczacılık (30.718, Türkçe) Sıhhiye Kampüsü'nde yer alır.",
+      "econ_business_finance": "İİBF bünyesinde İşletme İngilizce (EA, 2026: 5.924), İktisat İngilizce (EA, 2026: 6.679) ve İktisat Türkçe (EA, 2026: 16.822) seçenekleri mevcuttur.",
+      "law_ir_politics": "Hukuk Fakültesi (EA, 2026: 2.941; 2025-2026 itibarıyla tamamen %30 İngilizce ve zorunlu hazırlıklı) ve İİBF Uluslararası İlişkiler İngilizce (EA, 2026: 12.345) güçlü EA seçenekleridir.",
+      "psychology_cogsci": "Edebiyat Fakültesi Psikoloji (EA, 2026: 5.478, Türkçe) TPD akreditasyonlu köklü bir lisans programıdır. Bağımsız lisans Bilişsel Bilim/Sinirbilim programı yoktur.",
+      "humanities_arts_media": "İngiliz Dili ve Edebiyatı (DİL, 2026: 4.614, İngilizce; QS 2026'da 301-350 bandı) ve İletişim Bilimleri (SÖZ, 2026: 11.292, Türkçe) öne çıkar. Güzel Sanatlar Fakültesi ve Devlet Konservatuvarı bünyesinde ayrıca özel yetenekli sanat programları mevcuttur."
+    },
+    "general_notes": {
+      "advantages": [
+        "Devlet üniversitesi: T.C. vatandaşları için örgün lisans eğitim ücreti 0 TRY",
+        "Sağlık bilimlerinde Türkiye'nin en köklü ve lider kurumlarından biri (QS 2026 Life Sciences & Medicine =#308; Tıp, Eczacılık, Hemşirelik ve Biyolojik Bilimlerde Türkiye 1.'si)",
+        "Bilgisayar ve Bilişim Bilimleri Fakültesi altında Bilgisayar Mühendisliği + yeni yapılandırılan Yapay Zekâ ve Veri Mühendisliği (%100 İngilizce)",
+        "Hukuk (%30 İngilizce) ve Tıp (%30 İngilizce / %100 İngilizce) seçenekleriyle çok geniş 10-alan kapsayıcılığı",
+        "Hacettepe'yi 1. sırada tercih eden ilk 10/100/1000 YKS derece öğrencilerine ücretsiz barınma/konukevi ve fakülte ilk 3'e ücretsiz 3 öğün yemek desteği",
+        "Sıhhiye ve Beytepe kampüslerinde kapsamlı yurt, öğrenci evleri ve uygun fiyatlı (rezervasyonlu 40 TRY) yemekhane altyapısı"
+      ],
+      "risks_and_traps": [
+        "AP skorları ve İngilizce eğitim veren özel Türk lisesi diploması YKS kabulünde kullanılamaz; giriş tamamen merkezi YKS sıralamasına (Grafik için özel yetenek sınavına) bağlıdır",
+        "Hukuk Fakültesi 2025-2026 itibarıyla tamamen %30 İngilizce yapısına geçmiştir; hazırlık sınıfı zorunludur. Aynı şekilde Tıp (%30 İngilizce) programında da İngilizce yeterlik aranır",
+        "HÜ YDYO hazırlık muafiyetinde YDS/KPDS/ÜDS ve güncel listede yer almayan IELTS Academic kabul edilmez; TOEFL iBT (kurum kodu 8812, MyBest Scores hariç), PTE Academic veya CAE/CPE kullanılmalı ya da YDYO Muafiyet Sınavına girilmelidir",
+        "AP ders muafiyet başvurusu için süre çok sıkıdır: kesin kayıt tarihinden itibaren İLK 5 İŞ GÜNÜ içinde başvuru yapılmalıdır ve merkezi bir AP dönüşüm tablosu bulunmadığından önceden kesin muafiyet garantisi yoktur",
+        "Lisans düzeyinde Biyomedikal/Biyomühendislik, bağımsız Moleküler Biyoloji ve Genetik veya Mimarlık bölümü bulunmamaktadır",
+        "2026 YKS'de özellikle mühendislik bölümlerinde belirgin sıralama değişimleri (örn. Bilgisayar Müh. 5.923 → 15.957, Endüstri Müh. 14.236 → 21.192, Diş Hekimliği 15.895 → 24.599) gözlenmiştir; tek yıl verisine göre plan yapılmamalıdır"
+      ],
+      "rk_l11_l12_course_advice": "Hacettepe hedefleyen ve aynı zamanda yurt dışı başvurularını açık tutmak isteyen bir aday için L11–L12 ders dengesi hedef alana göre kurulmalıdır: (1) YKS çekirdeği: Tıp, Diş, Eczacılık ve Mühendislikler için AYT Matematik + Fen (SAY); Hukuk, Psikoloji, İşletme, İktisat, Uİ ve İç Mimarlık için AYT Matematik + Edebiyat/Sosyal-1 (EA); İletişim Bilimleri için SÖZ; İngiliz Dili ve Edebiyatı için YDT hazırlığı önceliklendirilmelidir. (2) AP stratejisi: AP skorları YKS'ye puan eklemez ve Hacettepe'de merkezi bir AP tablosu doğrulanamamıştır; ancak AP Calculus BC, AP Physics C, AP Chemistry, AP Biology veya AP Economics/Psychology dersleri hem yurt dışı dosyalarını korur hem AYT temelini güçlendirir ve kayıt sonrası ilk 5 iş günü içinde bölüm intibak başvurusunda değerlendirilebilir. (3) İngilizce planı: İngilizce eğitim veren özel Türk liselerinden mezuniyet HÜ YDYO muafiyeti sağlamaz; yurt dışı için IELTS alınsa bile Hacettepe hazırlık muafiyeti için TOEFL iBT (ETS kodu 8812, MyBest hariç), PTE Academic veya Cambridge CAE/CPE tercih edilmeli ya da Eylül başındaki YDYO Muafiyet Sınavına hazırlanılmalıdır."
+    },
+    "verification_gaps": [
+      "HÜ YDYO güncel yabancı dil sınav eşdeğerlik tablosundaki ING 150 / ING 160 grupları için kesin sayısal TOEFL iBT, PTE Academic ve Cambridge CAE/CPE alt taban puanları ile güncel sınav geçerlilik süresi (2 yıl vs 3 yıl) bu turda tekil resmi PDF'ten doğrulanamadı (UNVERIFIED)",
+      "Hacettepe Üniversitesi Öğrenci İşleri (oidb.hacettepe.edu.tr) kamuya açık sayfalarında merkezi bir AP 1. sınıf ders muafiyet / kredi dönüşüm tablosu bulunamadı; ap_calc_ab_accepted ve ap_seminar_research_counted UNVERIFIED bırakıldı",
+      "2026-2027 akademik yılı için kesin SKS yurt/öğrenci evi ücret tarifesi ve uluslararası (yurtdışından) öğrenci kesin yıllık öğrenim ücreti tablosu bu turda tekil resmi PDF olarak açılamadı (2025-2026 SKS barınma ücretleri yazıldı)",
+      "Çoğu program için 9 haneli ÖSYM program kodları (kurum kodu 1048 ile İktisat İNG 104810414 ve İktisat TR 104810405 doğrulandı) ve bazı 2025 kontenjan değerleri ÖSYM Tablo 4 / YÖK Atlas canlı sayfasından son kez teyit edilmelidir",
+      "QS 2026 World University Rankings by Subject alt alan bazlı tekil sıralamalar (ilk 100'deki 3 alt alanın kesin isimleri ve numaraları) bu turda Hacettepe özet duyurusu dışında tekil topuniversities.com tablosundan doğrulanamadı"
+    ],
+    "source_urls": [
+      "https://www.hacettepe.edu.tr",
+      "https://oidb.hacettepe.edu.tr/",
+      "https://ydyo.hacettepe.edu.tr",
+      "https://atlas.hacettepe.edu.tr",
+      "https://internationalstudents.hacettepe.edu.tr",
+      "https://www.topuniversities.com",
+      "https://yokatlas.yok.gov.tr/",
+      "https://www.osym.gov.tr/",
+      "https://www.cs.hacettepe.edu.tr",
+      "https://www.ai.hacettepe.edu.tr",
+      "https://www.ee.hacettepe.edu.tr",
+      "https://www.me.hacettepe.edu.tr",
+      "https://ie.hacettepe.edu.tr",
+      "https://www.cheng.hacettepe.edu.tr",
+      "https://ict.hacettepe.edu.tr/",
+      "https://gsf.hacettepe.edu.tr/",
+      "https://biyoloji.hacettepe.edu.tr",
+      "https://www.biyomuhendislik.hacettepe.edu.tr/",
+      "https://tip.hacettepe.edu.tr",
+      "https://dishekimligi.hacettepe.edu.tr",
+      "https://eczacilik.hacettepe.edu.tr",
+      "https://isletme.hacettepe.edu.tr",
+      "https://iktisat.hacettepe.edu.tr",
+      "https://hukuk.hacettepe.edu.tr",
+      "https://iibf.hacettepe.edu.tr",
+      "https://psikoloji.hacettepe.edu.tr",
+      "https://ide.hacettepe.edu.tr",
+      "https://iletisim.hacettepe.edu.tr"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "tr_cerrahpasa",
+    "university_name": "İstanbul Üniversitesi-Cerrahpaşa",
+    "country": "Türkiye",
+    "region": "TR",
+    "official_domain": "iuc.edu.tr",
+    "academic_year_checked": "2026-2027 akademik yılı (2026 ve 2025 YKS yerleştirme verileri ve güncel İÜC YDYO muafiyet kuralları; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "UNVERIFIED (QS World University Rankings 2026 genel dünya sıralamasında bağımsız bir global sıra yerine bölgesel ve alan bazlı sıralamalarda yer almaktadır; QS Europe 2026 bölgesel sıralamasında #541-550 bandında listelenmiştir)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject: Nursing (Hemşirelik) #151-225 bandı; Medicine (Tıp) #351-400 bandı (topuniversities.com). Mühendislik alanı için QS 2026 Subject tekil sırası doğrulanamadı (UNVERIFIED)",
+    "programs": [
+      {
+        "field_category": "medicine_health",
+        "name": "Tıp (İngilizce) — Cerrahpaşa Tıp Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "MD",
+        "duration_years": 6,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+          "2026 YKS (Devlet, Örgün): Taban puan 542,97 — Başarı sırası 728 — Kontenjan 65 (2025 YKS karşılaştırması: taban puan 533,47, başarı sırası 1.391, kontenjan 65)",
+          "Zorunlu İngilizce Hazırlık muafiyeti için İÜC YDYO Yabancı Dil Yeterlilik Sınavından en az 70/100 veya ÖSYM eşdeğerlik yönergesine göre denk sınav skoru (örn. YDS/e-YDS 70, TOEFL iBT 84, PTE Academic 71; devlet üniversitesi sınav merkezi şartı) gerekir; aksi hâlde 1 yıl hazırlık uygulanır",
+          "Lise AP skorları YKS yerleştirmesinde puan getirmez"
+        ],
+        "official_program_url": "https://cerrahpasa.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Tıp (Türkçe) — Cerrahpaşa Tıp Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "MD",
+        "duration_years": 6,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+          "2026 YKS (Devlet, Örgün): Taban puan 535,36 — Başarı sırası 2.067 — Kontenjan 270 (2025 YKS karşılaştırması: taban puan 524,07, başarı sırası 3.082, kontenjan 270)",
+          "Türkçe programda zorunlu İngilizce hazırlık yoktur; müfredattaki ortak zorunlu/kredili Yabancı Dil I–II derslerinden muafiyet için dönem başındaki çevrimiçi muafiyet sınavından en az 50/100 gerekir",
+          "Lise AP skorları YKS yerleştirmesinde puan getirmez"
+        ],
+        "official_program_url": "https://cerrahpasa.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Diş Hekimliği (İngilizce) — Diş Hekimliği Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "DDS",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+          "2026 YKS (Devlet, Örgün, Cerrahpaşa Yerleşkesi): Taban puan 493,62 — Başarı sırası 24.508 — Kontenjan 27 (2025 YKS karşılaştırması: taban puan 476,22, başarı sırası 24.907, kontenjan 30)",
+          "Eğitim dili %100 İngilizce: Hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavından 70/100 veya ÖSYM eşdeğerlik sınavı (YDS 70 / TOEFL iBT 84 / PTE Academic 71) gerekir"
+        ],
+        "official_program_url": "https://dentistry.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Eczacılık (İngilizce) — Eczacılık Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Pharm.",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+          "2026 YKS (Devlet, Örgün, Büyükçekmece Yerleşkesi): Taban puan 475,77 — Başarı sırası 39.662 — Kontenjan 36 (2025 YKS karşılaştırması: taban puan 475,76, başarı sırası 41.457, kontenjan 40)",
+          "Zorunlu İngilizce hazırlık sınıfı vardır; muafiyet için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+        ],
+        "official_program_url": "https://eczacilik.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Veteriner (İngilizce) — Veteriner Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "DVM",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+          "2026 YKS (Devlet, Örgün): Taban puan 453,57 — Başarı sırası 60.301 — Kontenjan 27 (2025 YKS karşılaştırması: taban puan 429,56, başarı sırası 65.896, kontenjan 30)",
+          "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri (YDS 70 / TOEFL iBT 84 / PTE Academic 71) gerekir"
+        ],
+        "official_program_url": "https://veteriner.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Veteriner (Türkçe) — Veteriner Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "DVM",
+        "duration_years": 5,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+          "2026 YKS (Devlet, Örgün): Taban puan 450,50 — Başarı sırası 63.196 — Kontenjan 63 (2025 YKS karşılaştırması: taban puan 424,86, başarı sırası 70.808, kontenjan 70)"
+        ],
+        "official_program_url": "https://veteriner.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Hemşirelik (İngilizce) — Florence Nightingale Hemşirelik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+          "2026 YKS (Devlet, Örgün): Taban puan 454,84 — Başarı sırası 59.054 (2025 YKS karşılaştırması: taban puan 426,50, başarı sırası 69.043)",
+          "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+        ],
+        "official_program_url": "https://florencenightingale.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Hemşirelik (Türkçe) — Florence Nightingale Hemşirelik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+          "2026 YKS (Devlet, Örgün): Taban puan 435,22 — Başarı sırası 78.178 (2025 YKS karşılaştırması: taban puan 404,36, başarı sırası 93.598)"
+        ],
+        "official_program_url": "https://florencenightingale.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Fizyoterapi ve Rehabilitasyon — Sağlık Bilimleri Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 383,23 — Başarı sırası 138.460 (2025 YKS karşılaştırması: taban puan 360,73, başarı sırası 154.690)"
+        ],
+        "official_program_url": "https://sabif.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Odyoloji — Sağlık Bilimleri Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 343,40 — Başarı sırası 203.839 (2025 YKS karşılaştırması: taban puan 324,50, başarı sırası 231.925)"
+        ],
+        "official_program_url": "https://sabif.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Bilgisayar Mühendisliği (%30 İngilizce) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "%30 İngilizce / %70 Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1116)",
+          "2026 YKS (Devlet, Örgün): Taban puan 462,28 — Başarı sırası 52.074 — Kontenjan 95 (2025 YKS karşılaştırması: taban puan 455,66, başarı sırası 41.051, kontenjan 95)",
+          "Zorunlu İngilizce hazırlık sınıfı vardır (%30 İngilizce program); muafiyet için İÜC YDYO Yeterlilik Sınavından 70/100 veya ÖSYM eşdeğeri (YDS 70 / TOEFL iBT 84 / PTE Academic 71) gerekir"
+        ],
+        "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Elektrik-Elektronik Mühendisliği (%30 İngilizce) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "%30 İngilizce / %70 Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 472,49 — Başarı sırası 42.633 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 449,02, başarı sırası 47.099, kontenjan 60)",
+          "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+        ],
+        "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Endüstri Mühendisliği (%30 İngilizce) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "%30 İngilizce / %70 Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 469,77 — Başarı sırası 45.099 — Kontenjan 75 (2025 YKS karşılaştırması: taban puan 449,24, başarı sırası 46.877, kontenjan 75)",
+          "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+        ],
+        "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Makine Mühendisliği — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 464,30 — Başarı sırası 50.131 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 441,24, başarı sırası 54.297, kontenjan 60)"
+        ],
+        "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Kimya Mühendisliği — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 456,73 — Başarı sırası 57.254 — Kontenjan 40 (2025 YKS karşılaştırması: taban puan 432,99, başarı sırası 62.394, kontenjan 50)"
+        ],
+        "official_program_url": "https://kmuh.iuc.edu.tr/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Deniz Ulaştırma İşletme Mühendisliği — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "UNVERIFIED (Türkçe / %30 İngilizce dağılımı ÖSYM Tablo 4'ten teyit edilmelidir)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 441,15 — Başarı sırası 72.199 — Kontenjan 40 (2025 YKS karşılaştırması: taban puan 414,45, başarı sırası 82.283, kontenjan 75)"
+        ],
+        "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Metalurji ve Malzeme Mühendisliği — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "UNVERIFIED (Türkçe / %30 İngilizce dağılımı ÖSYM Tablo 4'ten teyit edilmelidir)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 432,79 — Başarı sırası 80.654 — Kontenjan 75 (2025 YKS karşılaştırması: taban puan 408,07, başarı sırası 89.301, kontenjan 75)"
+        ],
+        "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "İnşaat Mühendisliği — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 417,27 — Başarı sırası 97.107 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 392,38, başarı sırası 108.366, kontenjan 70)"
+        ],
+        "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Çevre Mühendisliği (İngilizce) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 399,56 — Başarı sırası 117.476 — Kontenjan 30 (2025 YKS karşılaştırması: taban puan 377,09, başarı sırası 129.190, kontenjan 30)",
+          "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+        ],
+        "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Çevre Mühendisliği (Türkçe) — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 385,17 — Başarı sırası 135.823 — Kontenjan 50 (2025 YKS karşılaştırması: taban puan 361,32, başarı sırası 153.638, kontenjan 50)"
+        ],
+        "official_program_url": "https://muhendislik.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "Orman Mühendisliği — Orman Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 323,74 — Başarı sırası 247.011 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 308,17, başarı sırası 280.315, kontenjan 60)"
+        ],
+        "official_program_url": "https://orman.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Peyzaj Mimarlığı — Orman Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (özel yetenek sınavı veya portfolyo şartı yoktur)",
+          "2026 YKS (Devlet, Örgün): Taban puan 327,86 — Başarı sırası 237.269 — Kontenjan 40 (2025 YKS karşılaştırması: taban puan 321,62, başarı sırası 239.791, kontenjan 40)"
+        ],
+        "official_program_url": "https://orman.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Kimya — Mühendislik Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 398,65 — Başarı sırası 118.579 — Kontenjan 50 (2025 YKS karşılaştırması: taban puan 381,22, başarı sırası 123.302, kontenjan 50)"
+        ],
+        "official_program_url": "https://kimyabolumumuhendislik.iuc.edu.tr/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Sağlık Yönetimi — Sağlık Bilimleri Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Sc.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 339,71 — Başarı sırası 180.285 — Kontenjan 54 (2025 YKS karşılaştırması: taban puan 325,36, başarı sırası 212.245, kontenjan 60)"
+        ],
+        "official_program_url": "https://sabif.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Rehberlik ve Psikolojik Danışmanlık — Hasan Âli Yücel Eğitim Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Ed.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 381,58 — Başarı sırası 74.018 — Kontenjan 25 (2025 YKS karşılaştırması: taban puan 371,22, başarı sırası 74.441, kontenjan 40)"
+        ],
+        "official_program_url": "https://hayef.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "İngilizce Öğretmenliği (İngilizce) — Hasan Âli Yücel Eğitim Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.Ed.",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS DİL (Yabancı Dil) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 445,88 — Başarı sırası 8.281 — Kontenjan 45 (2025 YKS karşılaştırması: taban puan 444,44, başarı sırası 7.678)",
+          "Zorunlu İngilizce hazırlık muafiyeti için İÜC YDYO Yeterlilik Sınavı 70/100 veya ÖSYM eşdeğeri sınav gerekir"
+        ],
+        "official_program_url": "https://hayef.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Türkçe Öğretmenliği — Hasan Âli Yücel Eğitim Fakültesi",
+        "ucas_or_program_code": "111610485",
+        "degree_type": "B.Ed.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 395,82 — Başarı sırası 18.255 — Kontenjan 35 (2025 YKS karşılaştırması: taban puan 372,38, başarı sırası 25.841, kontenjan 50)"
+        ],
+        "official_program_url": "https://hayef.iuc.edu.tr/tr/_"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sosyal Hizmet — Sağlık Bilimleri Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "B.A.",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 331,05 — Başarı sırası 211.507 — Kontenjan 38 (2025 YKS karşılaştırması: taban puan 313,95, başarı sırası 266.275, kontenjan 50)"
+        ],
+        "official_program_url": "https://sabif.iuc.edu.tr/tr/_"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yks_only",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "if_no_english_waiver_prep_year",
+      "minimum_gpa_percent": null,
+      "details": "T.C. vatandaşları için İstanbul Üniversitesi-Cerrahpaşa örgün lisans programlarına kabul yalnızca ÖSYM tarafından yürütülen merkezi YKS (TYT + AYT/YDT) yerleştirmesi ile yapılır (ÖSYM kurum kodu: 1116). Türk MEB lise diploması (İngilizce eğitim veren özel Türk liselerinden mezuniyet dâhil) ve College Board AP skorları YKS yerleştirmesinde alternatif giriş yolu oluşturmaz; lise OBP'si yalnızca ÖSYM'nin standart yerleştirme puanı hesabına girer."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "not_used_for_yks_admission",
+      "min_ap_count": "0 (YKS kabulünde AP şartı yoktur)",
+      "min_ap_scores": "Uygulanmaz (kabulde kullanılmaz; merkezi AP muafiyet tablosu bulunmamaktadır)",
+      "ap_calc_ab_accepted": "UNVERIFIED",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "YKS kabulünde hiçbir AP dersi yerleştirme puanına doğrudan eklenmez",
+        "İÜ-Cerrahpaşa resmî web sitesinde (iuc.edu.tr) AP dersleri için yayımlanmış merkezi bir muafiyet/intibak tablosu bulunmamaktadır"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "iuc.edu.tr kamuya açık sayfalarında AP (Advanced Placement) sınav skorlarının lisans 1. sınıf ders muafiyetinde veya intibak işleminde kullanılabileceğine dair merkezi bir yönerge ya da eşdeğerlik tablosu bulunmamaktadır (UNVERIFIED). İÜC İntibak ve Muafiyet İşlemleri Yönergesi esas olarak daha önce bir yükseköğretim kurumunda alınıp başarılmış derslerin intibakını düzenler. AP skoru ile istisnai değerlendirme ihtimali için kesin kayıt sonrası ilgili fakültenin Öğrenci İşleri birimi ve Muafiyet-İntibak Komisyonu ile doğrudan iletişime geçilmesi gerekir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "T.C. vatandaşları için YKS merkezi yerleştirmesinde SAT/ACT geçerli değildir. Uluslararası/yabancı uyruklu öğrenci kontenjanlarında farklı kabul kriterleri uygulanır.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "YKS (TYT + AYT / YDT) — ÖSYM Merkezi Yerleştirme",
+          "modules_or_topics": "SAY (Tıp, Diş Hekimliği, Eczacılık, Veteriner, Hemşirelik, Fizyoterapi, Odyoloji, Mühendislik bölümleri, Kimya, Peyzaj Mimarlığı): TYT + AYT Matematik/Fen; EA (PDR, Sağlık Yönetimi, Sosyal Hizmet): TYT + AYT Matematik/Edebiyat/Sosyal-1; SÖZ (Türkçe Öğretmenliği): TYT + AYT Edebiyat/Sosyal-1/Sosyal-2; DİL (İngilizce Öğretmenliği): TYT + YDT",
+          "test_dates": "Her yıl Haziran ayında ÖSYM takviminde uygulanır; tercih dönemi Temmuz sonu – Ağustos başı",
+          "applies_to_programs": "T.C. vatandaşlarının İÜC tüm örgün lisans programlarına yerleşimi"
+        },
+        {
+          "exam_name": "İÜC YDYO Yabancı Dil Yeterlilik Sınavı",
+          "modules_or_topics": "Yabancı Diller Yüksekokulu (yabancidiller.iuc.edu.tr) tarafından yürütülen zorunlu hazırlık muafiyet sınavı (en az 70/100; geçerlilik 2 yıl). Zorunlu hazırlığı olmayan programlardaki ortak kredili Yabancı Dil I–II dersleri için ayrıca çevrimiçi muafiyet sınavı uygulanır (en az 50/100).",
+          "test_dates": "Akademik yıl başında ve YDYO duyuru takviminde ilan edilen tarihlerde",
+          "applies_to_programs": "Zorunlu İngilizce hazırlık sınıfı olan tüm İngilizce ve %30 İngilizce lisans programları (Tıp İng., Diş İng., Eczacılık İng., Veteriner İng., Hemşirelik İng., Bilgisayar/EE/Endüstri/Çevre İng., İngilizce Öğretmenliği)"
+        }
+      ],
+      "interview_required": "Hayır (YKS merkezi yerleştirme ile alınan bu dosyadaki lisans programlarında mülakat uygulanmaz)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Zorunlu hazırlık sınıfı öngören İngilizce ve %30 İngilizce lisans programlarında muafiyet barajı: İÜC YDYO Yabancı Dil Yeterlilik Sınavı 70/100 veya ÖSYM Yabancı Dil Sınavları Eşdeğerlik Yönergesi kapsamındaki eşdeğer puan. ÖSYM güncel eşdeğerlik tablosuna göre 70 YDS/e-YDS karşılığı: TOEFL iBT 84, PTE Academic 71. ÖSYM kuralları gereği Türkiye'de girilen uluslararası sınavların (TOEFL iBT / PTE Academic) devlet üniversitelerine ait binalarda yapılmış olması gerekir (evden/Home Edition sınavlar kabul edilmez); geçerlilik süresi 2 yıldır. Muafiyet belgeleri genellikle yeterlilik sınavından en geç iki gün önce ydyogr@iuc.edu.tr adresine veya ilan edilen sisteme iletilir. Hazırlık zorunlu olmayan Türkçe programlarda ortak Yabancı Dil I–II ders muafiyeti için çevrimiçi sınavda 50/100 yeterlidir.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "Türkçe ve %30 İngilizce programlar için yeterli düzeyde Türkçe akademik yetkinlik gerekir (T.C. lise mezunları için otomatik).",
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak İÜC YDYO hazırlık muafiyeti sağlamaz; aday ya İÜC YDYO Yeterlilik Sınavı'ndan en az 70/100 almalı ya da ÖSYM eşdeğeri geçerli bir sınav belgesini (YDS 70, TOEFL iBT 84, PTE Academic 71) süresi içinde sunmalıdır. İÜC YDYO yeterlilik sınavı 70+ sonucu 2 yıl geçerlidir."
+    },
+    "application_process": {
+      "portal": "ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden YKS başvurusu ve merkezi tercih; yerleşme sonrası e-Devlet / İÜC AKSİS Öğrenci Bilgi Sistemi ve ilgili fakülte Öğrenci İşleri kayıt işlemleri",
+      "deadlines": [
+        {
+          "round": "YKS Sınav Başvurusu",
+          "date": "Genellikle Şubat – Mart (her yıl ÖSYM kılavuzunda ilan edilir)",
+          "note": "TYT + ilgili AYT/YDT oturum seçimi zorunludur"
+        },
+        {
+          "round": "YKS Sınavı ve Tercih Dönemi",
+          "date": "Haziran sınav; Temmuz sonu – Ağustos başı tercih",
+          "note": "Yerleştirme sonuçları Ağustos ayında açıklanır"
+        },
+        {
+          "round": "Kesin Kayıt ve YDYO İngilizce Muafiyet Belge Teslimi",
+          "date": "Ağustos sonu – Eylül ayı (İÜC akademik takvimine göre)",
+          "note": "Eşdeğer yabancı dil sınav belgeleri yeterlilik sınavından en geç iki gün önceye kadar ydyogr@iuc.edu.tr adresine / sisteme sunulmalıdır"
+        }
+      ],
+      "reference_letters_count": "0 (YKS merkezi yerleştirmesinde tavsiye mektubu gerekmez)",
+      "essays_or_personal_statement": "Yok (YKS merkezi yerleştirmesinde niyet mektubu/essay istenmez)",
+      "portfolio_or_maker_supplement": "Yok (Peyzaj Mimarlığı dahil listelenen tüm programlar merkezi YKS puanı ile öğrenci alır; portfolyo şartı yoktur)",
+      "required_documents_checklist": [
+        "ÖSYM YKS Sonuç ve Yerleştirme Belgesi (e-Devlet / ais.osym.gov.tr)",
+        "Lise Diploması aslı veya e-Devlet üzerinden alınan mezuniyet belgesi",
+        "T.C. Kimlik Kartı bilgileri (e-Devlet elektronik kayıt veya kampüs kayıt işlemleri)",
+        "Askerlik durum belgesi (ilgili yaş ve cinsiyetteki adaylar için e-Devlet sorgusu)",
+        "Hazırlık muafiyeti talep ediliyorsa: Geçerli YDS/e-YDS (70+), TOEFL iBT (84+) veya PTE Academic (71+) resmi sonuç belgesi (Türkiye'de alındıysa devlet üniversitesi sınav merkezi şartı ve 2 yıl geçerlilik)",
+        "Burs başvurusu yapılacaksa: İÜC-AKSİS üzerinden doldurulan İÜC Geliştirme Vakfı / SKS yemek ve yurt bursu başvuru belgeleri"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; uluslararası/YÖS harçları ayrıdır)",
+      "annual_tuition_eu": "0 TRY (T.C. vatandaşları için örgün lisans ücretsiz; yabancı uyruklu/uluslararası kontenjanlar için 2025-2026 yılında örn. Cerrahpaşa Tıp Fakültesi yıllık 12.000 USD olarak ilan edilmiş olup Güz/Bahar iki taksitte ve Ağustos ayı TCMB efektif satış kuruyla TL karşılığı tahsil edilmektedir; diğer fakültelerin kesin güncel tabloları iuc.edu.tr üzerinden yayımlanır)",
+      "estimated_annual_living_cost": "İstanbul içi ulaşım, barınma ve yemek giderlerine göre değişir. Kampüs yemekhanesinde İÜC Kampüs Kart (kampuskart.iuc.edu.tr) ile önceden rezervasyon zorunludur; 2025 yılı başında öğrenci yemekhane ücretleri ~49 TL düzeyinde güncellenmiş olup güncel 2026-2027 yemek/yurt tarifeleri SKS ve KYK/GSB duyurularından teyit edilmelidir (kesin yıllık toplam yaşam maliyeti UNVERIFIED).",
+      "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "İstanbul Üniversitesi-Cerrahpaşa Geliştirme Vakfı Öğrenim Bursu",
+          "coverage": "Karşılıksız aylık nakit desteği (Ekim–Haziran). Referans tutarlar: 2024-2025 güz 2.500 TL / bahar 3.750 TL; 2025-2026 güz dönemi aylık 4.000 TL (2026 yılı içinde güncellenmektedir; ayrıca dönemsel tek seferlik eğitim destekleri sağlanabilmektedir)",
+          "criteria": "Akademik başarı (AGNO), aile ve maddi imkân değerlendirmesi",
+          "deadline": "Genellikle Eylül – Ekim (İÜC-AKSİS Öğrenci Bilgi Sistemi üzerinden)"
+        },
+        {
+          "name": "İÜC SKS Yemek ve Yurt Bursları",
+          "coverage": "İhtiyaç sahibi öğrencilere kampüs yemekhanelerinde ücretsiz yemek hakkı (Kampüs Kart ile rezervasyon zorunludur) ve SKS yönergesi kapsamındaki barınma destekleri",
+          "criteria": "İÜC Yemek ve Yurt Bursları Yönergesi (normal öğrenim süresinde olmak, disiplin cezası almamış olmak, maddi ihtiyaç)",
+          "deadline": "Her akademik yıl başında SKS duyurusu ile"
+        },
+        {
+          "name": "Devlet Destekleri (KYK Burs/Kredi ve YKS Derece Bursları)",
+          "coverage": "KYK karşılıksız burs veya öğrenim kredisi; ayrıca uygun puan türünde üst dereceye girenlere ulusal destekler",
+          "criteria": "İlgili kamu kurumunun yıllık mevzuatı ve gelir/başarı şartları",
+          "deadline": "Her yıl Ekim–Kasım (e-Devlet / GSB takvimine göre)"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "İstanbul Üniversitesi-Cerrahpaşa Çift Anadal (ÇAP) ve Yandal yönergeleri kapsamında öğrenciler ilgili fakülteler arasında başvuru yapabilir (başvurular genellikle Ağustos ayında basvuru.iuc.edu.tr üzerinden alınır). Biyomedikal mühendisliği ve adli bilimler gibi disiplinler arası alanlara Lisansüstü Eğitim Enstitüsü ve Adli Tıp ve Adli Bilimler Enstitüsü üzerinden Mühendislik, Kimya veya Tıp/Sağlık lisans mezuniyetinden geçiş mümkündür.",
+    "fit_by_field": {
+      "cs_software": "Mühendislik Fakültesi'nde Bilgisayar Mühendisliği (%30 İngilizce; SAY 2026: 52.074, 2025: 41.051) mevcuttur. %100 İngilizce değildir; %30 İngilizce müfredat ve zorunlu hazırlık uygulanır.",
+      "core_engineering": "Mühendislik Fakültesi'nde Elektrik-Elektronik (%30 İng., 2026: 42.633), Endüstri (%30 İng., 2026: 45.099), Makine (50.131), Kimya Müh. (57.254), Deniz Ulaştırma İşletme (72.199), Metalurji ve Malzeme (80.654), İnşaat (97.107), Çevre İng./TR (117.476 / 135.823) ve Orman Fakültesi'nde Orman Mühendisliği (247.011) bulunur. Ayrıca Jeoloji, Maden ve Jeofizik Mühendisliği bölümleri de mevcuttur.",
+      "design_3d_modeling": "Klasik Mimarlık, İç Mimarlık veya Endüstriyel Tasarım lisans programı YOKTUR. Bu alana en yakın örgün lisans programı Orman Fakültesi altındaki Peyzaj Mimarlığı'dır (SAY, 2026: 237.269, portfolyosuz).",
+      "biomedical_bioeng": "Bağımsız Biyomedikal Mühendisliği veya Biyomühendislik LİSANS programı YOKTUR. İÜC'de bu alan Teknik Bilimler MYO'da ön lisans (Biyomedikal Cihaz Teknolojisi) ve Lisansüstü Eğitim Enstitüsü düzeyinde yer alır.",
+      "molecular_compbio": "Bağımsız Moleküler Biyoloji ve Genetik veya Biyoinformatik lisans programı doğrulanamadı (iuc.edu.tr kayıtlarında bu başlıklar ağırlıkla lisansüstü düzeyde geçer). Temel bilim tarafında Mühendislik Fakültesi bünyesindeki Kimya bölümü (SAY, 2026: 118.579) mevcuttur.",
+      "medicine_health": "İÜ-Cerrahpaşa'nın amiral gemisi alanı: Cerrahpaşa Tıp İngilizce (SAY, 2026: 728) ve Tıp Türkçe (2.067), Diş Hekimliği İngilizce (24.508), Eczacılık İngilizce (39.662), Veteriner İngilizce/Türkçe (60.301 / 63.196), Florence Nightingale Hemşirelik İngilizce/Türkçe (59.054 / 78.178 — QS Subject #151-225), Fizyoterapi ve Rehabilitasyon (138.460) ve Odyoloji (203.839).",
+      "econ_business_finance": "2018 bölünmesiyle klasik İktisat ve İşletme lisans fakülteleri kök İstanbul Üniversitesi'nde kalmıştır; İÜ-Cerrahpaşa'da bu alanda aktif örgün lisans olarak yalnızca Sağlık Bilimleri Fakültesi'ndeki Sağlık Yönetimi (EA, 2026: 180.285) yer almaktadır.",
+      "law_ir_politics": "İÜ-Cerrahpaşa'da Hukuk Fakültesi, Siyaset Bilimi veya Uluslararası İlişkiler lisans programı YOKTUR (bu fakülteler 2018 bölünmesi sonrası kök İstanbul Üniversitesi bünyesinde kalmıştır).",
+      "psychology_cogsci": "Bağımsız Psikoloji, Bilişsel Bilim veya Sinirbilim lisans programı YOKTUR. En yakın örgün lisans programı Hasan Âli Yücel Eğitim Fakültesi'ndeki Rehberlik ve Psikolojik Danışmanlık (PDR; EA, 2026: 74.018) bölümüdür.",
+      "humanities_arts_media": "Klasik Edebiyat, Tarih, Sinema/Medya veya Güzel Sanatlar lisans fakülteleri yoktur. Eğitim ve sosyal uygulama tarafında İngilizce Öğretmenliği (DİL, 2026: 8.281), Türkçe Öğretmenliği (SÖZ, 2026: 18.255) ve Sosyal Hizmet (EA, 2026: 211.507) lisans programları yer alır."
+    },
+    "general_notes": {
+      "advantages": [
+        "Devlet üniversitesi: T.C. vatandaşları için örgün lisans eğitim ücreti 0 TRY",
+        "Cerrahpaşa Tıp Fakültesi Türkiye'nin en köklü ve en yüksek SAY sıralamalı tıp fakültelerinden biridir (2026: İngilizce 728., Türkçe 2.067.)",
+        "QS World University Rankings by Subject sıralamasında Hemşirelik #151-225 ve Tıp #351-400 bandında güçlü uluslararası bilinirlik",
+        "Tıp, Diş Hekimliği, Eczacılık, Veteriner ve Hemşirelik fakültelerinin tamamında İngilizce eğitim seçeneği",
+        "İÜC Geliştirme Vakfı karşılıksız öğrenim bursları ve SKS yemek/yurt burslarıyla öğrenci desteği",
+        "Geniş kampüs ağı ve İstanbul içinde köklü klinik uygulama/hastane altyapısı"
+      ],
+      "risks_and_traps": [
+        "AP skorları ve İngilizce eğitim veren özel Türk lisesi diploması YKS kabulünde kullanılamaz; iuc.edu.tr'de yayımlanmış merkezi bir AP 1. sınıf ders muafiyet tablosu da bulunmamaktadır",
+        "İngilizce liseden mezun olmak İÜC YDYO hazırlık muafiyeti sağlamaz; TOEFL iBT (84+) veya PTE Academic (71+) skorları Türkiye'de alındıysa devlet üniversitesi sınav merkezi şartına tabidir",
+        "2018 bölünmesi nedeniyle Hukuk, İktisat, İşletme, Siyaset Bilimi, Psikoloji, Edebiyat ve Tarih gibi fakülteler kök İstanbul Üniversitesi ile sıkça karıştırılır — bu fakülteler İÜ-Cerrahpaşa'da yoktur",
+        "Mühendislik Fakültesi'ndeki Bilgisayar, Elektrik-Elektronik ve Endüstri Mühendisliği programları %100 değil %30 İngilizcedir; Makine ve Kimya Müh. gibi bölümler Türkçedir",
+        "İÜC yerleşkeleri İstanbul içinde farklı kampüslere dağılmıştır (Cerrahpaşa/Fatih, Avcılar, Büyükçekmece, Bahçeköy); tercih öncesi yerleşke ulaşımı mutlaka kontrol edilmelidir"
+      ],
+      "rk_l11_l12_course_advice": "İÜ-Cerrahpaşa hedefleyen ve aynı zamanda yurt dışı başvurularını açık tutmak isteyen bir aday için L11–L12 planı net bir ayrım gerektirmektedir: (1) Cerrahpaşa Tıp, Diş Hekimliği, Eczacılık, Veteriner, Hemşirelik ve Mühendislik için tüm odak AYT Matematik ve Fen (SAY) olmalıdır; PDR/Sağlık Yönetimi/Sosyal Hizmet için EA, Türkçe Öğretmenliği için SÖZ ve İngilizce Öğretmenliği için YDT hazırlığı yürütülmelidir. (2) AP dersleri İÜC kabulünde puan getirmez ve merkezi bir muafiyet tablosu doğrulanamamıştır; bu nedenle AP Biology, AP Chemistry, AP Calculus BC veya AP Physics C dersleri yalnızca hem yurt dışı seçeneklerini korumak hem de AYT Fen/Matematik temelini güçlendirmek amacıyla seçilmelidir. (3) İngilizce eğitim veren lise mezuniyeti İÜC YDYO hazırlık muafiyeti sağlamadığı için, İngilizce veya %30 İngilizce program hedefleyen adaylar ya İÜC YDYO Yeterlilik Sınavı'na (70+) hazırlanmalı ya da ÖSYM eşdeğerlik şartına uygun devlet üniversitesi merkezinde alınan TOEFL iBT (84+) / PTE Academic (71+) belgesini kayıt öncesi hazır bulundurmalıdır."
+    },
+    "verification_gaps": [
+      "QS World University Rankings 2026 genel dünya sıralamasında İÜ-Cerrahpaşa için tekil global sıra doğrulanamadı (QS Europe 2026 #541-550 ve QS Subject Nursing #151-225 / Medicine #351-400 bilgileri topuniversities.com / QS Yearbook 2026 kaynaklıdır)",
+      "iuc.edu.tr kamuya açık sayfalarında merkezi bir AP 1. sınıf ders muafiyet / kredi dönüşüm tablosu bulunamadı; AP Calculus AB ve AP Seminar/Research politikaları UNVERIFIED bırakıldı",
+      "Diş Hekimliği ve Eczacılık fakültelerinde Türkçe lisans kontenjanlarının 2025-2026 YKS kılavuzundaki güncel durumu ÖSYM Tablo 4 üzerinden canlı teyit edilmelidir (arama verilerinde aktif yerleştirme İngilizce programlar için raporlanmıştır)",
+      "Deniz Ulaştırma İşletme Mühendisliği ile Metalurji ve Malzeme Mühendisliği bölümlerinin kesin Türkçe/%30 İngilizce eğitim dili oranları ÖSYM Tablo 4'ten doğrulanmalıdır",
+      "Mühendislik Fakültesi ve diğer fakültelerin (Tıp dışındaki) 2025-2026 / 2026-2027 yabancı uyruklu öğrenci USD öğrenim ücreti tabloları tekil PDF olarak açılamadı",
+      "2026-2027 akademik yılı için kesin SKS yemekhane ücreti, İÜC Geliştirme Vakfı aylık burs tutarı ve yurt/yaşam maliyeti rakamları resmi duyurulardan son kontrole tabidir"
+    ],
+    "source_urls": [
+      "https://www.iuc.edu.tr/",
+      "https://cerrahpasa.iuc.edu.tr/tr/_",
+      "https://dentistry.iuc.edu.tr/tr/_",
+      "https://eczacilik.iuc.edu.tr/tr/_",
+      "https://veteriner.iuc.edu.tr/tr/_",
+      "https://florencenightingale.iuc.edu.tr/tr/_",
+      "https://sabif.iuc.edu.tr/tr/_",
+      "https://muhendislik.iuc.edu.tr/tr/_",
+      "https://kmuh.iuc.edu.tr/",
+      "https://kimyabolumumuhendislik.iuc.edu.tr/",
+      "https://orman.iuc.edu.tr/tr/_",
+      "https://hayef.iuc.edu.tr/tr/_",
+      "https://sporbilimleri.iuc.edu.tr/tr/_",
+      "https://yabancidiller.iuc.edu.tr",
+      "https://basvuru.iuc.edu.tr",
+      "https://kampuskart.iuc.edu.tr",
+      "https://sks.iuc.edu.tr/",
+      "https://iucerrahpasavakfi.org.tr/",
+      "https://www.topuniversities.com/universities/istanbul-university-cerrahpasa",
+      "https://yokatlas.yok.gov.tr/",
+      "https://www.osym.gov.tr/"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -20009,7 +21527,7 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 55,
+  "verifiedCount": 58,
   "byRegion": {
     "EU": {
       "total": 39,
@@ -20025,7 +21543,7 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
     },
     "TR": {
       "total": 10,
-      "done": 6
+      "done": 9
     }
   },
   "queue": [
@@ -20696,8 +22214,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "gsu.edu.tr",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 68,
@@ -20706,8 +22224,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "hacettepe.edu.tr",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 69,
@@ -20716,8 +22234,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "iuc.edu.tr",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 70,

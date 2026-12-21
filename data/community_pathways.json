@@ -944,5 +944,135 @@
       "SAT/ACT yerine L10–L11 ders rigor ve AP skorlarına (3+ kredi) ve yazın UC PIQ yanıtlarına odaklanın.",
       "Haas Spieker hedefleniyorsa 30 Kasım UC App sonrası Haas Supplemental tarihini takip edin."
     ]
+  },
+  {
+    "id": "comm_tr_galatasaray",
+    "dossierId": "tr_galatasaray",
+    "region": "TR",
+    "country": "Türkiye",
+    "university": "Galatasaray Üniversitesi",
+    "program": "Hukuk (305) / İletişim (441) / İktisat (1.189) / İşletme (1.247) / Uİ (1.635) / CS (15.032)",
+    "qsRankLabel": "QS Europe #561–570",
+    "qsRankNumeric": 450,
+    "title": "Galatasaray Üniversitesi — Fransızca Devlet (Hukuk / İktisat / İletişim / CS-Endüstri)",
+    "degreeDuration": "4 Yıl • Fransızca (Devlet)",
+    "tuitionBand": "free",
+    "tuitionLabel": "€0 (Devlet Üniversitesi — T.C. vatandaşları ücretsiz)",
+    "instructionLanguage": "DE_FR_NL",
+    "relevantTrackIds": ["law_ir_politics", "econ_business_finance", "humanities_arts_media", "cs_software_modeling", "core_engineering_cad"],
+    "examplePrograms": [
+      "Hukuk (EA 305) • İktisat (1.189) • İşletme (1.247) • Uİ (1.635) • Siyaset Bilimi (2.301)",
+      "İletişim (SÖZ 441) • Sosyoloji (5.916) • Karşılaştırmalı Dilbilim (DİL 3.164)",
+      "Endüstri Müh. (SAY 11.570) • Bilgisayar Müh. (15.032) • Matematik (31.317)"
+    ],
+    "requiredExams": [
+      "YKS (%50 kontenjan; SAY / EA / SÖZ / DİL) + OBP",
+      "GSÜÖSYS (%25 Galatasaray Lisesi, %25 belirli Frankofon liseler — diğer liseler kapsam dışı)",
+      "Fransızca muafiyet: DELF B2 (≥80) / DALF C1 (≥50) veya FSTS + 1 yıl hazırlık"
+    ],
+    "deadlineNote": "L12 Haziran YKS (Frankofon liseler GSÜÖSYS: Mayıs)",
+    "sourceNote": "Resmî gsu.edu.tr (2026 YKS, GSÜÖSYS, DELF/DALF & çift diploma) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
+    "rules": {
+      "requiresYks": true,
+      "minGpa": 84
+    },
+    "advantages": [
+      "€0 devlet üniversitesi; Paris I Panthéon-Sorbonne, PolyTech Angers ve Bordeaux Montaigne çift diploma anlaşmaları.",
+      "Türkiye'nin en seçici Hukuk (305), İletişim (441) ve İktisat/İşletme/Uİ Fransızca devlet programları."
+    ],
+    "risks": [
+      "Tüm lisanslar Fransızcadır; Fransızca bilmeden gelen öğrenciler 1 yıl (azami 2 yıl) yoğun hazırlık okur.",
+      "Resmî öğrenci yurdu yoktur; GSÜÖSYS yalnız Galatasaray Lisesi ve belirli Frankofon liselere açıktır."
+    ],
+    "bridgeActions": [
+      "YKS EA/SÖZ/SAY hazırlığının yanında Fransızca hedefi varsa DELF B2 (≥80) veya DALF C1 planlayın.",
+      "Merkezi AP muafiyet tablosu yoktur; kabul sonrası fakülte bazlı teyit alın."
+    ]
+  },
+  {
+    "id": "comm_tr_hacettepe",
+    "dossierId": "tr_hacettepe",
+    "region": "TR",
+    "country": "Türkiye",
+    "university": "Hacettepe Üniversitesi",
+    "program": "Tıp İng. (965) / Tıp TR (1.586) / Hukuk (2.941) / Psikoloji (5.478) / CS (15.957)",
+    "qsRankLabel": "QS 2026 #571 • Med #308",
+    "qsRankNumeric": 308,
+    "title": "Hacettepe Üniversitesi — Tıp İng./TR, Diş, Eczacılık, Hukuk, CS/AI & Psikoloji",
+    "degreeDuration": "4–6 Yıl • Devlet (İng. / %30 İng. / TR)",
+    "tuitionBand": "free",
+    "tuitionLabel": "€0 (Devlet Üniversitesi — T.C. vatandaşları ücretsiz)",
+    "instructionLanguage": "TR",
+    "relevantTrackIds": ["medicine_health", "cs_software_modeling", "core_engineering_cad", "design_3d_industrial", "molbio_compbio", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "Tıp İngilizce (SAY 965) • Tıp Türkçe / %30 İng. (1.586) • Diş Hekimliği • Eczacılık",
+      "Bilgisayar Müh. İng. (15.957) • Yapay Zekâ ve Veri Müh. İng. (23.269)",
+      "Hukuk %30 İng. (EA 2.941) • Psikoloji (5.478) • İktisat / İşletme / İç Mimarlık"
+    ],
+    "requiredExams": [
+      "YKS SAY / EA / SÖZ / DİL (TYT + AYT) + OBP",
+      "HÜ YDYO İngilizce Muafiyet Sınavı (65+) / TOEFL iBT / PTE / CAE (YDS ve IELTS kabul edilmez)"
+    ],
+    "deadlineNote": "L12 Haziran YKS",
+    "sourceNote": "Resmî hacettepe.edu.tr + YÖK Atlas (2026) + QS 2026 (#571 genel, #308 Life Sci & Medicine) doğrulandı.",
+    "rules": {
+      "requiresYks": true,
+      "minGpa": 84
+    },
+    "advantages": [
+      "QS 2026 Life Sciences & Medicine #308 (Tıp, Eczacılık, Hemşirelik ve Biyolojik Bilimlerde Türkiye 1.'si).",
+      "9 alanda güçlü devlet üniversitesi (€0 harç); Hukuk (%30 İng.) ve Tıp (İng./TR) amiral gemisi programları."
+    ],
+    "risks": [
+      "IELTS Academic ve YDS hazırlık muafiyetinde kabul edilmez; TOEFL iBT / PTE / HÜ YDYO gerekir.",
+      "Merkezi AP muafiyet tablosu yoktur (kayıt sonrası ilk 5 iş gününde bölüm komisyonuna başvuru)."
+    ],
+    "bridgeActions": [
+      "Tıp/Diş/CS için AYT Fen ve Geometri eksiğini kapatın; Hukuk/Psikoloji için EA dengesini kurun.",
+      "İngilizce veya %30 İngilizce programlar için TOEFL iBT (ETS: 8812) veya HÜ YDYO muafiyetine hazırlanın."
+    ]
+  },
+  {
+    "id": "comm_tr_cerrahpasa",
+    "dossierId": "tr_cerrahpasa",
+    "region": "TR",
+    "country": "Türkiye",
+    "university": "İstanbul Üniversitesi-Cerrahpaşa",
+    "program": "Cerrahpaşa Tıp İng. (728) / Tıp TR (2.067) / Diş (24.508) / Mühendislik",
+    "qsRankLabel": "QS Med #351–400",
+    "qsRankNumeric": 375,
+    "title": "İÜ-Cerrahpaşa — Cerrahpaşa Tıp İng./TR, Diş, Eczacılık, Veteriner & Mühendislik",
+    "degreeDuration": "4–6 Yıl • Devlet (İng. / %30 İng. / TR)",
+    "tuitionBand": "free",
+    "tuitionLabel": "€0 (Devlet Üniversitesi — T.C. vatandaşları ücretsiz)",
+    "instructionLanguage": "TR",
+    "relevantTrackIds": ["medicine_health", "core_engineering_cad", "cs_software_modeling", "molbio_compbio"],
+    "examplePrograms": [
+      "Cerrahpaşa Tıp İngilizce (SAY 728) • Cerrahpaşa Tıp Türkçe (2.067)",
+      "Diş Hekimliği İng. (24.508) • Eczacılık İng. (39.662) • Veteriner (60.301)",
+      "Elektrik-Elektronik %30 İng. (42.633) • Endüstri (45.099) • Makine (50.131) • CS (52.074)"
+    ],
+    "requiredExams": [
+      "YKS SAY / EA / SÖZ / DİL (TYT + AYT) + OBP",
+      "İÜC YDYO Yeterlilik (70+) / YDS 70 / TOEFL iBT 84 / PTE 71 (devlet üni. merkezi şartı)"
+    ],
+    "deadlineNote": "L12 Haziran YKS",
+    "sourceNote": "Resmî iuc.edu.tr + YÖK Atlas (2026) + QS Subject (Medicine #351–400, Nursing #151–225) doğrulandı.",
+    "rules": {
+      "requiresYks": true,
+      "minGpa": 84
+    },
+    "advantages": [
+      "Türkiye'nin en köklü tıp ekollerinden Cerrahpaşa Tıp (İng. 728, TR 2.067) — €0 devlet üniversitesi.",
+      "Sağlık bilimlerinde (Tıp, Diş, Eczacılık, Veteriner, Hemşirelik) ve İstanbul içi mühendislikte geniş seçenek."
+    ],
+    "risks": [
+      "Hukuk, Ekonomi/İşletme, Mimarlık, Psikoloji, MBG ve lisans Biyomedikal Müh. programları bulunmaz.",
+      "Merkezi AP kredi/muafiyet tablosu yoktur; İngilizce lise mezuniyeti muafiyet sağlamaz."
+    ],
+    "bridgeActions": [
+      "Tıp hedefinde AYT Fen/Matematik + OBP'yi zirvede tutun; mühendislik ve diş/eczacılık için SAY odaklanın.",
+      "İngilizce/%30 İngilizce programlar için İÜC YDYO (70+), YDS/e-YDS (70) veya TOEFL iBT (84) hazırlığı yapın."
+    ]
   }
 ]
