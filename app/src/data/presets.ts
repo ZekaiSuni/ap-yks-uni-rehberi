@@ -176,11 +176,11 @@ export const PRESET_SCENARIOS: PresetScenario[] = [
     id: 'preset_tr_yks_obp',
     name: 'Türkiye YKS Sayısal & OBP Koruyucu',
     badge: 'SAY • Sıfır AYT Açığı',
-    subtitle: 'L11: Edeb.&Tek. + M3 + Fizik 2 + Biyoloji 2 | L12: Modern Roman + Resim + M4 Geometri + Kimya YKS + Fizik YKS',
+    subtitle: 'L11: Edeb.&Tek. + M3 + Fizik 2 + Biyoloji 2 | L12: Modern Roman + Seramik + M4 Geometri + Kimya YKS + Fizik YKS',
     plan: {
       l11MainIds: ['eng_edebiyat_tek', 'math_m3', 'sci_fizik2', 'sci_bio2'],
       l11GroupIds: ['grp_l11_mat_uyg'],
-      l12MainIds: ['eng_modern_roman', 'art_resim', 'math_m4', 'sci_kimya_yks', 'sci_fizik_yks'],
+      l12MainIds: ['eng_modern_roman', 'art_seramik', 'math_m4', 'sci_kimya_yks', 'sci_fizik_yks'],
       l12GroupIds: [],
     },
   },

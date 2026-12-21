@@ -8,7 +8,7 @@ import {
   StudentGrade,
   StudentProfile,
 } from '../types/domain';
-import { RK_COURSES } from '../data/courseCatalog';
+import { COURSE_CATALOG } from '../data/courseCatalog';
 import { PROFILE_TEMPLATES } from '../data/presets';
 
 interface Step1ProfileProps {
@@ -24,12 +24,12 @@ export const Step1Profile: React.FC<Step1ProfileProps> = ({
   onApplyTemplate,
   onNext,
 }) => {
-  const l10Options = RK_COURSES.filter((c) => c.grades.includes('L10'));
+  const l10Options = COURSE_CATALOG.filter((c) => c.grades.includes('L10'));
 
   const update = <K extends keyof StudentProfile>(key: K, value: StudentProfile[K]) => {
     const next = { ...profile, [key]: value };
     if (key === 'l10MainElectiveId') {
-      const course = RK_COURSES.find((c) => c.id === value);
+      const course = COURSE_CATALOG.find((c) => c.id === value);
       next.artCompletedInL10 = Boolean(course?.fulfillsArtReq);
     }
     onChange(next);

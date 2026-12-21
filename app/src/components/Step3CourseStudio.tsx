@@ -21,7 +21,7 @@ import {
   StudentProfile,
   ValidationIssue,
 } from '../types/domain';
-import { MEB_GROUP_COURSES, RK_COURSES, RK_COURSES_BY_ID } from '../data/courseCatalog';
+import { MEB_GROUP_COURSES, COURSE_CATALOG, COURSES_BY_ID } from '../data/courseCatalog';
 import { PRESET_SCENARIOS } from '../data/presets';
 import {
   applySingleCourseSwap,
@@ -106,7 +106,7 @@ export const Step3CourseStudio: React.FC<Step3CourseStudioProps> = ({
 
   const gradeCourses = useMemo(() => {
     const q = searchTerm.trim().toLowerCase();
-    return RK_COURSES.filter((c) => c.grades.includes(editingGrade))
+    return COURSE_CATALOG.filter((c) => c.grades.includes(editingGrade))
       .filter((c) => {
         if (q) {
           return (
@@ -294,7 +294,7 @@ export const Step3CourseStudio: React.FC<Step3CourseStudioProps> = ({
         <div className="slot-row">
           {Array.from({ length: Math.max(maxSlots, selectedIds.length) }).map((_, idx) => {
             const cid = selectedIds[idx];
-            const course = cid ? RK_COURSES_BY_ID[cid] : null;
+            const course = cid ? COURSES_BY_ID[cid] : null;
             const isOverflow = idx >= maxSlots;
             return (
               <div

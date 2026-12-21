@@ -4,7 +4,7 @@ import {
   PathwayEvaluation,
   StudentProfile,
 } from '../types/domain';
-import { RK_COURSES_BY_ID } from '../data/courseCatalog';
+import { COURSES_BY_ID } from '../data/courseCatalog';
 import { PATHWAYS } from '../data/pathways';
 import { COMMUNITY_PATHWAYS } from '../data/communityPathways.generated';
 
@@ -14,9 +14,9 @@ export function buildEvaluationContext(
   profile: StudentProfile,
   plan: CoursePlan
 ): EvaluationContext {
-  const l10Course = RK_COURSES_BY_ID[profile.l10MainElectiveId];
-  const l11Courses = plan.l11MainIds.map((id) => RK_COURSES_BY_ID[id]).filter(Boolean);
-  const l12Courses = plan.l12MainIds.map((id) => RK_COURSES_BY_ID[id]).filter(Boolean);
+  const l10Course = COURSES_BY_ID[profile.l10MainElectiveId];
+  const l11Courses = plan.l11MainIds.map((id) => COURSES_BY_ID[id]).filter(Boolean);
+  const l12Courses = plan.l12MainIds.map((id) => COURSES_BY_ID[id]).filter(Boolean);
 
   // L10 çekirdek AP sınavları (AP Seminer kesinlikle çekirdek AP sayılmaz!)
   const l10CoreApIds: string[] = [];

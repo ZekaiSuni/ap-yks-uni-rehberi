@@ -1,17 +1,17 @@
 import { CoursePlan, StudentProfile, ValidationIssue } from '../types/domain';
-import { MEB_GROUP_BY_ID, RK_COURSES_BY_ID } from '../data/courseCatalog';
+import { MEB_GROUP_BY_ID, COURSES_BY_ID } from '../data/courseCatalog';
 
 /**
  * Örnek 2027-2028 Lise Seçmeli Ders Kural Motoru (Saf fonksiyon, yan etkisiz)
- * Kaynak: RK_DERS_KATALOGU_2027-2028_TURKCE.pdf & 2027-2028_Secmeli_Dersler_-TR.pdf
+ * Kaynak: Referans 2027-2028 Ders Kataloğu & Seçmeli Dersler Çizelgesi
  */
 export function validateCoursePlan(
   profile: StudentProfile,
   plan: CoursePlan
 ): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
-  const l11Courses = plan.l11MainIds.map((id) => RK_COURSES_BY_ID[id]).filter(Boolean);
-  const l12Courses = plan.l12MainIds.map((id) => RK_COURSES_BY_ID[id]).filter(Boolean);
+  const l11Courses = plan.l11MainIds.map((id) => COURSES_BY_ID[id]).filter(Boolean);
+  const l12Courses = plan.l12MainIds.map((id) => COURSES_BY_ID[id]).filter(Boolean);
 
   // 1. Slot Sayıları (L11 = 4, L12 = 5)
   if (l11Courses.length > 4) {
@@ -79,7 +79,7 @@ export function validateCoursePlan(
   const l10Id = profile.l10MainElectiveId;
   for (const id of plan.l11MainIds) {
     if (id === l10Id) {
-      const c = RK_COURSES_BY_ID[id];
+      const c = COURSES_BY_ID[id];
       issues.push({
         id: `dup_l10_l11_${id}`,
         severity: 'error',
@@ -89,7 +89,7 @@ export function validateCoursePlan(
       });
     }
     if (plan.l12MainIds.includes(id)) {
-      const c = RK_COURSES_BY_ID[id];
+      const c = COURSES_BY_ID[id];
       issues.push({
         id: `dup_l11_l12_${id}`,
         severity: 'error',
@@ -101,7 +101,7 @@ export function validateCoursePlan(
   }
   for (const id of plan.l12MainIds) {
     if (id === l10Id) {
-      const c = RK_COURSES_BY_ID[id];
+      const c = COURSES_BY_ID[id];
       issues.push({
         id: `dup_l10_l12_${id}`,
         severity: 'error',
@@ -128,7 +128,7 @@ export function validateCoursePlan(
   }
 
   // 5. Mezuniyet Sanat Zorunluluğu (L10 + L11 + L12)
-  const l10Course = RK_COURSES_BY_ID[l10Id];
+  const l10Course = COURSES_BY_ID[l10Id];
   const artCompleted =
     profile.artCompletedInL10 ||
     Boolean(l10Course?.fulfillsArtReq) ||

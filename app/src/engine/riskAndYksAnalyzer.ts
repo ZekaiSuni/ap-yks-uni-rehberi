@@ -9,7 +9,7 @@ import {
   YksGapItem,
   YksScoreType,
 } from '../types/domain';
-import { RK_COURSES_BY_ID } from '../data/courseCatalog';
+import { COURSES_BY_ID } from '../data/courseCatalog';
 import { TRACKS } from '../data/tracks';
 
 function getWorkloadLabel(score: number): WorkloadAnalysis['l11Level'] {
@@ -24,8 +24,8 @@ export function analyzeWorkloadAndGpa(
   plan: CoursePlan,
   ctx: EvaluationContext
 ): WorkloadAnalysis {
-  const l11Courses = plan.l11MainIds.map((id) => RK_COURSES_BY_ID[id]).filter(Boolean);
-  const l12Courses = plan.l12MainIds.map((id) => RK_COURSES_BY_ID[id]).filter(Boolean);
+  const l11Courses = plan.l11MainIds.map((id) => COURSES_BY_ID[id]).filter(Boolean);
+  const l12Courses = plan.l12MainIds.map((id) => COURSES_BY_ID[id]).filter(Boolean);
 
   const l11Score = l11Courses.reduce((s, c) => s + c.workloadScore, 0);
   const l12RawScore = l12Courses.reduce((s, c) => s + c.workloadScore, 0);
@@ -109,7 +109,7 @@ export function getActiveYksTypes(profile: StudentProfile): Set<YksScoreType> {
 export function analyzeYksGaps(profile: StudentProfile, plan: CoursePlan): YksGapItem[] {
   const allIds = new Set([profile.l10MainElectiveId, ...plan.l11MainIds, ...plan.l12MainIds]);
   const namesOf = (ids: string[]) =>
-    ids.filter((id) => allIds.has(id)).map((id) => RK_COURSES_BY_ID[id]?.name ?? id);
+    ids.filter((id) => allIds.has(id)).map((id) => COURSES_BY_ID[id]?.name ?? id);
   const activeTypes = getActiveYksTypes(profile);
   const items: YksGapItem[] = [];
 
@@ -279,13 +279,13 @@ export function buildTwoYearTimeline(
   evaluations: PathwayEvaluation[]
 ): TimelineItem[] {
   const items: TimelineItem[] = [];
-  const l10Course = RK_COURSES_BY_ID[profile.l10MainElectiveId];
+  const l10Course = COURSES_BY_ID[profile.l10MainElectiveId];
   const l11Aps = plan.l11MainIds
-    .map((id) => RK_COURSES_BY_ID[id])
+    .map((id) => COURSES_BY_ID[id])
     .filter((c): c is Course => Boolean(c && c.apExams.length > 0))
     .flatMap((c) => c.apExams);
   const l12Aps = plan.l12MainIds
-    .map((id) => RK_COURSES_BY_ID[id])
+    .map((id) => COURSES_BY_ID[id])
     .filter((c): c is Course => Boolean(c && c.apExams.length > 0))
     .flatMap((c) => c.apExams);
 
@@ -427,12 +427,12 @@ export function getCourseFallbacks(plan: CoursePlan): Array<{
 }> {
   const result: Array<{ grade: 'L11' | 'L12'; course: Course; fallbacks: Course[] }> = [];
   for (const id of plan.l11MainIds) {
-    const course = RK_COURSES_BY_ID[id];
+    const course = COURSES_BY_ID[id];
     if (!course) continue;
     result.push({
       grade: 'L11',
       course,
-      fallbacks: course.fallbackIds.map((fid) => RK_COURSES_BY_ID[fid]).filter(Boolean),
+      fallbacks: course.fallbackIds.map((fid) => COURSES_BY_ID[fid]).filter(Boolean),
     });
   }
   return result;

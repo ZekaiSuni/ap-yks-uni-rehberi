@@ -6,7 +6,7 @@ import {
   StudentProfile,
   ValidationIssue,
 } from '../types/domain';
-import { RK_COURSES_BY_ID } from '../data/courseCatalog';
+import { COURSES_BY_ID } from '../data/courseCatalog';
 import { evaluateAllPathways } from './pathwayEvaluator';
 import { validateCoursePlan } from './ruleValidator';
 
@@ -114,7 +114,7 @@ export function applySingleCourseSwap(
       ? plan.l11MainIds.map((id) => (id === fromCourseId ? toCourseId : id))
       : plan.l11MainIds.filter((id) => id !== fromCourseId);
     const l11GroupIds = [...plan.l11GroupIds];
-    const targetCourse = toCourseId ? RK_COURSES_BY_ID[toCourseId] : undefined;
+    const targetCourse = toCourseId ? COURSES_BY_ID[toCourseId] : undefined;
     if (targetCourse?.requiresCoReqGroupId && !l11GroupIds.includes(targetCourse.requiresCoReqGroupId)) {
       l11GroupIds.push(targetCourse.requiresCoReqGroupId);
     }
@@ -144,7 +144,7 @@ export function buildPlanSensitivityReport(
     const otherIds = new Set(grade === 'L11' ? plan.l12MainIds : plan.l11MainIds);
 
     for (const cid of ids) {
-      const course = RK_COURSES_BY_ID[cid];
+      const course = COURSES_BY_ID[cid];
       if (!course) continue;
 
       // 1. Ders çıkarılırsa
@@ -157,7 +157,7 @@ export function buildPlanSensitivityReport(
       // 2. En fazla 2 uygun fallback dersiyle tek-ders takası
       const currentSameGrade = new Set(ids);
       const candidateFallbacks = course.fallbackIds
-        .map((fid) => RK_COURSES_BY_ID[fid])
+        .map((fid) => COURSES_BY_ID[fid])
         .filter(
           (fb): fb is NonNullable<typeof fb> =>
             Boolean(fb) &&

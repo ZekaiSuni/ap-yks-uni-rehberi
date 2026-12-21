@@ -1,10 +1,10 @@
 import { Course, MebGroupCourse } from '../types/domain';
 
 /**
- * Özel Amerikan Robert Lisesi 2027-2028 Resmi Ders Kataloğu (Güncelleme: 11.2026)
- * Kaynaklar: RK_DERS_KATALOGU_2027-2028_TURKCE.pdf & 2027-2028_Secmeli_Dersler_-TR.pdf
+ * Örnek 2027-2028 Lise Ders Kataloğu (Güncelleme: 11.2026)
+ * Kaynaklar: Referans 2027-2028 Ders Kataloğu & Seçmeli Dersler Çizelgesi
  */
-export const RK_COURSES: Course[] = [
+export const COURSE_CATALOG: Course[] = [
   // ===================== MATEMATİK =====================
   {
     id: 'math_ap_calc_bc_l11',
@@ -1248,8 +1248,8 @@ export const RK_COURSES: Course[] = [
   },
 ];
 
-export const RK_COURSES_BY_ID: Record<string, Course> = Object.fromEntries(
-  RK_COURSES.map((c) => [c.id, c])
+export const COURSES_BY_ID: Record<string, Course> = Object.fromEntries(
+  COURSE_CATALOG.map((c) => [c.id, c])
 );
 
 export const MEB_GROUP_COURSES: MebGroupCourse[] = [

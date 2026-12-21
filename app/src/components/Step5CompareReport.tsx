@@ -1,7 +1,7 @@
 import React from 'react';
 import { Columns3, Printer, Trash2, ArrowUpRight, CheckCircle2, AlertTriangle, XCircle, Star } from 'lucide-react';
 import { CoursePlan, SavedScenario, StudentProfile } from '../types/domain';
-import { RK_COURSES_BY_ID } from '../data/courseCatalog';
+import { COURSES_BY_ID } from '../data/courseCatalog';
 import { validateCoursePlan } from '../engine/ruleValidator';
 import { evaluateAllPathways } from '../engine/pathwayEvaluator';
 import { analyzeWorkloadAndGpa } from '../engine/riskAndYksAnalyzer';
@@ -54,7 +54,7 @@ export const Step5CompareReport: React.FC<Step5CompareReportProps> = ({
   const activeWorkload = analyzeWorkloadAndGpa(activeProfile, activePlan, activeCtx);
 
   const courseNames = (ids: string[]) =>
-    ids.map((id) => RK_COURSES_BY_ID[id]?.name ?? id).join(' • ');
+    ids.map((id) => COURSES_BY_ID[id]?.name ?? id).join(' • ');
 
   const shortlistEvals = activeEvals.filter((e) => shortlistIds.includes(e.pathway.id));
 
@@ -190,7 +190,7 @@ export const Step5CompareReport: React.FC<Step5CompareReportProps> = ({
             <strong style={{ color: '#0e2240' }}>L11 Seçili Dersler ({activePlan.l11MainIds.length}/4)</strong>
             <ul style={{ margin: '6px 0 0 18px', fontSize: 13 }}>
               {activePlan.l11MainIds.map((id) => (
-                <li key={id}>{RK_COURSES_BY_ID[id]?.name ?? id}</li>
+                <li key={id}>{COURSES_BY_ID[id]?.name ?? id}</li>
               ))}
             </ul>
           </div>
@@ -198,7 +198,7 @@ export const Step5CompareReport: React.FC<Step5CompareReportProps> = ({
             <strong style={{ color: '#0e2240' }}>L12 Planlanan Dersler ({activePlan.l12MainIds.length}/5)</strong>
             <ul style={{ margin: '6px 0 0 18px', fontSize: 13 }}>
               {activePlan.l12MainIds.map((id) => (
-                <li key={id}>{RK_COURSES_BY_ID[id]?.name ?? id}</li>
+                <li key={id}>{COURSES_BY_ID[id]?.name ?? id}</li>
               ))}
             </ul>
           </div>
