@@ -1,0 +1,624 @@
+{
+  "id": "tr_msgsu",
+  "university_name": "Mimar Sinan Güzel Sanatlar Üniversitesi",
+  "country": "Türkiye",
+  "region": "TR",
+  "official_domain": "msgsu.edu.tr",
+  "academic_year_checked": "2026-2027 akademik yılı (2026 YKS merkezi yerleştirme verileri ve 2026-2027 Özel Yetenek Sınavı takvimi/kılavuzu; kontrol tarihi 2026-12-21)",
+  "qs_2026_overall": "Sıralamada yok (QS World University Rankings 2026 genel listesinde yer almamaktadır)",
+  "qs_2026_engineering_or_subject": "UNVERIFIED (QS World University Rankings by Subject 2025/2026 listelerinde Art & Design veya Architecture & Built Environment kategorilerinde MSGSÜ için küresel sıralama kaydı doğrulanamamıştır; ihtisas/sanat odaklı akademik yapı nedeniyle araştırma atıf endeksli genel listelerde yer almamaktadır)",
+  "programs": [
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Mimarlık — Mimarlık Fakültesi",
+      "ucas_or_program_code": "107510092",
+      "degree_type": "Lisans (B.Arch. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1075, program kodu: 107510092; özel yetenek sınavı veya portfolyo şartı yoktur)",
+        "2026 YKS (Devlet, Örgün, İstanbul/Fındıklı): Taban puan 440,54 — Başarı sırası 72.789 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 425,62, başarı sırası 70.004)",
+        "Eğitim dili Türkçedir; zorunlu ortak yabancı dil dersleri için akademik yıl başında muafiyet sınavı uygulanır",
+        "Lise AP skorları YKS yerleştirmesinde puan getirmez; merkezi AP 1. sınıf ders muafiyet tablosu yayımlanmamıştır"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/mimarlik/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Endüstriyel Tasarım — Mimarlık Fakültesi",
+      "ucas_or_program_code": "107590293",
+      "degree_type": "Lisans (B.ID. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107590293; özel yetenek sınavı veya portfolyo yoktur)",
+        "2026 YKS (Devlet, Örgün): Taban puan 429,14 — Başarı sırası 84.409 — Kontenjan 30 (2025 YKS karşılaştırması: taban puan 403,65, başarı sırası 94.456)",
+        "Eğitim dili Türkçedir; AP skorları yerleştirmede geçerli değildir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/endustriyel-tasarim/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "İç Mimarlık — Mimarlık Fakültesi",
+      "ucas_or_program_code": "107510144",
+      "degree_type": "Lisans (B.Int.Arch. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510144; özel yetenek sınavı yoktur)",
+        "2026 YKS (Devlet, Örgün): Taban puan 404,74 — Başarı sırası 111.176 — Kontenjan 34 (2025 YKS karşılaştırması: taban puan 390,99, başarı sırası 110.185)",
+        "Eğitim dili Türkçedir; AP skorları yerleştirmede geçerli değildir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/ic-mimarlik/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Dijital Oyun Tasarımı — İletişim Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (İstanbul'da bir devlet üniversitesinde dijital oyun tasarımı alanında açılan ilk lisans programı; 240 AKTS disiplinlerarası müfredat)",
+        "2026 YKS (Devlet, Örgün): Taban puan 394,65 — Başarı sırası 123.580 — Kontenjan 20 (2025 YKS karşılaştırması: taban puan 378,69, başarı sırası 126.845)",
+        "Eğitim dili Türkçedir; yazılım/oyun motoru, sanat, hikâye anlatımı ve etkileşimli medya bileşenleri içerir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/dijital-oyun-tasarimi/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Şehir ve Bölge Planlama — Mimarlık Fakültesi",
+      "ucas_or_program_code": "107510108",
+      "degree_type": "Lisans (B.Plan. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510108)",
+        "2026 YKS (Devlet, Örgün): Taban puan 364,21 — Başarı sırası 166.715 (2025 YKS karşılaştırması: taban puan 354,46, başarı sırası 165.872)",
+        "Eğitim dili Türkçedir; kontenjan bilgisi için güncel ÖSYM Tablo 4 kontrol edilmelidir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/sehir-ve-bolge-planlama/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Grafik Tasarımı — İletişim Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.F.A. / B.Des. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2026-2027 girişinde TYT + Özel Yetenek Sınavı ile öğrenci alınmıştır: TYT taban puan barajı 300; kontenjan 35 asil + 2 özel/ek kontenjan; Bölüm sınavı 28 Ağustos 2026 (saat 10.00)",
+        "KRİTİK GEÇİŞ UYARISI: YÖK kararı uyarınca 2026-2027 döneminde ertelenen merkezi yerleştirmeye geçişin 2027 YKS yerleştirmelerinden itibaren uygulanacağı MSGSÜ tarafından duyurulmuştur (2027 adaylarının EA/SÖZ puan türü ve kesin kılavuzu ÖSYM'den doğrulaması şarttır)",
+        "Eğitim dili Türkçedir; bölüm Senato ve YÖK onayıyla İletişim Fakültesi bünyesinde yer almaktadır"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/grafik-tasarimi-bolumu/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Çizgi Film ve Animasyon — İletişim Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2026-2027 girişinde TYT + Özel Yetenek Sınavı ile öğrenci alınmıştır: TYT taban puan barajı 300; Bölüm sınavı 28 Ağustos 2026 (saat 10.00, Grafik Tasarımı ile ortak takvim)",
+        "KRİTİK GEÇİŞ UYARISI: YÖK kararı uyarınca 2027 YKS yerleştirmelerinden itibaren merkezi yerleştirmeye geçilmesi duyurulmuştur; kesin kontenjan ve puan türü güncel ÖSYM kılavuzundan kontrol edilmelidir",
+        "Eğitim dili Türkçedir; kesin 2026 kontenjan sayısı bu turda doğrulanamadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/cizgi-film-ve-animasyon/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Resim — Güzel Sanatlar Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.F.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 50x70 cm mühürlü kâğıt, yaklaşık 180 dk gözleme/nesne kompozisyonu çizim sınavı, 40/100 baraj) + 2. Aşama Resim Bölüm Sınavı (2–3 Eylül 2026)",
+        "2026 TYT taban puan barajı: 150 (2025 kılavuzunda TYT taban puan şartı aranmamıştı) — Kontenjan: 40 asil + 2 ek/özel kontenjan",
+        "Eğitim dili Türkçedir; AP skorları özel yetenek yerleştirmesinde puan getirmez"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/resim/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Heykel — Güzel Sanatlar Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.F.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 40/100 baraj) + 2. Aşama Heykel Bölüm Sınavı (1 Eylül 2026, saat 10.00)",
+        "2026 TYT taban puan barajı: 200 — Kontenjan: 10 asil + 2 ek/özel kontenjan",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/heykel/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Seramik ve Cam — Güzel Sanatlar Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.F.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 40/100 baraj) + 2. Aşama Seramik ve Cam Bölüm Sınavı (26 Ağustos 2026, saat 14.00)",
+        "2026 TYT taban puan barajı: 185 (2025 kılavuzunda TYT taban puan şartı aranmamıştı) — Kontenjan: 15 asil + 2 ek/özel kontenjan",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/seramik-ve-cam/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Tekstil ve Moda Tasarımı — Güzel Sanatlar Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.F.A. / B.Des. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 40/100 baraj) + 2. Aşama Tekstil ve Moda Tasarımı Bölüm Sınavı (27 Ağustos 2026, saat 14.00)",
+        "2026 TYT taban puan barajı: 200 — Kontenjan: 20 asil + 2 ek/özel kontenjan",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/tekstil-ve-moda-tasarimi/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Fotoğraf — Güzel Sanatlar Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.F.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Özel Yetenek Sınavı (2 aşamalı, ayrı bölüm barajlı): 1. Aşama Fotoğraf Bölümü Baraj Sınavı (20 Ağustos 2026, saat 14.00) + 2. Aşama Fotoğraf Bölüm Sınavı (31 Ağustos 2026, saat 10.00)",
+        "2026 TYT taban puan barajı: 200 — Kontenjan: 20 asil + 2 ek/özel kontenjan",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/fotograf/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sahne Dekorları ve Kostümü — Güzel Sanatlar Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.F.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 40/100 baraj) + 2. Aşama Sahne Dekoru ve Kostümü Bölüm Sınavı (25 Ağustos 2026, saat 14.00)",
+        "2026 TYT taban puan barajı: 200 (2025 kılavuzunda TYT taban puan şartı aranmamıştı) — Kontenjan: 10 asil + 2 ek/özel kontenjan",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/sahne-dekorlari-ve-kostumu/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Geleneksel Türk Sanatları — Güzel Sanatlar Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 40/100 baraj) + 2. Aşama Geleneksel Türk Sanatları Bölüm Sınavı (24 Ağustos 2026, saat 14.00)",
+        "2026 TYT taban puan barajı: 150 (2025 kılavuzunda TYT taban puan şartı aranmamıştı) — Kontenjan: 30 asil + 2 ek/özel kontenjan",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/geleneksel-turk-sanatlari/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sinema ve Televizyon — Güzel Sanatlar Fakültesi",
+      "ucas_or_program_code": "107510083",
+      "degree_type": "Lisans",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510083; özel yetenek sınavı uygulanmaz)",
+        "2026 YKS (Devlet, Örgün): Taban puan 437,83 — Başarı sırası 2.794 — Kontenjan 20 (2025 YKS karşılaştırması: başarı sırası 5.443)",
+        "Eğitim dili Türkçedir; AP skorları yerleştirmede geçerli değildir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/sinema-televizyon/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sanat Eserleri Konservasyonu ve Restorasyonu — Kültür Varlıklarını Koruma ve Onarım Yüksekokulu",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Özel Yetenek Sınavı (2 aşamalı, ayrı bölüm barajlı): 1. Aşama Bölüm Baraj Sınavı (21 Ağustos 2026, saat 10.00) + 2. Aşama Dosya-Mülakat Sınavı (4 Eylül 2026, saat 10.00)",
+        "2026 TYT taban puan barajı: 200 — Kontenjan: 10 asil + 2 ek/özel kontenjan",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/kultur-varliklarini-koruma-ve-onarim-yuksekokulu-2/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Tarih — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 410,83 — Başarı sırası 9.815 — Kontenjan 30 (2025 YKS karşılaştırması: başarı sırası 9.422)",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/tarih/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sanat Tarihi — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": "107510047",
+      "degree_type": "Lisans (B.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510047)",
+        "2026 YKS (Devlet, Örgün): Taban puan 406,40 — Başarı sırası 11.878 — Kontenjan 30 (2025 YKS karşılaştırması: başarı sırası 11.138)",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/sanat-tarihi/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Türk Dili ve Edebiyatı — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 388,32 — Başarı sırası 24.228 — Kontenjan 30 (2025 YKS karşılaştırması: başarı sırası 24.453)",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/turk-dili-ve-edebiyati-bolumu/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Sosyoloji — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": "107510056",
+      "degree_type": "Lisans (B.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510056)",
+        "2026 YKS (Devlet, Örgün): Taban puan 346,81 — Başarı sırası 157.915 — Kontenjan 40",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/sosyoloji/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Felsefe — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 324,83 — Başarı sırası 236.796 — Kontenjan 35",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/felsefe/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Arkeoloji — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.A. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 319,98 — Başarı sırası 258.274 — Kontenjan 30",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/arkeoloji/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psikoloji (İngilizce) — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.A. / B.Sc. eşdeğeri)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (2026'da ilk kez öğrenci almaya başlayan yeni lisans programı; 2025 alımı yoktur)",
+        "2026 YKS (Devlet, Örgün, %100 İngilizce): Taban puan 390,80 — Başarı sırası 57.464 — Kontenjan 30 (tüm kontenjan doldu)",
+        "1 yıl zorunlu İngilizce Hazırlık eğitimi uygulanır (normal 4 yıllık lisans süresine dâhil değildir). Muafiyet: MSGSÜ İngilizce Yeterlik ve Seviye Tespit Sınavı 70/100+ veya TOEFL iBT 96+ / PTE Akademik 78+ (son 2 yıl, devlet üniversitesi sınav merkezi şartı)"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/psikoloji-bolumu/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "İstatistik — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": "107510029",
+      "degree_type": "Lisans (B.Sc. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510029)",
+        "2026 YKS (Devlet, Örgün): Taban puan 396,87 — Başarı sırası 120.870 — Kontenjan 50 (2025 YKS karşılaştırması: taban puan 384,65, başarı sırası 118.614)",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/istatistik/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Matematik — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": "107510038",
+      "degree_type": "Lisans (B.Sc. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510038)",
+        "2026 YKS (Devlet, Örgün): Taban puan 375,85 — Başarı sırası 148.879 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 365,08, başarı sırası 147.350)",
+        "Eğitim dili Türkçedir"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/matematik/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Fizik — Fen-Edebiyat Fakültesi",
+      "ucas_or_program_code": null,
+      "degree_type": "Lisans (B.Sc. eşdeğeri)",
+      "duration_years": 4,
+      "language": "Türkçe",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+        "2026 YKS (Devlet, Örgün): Taban puan 353,42 — Başarı sırası 184.884 — Kontenjan 30",
+        "Eğitim dili Türkçedir; 2025 yılı karşılaştırmalı sıralama verisi arama indeksinde çelişkili olduğundan yazılmadı (YÖK Atlas canlı kontrolü önerilir)"
+      ],
+      "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/fizik/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "with_YKS_or_special_talent",
+    "requires_yks_placement": true,
+    "requires_foundation_or_studienkolleg": "english_prep_if_psikoloji_english_and_no_waiver",
+    "minimum_gpa_percent": null,
+    "details": "T.C. vatandaşları için MSGSÜ lisans programlarına giriş iki kanalla yürütülür: (1) Merkezi YKS (TYT+AYT) Yerleştirmesi: Mimarlık Fakültesi (Mimarlık, İç Mimarlık, Endüstriyel Tasarım, Şehir ve Bölge Planlama — SAY), İletişim Fakültesi Dijital Oyun Tasarımı (SAY), Güzel Sanatlar Fakültesi Sinema ve Televizyon (SÖZ) ve Fen-Edebiyat Fakültesi (İstatistik/Matematik/Fizik SAY; Psikoloji-İngilizce/Sosyoloji/Felsefe/Arkeoloji EA; Tarih/Sanat Tarihi/Türk Dili ve Edebiyatı SÖZ). (2) MSGSÜ Özel Yetenek Sınavı: TYT taban puan şartını sağlayan adaylar için Güzel Sanatlar Fakültesi diğer bölümleri (Resim, Heykel, Seramik ve Cam, Tekstil ve Moda Tasarımı, Fotoğraf, Sahne Dekorları ve Kostümü, Geleneksel Türk Sanatları), İletişim Fakültesi (Grafik Tasarımı, Çizgi Film ve Animasyon — 2027 YKS'den itibaren merkezi yerleştirme planlı), Kültür Varlıklarını Koruma ve Onarım Yüksekokulu (Sanat Eserleri Konservasyonu ve Restorasyonu) ve İstanbul Devlet Konservatuvarı. Türk MEB lise diploması zorunludur; lise diploması ortalaması OBP üzerinden YKS ve Özel Yetenek yerleştirme puanına (YP) katkı sağlar."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "not_used_for_admission",
+    "min_ap_count": "0 (YKS/Özel Yetenek kabulünde AP zorunlu değildir ve puan getirmez)",
+    "min_ap_scores": "UNVERIFIED",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [
+      "YKS ve Özel Yetenek kabulünde hiçbir AP dersi puan/kontenjan avantajı sağlamaz",
+      "MSGSÜ resmi web sitesinde (msgsu.edu.tr) AP Seminar, AP Research veya diğer AP dersleri için yayımlanmış merkezi bir muafiyet/kredi dönüşüm tablosu bulunmamaktadır"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "MSGSÜ resmi web sitesinde (msgsu.edu.tr) ve Muafiyet ve İntibak İşlemleri Yönergesi kapsamında lise düzeyinde alınan Advanced Placement (AP) skorlarının 1. sınıf ders muafiyetine veya krediye sayılmasına ilişkin yayımlanmış merkezi bir tablo veya yönerge BULUNMAMAKTADIR (UNVERIFIED). MSGSÜ'de muafiyet/intibak işlemleri genel olarak daha önce bir yükseköğretim kurumunda tamamlanan ön lisans/lisans dersleri ile ortak zorunlu yabancı dil/hazırlık muafiyet sınavları üzerinden yürütülür. AP skoru ile ders muafiyeti talebi olan adayların yerleşme sonrası MSGSÜ Öğrenci İşleri Daire Başkanlığı ve ilgili bölüm başkanlığından yazılı görüş alması gerekir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "T.C. vatandaşları için YKS veya MSGSÜ Özel Yetenek Sınavı yerleştirmesinde SAT/ACT geçerli değildir. Uluslararası/yabancı uyruklu öğrenci kontenjanlarına ilişkin sınavlar ayrı mevzuata tabidir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "YKS (TYT + AYT) — ÖSYM Merkezi Yerleştirme",
+        "modules_or_topics": "SAY (Mimarlık, Endüstriyel Tasarım, İç Mimarlık, Şehir ve Bölge Planlama, Dijital Oyun Tasarımı, İstatistik, Matematik, Fizik); EA (Psikoloji-İngilizce, Sosyoloji, Felsefe, Arkeoloji); SÖZ (Sinema ve Televizyon, Tarih, Sanat Tarihi, Türk Dili ve Edebiyatı)",
+        "test_dates": "Her yıl Haziran ayında ÖSYM takviminde uygulanır; tercih dönemi Temmuz sonu – Ağustos başı",
+        "applies_to_programs": "Merkezi YKS ile öğrenci alan Mimarlık, Fen-Edebiyat, Dijital Oyun Tasarımı ve Sinema ve Televizyon programları"
+      },
+      {
+        "exam_name": "MSGSÜ Özel Yetenek Sınavı (GSF / İletişim / KVKYO — 2 Aşamalı)",
+        "modules_or_topics": "2026 TYT Barajları: Resim ve Geleneksel Türk Sanatları 150; Seramik ve Cam 185; Heykel, Tekstil ve Moda Tasarımı, Fotoğraf, Sahne Dekorları ve Kostümü, Sanat Eserleri Konservasyonu ve Restorasyonu 200; Grafik Tasarımı ve Çizgi Film ve Animasyon 300 (engelli adaylarda ilgili kılavuza göre genellikle 100 TYT). 1. Aşama: Ortak Baraj Sınavı (Resim, Heykel, Seramik ve Cam, Tekstil ve Moda Tasarımı, Geleneksel Türk Sanatları, Sahne Dekorları ve Kostümü; 50x70 cm mühürlü kâğıt, yaklaşık 180 dk gözleme/nesne kompozisyonu çizim sınavı, 100 üzerinden en az 40 baraj puanı). Fotoğraf ve Sanat Eserleri Konservasyonu ve Restorasyonu kendi ayrı bölüm baraj sınavlarını uygular. 2. Aşama: Bölüm yerleştirme/uygulama sınavları (Sanat Eserleri Konservasyonu ve Restorasyonu için dosya-mülakat). MSGSÜ geçmiş kılavuzlarında kullanılan Yerleştirme Puanı (YP) formülü: aynı alan YP = (0,55 × ÖYSP × 5) + (0,12 × OBP) + (0,45 × TYT-P) + (0,06 × OBP); diğer alanlar YP = (0,55 × ÖYSP × 5) + (0,12 × OBP) + (0,45 × TYT-P).",
+        "test_dates": "2026-2027 dönemi gerçekleşen takvim: Çevrim içi ön kayıt 27–31 Temmuz 2026 (mazeretli 3 Ağustos); Ortak Baraj 18–19 Ağustos; Fotoğraf Baraj 20 Ağustos; KVKYO Baraj 21 Ağustos; Bölüm sınavları 24 Ağustos – 4 Eylül 2026",
+        "applies_to_programs": "Resim, Heykel, Seramik ve Cam, Tekstil ve Moda Tasarımı, Geleneksel Türk Sanatları, Sahne Dekorları ve Kostümü, Fotoğraf, Sanat Eserleri Konservasyonu ve Restorasyonu; 2026'da Grafik Tasarımı ve Çizgi Film ve Animasyon (2027 YKS'den itibaren merkezi yerleştirme planlı)"
+      },
+      {
+        "exam_name": "İstanbul Devlet Konservatuvarı Özel Yetenek Sınavları",
+        "modules_or_topics": "Program bazlı performans/işitme/oyunculuk sınavları (kılavuzlarda Müzik ve Bale programlarının çoğunda TYT 150, Müzoloji TYT 185, Tiyatro TYT 230 barajı)",
+        "test_dates": "Her yıl yaz döneminde Konservatuvar sınav kılavuzunda ilan edilir",
+        "applies_to_programs": "İstanbul Devlet Konservatuvarı lisans programları"
+      },
+      {
+        "exam_name": "MSGSÜ İngilizce Yeterlik ve Seviye Tespit Sınavı / Ortak Zorunlu Yabancı Dil Muafiyet Sınavı",
+        "modules_or_topics": "Yabancı Diller Yüksekokulu tarafından yürütülür. Psikoloji (İngilizce) için hazırlık muafiyet barajı 70/100; Türkçe lisans programları içinse müfredattaki ortak zorunlu yabancı dil derslerinden muafiyet sınavı yapılır",
+        "test_dates": "Akademik yıl başında (genellikle Eylül)",
+        "applies_to_programs": "Psikoloji (İngilizce) zorunlu hazırlık muafiyeti; diğer Türkçe programlarda ortak zorunlu yabancı dil dersi muafiyeti"
+      }
+    ],
+    "interview_required": "YKS merkezi yerleştirme programlarında mülakat yoktur. Özel yetenek kanadında yalnızca belirli bölümlerde (ör. Sanat Eserleri Konservasyonu ve Restorasyonu 2. aşama dosya-mülakat ve Konservatuvar programları) mülakat/uygulama değerlendirmesi yapılır."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "MSGSÜ lisans programlarının büyük çoğunluğu %100 Türkçedir. İstisna olan %100 İngilizce Psikoloji lisans programı için 1 yıl zorunlu İngilizce Hazırlık eğitimi uygulanır; muafiyet için MSGSÜ İngilizce Yeterlik Sınavı'ndan en az 70/100 veya TOEFL iBT en az 96 ya da PTE Akademik en az 78 puan alınması gerekir. Uluslararası sınav sonuçları son 2 yıl içinde ve Türkiye'de devlet üniversitelerinde bulunan sınav merkezlerinden alınmış olmalıdır (IELTS resmi muafiyet tablosunda listelenmemektedir / UNVERIFIED). Muafiyet belgeleri yeterlik sınavından 1 hafta önce dilekçeyle Yabancı Diller Yüksekokulu'na teslim edilmelidir.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "MSGSÜ'deki Mimarlık, Güzel Sanatlar, İletişim ve Psikoloji dışındaki Fen-Edebiyat lisans programları %100 Türkçedir. T.C. vatandaşlarının Türk MEB lise diploması yeterlidir.",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak MSGSÜ İngilizce Hazırlık (Psikoloji-İngilizce) veya ortak zorunlu yabancı dil ders muafiyeti sağlamaz; aday MSGSÜ yeterlik sınavına girmeli veya geçerli TOEFL iBT (96+) / PTE Akademik (78+) belgesini sunmalıdır."
+  },
+  "application_process": {
+    "portal": "Merkezi programlar: ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) ve kesin kayıt için e-Devlet / MSGSÜ Öğrenci İşleri. Özel Yetenek programları: MSGSÜ Başvuru Otomasyonu (basvuru.msgsu.edu.tr).",
+    "deadlines": [
+      {
+        "round": "YKS Sınav Başvurusu",
+        "date": "Genellikle Şubat – Mart (ÖSYM yıllık takvimine göre)",
+        "note": "Özel yetenek adayları için TYT zorunludur; merkezi yerleştirme adayları için TYT + ilgili AYT oturumu zorunludur"
+      },
+      {
+        "round": "Özel Yetenek Ön Kayıt (MSGSÜ Başvuru Otomasyonu)",
+        "date": "27 – 31 Temmuz 2026 (mazeretli belge eksikliği 3 Ağustos 2026)",
+        "note": "Çevrim içi ön kayıt basvuru.msgsu.edu.tr üzerinden yapılır; sonraki yıllarda Temmuz sonu – Ağustos başı takip edilmelidir"
+      },
+      {
+        "round": "YKS Merkezi Tercih Dönemi",
+        "date": "Temmuz sonu – Ağustos başı",
+        "note": "Mimarlık Fakültesi, Fen-Edebiyat, Dijital Oyun Tasarımı ve Sinema ve Televizyon (2027'den itibaren Grafik Tasarımı ve Çizgi Film-Animasyon dahil)"
+      },
+      {
+        "round": "Özel Yetenek Sınav Takvimi (1. ve 2. Aşama)",
+        "date": "18 Ağustos – 4 Eylül 2026",
+        "note": "Baraj sınavları 18–21 Ağustos; bölüm sınavları 24 Ağustos – 4 Eylül; sonuçlar Eylül başında ilan edilir"
+      },
+      {
+        "round": "Kesin Kayıt ve Yabancı Dil Muafiyet Başvurusu",
+        "date": "Ağustos sonu – Eylül ayı",
+        "note": "TOEFL iBT / PTE Akademik muafiyet dilekçesi, yeterlik sınavı tarihinden 1 hafta önce Yabancı Diller Yüksekokulu'na teslim edilmelidir"
+      }
+    ],
+    "reference_letters_count": "0 (YKS ve GSF Özel Yetenek sınavlarında tavsiye mektubu istenmez)",
+    "essays_or_personal_statement": "Yok (YKS ve standart GSF çizim sınavlarında niyet mektubu/essay istenmez)",
+    "portfolio_or_maker_supplement": "GSF ortak barajlı bölümlerde portfolyo ön elemesi yerine yerinde 50x70 cm çizim/uygulama sınavı uygulanır. Kültür Varlıklarını Koruma ve Onarım Yüksekokulu Sanat Eserleri Konservasyonu ve Restorasyonu bölümü 2. aşamada dosya-mülakat uygular.",
+    "required_documents_checklist": [
+      "ÖSYM YKS Sonuç / TYT Puan Belgesi (ve merkezi programlarda YKS Yerleştirme Belgesi — ais.osym.gov.tr / e-Devlet)",
+      "Lise Diploması aslı veya e-Devlet mezuniyet belgesi",
+      "T.C. Kimlik Kartı bilgileri (e-Devlet e-kayıt veya yüz yüze kesin kayıt için)",
+      "Askerlik durum belgesi (ilgili yaş ve cinsiyetteki adaylar için e-Devlet)",
+      "Özel Yetenek adayları için: basvuru.msgsu.edu.tr çevrim içi ön kayıt çıktısı, sınav giriş belgesi ve kılavuzda belirtilen vesikalık fotoğraf/kimlik şartları",
+      "Sanat Eserleri Konservasyonu ve Restorasyonu 2. aşama adayları için: Kılavuz formatına uygun portfolyo/dosya",
+      "Psikoloji (İngilizce) hazırlık muafiyeti talep ediliyorsa: TOEFL iBT (96+) veya PTE Akademik (78+) resmi sonuç belgesi ve dilekçe (son 2 yıl, devlet üniversitesi sınav merkezi şartı)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; uluslararası/YÖS harçları ayrıdır)",
+    "annual_tuition_eu": "0 TRY (T.C. vatandaşları için normal 8 yarıyıl ücretsizdir. Normal süreyi aşan T.C. vatandaşı öğrenciler için 2025-2026 yıllık katkı payı örnekleri: İstanbul Devlet Konservatuvarı 3.644 TL, Mimarlık Fakültesi 2.400 TL, Güzel Sanatlar Fakültesi 1.950 TL, Fen-Edebiyat/İletişim Fakültesi 1.760 TL, KVKYO 1.180 TL. Yabancı uyruklu/kendi imkânlarıyla okuyan öğrenciler Cumhurbaşkanlığı Kararı kapsamındaki cari hizmet maliyeti öğrenim ücretini Güz/Bahar 2 taksitte öder; kesin yıllık uluslararası tablo harc@msgsu.edu.tr / ÖİDB tarafından belirlenir)",
+    "estimated_annual_living_cost": "UNVERIFIED (İstanbul merkez kampüslerinde — Fındıklı, Beşiktaş, Bomonti — barınma ağırlıklı olarak KYK yurtları veya özel yurt/ev seçenekleriyle sağlanır; kampüs yemekhanesi Akıllı Kart sistemiyle çalışır — akillikart.msgsu.edu.tr. 2026-2027 kesin yıllık toplam yaşam maliyeti doğrulanmamıştır)",
+    "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "MSGSÜ Başarı Bursu ve İhtiyaç Bursu (Burs Koordinatörlüğü)",
+        "coverage": "Başarı bursu (yüksek GANO'lu öğrencilere nakdi destek), 9 aylık İhtiyaç Bursu ve dönem içi tek seferlik Özel İhtiyaç Bursu",
+        "criteria": "Akademik başarı (GANO sıralaması) veya belgelenmiş mali ihtiyaç",
+        "deadline": "Akademik takvimde ilan edilen başvuru döneminde basvuru.msgsu.edu.tr üzerinden çevrim içi"
+      },
+      {
+        "name": "MSGSÜ Yurt Bursu, Yemek Bursu ve Ayni Destek",
+        "coverage": "Mevcut kontenjanlar dâhilinde 1 akademik yıl yurt bursu, üniversite yemekhanelerinde karşılıksız öğle yemeği bursu ve kırtasiye/kitap/giysi ayni desteği",
+        "criteria": "İhtiyaç değerlendirmesi ve kontenjan sıralaması",
+        "deadline": "Akademik yıl başında Burs Koordinatörlüğü duyurularına göre"
+      },
+      {
+        "name": "Sanayi-i Nefise Vakfı ve Dış Kurum/Vakıf Bursları (TEV, KYK vb.)",
+        "coverage": "Bağış/vakıf kaynaklı aylık öğrenim bursları ile KYK karşılıksız burs/kredi",
+        "criteria": "İlgili vakfın veya kamu kurumunun (GSB/KYK) yıllık mevzuatı ve başarı/ihtiyaç koşulları",
+        "deadline": "MSGSÜ Burs Koordinatörlüğü duyuruları ve KYK için Ekim–Kasım e-Devlet takvimi"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "MSGSÜ'de Çift Anadal (ÇAP) ve Yandal olanakları bulunur: ÇAP için genel standart en az 3.00/4.00 GANO, tüm dersleri başarmış olma ve ilgili bazı fakültelerde sınıf içi ilk %20 başarı dilimi şartıdır (yetenek sınavlı bölümlerde ayrıca yetenek/mülakat değerlendirmesi aranabilir). Sanat, mimarlık, tasarım ve sinema alanlarında yüksek lisans ve sanatta yeterlik programları güçlüdür.",
+  "fit_by_field": {
+    "cs_software": "MSGSÜ'de Bilgisayar Bilimi veya Yazılım Mühendisliği lisans programı YOKTUR. Yazılım ve etkileşimli medya kesişimine en yakın seçenek İletişim Fakültesi altındaki Dijital Oyun Tasarımı (SAY, 2026: 123.580) ile Fen-Edebiyat İstatistik/Matematik bölümleridir.",
+    "core_engineering": "MSGSÜ'de Mühendislik Fakültesi ve çekirdek mühendislik (Makine, Elektrik-Elektronik, Havacılık, Endüstri, Malzeme vb.) lisans programları YOKTUR.",
+    "design_3d_modeling": "MSGSÜ'nün amiral gemisi alanlarından biridir: Mimarlık Fakültesi bünyesinde Mimarlık (SAY, 2026: 72.789), Endüstriyel Tasarım (SAY, 2026: 84.409), İç Mimarlık (SAY, 2026: 111.176) ve Şehir ve Bölge Planlama (SAY, 2026: 166.715) portfolyosuz/yetenek sınavsız merkezi YKS ile alır. Ayrıca İletişim Fakültesi'nde Dijital Oyun Tasarımı (SAY, 2026: 123.580) 3B ve oyun tasarımı odağıyla öne çıkar.",
+    "biomedical_bioeng": "MSGSÜ'de Biyomedikal Mühendisliği veya Biyomühendislik lisans programı YOKTUR.",
+    "molecular_compbio": "Moleküler Biyoloji/Genetik veya Kimya/Biyoloji lisans programı yoktur. Fen-Edebiyat Fakültesi bünyesinde temel sayısal bilimler olarak İstatistik (SAY, 2026: 120.870), Matematik (SAY, 2026: 148.879) ve Fizik (SAY, 2026: 184.884) lisans programları yer alır.",
+    "medicine_health": "MSGSÜ'de Tıp, Diş Hekimliği, Eczacılık veya Sağlık Bilimleri lisans programı YOKTUR.",
+    "econ_business_finance": "MSGSÜ'de Ekonomi, İşletme, Finans veya İİBF lisans programı YOKTUR.",
+    "law_ir_politics": "MSGSÜ'de Hukuk, Siyaset Bilimi veya Uluslararası İlişkiler lisans programı YOKTUR.",
+    "psychology_cogsci": "Fen-Edebiyat Fakültesi altında 2026'da ilk kez öğrenci alan Psikoloji (%100 İngilizce, EA, 2026: 57.464, kont. 30) yeni lisans programı mevcuttur (1 yıl zorunlu İngilizce hazırlık içerir). Bilişsel Bilim/Sinirbilim bağımsız lisans programı yoktur.",
+    "humanities_arts_media": "Türkiye'nin en köklü sanat ve tasarım akademisi (1882): YKS ile Sinema ve Televizyon (SÖZ, 2026: 2.794), Tarih (SÖZ, 2026: 9.815), Sanat Tarihi (SÖZ, 2026: 11.878), Türk Dili ve Edebiyatı (SÖZ, 2026: 24.228), Sosyoloji (EA, 157.915), Felsefe (EA, 236.796) ve Arkeoloji (EA, 258.274); Özel Yetenek Sınavı ile Resim, Heykel, Seramik ve Cam, Tekstil ve Moda Tasarımı, Fotoğraf, Sahne Dekorları ve Kostümü, Geleneksel Türk Sanatları, Sanat Eserleri Konservasyonu ve Restorasyonu ile (2026'da Özel Yetenek, 2027'den itibaren merkezi yerleştirme planlı) Grafik Tasarımı ve Çizgi Film ve Animasyon. Ayrıca İstanbul Devlet Konservatuvarı (Müzik, Bale, Tiyatro, Müzoloji; TYT 150–230 özel yetenek) mevcuttur."
+  },
+  "general_notes": {
+    "advantages": [
+      "Türkiye'nin 1882 kuruluşlu en köklü güzel sanatlar, mimarlık ve tasarım ihtisas devlet üniversitesi (İstanbul Fındıklı/Beşiktaş/Bomonti yerleşkeleri, İstanbul Resim ve Heykel Müzesi bağı)",
+      "T.C. vatandaşları için örgün lisans eğitim ücreti 0 TRY",
+      "Mimarlık, İç Mimarlık, Endüstriyel Tasarım, Şehir ve Bölge Planlama, Dijital Oyun Tasarımı ve Sinema-TV gibi yüksek talep gören programlara özel yetenek sınavsız/portfolyosuz doğrudan YKS ile erişim",
+      "Sinema ve Televizyon (SÖZ 2.794), Tarih (9.815) ve Sanat Tarihi (11.878) gibi sözel alanlarda Türkiye'nin en yüksek tercih edilen programlarından biri",
+      "2026'da yeni açılan %100 İngilizce Psikoloji lisans programı ile sosyal bilimler portföyünün genişlemesi",
+      "Resim, Heykel, Grafik, Tekstil, Fotoğraf ve Konservatuvar ekseninde güçlü atölye ve usta-çırak eğitim geleneği; Sanayi-i Nefise Vakfı ve MSGSÜ Burs Koordinatörlüğü destekleri"
+    ],
+    "risks_and_traps": [
+      "KRİTİK MEVZUAT DEĞİŞİKLİĞİ: İletişim Fakültesi Grafik Tasarımı ile Çizgi Film ve Animasyon bölümlerinde 2026'da ertelenen merkezi YKS yerleştirmesine geçişin 2027 YKS'den itibaren uygulanması planlanmaktadır; adaylar sınav türünü ve puan türünü (EA/SÖZ) mutlaka güncel ÖSYM kılavuzundan doğrulamalıdır",
+      "Özel yetenek sınavı takvimleri çok sıkışıktır (2026 ön kayıt yalnız 5 gün: 27–31 Temmuz; sınavlar 18 Ağustos – 4 Eylül) ve TYT barajları yıllara göre değişebilmektedir (2025'te baraj yokken 2026'da Resim/GTS için 150, Seramik ve Cam için 185 uygulanmıştır)",
+      "AP skorları ve İngilizce eğitim veren özel Türk lisesi mezuniyeti ne YKS/Özel Yetenek kabulünde ne de Psikoloji (İngilizce) hazırlık muafiyetinde doğrudan geçerlidir; IELTS resmi muafiyet tablosunda doğrulanmamıştır (TOEFL iBT 96+ / PTE 78+ devlet üniversitesi merkez şartıyla)",
+      "MSGSÜ genel ve alan QS 2026 listelerinde yer almamaktadır; yurt dışı yüksek lisans hedefleyen öğrencilerin portfolyo, İngilizce yeterlik ve proje çıktısını kendi inisiyatifiyle güçlendirmesi gerekir",
+      "Mühendislik, CS, Tıp, Hukuk ve Ekonomi/İşletme lisans programları üniversitede bulunmamaktadır"
+    ],
+    "rk_l11_l12_course_advice": "MSGSÜ hedefleyen bir aday için L11–L12 planlaması seçilen kabul kanalına göre netleştirilmelidir: (1) Merkezi YKS Sayısal (Mimarlık, İç Mimarlık, Endüstriyel Tasarım, Şehir ve Bölge Planlama, Dijital Oyun Tasarımı, İstatistik/Matematik/Fizik): AYT Matematik ve Fen omurgası önceliklidir; yurt dışı tasarım/mimarlık seçeneğini de açık tutan adaylar AP Calculus AB/BC, AP Physics veya AP 2-D/3-D Art and Design ile portfolyo üretebilir. (2) Merkezi YKS Sözel/EA (Sinema ve TV, Tarih, Sanat Tarihi, TDE, Psikoloji-İngilizce): Sinema ve TV için SÖZ sıralaması çok rekabetçidir (2026: 2.794); Psikoloji-İngilizce için EA sıralaması (2026: 57.464) ve yüksek İngilizce yeterlik (TOEFL iBT 96+ / PTE 78+ veya MSGSÜ Yeterlik 70+) hazırlanmalıdır. (3) Özel Yetenek (GSF/KVKYO/Konservatuvar): TYT barajlarını (bölümüne göre 150–300; ayrıca YP hesabında TYT ve OBP ağırlığı nedeniyle yüksek TYT her zaman avantajdır) güvenceye alırken 50x70 cm gözleme dayalı karakalem/desen pratiği ve 2027'den itibaren Grafik/Animasyon için merkezi yerleştirme ihtimaline karşı YKS AYT hazırlığı paralel yürütülmelidir."
+  },
+  "verification_gaps": [
+    "MSGSÜ resmi web sitesinde (msgsu.edu.tr) merkezi bir AP 1. sınıf ders muafiyeti / kredi dönüşüm tablosu bulunamadı; AP Calculus AB ve AP Seminar/Research politikaları UNVERIFIED bırakıldı",
+    "2026-2027 Özel Yetenek Sınavı Kılavuzu PDF'inin tam metnindeki güncel ÖYP/YP katsayı formülü tekil PDF'ten birebir okunamadı (MSGSÜ geçmiş kılavuzundaki 0,55×ÖYSP×5 + 0,12×OBP + 0,45×TYT-P (+ alan ek 0,06×OBP) formülü referans olarak belirtildi); 2027 döngüsünde güncel kılavuzdan teyit edilmelidir",
+    "Grafik Tasarımı ve Çizgi Film ve Animasyon bölümlerinin 2027 YKS'den itibaren merkezi yerleştirme puan türü (EA/SÖZ) ve kontenjanı 2027 ÖSYM kılavuzu yayımlanmadığından henüz kesinleşmemiştir; Çizgi Film ve Animasyon 2026 kontenjan sayısı doğrulanamadı",
+    "Fizik bölümünün 2025 YKS sıralaması arama indeksinde çelişkili göründüğünden (141.088 vs 2026 184.884) ve Sosyoloji/Felsefe/Arkeoloji 2025 sıralamaları 2026 değerleriyle tekrarlandığından bu bölümler için yalnız 2026 YKS verisi yazıldı; 9 haneli eksik ÖSYM program kodları için canlı YÖK Atlas/ÖSYM Tablo 4 kontrolü önerilir",
+    "Yabancı Diller Yüksekokulu muafiyet sayfasında IELTS eşdeğerliği doğrulanamadı (yalnız MSGSÜ Yeterlik 70+, TOEFL iBT 96+, PTE Akademik 78+ doğrulandı)",
+    "2026-2027 uluslararası öğrenci cari hizmet maliyeti yıllık öğrenim ücreti tarifesi ve MSGSÜ öğrencileri için kesin yıllık yaşam/yurt maliyeti rakamları tekil resmi PDF'ten doğrulanamadı"
+  ],
+  "source_urls": [
+    "https://msgsu.edu.tr/",
+    "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/",
+    "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/mimarlik/",
+    "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/ic-mimarlik/",
+    "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/endustriyel-tasarim/",
+    "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/sehir-ve-bolge-planlama/",
+    "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/",
+    "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/resim/",
+    "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/heykel/",
+    "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/seramik-ve-cam/",
+    "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/tekstil-ve-moda-tasarimi/",
+    "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/fotograf/",
+    "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/sahne-dekorlari-ve-kostumu/",
+    "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/geleneksel-turk-sanatlari/",
+    "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/sinema-televizyon/",
+    "https://msgsu.edu.tr/akademik/iletisim-fakultesi/",
+    "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/grafik-tasarimi-bolumu/",
+    "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/cizgi-film-ve-animasyon/",
+    "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/dijital-oyun-tasarimi/",
+    "https://msgsu.edu.tr/akademik/kultur-varliklarini-koruma-ve-onarim-yuksekokulu-2/",
+    "https://msgsu.edu.tr/akademik/istanbul-devlet-konservatuvari/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/psikoloji-bolumu/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/sanat-tarihi/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/sosyoloji/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/tarih/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/turk-dili-ve-edebiyati-bolumu/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/matematik/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/fizik/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/istatistik/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/felsefe/",
+    "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/arkeoloji/",
+    "https://msgsu.edu.tr/akademik/yabanci-diller-yuksekokulu/",
+    "https://msgsu.edu.tr/universite/daire-baskanliklari/ogrenci-isleri-daire-baskanligi/",
+    "https://msgsu.edu.tr/universite/koordinatorlukler/burs-koordinatorlugu/",
+    "https://msgsu.edu.tr/universite/yonetmelik-ve-yonergeler/",
+    "https://msgsu.edu.tr/ogrenci/kayit/",
+    "https://msgsu.edu.tr/ogrenci/kampuste-yasam/beslenme/",
+    "https://msgsu.edu.tr/wp-content/uploads/2026/09/Ogrenci-Rehberi-4-Eylul_compressed.pdf",
+    "https://basvuru.msgsu.edu.tr/",
+    "https://akillikart.msgsu.edu.tr/",
+    "https://yokatlas.yok.gov.tr/",
+    "https://www.osym.gov.tr/"
+  ],
+  "verified_date": "2026-12-21"
+}

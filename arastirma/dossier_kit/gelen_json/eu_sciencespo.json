@@ -1,0 +1,575 @@
+{
+  "id": "eu_sciencespo",
+  "university_name": "Sciences Po Paris",
+  "country": "Fransa",
+  "region": "EU",
+  "official_domain": "sciencespo.fr",
+  "academic_year_checked": "2027-2028 akademik yılı (Eylül 2027 girişi; resmî ücretler 17 Aralık 2026 tarihinde, uluslararası başvuru kapanışı 16 Eylül 2026 tarihinde yayımlanmış; Émile Boutmy 2027 son tarihleri canlı resmî sayfadan doğrulandı; kontrol tarihi: 2026-12-21)",
+  "qs_2026_overall": "#=367 (topuniversities.com QS World University Rankings 2026, genel puan: 40.5 — bilgi notu: sonraki QS 2027 tablosunda #=354, puan: 41.5)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (topuniversities.com): Politics (Politics & International Studies) #3 dünya (Harvard #1 ve Oxford #2'nin hemen ardından). Sosyoloji, Sosyal Politika, Hukuk, Ekonomi ve Tarih için tekil 2026 sıra numaraları doğrudan sciencespo.fr / topuniversities.com tabloları açılarak doğrulanamadı (UNVERIFIED — verification_gaps).",
+  "programs": [
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor of Arts (BA) — Le Havre Campus (Asia-Pacific Minor)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA (Grade de Licence)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / en az 180 ECTS / tam İngilizce (Le Havre kampüsü resmî sayfası ve BA sayfası doğrulaması)",
+        "1. yıl ortak sosyal bilimler çekirdeği (hukuk, ekonomi, tarih, siyaset bilimi, sosyoloji, politik beşeri bilimler) + Asya-Pasifik coğrafi yan dalı",
+        "2. yıl iki ana dal seçimi: Blok 1 (Economics, Political Science–Comparative Politics veya Political Theory) + Blok 2 (Law, History veya Sociology)",
+        "3. yıl zorunlu uluslararası hareketlilik (445–480 partner üniversiteden biri; Sciences Po genel sayfalarında her iki rakam da geçmektedir)"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/le-havre/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor of Arts (BA) — Menton Campus (Mediterranean and Middle East Minor)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA (Grade de Licence)",
+      "duration_years": 3,
+      "language": "İngilizce veya Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / en az 180 ECTS; Akdeniz ve Orta Doğu coğrafi yan dalı İngilizce veya Fransızca track olarak sunulur",
+        "1. yıl ortak çekirdek + 2. yıl iki ana dal (Blok 1 + Blok 2) + 3. yıl zorunlu yurt dışı",
+        "Civic Learning Programme (1. yıl yazında 140 saat sivil staj, 2. yılda 50 saat proje + Capstone Project) zorunludur"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/menton/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor of Arts (BA) — Reims Campus (North America Minor)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA (Grade de Licence)",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / en az 180 ECTS / Kuzey Amerika coğrafi yan dalı İngilizce yürütülür (BA resmî sayfası doğrulaması)",
+        "1. yıl ortak çekirdek + 2. yıl iki ana dal (Blok 1 + Blok 2) + 3. yıl zorunlu uluslararası hareketlilik",
+        "Not: Reims kampüsü aynı zamanda en büyük bölgesel kampüslerden biridir ve çok sayıda uluslararası çift diploma barındırır"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/reims/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor of Arts (BA) — Reims Campus (Africa Minor)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA (Grade de Licence)",
+      "duration_years": 3,
+      "language": "Fransızca ve İngilizce (çift dilli)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / en az 180 ECTS / Afrika coğrafi yan dalı Fransızca ve İngilizce (bilingual) sunulur",
+        "1. yıl ortak çekirdek + 2. yıl iki ana dal (Blok 1 + Blok 2) + 3. yıl zorunlu uluslararası hareketlilik"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/reims/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor of Arts (BA) — Dijon Campus (European Union, Central and Eastern Europe Minor)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA (Grade de Licence)",
+      "duration_years": 3,
+      "language": "Fransızca (1. dönem İngilizce opsiyonu mevcut)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / en az 180 ECTS; AB, Orta ve Doğu Avrupa coğrafi yan dalı",
+        "Öğretim dili Fransızca; 1. yarıyılda İngilizce ders alma seçeneği vardır (resmî BA sayfası doğrulaması)",
+        "Dijon'da Urban School ortaklı 'Cities and Regions' sertifikası seçeneği sunulur"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/dijon/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor of Arts (BA) — Nancy Campus (European Union, Franco-German Partnership Minor)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA (Grade de Licence)",
+      "duration_years": 3,
+      "language": "Fransızca (1. dönem İngilizce opsiyonu mevcut)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / en az 180 ECTS; AB ve Fransız-Alman ortaklığı coğrafi yan dalı",
+        "Öğretim dili Fransızca; 1. yarıyılda İngilizce ders alma seçeneği vardır (resmî BA sayfası doğrulaması)"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/nancy/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor of Arts (BA) — Poitiers Campus (Latin America and the Caribbean Minor)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA (Grade de Licence)",
+      "duration_years": 3,
+      "language": "Fransızca (1. dönem İngilizce opsiyonu mevcut)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / en az 180 ECTS; Latin Amerika ve Karayipler coğrafi yan dalı",
+        "Öğretim dili Fransızca; 1. yarıyılda İngilizce ders alma seçeneği vardır (resmî BA sayfası doğrulaması)"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/poitiers/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Bachelor of Arts (BA) — Paris Campus (General Programme)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA (Grade de Licence)",
+      "duration_years": 3,
+      "language": "Fransızca ağırlıklı (bazı dersler İngilizce)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "3 yıl / en az 180 ECTS; coğrafi yan dal içermeyen genel sosyal bilimler programı",
+        "BA sayfasında Fransızca; Paris kampüsü sayfasında 'ağırlıklı Fransızca, bazı dersler İngilizce' olarak tanımlanır",
+        "Güçlü Fransızca yeterliliği gerektirir"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/paris/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Dual Bachelor's Degree: Sciences Po & Columbia University",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Reims, Menton, Le Havre veya Poitiers) + 2 yıl Columbia University (New York, ABD)",
+        "Uluslararası çift diploma: harçlar o yıl eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça çift diplomalarda geçerli değildir",
+        "Başvuru partner üniversite / özel çift diploma prosedürü üzerinden yapılır (tarihler ve ek dil eşikleri partner portalından teyit edilmelidir)"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/columbia-university/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Dual Bachelor's Degree: Sciences Po & University of California, Berkeley (UC Berkeley)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Reims, Menton veya Le Havre) + 2 yıl UC Berkeley (ABD)",
+        "Sciences Po'da genel sosyal bilimler, UC Berkeley'de seçilen ana dal",
+        "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-california-berkeley/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Dual Bachelor's Degree: Sciences Po & University College London (UCL)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA",
+      "duration_years": 4,
+      "language": "İngilizce, Fransızca veya her ikisi",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Dijon, Nancy, Poitiers veya Menton) + 2 yıl UCL (Londra, Birleşik Krallık)",
+        "UCL'de 6 ana dal seçeneği: Economics, History, International Relations, Law, Philosophy, Political Science",
+        "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-college-london/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Dual Bachelor's Degree: Sciences Po & University of British Columbia (UBC)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Reims, Menton veya Le Havre) + 2 yıl UBC (Vancouver, Kanada)",
+        "UBC'de 5 ana dal seçeneği: Geography, Economics, History, Political Science veya Sociology",
+        "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-british-columbia-ubc/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Dual Bachelor's Degree: Sciences Po & National University of Singapore (NUS)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Reims, Menton veya Le Havre) + 2 yıl NUS (Singapur)",
+        "NUS'ta 4 ana dal seçeneği: Economics, Political Science, Sociology veya History",
+        "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir",
+        "Partner resmî sayfası: https://nuscollege.nus.edu.sg/academics/double-degrees-program/nus-sciences-po/"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Dual Bachelor's Degree: Sciences Po & University of Hong Kong (HKU)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA / BSocSc / BB&E",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Reims, Menton veya Le Havre) + 2 yıl HKU (Hong Kong)",
+        "HKU'da 3 lisans seçeneği: Bachelor of Arts, Bachelor of Social Sciences veya Bachelor of Business and Economics",
+        "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir",
+        "Partner resmî sayfası: https://admissions.hku.hk/programmes/university-collaborative-programmes/hku-sciences-po-dual-degree-programme"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Dual Bachelor's Degree: Sciences Po & Keio University",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA (Economics)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Le Havre kampüsü) + 2 yıl Keio University (Tokyo, Japonya)",
+        "Sciences Po'da sosyal bilimler; Keio'da Economics, Japonca ve Japon kültürü",
+        "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir",
+        "Partner resmî sayfası: https://www.keio.ac.jp/en/econ/global/double-degree/sciences-po/"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Dual Bachelor's Degree: Sciences Po & University of Sydney",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA / Bachelor of Economics",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Reims, Menton veya Le Havre) + 2 yıl University of Sydney (Avustralya)",
+        "University of Sydney'de Bachelor of Arts veya Bachelor of Economics seçeneği",
+        "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir",
+        "Partner resmî sayfası: https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics-dual-degree-sciences-po-france0.html"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Dual Bachelor's Degree: Sciences Po & LUISS Guido Carli",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA",
+      "duration_years": 4,
+      "language": "İngilizce, Fransızca veya her ikisi",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Dijon, Nancy, Menton veya Reims) + 2 yıl LUISS (Roma, İtalya)",
+        "LUISS'te 2 lisans seçeneği: Bachelor in Political Science veya Bachelor in Politics, Philosophy and Economics (PPE)",
+        "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir",
+        "Partner resmî sayfası: https://www.luiss.it/it/international-programs/double-degrees/sciencesPo"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Dual Bachelor's Degree: Sciences Po & Freie Universität Berlin",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA",
+      "duration_years": 4,
+      "language": "Üç dilli (Almanca, İngilizce, Fransızca)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Nancy kampüsü) + 2 yıl Freie Universität Berlin (Almanya)",
+        "Sciences Po'da sosyal bilimler, FU Berlin'de siyaset bilimi",
+        "Üç dilli program: Almanca, İngilizce ve Fransızca yeterlilik gerektirir",
+        "Partner resmî sayfası: https://www.osa.fu-berlin.de/sciences_sociales/start/start/index.html"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Dual Bachelor's Degree: Sciences Po & FGV EAESP (Brezilya)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA / BBA",
+      "duration_years": 4,
+      "language": "Üç dilli (Fransızca, İngilizce, Portekizce)",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Sciences Po (Poitiers kampüsü) + 2 yıl FGV EAESP (São Paulo, Brezilya)",
+        "FGV EAESP'te Public Administration veya Business Administration seçeneği",
+        "Üç dilli program: Fransızca, İngilizce ve Portekizce"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/fgv-eaesp/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Dual Bachelor's Degree: Politics, Economics & Management (Sciences Po & ESCP Business School)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual Bachelor",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "4 yıl / en az 180 ECTS / tam İngilizce (ESCP çift diploma sayfası doğrulaması)",
+        "2 yıl Sciences Po Reims kampüsü + 3. yıl Londra + 4. yıl ESCP Avrupa kampüslerinden biri (Berlin, Madrid, Londra, Paris veya Torino)",
+        "Sciences Po'da sosyal bilimler; ESCP'de yönetim, finans, strateji, veri ve nicel yöntemler"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/escp-business-school/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Dual Degree: Social Sciences & Literary Humanities (Sciences Po & Sorbonne Université — Faculté des Lettres)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Paris (Sciences Po Paris kampüsü + Sorbonne Université edebiyat/felsefe/tarih) + 1 yıl yurt dışı değişim",
+        "Fransızca yeterlilik gerektirir; ulusal çift diploma kapsamında başvuru Sciences Po veya partner üniversite üzerinden yapılır"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/sorbonne-universite-lettres/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Dual Degree: Applied Mathematics & Social Sciences (Sciences Po & Université Paris 1 Panthéon-Sorbonne)",
+      "ucas_or_program_code": null,
+      "degree_type": "Dual BA / Licence",
+      "duration_years": 3,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "2 yıl Paris + 1 yıl yurt dışı değişim; Fransızca eğitim",
+        "Paris 1'de uygulamalı matematik (cebir, analiz, olasılık ve istatistik) ve bilgisayar bilimi dersleri + Sciences Po sosyal bilimleri",
+        "Uyarı: Saf bilgisayar/yazılım mühendisliği diploması değildir; güçlü matematik altyapısı ve Fransızca gerekir"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/universite-pantheon-sorbonne-paris-1/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BASc 'Algorithms and Decisions' — Social Sciences & Mathematics (Sciences Po & Université Paris Cité)",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor of Arts and Sciences (BASc)",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "4 yıl / en az 180 ECTS / Fransızca (resmî BASc sayfası doğrulaması); 1–2. ve 4. yıl Paris, 3. yıl yurt dışı",
+        "Université Paris Cité (UFR Mathématiques) matematik dersleri + Sciences Po sosyal bilimleri; 'Algoritmalar ve Kararlar' teması",
+        "Uyarı: Saf CS/Yazılım Mühendisliği değildir; Fransızca eğitim ve ileri lise matematiği beklenir"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/ufr-mathematics-universite-paris/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BASc 'Politics of Life and Identities' — Social Sciences & Life Sciences (Sciences Po & Université Paris Cité)",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor of Arts and Sciences (BASc)",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "4 yıl / en az 180 ECTS / Fransızca; 1–2. ve 4. yıl Paris, 3. yıl yurt dışı",
+        "Université Paris Cité (UFR Sciences du vivant) yaşam bilimleri + Sciences Po sosyal bilimleri",
+        "Uyarı: Tıp veya biyomühendislik diploması değildir; disiplinlerarası yaşam bilimleri ve politika odaklıdır"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/ufr-life-sciences-universite-paris/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BASc 'Politics of the Earth' — Social Sciences & Earth Sciences (Sciences Po & IPGP)",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor of Arts and Sciences (BASc)",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "4 yıl; 1–2. ve 4. yıl Paris (Sciences Po + Institut de Physique du Globe de Paris), 3. yıl yurt dışı",
+        "Yer bilimleri + sosyal bilimler disiplinlerarası lisans programı (Fransızca)"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/institut-physique-globe-paris/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BASc 'Environment, Society and Sustainability' — Social Sciences & Life Sciences (Sciences Po & URCA)",
+      "ucas_or_program_code": null,
+      "degree_type": "Bachelor of Arts and Sciences (BASc)",
+      "duration_years": 4,
+      "language": "Fransızca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "4 yıl; 1–2. ve 4. yıl Reims (Sciences Po Reims kampüsü + Université de Reims Champagne-Ardenne), 3. yıl yurt dışı",
+        "Çevre ve yaşam bilimleri + sosyal bilimler disiplinlerarası lisans programı (Fransızca)"
+      ],
+      "official_program_url": "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/university-reims-champagne-ardenne/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "yes",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "no",
+    "minimum_gpa_percent": null,
+    "details": "Yabancı bir lise diplomasına (ör. 12 yıllık Türk MEB Lise Diploması) hazırlanan adaylar Parcoursup üzerinden değil, doğrudan Sciences Po uluslararası lisans başvuru portalı üzerinden başvurur. YKS yerleştirme şartı aranmaz. Başvuruya yalnızca lise son sınıfta olan (veya istisnai koşullarla mezuniyetten sonraki 12 ay içinde herhangi bir yükseköğretim kurumuna kayıt yaptırmamış) adaylar uygundur. Asgari GPA eşiği yayımlanmamıştır; transkript ve akademik gelişim bütüncül değerlendirilir. Ülke bazlı Türk diploması ek belge/kural sayfası (sciencespo.fr/admissions/) otomatik erişimde 403 döndüğü için verification_gaps içine eklendi."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "optional_supplement",
+    "min_ap_count": "Zorunlu sabit AP sayısı yayımlanmamış (UNVERIFIED — ülke bazlı admissions sayfası doğrudan okunamadı)",
+    "min_ap_scores": "UNVERIFIED",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [],
+      "psychology_cogsci": [],
+      "humanities_arts_media": []
+    },
+    "excluded_ap_subjects": [],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "Sciences Po lisans kabulünde Türk MEB diploması için zorunlu AP listesi veya 1. sınıf AP ders muafiyeti tablosu yayımlanmamaktadır. İngilizce eğitim veren özel Türk liselerinden başvuran adaylar için ilgili sosyal bilimler, tarih, ekonomi ve matematik AP skorları akademik dosyanın zorluk düzeyini ve hazırlığını destekleyici ek kanıt olarak sunulabilir. Fransızca matematik/fen BASc ve Paris 1 çift diplomalarında ileri matematik/fen altyapısı beklenir."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "Sciences Po uluslararası lisans başvurusunda SAT/ACT zorunlu değildir (yayımlanmış asgari SAT/ACT taban puanı yoktur); uluslararası çift diplomaların partner portallarında (ör. Columbia, UC Berkeley vb.) farklı politikalar uygulanabilir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "Özel yazılı giriş sınavı yok (Dosya + Çevrimiçi Mülakat)",
+        "modules_or_topics": "Uluslararası lisans değerlendirmesi 100 puanlık bütüncül ölçek üzerinde yürütülür (ikincil kaynaklarda bildirilen güncel dağılım: yazılı dosya 50 puan [lise sınavları/tahmini notlar 20 + akademik kayıt ve gelişim 20 + motivasyon/denemeler 10] + çevrimiçi mülakat 50 puan). Resmî sciencespo.fr/college sayfası 'dört ayrı değerlendirme' (four evaluations) ilkesini doğrulamaktadır; ancak exact puan ağırlıkları sciencespo.fr/admissions/ 403 engeli nedeniyle birincil sayfadan teyit edilemedi (UNVERIFIED).",
+        "test_dates": "Yazılı dosya son tesliminden sonra ön elemeyi geçen adaylar çevrimiçi mülakata davet edilir (Eylül 2027 girişi için son uluslararası başvuru: 1 Mart 2027, 23:59 Paris saati; Émile Boutmy için 13 Ocak 2027).",
+        "applies_to_programs": "Sciences Po Undergraduate College BA ve Sciences Po yönetimindeki çift diplomalar"
+      }
+    ],
+    "interview_required": "Evet — ön elemeyi geçen tüm adaylar için zorunlu çevrimiçi (uzaktan) mülakat yapılır. Adayın motivasyonu, sosyal bilimlere ilgisi, güncel olaylara hâkimiyeti, eleştirel düşünme ve sözlü ifade gücü değerlendirilir."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Resmî sciencespo.fr/en/admissions-and-financial-aid/undergraduate-studies/ sayfası İngilizce programlar için 'Master English language' şartını belirtir; ancak lisans uluslararası kabulde sabit bir minimum TOEFL iBT / IELTS / Cambridge puan tablosu doğrudan erişilebilen sayfalarda yayımlanmamıştır (UNVERIFIED). İkincil kaynaklarda C1 hedefi ve mülakat/deneme üzerinden doğrulama vurgulanmaktadır; bazı çift diplomalarda (ör. Columbia) TOEFL 100 / IELTS 7.0 gibi partner eşikleri bulunabilir.",
+    "rc_english_medium_waiver_accepted": "UNVERIFIED",
+    "local_language_requirement": "İngilizce track'lerde (Le Havre, Menton EN, Reims North America) girişte Fransızca şart değildir; ancak kampüste yabancı dil / Fransızca dersleri müfredat içinde alınır. Paris, Dijon, Nancy, Poitiers ve Fransızca BASc/Paris 1/Sorbonne çift diplomalarında güçlü Fransızca yeterliliği gerekir. Freie Universität Berlin çift diplomasında Almanca+İngilizce+Fransızca, FGV EAESP çift diplomasında Fransızca+İngilizce+Portekizce şartı vardır.",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden mezuniyetin tek başına resmî dil testi muafiyeti sağlayıp sağlamadığı sciencespo.fr/admissions/ sayfası 403 döndüğü için kesin doğrulanamadı (UNVERIFIED). Adayların IELTS Academic/TOEFL iBT/Cambridge hazırlığını ve başvuru öncesi resmî dil muafiyeti kurallarını portal üzerinden doğrulaması önerilir."
+  },
+  "application_process": {
+    "portal": "Sciences Po uluslararası lisans başvuru portalı (yabancı lise diploması sahipleri için; Parcoursup yalnızca Fransız Baccalauréat adayları içindir). Partner üniversite yönetimindeki uluslararası çift diplomalarda başvuru ilgili partner portalından yapılır.",
+    "deadlines": [
+      {
+        "round": "Erken/1. Ara Değerlendirme (2027 girişi — ikincil kaynaklarda bildirilen)",
+        "date": "2026-11-04 (UNVERIFIED — birincil admissions sayfası 403)",
+        "note": "Resmî uluslararası haber sayfasında yalnızca nihai kapanış (1 Mart 2027) doğrulanmıştır; ara tur tarihleri portal üzerinden teyit edilmelidir."
+      },
+      {
+        "round": "Émile Boutmy Bursu Son Başvuru Tarihi (yabancı lise adayları)",
+        "date": "2027-01-13",
+        "note": "Resmî boutmy sayfasından doğrulandı; sonuçlar Nisan 2027'de açıklanır. Fransız lisesi (Parcoursup) adayları için: 1 Nisan 2027."
+      },
+      {
+        "round": "Uluslararası Lisans Nihai Son Başvuru (Eylül 2027 girişi)",
+        "date": "2027-03-01 (23:59 Paris saati)",
+        "note": "Resmî sciencespo.fr haber sayfasından (16 Eylül 2026) doğrulandı."
+      }
+    ],
+    "reference_letters_count": "Akademik referans(lar) talep edilir; kesin sayı sciencespo.fr/admissions/ 403 nedeniyle teyit edilemedi (UNVERIFIED).",
+    "essays_or_personal_statement": "Seçilen programın eğitim dilinde kısa yazılı motivasyon / kişisel değerlendirme soruları istenir (kişisel yolculuk ve dünya görüşü, entelektüel gelişim ve kampüs/program tercihi). Kesin güncel karakter sınırları ve 2027 soru metinleri sciencespo.fr/admissions/ üzerinden doğrulanmalıdır (UNVERIFIED). Üçüncü taraf veya yapay zekâ destekli metin üretimine karşı akademik dürüstlük kuralları geçerlidir.",
+    "portfolio_or_maker_supplement": "Gerekli değildir (tasarım/güzel sanatlar stüdyo lisansı yoktur).",
+    "required_documents_checklist": [
+      "Lise transkriptleri (son 3 yılın not dökümleri) ve varsa okul içi sıralama / GPA bilgisi",
+      "Resmî 12 yıllık lise diploması (veya mezuniyet bekleniyorsa dönem notları / tahmini sonuçlar)",
+      "Varsa uluslararası sınav ve AP skor raporları (ek akademik kanıt)",
+      "Akademik öğretmen referans mektupları (portal üzerinden gönderilir)",
+      "Program dilinde yazılmış motivasyon / kişisel yazılı yanıtlar",
+      "Dil yeterlilik belgesi (gerekliyse TOEFL/IELTS/Cambridge veya Fransızca DELF/DALF/TCF)",
+      "Pasaport / kimlik belgesi ve başvuru ücreti ödemesi (muafiyet koşulları hariç)",
+      "Émile Boutmy bursu talep ediliyorsa başvurunun 'Financial information' bölümünde beyan ve istenirse aile gelir/vergi belgeleri"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "€15.090 / yıl (2027-2028 akademik yılı; AB/AEA dışı vergi ikametli aileler için sabit lisans harcı — resmî sciencespo.fr 17 Aralık 2026 güncellemesi). Not: Uluslararası çift diplomalarda harç, o yıl eğitim görülen üniversitenin tarifesi üzerinden o üniversiteye ödenir. 2026-2027 için önceki kararname PDF'i ayrıca mevcuttur.",
+    "annual_tuition_eu": "€0 – €15.090 / yıl (2027-2028 akademik yılı; AB/AEA [AB + Lihtenştayn, Norveç, İzlanda] vergi ikametli aileler için hane gelirine göre kademeli sistem; uyruğa değil ailenin vergi ikametine bakılır. 2024-2025'te AB/Fransa lisans ortalaması €5.740/yıl; öğrencilerin %36'sı €0 harç ödedi.)",
+    "estimated_annual_living_cost": "Paris kampüsü: ortalama kira €885/ay, toplam asgari aylık bütçe €1.235/ay (~€14.820/yıl; yeme-içme, ulaşım, kitap ve sosyal giderler dahil). Bölgesel kampüsler daha ekonomiktir (ör. Reims özel stüdyo €400–€600 + yemek €200–€300 + eğlence €50–€70 + ulaşım €200/yıl; Le Havre CROUS €450 / özel €380–€450; Menton yurt €205–€365 / özel €500–€700; Dijon/Nancy €380–€450; Poitiers €340–€440). Ek zorunlu katkı: CVEC €105/yıl (2025-2026 resmî tutarı).",
+    "visa_blocked_account_or_proof": "Fransa uzun dönem öğrenci vizesi (VLS-TS): 2026-526 sayılı Kararname uyarınca 1 Ağustos 2026'dan itibaren aylık en az €877,50 (~€10.530/yıl) mali yeterlilik belgesi gerekir (önceki €615/ay eşiğinin yerini aldı; Campus France duyuruları — başvuru öncesi güncel SMIC endeksli tutar campusfrance.org / france-visas.gouv.fr üzerinden doğrulanmalıdır).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Émile Boutmy Scholarship (Lisans)",
+        "coverage": "Tam öğrenim ücreti muafiyeti VEYA €9.500 / yıl harç indirimi (3 yıllık lisans boyunca; yıllık harç artışlarına göre güncellenir; 3. yıl yurt dışı değişiminde korunur; Sciences Po'da uygun bir Master'a devam edilirse otomatik yenilenir). Yaşam gideri bursu değildir.",
+        "criteria": "İlk kez başvuran, AB dışı ülke vatandaşı ve hane vergi ikameti AB dışında olan (T.C. vatandaşlarına açık) adaylar. Çifte AB vatandaşlığı olanlar, İsviçre/Norveç adayları, değişim öğrencileri ve özel anlaşma olmadıkça lisans çift diploma adayları uygun değildir. Akademik mükemmellik ve aranan profil ölçütüyle değerlendirilir; başvurunun 'Financial information' bölümünde ayrıca işaretlenmesi zorunludur (otomatik değildir). Kayıt erteleme (deferral) bursu iptal eder.",
+        "deadline": "13 Ocak 2027 (yabancı lise adayları; sonuçlar Nisan 2027). Fransız lisesi (Parcoursup) adayları için: 1 Nisan 2027."
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Sciences Po lisans (BA) mezunlarının büyük çoğunluğu sınavsız/doğrudan Sciences Po'nun 8 lisansüstü okulundaki (PSIA, School of Public Affairs, Law School, School of Management and Impact, Urban School, School of Research, Journalism School vb.) 30+ Master programından birine devam eder; Émile Boutmy bursiyerlerinin bursu uygun Master programlarına geçişte otomatik yenilenir. Not: Hukuk, ekonomi/finans, uluslararası ilişkiler ve kamu politikası için Avrupa'nın en güçlü lisansüstü köprülerinden biridir.",
+  "fit_by_field": {
+    "cs_software": "Sınırlı (Fransızca çift diploma): Bağımsız bir CS veya Yazılım Mühendisliği lisansı YOKTUR. Yalnızca Fransızca eğitim veren Université Paris 1 (Applied Mathematics & Social Sciences — bilgisayar bilimi dersleri içerir) ve Université Paris Cité (BASc 'Algorithms and Decisions') çift diplomaları nicel/algoritmik içerik sunar.",
+    "core_engineering": null,
+    "design_3d_modeling": null,
+    "biomedical_bioeng": null,
+    "molecular_compbio": "Sınırlı (Fransızca BASc): Bağımsız Moleküler Biyoloji/Genetik/Kimya lisansı YOKTUR. Yalnızca Fransızca eğitim veren ve sosyal bilimlerle birleşen 3 BASc çift diploması vardır: Université Paris Cité ('Politics of Life and Identities' — yaşam bilimleri), IPGP ('Politics of the Earth' — yer bilimleri) ve URCA ('Environment, Society and Sustainability' — çevre/yaşam bilimleri).",
+    "medicine_health": null,
+    "econ_business_finance": "Çok güçlü: BA içinde 2. yıl 'Economics' ana dalı mevcuttur; ayrıca İngilizce ESCP Business School (Politics, Economics & Management), Keio (Economics), HKU (Business & Economics), Sydney (Bachelor of Economics), UCL, UBC, NUS ve üç dilli FGV EAESP (Business Administration) çift diplomaları doğrudan bu alana hitap eder.",
+    "law_ir_politics": "Amiral gemisi alan (QS Subject 2026 Politics #3 dünya): Tüm 7 kampüste sunulan BA (2. yıl Comparative Politics, Political Theory, Law ana dalları + coğrafi yan dallar) ve Columbia, UC Berkeley, UCL, UBC, NUS, HKU, LUISS, FU Berlin gibi 11 uluslararası çift diploma doğrudan Siyaset Bilimi, Uluslararası İlişkiler ve Hukuk odaklıdır.",
+    "psychology_cogsci": "Doğrudan bağımsız bir Psikoloji / Sinirbilim / Bilişsel Bilimler lisans programı YOKTUR. Yalnızca sosyal bilimler ve sosyoloji perspektifinden insan davranışı/toplum dersleri alınabilir.",
+    "humanities_arts_media": "Güçlü (tarih, felsefe, politik beşeri bilimler ve edebiyat): BA içinde History, Sociology, Political Humanities ve sanatsal atölyeler yer alır; ayrıca Fransızca Sorbonne Université (Social Sciences & Literary Humanities) çift diploması sunulur. Bağımsız güzel sanatlar veya sinema/medya stüdyo lisansı yoktur."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS Subject 2026 Politics & International Studies alanında dünya #3; Avrupa'nın en seçkin sosyal bilimler ve uluslararası ilişkiler lisans programlarından biri.",
+      "Yabancı lise diplomasıyla doğrudan başvuru: YKS şartı ve sabit AP asgari puan bariyeri yok.",
+      "AB dışı öğrenciler için sabit yıllık €15.090 lisans harcı (2027-2028) İngiltere ve ABD'deki denk kurumlara kıyasla belirgin biçimde daha ekonomiktir; ayrıca T.C. vatandaşları tam muafiyet veya €9.500/yıl indirim sağlayan Émile Boutmy bursuna başvurabilir.",
+      "Le Havre, Menton ve Reims (North America) kampüslerinde tam İngilizce eğitim; ayrıca 11 uluslararası çift diploma (Columbia, UC Berkeley, UCL, UBC, NUS, HKU, Keio, Sydney, LUISS, FU Berlin, FGV EAESP) ve tam İngilizce ESCP Business School çift diploması.",
+      "3. yılda zorunlu uluslararası değişim ve Sciences Po yüksek lisans okullarına güçlü devam köprüsü."
+    ],
+    "risks_and_traps": [
+      "Çevrimiçi mülakat belirleyici ağırlıktadır (dört değerlendirme sütunundan biri; ikincil kaynaklarda toplam puanın yarısı olarak belirtilir). Yalnızca yüksek not ortalaması yeterli değildir.",
+      "Émile Boutmy bursu son başvuru tarihi (13 Ocak 2027) genel uluslararası son başvuru tarihinden (1 Mart 2027) 6,5 hafta ÖNCEDİR ve otomatik değerlendirilmez; başvuruda ayrıca işaretlenmelidir.",
+      "Émile Boutmy bursu özel anlaşma olmadıkça lisans çift diploma programlarında GEÇERLİ DEĞİLDİR ve kayıt erteleme (deferral) hâlinde kaybedilir. Uluslararası çift diplomalarda (Columbia, UC Berkeley, UCL vb.) partner yıllarının harcı çok daha yüksek olabilir.",
+      "Paris kampüsü ağırlıklı Fransızcadır ve aylık yaşam maliyeti (asgari €1.235/ay) bölgesel kampüslere göre çok daha yüksektir.",
+      "Tıp, çekirdek mühendislik, mimarlık/tasarım, biyomühendislik, bağımsız CS ve bağımsız psikoloji lisansı YOKTUR. Matematik/yaşam bilimleri BASc ve Paris 1/Sorbonne çift diplomaları yalnızca Fransızca eğitim verir."
+    ],
+    "rk_l11_l12_course_advice": "İngilizce eğitim veren özel Türk liselerinde L11–L12 planı Sciences Po hedeflenirken sosyal bilimler ve analitik okuma-yazma derinliği üzerine kurulmalıdır. Hukuk/Siyaset/Uİ/Ekonomi ekseninde AP World/European/US History, AP Comparative Government, AP Macroeconomics/Microeconomics, AP English Language/Literature ve ekonomi/nicel çift diploma (ESCP, Keio, Sydney, UBC, Paris 1) hedefleniyorsa AP Calculus BC/AB veya AP Statistics güçlü bir tamamlayıcıdır. AP bu okulda zorunlu bir eleme filtresi değil, dosya derinliği göstergesidir. Fransızca kampüsler (Paris, Dijon, Nancy, Poitiers) veya Fransız BASc çift diplomaları düşünülüyorsa en az B2/C1 Fransızca ve güçlü matematik/fen dersi dengesi gerekir. 10 eşit alan arasında mühendislik, tıp, tasarım veya psikoloji ağırlıklı bir hedef varsa Sciences Po ana hedef değil, yalnızca sosyal bilim yan/alternatif seçeneği olarak değerlendirilmelidir."
+  },
+  "verification_gaps": [
+    "https://www.sciencespo.fr/admissions/en/undergraduate/ altındaki sayfalar otomatik HTTP isteğinde 403 döndüğü için şu ayrıntılar birincil sayfadan kelime kelimesine okunamadı ve UNVERIFIED bırakıldı: (1) Türk MEB lise diploması / AP özel ülke sayfası ve zorunlu AP sayısı/skorları, (2) AP Calculus AB/BC ve AP Seminar/Research değerlendirme statüsü, (3) 100 puanlık ölçekteki kesin alt ağırlıklar (20/20/10/50 dağılımı), (4) 2027 güncel deneme soru metinleri ve karakter sınırları, (5) kesin referans mektubu sayısı, (6) 4 Kasım 2026 erken/ara başvuru tarihi.",
+    "Lisans (Undergraduate College) İngilizce track'leri için sabit minimum TOEFL iBT / IELTS / Cambridge puan eşikleri ve İngilizce eğitim veren özel Türk liseleri mezunlarına dil testi muafiyeti uygulanıp uygulanmadığı resmî sayfadan doğrulanamadı (rc_english_medium_waiver_accepted: 'UNVERIFIED').",
+    "QS World University Rankings by Subject 2026'da Politics (#3) dışındaki alanların (Sosyoloji, Sosyal Politika, Hukuk, Ekonomi, Tarih) kesin tekil sıra numaraları doğrudan sciencespo.fr / topuniversities.com tablolarından okunamadı.",
+    "CVEC tutarı budget-studies sayfasında '2025-2026 için €105/yıl' olarak yer alıyor; 2027-2028 kesin tutarı yayımlanmamış.",
+    "Fransa öğrenci vizesi (VLS-TS) aylık mali yeterlilik tutarı 2026-526 sayılı Kararname kapsamında 1 Ağustos 2026'dan itibaren €877,50/ay olarak güncellenmiş olup sonraki SMIC endekslemeleri için başvuru anında campusfrance.org / france-visas.gouv.fr kontrol edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.sciencespo.fr/college/en/",
+    "https://www.sciencespo.fr/college/en/academics/undergraduate-college-at-a-glance/",
+    "https://www.sciencespo.fr/college/en/academics/bachelor/",
+    "https://www.sciencespo.fr/college/en/academics/bachelor/second-year/",
+    "https://www.sciencespo.fr/college/en/academics/minors/",
+    "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/",
+    "https://www.sciencespo.fr/college/en/admission-procedures/",
+    "https://www.sciencespo.fr/college/en/news/candidates-all-you-need-to-know-about-undergraduate-admissions-through-the-international-admiss/",
+    "https://www.sciencespo.fr/college/en/campus-life/campus/le-havre/",
+    "https://www.sciencespo.fr/college/en/campus-life/campus/menton/",
+    "https://www.sciencespo.fr/college/en/campus-life/campus/reims/",
+    "https://www.sciencespo.fr/college/en/campus-life/campus/dijon/",
+    "https://www.sciencespo.fr/college/en/campus-life/campus/nancy/",
+    "https://www.sciencespo.fr/college/en/campus-life/campus/poitiers/",
+    "https://www.sciencespo.fr/college/en/campus-life/campus/paris/",
+    "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/columbia-university/",
+    "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-california-berkeley/",
+    "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-college-london/",
+    "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-british-columbia-ubc/",
+    "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/fgv-eaesp/",
+    "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/escp-business-school/",
+    "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/sorbonne-universite-lettres/",
+    "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/universite-pantheon-sorbonne-paris-1/",
+    "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/ufr-mathematics-universite-paris/",
+    "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/ufr-life-sciences-universite-paris/",
+    "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/institut-physique-globe-paris/",
+    "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/university-reims-champagne-ardenne/",
+    "https://www.sciencespo.fr/en/admissions-and-financial-aid/undergraduate-studies/",
+    "https://www.sciencespo.fr/en/admissions-and-financial-aid/admissions-at-a-glance/",
+    "https://www.sciencespo.fr/en/admissions-and-financial-aid/tuition-fees/",
+    "https://www.sciencespo.fr/en/admissions-and-financial-aid/scholarships-financial-aid/",
+    "https://www.sciencespo.fr/en/news/how-much-is-tuition-at-sciences-po/",
+    "https://www.sciencespo.fr/en/news/no-barriers-to-education-financial-aid-at-sciences-po/",
+    "https://www.sciencespo.fr/students/en/fees-funding/tuition-fees/",
+    "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/scholarships-non-european-students/",
+    "https://www.sciencespo.fr/students/en/fees-funding/budget-studies/",
+    "https://www.sciencespo.fr/students/en/living/housing/"
+  ],
+  "verified_date": "2026-12-21"
+}

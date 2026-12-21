@@ -15071,6 +15071,1089 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
     "verified_date": "2026-12-21"
   },
   {
+    "id": "eu_sciencespo",
+    "university_name": "Sciences Po Paris",
+    "country": "Fransa",
+    "region": "EU",
+    "official_domain": "sciencespo.fr",
+    "academic_year_checked": "2027-2028 akademik yılı (Eylül 2027 girişi; resmî ücretler 17 Aralık 2026 tarihinde, uluslararası başvuru kapanışı 16 Eylül 2026 tarihinde yayımlanmış; Émile Boutmy 2027 son tarihleri canlı resmî sayfadan doğrulandı; kontrol tarihi: 2026-12-21)",
+    "qs_2026_overall": "#=367 (topuniversities.com QS World University Rankings 2026, genel puan: 40.5 — bilgi notu: sonraki QS 2027 tablosunda #=354, puan: 41.5)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (topuniversities.com): Politics (Politics & International Studies) #3 dünya (Harvard #1 ve Oxford #2'nin hemen ardından). Sosyoloji, Sosyal Politika, Hukuk, Ekonomi ve Tarih için tekil 2026 sıra numaraları doğrudan sciencespo.fr / topuniversities.com tabloları açılarak doğrulanamadı (UNVERIFIED — verification_gaps).",
+    "programs": [
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor of Arts (BA) — Le Havre Campus (Asia-Pacific Minor)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA (Grade de Licence)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / en az 180 ECTS / tam İngilizce (Le Havre kampüsü resmî sayfası ve BA sayfası doğrulaması)",
+          "1. yıl ortak sosyal bilimler çekirdeği (hukuk, ekonomi, tarih, siyaset bilimi, sosyoloji, politik beşeri bilimler) + Asya-Pasifik coğrafi yan dalı",
+          "2. yıl iki ana dal seçimi: Blok 1 (Economics, Political Science–Comparative Politics veya Political Theory) + Blok 2 (Law, History veya Sociology)",
+          "3. yıl zorunlu uluslararası hareketlilik (445–480 partner üniversiteden biri; Sciences Po genel sayfalarında her iki rakam da geçmektedir)"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/le-havre/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor of Arts (BA) — Menton Campus (Mediterranean and Middle East Minor)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA (Grade de Licence)",
+        "duration_years": 3,
+        "language": "İngilizce veya Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / en az 180 ECTS; Akdeniz ve Orta Doğu coğrafi yan dalı İngilizce veya Fransızca track olarak sunulur",
+          "1. yıl ortak çekirdek + 2. yıl iki ana dal (Blok 1 + Blok 2) + 3. yıl zorunlu yurt dışı",
+          "Civic Learning Programme (1. yıl yazında 140 saat sivil staj, 2. yılda 50 saat proje + Capstone Project) zorunludur"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/menton/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor of Arts (BA) — Reims Campus (North America Minor)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA (Grade de Licence)",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / en az 180 ECTS / Kuzey Amerika coğrafi yan dalı İngilizce yürütülür (BA resmî sayfası doğrulaması)",
+          "1. yıl ortak çekirdek + 2. yıl iki ana dal (Blok 1 + Blok 2) + 3. yıl zorunlu uluslararası hareketlilik",
+          "Not: Reims kampüsü aynı zamanda en büyük bölgesel kampüslerden biridir ve çok sayıda uluslararası çift diploma barındırır"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/reims/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor of Arts (BA) — Reims Campus (Africa Minor)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA (Grade de Licence)",
+        "duration_years": 3,
+        "language": "Fransızca ve İngilizce (çift dilli)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / en az 180 ECTS / Afrika coğrafi yan dalı Fransızca ve İngilizce (bilingual) sunulur",
+          "1. yıl ortak çekirdek + 2. yıl iki ana dal (Blok 1 + Blok 2) + 3. yıl zorunlu uluslararası hareketlilik"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/reims/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor of Arts (BA) — Dijon Campus (European Union, Central and Eastern Europe Minor)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA (Grade de Licence)",
+        "duration_years": 3,
+        "language": "Fransızca (1. dönem İngilizce opsiyonu mevcut)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / en az 180 ECTS; AB, Orta ve Doğu Avrupa coğrafi yan dalı",
+          "Öğretim dili Fransızca; 1. yarıyılda İngilizce ders alma seçeneği vardır (resmî BA sayfası doğrulaması)",
+          "Dijon'da Urban School ortaklı 'Cities and Regions' sertifikası seçeneği sunulur"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/dijon/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor of Arts (BA) — Nancy Campus (European Union, Franco-German Partnership Minor)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA (Grade de Licence)",
+        "duration_years": 3,
+        "language": "Fransızca (1. dönem İngilizce opsiyonu mevcut)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / en az 180 ECTS; AB ve Fransız-Alman ortaklığı coğrafi yan dalı",
+          "Öğretim dili Fransızca; 1. yarıyılda İngilizce ders alma seçeneği vardır (resmî BA sayfası doğrulaması)"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/nancy/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor of Arts (BA) — Poitiers Campus (Latin America and the Caribbean Minor)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA (Grade de Licence)",
+        "duration_years": 3,
+        "language": "Fransızca (1. dönem İngilizce opsiyonu mevcut)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / en az 180 ECTS; Latin Amerika ve Karayipler coğrafi yan dalı",
+          "Öğretim dili Fransızca; 1. yarıyılda İngilizce ders alma seçeneği vardır (resmî BA sayfası doğrulaması)"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/poitiers/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Bachelor of Arts (BA) — Paris Campus (General Programme)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA (Grade de Licence)",
+        "duration_years": 3,
+        "language": "Fransızca ağırlıklı (bazı dersler İngilizce)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "3 yıl / en az 180 ECTS; coğrafi yan dal içermeyen genel sosyal bilimler programı",
+          "BA sayfasında Fransızca; Paris kampüsü sayfasında 'ağırlıklı Fransızca, bazı dersler İngilizce' olarak tanımlanır",
+          "Güçlü Fransızca yeterliliği gerektirir"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/campus-life/campus/paris/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Dual Bachelor's Degree: Sciences Po & Columbia University",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Reims, Menton, Le Havre veya Poitiers) + 2 yıl Columbia University (New York, ABD)",
+          "Uluslararası çift diploma: harçlar o yıl eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça çift diplomalarda geçerli değildir",
+          "Başvuru partner üniversite / özel çift diploma prosedürü üzerinden yapılır (tarihler ve ek dil eşikleri partner portalından teyit edilmelidir)"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/columbia-university/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Dual Bachelor's Degree: Sciences Po & University of California, Berkeley (UC Berkeley)",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Reims, Menton veya Le Havre) + 2 yıl UC Berkeley (ABD)",
+          "Sciences Po'da genel sosyal bilimler, UC Berkeley'de seçilen ana dal",
+          "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-california-berkeley/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Dual Bachelor's Degree: Sciences Po & University College London (UCL)",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA",
+        "duration_years": 4,
+        "language": "İngilizce, Fransızca veya her ikisi",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Dijon, Nancy, Poitiers veya Menton) + 2 yıl UCL (Londra, Birleşik Krallık)",
+          "UCL'de 6 ana dal seçeneği: Economics, History, International Relations, Law, Philosophy, Political Science",
+          "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-college-london/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Dual Bachelor's Degree: Sciences Po & University of British Columbia (UBC)",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Reims, Menton veya Le Havre) + 2 yıl UBC (Vancouver, Kanada)",
+          "UBC'de 5 ana dal seçeneği: Geography, Economics, History, Political Science veya Sociology",
+          "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-british-columbia-ubc/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Dual Bachelor's Degree: Sciences Po & National University of Singapore (NUS)",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Reims, Menton veya Le Havre) + 2 yıl NUS (Singapur)",
+          "NUS'ta 4 ana dal seçeneği: Economics, Political Science, Sociology veya History",
+          "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir",
+          "Partner resmî sayfası: https://nuscollege.nus.edu.sg/academics/double-degrees-program/nus-sciences-po/"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Dual Bachelor's Degree: Sciences Po & University of Hong Kong (HKU)",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA / BSocSc / BB&E",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Reims, Menton veya Le Havre) + 2 yıl HKU (Hong Kong)",
+          "HKU'da 3 lisans seçeneği: Bachelor of Arts, Bachelor of Social Sciences veya Bachelor of Business and Economics",
+          "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir",
+          "Partner resmî sayfası: https://admissions.hku.hk/programmes/university-collaborative-programmes/hku-sciences-po-dual-degree-programme"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Dual Bachelor's Degree: Sciences Po & Keio University",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA (Economics)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Le Havre kampüsü) + 2 yıl Keio University (Tokyo, Japonya)",
+          "Sciences Po'da sosyal bilimler; Keio'da Economics, Japonca ve Japon kültürü",
+          "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir",
+          "Partner resmî sayfası: https://www.keio.ac.jp/en/econ/global/double-degree/sciences-po/"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Dual Bachelor's Degree: Sciences Po & University of Sydney",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA / Bachelor of Economics",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Reims, Menton veya Le Havre) + 2 yıl University of Sydney (Avustralya)",
+          "University of Sydney'de Bachelor of Arts veya Bachelor of Economics seçeneği",
+          "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir",
+          "Partner resmî sayfası: https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics-dual-degree-sciences-po-france0.html"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Dual Bachelor's Degree: Sciences Po & LUISS Guido Carli",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA",
+        "duration_years": 4,
+        "language": "İngilizce, Fransızca veya her ikisi",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Dijon, Nancy, Menton veya Reims) + 2 yıl LUISS (Roma, İtalya)",
+          "LUISS'te 2 lisans seçeneği: Bachelor in Political Science veya Bachelor in Politics, Philosophy and Economics (PPE)",
+          "Harçlar eğitim görülen kuruma ödenir; Émile Boutmy bursu özel anlaşma olmadıkça geçerli değildir",
+          "Partner resmî sayfası: https://www.luiss.it/it/international-programs/double-degrees/sciencesPo"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Dual Bachelor's Degree: Sciences Po & Freie Universität Berlin",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA",
+        "duration_years": 4,
+        "language": "Üç dilli (Almanca, İngilizce, Fransızca)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Nancy kampüsü) + 2 yıl Freie Universität Berlin (Almanya)",
+          "Sciences Po'da sosyal bilimler, FU Berlin'de siyaset bilimi",
+          "Üç dilli program: Almanca, İngilizce ve Fransızca yeterlilik gerektirir",
+          "Partner resmî sayfası: https://www.osa.fu-berlin.de/sciences_sociales/start/start/index.html"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Dual Bachelor's Degree: Sciences Po & FGV EAESP (Brezilya)",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA / BBA",
+        "duration_years": 4,
+        "language": "Üç dilli (Fransızca, İngilizce, Portekizce)",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Sciences Po (Poitiers kampüsü) + 2 yıl FGV EAESP (São Paulo, Brezilya)",
+          "FGV EAESP'te Public Administration veya Business Administration seçeneği",
+          "Üç dilli program: Fransızca, İngilizce ve Portekizce"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/fgv-eaesp/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Dual Bachelor's Degree: Politics, Economics & Management (Sciences Po & ESCP Business School)",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual Bachelor",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "4 yıl / en az 180 ECTS / tam İngilizce (ESCP çift diploma sayfası doğrulaması)",
+          "2 yıl Sciences Po Reims kampüsü + 3. yıl Londra + 4. yıl ESCP Avrupa kampüslerinden biri (Berlin, Madrid, Londra, Paris veya Torino)",
+          "Sciences Po'da sosyal bilimler; ESCP'de yönetim, finans, strateji, veri ve nicel yöntemler"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/escp-business-school/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Dual Degree: Social Sciences & Literary Humanities (Sciences Po & Sorbonne Université — Faculté des Lettres)",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA",
+        "duration_years": 3,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Paris (Sciences Po Paris kampüsü + Sorbonne Université edebiyat/felsefe/tarih) + 1 yıl yurt dışı değişim",
+          "Fransızca yeterlilik gerektirir; ulusal çift diploma kapsamında başvuru Sciences Po veya partner üniversite üzerinden yapılır"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/sorbonne-universite-lettres/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "Dual Degree: Applied Mathematics & Social Sciences (Sciences Po & Université Paris 1 Panthéon-Sorbonne)",
+        "ucas_or_program_code": null,
+        "degree_type": "Dual BA / Licence",
+        "duration_years": 3,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2 yıl Paris + 1 yıl yurt dışı değişim; Fransızca eğitim",
+          "Paris 1'de uygulamalı matematik (cebir, analiz, olasılık ve istatistik) ve bilgisayar bilimi dersleri + Sciences Po sosyal bilimleri",
+          "Uyarı: Saf bilgisayar/yazılım mühendisliği diploması değildir; güçlü matematik altyapısı ve Fransızca gerekir"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/universite-pantheon-sorbonne-paris-1/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BASc 'Algorithms and Decisions' — Social Sciences & Mathematics (Sciences Po & Université Paris Cité)",
+        "ucas_or_program_code": null,
+        "degree_type": "Bachelor of Arts and Sciences (BASc)",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "4 yıl / en az 180 ECTS / Fransızca (resmî BASc sayfası doğrulaması); 1–2. ve 4. yıl Paris, 3. yıl yurt dışı",
+          "Université Paris Cité (UFR Mathématiques) matematik dersleri + Sciences Po sosyal bilimleri; 'Algoritmalar ve Kararlar' teması",
+          "Uyarı: Saf CS/Yazılım Mühendisliği değildir; Fransızca eğitim ve ileri lise matematiği beklenir"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/ufr-mathematics-universite-paris/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "BASc 'Politics of Life and Identities' — Social Sciences & Life Sciences (Sciences Po & Université Paris Cité)",
+        "ucas_or_program_code": null,
+        "degree_type": "Bachelor of Arts and Sciences (BASc)",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "4 yıl / en az 180 ECTS / Fransızca; 1–2. ve 4. yıl Paris, 3. yıl yurt dışı",
+          "Université Paris Cité (UFR Sciences du vivant) yaşam bilimleri + Sciences Po sosyal bilimleri",
+          "Uyarı: Tıp veya biyomühendislik diploması değildir; disiplinlerarası yaşam bilimleri ve politika odaklıdır"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/ufr-life-sciences-universite-paris/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "BASc 'Politics of the Earth' — Social Sciences & Earth Sciences (Sciences Po & IPGP)",
+        "ucas_or_program_code": null,
+        "degree_type": "Bachelor of Arts and Sciences (BASc)",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "4 yıl; 1–2. ve 4. yıl Paris (Sciences Po + Institut de Physique du Globe de Paris), 3. yıl yurt dışı",
+          "Yer bilimleri + sosyal bilimler disiplinlerarası lisans programı (Fransızca)"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/institut-physique-globe-paris/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "BASc 'Environment, Society and Sustainability' — Social Sciences & Life Sciences (Sciences Po & URCA)",
+        "ucas_or_program_code": null,
+        "degree_type": "Bachelor of Arts and Sciences (BASc)",
+        "duration_years": 4,
+        "language": "Fransızca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "4 yıl; 1–2. ve 4. yıl Reims (Sciences Po Reims kampüsü + Université de Reims Champagne-Ardenne), 3. yıl yurt dışı",
+          "Çevre ve yaşam bilimleri + sosyal bilimler disiplinlerarası lisans programı (Fransızca)"
+        ],
+        "official_program_url": "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/university-reims-champagne-ardenne/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "yes",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "no",
+      "minimum_gpa_percent": null,
+      "details": "Yabancı bir lise diplomasına (ör. 12 yıllık Türk MEB Lise Diploması) hazırlanan adaylar Parcoursup üzerinden değil, doğrudan Sciences Po uluslararası lisans başvuru portalı üzerinden başvurur. YKS yerleştirme şartı aranmaz. Başvuruya yalnızca lise son sınıfta olan (veya istisnai koşullarla mezuniyetten sonraki 12 ay içinde herhangi bir yükseköğretim kurumuna kayıt yaptırmamış) adaylar uygundur. Asgari GPA eşiği yayımlanmamıştır; transkript ve akademik gelişim bütüncül değerlendirilir. Ülke bazlı Türk diploması ek belge/kural sayfası (sciencespo.fr/admissions/) otomatik erişimde 403 döndüğü için verification_gaps içine eklendi."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "optional_supplement",
+      "min_ap_count": "Zorunlu sabit AP sayısı yayımlanmamış (UNVERIFIED — ülke bazlı admissions sayfası doğrudan okunamadı)",
+      "min_ap_scores": "UNVERIFIED",
+      "ap_calc_ab_accepted": "UNVERIFIED",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "Sciences Po lisans kabulünde Türk MEB diploması için zorunlu AP listesi veya 1. sınıf AP ders muafiyeti tablosu yayımlanmamaktadır. İngilizce eğitim veren özel Türk liselerinden başvuran adaylar için ilgili sosyal bilimler, tarih, ekonomi ve matematik AP skorları akademik dosyanın zorluk düzeyini ve hazırlığını destekleyici ek kanıt olarak sunulabilir. Fransızca matematik/fen BASc ve Paris 1 çift diplomalarında ileri matematik/fen altyapısı beklenir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "Sciences Po uluslararası lisans başvurusunda SAT/ACT zorunlu değildir (yayımlanmış asgari SAT/ACT taban puanı yoktur); uluslararası çift diplomaların partner portallarında (ör. Columbia, UC Berkeley vb.) farklı politikalar uygulanabilir.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "Özel yazılı giriş sınavı yok (Dosya + Çevrimiçi Mülakat)",
+          "modules_or_topics": "Uluslararası lisans değerlendirmesi 100 puanlık bütüncül ölçek üzerinde yürütülür (ikincil kaynaklarda bildirilen güncel dağılım: yazılı dosya 50 puan [lise sınavları/tahmini notlar 20 + akademik kayıt ve gelişim 20 + motivasyon/denemeler 10] + çevrimiçi mülakat 50 puan). Resmî sciencespo.fr/college sayfası 'dört ayrı değerlendirme' (four evaluations) ilkesini doğrulamaktadır; ancak exact puan ağırlıkları sciencespo.fr/admissions/ 403 engeli nedeniyle birincil sayfadan teyit edilemedi (UNVERIFIED).",
+          "test_dates": "Yazılı dosya son tesliminden sonra ön elemeyi geçen adaylar çevrimiçi mülakata davet edilir (Eylül 2027 girişi için son uluslararası başvuru: 1 Mart 2027, 23:59 Paris saati; Émile Boutmy için 13 Ocak 2027).",
+          "applies_to_programs": "Sciences Po Undergraduate College BA ve Sciences Po yönetimindeki çift diplomalar"
+        }
+      ],
+      "interview_required": "Evet — ön elemeyi geçen tüm adaylar için zorunlu çevrimiçi (uzaktan) mülakat yapılır. Adayın motivasyonu, sosyal bilimlere ilgisi, güncel olaylara hâkimiyeti, eleştirel düşünme ve sözlü ifade gücü değerlendirilir."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Resmî sciencespo.fr/en/admissions-and-financial-aid/undergraduate-studies/ sayfası İngilizce programlar için 'Master English language' şartını belirtir; ancak lisans uluslararası kabulde sabit bir minimum TOEFL iBT / IELTS / Cambridge puan tablosu doğrudan erişilebilen sayfalarda yayımlanmamıştır (UNVERIFIED). İkincil kaynaklarda C1 hedefi ve mülakat/deneme üzerinden doğrulama vurgulanmaktadır; bazı çift diplomalarda (ör. Columbia) TOEFL 100 / IELTS 7.0 gibi partner eşikleri bulunabilir.",
+      "rc_english_medium_waiver_accepted": "UNVERIFIED",
+      "local_language_requirement": "İngilizce track'lerde (Le Havre, Menton EN, Reims North America) girişte Fransızca şart değildir; ancak kampüste yabancı dil / Fransızca dersleri müfredat içinde alınır. Paris, Dijon, Nancy, Poitiers ve Fransızca BASc/Paris 1/Sorbonne çift diplomalarında güçlü Fransızca yeterliliği gerekir. Freie Universität Berlin çift diplomasında Almanca+İngilizce+Fransızca, FGV EAESP çift diplomasında Fransızca+İngilizce+Portekizce şartı vardır.",
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezuniyetin tek başına resmî dil testi muafiyeti sağlayıp sağlamadığı sciencespo.fr/admissions/ sayfası 403 döndüğü için kesin doğrulanamadı (UNVERIFIED). Adayların IELTS Academic/TOEFL iBT/Cambridge hazırlığını ve başvuru öncesi resmî dil muafiyeti kurallarını portal üzerinden doğrulaması önerilir."
+    },
+    "application_process": {
+      "portal": "Sciences Po uluslararası lisans başvuru portalı (yabancı lise diploması sahipleri için; Parcoursup yalnızca Fransız Baccalauréat adayları içindir). Partner üniversite yönetimindeki uluslararası çift diplomalarda başvuru ilgili partner portalından yapılır.",
+      "deadlines": [
+        {
+          "round": "Erken/1. Ara Değerlendirme (2027 girişi — ikincil kaynaklarda bildirilen)",
+          "date": "2026-11-04 (UNVERIFIED — birincil admissions sayfası 403)",
+          "note": "Resmî uluslararası haber sayfasında yalnızca nihai kapanış (1 Mart 2027) doğrulanmıştır; ara tur tarihleri portal üzerinden teyit edilmelidir."
+        },
+        {
+          "round": "Émile Boutmy Bursu Son Başvuru Tarihi (yabancı lise adayları)",
+          "date": "2027-01-13",
+          "note": "Resmî boutmy sayfasından doğrulandı; sonuçlar Nisan 2027'de açıklanır. Fransız lisesi (Parcoursup) adayları için: 1 Nisan 2027."
+        },
+        {
+          "round": "Uluslararası Lisans Nihai Son Başvuru (Eylül 2027 girişi)",
+          "date": "2027-03-01 (23:59 Paris saati)",
+          "note": "Resmî sciencespo.fr haber sayfasından (16 Eylül 2026) doğrulandı."
+        }
+      ],
+      "reference_letters_count": "Akademik referans(lar) talep edilir; kesin sayı sciencespo.fr/admissions/ 403 nedeniyle teyit edilemedi (UNVERIFIED).",
+      "essays_or_personal_statement": "Seçilen programın eğitim dilinde kısa yazılı motivasyon / kişisel değerlendirme soruları istenir (kişisel yolculuk ve dünya görüşü, entelektüel gelişim ve kampüs/program tercihi). Kesin güncel karakter sınırları ve 2027 soru metinleri sciencespo.fr/admissions/ üzerinden doğrulanmalıdır (UNVERIFIED). Üçüncü taraf veya yapay zekâ destekli metin üretimine karşı akademik dürüstlük kuralları geçerlidir.",
+      "portfolio_or_maker_supplement": "Gerekli değildir (tasarım/güzel sanatlar stüdyo lisansı yoktur).",
+      "required_documents_checklist": [
+        "Lise transkriptleri (son 3 yılın not dökümleri) ve varsa okul içi sıralama / GPA bilgisi",
+        "Resmî 12 yıllık lise diploması (veya mezuniyet bekleniyorsa dönem notları / tahmini sonuçlar)",
+        "Varsa uluslararası sınav ve AP skor raporları (ek akademik kanıt)",
+        "Akademik öğretmen referans mektupları (portal üzerinden gönderilir)",
+        "Program dilinde yazılmış motivasyon / kişisel yazılı yanıtlar",
+        "Dil yeterlilik belgesi (gerekliyse TOEFL/IELTS/Cambridge veya Fransızca DELF/DALF/TCF)",
+        "Pasaport / kimlik belgesi ve başvuru ücreti ödemesi (muafiyet koşulları hariç)",
+        "Émile Boutmy bursu talep ediliyorsa başvurunun 'Financial information' bölümünde beyan ve istenirse aile gelir/vergi belgeleri"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "€15.090 / yıl (2027-2028 akademik yılı; AB/AEA dışı vergi ikametli aileler için sabit lisans harcı — resmî sciencespo.fr 17 Aralık 2026 güncellemesi). Not: Uluslararası çift diplomalarda harç, o yıl eğitim görülen üniversitenin tarifesi üzerinden o üniversiteye ödenir. 2026-2027 için önceki kararname PDF'i ayrıca mevcuttur.",
+      "annual_tuition_eu": "€0 – €15.090 / yıl (2027-2028 akademik yılı; AB/AEA [AB + Lihtenştayn, Norveç, İzlanda] vergi ikametli aileler için hane gelirine göre kademeli sistem; uyruğa değil ailenin vergi ikametine bakılır. 2024-2025'te AB/Fransa lisans ortalaması €5.740/yıl; öğrencilerin %36'sı €0 harç ödedi.)",
+      "estimated_annual_living_cost": "Paris kampüsü: ortalama kira €885/ay, toplam asgari aylık bütçe €1.235/ay (~€14.820/yıl; yeme-içme, ulaşım, kitap ve sosyal giderler dahil). Bölgesel kampüsler daha ekonomiktir (ör. Reims özel stüdyo €400–€600 + yemek €200–€300 + eğlence €50–€70 + ulaşım €200/yıl; Le Havre CROUS €450 / özel €380–€450; Menton yurt €205–€365 / özel €500–€700; Dijon/Nancy €380–€450; Poitiers €340–€440). Ek zorunlu katkı: CVEC €105/yıl (2025-2026 resmî tutarı).",
+      "visa_blocked_account_or_proof": "Fransa uzun dönem öğrenci vizesi (VLS-TS): 2026-526 sayılı Kararname uyarınca 1 Ağustos 2026'dan itibaren aylık en az €877,50 (~€10.530/yıl) mali yeterlilik belgesi gerekir (önceki €615/ay eşiğinin yerini aldı; Campus France duyuruları — başvuru öncesi güncel SMIC endeksli tutar campusfrance.org / france-visas.gouv.fr üzerinden doğrulanmalıdır).",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Émile Boutmy Scholarship (Lisans)",
+          "coverage": "Tam öğrenim ücreti muafiyeti VEYA €9.500 / yıl harç indirimi (3 yıllık lisans boyunca; yıllık harç artışlarına göre güncellenir; 3. yıl yurt dışı değişiminde korunur; Sciences Po'da uygun bir Master'a devam edilirse otomatik yenilenir). Yaşam gideri bursu değildir.",
+          "criteria": "İlk kez başvuran, AB dışı ülke vatandaşı ve hane vergi ikameti AB dışında olan (T.C. vatandaşlarına açık) adaylar. Çifte AB vatandaşlığı olanlar, İsviçre/Norveç adayları, değişim öğrencileri ve özel anlaşma olmadıkça lisans çift diploma adayları uygun değildir. Akademik mükemmellik ve aranan profil ölçütüyle değerlendirilir; başvurunun 'Financial information' bölümünde ayrıca işaretlenmesi zorunludur (otomatik değildir). Kayıt erteleme (deferral) bursu iptal eder.",
+          "deadline": "13 Ocak 2027 (yabancı lise adayları; sonuçlar Nisan 2027). Fransız lisesi (Parcoursup) adayları için: 1 Nisan 2027."
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "Sciences Po lisans (BA) mezunlarının büyük çoğunluğu sınavsız/doğrudan Sciences Po'nun 8 lisansüstü okulundaki (PSIA, School of Public Affairs, Law School, School of Management and Impact, Urban School, School of Research, Journalism School vb.) 30+ Master programından birine devam eder; Émile Boutmy bursiyerlerinin bursu uygun Master programlarına geçişte otomatik yenilenir. Not: Hukuk, ekonomi/finans, uluslararası ilişkiler ve kamu politikası için Avrupa'nın en güçlü lisansüstü köprülerinden biridir.",
+    "fit_by_field": {
+      "cs_software": "Sınırlı (Fransızca çift diploma): Bağımsız bir CS veya Yazılım Mühendisliği lisansı YOKTUR. Yalnızca Fransızca eğitim veren Université Paris 1 (Applied Mathematics & Social Sciences — bilgisayar bilimi dersleri içerir) ve Université Paris Cité (BASc 'Algorithms and Decisions') çift diplomaları nicel/algoritmik içerik sunar.",
+      "core_engineering": null,
+      "design_3d_modeling": null,
+      "biomedical_bioeng": null,
+      "molecular_compbio": "Sınırlı (Fransızca BASc): Bağımsız Moleküler Biyoloji/Genetik/Kimya lisansı YOKTUR. Yalnızca Fransızca eğitim veren ve sosyal bilimlerle birleşen 3 BASc çift diploması vardır: Université Paris Cité ('Politics of Life and Identities' — yaşam bilimleri), IPGP ('Politics of the Earth' — yer bilimleri) ve URCA ('Environment, Society and Sustainability' — çevre/yaşam bilimleri).",
+      "medicine_health": null,
+      "econ_business_finance": "Çok güçlü: BA içinde 2. yıl 'Economics' ana dalı mevcuttur; ayrıca İngilizce ESCP Business School (Politics, Economics & Management), Keio (Economics), HKU (Business & Economics), Sydney (Bachelor of Economics), UCL, UBC, NUS ve üç dilli FGV EAESP (Business Administration) çift diplomaları doğrudan bu alana hitap eder.",
+      "law_ir_politics": "Amiral gemisi alan (QS Subject 2026 Politics #3 dünya): Tüm 7 kampüste sunulan BA (2. yıl Comparative Politics, Political Theory, Law ana dalları + coğrafi yan dallar) ve Columbia, UC Berkeley, UCL, UBC, NUS, HKU, LUISS, FU Berlin gibi 11 uluslararası çift diploma doğrudan Siyaset Bilimi, Uluslararası İlişkiler ve Hukuk odaklıdır.",
+      "psychology_cogsci": "Doğrudan bağımsız bir Psikoloji / Sinirbilim / Bilişsel Bilimler lisans programı YOKTUR. Yalnızca sosyal bilimler ve sosyoloji perspektifinden insan davranışı/toplum dersleri alınabilir.",
+      "humanities_arts_media": "Güçlü (tarih, felsefe, politik beşeri bilimler ve edebiyat): BA içinde History, Sociology, Political Humanities ve sanatsal atölyeler yer alır; ayrıca Fransızca Sorbonne Université (Social Sciences & Literary Humanities) çift diploması sunulur. Bağımsız güzel sanatlar veya sinema/medya stüdyo lisansı yoktur."
+    },
+    "general_notes": {
+      "advantages": [
+        "QS Subject 2026 Politics & International Studies alanında dünya #3; Avrupa'nın en seçkin sosyal bilimler ve uluslararası ilişkiler lisans programlarından biri.",
+        "Yabancı lise diplomasıyla doğrudan başvuru: YKS şartı ve sabit AP asgari puan bariyeri yok.",
+        "AB dışı öğrenciler için sabit yıllık €15.090 lisans harcı (2027-2028) İngiltere ve ABD'deki denk kurumlara kıyasla belirgin biçimde daha ekonomiktir; ayrıca T.C. vatandaşları tam muafiyet veya €9.500/yıl indirim sağlayan Émile Boutmy bursuna başvurabilir.",
+        "Le Havre, Menton ve Reims (North America) kampüslerinde tam İngilizce eğitim; ayrıca 11 uluslararası çift diploma (Columbia, UC Berkeley, UCL, UBC, NUS, HKU, Keio, Sydney, LUISS, FU Berlin, FGV EAESP) ve tam İngilizce ESCP Business School çift diploması.",
+        "3. yılda zorunlu uluslararası değişim ve Sciences Po yüksek lisans okullarına güçlü devam köprüsü."
+      ],
+      "risks_and_traps": [
+        "Çevrimiçi mülakat belirleyici ağırlıktadır (dört değerlendirme sütunundan biri; ikincil kaynaklarda toplam puanın yarısı olarak belirtilir). Yalnızca yüksek not ortalaması yeterli değildir.",
+        "Émile Boutmy bursu son başvuru tarihi (13 Ocak 2027) genel uluslararası son başvuru tarihinden (1 Mart 2027) 6,5 hafta ÖNCEDİR ve otomatik değerlendirilmez; başvuruda ayrıca işaretlenmelidir.",
+        "Émile Boutmy bursu özel anlaşma olmadıkça lisans çift diploma programlarında GEÇERLİ DEĞİLDİR ve kayıt erteleme (deferral) hâlinde kaybedilir. Uluslararası çift diplomalarda (Columbia, UC Berkeley, UCL vb.) partner yıllarının harcı çok daha yüksek olabilir.",
+        "Paris kampüsü ağırlıklı Fransızcadır ve aylık yaşam maliyeti (asgari €1.235/ay) bölgesel kampüslere göre çok daha yüksektir.",
+        "Tıp, çekirdek mühendislik, mimarlık/tasarım, biyomühendislik, bağımsız CS ve bağımsız psikoloji lisansı YOKTUR. Matematik/yaşam bilimleri BASc ve Paris 1/Sorbonne çift diplomaları yalnızca Fransızca eğitim verir."
+      ],
+      "rk_l11_l12_course_advice": "İngilizce eğitim veren özel Türk liselerinde L11–L12 planı Sciences Po hedeflenirken sosyal bilimler ve analitik okuma-yazma derinliği üzerine kurulmalıdır. Hukuk/Siyaset/Uİ/Ekonomi ekseninde AP World/European/US History, AP Comparative Government, AP Macroeconomics/Microeconomics, AP English Language/Literature ve ekonomi/nicel çift diploma (ESCP, Keio, Sydney, UBC, Paris 1) hedefleniyorsa AP Calculus BC/AB veya AP Statistics güçlü bir tamamlayıcıdır. AP bu okulda zorunlu bir eleme filtresi değil, dosya derinliği göstergesidir. Fransızca kampüsler (Paris, Dijon, Nancy, Poitiers) veya Fransız BASc çift diplomaları düşünülüyorsa en az B2/C1 Fransızca ve güçlü matematik/fen dersi dengesi gerekir. 10 eşit alan arasında mühendislik, tıp, tasarım veya psikoloji ağırlıklı bir hedef varsa Sciences Po ana hedef değil, yalnızca sosyal bilim yan/alternatif seçeneği olarak değerlendirilmelidir."
+    },
+    "verification_gaps": [
+      "https://www.sciencespo.fr/admissions/en/undergraduate/ altındaki sayfalar otomatik HTTP isteğinde 403 döndüğü için şu ayrıntılar birincil sayfadan kelime kelimesine okunamadı ve UNVERIFIED bırakıldı: (1) Türk MEB lise diploması / AP özel ülke sayfası ve zorunlu AP sayısı/skorları, (2) AP Calculus AB/BC ve AP Seminar/Research değerlendirme statüsü, (3) 100 puanlık ölçekteki kesin alt ağırlıklar (20/20/10/50 dağılımı), (4) 2027 güncel deneme soru metinleri ve karakter sınırları, (5) kesin referans mektubu sayısı, (6) 4 Kasım 2026 erken/ara başvuru tarihi.",
+      "Lisans (Undergraduate College) İngilizce track'leri için sabit minimum TOEFL iBT / IELTS / Cambridge puan eşikleri ve İngilizce eğitim veren özel Türk liseleri mezunlarına dil testi muafiyeti uygulanıp uygulanmadığı resmî sayfadan doğrulanamadı (rc_english_medium_waiver_accepted: 'UNVERIFIED').",
+      "QS World University Rankings by Subject 2026'da Politics (#3) dışındaki alanların (Sosyoloji, Sosyal Politika, Hukuk, Ekonomi, Tarih) kesin tekil sıra numaraları doğrudan sciencespo.fr / topuniversities.com tablolarından okunamadı.",
+      "CVEC tutarı budget-studies sayfasında '2025-2026 için €105/yıl' olarak yer alıyor; 2027-2028 kesin tutarı yayımlanmamış.",
+      "Fransa öğrenci vizesi (VLS-TS) aylık mali yeterlilik tutarı 2026-526 sayılı Kararname kapsamında 1 Ağustos 2026'dan itibaren €877,50/ay olarak güncellenmiş olup sonraki SMIC endekslemeleri için başvuru anında campusfrance.org / france-visas.gouv.fr kontrol edilmelidir."
+    ],
+    "source_urls": [
+      "https://www.sciencespo.fr/college/en/",
+      "https://www.sciencespo.fr/college/en/academics/undergraduate-college-at-a-glance/",
+      "https://www.sciencespo.fr/college/en/academics/bachelor/",
+      "https://www.sciencespo.fr/college/en/academics/bachelor/second-year/",
+      "https://www.sciencespo.fr/college/en/academics/minors/",
+      "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/",
+      "https://www.sciencespo.fr/college/en/admission-procedures/",
+      "https://www.sciencespo.fr/college/en/news/candidates-all-you-need-to-know-about-undergraduate-admissions-through-the-international-admiss/",
+      "https://www.sciencespo.fr/college/en/campus-life/campus/le-havre/",
+      "https://www.sciencespo.fr/college/en/campus-life/campus/menton/",
+      "https://www.sciencespo.fr/college/en/campus-life/campus/reims/",
+      "https://www.sciencespo.fr/college/en/campus-life/campus/dijon/",
+      "https://www.sciencespo.fr/college/en/campus-life/campus/nancy/",
+      "https://www.sciencespo.fr/college/en/campus-life/campus/poitiers/",
+      "https://www.sciencespo.fr/college/en/campus-life/campus/paris/",
+      "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/columbia-university/",
+      "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-california-berkeley/",
+      "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-college-london/",
+      "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/university-british-columbia-ubc/",
+      "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/fgv-eaesp/",
+      "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/escp-business-school/",
+      "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/sorbonne-universite-lettres/",
+      "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/universite-pantheon-sorbonne-paris-1/",
+      "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/ufr-mathematics-universite-paris/",
+      "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/ufr-life-sciences-universite-paris/",
+      "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/institut-physique-globe-paris/",
+      "https://www.sciencespo.fr/college/en/academics/bachelor-arts-sciences/university-reims-champagne-ardenne/",
+      "https://www.sciencespo.fr/en/admissions-and-financial-aid/undergraduate-studies/",
+      "https://www.sciencespo.fr/en/admissions-and-financial-aid/admissions-at-a-glance/",
+      "https://www.sciencespo.fr/en/admissions-and-financial-aid/tuition-fees/",
+      "https://www.sciencespo.fr/en/admissions-and-financial-aid/scholarships-financial-aid/",
+      "https://www.sciencespo.fr/en/news/how-much-is-tuition-at-sciences-po/",
+      "https://www.sciencespo.fr/en/news/no-barriers-to-education-financial-aid-at-sciences-po/",
+      "https://www.sciencespo.fr/students/en/fees-funding/tuition-fees/",
+      "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+      "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/scholarships-non-european-students/",
+      "https://www.sciencespo.fr/students/en/fees-funding/budget-studies/",
+      "https://www.sciencespo.fr/students/en/living/housing/"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "eu_eur",
+    "university_name": "Erasmus University Rotterdam (EUR)",
+    "country": "Hollanda",
+    "region": "EU",
+    "official_domain": "eur.nl",
+    "academic_year_checked": "2027-2028 akademik yılı (2026-2027 harçları ve geçiş düzenlemeleriyle karşılaştırmalı)",
+    "qs_2026_overall": "#140 dünya / #6 Hollanda (eur.nl/en/about-university/rankings resmi sayfası)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (eur.nl/en/ese/about-us/rankings resmi sayfası): Economics & Econometrics #54 dünya (Avrupa #18, Hollanda #1); Accounting & Finance #45 dünya (Avrupa #13, Hollanda #1). THE Subject 2026 Business & Economics: #24 dünya (Avrupa #6, Hollanda #1). Diğer QS Subject 2026 alan sıralamaları (Business & Management, Communication, Psychology) bu turda resmi EUR sayfalarından sayısal olarak doğrulanamadı (UNVERIFIED).",
+    "programs": [
+      {
+        "field_category": "econ_business_finance",
+        "name": "International Bachelor Economics and Business Economics (IBEB)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Erasmus School of Economics (ESE) — 2027-2028 için NUMERUS FIXUS (500 kontenjan; ilk 250 sıralama notlar + ESE müfredat temelli aktiviteyle, kalan 250 ağırlıklı kura ile belirlenir)",
+          "Son tarih: 15 Ocak 2027 23:59 CET (Studielink + EUR Admission Portal + €100 başvuru ücreti); sıralama sonuçları 15 Nisan 2027; teklif kabulü için 2 hafta",
+          "Türk Lise Diploması: doğrudan değerlendirmeye alınır; İngilizce yeterlik testi zorunlu + matematik eksik sınavı (OMPT-A min %70 veya OMPT-B min %60 — yalnız ilk deneme sayılır; OMPT-F kabul edilmez) VEYA başvuruda AP Calculus AB/BC min 4/5 College Board sonuç raporu",
+          "ABD Lise Diploması / AP rotası: en az 4 bağımsız* AP dersi (AP Calculus AB veya BC zorunlu, min 4/5; diğerleri min 3/5; 11–12. sınıf GPA min 3.00)",
+          "SAT / ACT kabul edilmiyor; Foundation programları/sertifikaları kabul edilmiyor",
+          "İngilizce (ESE): IELTS Academic 6.0 genel (alt skor şartı yok) / TOEFL iBT 4.5 (yeni ölçek) / Cambridge B2 First veya C1 Advanced 170, C2 Proficiency 180 / LanguageCert 65 / Pearson PTE Academic 61; AB-dışı vize adayları için online testler kabul edilmez"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "International Bachelor Econometrics and Operations Research",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Erasmus School of Economics (ESE) — numerus fixus DEĞİL; rolling admission (başvurular 1 Kasım 2026'da açılır)",
+          "Son tarih: AB-dışı 1 Nisan 2027 / AB 1 Mayıs 2027 (Philip Hans Franses bursu hedefleniyorsa 1 Şubat 2027)",
+          "Türk Lise Diploması (4 yıllık): İngilizce yeterlik testi zorunlu + matematik eksik sınavı zorunlu (IBEB'den farklı olarak Türk diploması satırında AP Calculus muafiyeti açıkça yazmıyor; OMPT-D >%75 veya VWO/Boswell-Bèta/CCVX Wiskunde B kabul ediliyor; OMPT-A/B/F kabul edilmiyor)",
+          "ABD Lise Diploması / AP rotası: en az 4 bağımsız* AP (AP Calculus AB veya BC zorunlu min 4/5; diğerleri min 3/5; GPA min 3.00); SAT/ACT kabul edilmiyor",
+          "İngilizce (ESE): IELTS Academic 6.0 genel (alt skor şartı yok) / TOEFL iBT 4.5 (yeni ölçek) / Cambridge 170 (C2 180) / LanguageCert 65 / Pearson PTE Academic 61; AB-dışı için online test kabul edilmez"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-econometrics-and-operations-research"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Double Bachelor BSc² in Econometrics and Economics",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc (2 ayrı BSc derecesi)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Erasmus School of Economics (ESE) — 4 yılda hem BSc Econometrics and Operations Research hem BSc Economics and Business Economics; numerus fixus DEĞİL (rolling admission)",
+          "Son tarih: AB-dışı 1 Nisan 2027 / AB 1 Mayıs 2027 (burs için 1 Şubat 2027)",
+          "Türk Lise Diploması (4 yıllık): İngilizce testi + matematik eksik sınavı zorunlu (yalnız OMPT-D >%75 veya Wiskunde B; OMPT-A/B/F yeterli değil)",
+          "ABD Lise Diploması / AP rotası: en az 4 bağımsız* AP (AP Calculus AB veya BC zorunlu min 4/5; diğerleri min 3/5; GPA min 3.00); SAT/ACT kabul edilmiyor",
+          "İngilizce (ESE): IELTS Academic 6.0 genel (alt skor şartı yok) / TOEFL iBT 4.5 (yeni ölçek) / Cambridge 170 (C2 180)"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Bachelor International Business Administration (IBA)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Rotterdam School of Management (RSM) — 3 yıl / 180 EC; NUMERUS FIXUS (650 kontenjan — resmi RSM başvuru sayfası)",
+          "Son tarihler: Studielink 15 Ocak 2027; OLAF (Online Application Form) 31 Ocak 2027; eksik İngilizce/matematik belgeleri 15 Mart 2027; sıralama sonucu 15 Nisan 2027",
+          "Seçim formülü: Akademik notlar %75 (devam eden lise öğrencisinde sondan bir önceki yıl notları) + 2 kısa İngilizce motivasyon sorusu %25",
+          "Matematik: diploma gereksinimi karşılanmazsa veya düşük not telafi edilecekse matematik yeterlik sınavı (15 Mart'a kadar); AP Calculus AB/BC (min 4) kantitatif hazırlıkta belirleyici",
+          "İngilizce (RSM): IELTS Academic 6.5 genel + her alt skorda min 6.0 (R/L/S/W) / TOEFL iBT 80 genel + R/L 18 (4.5), S 20 (4.5), W 21 (4.5) / Cambridge B2 First, C1 Advanced, C2 Proficiency veya BEC Higher 170 (her alt skorda 170) / Pearson PTE Academic 70 (her alt skorda 65) / LanguageCert Academic 70 (her alt skorda 65); AB-dışı vize adayları için online testler önerilmiyor/vize için kabul edilmiyor; Duolingo kabul edilmiyor",
+          "2027-2028 AB-dışı harç: €15,200/yıl (2026-2027: €14,000/yıl)"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/bachelor-international-business-administration"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Double Bachelor in Economics and Philosophy of Economics",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc + BA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "4 yıl / 270 EC / Campus Woudestein; BSc Economics and Business Economics + BA Philosophy of a Specific Discipline",
+          "EUR resmi sayfasında EEA başvuru son tarihi 1 Mayıs; AB-dışı başvuru son tarihi 1 Nisan (önce ana lisans koşullarının sağlanması ve vize takvimi dikkate alınmalı)"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/double-bachelor-economics-and-philosophy-economics"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "Double Bachelor in Econometrics and Philosophy of Econometrics",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc + BA",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "4 yıl / 270 EC / Campus Woudestein; BSc Econometrics and Operations Research + BA Philosophy of a Specific Discipline",
+          "EUR resmi sayfasında EEA başvuru son tarihi 1 Mayıs; AB-dışı başvuru son tarihi 1 Nisan"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/double-bachelor-econometrics-and-philosophy-econometrics"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "International Bachelor in Psychology (IBP)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Erasmus School of Social and Behavioural Sciences (ESSB) — NUMERUS FIXUS: 2027-2028 toplam 600 kontenjan (Hollandaca track 480 + İngilizce track 120 kontenjan)",
+          "Son tarih: 15 Ocak 2027 23:59 CET (tüm zorunlu belgeler dahil; Studielink + EUR Admissions Portal + €100 ücret)",
+          "Merkezi olmayan seçim (decentralised selection): 2 Şubat'ta ders ve makaleler gönderilir; çevrimiçi bilgi testi + motivasyon/çalışma yaklaşımı soruları + GPA; sıralama sonucu 15 Nisan; kabul süresi 2 hafta",
+          "İngilizce (IBP): IELTS Academic 7.0 genel + her alt skorda min 6.0 (IELTS Online kabul edilmez) / TOEFL iBT yeni 5 (eski 95) + alt skorlar yeni 4.5 (eski 20) / Cambridge C1 Advanced 180 veya C2 Proficiency 200 / LanguageCert 70 (alt 65) / Pearson PTE Academic 70 (alt 65)",
+          "İstatistik programda önemli bir ders olarak vurgulanır; yalnız kampüs içi eğitim (uzaktan eğitim yok)"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-psychology"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "International Bachelor Communication and Media (IBCoM)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Erasmus School of History, Culture and Communication (ESHCC) — seçmeli (selective) program; geç başvurular değerlendirilmez",
+          "Son tarih: 15 Mart 2027 23:59 CET (Studielink + EUR Application Portal + €100 ücret); İngilizce belge teslim son tarihi: AB-dışı 1 Mayıs, AB 1 Ağustos",
+          "İngilizce (IBCoM): IELTS Academic 7.0 genel (tek sınav, One Skill Retake ve Online kabul edilmez) / TOEFL iBT 5.0 (eski 94; MyBest ve Home Edition kabul edilmez) / Cambridge C1 Advanced veya C2 Proficiency 180 / LanguageCert 75 / Pearson PTE Academic 75"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-communication-and-media"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "International Bachelor Arts and Culture Studies (IBACS)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "ESHCC — son tarih: AB-dışı 1 Nisan / AB 1 Mayıs (Studielink + EUR Application Portal + €100 ücret); İngilizce belge teslim son tarihi: AB-dışı 1 Mayıs, AB 1 Ağustos",
+          "İngilizce (IBACS): IELTS Academic 6.5 genel (tek sınav; Online ve One Skill Retake kabul edilmez) / TOEFL iBT 4.5 (eski 90; MyBest ve Home Edition kabul edilmez) / Cambridge C1 Advanced veya C2 Proficiency 180 / LanguageCert 70 / Pearson PTE Academic 70"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-arts-and-culture-studies"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "International Bachelor History (IBH)",
+        "ucas_or_program_code": null,
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "ESHCC — son tarih: AB-dışı 1 Nisan / AB 1 Mayıs (Studielink + EUR Application Portal + €100 ücret); İngilizce belge teslim son tarihi: AB-dışı 1 Mayıs, AB 1 Ağustos",
+          "İngilizce (IBH): IELTS Academic 6.5 genel (tek sınav; Online ve One Skill Retake kabul edilmez) / TOEFL iBT (yeni/eski eşiği bu turda tam satırda çekilmedi — UNVERIFIED) / Cambridge C1 Advanced veya C2 Proficiency 180 / LanguageCert 70 / Pearson PTE Academic 70"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-history"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Management of International Social Challenges (MISOC)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "ESSB — seçmeli, çok disiplinli kamu yönetimi / uluslararası sosyal sorunlar programı; son tarih: 1 Nisan 2027 (tüm belgeler ve İngilizce testi bu tarihe kadar yüklenmeli)",
+          "İngilizce (MISOC): IELTS Academic 6.5 genel + alt 6.0 (Online kabul edilmez) / TOEFL iBT yeni 4.5 (eski 90) + alt yeni 4.5 (eski 20) / Cambridge C1 Advanced 180 veya C2 Proficiency 200",
+          "Uluslararası / sosyal bilim odaklı holistik değerlendirme (notlar, motivasyon, uluslararası yönelim)"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/management-international-social-challenges"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Liberal Arts and Sciences (Erasmus University College - EUC)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc / BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Seçmeli, konutlu (residential) Liberal Arts & Sciences koleji; 2027-2028 son tarihleri: Erken/Normal 15 Ocak 2027 23:59 CET (erken karar ve LUCIA konut önceliği) — Nihai son tarih 1 Mayıs 2027",
+          "Türk Lise Diploması (EUC resmi tablosu): minimum %90 genel not ortalaması + OMPT-A min %70 + onaylı İngilizce testi zorunlu (ayrıca College Board AP sınavları alınıyorsa ABD/AP şartları sayfasına yönlendiriliyor)",
+          "ABD Lise Diploması / AP rotası (EUC resmi tablosu): GPA min 3.0 + en az 4 AP (her biri min 3/5); matematik için AP Calculus AB veya BC min 3/5 VEYA OMPT-A min %70; İngilizce muaf",
+          "İngilizce (EUC): TOEFL iBT 5 (eski 100) + alt skorlar 4.5 (eski 20; kod C217) / IELTS Academic 7.0 + alt skorlar 6.0 / Cambridge C1 Advanced veya C2 Proficiency min 185 / Pearson 75 (alt 65) / LanguageCert 75 (alt 65)",
+          "Yüksek harç oranı: 2026-2027 AB-dışı €16,300 (AB yasal €5,800) / 2027-2028 AB-dışı €17,800 (AB yasal €6,000)"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/liberal-arts-and-sciences"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Nanobiology (Joint Degree with TU Delft)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": null,
+        "subject_specific_prereqs": [
+          "TU Delft + Erasmus MC ortak derecesi (disiplinlerarası fizik/biyoloji/matematik); EEA son tarih 1 Mayıs",
+          "Harç ve başvuru yönetimi TU Delft üzerinden belirlenir; 2027-2028 harç tutarı EUR resmi sayfasında henüz 'tbd' olarak yayımlıdır (UNVERIFIED)"
+        ],
+        "official_program_url": "https://www.eur.nl/en/bachelor/nanobiology"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "Geneeskunde (Medicine)",
+        "ucas_or_program_code": null,
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "Hollandaca",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Erasmus MC — eğitim dili HOLLANDACA (NT2-II / Hollandaca dil yeterliği gerektirir; İngilizce Tıp lisansı yoktur)",
+          "2027-2028 Erasmus MC AB-dışı harç: €35,000/yıl (2026-2027: €32,200/yıl); AB-dışı kurumsal harç en yüksek fakültedir",
+          "Tam numerus fixus / seçim ayrıntıları ve son tarih (genellikle 15 Ocak) bu turda Hollandaca alt sayfalardan teyit edilmedi (UNVERIFIED)"
+        ],
+        "official_program_url": "https://www.eur.nl/bachelor/geneeskunde"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "Rechtsgeleerdheid (Law)",
+        "ucas_or_program_code": null,
+        "degree_type": "LLB",
+        "duration_years": 3,
+        "language": "Hollandaca",
+        "numerus_fixus_or_capped": false,
+        "subject_specific_prereqs": [
+          "Erasmus School of Law — 3 yıl / 180 EC / Campus Woudestein; eğitim dili HOLLANDACA (tam zamanlı İngilizce LLB yoktur)",
+          "EEA başvuru son tarihi: 1 Mayıs; AB-dışı ve Hollandaca yeterlik ayrıntıları bu turda ayrıntılı çekilmedi (UNVERIFIED)"
+        ],
+        "official_program_url": "https://www.eur.nl/bachelor/rechtsgeleerdheid"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "conditional_by_faculty - Nuffic'e göre Türk Lise Diploması genel olarak Hollanda 'en az HAVO' düzeyine denktir (otomatik VWO denkliği vermez); ancak EUR fakülteleri Türk 4 yıllık Genel Lise Diplomasını ek şartlarla kabul eder (İngilizce testi + fakülteye göre OMPT matematik sınavı veya AP Calculus / yüksek GPA). Meslek, Teknik, İmam-Hatip ve Güzel Sanatlar Lisesi diplomaları tek başına kabul edilmez (1. yıl üniversite + 3.0 GPA gerekir).",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "not_accepted_at_ese - ESE resmi sayfası açıkça 'Foundation year programmes/courses/certificates are not accepted' der; eksikler OMPT veya AP/VWO deelcertificaat ile giderilir.",
+      "minimum_gpa_percent": "EUC: %90 minimum genel not ortalaması (Türk Lise Diploması için resmi EUC tablosu). ESE/RSM/ESSB/ESHCC için sabit bir % eşiği yayımlanmamış; RSM IBA'da notlar sıralamanın %75'ini, IBEB'de ilk 250 sıralamanın parçası olarak belirleyicidir.",
+      "details": "Türk Lise Diploması + ek şartlar fakülte bazında değişir: (1) IBEB (ESE): İngilizce testi + OMPT-A (%70) / OMPT-B (%60) VEYA başvuruda AP Calculus AB/BC min 4/5 raporu. (2) Econometrics & BSc² (ESE): İngilizce testi + matematik eksik sınavı (yalnız OMPT-D >%75 veya VWO/Boswell-Bèta/CCVX Wiskunde B; OMPT-A/B/F kabul edilmez). (3) EUC: min %90 not ortalaması + OMPT-A min %70 + onaylı İngilizce testi; AP sınavları alınıyorsa ABD/AP rotası (4 AP min 3, Calc AB/BC min 3 veya OMPT-A %70, İngilizce muaf) incelenir. (4) İki diploma birden sunulursa EUR 'en yüksek akademik düzeydeki tek diplomayı' dikkate alır. (5) YKS (TYT/AYT) merkezî EUR kabul sayfalarında VWO denkliği için zorunlu şart olarak yer almıyor."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_and_mandatory_for_us_diploma_track - Türk Lise Diploması sahipleri için AP doğrudan zorunlu değil (OMPT yolu var), ancak IBEB'de AP Calculus AB/BC (min 4/5) matematik eksik sınavından muafiyet sağlar; ABD Lise Diploması rotasında (yurt içi veya yurt dışı akredite okul) ise en az 4 bağımsız AP dersi zorunludur.",
+      "min_ap_count": "ABD Lise Diploması rotasında: en az 4 bağımsız (overlapping olmayan) AP dersi (+ GPA min 3.00). Türk Lise Diploması + IBEB muafiyeti için: AP Calculus AB veya BC (min 4/5).",
+      "min_ap_scores": "ESE (IBEB, Econometrics, BSc²): AP Calculus AB/BC min 4/5, diğer AP'ler min 3/5. EUC: en az 4 AP min 3/5, AP Calculus AB/BC min 3/5.",
+      "ap_calc_ab_accepted": true,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [
+          "Nanobiology (TU Delft ortak) için özel AP tablosu bu turda TU Delft sayfasından doğrulanmadı (UNVERIFIED)"
+        ],
+        "medicine_health": [
+          "Geneeskunde Hollandaca; AP şartı yerine Hollandaca yeterlik ve Erasmus MC seçim kriterleri (UNVERIFIED)"
+        ],
+        "econ_business_finance": [
+          "IBEB / Econometrics / BSc² (ABD/AP rotası): AP Calculus AB veya BC (min 4/5) zorunlu + 3 bağımsız AP (min 3/5); Türk diplomasıyla IBEB'de AP Calculus AB/BC (min 4/5) OMPT muafiyeti sağlar",
+          "IBA (RSM): AP Calculus AB/BC (min 4) güçlü kantitatif temel ve matematik şartı doğrulamasında kritik"
+        ],
+        "law_ir_politics": [
+          "MISOC için belirli bir zorunlu AP dersi tanımlı değil (holistik değerlendirme); Rechtsgeleerdheid Hollandaca"
+        ],
+        "psychology_cogsci": [
+          "IBP için belirli zorunlu AP listesi bu turda ayrı diploma sayfasından doğrulanmadı (UNVERIFIED); istatistik ağırlıklı program"
+        ],
+        "humanities_arts_media": [
+          "EUC (ABD/AP rotası): en az 4 AP (min 3/5) + AP Calculus AB/BC (min 3/5) veya OMPT-A (%70)",
+          "IBCoM / IBACS / IBH için zorunlu belirli bir AP dersi listesi yayımlanmamış (UNVERIFIED)"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar (ESE resmi kabul edilen AP listesinde yer almıyor)",
+        "AP Research (ESE resmi kabul edilen AP listesinde yer almıyor)",
+        "Çakışan (overlapping) dersler tek AP sayılır: AP US History + AP World History = 1 AP; AP Microeconomics + AP Macroeconomics = 1 AP",
+        "World Languages and Cultures AP: ESE'de yalnızca 5. AP olarak kabul edilir; toplamda en fazla 1 dil AP'si sayılır"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "EUR'da AP sınavları 1. sınıf ders muafiyeti/kredi transferi için değil, kabul/denklik ve (IBEB ile EUC'de) matematik eksik sınavı muafiyeti için kullanılır."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "SAT / ACT KABUL EDİLMEZ — ESE (IBEB, Econometrics, BSc²) resmi kabul sayfaları açıkça 'SAT / ACT are not accepted' ifadesini taşır. Matematik eksiği OMPT ile giderilir.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "OMPT (Online Mathematics Placement Test)",
+          "modules_or_topics": "IBEB için OMPT-A (min %70) veya OMPT-B (min %60) — yalnız ilk deneme sayılır, OMPT-F kabul edilmez. Econometrics ve BSc² için YALNIZ OMPT-D (>%75). EUC için OMPT-A (min %70).",
+          "test_dates": "IBEB: 15 Ocak 2027 başvuru anında hazır olmalı. IBA (RSM): 15 Mart 2027. Econometrics / BSc² (burs yoksa): 1 Nisan (AB-dışı) / 1 Mayıs (AB) öncesi.",
+          "applies_to_programs": "IBEB, Econometrics & OR, BSc², IBA (eksik varsa), EUC (eksik varsa)"
+        },
+        {
+          "exam_name": "IBP Decentralised Selection Assessment",
+          "modules_or_topics": "2 Şubat'ta e-posta ile gönderilen ders/makale materyaline dayalı çevrimiçi bilgi testi + motivasyon/çalışma yaklaşımı soruları + GPA",
+          "test_dates": "15 Ocak 2027 başvurusu sonrası; materyal dağıtımı 2 Şubat; sıralama sonuçları 15 Nisan 2027",
+          "applies_to_programs": "International Bachelor in Psychology (IBP — 120 EN / 480 NL kontenjan)"
+        },
+        {
+          "exam_name": "IBEB ESE Curriculum-Based Activity",
+          "modules_or_topics": "İlk 250 sıralama numarasının belirlenmesi için notlarla birlikte değerlendirilen ESE müfredat temelli çevrimiçi aktivite",
+          "test_dates": "15 Ocak 2027 başvurusu sonrası; sıralama sonuçları 15 Nisan 2027",
+          "applies_to_programs": "International Bachelor Economics and Business Economics (IBEB — 500 kontenjan)"
+        }
+      ],
+      "interview_required": "Çoğu EUR lisansında (IBEB, Econometrics, BSc², IBA, IBP, IBACS, IBH) mülakat yoktur; seçim notlar + motivasyon soruları / çevrimiçi bilgi testi ile yapılır. EUC'de mülakat süreci bu turda ayrıca teyit edilmedi (UNVERIFIED)."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Fakülteye göre farklılık gösterir (2026-2027/2027-2028 resmi sayfaları; TOEFL'da 21 Ocak 2026 sonrası yeni 1–6 ölçeği kullanılıyor): (1) ESE (IBEB, Econometrics, BSc²): IELTS Academic 6.0 genel (alt skor şartı yok) | TOEFL iBT 4.5 | Cambridge B2/C1 170, C2 180 | LanguageCert 65 | Pearson PTE 61. (2) RSM IBA: IELTS 6.5 (alt 6.0) | TOEFL iBT 80 (eski; R/L 18/4.5, S 20/4.5, W 21/4.5) | Cambridge B2/C1/C2/BEC Higher 170 (alt 170) | Pearson PTE 70 (alt 65) | LanguageCert Academic 70 (alt 65). (3) IBP (Psikoloji): IELTS 7.0 (alt 6.0) | TOEFL iBT 5 (eski 95; alt 4.5/20) | Cambridge C1 180, C2 200 | Pearson/LanguageCert 70 (alt 65). (4) IBCoM: IELTS 7.0 | TOEFL iBT 5.0 (eski 94) | Cambridge C1/C2 180 | Pearson/LanguageCert 75. (5) IBACS & IBH: IELTS 6.5 | TOEFL iBT 4.5 (eski 90 IBACS) | Cambridge C1/C2 180 | Pearson/LanguageCert 70. (6) MISOC: IELTS 6.5 (alt 6.0) | TOEFL iBT 4.5 (eski 90; alt 4.5/20) | Cambridge C1 180, C2 200. (7) EUC: IELTS 7.0 (alt 6.0) | TOEFL iBT 5 (eski 100; alt 4.5/20) | Cambridge C1/C2 185 | Pearson/LanguageCert 75 (alt 65). AB-dışı vize adayları için online testler (IELTS Online, TOEFL Home Edition) ve One Skill Retake / MyBest / Duolingo kabul EDİLMEZ; sınav merkezinde girilmelidir.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "İngilizce lisans programları için Hollandaca şartı yoktur. Yalnızca Geneeskunde (Medicine) ve Rechtsgeleerdheid (Law) gibi Hollandaca programlarda Hollandaca dil yeterliği (NT2-II) gerekir.",
+      "notes": "İngilizce eğitim veren özel Türk liselerinden alınan Türk Lise Diploması EUR'da İngilizce muafiyeti SAĞLAMAZ; muafiyet yalnız belirli ülkelerdeki (ABD, UK, Kanada [Quebec hariç], İrlanda, Avustralya, NZ, Güney Afrika) en az 2 yıl İngilizce ortaöğretim veya IB/EB/ABD Lise Diploması (son 2 yılı tam İngilizce) gibi tanımlı durumlarla sınırlıdır. Bu nedenle Türkiye'deki adayların IELTS/TOEFL/Cambridge alması şarttır."
+    },
+    "application_process": {
+      "portal": "Studielink (Hollanda ulusal kayıt platformu) + EUR Admissions Portal (RSM IBA için ayrıca OLAF). Başvuru ücreti: Hollanda-dışı diploma sahipleri için €100 (iade edilmez). Hollanda yasalarına göre yılda en fazla 2 numerus fixus programa başvurulabilir.",
+      "deadlines": [
+        {
+          "round": "Numerus Fixus — IBEB (500 kontenjan)",
+          "date": "15 Ocak 2027 23:59 CET",
+          "note": "Studielink + EUR Portal + €100 + tüm belgeler (OMPT/AP/IELTS dahil)"
+        },
+        {
+          "round": "Numerus Fixus — IBA (RSM, 650 kontenjan)",
+          "date": "Studielink: 15 Ocak 2027 | OLAF: 31 Ocak 2027 | Ek belgeler: 15 Mart 2027",
+          "note": "Sıralama sonucu 15 Nisan 2027"
+        },
+        {
+          "round": "Numerus Fixus — IBP (Psikoloji, 120 EN / 480 NL)",
+          "date": "15 Ocak 2027 23:59 CET",
+          "note": "Tüm belgeler dahil; seçim materyali 2 Şubat, sonuç 15 Nisan 2027"
+        },
+        {
+          "round": "EUC (Liberal Arts & Sciences)",
+          "date": "Normal/Erken: 15 Ocak 2027 | Nihai: 1 Mayıs 2027",
+          "note": "Erken başvuru LUCIA konut önceliği ve erken karar sağlar"
+        },
+        {
+          "round": "Philip Hans Franses Bursu (ESE, €10,000)",
+          "date": "1 Şubat 2027 23:59 (IBEB için lisans son tarihi 15 Ocak 2027)",
+          "note": "Başvuru dönemi 1 Aralık 2026 – 1 Şubat 2027; sonuç en geç 13 Mart 2027"
+        },
+        {
+          "round": "IBCoM (ESHCC — seçmeli)",
+          "date": "15 Mart 2027 23:59 CET",
+          "note": "İngilizce belge teslimi: AB-dışı 1 Mayıs, AB 1 Ağustos"
+        },
+        {
+          "round": "MISOC (ESSB)",
+          "date": "1 Nisan 2027",
+          "note": "Tüm belgeler ve İngilizce sonucu 1 Nisan'a kadar"
+        },
+        {
+          "round": "Normal (AB-dışı) — Econometrics, BSc², IBACS, IBH",
+          "date": "1 Nisan 2027",
+          "note": "AB/EEA için 1 Mayıs 2027; ESHCC İngilizce belge teslimi AB-dışı 1 Mayıs"
+        },
+        {
+          "round": "AB-dışı Göçmenlik / Ödeme Son Tarihi",
+          "date": "10 Temmuz 2027",
+          "note": "Harç + yaşam depozitosu + €263 göçmenlik ücreti transferi; kaçırılırsa kayıt iptal edilir"
+        }
+      ],
+      "reference_letters_count": "Standart ESE/RSM/IBP başvurularında referans mektubu şartı yoktur.",
+      "essays_or_personal_statement": "Programa göre değişir: IBA (OLAF) 2 kısa İngilizce motivasyon sorusu (%25 ağırlık); IBP motivasyon/çalışma yaklaşımı soruları; MISOC motivasyon mektubu/uluslararası profil; Philip Hans Franses bursu için max 2 A4 motivasyon mektubu + max 1 A4 finansal beyan.",
+      "portfolio_or_maker_supplement": "Yok",
+      "required_documents_checklist": [
+        "Studielink kaydı + EUR Admissions Portal başvurusu (IBA için ayrıca OLAF) ve €100 iade edilmeyen başvuru ücreti",
+        "Geçerli pasaport (AB-dışı aday)",
+        "Türk Lise transkripti (ve mezuniyet sonrası onaylı kopya + yeminli tercüme, en geç 1 Ağustos)",
+        "İngilizce yeterlik belgesi (sınav merkezinde alınmış IELTS Academic / TOEFL iBT / Cambridge / PTE / LanguageCert)",
+        "Matematik yeterlik belgesi (gerekiyorsa OMPT-A / OMPT-B / OMPT-D veya AP Calculus AB/BC resmi College Board skoru)",
+        "Programa özgü ekler: IBA motivasyon soruları (OLAF), IBP çevrimiçi seçim testi, MISOC motivasyon/CV",
+        "Göçmenlik aşaması (10 Temmuz'a kadar): harç + yaşam depozitosu (€1,190/ay × 12 = €14,280) + €263 göçmenlik ücreti"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2026-2027 / 2027-2028 resmi EUR tabloları: Standart fakülteler (ESE, ESSB, ESHCC, ESPhil, ESHPM, ESL): 2026-2027 €13,500 → 2027-2028 €14,700/yıl. RSM (IBA): 2026-2027 €14,000 → 2027-2028 €15,200/yıl. EUC (Liberal Arts & Sciences): 2026-2027 €16,300 → 2027-2028 €17,800/yıl. Erasmus MC (Geneeskunde, Hollandaca): 2026-2027 €32,200 → 2027-2028 €35,000/yıl. Nanobiology (TU Delft ortak): 2027-2028 'tbd' (TU Delft belirler).",
+      "annual_tuition_eu": "Yasal ücret (Statutory, ilk lisans için AB/EEA/İsviçre/Surinam): 2026-2027 €2,694 → 2027-2028 €2,771/yıl (EUC artırılmış yasal ücret: 2026-2027 €5,800 → 2027-2028 €6,000). AB öğrencileri için 2. lisans kurumsal ücreti: standart fakülteler €8,300 (2026-27) / €8,600 (2027-28); RSM €8,300 / €8,600; EUC €16,300 / €17,800; Erasmus MC €28,300 / €29,300.",
+      "estimated_annual_living_cost": "EUR'un zorunlu göçmenlik yaşam depozitosu €1,190/ay (€14,280/yıl). EUC resmi maliyet tablosu (2026-2027 konut bazlı): Konut ~€885/ay + sigorta €660/yıl (€55/ay) + günlük giderler ~€5,400/yıl (€450/ay) + kitap/materyal (~€250 ilk yıl, ~€1,000 sonraki yıllar) + EUCSA €50.29. KONUT UYARISI (eur.nl resmi): EUR her yıl gelen uluslararası öğrencilerin yalnızca yaklaşık %25'i için konut rezerve edebiliyor; 'Konut güvence altına almadan Hollanda'ya gelmeyin' uyarısı yayımlanıyor.",
+      "visa_blocked_account_or_proof": "IND 2027 resmi eğitim standardı: €1,167.64/ay (2026: €1,130.77/ay). EUR, banka masrafı ve kur farkı payıyla 12 ay için €1,190/ay = €14,280 iade edilebilir yaşam depozitosu + €263 IND/göçmenlik ücreti + ilk yıl öğrenim ücretinin 10 Temmuz'a kadar EUR hesabına transferini zorunlu tutar (burs mektubu varsa tutardan düşülebilir; Hollanda banka hesabı açılınca yaşam depozitosu iade edilir).",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Philip Hans Franses Scholarship (ESE — Bachelor)",
+          "coverage": "€10,000 ilk yıl kısmi harç muafiyeti (yalnız 4 kontenjan; nakit ödenmez, göçmenlik faturasından düşülür)",
+          "criteria": "AB-dışı vatandaş; IBEB, Econometrics & OR veya BSc² kabulü; lise GPA min 8.0/10; finansal ihtiyaç beyanı ve bütçe planı; matematik eksikliği varsa 1 Nisan 2027 öncesi tamamlama",
+          "deadline": "1 Aralık 2026 – 1 Şubat 2027 23:59 (IBEB lisansı için 15 Ocak 2027); sonuç en geç 13 Mart 2027"
+        },
+        {
+          "name": "Entrepreneurial Spirit Scholarship (RSM — IBA)",
+          "coverage": "Finansal kısıt yaşayan IBA öğrencilerine yönelik mezun destekli burs (tam tutar resmi sayfada bu turda çekilmedi — UNVERIFIED)",
+          "criteria": "IBA'ya kabul edilmiş, mali desteğe ihtiyaç duyan öğrenciler",
+          "deadline": "UNVERIFIED — RSM/EUR burs portalı üzerinden kontrol edilmeli"
+        },
+        {
+          "name": "NL Scholarship notu",
+          "coverage": "Ulusal NL Scholarship diğer birçok Hollanda üniversitesinde gelen AB-dışı öğrencilere €5,000 sağlasa da EUR'da ağırlıklı olarak mevcut öğrencilerin AB-dışı yurtdışı değişim/staj hareketliliği (outgoing) için kullanılmaktadır; gelen lisans adayları fakülte burslarına başvurmalıdır.",
+          "criteria": "Incoming bachelor için EUR'da genel kapsamda doğrulanmadı",
+          "deadline": "UNVERIFIED"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": null,
+    "fit_by_field": {
+      "cs_software": null,
+      "core_engineering": null,
+      "design_3d_modeling": null,
+      "biomedical_bioeng": null,
+      "molecular_compbio": "Yalnız TU Delft ve Erasmus MC ortaklığındaki İngilizce BSc Nanobiology (3 yıl) mevcuttur; disiplinlerarası fizik–matematik–biyoloji odaklıdır. Standart saf bilgisayar bilimi veya klasik çekirdek mühendislik EUR'da yoktur.",
+      "medicine_health": "Erasmus MC bünyesinde Geneeskunde (Medicine) mevcuttur ancak eğitim dili HOLLANDACA'dır ve AB-dışı harcı €35,000/yıl (2027-2028) ile çok yüksektir. İngilizce Tıp lisansı yoktur.",
+      "econ_business_finance": "EUR'un dünyadaki amiral gemisi alanı: QS Subject 2026 Economics & Econometrics #54 (Hollanda #1), Accounting & Finance #45 (Hollanda #1). İngilizce seçenekler çok zengin: IBEB (NF 500, 15 Ocak), Econometrics & OR (rolling), BSc² Double Degree (4y), IBA/RSM (NF 650, 15 Ocak) ve Economics/Econometrics + Philosophy çift diplomaları.",
+      "law_ir_politics": "İngilizce uluslararası kamu yönetimi/sosyal sorunlar için MISOC (ESSB, 1 Nisan) güçlü bir seçenektir. Klasik hukuk lisansı (Rechtsgeleerdheid, LLB) ise yalnız Hollandaca'dır; İngilizce LLB yoktur.",
+      "psychology_cogsci": "International Bachelor in Psychology (IBP, 3y/EN) güçlü fakat çok seçicidir: toplam 600 kontenjanın yalnız 120'si İngilizce track'e ayrılmıştır (15 Ocak numerus fixus, çevrimiçi bilgi testi, IELTS 7.0).",
+      "humanities_arts_media": "ESHCC altında IBCoM (İletişim ve Medya, 15 Mart, IELTS 7.0), IBACS (Sanat ve Kültür, 1 Nisan) ve IBH (Tarih, 1 Nisan) ile seçmeli EUC (Liberal Arts & Sciences, 15 Ocak / 1 Mayıs, €17,800) güçlü İngilizce seçenekler sunar."
+    },
+    "general_notes": {
+      "advantages": [
+        "Ekonomi, ekonometri ve işletmede Hollanda #1 / Avrupa zirvesi (QS 2026: Accounting & Finance #45, Economics & Econometrics #54; THE Business & Economics #24)",
+        "Çok sayıda tam İngilizce lisans (IBEB, Econometrics, BSc², IBA, IBP, IBCoM, MISOC, IBACS, IBH, EUC) ve BSc² / Philosophy çift diploma esnekliği",
+        "Türk 4 yıllık Lise Diploması (ek şartlarla) kabul edilir; YKS şartı yoktur; ABD/AP rotasında da 4 AP + min 3.00 GPA çerçevesi nettir",
+        "İngiltere/ABD ücretlerine göre belirgin biçimde daha düşük AB-dışı harçlar (2027-2028 standart €14,700, IBA €15,200; EUC €17,800)",
+        "IBEB'de AP Calculus AB/BC min 4/5 ile OMPT matematik sınavından muafiyet imkânı; Econometrics ve BSc²'de rolling admission (1 Nisan)",
+        "ESE'de Philip Hans Franses Bursu (€10,000) AB-dışı yüksek başarılı ve ihtiyaç sahibi öğrencilere açıktır"
+      ],
+      "risks_and_traps": [
+        "KONUT KRİZİ (ÇOK KRİTİK): EUR yalnızca ~%25 uluslararası öğrenciye konut ayırabiliyor; resmî site 'konut bulmadan gelmeyin' uyarısı veriyor",
+        "NUMERUS FIXUS LİMİTİ VE 15 OCAK TUZAĞI: Hollanda'da yılda en fazla 2 numerus fixus programa başvurulabilir — EUR'da IBEB (500), IBA (650) ve IBP (120 EN) üçü de 15 Ocak 2027 son tarihli! Hem Studielink hem EUR Portal + €100 ödeme (IBA'da 31 Ocak OLAF) tamamlanmadan geçerli sayılmaz",
+        "OMPT DENEME & TÜR TUZAĞI: IBEB'de OMPT-A (%70) / B (%60) için YALNIZ İLK DENEME sayılır! Econometrics ve BSc²'de OMPT-A/B kabul edilmez, YALNIZ OMPT-D (>%75) kabul edilir",
+        "AP DERS TUZAĞI: SAT/ACT kesinlikle kabul edilmiyor. AP Seminar ve AP Research ESE kabul listesinde YOK; AP Micro + Macro tek AP, AP US History + World History tek AP sayılır; dil AP'si yalnız 5. AP olur",
+        "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liselerinden mezuniyet İngilizce sınav muafiyeti sağlamaz; IBP ve IBCoM için IELTS 7.0 gerekir; AB-dışı adaylar için Online IELTS / TOEFL Home Edition / One Skill Retake / MyBest / Duolingo kabul edilmez",
+        "10 TEMMUZ GÖÇMENLİK ÖDEMESİ: AB-dışı adaylar ilk yıl harç + €14,280 yaşam depozitosu + €263 göçmenlik ücretini 10 Temmuz'a kadar EUR hesabına transfer etmek zorundadır (gecikme = kayıt iptali)",
+        "HARÇ ARTIŞI: 2026-2027'den 2027-2028'e AB-dışı harçlar €1,200–€1,500 arttı (ESE/ESSB/ESHCC €13,500 → €14,700; IBA €14,000 → €15,200; EUC €16,300 → €17,800)",
+        "İngilizce Mühendislik, CS, Mimarlık, Hukuk ve Tıp lisansı EUR'da YOK (Tıp ve Hukuk Hollandaca)"
+      ],
+      "rk_l11_l12_course_advice": "10 eşit alana göre EUR hedefleyen adaylar için L11–L12 stratejisi: (1) Ekonomi/İşletme/Ekonometri/Psikoloji/Sosyal Bilimler hedefi varsa L11'de AP Calculus AB veya BC (hedef 4–5/5) önceliklidir — IBEB'de OMPT muafiyeti sağlar; Econometrics ve BSc² için ek olarak OMPT-D (>%75) planlanmalıdır. (2) AP Seminar ve AP Research'ü çekirdek 4 AP hesabına katmayın; Micro+Macro veya US+World History çiftlerinin tek AP sayıldığını unutmayın. (3) SAT/ACT yerine zamanı IELTS Academic (hedef 7.0 / alt 6.0 — tüm EUR fakültelerini kapsar; sınav merkezinde alınmalı!) veya TOEFL iBT ve OMPT hazırlığına ayırın. (4) Hollanda 2 numerus fixus sınırına göre EUR üçlüsünden (IBEB, IBA, IBP) en fazla ikisini (veya başka bir Hollanda üniversitesiyle paylaşarak) seçin; Econometrics, BSc², IBCoM, MISOC, IBACS, IBH ve EUC numerus fixus kotası dışında ek seçeneklerdir. (5) L12'de not ortalaması %75 (IBA) ve sıralamalarda kritik olduğundan istikrarlı yüksek GPA koruyun; EUC için Türk diplomasında min %90 eşiği vardır. (6) 15 Ocak son tarihi ve 10 Temmuz toplu finansal transfer (~€29,000–€32,000) takvimini erkenden bütçeleyin; ESE hedefliyorsanız 1 Şubat'a kadar Philip Hans Franses Bursu'na (€10,000) başvurun. (7) Çekirdek Mühendislik, Bilgisayar Bilimi, Mimarlık/3B, Biyomedikal veya İngilizce Tıp/Hukuk hedefi varsa EUR yerine alternatif üniversiteler (örn. Nanobiology dışında TU Delft/TUM/UK/İtalya) listelenmelidir."
+    },
+    "verification_gaps": [
+      "QS World University Rankings by Subject 2026'da Business & Management, Communication & Media Studies ve Psychology için kesin sıra numaraları resmi EUR sayfalarında bu turda doğrulanamadı",
+      "RSM IBA sayfasındaki Türkiye (Lise Diplomasi) ve ABD/AP satırları dinamik/JS filtresinde olduğu için ham HTML'de okunamadı; IBA için kesin AP ders sayısı ve Türk diploması matematik şartı ayrı teyit gerektiriyor",
+      "IBP (Psikoloji), IBCoM, IBACS, IBH ve MISOC için Türk Lise Diploması + AP kombinasyonunun fakülteye özgü ek detayları (varsa) ayrı merkezî EUR diploma tablosunda doğrulanmalı",
+      "IBH (International Bachelor History) için TOEFL iBT güncel minimum skoru bu turda tam metinden çekilemedi",
+      "Econometrics & OR ve BSc² programlarında Türk Lise Diploması + AP Calculus AB/BC min 4/5 kombinasyonunun OMPT-D muafiyeti sağlayıp sağlamadığı (IBEB'den farklı olarak) EUR Kabul Ofisi'nden teyit edilmeli",
+      "Nanobiology (TU Delft ortak) 2027-2028 kesin harç tutarı EUR sayfasında henüz 'tbd' olarak yayımlı",
+      "Geneeskunde (Hollandaca Tıp) ve Rechtsgeleerdheid (Hollandaca Hukuk) için AB-dışı kesin son tarihler, kontenjan ve NT2-II koşulları bu turda incelenmedi",
+      "Entrepreneurial Spirit Scholarship (RSM IBA) kesin burs tutarı ve son başvuru tarihi resmi sayfadan tam olarak çekilemedi",
+      "EUC kabul sürecinde mülakat (interview) uygulanıp uygulanmadığı ayrıca teyit edilmedi",
+      "2026-2027 ve 2027-2028 verileri kullanıldı; ileri giriş yılları için harç, IND standardı ve numerus fixus kontenjanları yeniden kontrol edilmelidir"
+    ],
+    "source_urls": [
+      "https://www.eur.nl/en/education/bachelor-programmes",
+      "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics",
+      "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+      "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/application",
+      "https://www.eur.nl/en/bachelor/international-bachelor-econometrics-and-operations-research",
+      "https://www.eur.nl/en/bachelor/international-bachelor-econometrics-and-operations-research/admission",
+      "https://www.eur.nl/en/bachelor/international-bachelor-econometrics-and-operations-research/application",
+      "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics",
+      "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+      "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/application",
+      "https://www.eur.nl/en/bachelor/double-bachelor-economics-and-philosophy-economics",
+      "https://www.eur.nl/en/bachelor/double-bachelor-econometrics-and-philosophy-econometrics",
+      "https://www.eur.nl/en/bachelor/bachelor-international-business-administration",
+      "https://www.eur.nl/en/bachelor/bachelor-international-business-administration/facts-figures",
+      "https://www.rsm.nl/education/bachelor/bsc-international-business-administration-iba/admission-application/",
+      "https://www.rsm.nl/education/bachelor/bsc-international-business-administration-iba/iba-english-requirements-and-tests/",
+      "https://www.eur.nl/en/bachelor/international-bachelor-psychology",
+      "https://www.eur.nl/en/bachelor/international-bachelor-psychology/admission",
+      "https://www.eur.nl/en/bachelor/international-bachelor-psychology/application",
+      "https://www.eur.nl/en/bachelor/international-bachelor-communication-and-media",
+      "https://www.eur.nl/en/bachelor/international-bachelor-communication-and-media/admission",
+      "https://www.eur.nl/en/bachelor/international-bachelor-communication-and-media/application",
+      "https://www.eur.nl/en/bachelor/international-bachelor-arts-and-culture-studies",
+      "https://www.eur.nl/en/bachelor/international-bachelor-arts-and-culture-studies/admission",
+      "https://www.eur.nl/en/bachelor/international-bachelor-arts-and-culture-studies/application",
+      "https://www.eur.nl/en/bachelor/international-bachelor-history",
+      "https://www.eur.nl/en/bachelor/international-bachelor-history/admission",
+      "https://www.eur.nl/en/bachelor/international-bachelor-history/application",
+      "https://www.eur.nl/en/bachelor/management-international-social-challenges",
+      "https://www.eur.nl/en/bachelor/management-international-social-challenges/admission",
+      "https://www.eur.nl/en/bachelor/management-international-social-challenges/application",
+      "https://www.eur.nl/en/bachelor/liberal-arts-and-sciences",
+      "https://www.eur.nl/en/euc/application-admissions/admission-requirements",
+      "https://www.eur.nl/en/euc/application-admissions/deadlines",
+      "https://www.eur.nl/en/euc/application-admissions/costs",
+      "https://www.eur.nl/en/bachelor/nanobiology",
+      "https://www.eur.nl/bachelor/geneeskunde",
+      "https://www.eur.nl/bachelor/rechtsgeleerdheid",
+      "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2026-2027",
+      "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2027-2028",
+      "https://www.eur.nl/en/education/practical-matters/immigration/immigration-costs",
+      "https://www.eur.nl/en/education/practical-matters/orientation-arrival/housing",
+      "https://www.eur.nl/en/education/practical-matters/scholarships-grants",
+      "https://www.eur.nl/en/ese/education/bachelor/fees-and-scholarships/scholarships-and-grants/philip-hans-franses-scholarship",
+      "https://www.eur.nl/en/scholarship/entrepreneurial-spirit-scholarship",
+      "https://www.eur.nl/en/about-university/rankings",
+      "https://www.eur.nl/en/ese/about-us/rankings",
+      "https://www.nuffic.nl/en/education-systems/turkey/level-of-diplomas"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
     "id": "us_stanford",
     "university_name": "Stanford University",
     "country": "ABD",
@@ -21518,6 +22601,630 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://www.osym.gov.tr/"
     ],
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "tr_msgsu",
+    "university_name": "Mimar Sinan Güzel Sanatlar Üniversitesi",
+    "country": "Türkiye",
+    "region": "TR",
+    "official_domain": "msgsu.edu.tr",
+    "academic_year_checked": "2026-2027 akademik yılı (2026 YKS merkezi yerleştirme verileri ve 2026-2027 Özel Yetenek Sınavı takvimi/kılavuzu; kontrol tarihi 2026-12-21)",
+    "qs_2026_overall": "Sıralamada yok (QS World University Rankings 2026 genel listesinde yer almamaktadır)",
+    "qs_2026_engineering_or_subject": "UNVERIFIED (QS World University Rankings by Subject 2025/2026 listelerinde Art & Design veya Architecture & Built Environment kategorilerinde MSGSÜ için küresel sıralama kaydı doğrulanamamıştır; ihtisas/sanat odaklı akademik yapı nedeniyle araştırma atıf endeksli genel listelerde yer almamaktadır)",
+    "programs": [
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Mimarlık — Mimarlık Fakültesi",
+        "ucas_or_program_code": "107510092",
+        "degree_type": "Lisans (B.Arch. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM kurum kodu: 1075, program kodu: 107510092; özel yetenek sınavı veya portfolyo şartı yoktur)",
+          "2026 YKS (Devlet, Örgün, İstanbul/Fındıklı): Taban puan 440,54 — Başarı sırası 72.789 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 425,62, başarı sırası 70.004)",
+          "Eğitim dili Türkçedir; zorunlu ortak yabancı dil dersleri için akademik yıl başında muafiyet sınavı uygulanır",
+          "Lise AP skorları YKS yerleştirmesinde puan getirmez; merkezi AP 1. sınıf ders muafiyet tablosu yayımlanmamıştır"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/mimarlik/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Endüstriyel Tasarım — Mimarlık Fakültesi",
+        "ucas_or_program_code": "107590293",
+        "degree_type": "Lisans (B.ID. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107590293; özel yetenek sınavı veya portfolyo yoktur)",
+          "2026 YKS (Devlet, Örgün): Taban puan 429,14 — Başarı sırası 84.409 — Kontenjan 30 (2025 YKS karşılaştırması: taban puan 403,65, başarı sırası 94.456)",
+          "Eğitim dili Türkçedir; AP skorları yerleştirmede geçerli değildir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/endustriyel-tasarim/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "İç Mimarlık — Mimarlık Fakültesi",
+        "ucas_or_program_code": "107510144",
+        "degree_type": "Lisans (B.Int.Arch. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510144; özel yetenek sınavı yoktur)",
+          "2026 YKS (Devlet, Örgün): Taban puan 404,74 — Başarı sırası 111.176 — Kontenjan 34 (2025 YKS karşılaştırması: taban puan 390,99, başarı sırası 110.185)",
+          "Eğitim dili Türkçedir; AP skorları yerleştirmede geçerli değildir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/ic-mimarlik/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Dijital Oyun Tasarımı — İletişim Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (İstanbul'da bir devlet üniversitesinde dijital oyun tasarımı alanında açılan ilk lisans programı; 240 AKTS disiplinlerarası müfredat)",
+          "2026 YKS (Devlet, Örgün): Taban puan 394,65 — Başarı sırası 123.580 — Kontenjan 20 (2025 YKS karşılaştırması: taban puan 378,69, başarı sırası 126.845)",
+          "Eğitim dili Türkçedir; yazılım/oyun motoru, sanat, hikâye anlatımı ve etkileşimli medya bileşenleri içerir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/dijital-oyun-tasarimi/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "Şehir ve Bölge Planlama — Mimarlık Fakültesi",
+        "ucas_or_program_code": "107510108",
+        "degree_type": "Lisans (B.Plan. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510108)",
+          "2026 YKS (Devlet, Örgün): Taban puan 364,21 — Başarı sırası 166.715 (2025 YKS karşılaştırması: taban puan 354,46, başarı sırası 165.872)",
+          "Eğitim dili Türkçedir; kontenjan bilgisi için güncel ÖSYM Tablo 4 kontrol edilmelidir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/sehir-ve-bolge-planlama/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Grafik Tasarımı — İletişim Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.F.A. / B.Des. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2026-2027 girişinde TYT + Özel Yetenek Sınavı ile öğrenci alınmıştır: TYT taban puan barajı 300; kontenjan 35 asil + 2 özel/ek kontenjan; Bölüm sınavı 28 Ağustos 2026 (saat 10.00)",
+          "KRİTİK GEÇİŞ UYARISI: YÖK kararı uyarınca 2026-2027 döneminde ertelenen merkezi yerleştirmeye geçişin 2027 YKS yerleştirmelerinden itibaren uygulanacağı MSGSÜ tarafından duyurulmuştur (2027 adaylarının EA/SÖZ puan türü ve kesin kılavuzu ÖSYM'den doğrulaması şarttır)",
+          "Eğitim dili Türkçedir; bölüm Senato ve YÖK onayıyla İletişim Fakültesi bünyesinde yer almaktadır"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/grafik-tasarimi-bolumu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Çizgi Film ve Animasyon — İletişim Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "2026-2027 girişinde TYT + Özel Yetenek Sınavı ile öğrenci alınmıştır: TYT taban puan barajı 300; Bölüm sınavı 28 Ağustos 2026 (saat 10.00, Grafik Tasarımı ile ortak takvim)",
+          "KRİTİK GEÇİŞ UYARISI: YÖK kararı uyarınca 2027 YKS yerleştirmelerinden itibaren merkezi yerleştirmeye geçilmesi duyurulmuştur; kesin kontenjan ve puan türü güncel ÖSYM kılavuzundan kontrol edilmelidir",
+          "Eğitim dili Türkçedir; kesin 2026 kontenjan sayısı bu turda doğrulanamadı (UNVERIFIED)"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/cizgi-film-ve-animasyon/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Resim — Güzel Sanatlar Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.F.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 50x70 cm mühürlü kâğıt, yaklaşık 180 dk gözleme/nesne kompozisyonu çizim sınavı, 40/100 baraj) + 2. Aşama Resim Bölüm Sınavı (2–3 Eylül 2026)",
+          "2026 TYT taban puan barajı: 150 (2025 kılavuzunda TYT taban puan şartı aranmamıştı) — Kontenjan: 40 asil + 2 ek/özel kontenjan",
+          "Eğitim dili Türkçedir; AP skorları özel yetenek yerleştirmesinde puan getirmez"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/resim/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Heykel — Güzel Sanatlar Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.F.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 40/100 baraj) + 2. Aşama Heykel Bölüm Sınavı (1 Eylül 2026, saat 10.00)",
+          "2026 TYT taban puan barajı: 200 — Kontenjan: 10 asil + 2 ek/özel kontenjan",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/heykel/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Seramik ve Cam — Güzel Sanatlar Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.F.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 40/100 baraj) + 2. Aşama Seramik ve Cam Bölüm Sınavı (26 Ağustos 2026, saat 14.00)",
+          "2026 TYT taban puan barajı: 185 (2025 kılavuzunda TYT taban puan şartı aranmamıştı) — Kontenjan: 15 asil + 2 ek/özel kontenjan",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/seramik-ve-cam/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Tekstil ve Moda Tasarımı — Güzel Sanatlar Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.F.A. / B.Des. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 40/100 baraj) + 2. Aşama Tekstil ve Moda Tasarımı Bölüm Sınavı (27 Ağustos 2026, saat 14.00)",
+          "2026 TYT taban puan barajı: 200 — Kontenjan: 20 asil + 2 ek/özel kontenjan",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/tekstil-ve-moda-tasarimi/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Fotoğraf — Güzel Sanatlar Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.F.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Özel Yetenek Sınavı (2 aşamalı, ayrı bölüm barajlı): 1. Aşama Fotoğraf Bölümü Baraj Sınavı (20 Ağustos 2026, saat 14.00) + 2. Aşama Fotoğraf Bölüm Sınavı (31 Ağustos 2026, saat 10.00)",
+          "2026 TYT taban puan barajı: 200 — Kontenjan: 20 asil + 2 ek/özel kontenjan",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/fotograf/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sahne Dekorları ve Kostümü — Güzel Sanatlar Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.F.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 40/100 baraj) + 2. Aşama Sahne Dekoru ve Kostümü Bölüm Sınavı (25 Ağustos 2026, saat 14.00)",
+          "2026 TYT taban puan barajı: 200 (2025 kılavuzunda TYT taban puan şartı aranmamıştı) — Kontenjan: 10 asil + 2 ek/özel kontenjan",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/sahne-dekorlari-ve-kostumu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Geleneksel Türk Sanatları — Güzel Sanatlar Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Özel Yetenek Sınavı (2 aşamalı): 1. Aşama Ortak Baraj Sınavı (18–19 Ağustos 2026; 40/100 baraj) + 2. Aşama Geleneksel Türk Sanatları Bölüm Sınavı (24 Ağustos 2026, saat 14.00)",
+          "2026 TYT taban puan barajı: 150 (2025 kılavuzunda TYT taban puan şartı aranmamıştı) — Kontenjan: 30 asil + 2 ek/özel kontenjan",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/geleneksel-turk-sanatlari/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sinema ve Televizyon — Güzel Sanatlar Fakültesi",
+        "ucas_or_program_code": "107510083",
+        "degree_type": "Lisans",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510083; özel yetenek sınavı uygulanmaz)",
+          "2026 YKS (Devlet, Örgün): Taban puan 437,83 — Başarı sırası 2.794 — Kontenjan 20 (2025 YKS karşılaştırması: başarı sırası 5.443)",
+          "Eğitim dili Türkçedir; AP skorları yerleştirmede geçerli değildir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/sinema-televizyon/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sanat Eserleri Konservasyonu ve Restorasyonu — Kültür Varlıklarını Koruma ve Onarım Yüksekokulu",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "Özel Yetenek Sınavı (2 aşamalı, ayrı bölüm barajlı): 1. Aşama Bölüm Baraj Sınavı (21 Ağustos 2026, saat 10.00) + 2. Aşama Dosya-Mülakat Sınavı (4 Eylül 2026, saat 10.00)",
+          "2026 TYT taban puan barajı: 200 — Kontenjan: 10 asil + 2 ek/özel kontenjan",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/kultur-varliklarini-koruma-ve-onarim-yuksekokulu-2/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Tarih — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 410,83 — Başarı sırası 9.815 — Kontenjan 30 (2025 YKS karşılaştırması: başarı sırası 9.422)",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/tarih/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sanat Tarihi — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": "107510047",
+        "degree_type": "Lisans (B.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510047)",
+          "2026 YKS (Devlet, Örgün): Taban puan 406,40 — Başarı sırası 11.878 — Kontenjan 30 (2025 YKS karşılaştırması: başarı sırası 11.138)",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/sanat-tarihi/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Türk Dili ve Edebiyatı — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SÖZ (Sözel) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 388,32 — Başarı sırası 24.228 — Kontenjan 30 (2025 YKS karşılaştırması: başarı sırası 24.453)",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/turk-dili-ve-edebiyati-bolumu/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Sosyoloji — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": "107510056",
+        "degree_type": "Lisans (B.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510056)",
+          "2026 YKS (Devlet, Örgün): Taban puan 346,81 — Başarı sırası 157.915 — Kontenjan 40",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/sosyoloji/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Felsefe — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 324,83 — Başarı sırası 236.796 — Kontenjan 35",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/felsefe/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "Arkeoloji — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.A. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 319,98 — Başarı sırası 258.274 — Kontenjan 30",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/arkeoloji/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "Psikoloji (İngilizce) — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.A. / B.Sc. eşdeğeri)",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS EA (Eşit Ağırlık) puan türü ile merkezi yerleştirme zorunludur (2026'da ilk kez öğrenci almaya başlayan yeni lisans programı; 2025 alımı yoktur)",
+          "2026 YKS (Devlet, Örgün, %100 İngilizce): Taban puan 390,80 — Başarı sırası 57.464 — Kontenjan 30 (tüm kontenjan doldu)",
+          "1 yıl zorunlu İngilizce Hazırlık eğitimi uygulanır (normal 4 yıllık lisans süresine dâhil değildir). Muafiyet: MSGSÜ İngilizce Yeterlik ve Seviye Tespit Sınavı 70/100+ veya TOEFL iBT 96+ / PTE Akademik 78+ (son 2 yıl, devlet üniversitesi sınav merkezi şartı)"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/psikoloji-bolumu/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "İstatistik — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": "107510029",
+        "degree_type": "Lisans (B.Sc. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510029)",
+          "2026 YKS (Devlet, Örgün): Taban puan 396,87 — Başarı sırası 120.870 — Kontenjan 50 (2025 YKS karşılaştırması: taban puan 384,65, başarı sırası 118.614)",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/istatistik/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Matematik — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": "107510038",
+        "degree_type": "Lisans (B.Sc. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur (ÖSYM program kodu: 107510038)",
+          "2026 YKS (Devlet, Örgün): Taban puan 375,85 — Başarı sırası 148.879 — Kontenjan 60 (2025 YKS karşılaştırması: taban puan 365,08, başarı sırası 147.350)",
+          "Eğitim dili Türkçedir"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/matematik/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "Fizik — Fen-Edebiyat Fakültesi",
+        "ucas_or_program_code": null,
+        "degree_type": "Lisans (B.Sc. eşdeğeri)",
+        "duration_years": 4,
+        "language": "Türkçe",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "YKS SAY (Sayısal) puan türü ile merkezi yerleştirme zorunludur",
+          "2026 YKS (Devlet, Örgün): Taban puan 353,42 — Başarı sırası 184.884 — Kontenjan 30",
+          "Eğitim dili Türkçedir; 2025 yılı karşılaştırmalı sıralama verisi arama indeksinde çelişkili olduğundan yazılmadı (YÖK Atlas canlı kontrolü önerilir)"
+        ],
+        "official_program_url": "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/fizik/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "with_YKS_or_special_talent",
+      "requires_yks_placement": true,
+      "requires_foundation_or_studienkolleg": "english_prep_if_psikoloji_english_and_no_waiver",
+      "minimum_gpa_percent": null,
+      "details": "T.C. vatandaşları için MSGSÜ lisans programlarına giriş iki kanalla yürütülür: (1) Merkezi YKS (TYT+AYT) Yerleştirmesi: Mimarlık Fakültesi (Mimarlık, İç Mimarlık, Endüstriyel Tasarım, Şehir ve Bölge Planlama — SAY), İletişim Fakültesi Dijital Oyun Tasarımı (SAY), Güzel Sanatlar Fakültesi Sinema ve Televizyon (SÖZ) ve Fen-Edebiyat Fakültesi (İstatistik/Matematik/Fizik SAY; Psikoloji-İngilizce/Sosyoloji/Felsefe/Arkeoloji EA; Tarih/Sanat Tarihi/Türk Dili ve Edebiyatı SÖZ). (2) MSGSÜ Özel Yetenek Sınavı: TYT taban puan şartını sağlayan adaylar için Güzel Sanatlar Fakültesi diğer bölümleri (Resim, Heykel, Seramik ve Cam, Tekstil ve Moda Tasarımı, Fotoğraf, Sahne Dekorları ve Kostümü, Geleneksel Türk Sanatları), İletişim Fakültesi (Grafik Tasarımı, Çizgi Film ve Animasyon — 2027 YKS'den itibaren merkezi yerleştirme planlı), Kültür Varlıklarını Koruma ve Onarım Yüksekokulu (Sanat Eserleri Konservasyonu ve Restorasyonu) ve İstanbul Devlet Konservatuvarı. Türk MEB lise diploması zorunludur; lise diploması ortalaması OBP üzerinden YKS ve Özel Yetenek yerleştirme puanına (YP) katkı sağlar."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "not_used_for_admission",
+      "min_ap_count": "0 (YKS/Özel Yetenek kabulünde AP zorunlu değildir ve puan getirmez)",
+      "min_ap_scores": "UNVERIFIED",
+      "ap_calc_ab_accepted": "UNVERIFIED",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [],
+        "psychology_cogsci": [],
+        "humanities_arts_media": []
+      },
+      "excluded_ap_subjects": [
+        "YKS ve Özel Yetenek kabulünde hiçbir AP dersi puan/kontenjan avantajı sağlamaz",
+        "MSGSÜ resmi web sitesinde (msgsu.edu.tr) AP Seminar, AP Research veya diğer AP dersleri için yayımlanmış merkezi bir muafiyet/kredi dönüşüm tablosu bulunmamaktadır"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED",
+      "ap_credit_exemption_note": "MSGSÜ resmi web sitesinde (msgsu.edu.tr) ve Muafiyet ve İntibak İşlemleri Yönergesi kapsamında lise düzeyinde alınan Advanced Placement (AP) skorlarının 1. sınıf ders muafiyetine veya krediye sayılmasına ilişkin yayımlanmış merkezi bir tablo veya yönerge BULUNMAMAKTADIR (UNVERIFIED). MSGSÜ'de muafiyet/intibak işlemleri genel olarak daha önce bir yükseköğretim kurumunda tamamlanan ön lisans/lisans dersleri ile ortak zorunlu yabancı dil/hazırlık muafiyet sınavları üzerinden yürütülür. AP skoru ile ders muafiyeti talebi olan adayların yerleşme sonrası MSGSÜ Öğrenci İşleri Daire Başkanlığı ve ilgili bölüm başkanlığından yazılı görüş alması gerekir."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "T.C. vatandaşları için YKS veya MSGSÜ Özel Yetenek Sınavı yerleştirmesinde SAT/ACT geçerli değildir. Uluslararası/yabancı uyruklu öğrenci kontenjanlarına ilişkin sınavlar ayrı mevzuata tabidir.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "YKS (TYT + AYT) — ÖSYM Merkezi Yerleştirme",
+          "modules_or_topics": "SAY (Mimarlık, Endüstriyel Tasarım, İç Mimarlık, Şehir ve Bölge Planlama, Dijital Oyun Tasarımı, İstatistik, Matematik, Fizik); EA (Psikoloji-İngilizce, Sosyoloji, Felsefe, Arkeoloji); SÖZ (Sinema ve Televizyon, Tarih, Sanat Tarihi, Türk Dili ve Edebiyatı)",
+          "test_dates": "Her yıl Haziran ayında ÖSYM takviminde uygulanır; tercih dönemi Temmuz sonu – Ağustos başı",
+          "applies_to_programs": "Merkezi YKS ile öğrenci alan Mimarlık, Fen-Edebiyat, Dijital Oyun Tasarımı ve Sinema ve Televizyon programları"
+        },
+        {
+          "exam_name": "MSGSÜ Özel Yetenek Sınavı (GSF / İletişim / KVKYO — 2 Aşamalı)",
+          "modules_or_topics": "2026 TYT Barajları: Resim ve Geleneksel Türk Sanatları 150; Seramik ve Cam 185; Heykel, Tekstil ve Moda Tasarımı, Fotoğraf, Sahne Dekorları ve Kostümü, Sanat Eserleri Konservasyonu ve Restorasyonu 200; Grafik Tasarımı ve Çizgi Film ve Animasyon 300 (engelli adaylarda ilgili kılavuza göre genellikle 100 TYT). 1. Aşama: Ortak Baraj Sınavı (Resim, Heykel, Seramik ve Cam, Tekstil ve Moda Tasarımı, Geleneksel Türk Sanatları, Sahne Dekorları ve Kostümü; 50x70 cm mühürlü kâğıt, yaklaşık 180 dk gözleme/nesne kompozisyonu çizim sınavı, 100 üzerinden en az 40 baraj puanı). Fotoğraf ve Sanat Eserleri Konservasyonu ve Restorasyonu kendi ayrı bölüm baraj sınavlarını uygular. 2. Aşama: Bölüm yerleştirme/uygulama sınavları (Sanat Eserleri Konservasyonu ve Restorasyonu için dosya-mülakat). MSGSÜ geçmiş kılavuzlarında kullanılan Yerleştirme Puanı (YP) formülü: aynı alan YP = (0,55 × ÖYSP × 5) + (0,12 × OBP) + (0,45 × TYT-P) + (0,06 × OBP); diğer alanlar YP = (0,55 × ÖYSP × 5) + (0,12 × OBP) + (0,45 × TYT-P).",
+          "test_dates": "2026-2027 dönemi gerçekleşen takvim: Çevrim içi ön kayıt 27–31 Temmuz 2026 (mazeretli 3 Ağustos); Ortak Baraj 18–19 Ağustos; Fotoğraf Baraj 20 Ağustos; KVKYO Baraj 21 Ağustos; Bölüm sınavları 24 Ağustos – 4 Eylül 2026",
+          "applies_to_programs": "Resim, Heykel, Seramik ve Cam, Tekstil ve Moda Tasarımı, Geleneksel Türk Sanatları, Sahne Dekorları ve Kostümü, Fotoğraf, Sanat Eserleri Konservasyonu ve Restorasyonu; 2026'da Grafik Tasarımı ve Çizgi Film ve Animasyon (2027 YKS'den itibaren merkezi yerleştirme planlı)"
+        },
+        {
+          "exam_name": "İstanbul Devlet Konservatuvarı Özel Yetenek Sınavları",
+          "modules_or_topics": "Program bazlı performans/işitme/oyunculuk sınavları (kılavuzlarda Müzik ve Bale programlarının çoğunda TYT 150, Müzoloji TYT 185, Tiyatro TYT 230 barajı)",
+          "test_dates": "Her yıl yaz döneminde Konservatuvar sınav kılavuzunda ilan edilir",
+          "applies_to_programs": "İstanbul Devlet Konservatuvarı lisans programları"
+        },
+        {
+          "exam_name": "MSGSÜ İngilizce Yeterlik ve Seviye Tespit Sınavı / Ortak Zorunlu Yabancı Dil Muafiyet Sınavı",
+          "modules_or_topics": "Yabancı Diller Yüksekokulu tarafından yürütülür. Psikoloji (İngilizce) için hazırlık muafiyet barajı 70/100; Türkçe lisans programları içinse müfredattaki ortak zorunlu yabancı dil derslerinden muafiyet sınavı yapılır",
+          "test_dates": "Akademik yıl başında (genellikle Eylül)",
+          "applies_to_programs": "Psikoloji (İngilizce) zorunlu hazırlık muafiyeti; diğer Türkçe programlarda ortak zorunlu yabancı dil dersi muafiyeti"
+        }
+      ],
+      "interview_required": "YKS merkezi yerleştirme programlarında mülakat yoktur. Özel yetenek kanadında yalnızca belirli bölümlerde (ör. Sanat Eserleri Konservasyonu ve Restorasyonu 2. aşama dosya-mülakat ve Konservatuvar programları) mülakat/uygulama değerlendirmesi yapılır."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "MSGSÜ lisans programlarının büyük çoğunluğu %100 Türkçedir. İstisna olan %100 İngilizce Psikoloji lisans programı için 1 yıl zorunlu İngilizce Hazırlık eğitimi uygulanır; muafiyet için MSGSÜ İngilizce Yeterlik Sınavı'ndan en az 70/100 veya TOEFL iBT en az 96 ya da PTE Akademik en az 78 puan alınması gerekir. Uluslararası sınav sonuçları son 2 yıl içinde ve Türkiye'de devlet üniversitelerinde bulunan sınav merkezlerinden alınmış olmalıdır (IELTS resmi muafiyet tablosunda listelenmemektedir / UNVERIFIED). Muafiyet belgeleri yeterlik sınavından 1 hafta önce dilekçeyle Yabancı Diller Yüksekokulu'na teslim edilmelidir.",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": "MSGSÜ'deki Mimarlık, Güzel Sanatlar, İletişim ve Psikoloji dışındaki Fen-Edebiyat lisans programları %100 Türkçedir. T.C. vatandaşlarının Türk MEB lise diploması yeterlidir.",
+      "notes": "İngilizce eğitim veren özel Türk liselerinden mezun olmak MSGSÜ İngilizce Hazırlık (Psikoloji-İngilizce) veya ortak zorunlu yabancı dil ders muafiyeti sağlamaz; aday MSGSÜ yeterlik sınavına girmeli veya geçerli TOEFL iBT (96+) / PTE Akademik (78+) belgesini sunmalıdır."
+    },
+    "application_process": {
+      "portal": "Merkezi programlar: ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) ve kesin kayıt için e-Devlet / MSGSÜ Öğrenci İşleri. Özel Yetenek programları: MSGSÜ Başvuru Otomasyonu (basvuru.msgsu.edu.tr).",
+      "deadlines": [
+        {
+          "round": "YKS Sınav Başvurusu",
+          "date": "Genellikle Şubat – Mart (ÖSYM yıllık takvimine göre)",
+          "note": "Özel yetenek adayları için TYT zorunludur; merkezi yerleştirme adayları için TYT + ilgili AYT oturumu zorunludur"
+        },
+        {
+          "round": "Özel Yetenek Ön Kayıt (MSGSÜ Başvuru Otomasyonu)",
+          "date": "27 – 31 Temmuz 2026 (mazeretli belge eksikliği 3 Ağustos 2026)",
+          "note": "Çevrim içi ön kayıt basvuru.msgsu.edu.tr üzerinden yapılır; sonraki yıllarda Temmuz sonu – Ağustos başı takip edilmelidir"
+        },
+        {
+          "round": "YKS Merkezi Tercih Dönemi",
+          "date": "Temmuz sonu – Ağustos başı",
+          "note": "Mimarlık Fakültesi, Fen-Edebiyat, Dijital Oyun Tasarımı ve Sinema ve Televizyon (2027'den itibaren Grafik Tasarımı ve Çizgi Film-Animasyon dahil)"
+        },
+        {
+          "round": "Özel Yetenek Sınav Takvimi (1. ve 2. Aşama)",
+          "date": "18 Ağustos – 4 Eylül 2026",
+          "note": "Baraj sınavları 18–21 Ağustos; bölüm sınavları 24 Ağustos – 4 Eylül; sonuçlar Eylül başında ilan edilir"
+        },
+        {
+          "round": "Kesin Kayıt ve Yabancı Dil Muafiyet Başvurusu",
+          "date": "Ağustos sonu – Eylül ayı",
+          "note": "TOEFL iBT / PTE Akademik muafiyet dilekçesi, yeterlik sınavı tarihinden 1 hafta önce Yabancı Diller Yüksekokulu'na teslim edilmelidir"
+        }
+      ],
+      "reference_letters_count": "0 (YKS ve GSF Özel Yetenek sınavlarında tavsiye mektubu istenmez)",
+      "essays_or_personal_statement": "Yok (YKS ve standart GSF çizim sınavlarında niyet mektubu/essay istenmez)",
+      "portfolio_or_maker_supplement": "GSF ortak barajlı bölümlerde portfolyo ön elemesi yerine yerinde 50x70 cm çizim/uygulama sınavı uygulanır. Kültür Varlıklarını Koruma ve Onarım Yüksekokulu Sanat Eserleri Konservasyonu ve Restorasyonu bölümü 2. aşamada dosya-mülakat uygular.",
+      "required_documents_checklist": [
+        "ÖSYM YKS Sonuç / TYT Puan Belgesi (ve merkezi programlarda YKS Yerleştirme Belgesi — ais.osym.gov.tr / e-Devlet)",
+        "Lise Diploması aslı veya e-Devlet mezuniyet belgesi",
+        "T.C. Kimlik Kartı bilgileri (e-Devlet e-kayıt veya yüz yüze kesin kayıt için)",
+        "Askerlik durum belgesi (ilgili yaş ve cinsiyetteki adaylar için e-Devlet)",
+        "Özel Yetenek adayları için: basvuru.msgsu.edu.tr çevrim içi ön kayıt çıktısı, sınav giriş belgesi ve kılavuzda belirtilen vesikalık fotoğraf/kimlik şartları",
+        "Sanat Eserleri Konservasyonu ve Restorasyonu 2. aşama adayları için: Kılavuz formatına uygun portfolyo/dosya",
+        "Psikoloji (İngilizce) hazırlık muafiyeti talep ediliyorsa: TOEFL iBT (96+) veya PTE Akademik (78+) resmi sonuç belgesi ve dilekçe (son 2 yıl, devlet üniversitesi sınav merkezi şartı)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "0 TRY (Devlet Üniversitesi — T.C. vatandaşları için örgün lisans ücretsiz; uluslararası/YÖS harçları ayrıdır)",
+      "annual_tuition_eu": "0 TRY (T.C. vatandaşları için normal 8 yarıyıl ücretsizdir. Normal süreyi aşan T.C. vatandaşı öğrenciler için 2025-2026 yıllık katkı payı örnekleri: İstanbul Devlet Konservatuvarı 3.644 TL, Mimarlık Fakültesi 2.400 TL, Güzel Sanatlar Fakültesi 1.950 TL, Fen-Edebiyat/İletişim Fakültesi 1.760 TL, KVKYO 1.180 TL. Yabancı uyruklu/kendi imkânlarıyla okuyan öğrenciler Cumhurbaşkanlığı Kararı kapsamındaki cari hizmet maliyeti öğrenim ücretini Güz/Bahar 2 taksitte öder; kesin yıllık uluslararası tablo harc@msgsu.edu.tr / ÖİDB tarafından belirlenir)",
+      "estimated_annual_living_cost": "UNVERIFIED (İstanbul merkez kampüslerinde — Fındıklı, Beşiktaş, Bomonti — barınma ağırlıklı olarak KYK yurtları veya özel yurt/ev seçenekleriyle sağlanır; kampüs yemekhanesi Akıllı Kart sistemiyle çalışır — akillikart.msgsu.edu.tr. 2026-2027 kesin yıllık toplam yaşam maliyeti doğrulanmamıştır)",
+      "visa_blocked_account_or_proof": "Uygulanmaz (T.C. vatandaşları için yurt içi eğitim; vize veya bloke hesap gerekmez)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "MSGSÜ Başarı Bursu ve İhtiyaç Bursu (Burs Koordinatörlüğü)",
+          "coverage": "Başarı bursu (yüksek GANO'lu öğrencilere nakdi destek), 9 aylık İhtiyaç Bursu ve dönem içi tek seferlik Özel İhtiyaç Bursu",
+          "criteria": "Akademik başarı (GANO sıralaması) veya belgelenmiş mali ihtiyaç",
+          "deadline": "Akademik takvimde ilan edilen başvuru döneminde basvuru.msgsu.edu.tr üzerinden çevrim içi"
+        },
+        {
+          "name": "MSGSÜ Yurt Bursu, Yemek Bursu ve Ayni Destek",
+          "coverage": "Mevcut kontenjanlar dâhilinde 1 akademik yıl yurt bursu, üniversite yemekhanelerinde karşılıksız öğle yemeği bursu ve kırtasiye/kitap/giysi ayni desteği",
+          "criteria": "İhtiyaç değerlendirmesi ve kontenjan sıralaması",
+          "deadline": "Akademik yıl başında Burs Koordinatörlüğü duyurularına göre"
+        },
+        {
+          "name": "Sanayi-i Nefise Vakfı ve Dış Kurum/Vakıf Bursları (TEV, KYK vb.)",
+          "coverage": "Bağış/vakıf kaynaklı aylık öğrenim bursları ile KYK karşılıksız burs/kredi",
+          "criteria": "İlgili vakfın veya kamu kurumunun (GSB/KYK) yıllık mevzuatı ve başarı/ihtiyaç koşulları",
+          "deadline": "MSGSÜ Burs Koordinatörlüğü duyuruları ve KYK için Ekim–Kasım e-Devlet takvimi"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": "MSGSÜ'de Çift Anadal (ÇAP) ve Yandal olanakları bulunur: ÇAP için genel standart en az 3.00/4.00 GANO, tüm dersleri başarmış olma ve ilgili bazı fakültelerde sınıf içi ilk %20 başarı dilimi şartıdır (yetenek sınavlı bölümlerde ayrıca yetenek/mülakat değerlendirmesi aranabilir). Sanat, mimarlık, tasarım ve sinema alanlarında yüksek lisans ve sanatta yeterlik programları güçlüdür.",
+    "fit_by_field": {
+      "cs_software": "MSGSÜ'de Bilgisayar Bilimi veya Yazılım Mühendisliği lisans programı YOKTUR. Yazılım ve etkileşimli medya kesişimine en yakın seçenek İletişim Fakültesi altındaki Dijital Oyun Tasarımı (SAY, 2026: 123.580) ile Fen-Edebiyat İstatistik/Matematik bölümleridir.",
+      "core_engineering": "MSGSÜ'de Mühendislik Fakültesi ve çekirdek mühendislik (Makine, Elektrik-Elektronik, Havacılık, Endüstri, Malzeme vb.) lisans programları YOKTUR.",
+      "design_3d_modeling": "MSGSÜ'nün amiral gemisi alanlarından biridir: Mimarlık Fakültesi bünyesinde Mimarlık (SAY, 2026: 72.789), Endüstriyel Tasarım (SAY, 2026: 84.409), İç Mimarlık (SAY, 2026: 111.176) ve Şehir ve Bölge Planlama (SAY, 2026: 166.715) portfolyosuz/yetenek sınavsız merkezi YKS ile alır. Ayrıca İletişim Fakültesi'nde Dijital Oyun Tasarımı (SAY, 2026: 123.580) 3B ve oyun tasarımı odağıyla öne çıkar.",
+      "biomedical_bioeng": "MSGSÜ'de Biyomedikal Mühendisliği veya Biyomühendislik lisans programı YOKTUR.",
+      "molecular_compbio": "Moleküler Biyoloji/Genetik veya Kimya/Biyoloji lisans programı yoktur. Fen-Edebiyat Fakültesi bünyesinde temel sayısal bilimler olarak İstatistik (SAY, 2026: 120.870), Matematik (SAY, 2026: 148.879) ve Fizik (SAY, 2026: 184.884) lisans programları yer alır.",
+      "medicine_health": "MSGSÜ'de Tıp, Diş Hekimliği, Eczacılık veya Sağlık Bilimleri lisans programı YOKTUR.",
+      "econ_business_finance": "MSGSÜ'de Ekonomi, İşletme, Finans veya İİBF lisans programı YOKTUR.",
+      "law_ir_politics": "MSGSÜ'de Hukuk, Siyaset Bilimi veya Uluslararası İlişkiler lisans programı YOKTUR.",
+      "psychology_cogsci": "Fen-Edebiyat Fakültesi altında 2026'da ilk kez öğrenci alan Psikoloji (%100 İngilizce, EA, 2026: 57.464, kont. 30) yeni lisans programı mevcuttur (1 yıl zorunlu İngilizce hazırlık içerir). Bilişsel Bilim/Sinirbilim bağımsız lisans programı yoktur.",
+      "humanities_arts_media": "Türkiye'nin en köklü sanat ve tasarım akademisi (1882): YKS ile Sinema ve Televizyon (SÖZ, 2026: 2.794), Tarih (SÖZ, 2026: 9.815), Sanat Tarihi (SÖZ, 2026: 11.878), Türk Dili ve Edebiyatı (SÖZ, 2026: 24.228), Sosyoloji (EA, 157.915), Felsefe (EA, 236.796) ve Arkeoloji (EA, 258.274); Özel Yetenek Sınavı ile Resim, Heykel, Seramik ve Cam, Tekstil ve Moda Tasarımı, Fotoğraf, Sahne Dekorları ve Kostümü, Geleneksel Türk Sanatları, Sanat Eserleri Konservasyonu ve Restorasyonu ile (2026'da Özel Yetenek, 2027'den itibaren merkezi yerleştirme planlı) Grafik Tasarımı ve Çizgi Film ve Animasyon. Ayrıca İstanbul Devlet Konservatuvarı (Müzik, Bale, Tiyatro, Müzoloji; TYT 150–230 özel yetenek) mevcuttur."
+    },
+    "general_notes": {
+      "advantages": [
+        "Türkiye'nin 1882 kuruluşlu en köklü güzel sanatlar, mimarlık ve tasarım ihtisas devlet üniversitesi (İstanbul Fındıklı/Beşiktaş/Bomonti yerleşkeleri, İstanbul Resim ve Heykel Müzesi bağı)",
+        "T.C. vatandaşları için örgün lisans eğitim ücreti 0 TRY",
+        "Mimarlık, İç Mimarlık, Endüstriyel Tasarım, Şehir ve Bölge Planlama, Dijital Oyun Tasarımı ve Sinema-TV gibi yüksek talep gören programlara özel yetenek sınavsız/portfolyosuz doğrudan YKS ile erişim",
+        "Sinema ve Televizyon (SÖZ 2.794), Tarih (9.815) ve Sanat Tarihi (11.878) gibi sözel alanlarda Türkiye'nin en yüksek tercih edilen programlarından biri",
+        "2026'da yeni açılan %100 İngilizce Psikoloji lisans programı ile sosyal bilimler portföyünün genişlemesi",
+        "Resim, Heykel, Grafik, Tekstil, Fotoğraf ve Konservatuvar ekseninde güçlü atölye ve usta-çırak eğitim geleneği; Sanayi-i Nefise Vakfı ve MSGSÜ Burs Koordinatörlüğü destekleri"
+      ],
+      "risks_and_traps": [
+        "KRİTİK MEVZUAT DEĞİŞİKLİĞİ: İletişim Fakültesi Grafik Tasarımı ile Çizgi Film ve Animasyon bölümlerinde 2026'da ertelenen merkezi YKS yerleştirmesine geçişin 2027 YKS'den itibaren uygulanması planlanmaktadır; adaylar sınav türünü ve puan türünü (EA/SÖZ) mutlaka güncel ÖSYM kılavuzundan doğrulamalıdır",
+        "Özel yetenek sınavı takvimleri çok sıkışıktır (2026 ön kayıt yalnız 5 gün: 27–31 Temmuz; sınavlar 18 Ağustos – 4 Eylül) ve TYT barajları yıllara göre değişebilmektedir (2025'te baraj yokken 2026'da Resim/GTS için 150, Seramik ve Cam için 185 uygulanmıştır)",
+        "AP skorları ve İngilizce eğitim veren özel Türk lisesi mezuniyeti ne YKS/Özel Yetenek kabulünde ne de Psikoloji (İngilizce) hazırlık muafiyetinde doğrudan geçerlidir; IELTS resmi muafiyet tablosunda doğrulanmamıştır (TOEFL iBT 96+ / PTE 78+ devlet üniversitesi merkez şartıyla)",
+        "MSGSÜ genel ve alan QS 2026 listelerinde yer almamaktadır; yurt dışı yüksek lisans hedefleyen öğrencilerin portfolyo, İngilizce yeterlik ve proje çıktısını kendi inisiyatifiyle güçlendirmesi gerekir",
+        "Mühendislik, CS, Tıp, Hukuk ve Ekonomi/İşletme lisans programları üniversitede bulunmamaktadır"
+      ],
+      "rk_l11_l12_course_advice": "MSGSÜ hedefleyen bir aday için L11–L12 planlaması seçilen kabul kanalına göre netleştirilmelidir: (1) Merkezi YKS Sayısal (Mimarlık, İç Mimarlık, Endüstriyel Tasarım, Şehir ve Bölge Planlama, Dijital Oyun Tasarımı, İstatistik/Matematik/Fizik): AYT Matematik ve Fen omurgası önceliklidir; yurt dışı tasarım/mimarlık seçeneğini de açık tutan adaylar AP Calculus AB/BC, AP Physics veya AP 2-D/3-D Art and Design ile portfolyo üretebilir. (2) Merkezi YKS Sözel/EA (Sinema ve TV, Tarih, Sanat Tarihi, TDE, Psikoloji-İngilizce): Sinema ve TV için SÖZ sıralaması çok rekabetçidir (2026: 2.794); Psikoloji-İngilizce için EA sıralaması (2026: 57.464) ve yüksek İngilizce yeterlik (TOEFL iBT 96+ / PTE 78+ veya MSGSÜ Yeterlik 70+) hazırlanmalıdır. (3) Özel Yetenek (GSF/KVKYO/Konservatuvar): TYT barajlarını (bölümüne göre 150–300; ayrıca YP hesabında TYT ve OBP ağırlığı nedeniyle yüksek TYT her zaman avantajdır) güvenceye alırken 50x70 cm gözleme dayalı karakalem/desen pratiği ve 2027'den itibaren Grafik/Animasyon için merkezi yerleştirme ihtimaline karşı YKS AYT hazırlığı paralel yürütülmelidir."
+    },
+    "verification_gaps": [
+      "MSGSÜ resmi web sitesinde (msgsu.edu.tr) merkezi bir AP 1. sınıf ders muafiyeti / kredi dönüşüm tablosu bulunamadı; AP Calculus AB ve AP Seminar/Research politikaları UNVERIFIED bırakıldı",
+      "2026-2027 Özel Yetenek Sınavı Kılavuzu PDF'inin tam metnindeki güncel ÖYP/YP katsayı formülü tekil PDF'ten birebir okunamadı (MSGSÜ geçmiş kılavuzundaki 0,55×ÖYSP×5 + 0,12×OBP + 0,45×TYT-P (+ alan ek 0,06×OBP) formülü referans olarak belirtildi); 2027 döngüsünde güncel kılavuzdan teyit edilmelidir",
+      "Grafik Tasarımı ve Çizgi Film ve Animasyon bölümlerinin 2027 YKS'den itibaren merkezi yerleştirme puan türü (EA/SÖZ) ve kontenjanı 2027 ÖSYM kılavuzu yayımlanmadığından henüz kesinleşmemiştir; Çizgi Film ve Animasyon 2026 kontenjan sayısı doğrulanamadı",
+      "Fizik bölümünün 2025 YKS sıralaması arama indeksinde çelişkili göründüğünden (141.088 vs 2026 184.884) ve Sosyoloji/Felsefe/Arkeoloji 2025 sıralamaları 2026 değerleriyle tekrarlandığından bu bölümler için yalnız 2026 YKS verisi yazıldı; 9 haneli eksik ÖSYM program kodları için canlı YÖK Atlas/ÖSYM Tablo 4 kontrolü önerilir",
+      "Yabancı Diller Yüksekokulu muafiyet sayfasında IELTS eşdeğerliği doğrulanamadı (yalnız MSGSÜ Yeterlik 70+, TOEFL iBT 96+, PTE Akademik 78+ doğrulandı)",
+      "2026-2027 uluslararası öğrenci cari hizmet maliyeti yıllık öğrenim ücreti tarifesi ve MSGSÜ öğrencileri için kesin yıllık yaşam/yurt maliyeti rakamları tekil resmi PDF'ten doğrulanamadı"
+    ],
+    "source_urls": [
+      "https://msgsu.edu.tr/",
+      "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/",
+      "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/mimarlik/",
+      "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/ic-mimarlik/",
+      "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/endustriyel-tasarim/",
+      "https://msgsu.edu.tr/akademik/mimarlik-fakultesi/bolumler/sehir-ve-bolge-planlama/",
+      "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/",
+      "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/resim/",
+      "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/heykel/",
+      "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/seramik-ve-cam/",
+      "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/tekstil-ve-moda-tasarimi/",
+      "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/fotograf/",
+      "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/sahne-dekorlari-ve-kostumu/",
+      "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/geleneksel-turk-sanatlari/",
+      "https://msgsu.edu.tr/akademik/guzel-sanatlar-fakultesi/bolumler/sinema-televizyon/",
+      "https://msgsu.edu.tr/akademik/iletisim-fakultesi/",
+      "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/grafik-tasarimi-bolumu/",
+      "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/cizgi-film-ve-animasyon/",
+      "https://msgsu.edu.tr/akademik/iletisim-fakultesi/bolumler/dijital-oyun-tasarimi/",
+      "https://msgsu.edu.tr/akademik/kultur-varliklarini-koruma-ve-onarim-yuksekokulu-2/",
+      "https://msgsu.edu.tr/akademik/istanbul-devlet-konservatuvari/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/psikoloji-bolumu/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/sanat-tarihi/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/sosyoloji/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/tarih/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/turk-dili-ve-edebiyati-bolumu/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/matematik/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/fizik/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/istatistik/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/felsefe/",
+      "https://msgsu.edu.tr/akademik/fen-edebiyat-fakultesi/bolumler/arkeoloji/",
+      "https://msgsu.edu.tr/akademik/yabanci-diller-yuksekokulu/",
+      "https://msgsu.edu.tr/universite/daire-baskanliklari/ogrenci-isleri-daire-baskanligi/",
+      "https://msgsu.edu.tr/universite/koordinatorlukler/burs-koordinatorlugu/",
+      "https://msgsu.edu.tr/universite/yonetmelik-ve-yonergeler/",
+      "https://msgsu.edu.tr/ogrenci/kayit/",
+      "https://msgsu.edu.tr/ogrenci/kampuste-yasam/beslenme/",
+      "https://msgsu.edu.tr/wp-content/uploads/2026/09/Ogrenci-Rehberi-4-Eylul_compressed.pdf",
+      "https://basvuru.msgsu.edu.tr/",
+      "https://akillikart.msgsu.edu.tr/",
+      "https://yokatlas.yok.gov.tr/",
+      "https://www.osym.gov.tr/"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -21527,11 +23234,11 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
   "totalPlanned": 95,
-  "verifiedCount": 58,
+  "verifiedCount": 61,
   "byRegion": {
     "EU": {
       "total": 39,
-      "done": 21
+      "done": 23
     },
     "UK": {
       "total": 18,
@@ -21543,7 +23250,7 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
     },
     "TR": {
       "total": 10,
-      "done": 9
+      "done": 10
     }
   },
   "queue": [
@@ -21984,8 +23691,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Fransa",
       "region": "EU",
       "official_domain": "sciencespo.fr",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 45,
@@ -21994,8 +23701,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Hollanda",
       "region": "EU",
       "official_domain": "eur.nl",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 46,
@@ -22244,8 +23951,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "msgsu.edu.tr",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 71,

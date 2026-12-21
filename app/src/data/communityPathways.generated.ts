@@ -243,44 +243,51 @@ export const COMMUNITY_PATHWAY_ENTRIES: DeclarativePathwayEntry[] = [
   },
   {
     "id": "comm_eu_sciencespo_ir",
+    "dossierId": "eu_sciencespo",
     "region": "EU",
     "country": "Fransa",
     "university": "Sciences Po Paris",
-    "program": "Undergraduate College — Siyaset Bilimi & Uluslararası İlişkiler",
-    "qsRankLabel": "Siyaset / Uİ Zirve",
+    "program": "BA Undergraduate College (7 Kampüs) + 11 Uluslararası Çift Diploma",
+    "qsRankLabel": "Politics #3 • QS #=367",
     "qsRankNumeric": 90,
-    "title": "Sciences Po — Siyaset Bilimi & Uluslararası İlişkiler (İngilizce Kampüsler)",
-    "degreeDuration": "3 Yıl • İngilizce / Çift Dil",
+    "title": "Sciences Po — Siyaset & Uİ (#3 Dünya) • İngilizce Kampüsler & Çift Diploma",
+    "degreeDuration": "3 Yıl (Çift Dip. 4 Yıl) • İngilizce / Çift Dil",
     "tuitionBand": "moderate",
-    "tuitionLabel": "Aile gelirine göre kademeli harç + Emile Boutmy bursu (resmi sayfa teyidi gerekir)",
+    "tuitionLabel": "AB-dışı €15.090/yıl sabit (2027/28) • Émile Boutmy (Tam / €9.500 indirim)",
     "instructionLanguage": "EN",
     "relevantTrackIds": [
       "law_ir_politics",
+      "econ_business_finance",
       "humanities_arts_media"
     ],
     "examplePrograms": [
-      "Menton (Ortadoğu-Akdeniz), Le Havre, Reims (İngilizce track'ler)",
-      "Columbia / UC Berkeley / LSE ile çift diploma opsiyonları"
+      "İngilizce track: Le Havre (Asya-Pasifik), Menton (Ortadoğu-Akdeniz), Reims (Kuzey Amerika)",
+      "11 uluslararası çift diploma: Columbia, UC Berkeley, UCL, UBC, NUS, HKU, Keio, Sydney, LUISS, FU Berlin, FGV",
+      "7 Fransız çift diploma / BASc (ESCP Business School, Sorbonne, Paris Cité vb.)"
     ],
     "requiredExams": [
-      "Akademik dosya + yazılı essay'ler + çevrimiçi mülakat",
-      "İngilizce yeterlilik (C1/IELTS eşiği kontrol edilmeli)"
+      "Doğrudan Sciences Po uluslararası portalı (Parcoursup dışı; YKS şartı yok)",
+      "4 değerlendirme sütunu: akademik dosya + notlar + yazılı denemeler + çevrimiçi mülakat",
+      "Güçlü İngilizce yeterliliği (girişte İngilizce track'lerde Fransızca şart değil)"
     ],
-    "deadlineNote": "Aralık–Nisan (uluslararası başvuru turları)",
-    "sourceNote": "Topluluk başlangıç kartı — güncel ücret kademeleri ve Emile Boutmy son tarihleri sciencespo.fr'den kontrol edilmelidir.",
+    "deadlineNote": "Émile Boutmy bursu: 13 Ocak 2027 • Nihai kapanış: 1 Mart 2027",
+    "sourceNote": "Resmî sciencespo.fr (2027/28 harç güncellemesi 17 Ara 2026) + QS 2026 (Politics #3, genel #=367) doğrulandı.",
     "rules": {
       "requiresHumanitiesOrWriting": true,
       "minGpa": 84,
       "budgetGate": "moderate"
     },
     "advantages": [
-      "Uluslararası ilişkiler, diplomasi ve kamu politikasında Avrupa'nın önde gelen okulu; Emile Boutmy bursu T.C. vatandaşlarına açık."
+      "QS Subject 2026 Politics & International Studies #3; YKS şartı olmadan 11 küresel çift diploma seçeneği.",
+      "Émile Boutmy bursu T.C. vatandaşlarına açık (tam harç muafiyeti veya €9.500/yıl indirim)."
     ],
     "risks": [
-      "Güçlü yazma, güncel dünya olayları ve sözlü mülakat performansı ister."
+      "Émile Boutmy son tarihi (13 Ocak) nihai kapanıştan (1 Mart) öncedir ve çift diplomalarda geçerli değildir.",
+      "Sabit TOEFL/IELTS eşikleri ve AP muafiyeti erişilebilen sayfalarda UNVERIFIED; güçlü mülakat performansı şarttır."
     ],
     "bridgeActions": [
-      "AP Karşılaştırmalı Devlet / AP Tarih / AP English Lang + AP Seminer/Araştırma gibi analitik yazma dersleri profili güçlendirir."
+      "Analitik yazma ve güncel dünya olaylarına odaklanın; AP Tarih / Karşılaştırmalı Devlet / AP Eng. Lang destekler.",
+      "Burs düşünülüyorsa başvuruyu 13 Ocak 2027 öncesi tamamlayıp 'Financial information' bölümünü işaretleyin."
     ]
   },
   {
@@ -1228,6 +1235,104 @@ export const COMMUNITY_PATHWAY_ENTRIES: DeclarativePathwayEntry[] = [
     "bridgeActions": [
       "Tıp hedefinde AYT Fen/Matematik + OBP'yi zirvede tutun; mühendislik ve diş/eczacılık için SAY odaklanın.",
       "İngilizce/%30 İngilizce programlar için İÜC YDYO (70+), YDS/e-YDS (70) veya TOEFL iBT (84) hazırlığı yapın."
+    ]
+  },
+  {
+    "id": "comm_tr_msgsu",
+    "dossierId": "tr_msgsu",
+    "region": "TR",
+    "country": "Türkiye",
+    "university": "Mimar Sinan Güzel Sanatlar Üniversitesi (MSGSÜ)",
+    "program": "Mimarlık (72.789) / End. Tasarım (84.409) / Sinema-TV (2.794) / Psikoloji / GSF",
+    "qsRankLabel": "TR Sanat & Mimarlık Zirve",
+    "qsRankNumeric": 500,
+    "title": "MSGSÜ — Mimarlık, Tasarım, Sinema-TV, Psikoloji (İng.) & Özel Yetenek (GSF)",
+    "degreeDuration": "4 Yıl • Devlet (€0)",
+    "tuitionBand": "free",
+    "tuitionLabel": "€0 (Devlet Üniversitesi — T.C. vatandaşları ücretsiz)",
+    "instructionLanguage": "TR",
+    "relevantTrackIds": [
+      "design_3d_industrial",
+      "humanities_arts_media",
+      "psychology_cogsci"
+    ],
+    "examplePrograms": [
+      "Mimarlık (SAY 72.789) • Endüstriyel Tasarım (84.409) • İç Mimarlık (111.176) • Dijital Oyun Tasarımı (123.580)",
+      "Sinema ve Televizyon (SÖZ 2.794) • Tarih (9.815) • Sanat Tarihi (11.878) • Psikoloji %100 İng. (EA 57.464)",
+      "GSF Özel Yetenek: Resim, Heykel, Seramik ve Cam, Tekstil ve Moda, Fotoğraf, Sahne Dekoru, Grafik (2027'de YKS!)"
+    ],
+    "requiredExams": [
+      "YKS (SAY / EA / SÖZ) + OBP — Mimarlık, Tasarım, Sinema-TV, Psikoloji, Fen-Edebiyat",
+      "GSF Özel Yetenek Sınavı: TYT barajı (150–300) + 2 aşamalı çizim/uygulama sınavı",
+      "Psikoloji (%100 İng.): MSGSÜ Yeterlik 70+ / TOEFL iBT 96+ / PTE 78+"
+    ],
+    "deadlineNote": "GSF Ön Kayıt: 27–31 Temmuz • Sınavlar: Ağustos–Eylül • YKS: Haziran",
+    "sourceNote": "Resmî msgsu.edu.tr (43 canlı URL, 2026 YKS & 2026-27 Özel Yetenek takvimi) doğrulandı.",
+    "rules": {
+      "requiresYks": true
+    },
+    "advantages": [
+      "Türkiye'nin köklü mimarlık, tasarım ve güzel sanatlar ekolü (€0 devlet); 2026'da %100 İngilizce Psikoloji açıldı.",
+      "Dijital Oyun Tasarımı (SAY 123.580) ve Sinema-TV (SÖZ 2.794) gibi güncel yaratıcı lisans seçenekleri."
+    ],
+    "risks": [
+      "Grafik Tasarımı ve Çizgi Film ve Animasyon 2027 YKS yerleştirmelerinden itibaren Özel Yetenek yerine merkezi yerleştirmeye geçecek!",
+      "CS, mühendislik, tıp, hukuk ve ekonomi/işletme programları bulunmaz; merkezi AP muafiyet tablosu yoktur."
+    ],
+    "bridgeActions": [
+      "GSF hedefinde TYT barajını (150–300) geçip 50×70 cm gözleme dayalı çizim ve portfolyo hazırlığını L11'de başlatın.",
+      "Mimarlık/Endüstriyel Tasarım/Dijital Oyun için YKS SAY, Sinema-TV için SÖZ odağını koruyun."
+    ]
+  },
+  {
+    "id": "comm_eu_eur_rotterdam",
+    "dossierId": "eu_eur",
+    "region": "EU",
+    "country": "Hollanda",
+    "university": "Erasmus University Rotterdam (EUR)",
+    "program": "IBEB / Econometrics / IBA (NF) / Psychology (NF) / IBCoM / EUC / MISOC",
+    "qsRankLabel": "QS 2026 #140 • Fin #45",
+    "qsRankNumeric": 140,
+    "title": "EUR Rotterdam — Ekonomi (#54), İşletme, Psikoloji & EUC (TR + AP / OMPT)",
+    "degreeDuration": "3 Yıl • %100 İngilizce",
+    "tuitionBand": "moderate",
+    "tuitionLabel": "AB-dışı €14.700–€17.800/yıl (2027/28) • AB €2.771 (€6.000 EUC)",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": [
+      "econ_business_finance",
+      "psychology_cogsci",
+      "humanities_arts_media",
+      "law_ir_politics",
+      "cs_software_modeling"
+    ],
+    "examplePrograms": [
+      "IBEB (Ekonomi — NF 15 Oca, 500 yer) • Econometrics & OR / BSc² Çift Derece",
+      "RSM IBA (İşletme — NF 15 Oca, 650 yer) • International Bachelor Psychology (NF 15 Oca, 120 EN yer)",
+      "IBCoM (İletişim ve Medya) • MISOC • EUC (Liberal Arts & Sciences)"
+    ],
+    "requiredExams": [
+      "Türk Diploması: YKS gerekmez; OMPT-A (%70) / B (%60) / D (>%75) VEYA ABD/AP rotası (4 bağımsız AP, Calc AB/BC ≥4)",
+      "AP Seminar ve AP Research kotaya SAYILMAZ; SAT/ACT ve Foundation kabul edilmez",
+      "IELTS/TOEFL şart (İngilizce eğitim veren özel Türk liseleri muafiyet sağlamaz)"
+    ],
+    "deadlineNote": "Numerus Fixus (IBEB, IBA, IBP): 15 Ocak • EUC erken: 15 Ocak • IBCoM: 15 Mart • Diğer: 1 Nisan",
+    "sourceNote": "Resmî eur.nl / rsm.nl / nuffic.nl (48 canlı URL, 2027/28 harçlar) + QS 2026 (#140) doğrulandı.",
+    "rules": {
+      "minCoreAp": 4,
+      "requiresEconOrStats": true,
+      "budgetGate": "moderate"
+    },
+    "advantages": [
+      "QS Subject 2026 Accounting & Finance #45 (NL #1), Economics & Econometrics #54 (NL #1); YKS şartı yok.",
+      "Philip Hans Franses bursu (ESE €10.000 ilk yıl harç indirimi) ve AB vatandaşlığında €2.771 statutory harç."
+    ],
+    "risks": [
+      "Hollanda'da yılda en fazla 2 Numerus Fixus programa başvurulabilir; IBEB, IBA ve IBP hepsi 15 Ocak'ta kapanır.",
+      "Ciddi konut sıkıntısı: EUR uluslararasıların yalnız ~%25'ine yer sağlayabiliyor; AP Seminar/Research sayılmaz."
+    ],
+    "bridgeActions": [
+      "L11–L12'de en az 4 bağımsız çekirdek AP (AP Calculus AB veya BC ≥4 zorunlu) + IELTS/TOEFL tamamlayın.",
+      "Econometrics & OR için OMPT-D (>%75) hazırlığını L12 sonbaharında planlayın; konut başvurularını erken başlatın."
     ]
   }
 ];

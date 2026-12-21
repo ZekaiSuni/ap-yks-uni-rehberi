@@ -1,0 +1,472 @@
+{
+  "id": "eu_eur",
+  "university_name": "Erasmus University Rotterdam (EUR)",
+  "country": "Hollanda",
+  "region": "EU",
+  "official_domain": "eur.nl",
+  "academic_year_checked": "2027-2028 akademik yılı (2026-2027 harçları ve geçiş düzenlemeleriyle karşılaştırmalı)",
+  "qs_2026_overall": "#140 dünya / #6 Hollanda (eur.nl/en/about-university/rankings resmi sayfası)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (eur.nl/en/ese/about-us/rankings resmi sayfası): Economics & Econometrics #54 dünya (Avrupa #18, Hollanda #1); Accounting & Finance #45 dünya (Avrupa #13, Hollanda #1). THE Subject 2026 Business & Economics: #24 dünya (Avrupa #6, Hollanda #1). Diğer QS Subject 2026 alan sıralamaları (Business & Management, Communication, Psychology) bu turda resmi EUR sayfalarından sayısal olarak doğrulanamadı (UNVERIFIED).",
+  "programs": [
+    {
+      "field_category": "econ_business_finance",
+      "name": "International Bachelor Economics and Business Economics (IBEB)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Erasmus School of Economics (ESE) — 2027-2028 için NUMERUS FIXUS (500 kontenjan; ilk 250 sıralama notlar + ESE müfredat temelli aktiviteyle, kalan 250 ağırlıklı kura ile belirlenir)",
+        "Son tarih: 15 Ocak 2027 23:59 CET (Studielink + EUR Admission Portal + €100 başvuru ücreti); sıralama sonuçları 15 Nisan 2027; teklif kabulü için 2 hafta",
+        "Türk Lise Diploması: doğrudan değerlendirmeye alınır; İngilizce yeterlik testi zorunlu + matematik eksik sınavı (OMPT-A min %70 veya OMPT-B min %60 — yalnız ilk deneme sayılır; OMPT-F kabul edilmez) VEYA başvuruda AP Calculus AB/BC min 4/5 College Board sonuç raporu",
+        "ABD Lise Diploması / AP rotası: en az 4 bağımsız* AP dersi (AP Calculus AB veya BC zorunlu, min 4/5; diğerleri min 3/5; 11–12. sınıf GPA min 3.00)",
+        "SAT / ACT kabul edilmiyor; Foundation programları/sertifikaları kabul edilmiyor",
+        "İngilizce (ESE): IELTS Academic 6.0 genel (alt skor şartı yok) / TOEFL iBT 4.5 (yeni ölçek) / Cambridge B2 First veya C1 Advanced 170, C2 Proficiency 180 / LanguageCert 65 / Pearson PTE Academic 61; AB-dışı vize adayları için online testler kabul edilmez"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "International Bachelor Econometrics and Operations Research",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Erasmus School of Economics (ESE) — numerus fixus DEĞİL; rolling admission (başvurular 1 Kasım 2026'da açılır)",
+        "Son tarih: AB-dışı 1 Nisan 2027 / AB 1 Mayıs 2027 (Philip Hans Franses bursu hedefleniyorsa 1 Şubat 2027)",
+        "Türk Lise Diploması (4 yıllık): İngilizce yeterlik testi zorunlu + matematik eksik sınavı zorunlu (IBEB'den farklı olarak Türk diploması satırında AP Calculus muafiyeti açıkça yazmıyor; OMPT-D >%75 veya VWO/Boswell-Bèta/CCVX Wiskunde B kabul ediliyor; OMPT-A/B/F kabul edilmiyor)",
+        "ABD Lise Diploması / AP rotası: en az 4 bağımsız* AP (AP Calculus AB veya BC zorunlu min 4/5; diğerleri min 3/5; GPA min 3.00); SAT/ACT kabul edilmiyor",
+        "İngilizce (ESE): IELTS Academic 6.0 genel (alt skor şartı yok) / TOEFL iBT 4.5 (yeni ölçek) / Cambridge 170 (C2 180) / LanguageCert 65 / Pearson PTE Academic 61; AB-dışı için online test kabul edilmez"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-econometrics-and-operations-research"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Double Bachelor BSc² in Econometrics and Economics",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc (2 ayrı BSc derecesi)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Erasmus School of Economics (ESE) — 4 yılda hem BSc Econometrics and Operations Research hem BSc Economics and Business Economics; numerus fixus DEĞİL (rolling admission)",
+        "Son tarih: AB-dışı 1 Nisan 2027 / AB 1 Mayıs 2027 (burs için 1 Şubat 2027)",
+        "Türk Lise Diploması (4 yıllık): İngilizce testi + matematik eksik sınavı zorunlu (yalnız OMPT-D >%75 veya Wiskunde B; OMPT-A/B/F yeterli değil)",
+        "ABD Lise Diploması / AP rotası: en az 4 bağımsız* AP (AP Calculus AB veya BC zorunlu min 4/5; diğerleri min 3/5; GPA min 3.00); SAT/ACT kabul edilmiyor",
+        "İngilizce (ESE): IELTS Academic 6.0 genel (alt skor şartı yok) / TOEFL iBT 4.5 (yeni ölçek) / Cambridge 170 (C2 180)"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Bachelor International Business Administration (IBA)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Rotterdam School of Management (RSM) — 3 yıl / 180 EC; NUMERUS FIXUS (650 kontenjan — resmi RSM başvuru sayfası)",
+        "Son tarihler: Studielink 15 Ocak 2027; OLAF (Online Application Form) 31 Ocak 2027; eksik İngilizce/matematik belgeleri 15 Mart 2027; sıralama sonucu 15 Nisan 2027",
+        "Seçim formülü: Akademik notlar %75 (devam eden lise öğrencisinde sondan bir önceki yıl notları) + 2 kısa İngilizce motivasyon sorusu %25",
+        "Matematik: diploma gereksinimi karşılanmazsa veya düşük not telafi edilecekse matematik yeterlik sınavı (15 Mart'a kadar); AP Calculus AB/BC (min 4) kantitatif hazırlıkta belirleyici",
+        "İngilizce (RSM): IELTS Academic 6.5 genel + her alt skorda min 6.0 (R/L/S/W) / TOEFL iBT 80 genel + R/L 18 (4.5), S 20 (4.5), W 21 (4.5) / Cambridge B2 First, C1 Advanced, C2 Proficiency veya BEC Higher 170 (her alt skorda 170) / Pearson PTE Academic 70 (her alt skorda 65) / LanguageCert Academic 70 (her alt skorda 65); AB-dışı vize adayları için online testler önerilmiyor/vize için kabul edilmiyor; Duolingo kabul edilmiyor",
+        "2027-2028 AB-dışı harç: €15,200/yıl (2026-2027: €14,000/yıl)"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/bachelor-international-business-administration"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Double Bachelor in Economics and Philosophy of Economics",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc + BA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "4 yıl / 270 EC / Campus Woudestein; BSc Economics and Business Economics + BA Philosophy of a Specific Discipline",
+        "EUR resmi sayfasında EEA başvuru son tarihi 1 Mayıs; AB-dışı başvuru son tarihi 1 Nisan (önce ana lisans koşullarının sağlanması ve vize takvimi dikkate alınmalı)"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/double-bachelor-economics-and-philosophy-economics"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Double Bachelor in Econometrics and Philosophy of Econometrics",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc + BA",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "4 yıl / 270 EC / Campus Woudestein; BSc Econometrics and Operations Research + BA Philosophy of a Specific Discipline",
+        "EUR resmi sayfasında EEA başvuru son tarihi 1 Mayıs; AB-dışı başvuru son tarihi 1 Nisan"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/double-bachelor-econometrics-and-philosophy-econometrics"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "International Bachelor in Psychology (IBP)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Erasmus School of Social and Behavioural Sciences (ESSB) — NUMERUS FIXUS: 2027-2028 toplam 600 kontenjan (Hollandaca track 480 + İngilizce track 120 kontenjan)",
+        "Son tarih: 15 Ocak 2027 23:59 CET (tüm zorunlu belgeler dahil; Studielink + EUR Admissions Portal + €100 ücret)",
+        "Merkezi olmayan seçim (decentralised selection): 2 Şubat'ta ders ve makaleler gönderilir; çevrimiçi bilgi testi + motivasyon/çalışma yaklaşımı soruları + GPA; sıralama sonucu 15 Nisan; kabul süresi 2 hafta",
+        "İngilizce (IBP): IELTS Academic 7.0 genel + her alt skorda min 6.0 (IELTS Online kabul edilmez) / TOEFL iBT yeni 5 (eski 95) + alt skorlar yeni 4.5 (eski 20) / Cambridge C1 Advanced 180 veya C2 Proficiency 200 / LanguageCert 70 (alt 65) / Pearson PTE Academic 70 (alt 65)",
+        "İstatistik programda önemli bir ders olarak vurgulanır; yalnız kampüs içi eğitim (uzaktan eğitim yok)"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-psychology"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "International Bachelor Communication and Media (IBCoM)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Erasmus School of History, Culture and Communication (ESHCC) — seçmeli (selective) program; geç başvurular değerlendirilmez",
+        "Son tarih: 15 Mart 2027 23:59 CET (Studielink + EUR Application Portal + €100 ücret); İngilizce belge teslim son tarihi: AB-dışı 1 Mayıs, AB 1 Ağustos",
+        "İngilizce (IBCoM): IELTS Academic 7.0 genel (tek sınav, One Skill Retake ve Online kabul edilmez) / TOEFL iBT 5.0 (eski 94; MyBest ve Home Edition kabul edilmez) / Cambridge C1 Advanced veya C2 Proficiency 180 / LanguageCert 75 / Pearson PTE Academic 75"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-communication-and-media"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "International Bachelor Arts and Culture Studies (IBACS)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ESHCC — son tarih: AB-dışı 1 Nisan / AB 1 Mayıs (Studielink + EUR Application Portal + €100 ücret); İngilizce belge teslim son tarihi: AB-dışı 1 Mayıs, AB 1 Ağustos",
+        "İngilizce (IBACS): IELTS Academic 6.5 genel (tek sınav; Online ve One Skill Retake kabul edilmez) / TOEFL iBT 4.5 (eski 90; MyBest ve Home Edition kabul edilmez) / Cambridge C1 Advanced veya C2 Proficiency 180 / LanguageCert 70 / Pearson PTE Academic 70"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-arts-and-culture-studies"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "International Bachelor History (IBH)",
+      "ucas_or_program_code": null,
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "ESHCC — son tarih: AB-dışı 1 Nisan / AB 1 Mayıs (Studielink + EUR Application Portal + €100 ücret); İngilizce belge teslim son tarihi: AB-dışı 1 Mayıs, AB 1 Ağustos",
+        "İngilizce (IBH): IELTS Academic 6.5 genel (tek sınav; Online ve One Skill Retake kabul edilmez) / TOEFL iBT (yeni/eski eşiği bu turda tam satırda çekilmedi — UNVERIFIED) / Cambridge C1 Advanced veya C2 Proficiency 180 / LanguageCert 70 / Pearson PTE Academic 70"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/international-bachelor-history"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Management of International Social Challenges (MISOC)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ESSB — seçmeli, çok disiplinli kamu yönetimi / uluslararası sosyal sorunlar programı; son tarih: 1 Nisan 2027 (tüm belgeler ve İngilizce testi bu tarihe kadar yüklenmeli)",
+        "İngilizce (MISOC): IELTS Academic 6.5 genel + alt 6.0 (Online kabul edilmez) / TOEFL iBT yeni 4.5 (eski 90) + alt yeni 4.5 (eski 20) / Cambridge C1 Advanced 180 veya C2 Proficiency 200",
+        "Uluslararası / sosyal bilim odaklı holistik değerlendirme (notlar, motivasyon, uluslararası yönelim)"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/management-international-social-challenges"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Liberal Arts and Sciences (Erasmus University College - EUC)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc / BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Seçmeli, konutlu (residential) Liberal Arts & Sciences koleji; 2027-2028 son tarihleri: Erken/Normal 15 Ocak 2027 23:59 CET (erken karar ve LUCIA konut önceliği) — Nihai son tarih 1 Mayıs 2027",
+        "Türk Lise Diploması (EUC resmi tablosu): minimum %90 genel not ortalaması + OMPT-A min %70 + onaylı İngilizce testi zorunlu (ayrıca College Board AP sınavları alınıyorsa ABD/AP şartları sayfasına yönlendiriliyor)",
+        "ABD Lise Diploması / AP rotası (EUC resmi tablosu): GPA min 3.0 + en az 4 AP (her biri min 3/5); matematik için AP Calculus AB veya BC min 3/5 VEYA OMPT-A min %70; İngilizce muaf",
+        "İngilizce (EUC): TOEFL iBT 5 (eski 100) + alt skorlar 4.5 (eski 20; kod C217) / IELTS Academic 7.0 + alt skorlar 6.0 / Cambridge C1 Advanced veya C2 Proficiency min 185 / Pearson 75 (alt 65) / LanguageCert 75 (alt 65)",
+        "Yüksek harç oranı: 2026-2027 AB-dışı €16,300 (AB yasal €5,800) / 2027-2028 AB-dışı €17,800 (AB yasal €6,000)"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/liberal-arts-and-sciences"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Nanobiology (Joint Degree with TU Delft)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": null,
+      "subject_specific_prereqs": [
+        "TU Delft + Erasmus MC ortak derecesi (disiplinlerarası fizik/biyoloji/matematik); EEA son tarih 1 Mayıs",
+        "Harç ve başvuru yönetimi TU Delft üzerinden belirlenir; 2027-2028 harç tutarı EUR resmi sayfasında henüz 'tbd' olarak yayımlıdır (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.eur.nl/en/bachelor/nanobiology"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Geneeskunde (Medicine)",
+      "ucas_or_program_code": null,
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Erasmus MC — eğitim dili HOLLANDACA (NT2-II / Hollandaca dil yeterliği gerektirir; İngilizce Tıp lisansı yoktur)",
+        "2027-2028 Erasmus MC AB-dışı harç: €35,000/yıl (2026-2027: €32,200/yıl); AB-dışı kurumsal harç en yüksek fakültedir",
+        "Tam numerus fixus / seçim ayrıntıları ve son tarih (genellikle 15 Ocak) bu turda Hollandaca alt sayfalardan teyit edilmedi (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.eur.nl/bachelor/geneeskunde"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Rechtsgeleerdheid (Law)",
+      "ucas_or_program_code": null,
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "Hollandaca",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Erasmus School of Law — 3 yıl / 180 EC / Campus Woudestein; eğitim dili HOLLANDACA (tam zamanlı İngilizce LLB yoktur)",
+        "EEA başvuru son tarihi: 1 Mayıs; AB-dışı ve Hollandaca yeterlik ayrıntıları bu turda ayrıntılı çekilmedi (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.eur.nl/bachelor/rechtsgeleerdheid"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_by_faculty - Nuffic'e göre Türk Lise Diploması genel olarak Hollanda 'en az HAVO' düzeyine denktir (otomatik VWO denkliği vermez); ancak EUR fakülteleri Türk 4 yıllık Genel Lise Diplomasını ek şartlarla kabul eder (İngilizce testi + fakülteye göre OMPT matematik sınavı veya AP Calculus / yüksek GPA). Meslek, Teknik, İmam-Hatip ve Güzel Sanatlar Lisesi diplomaları tek başına kabul edilmez (1. yıl üniversite + 3.0 GPA gerekir).",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "not_accepted_at_ese - ESE resmi sayfası açıkça 'Foundation year programmes/courses/certificates are not accepted' der; eksikler OMPT veya AP/VWO deelcertificaat ile giderilir.",
+    "minimum_gpa_percent": "EUC: %90 minimum genel not ortalaması (Türk Lise Diploması için resmi EUC tablosu). ESE/RSM/ESSB/ESHCC için sabit bir % eşiği yayımlanmamış; RSM IBA'da notlar sıralamanın %75'ini, IBEB'de ilk 250 sıralamanın parçası olarak belirleyicidir.",
+    "details": "Türk Lise Diploması + ek şartlar fakülte bazında değişir: (1) IBEB (ESE): İngilizce testi + OMPT-A (%70) / OMPT-B (%60) VEYA başvuruda AP Calculus AB/BC min 4/5 raporu. (2) Econometrics & BSc² (ESE): İngilizce testi + matematik eksik sınavı (yalnız OMPT-D >%75 veya VWO/Boswell-Bèta/CCVX Wiskunde B; OMPT-A/B/F kabul edilmez). (3) EUC: min %90 not ortalaması + OMPT-A min %70 + onaylı İngilizce testi; AP sınavları alınıyorsa ABD/AP rotası (4 AP min 3, Calc AB/BC min 3 veya OMPT-A %70, İngilizce muaf) incelenir. (4) İki diploma birden sunulursa EUR 'en yüksek akademik düzeydeki tek diplomayı' dikkate alır. (5) YKS (TYT/AYT) merkezî EUR kabul sayfalarında VWO denkliği için zorunlu şart olarak yer almıyor."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_and_mandatory_for_us_diploma_track - Türk Lise Diploması sahipleri için AP doğrudan zorunlu değil (OMPT yolu var), ancak IBEB'de AP Calculus AB/BC (min 4/5) matematik eksik sınavından muafiyet sağlar; ABD Lise Diploması rotasında (yurt içi veya yurt dışı akredite okul) ise en az 4 bağımsız AP dersi zorunludur.",
+    "min_ap_count": "ABD Lise Diploması rotasında: en az 4 bağımsız (overlapping olmayan) AP dersi (+ GPA min 3.00). Türk Lise Diploması + IBEB muafiyeti için: AP Calculus AB veya BC (min 4/5).",
+    "min_ap_scores": "ESE (IBEB, Econometrics, BSc²): AP Calculus AB/BC min 4/5, diğer AP'ler min 3/5. EUC: en az 4 AP min 3/5, AP Calculus AB/BC min 3/5.",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [
+        "Nanobiology (TU Delft ortak) için özel AP tablosu bu turda TU Delft sayfasından doğrulanmadı (UNVERIFIED)"
+      ],
+      "medicine_health": [
+        "Geneeskunde Hollandaca; AP şartı yerine Hollandaca yeterlik ve Erasmus MC seçim kriterleri (UNVERIFIED)"
+      ],
+      "econ_business_finance": [
+        "IBEB / Econometrics / BSc² (ABD/AP rotası): AP Calculus AB veya BC (min 4/5) zorunlu + 3 bağımsız AP (min 3/5); Türk diplomasıyla IBEB'de AP Calculus AB/BC (min 4/5) OMPT muafiyeti sağlar",
+        "IBA (RSM): AP Calculus AB/BC (min 4) güçlü kantitatif temel ve matematik şartı doğrulamasında kritik"
+      ],
+      "law_ir_politics": [
+        "MISOC için belirli bir zorunlu AP dersi tanımlı değil (holistik değerlendirme); Rechtsgeleerdheid Hollandaca"
+      ],
+      "psychology_cogsci": [
+        "IBP için belirli zorunlu AP listesi bu turda ayrı diploma sayfasından doğrulanmadı (UNVERIFIED); istatistik ağırlıklı program"
+      ],
+      "humanities_arts_media": [
+        "EUC (ABD/AP rotası): en az 4 AP (min 3/5) + AP Calculus AB/BC (min 3/5) veya OMPT-A (%70)",
+        "IBCoM / IBACS / IBH için zorunlu belirli bir AP dersi listesi yayımlanmamış (UNVERIFIED)"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (ESE resmi kabul edilen AP listesinde yer almıyor)",
+      "AP Research (ESE resmi kabul edilen AP listesinde yer almıyor)",
+      "Çakışan (overlapping) dersler tek AP sayılır: AP US History + AP World History = 1 AP; AP Microeconomics + AP Macroeconomics = 1 AP",
+      "World Languages and Cultures AP: ESE'de yalnızca 5. AP olarak kabul edilir; toplamda en fazla 1 dil AP'si sayılır"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "EUR'da AP sınavları 1. sınıf ders muafiyeti/kredi transferi için değil, kabul/denklik ve (IBEB ile EUC'de) matematik eksik sınavı muafiyeti için kullanılır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT / ACT KABUL EDİLMEZ — ESE (IBEB, Econometrics, BSc²) resmi kabul sayfaları açıkça 'SAT / ACT are not accepted' ifadesini taşır. Matematik eksiği OMPT ile giderilir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "OMPT (Online Mathematics Placement Test)",
+        "modules_or_topics": "IBEB için OMPT-A (min %70) veya OMPT-B (min %60) — yalnız ilk deneme sayılır, OMPT-F kabul edilmez. Econometrics ve BSc² için YALNIZ OMPT-D (>%75). EUC için OMPT-A (min %70).",
+        "test_dates": "IBEB: 15 Ocak 2027 başvuru anında hazır olmalı. IBA (RSM): 15 Mart 2027. Econometrics / BSc² (burs yoksa): 1 Nisan (AB-dışı) / 1 Mayıs (AB) öncesi.",
+        "applies_to_programs": "IBEB, Econometrics & OR, BSc², IBA (eksik varsa), EUC (eksik varsa)"
+      },
+      {
+        "exam_name": "IBP Decentralised Selection Assessment",
+        "modules_or_topics": "2 Şubat'ta e-posta ile gönderilen ders/makale materyaline dayalı çevrimiçi bilgi testi + motivasyon/çalışma yaklaşımı soruları + GPA",
+        "test_dates": "15 Ocak 2027 başvurusu sonrası; materyal dağıtımı 2 Şubat; sıralama sonuçları 15 Nisan 2027",
+        "applies_to_programs": "International Bachelor in Psychology (IBP — 120 EN / 480 NL kontenjan)"
+      },
+      {
+        "exam_name": "IBEB ESE Curriculum-Based Activity",
+        "modules_or_topics": "İlk 250 sıralama numarasının belirlenmesi için notlarla birlikte değerlendirilen ESE müfredat temelli çevrimiçi aktivite",
+        "test_dates": "15 Ocak 2027 başvurusu sonrası; sıralama sonuçları 15 Nisan 2027",
+        "applies_to_programs": "International Bachelor Economics and Business Economics (IBEB — 500 kontenjan)"
+      }
+    ],
+    "interview_required": "Çoğu EUR lisansında (IBEB, Econometrics, BSc², IBA, IBP, IBACS, IBH) mülakat yoktur; seçim notlar + motivasyon soruları / çevrimiçi bilgi testi ile yapılır. EUC'de mülakat süreci bu turda ayrıca teyit edilmedi (UNVERIFIED)."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Fakülteye göre farklılık gösterir (2026-2027/2027-2028 resmi sayfaları; TOEFL'da 21 Ocak 2026 sonrası yeni 1–6 ölçeği kullanılıyor): (1) ESE (IBEB, Econometrics, BSc²): IELTS Academic 6.0 genel (alt skor şartı yok) | TOEFL iBT 4.5 | Cambridge B2/C1 170, C2 180 | LanguageCert 65 | Pearson PTE 61. (2) RSM IBA: IELTS 6.5 (alt 6.0) | TOEFL iBT 80 (eski; R/L 18/4.5, S 20/4.5, W 21/4.5) | Cambridge B2/C1/C2/BEC Higher 170 (alt 170) | Pearson PTE 70 (alt 65) | LanguageCert Academic 70 (alt 65). (3) IBP (Psikoloji): IELTS 7.0 (alt 6.0) | TOEFL iBT 5 (eski 95; alt 4.5/20) | Cambridge C1 180, C2 200 | Pearson/LanguageCert 70 (alt 65). (4) IBCoM: IELTS 7.0 | TOEFL iBT 5.0 (eski 94) | Cambridge C1/C2 180 | Pearson/LanguageCert 75. (5) IBACS & IBH: IELTS 6.5 | TOEFL iBT 4.5 (eski 90 IBACS) | Cambridge C1/C2 180 | Pearson/LanguageCert 70. (6) MISOC: IELTS 6.5 (alt 6.0) | TOEFL iBT 4.5 (eski 90; alt 4.5/20) | Cambridge C1 180, C2 200. (7) EUC: IELTS 7.0 (alt 6.0) | TOEFL iBT 5 (eski 100; alt 4.5/20) | Cambridge C1/C2 185 | Pearson/LanguageCert 75 (alt 65). AB-dışı vize adayları için online testler (IELTS Online, TOEFL Home Edition) ve One Skill Retake / MyBest / Duolingo kabul EDİLMEZ; sınav merkezinde girilmelidir.",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": "İngilizce lisans programları için Hollandaca şartı yoktur. Yalnızca Geneeskunde (Medicine) ve Rechtsgeleerdheid (Law) gibi Hollandaca programlarda Hollandaca dil yeterliği (NT2-II) gerekir.",
+    "notes": "İngilizce eğitim veren özel Türk liselerinden alınan Türk Lise Diploması EUR'da İngilizce muafiyeti SAĞLAMAZ; muafiyet yalnız belirli ülkelerdeki (ABD, UK, Kanada [Quebec hariç], İrlanda, Avustralya, NZ, Güney Afrika) en az 2 yıl İngilizce ortaöğretim veya IB/EB/ABD Lise Diploması (son 2 yılı tam İngilizce) gibi tanımlı durumlarla sınırlıdır. Bu nedenle Türkiye'deki adayların IELTS/TOEFL/Cambridge alması şarttır."
+  },
+  "application_process": {
+    "portal": "Studielink (Hollanda ulusal kayıt platformu) + EUR Admissions Portal (RSM IBA için ayrıca OLAF). Başvuru ücreti: Hollanda-dışı diploma sahipleri için €100 (iade edilmez). Hollanda yasalarına göre yılda en fazla 2 numerus fixus programa başvurulabilir.",
+    "deadlines": [
+      { "round": "Numerus Fixus — IBEB (500 kontenjan)", "date": "15 Ocak 2027 23:59 CET", "note": "Studielink + EUR Portal + €100 + tüm belgeler (OMPT/AP/IELTS dahil)" },
+      { "round": "Numerus Fixus — IBA (RSM, 650 kontenjan)", "date": "Studielink: 15 Ocak 2027 | OLAF: 31 Ocak 2027 | Ek belgeler: 15 Mart 2027", "note": "Sıralama sonucu 15 Nisan 2027" },
+      { "round": "Numerus Fixus — IBP (Psikoloji, 120 EN / 480 NL)", "date": "15 Ocak 2027 23:59 CET", "note": "Tüm belgeler dahil; seçim materyali 2 Şubat, sonuç 15 Nisan 2027" },
+      { "round": "EUC (Liberal Arts & Sciences)", "date": "Normal/Erken: 15 Ocak 2027 | Nihai: 1 Mayıs 2027", "note": "Erken başvuru LUCIA konut önceliği ve erken karar sağlar" },
+      { "round": "Philip Hans Franses Bursu (ESE, €10,000)", "date": "1 Şubat 2027 23:59 (IBEB için lisans son tarihi 15 Ocak 2027)", "note": "Başvuru dönemi 1 Aralık 2026 – 1 Şubat 2027; sonuç en geç 13 Mart 2027" },
+      { "round": "IBCoM (ESHCC — seçmeli)", "date": "15 Mart 2027 23:59 CET", "note": "İngilizce belge teslimi: AB-dışı 1 Mayıs, AB 1 Ağustos" },
+      { "round": "MISOC (ESSB)", "date": "1 Nisan 2027", "note": "Tüm belgeler ve İngilizce sonucu 1 Nisan'a kadar" },
+      { "round": "Normal (AB-dışı) — Econometrics, BSc², IBACS, IBH", "date": "1 Nisan 2027", "note": "AB/EEA için 1 Mayıs 2027; ESHCC İngilizce belge teslimi AB-dışı 1 Mayıs" },
+      { "round": "AB-dışı Göçmenlik / Ödeme Son Tarihi", "date": "10 Temmuz 2027", "note": "Harç + yaşam depozitosu + €263 göçmenlik ücreti transferi; kaçırılırsa kayıt iptal edilir" }
+    ],
+    "reference_letters_count": "Standart ESE/RSM/IBP başvurularında referans mektubu şartı yoktur.",
+    "essays_or_personal_statement": "Programa göre değişir: IBA (OLAF) 2 kısa İngilizce motivasyon sorusu (%25 ağırlık); IBP motivasyon/çalışma yaklaşımı soruları; MISOC motivasyon mektubu/uluslararası profil; Philip Hans Franses bursu için max 2 A4 motivasyon mektubu + max 1 A4 finansal beyan.",
+    "portfolio_or_maker_supplement": "Yok",
+    "required_documents_checklist": [
+      "Studielink kaydı + EUR Admissions Portal başvurusu (IBA için ayrıca OLAF) ve €100 iade edilmeyen başvuru ücreti",
+      "Geçerli pasaport (AB-dışı aday)",
+      "Türk Lise transkripti (ve mezuniyet sonrası onaylı kopya + yeminli tercüme, en geç 1 Ağustos)",
+      "İngilizce yeterlik belgesi (sınav merkezinde alınmış IELTS Academic / TOEFL iBT / Cambridge / PTE / LanguageCert)",
+      "Matematik yeterlik belgesi (gerekiyorsa OMPT-A / OMPT-B / OMPT-D veya AP Calculus AB/BC resmi College Board skoru)",
+      "Programa özgü ekler: IBA motivasyon soruları (OLAF), IBP çevrimiçi seçim testi, MISOC motivasyon/CV",
+      "Göçmenlik aşaması (10 Temmuz'a kadar): harç + yaşam depozitosu (€1,190/ay × 12 = €14,280) + €263 göçmenlik ücreti"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2026-2027 / 2027-2028 resmi EUR tabloları: Standart fakülteler (ESE, ESSB, ESHCC, ESPhil, ESHPM, ESL): 2026-2027 €13,500 → 2027-2028 €14,700/yıl. RSM (IBA): 2026-2027 €14,000 → 2027-2028 €15,200/yıl. EUC (Liberal Arts & Sciences): 2026-2027 €16,300 → 2027-2028 €17,800/yıl. Erasmus MC (Geneeskunde, Hollandaca): 2026-2027 €32,200 → 2027-2028 €35,000/yıl. Nanobiology (TU Delft ortak): 2027-2028 'tbd' (TU Delft belirler).",
+    "annual_tuition_eu": "Yasal ücret (Statutory, ilk lisans için AB/EEA/İsviçre/Surinam): 2026-2027 €2,694 → 2027-2028 €2,771/yıl (EUC artırılmış yasal ücret: 2026-2027 €5,800 → 2027-2028 €6,000). AB öğrencileri için 2. lisans kurumsal ücreti: standart fakülteler €8,300 (2026-27) / €8,600 (2027-28); RSM €8,300 / €8,600; EUC €16,300 / €17,800; Erasmus MC €28,300 / €29,300.",
+    "estimated_annual_living_cost": "EUR'un zorunlu göçmenlik yaşam depozitosu €1,190/ay (€14,280/yıl). EUC resmi maliyet tablosu (2026-2027 konut bazlı): Konut ~€885/ay + sigorta €660/yıl (€55/ay) + günlük giderler ~€5,400/yıl (€450/ay) + kitap/materyal (~€250 ilk yıl, ~€1,000 sonraki yıllar) + EUCSA €50.29. KONUT UYARISI (eur.nl resmi): EUR her yıl gelen uluslararası öğrencilerin yalnızca yaklaşık %25'i için konut rezerve edebiliyor; 'Konut güvence altına almadan Hollanda'ya gelmeyin' uyarısı yayımlanıyor.",
+    "visa_blocked_account_or_proof": "IND 2027 resmi eğitim standardı: €1,167.64/ay (2026: €1,130.77/ay). EUR, banka masrafı ve kur farkı payıyla 12 ay için €1,190/ay = €14,280 iade edilebilir yaşam depozitosu + €263 IND/göçmenlik ücreti + ilk yıl öğrenim ücretinin 10 Temmuz'a kadar EUR hesabına transferini zorunlu tutar (burs mektubu varsa tutardan düşülebilir; Hollanda banka hesabı açılınca yaşam depozitosu iade edilir).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Philip Hans Franses Scholarship (ESE — Bachelor)",
+        "coverage": "€10,000 ilk yıl kısmi harç muafiyeti (yalnız 4 kontenjan; nakit ödenmez, göçmenlik faturasından düşülür)",
+        "criteria": "AB-dışı vatandaş; IBEB, Econometrics & OR veya BSc² kabulü; lise GPA min 8.0/10; finansal ihtiyaç beyanı ve bütçe planı; matematik eksikliği varsa 1 Nisan 2027 öncesi tamamlama",
+        "deadline": "1 Aralık 2026 – 1 Şubat 2027 23:59 (IBEB lisansı için 15 Ocak 2027); sonuç en geç 13 Mart 2027"
+      },
+      {
+        "name": "Entrepreneurial Spirit Scholarship (RSM — IBA)",
+        "coverage": "Finansal kısıt yaşayan IBA öğrencilerine yönelik mezun destekli burs (tam tutar resmi sayfada bu turda çekilmedi — UNVERIFIED)",
+        "criteria": "IBA'ya kabul edilmiş, mali desteğe ihtiyaç duyan öğrenciler",
+        "deadline": "UNVERIFIED — RSM/EUR burs portalı üzerinden kontrol edilmeli"
+      },
+      {
+        "name": "NL Scholarship notu",
+        "coverage": "Ulusal NL Scholarship diğer birçok Hollanda üniversitesinde gelen AB-dışı öğrencilere €5,000 sağlasa da EUR'da ağırlıklı olarak mevcut öğrencilerin AB-dışı yurtdışı değişim/staj hareketliliği (outgoing) için kullanılmaktadır; gelen lisans adayları fakülte burslarına başvurmalıdır.",
+        "criteria": "Incoming bachelor için EUR'da genel kapsamda doğrulanmadı",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": null,
+    "core_engineering": null,
+    "design_3d_modeling": null,
+    "biomedical_bioeng": null,
+    "molecular_compbio": "Yalnız TU Delft ve Erasmus MC ortaklığındaki İngilizce BSc Nanobiology (3 yıl) mevcuttur; disiplinlerarası fizik–matematik–biyoloji odaklıdır. Standart saf bilgisayar bilimi veya klasik çekirdek mühendislik EUR'da yoktur.",
+    "medicine_health": "Erasmus MC bünyesinde Geneeskunde (Medicine) mevcuttur ancak eğitim dili HOLLANDACA'dır ve AB-dışı harcı €35,000/yıl (2027-2028) ile çok yüksektir. İngilizce Tıp lisansı yoktur.",
+    "econ_business_finance": "EUR'un dünyadaki amiral gemisi alanı: QS Subject 2026 Economics & Econometrics #54 (Hollanda #1), Accounting & Finance #45 (Hollanda #1). İngilizce seçenekler çok zengin: IBEB (NF 500, 15 Ocak), Econometrics & OR (rolling), BSc² Double Degree (4y), IBA/RSM (NF 650, 15 Ocak) ve Economics/Econometrics + Philosophy çift diplomaları.",
+    "law_ir_politics": "İngilizce uluslararası kamu yönetimi/sosyal sorunlar için MISOC (ESSB, 1 Nisan) güçlü bir seçenektir. Klasik hukuk lisansı (Rechtsgeleerdheid, LLB) ise yalnız Hollandaca'dır; İngilizce LLB yoktur.",
+    "psychology_cogsci": "International Bachelor in Psychology (IBP, 3y/EN) güçlü fakat çok seçicidir: toplam 600 kontenjanın yalnız 120'si İngilizce track'e ayrılmıştır (15 Ocak numerus fixus, çevrimiçi bilgi testi, IELTS 7.0).",
+    "humanities_arts_media": "ESHCC altında IBCoM (İletişim ve Medya, 15 Mart, IELTS 7.0), IBACS (Sanat ve Kültür, 1 Nisan) ve IBH (Tarih, 1 Nisan) ile seçmeli EUC (Liberal Arts & Sciences, 15 Ocak / 1 Mayıs, €17,800) güçlü İngilizce seçenekler sunar."
+  },
+  "general_notes": {
+    "advantages": [
+      "Ekonomi, ekonometri ve işletmede Hollanda #1 / Avrupa zirvesi (QS 2026: Accounting & Finance #45, Economics & Econometrics #54; THE Business & Economics #24)",
+      "Çok sayıda tam İngilizce lisans (IBEB, Econometrics, BSc², IBA, IBP, IBCoM, MISOC, IBACS, IBH, EUC) ve BSc² / Philosophy çift diploma esnekliği",
+      "Türk 4 yıllık Lise Diploması (ek şartlarla) kabul edilir; YKS şartı yoktur; ABD/AP rotasında da 4 AP + min 3.00 GPA çerçevesi nettir",
+      "İngiltere/ABD ücretlerine göre belirgin biçimde daha düşük AB-dışı harçlar (2027-2028 standart €14,700, IBA €15,200; EUC €17,800)",
+      "IBEB'de AP Calculus AB/BC min 4/5 ile OMPT matematik sınavından muafiyet imkânı; Econometrics ve BSc²'de rolling admission (1 Nisan)",
+      "ESE'de Philip Hans Franses Bursu (€10,000) AB-dışı yüksek başarılı ve ihtiyaç sahibi öğrencilere açıktır"
+    ],
+    "risks_and_traps": [
+      "KONUT KRİZİ (ÇOK KRİTİK): EUR yalnızca ~%25 uluslararası öğrenciye konut ayırabiliyor; resmî site 'konut bulmadan gelmeyin' uyarısı veriyor",
+      "NUMERUS FIXUS LİMİTİ VE 15 OCAK TUZAĞI: Hollanda'da yılda en fazla 2 numerus fixus programa başvurulabilir — EUR'da IBEB (500), IBA (650) ve IBP (120 EN) üçü de 15 Ocak 2027 son tarihli! Hem Studielink hem EUR Portal + €100 ödeme (IBA'da 31 Ocak OLAF) tamamlanmadan geçerli sayılmaz",
+      "OMPT DENEME & TÜR TUZAĞI: IBEB'de OMPT-A (%70) / B (%60) için YALNIZ İLK DENEME sayılır! Econometrics ve BSc²'de OMPT-A/B kabul edilmez, YALNIZ OMPT-D (>%75) kabul edilir",
+      "AP DERS TUZAĞI: SAT/ACT kesinlikle kabul edilmiyor. AP Seminar ve AP Research ESE kabul listesinde YOK; AP Micro + Macro tek AP, AP US History + World History tek AP sayılır; dil AP'si yalnız 5. AP olur",
+      "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liselerinden mezuniyet İngilizce sınav muafiyeti sağlamaz; IBP ve IBCoM için IELTS 7.0 gerekir; AB-dışı adaylar için Online IELTS / TOEFL Home Edition / One Skill Retake / MyBest / Duolingo kabul edilmez",
+      "10 TEMMUZ GÖÇMENLİK ÖDEMESİ: AB-dışı adaylar ilk yıl harç + €14,280 yaşam depozitosu + €263 göçmenlik ücretini 10 Temmuz'a kadar EUR hesabına transfer etmek zorundadır (gecikme = kayıt iptali)",
+      "HARÇ ARTIŞI: 2026-2027'den 2027-2028'e AB-dışı harçlar €1,200–€1,500 arttı (ESE/ESSB/ESHCC €13,500 → €14,700; IBA €14,000 → €15,200; EUC €16,300 → €17,800)",
+      "İngilizce Mühendislik, CS, Mimarlık, Hukuk ve Tıp lisansı EUR'da YOK (Tıp ve Hukuk Hollandaca)"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre EUR hedefleyen adaylar için L11–L12 stratejisi: (1) Ekonomi/İşletme/Ekonometri/Psikoloji/Sosyal Bilimler hedefi varsa L11'de AP Calculus AB veya BC (hedef 4–5/5) önceliklidir — IBEB'de OMPT muafiyeti sağlar; Econometrics ve BSc² için ek olarak OMPT-D (>%75) planlanmalıdır. (2) AP Seminar ve AP Research'ü çekirdek 4 AP hesabına katmayın; Micro+Macro veya US+World History çiftlerinin tek AP sayıldığını unutmayın. (3) SAT/ACT yerine zamanı IELTS Academic (hedef 7.0 / alt 6.0 — tüm EUR fakültelerini kapsar; sınav merkezinde alınmalı!) veya TOEFL iBT ve OMPT hazırlığına ayırın. (4) Hollanda 2 numerus fixus sınırına göre EUR üçlüsünden (IBEB, IBA, IBP) en fazla ikisini (veya başka bir Hollanda üniversitesiyle paylaşarak) seçin; Econometrics, BSc², IBCoM, MISOC, IBACS, IBH ve EUC numerus fixus kotası dışında ek seçeneklerdir. (5) L12'de not ortalaması %75 (IBA) ve sıralamalarda kritik olduğundan istikrarlı yüksek GPA koruyun; EUC için Türk diplomasında min %90 eşiği vardır. (6) 15 Ocak son tarihi ve 10 Temmuz toplu finansal transfer (~€29,000–€32,000) takvimini erkenden bütçeleyin; ESE hedefliyorsanız 1 Şubat'a kadar Philip Hans Franses Bursu'na (€10,000) başvurun. (7) Çekirdek Mühendislik, Bilgisayar Bilimi, Mimarlık/3B, Biyomedikal veya İngilizce Tıp/Hukuk hedefi varsa EUR yerine alternatif üniversiteler (örn. Nanobiology dışında TU Delft/TUM/UK/İtalya) listelenmelidir."
+  },
+  "verification_gaps": [
+    "QS World University Rankings by Subject 2026'da Business & Management, Communication & Media Studies ve Psychology için kesin sıra numaraları resmi EUR sayfalarında bu turda doğrulanamadı",
+    "RSM IBA sayfasındaki Türkiye (Lise Diplomasi) ve ABD/AP satırları dinamik/JS filtresinde olduğu için ham HTML'de okunamadı; IBA için kesin AP ders sayısı ve Türk diploması matematik şartı ayrı teyit gerektiriyor",
+    "IBP (Psikoloji), IBCoM, IBACS, IBH ve MISOC için Türk Lise Diploması + AP kombinasyonunun fakülteye özgü ek detayları (varsa) ayrı merkezî EUR diploma tablosunda doğrulanmalı",
+    "IBH (International Bachelor History) için TOEFL iBT güncel minimum skoru bu turda tam metinden çekilemedi",
+    "Econometrics & OR ve BSc² programlarında Türk Lise Diploması + AP Calculus AB/BC min 4/5 kombinasyonunun OMPT-D muafiyeti sağlayıp sağlamadığı (IBEB'den farklı olarak) EUR Kabul Ofisi'nden teyit edilmeli",
+    "Nanobiology (TU Delft ortak) 2027-2028 kesin harç tutarı EUR sayfasında henüz 'tbd' olarak yayımlı",
+    "Geneeskunde (Hollandaca Tıp) ve Rechtsgeleerdheid (Hollandaca Hukuk) için AB-dışı kesin son tarihler, kontenjan ve NT2-II koşulları bu turda incelenmedi",
+    "Entrepreneurial Spirit Scholarship (RSM IBA) kesin burs tutarı ve son başvuru tarihi resmi sayfadan tam olarak çekilemedi",
+    "EUC kabul sürecinde mülakat (interview) uygulanıp uygulanmadığı ayrıca teyit edilmedi",
+    "2026-2027 ve 2027-2028 verileri kullanıldı; ileri giriş yılları için harç, IND standardı ve numerus fixus kontenjanları yeniden kontrol edilmelidir"
+  ],
+  "source_urls": [
+    "https://www.eur.nl/en/education/bachelor-programmes",
+    "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics",
+    "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+    "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/application",
+    "https://www.eur.nl/en/bachelor/international-bachelor-econometrics-and-operations-research",
+    "https://www.eur.nl/en/bachelor/international-bachelor-econometrics-and-operations-research/admission",
+    "https://www.eur.nl/en/bachelor/international-bachelor-econometrics-and-operations-research/application",
+    "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics",
+    "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/admission",
+    "https://www.eur.nl/en/bachelor/double-bachelor-bsc2-econometrics-and-economics/application",
+    "https://www.eur.nl/en/bachelor/double-bachelor-economics-and-philosophy-economics",
+    "https://www.eur.nl/en/bachelor/double-bachelor-econometrics-and-philosophy-econometrics",
+    "https://www.eur.nl/en/bachelor/bachelor-international-business-administration",
+    "https://www.eur.nl/en/bachelor/bachelor-international-business-administration/facts-figures",
+    "https://www.rsm.nl/education/bachelor/bsc-international-business-administration-iba/admission-application/",
+    "https://www.rsm.nl/education/bachelor/bsc-international-business-administration-iba/iba-english-requirements-and-tests/",
+    "https://www.eur.nl/en/bachelor/international-bachelor-psychology",
+    "https://www.eur.nl/en/bachelor/international-bachelor-psychology/admission",
+    "https://www.eur.nl/en/bachelor/international-bachelor-psychology/application",
+    "https://www.eur.nl/en/bachelor/international-bachelor-communication-and-media",
+    "https://www.eur.nl/en/bachelor/international-bachelor-communication-and-media/admission",
+    "https://www.eur.nl/en/bachelor/international-bachelor-communication-and-media/application",
+    "https://www.eur.nl/en/bachelor/international-bachelor-arts-and-culture-studies",
+    "https://www.eur.nl/en/bachelor/international-bachelor-arts-and-culture-studies/admission",
+    "https://www.eur.nl/en/bachelor/international-bachelor-arts-and-culture-studies/application",
+    "https://www.eur.nl/en/bachelor/international-bachelor-history",
+    "https://www.eur.nl/en/bachelor/international-bachelor-history/admission",
+    "https://www.eur.nl/en/bachelor/international-bachelor-history/application",
+    "https://www.eur.nl/en/bachelor/management-international-social-challenges",
+    "https://www.eur.nl/en/bachelor/management-international-social-challenges/admission",
+    "https://www.eur.nl/en/bachelor/management-international-social-challenges/application",
+    "https://www.eur.nl/en/bachelor/liberal-arts-and-sciences",
+    "https://www.eur.nl/en/euc/application-admissions/admission-requirements",
+    "https://www.eur.nl/en/euc/application-admissions/deadlines",
+    "https://www.eur.nl/en/euc/application-admissions/costs",
+    "https://www.eur.nl/en/bachelor/nanobiology",
+    "https://www.eur.nl/bachelor/geneeskunde",
+    "https://www.eur.nl/bachelor/rechtsgeleerdheid",
+    "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2026-2027",
+    "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2027-2028",
+    "https://www.eur.nl/en/education/practical-matters/immigration/immigration-costs",
+    "https://www.eur.nl/en/education/practical-matters/orientation-arrival/housing",
+    "https://www.eur.nl/en/education/practical-matters/scholarships-grants",
+    "https://www.eur.nl/en/ese/education/bachelor/fees-and-scholarships/scholarships-and-grants/philip-hans-franses-scholarship",
+    "https://www.eur.nl/en/scholarship/entrepreneurial-spirit-scholarship",
+    "https://www.eur.nl/en/about-university/rankings",
+    "https://www.eur.nl/en/ese/about-us/rankings",
+    "https://www.nuffic.nl/en/education-systems/turkey/level-of-diplomas"
+  ],
+  "verified_date": "2026-12-21"
+}
