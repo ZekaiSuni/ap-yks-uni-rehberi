@@ -117,7 +117,7 @@
     "requires_yks_placement": false,
     "requires_foundation_or_studienkolleg": false,
     "minimum_gpa_percent": null,
-    "details": "12 yıllık Türk MEB Lise Diploması (Robert Kolej) ile ABD'deki lise mezunlarıyla aynı holistik süreçte doğrudan 1. sınıf başvurusu yapılır; YKS yerleştirmesi veya hazırlık yılı gerekmez. Başvurular Common Application üzerinden alınır; Dartmouth'a özgü olarak akran tavsiye mektubu (Peer Recommendation) önemli bir değerlendirme unsurudur."
+    "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk lisesi) ile ABD'deki lise mezunlarıyla aynı holistik süreçte doğrudan 1. sınıf başvurusu yapılır; YKS yerleştirmesi veya hazırlık yılı gerekmez. Başvurular Common Application üzerinden alınır; Dartmouth'a özgü olarak akran tavsiye mektubu (Peer Recommendation) önemli bir değerlendirme unsurudur."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "accepted_for_testing_pathway_and_placement (ABD dışındaki liseler için 5 kabul edilen test yolundan biri: 3 farklı AP sınav sonucu SAT/ACT yerine geçebiliyor! Ancak ABD/Avrupa ortak stratejisi için SAT/ACT + AP birlikte sunulması daha yaygındır)",
@@ -125,11 +125,21 @@
     "min_ap_scores": "Credit-on-entrance ve placement için tablodaki derslerde 4 veya 5 (Mart 2026 Registrar tablosu)",
     "ap_calc_ab_accepted": true,
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["Zorunlu AP yok. AP Computer Science A (4/5) → COSC 1 credit-on-entrance (placement COSC 10/30); AP Calculus BC (4/5) → Math 3 & 8 (placement Math 9/11); AP Calculus AB (4/5) → Math 3 (placement Math 8)"],
-      "core_engineering": ["Zorunlu AP yok. AP Calculus BC (4/5) → Math 3 & 8; AP Physics C Mechanics (4/5) → Physics 3; AP Physics C E&M (4/5) → Physics 4; AP Chemistry (4/5) → Chem 5 (Chem 11 placement). İleri giriş 5. yıl B.E. süresini kısaltmaya yardımcı olabilir"],
-      "design_3d_modeling": ["Zorunlu AP yok. AP Studio Art/Drawing Registrar kredi tablosunda yer almaz; sanat yetkinliği isteğe bağlı Arts Supplement portfolyosu ile sunulur"],
-      "biomedical_bioeng": ["Zorunlu AP yok. AP Chemistry (4/5) → Chem 5 credit-on-entrance (Chem 11 placement); AP Calculus BC & Physics C 4/5 → Math/Physics placement; AP Biology kredi tablosunda yok"],
-      "molecular_compbio": ["Zorunlu AP yok. AP Chemistry (4/5) → Biological Sciences major önkoşulu olan Chem 5'i karşılar (Chem 11 placement); AP Biology kredi vermez, oryantasyonda Canvas Biology Placement Testi yapılır"]
+      "cs_software": [
+        "Zorunlu AP yok. AP Computer Science A (4/5) → COSC 1 credit-on-entrance (placement COSC 10/30); AP Calculus BC (4/5) → Math 3 & 8 (placement Math 9/11); AP Calculus AB (4/5) → Math 3 (placement Math 8)"
+      ],
+      "core_engineering": [
+        "Zorunlu AP yok. AP Calculus BC (4/5) → Math 3 & 8; AP Physics C Mechanics (4/5) → Physics 3; AP Physics C E&M (4/5) → Physics 4; AP Chemistry (4/5) → Chem 5 (Chem 11 placement). İleri giriş 5. yıl B.E. süresini kısaltmaya yardımcı olabilir"
+      ],
+      "design_3d_modeling": [
+        "Zorunlu AP yok. AP Studio Art/Drawing Registrar kredi tablosunda yer almaz; sanat yetkinliği isteğe bağlı Arts Supplement portfolyosu ile sunulur"
+      ],
+      "biomedical_bioeng": [
+        "Zorunlu AP yok. AP Chemistry (4/5) → Chem 5 credit-on-entrance (Chem 11 placement); AP Calculus BC & Physics C 4/5 → Math/Physics placement; AP Biology kredi tablosunda yok"
+      ],
+      "molecular_compbio": [
+        "Zorunlu AP yok. AP Chemistry (4/5) → Biological Sciences major önkoşulu olan Chem 5'i karşılar (Chem 11 placement); AP Biology kredi vermez, oryantasyonda Canvas Biology Placement Testi yapılır"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Seminar ve AP Research: Dartmouth Mart 2026 Credit-on-Entrance tablosunda yer almaz, kredi/muafiyet sağlamaz",
@@ -141,7 +151,7 @@
     "ap_credit_exemption_note": "Dartmouth Registrar (27 Mart 2026 güncel tablo): AP skorları 'credit on entrance' ve ders yerleştirmesi/önkoşul muafiyeti sağlar ancak mezuniyet için gereken 35 ders kredisinden DÜŞMEZ. Yalnızca üst seviye derslere yerleşme ve (mühendislikte) 4 yılda AB+BE bitirmeyi kolaylaştırma işlevi görür."
   },
   "standardized_and_entrance_tests": {
-    "sat_act_policy": "Standardize test ZORUNLU (Class of 2029'dan itibaren geri getirildi). ABD içi liselerde yalnız SAT veya ACT; ABD DIŞINDAKİ liselerde (Robert Kolej dahil!) 5 geçerli yoldan BİRİ seçilebilir: (1) SAT veya ACT (otomatik superscore; self-report kabul, kayıtta resmi), (2) 3 farklı AP sınav sonucu (self-report kabul; ≥1 mat/fen + ≥1 tarih/sosyal/İngilizce önerilir), (3) IB Diploma predicted/final, (4) ≥3 British A-Level, (5) eşdeğer ulusal sınav. Not: Diğer Ivy okulları SAT/ACT'yi zorunlu tuttuğundan ortak başvuru stratejisinde SAT/ACT sunulması yine standarttır.",
+    "sat_act_policy": "Standardize test ZORUNLU (Class of 2029'dan itibaren geri getirildi). ABD içi liselerde yalnız SAT veya ACT; ABD DIŞINDAKİ liselerde (İngilizce eğitim veren özel Türk lisesi dahil!) 5 geçerli yoldan BİRİ seçilebilir: (1) SAT veya ACT (otomatik superscore; self-report kabul, kayıtta resmi), (2) 3 farklı AP sınav sonucu (self-report kabul; ≥1 mat/fen + ≥1 tarih/sosyal/İngilizce önerilir), (3) IB Diploma predicted/final, (4) ≥3 British A-Level, (5) eşdeğer ulusal sınav. Not: Diğer Ivy okulları SAT/ACT'yi zorunlu tuttuğundan ortak başvuru stratejisinde SAT/ACT sunulması yine standarttır.",
     "subject_entrance_tests": [
       {
         "exam_name": "Özel giriş sınavı yok (SAT/ACT veya uluslararası adaylarda 3 AP yolu)",
@@ -156,7 +166,7 @@
     "english_tests_and_min_scores": "Anadili İngilizce olmayan ve başvurudan önceki en az 2 ardışık yıl boyunca eğitim dili İngilizce olan bir lisede okumamış adaylar için TOEFL, IELTS, Duolingo English Test (DET) veya Cambridge English zorunludur (resmi katı taban skor yayımlanmamış — UNVERIFIED).",
     "rc_english_medium_waiver_accepted": true,
     "local_language_requirement": "Dartmouth A.B. genel eğitim/dağılım kuralları kapsamında üniversitede yabancı dil yeterliliği şartı vardır (lise diploması ek yerel dil şartı getirmez; AP German 4/5 muafiyet/placement sağlayabilir).",
-    "notes": "Robert Kolej'de eğitim dili İngilizce olduğu (≥2 ardışık yıl) için RC öğrencisi İngilizce yeterlilik sınavından MUAFTIR; muafiyet standardize test (SAT/ACT veya 3 AP) şartını kaldırmaz."
+    "notes": "İngilizce eğitim veren özel Türk liselerinde eğitim dili İngilizce olduğu (≥2 ardışık yıl) için İngilizce eğitim veren özel Türk lisesi öğrencisi İngilizce yeterlilik sınavından MUAFTIR; muafiyet standardize test (SAT/ACT veya 3 AP) şartını kaldırmaz."
   },
   "application_process": {
     "portal": "Common Application (Dartmouth Writing Supplement dahil) + Dartmouth Applicant Portal",
@@ -205,12 +215,17 @@
     "core_engineering": "Thayer School of Engineering: Engineering Sciences A.B. + ABET akredite B.E. (Mechanical/Systems, Materials Science, Electrical/Computer, Energy, Biological/Chemical odakları). Disiplinlerarası tasarım kültürü güçlü; B.E. için 5. yıl mali yardımı var.",
     "design_3d_modeling": "Human-Centered Design (HCD) Minor (ENGS 12 Design Thinking + prototipleme), Engineering Sciences Modified with Studio Art, Studio Art A.B. (Drawing/Sculpture/Architecture/Digital Lab) ve CS Digital Arts Minor. Mühendislik + çizim/tasarım pratiği/3B tasarım profili için çok uyumlu.",
     "biomedical_bioeng": "Biomedical Engineering Sciences A.B. (+ opsiyonel ABET B.E.) — tıbbi cihaz tasarımı, biyomalzeme, biyomekanik ve Geisel Tıp Fakültesi araştırma iş birlikleri.",
-    "molecular_compbio": "Biological Sciences A.B. — Cell and Molecular Biology Area of Concentration + Thayer Biotechnology / Protein Engineering / Synthetic Biology dersleri ve laboratuvarları."
+    "molecular_compbio": "Biological Sciences A.B. — Cell and Molecular Biology Area of Concentration + Thayer Biotechnology / Protein Engineering / Synthetic Biology dersleri ve laboratuvarları.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
       "Uluslararası öğrenciler (T.C. vatandaşları) için Need-Blind kabul + %100 demonstrated need + No-Loan (kredisiz): ≤125.000 USD gelirde 0 USD ebeveyn katkısı, 125.000–175.000 USD'de tam harç bursu + seyahat ödeneği",
-      "ABD dışı liseler (Robert Kolej) için esnek test politikası: SAT/ACT yanında 3 farklı AP sınav sonucu da resmi test şartını karşılıyor; RC İngilizce eğitim dili olduğundan İngilizce testi MUAF",
+      "ABD dışı liseler (İngilizce eğitim veren özel Türk lisesi) için esnek test politikası: SAT/ACT yanında 3 farklı AP sınav sonucu da resmi test şartını karşılıyor; İngilizce lise eğitimi eğitim dili olduğundan İngilizce testi MUAF",
       "Thayer School of Engineering'in esnek A.B. + ABET B.E. + Human-Centered Design + Studio Art/Digital Arts kombinasyonu çizim/tasarım pratiği, 3B tasarım, yazılım, mühendislik ve biyomedikali tek çatıda birleştirir",
       "D-Plan (4 dönemlik esnek takvim) ile staj, araştırma ve yurt dışı dönemleri kolayca planlanır; CSS Profile ücreti zorlarsa ISFAA alternatifi kabul edilir"
     ],
@@ -226,7 +241,7 @@
   "verification_gaps": [
     "2027-28 Cost of Attendance tablosu henüz yayımlanmamış; resmi 2026-27 COA (98.427 USD) kullanıldı",
     "QS by Subject 2026 mühendislik/CS/yaşam bilimi sıralamaları doğrulanmadı",
-    "İngilizce yeterlilik testleri (TOEFL/IELTS/DET) için resmi katı minimum skor tablosu bulunamadı (RC öğrencisi ≥2 yıl İngilizce eğitimle zaten muaf)",
+    "İngilizce yeterlilik testleri (TOEFL/IELTS/DET) için resmi katı minimum skor tablosu bulunamadı (İngilizce eğitim veren özel Türk lisesi öğrencisi ≥2 yıl İngilizce eğitimle zaten muaf)",
     "F-1/I-20 vizesi için sabit mali kanıt/bloke hesap tutarı ve Dartmouth Health Insurance 2026-27 primi ayrıntılı olarak doğrulanmadı",
     "Class of 2029/2030 uluslararası ayrı kabul oranı Dartmouth resmi sayfasında yayımlanmadığından genel kabul oranı (~%5,8–%6,0) verildi"
   ],

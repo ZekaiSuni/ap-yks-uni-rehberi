@@ -98,7 +98,7 @@
     "requires_yks_placement": false,
     "requires_foundation_or_studienkolleg": false,
     "minimum_gpa_percent": null,
-    "details": "12 yıllık Türk MEB Lise Diploması (Robert Kolej) doğrudan geçerlidir; YKS veya hazırlık gerekmez. Başvuruda Columbia Engineering (SEAS) veya Columbia College (CC) arasında seçim yapılır; SEAS teknik çekirdek + daha az Core Curriculum dersi içerirken CC daha yoğun beşeri bilimler Core'u içerir."
+    "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk lisesi) doğrudan geçerlidir; YKS veya hazırlık gerekmez. Başvuruda Columbia Engineering (SEAS) veya Columbia College (CC) arasında seçim yapılır; SEAS teknik çekirdek + daha az Core Curriculum dersi içerirken CC daha yoğun beşeri bilimler Core'u içerir."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "accepted_optional_for_credit (kabul için zorunlu değil; SEAS'ta 128 kredilik dereceye en fazla 16 lise öncesi AP/IB kredisi sayılabilir)",
@@ -106,11 +106,21 @@
     "min_ap_scores": "SEAS AP rehberi: Calculus BC 5 → 6 kredi (Calc I-II, APMA 2000 placement), BC 4 → 3 kredi; Physics C Mech/E&M 4–5 → 3'er kredi (ileri fizik PHYS UN2801'de C+ doğrulama şartıyla); Chemistry 4–5 → 3 kredi (ileri kimya doğrulamasıyla); CS A 4–5 → 3 kredi (COMS W1004 muafiyeti); Biology 5 → 3 kredi",
     "ap_calc_ab_accepted": true,
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["Zorunlu AP yok. AP CS A 4/5 → COMS W1004 muafiyeti + 3 kredi; AP Calculus BC 5 → 6 kredi"],
-      "core_engineering": ["Zorunlu AP yok. SEAS için Calculus BC + Physics C + Chemistry güçlü hazırlıktır (toplam en fazla 16 kredi)"],
-      "design_3d_modeling": ["Zorunlu AP yok. Maker Portfolio (mühendislik/robotik/3B projeler) veya Arts Portfolio (görsel sanat) daha etkilidir"],
-      "biomedical_bioeng": ["Zorunlu AP yok. Calculus BC, Physics C, Chemistry ve Biology güçlü temel sağlar"],
-      "molecular_compbio": ["Zorunlu AP yok. AP Biology 5 → 3 kredi (Columbia College bölüm kuralları)"]
+      "cs_software": [
+        "Zorunlu AP yok. AP CS A 4/5 → COMS W1004 muafiyeti + 3 kredi; AP Calculus BC 5 → 6 kredi"
+      ],
+      "core_engineering": [
+        "Zorunlu AP yok. SEAS için Calculus BC + Physics C + Chemistry güçlü hazırlıktır (toplam en fazla 16 kredi)"
+      ],
+      "design_3d_modeling": [
+        "Zorunlu AP yok. Maker Portfolio (mühendislik/robotik/3B projeler) veya Arts Portfolio (görsel sanat) daha etkilidir"
+      ],
+      "biomedical_bioeng": [
+        "Zorunlu AP yok. Calculus BC, Physics C, Chemistry ve Biology güçlü temel sağlar"
+      ],
+      "molecular_compbio": [
+        "Zorunlu AP yok. AP Biology 5 → 3 kredi (Columbia College bölüm kuralları)"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Seminar ve AP Research: Columbia College ve SEAS resmi AP kredi/muafiyet politikalarında YER ALMAZ (kredi veya ileri yerleşme vermez!)",
@@ -135,7 +145,7 @@
     "english_tests_and_min_scores": "Muafiyet dışındaki adaylar için TOEFL iBT minimum 105 (21 Ocak 2026 öncesi ölçek; 21 Ocak 2026 sonrası yeni ölçek eşdeğer yapısı uygulanır; kod 2116) veya IELTS ~7.5+.",
     "rc_english_medium_waiver_accepted": true,
     "local_language_requirement": null,
-    "notes": "RESMİ MUAFİYET: Tüm ortaöğretim boyunca eğitim dili İngilizce olan adaylar (Robert Kolej!) YA DA SAT Reading & Writing ≥700 / ACT English-Reading ≥29 puanı olanlar ek İngilizce yeterlilik sınavından MUAFTIR."
+    "notes": "RESMİ MUAFİYET: Tüm ortaöğretim boyunca eğitim dili İngilizce olan adaylar (İngilizce eğitim veren özel Türk lisesi!) YA DA SAT Reading & Writing ≥700 / ACT English-Reading ≥29 puanı olanlar ek İngilizce yeterlilik sınavından MUAFTIR."
   },
   "application_process": {
     "portal": "Common Application veya QuestBridge + Columbia Applicant Portal + SlideRoom (opsiyonel Maker/Arts Portfolio)",
@@ -183,13 +193,18 @@
     "core_engineering": "Mechanical Engineering B.S., Electrical Engineering B.S. ve Materials Science & Engineering B.S. (Fu Foundation SEAS içinde aynı çatı).",
     "design_3d_modeling": "SEAS'ta bağımsız ürün/3B tasarım lisansı yoktur; tasarım yönü Mechanical Engineering capstone + SlideRoom Maker Portfolio ve Columbia College Architecture/Visual Arts B.A. üzerinden desteklenir.",
     "biomedical_bioeng": "Biomedical Engineering B.S. (SEAS) — biyomekanik, doku/hücre mühendisliği, tıbbi görüntüleme ve biyomalzeme alanında Columbia Tıp Merkezi'ne doğrudan bağlıdır.",
-    "molecular_compbio": "Biological Sciences, Biochemistry, Biophysics ve Computational Biology (Columbia College B.A. — SEAS'tan ayrı fakülte başvurusu gerektirir)."
+    "molecular_compbio": "Biological Sciences, Biochemistry, Biophysics ve Computational Biology (Columbia College B.A. — SEAS'tan ayrı fakülte başvurusu gerektirir).",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
       "QS 2026 #38; kabul edilirse uluslararası öğrencilerde 4 yıl %100 demonstrated need KREDİSİZ (no-loan Columbia Grant) olarak karşılanır",
       "SlideRoom Maker Portfolio kanalı el yapımı mühendislik, robotik, kodlama ve 3B tasarım projelerini fakülte değerlendirmesine taşır",
-      "Robert Kolej tüm ortaöğretim İngilizce eğitim diliyle dil sınavından MUAFTIR (ayrıca SAT R&W ≥700 ile de muafiyet); SEAS maksimum 16 AP kredisi kabul eder",
+      "İngilizce eğitim veren özel Türk lisesi tüm ortaöğretim İngilizce eğitim diliyle dil sınavından MUAFTIR (ayrıca SAT R&W ≥700 ile de muafiyet); SEAS maksimum 16 AP kredisi kabul eder",
       "New York City kampüsü araştırma merkezleri ve Columbia Tıp Merkezi ile yüksek staj/araştırma erişimi sunar"
     ],
     "risks_and_traps": [

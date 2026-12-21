@@ -8,7 +8,7 @@ import {
   StudentGrade,
   StudentProfile,
 } from '../types/domain';
-import { RK_COURSES } from '../data/rkCatalog';
+import { RK_COURSES } from '../data/courseCatalog';
 import { PROFILE_TEMPLATES } from '../data/presets';
 
 interface Step1ProfileProps {
@@ -128,7 +128,7 @@ export const Step1Profile: React.FC<Step1ProfileProps> = ({
               }}
             />
             <span className="field-hint">
-              Tahmini YKS OBP: <strong>{(profile.gpa * 0.6).toFixed(2)} / 60</strong> (RK’da AP ağırlığı yoktur — Katalog s. 6)
+              Tahmini YKS OBP: <strong>{(profile.gpa * 0.6).toFixed(2)} / 60</strong> (Örnek katalogda AP ağırlığı yoktur — Katalog s. 6)
             </span>
           </div>
 

@@ -4,7 +4,7 @@ import {
   PathwayEvaluation,
   StudentProfile,
 } from '../types/domain';
-import { RK_COURSES_BY_ID } from '../data/rkCatalog';
+import { RK_COURSES_BY_ID } from '../data/courseCatalog';
 import { PATHWAYS } from '../data/pathways';
 import { COMMUNITY_PATHWAYS } from '../data/communityPathways.generated';
 

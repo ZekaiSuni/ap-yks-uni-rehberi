@@ -20,7 +20,7 @@
         "Kontenjanlı (restricted entry), yalnızca kış dönemi başlangıçlı; düzenli son tarih 15 Temmuz, erken kabul (early admission) için 15 Ocak ve 15 Nisan ara son tarihleri var. Başvurular Aralık başında SIC application portal üzerinden açılıyor",
         "Merkezi şart: Alman üniversitelerine doğrudan giriş sağlayan üniversite giriş yeterliliği (UEQ) kanıtı + ek yeterlilikler; iki başvuru yolundan biri seçilmeli (başvuru sonrası yol değiştirilemiyor): (1) Olympiad track - tanınmış bir bilim/bilişim/matematik olimpiyatına başarılı katılım belgesi + İngilizce test sonucu; (2) Aptitude track - tanınmış standart yetenek testi sonucu + İngilizce test sonucu + video mülakat",
         "Kabul edilen yetenek testleri (SIC FAQ): SAT Standard Test (essay gerekmez), TestAS (digital), ACT, Gaokao, JEE Advanced, Suneung; test 2 yıldan eski olamaz. Resmi minimum skor yok; koltuklar aday sıralamasıyla doluyor - geçmiş yıllarda başarılı başvurular 95. persentilde (SAT 1400+) gelmiş; programlar oldukça rekabetçi olarak tanımlanıyor",
-        "İngilizce testleri (her iki yolda da): IELTS Academic, TOEFL iBT, TOEFL Essential, Cambridge Certificate, PTE Academic; ana dili İngilizce sayılanlar yalnızca diploması Avustralya/Kanada/İrlanda/Yeni Zelanda/Birleşik Krallık/ABD'den olanlar ('no exceptions'). Program sayfası İngilizce şartını CEFR B2 (recommended) olarak belirtiyor; kabul edilen testlerdeki kesin minimum skorlar bu turda çıkarılmadı -> UNVERIFIED. RC Türk diploması ana dili muafiyetine girmiyor - İngilizce sertifika gerekli",
+        "İngilizce testleri (her iki yolda da): IELTS Academic, TOEFL iBT, TOEFL Essential, Cambridge Certificate, PTE Academic; ana dili İngilizce sayılanlar yalnızca diploması Avustralya/Kanada/İrlanda/Yeni Zelanda/Birleşik Krallık/ABD'den olanlar ('no exceptions'). Program sayfası İngilizce şartını CEFR B2 (recommended) olarak belirtiyor; kabul edilen testlerdeki kesin minimum skorlar bu turda çıkarılmadı -> UNVERIFIED. İngilizce eğitim veren özel Türk lisesi diploması ana dili muafiyetine girmiyor - İngilizce sertifika gerekli",
         "Seçim: UEQ notu + yol sonuçları birlikte puanlanıp sıralama yapılıyor; en iyi N aday kabul ediliyor (N mevcut koltuk sayısına bağlı)",
         "Belgeler yasal tasdik/Apostille gerektirmiyor; Almanca/İngilizce/Fransızca dışı belgelerde yeminli çeviri + beyan/stamp gerekli (SIC FAQ). Tüm belgeler son tarihten önce yüklenmiş olmalı; eksik belge işleme alınmıyor",
         "Harç: Tuition fees not applicable (öğrenim harcı yok); dönem ücreti güncel 412,30 EUR (SS 2027 tablosu: öğrencilik hizmeti 121,20 + kaza/hırsızlık/sorumluluk sigortası 1,30 + AStA 13,00 + idari ücret 50,00 + ülke çapında öğrenci ulaşım bileti 226,80 EUR)",
@@ -122,7 +122,7 @@
     "requires_yks_placement": "true (pratikte) - uni-assist Türkiye sayfası Lise Diploması + YKS (ÖSYM) Yerleştirme Sonuçları belgesini zorunlu belgeler arasında sayıyor; Saarland kısıtlı girişli programlarda VPD istiyor. CS/Cybersecurity (English) istisna prosedürüne sahip: merkezi şart 'Alman üniversitelerine doğrudan giriş sağlayan UEQ' + ek yeterlilikler (olympiad/aptitude) - UEQ'nun Türkiye için YKS yerleşmesiyle karşılanması yukarıdaki belge setiyle aynı kapıya çıkıyor",
     "requires_foundation_or_studienkolleg": "if_no_yks_placement (Saarland International Study Centre'da DSH hazırlık Almanca kursuna başvuru: kış 15 Temmuz / yaz 15 Ocak son tarihleri, VPD başvurusu sırasında hedef program belirtilmeli; kursu bitirip DSH'yi geçince programa başvuru yapılıyor)",
     "minimum_gpa_percent": null,
-    "details": "Başvuru yolları: (1) Kısıtlı girişli lisanslar/Lehramt: SIM portalından 15 Temmuz (kış) / Aralık başı-15 Ocak (yaz) + uni-assist VPD; (2) CS/Cyber (English): kendi prosedürü (SIC portalı, olympiad/aptitude); (3) Kontenjansız programlarda doğrudan kayıt yolu (Almanca yeterlilikle birlikte). Öğrenci bağlamı: RC yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ayrı ABD diploması yok) - başvuru Türkiye rotasından yapılır."
+    "details": "Başvuru yolları: (1) Kısıtlı girişli lisanslar/Lehramt: SIM portalından 15 Temmuz (kış) / Aralık başı-15 Ocak (yaz) + uni-assist VPD; (2) CS/Cyber (English): kendi prosedürü (SIC portalı, olympiad/aptitude); (3) Kontenjansız programlarda doğrudan kayıt yolu (Almanca yeterlilikle birlikte). Öğrenci bağlamı: İngilizce eğitim veren özel Türk lisesi yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ayrı ABD diploması yok) - başvuru Türkiye rotasından yapılır."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "not_used_for_admission (Saarland CS/Cyber İngilizce programları SAT/ACT/TestAS/Gaokao/JEE/Suneung yetenek testlerini veya olympiad belgesini kabul ediyor; AP kabul edilen testler arasında sayılmıyor. Türkiye rotasında kabul YKS yerleşmesine dayanıyor)",
@@ -130,11 +130,21 @@
     "min_ap_scores": "AP puan şartı yok",
     "ap_calc_ab_accepted": "UNVERIFIED (Saarland'da AP kullanılmıyor)",
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["AP şartı yok; SIC İngilizce programlarında SAT/ACT/TestAS veya olympiad belgesi + İngilizce test isteniyor (AP bu listede yok)"],
-      "core_engineering": ["AP şartı yok"],
-      "design_3d_modeling": ["AP şartı yok"],
-      "biomedical_bioeng": ["AP şartı yok"],
-      "molecular_compbio": ["AP şartı yok"]
+      "cs_software": [
+        "AP şartı yok; SIC İngilizce programlarında SAT/ACT/TestAS veya olympiad belgesi + İngilizce test isteniyor (AP bu listede yok)"
+      ],
+      "core_engineering": [
+        "AP şartı yok"
+      ],
+      "design_3d_modeling": [
+        "AP şartı yok"
+      ],
+      "biomedical_bioeng": [
+        "AP şartı yok"
+      ],
+      "molecular_compbio": [
+        "AP şartı yok"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Seminar (haftada 2 saat ders yükü) ve AP Chemistry (haftada 5 saat) öğrencinin L10 dersleridir, puan değildir (sınavlar Mayıs 2027); Saarland yetenek testleri listesinde AP yer almıyor, Türkiye rotasında da AP puanları YKS yerine geçmiyor"
@@ -155,7 +165,7 @@
     "interview_required": "koşullu - aptitude track'te video mülakat zorunlu; olympiad track'te mülakat şartı SIC FAQ özetinde geçmiyor"
   },
   "language_requirements": {
-    "english_tests_and_min_scores": "SIC İngilizce programlarında IELTS Academic / TOEFL iBT / TOEFL Essential / Cambridge Certificate / PTE Academic kabul ediliyor; ana dili muafiyeti yalnızca diploması AU/CA/IE/NZ/UK/USA olanlara ('no exceptions' - RC Türk diploması muafiyete girmiyor, İngilizce sertifika gerekli). Program sayfaları İngilizce şartını CEFR B2 (recommended) olarak belirtiyor; test bazlı kesin minimum skorlar bu turda çıkarılmadı (UNVERIFIED)",
+    "english_tests_and_min_scores": "SIC İngilizce programlarında IELTS Academic / TOEFL iBT / TOEFL Essential / Cambridge Certificate / PTE Academic kabul ediliyor; ana dili muafiyeti yalnızca diploması AU/CA/IE/NZ/UK/USA olanlara ('no exceptions' - İngilizce eğitim veren özel Türk lisesi diploması muafiyete girmiyor, İngilizce sertifika gerekli). Program sayfaları İngilizce şartını CEFR B2 (recommended) olarak belirtiyor; test bazlı kesin minimum skorlar bu turda çıkarılmadı (UNVERIFIED)",
     "rc_english_medium_waiver_accepted": false,
     "local_language_requirement": "Almanca programlarda DSH seviye 2 (DSH-2) kanıtı gerekli (Saarland Almanca Yeterlilik sayfası); DSH hazırlık kursu International Study Centre Saar'da veriliyor (kış 15 Tem / yaz 15 Oca başvurusu). Bioinformatics'te derslerin çoğu pratikte Almanca; temel Almanca + iyi İngilizce birlikte gerekiyor",
     "notes": "Öğrencinin Almancası çok başlangıç (A1 altı): Almanca programlar (Bioinformatics dahil) DSH-2 hazırlığı ister; İngilizce CS/Cyber kapısı Almanca şartı olmadan erişilebilir ancak rekabetçi (SAT ~1400+ düzeyi geçmiş başarılı profili) ve İngilizce sertifika istiyor."
@@ -163,10 +173,26 @@
   "application_process": {
     "portal": "CS/Cyber (English): SIC application portal (Aralık başında açılıyor). Diğer kısıtlı girişli programlar: SIM application portal + uni-assist VPD. Kontenjansız programlar: doğrudan kayıt yolu",
     "deadlines": [
-      { "round": "CS (English) / Cybersecurity (English) - ana son tarih", "date": "15 Temmuz (kış dönemi); erken kabul ara tarihleri 15 Ocak ve 15 Nisan", "note": "Portal Aralık başında açılıyor; tüm belgeler son tarihten önce yüklü olmalı, eksik belgeyle işlem yapılmıyor" },
-      { "round": "Kısıtlı girişli diğer programlar (Non-EU)", "date": "Kış: 15 Temmuz; Yaz: Aralık başı-15 Ocak", "note": "SIM portalı + uni-assist VPD" },
-      { "round": "DSH hazırlık Almanca kursu başvurusu", "date": "Kış: 15 Temmuz; Yaz: 15 Ocak", "note": "Başvuruda hedef lisans programı belirtilmeli; VPD başvurusu da yapılmalı; DSH geçilince programa ayrıca başvuru" },
-      { "round": "Deutschlandstipendium başvurusu", "date": "1-30 Haziran (her yıl)", "note": "Aylık 300 EUR; uyruğa bakılmaksızın tüm öğrenciler başvurabiliyor" }
+      {
+        "round": "CS (English) / Cybersecurity (English) - ana son tarih",
+        "date": "15 Temmuz (kış dönemi); erken kabul ara tarihleri 15 Ocak ve 15 Nisan",
+        "note": "Portal Aralık başında açılıyor; tüm belgeler son tarihten önce yüklü olmalı, eksik belgeyle işlem yapılmıyor"
+      },
+      {
+        "round": "Kısıtlı girişli diğer programlar (Non-EU)",
+        "date": "Kış: 15 Temmuz; Yaz: Aralık başı-15 Ocak",
+        "note": "SIM portalı + uni-assist VPD"
+      },
+      {
+        "round": "DSH hazırlık Almanca kursu başvurusu",
+        "date": "Kış: 15 Temmuz; Yaz: 15 Ocak",
+        "note": "Başvuruda hedef lisans programı belirtilmeli; VPD başvurusu da yapılmalı; DSH geçilince programa ayrıca başvuru"
+      },
+      {
+        "round": "Deutschlandstipendium başvurusu",
+        "date": "1-30 Haziran (her yıl)",
+        "note": "Aylık 300 EUR; uyruğa bakılmaksızın tüm öğrenciler başvurabiliyor"
+      }
     ],
     "reference_letters_count": "UNVERIFIED - SIC başvurusunda referans mektubu şartı özetlerde geçmiyor (başvuru UEQ + test/olympiad + İngilizce test belgelerine dayanıyor)",
     "essays_or_personal_statement": "UNVERIFIED - SIC FAQ özetinde essay şartı geçmiyor; motivasyon yazısı istenip istenmediği portal kontrol listesinde teyit edilmeli",
@@ -213,7 +239,12 @@
     "core_engineering": "Materials Science and Engineering (Almanca, kontenjansız) ve ATLANTIS (Almanca+İngilizce, 4. yıl Oregon State seçeneği) ile Systems Engineering (Almanca; makine+elektrik+bilişim kesişimi) mevcut. Klasik ayrı ayrı Mechanical/Electrical mühendisliği başlıkları yerine kesişim programları öne çıkıyor.",
     "design_3d_modeling": "Bu üniversitede bu alanda İngilizce lisans yok. Bağımsız endüstriyel ürün tasarımı / design engineering B.Sc. programına bu turda rastlanmadı; tasarım içeriği Systems Engineering (makine ürünlerinin tasarımı/üretimi odağı) ve ATLANTIS müfredatlarında izlenebilir ancak bağımsız tasarım kapısı yok.",
     "biomedical_bioeng": "Bu üniversitede bu alanda İngilizce lisans yok. Bağımsız Biyomedikal Mühendisliği B.Sc. programına bu turda rastlanmadı (üniversitenin 'BioMed – Life and Materials' disiplinlerarası alanı var; lisans başlığı düzeyinde doğrulanmadı). Köprüler yüksek lisansta: Systems Engineering M.Sc.'nin medical technology uygulamaları ve Biyoteknoloji/biomedikal kesişimleri (program bazında teyit UNVERIFIED).",
-    "molecular_compbio": "Bioinformatics B.Sc. (Almanca ağırlıklı, kontenjansız, Almanca+İngilizce listeleniyor ancak temel dersler pratikte Almanca) ve Human and Molecular Biology B.Sc. (Almanca, DoSV kısıtlı) mevcut. İngilizce moleküler/biyoinformatik B.Sc. yok; İngilizce köprü M.Sc. düzeyinde (ayrıca bkz. masters_bridge_note)."
+    "molecular_compbio": "Bioinformatics B.Sc. (Almanca ağırlıklı, kontenjansız, Almanca+İngilizce listeleniyor ancak temel dersler pratikte Almanca) ve Human and Molecular Biology B.Sc. (Almanca, DoSV kısıtlı) mevcut. İngilizce moleküler/biyoinformatik B.Sc. yok; İngilizce köprü M.Sc. düzeyinde (ayrıca bkz. masters_bridge_note).",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -226,14 +257,14 @@
     ],
     "risks_and_traps": [
       "Rekabet çok yüksek: aptitude track'te resmi minimum yok ancak koltuklar sıralamayla doluyor ve geçmiş başarılı başvurular SAT 1400+ / 95. persentil bandında; programs are highly competitive uyarısı FAQ'da açıkça yazıyor",
-      "İngilizce test muafiyeti yok: RC Türk diploması 'native speaker' listesinde sayılmıyor - IELTS/TOEFL/Cambridge/PTE belgesi zorunlu (kesin minimum skorlar UNVERIFIED)",
+      "İngilizce test muafiyeti yok: İngilizce eğitim veren özel Türk lisesi diploması 'native speaker' listesinde sayılmıyor - IELTS/TOEFL/Cambridge/PTE belgesi zorunlu (kesin minimum skorlar UNVERIFIED)",
       "Yol seçimi geri alınamaz: olympiad / aptitude track'ten biri seçiliyor, başvuru sonrası değişiklik yok - L11'de olimpiyat geçmişi ve test hazırlığı birlikte değerlendirilmeli",
       "Türkiye rotasında YKS yerleşmesi + VPD şartı geçerli; AP'ler yetenek testleri listesinde yok - AP puanları (Mayıs 2027 sınavları) Saarland yolunda kullanılmıyor",
       "Almanca programlar DSH-2 istiyor; Bioinformatics bile pratikte Almanca ağırlıklı - öğrencinin Almancası A1 altında olduğundan bu kapılar hazırlık gerektirir",
       "Bağımsız İngilizce tasarım ve biyomedikal lisansı yok",
       "QS genel sırası resmi kaynaktan doğrulanamadı (UNVERIFIED)"
     ],
-    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) CS/Cyber İngilizce yolu: SAT hazırlığını L10-L11'e yaymayı ve 1400+ bandını hedeflemeyi planla (veya varsa bilim/informatik/matematik olimpiyatı geçmişini belgeleyen olympiad track'i değerlendir - ikisinden yalnızca biri seçilebiliyor, L11 başında karar ver). IELTS/TOEFL sertifikasını L11'de al (RC muafiyeti yok). (2) AP'ler Saarland'da kullanılmıyor: L10 AP Chemistry (5 saat/hafta) ve AP Seminar (2 saat/hafta) ders yüküdür, puan değildir (sınavlar Mayıs 2027); Almanya planında SAT/TestAS + YKS hazırlığına ağırlık ver. (3) YKS: L12'de 4 yıllık örgün yerleşme belgesini al (VPD + UEQ için); keskin 15 Temmuz son tarihini YKS takvimine göre planla, erken kabul ara tarihlerini (15 Ocak/15 Nisan) erken sonuç için kullanmayı düşün. (4) Almanca: Bioinformatics gibi Almanca ağırlıklı programları açık tutmak istersen DSH hazırlığına L11'den başla. (5) Maddi plan: 412,30 EUR/dönem + Saarbrücken yaşam (~950-1.114 EUR/ay) + Sperrkonto 11.904 EUR/yıl hesabını L11'de yap; Deutschlandstipendium takvimini (1-30 Haziran) not et."
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) CS/Cyber İngilizce yolu: SAT hazırlığını L10-L11'e yaymayı ve 1400+ bandını hedeflemeyi planla (veya varsa bilim/informatik/matematik olimpiyatı geçmişini belgeleyen olympiad track'i değerlendir - ikisinden yalnızca biri seçilebiliyor, L11 başında karar ver). IELTS/TOEFL sertifikasını L11'de al (İngilizce lise muafiyeti yok). (2) AP'ler Saarland'da kullanılmıyor: L10 AP Chemistry (5 saat/hafta) ve AP Seminar (2 saat/hafta) ders yüküdür, puan değildir (sınavlar Mayıs 2027); Almanya planında SAT/TestAS + YKS hazırlığına ağırlık ver. (3) YKS: L12'de 4 yıllık örgün yerleşme belgesini al (VPD + UEQ için); keskin 15 Temmuz son tarihini YKS takvimine göre planla, erken kabul ara tarihlerini (15 Ocak/15 Nisan) erken sonuç için kullanmayı düşün. (4) Almanca: Bioinformatics gibi Almanca ağırlıklı programları açık tutmak istersen DSH hazırlığına L11'den başla. (5) Maddi plan: 412,30 EUR/dönem + Saarbrücken yaşam (~950-1.114 EUR/ay) + Sperrkonto 11.904 EUR/yıl hesabını L11'de yap; Deutschlandstipendium takvimini (1-30 Haziran) not et."
   },
   "verification_gaps": [
     "QS World University Rankings 2026 genel sırası ve QS by Subject 2026'da CS/Mühendislik bireysel sıraları Saarland resmi sayfasından çıkarılamadı (UNVERIFIED)",

@@ -542,7 +542,7 @@ export const Step4Universities: React.FC<Step4UniversitiesProps> = ({
                     {ev.headline}
                   </div>
 
-                  {/* Canlı RK Ders Eşleşme Rozetleri */}
+                  {/* Canlı Ders Eşleşme Rozetleri */}
                   <div style={{ display: 'flex', gap: 5, flexWrap: 'wrap', margin: '8px 0' }}>
                     {ev.courseMatches.map((m, idx) => (
                       <span
@@ -667,7 +667,7 @@ export const Step4Universities: React.FC<Step4UniversitiesProps> = ({
                 <th>Ülke &amp; Üniversite</th>
                 <th>Bölüm</th>
                 <th>Durum</th>
-                <th>RK Ders Eşleşmesi</th>
+                <th>Ders Eşleşmesi</th>
                 <th>Harç &amp; Burs</th>
                 <th>Giriş Sınavı / Takvim</th>
               </tr>

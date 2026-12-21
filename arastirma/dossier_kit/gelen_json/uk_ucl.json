@@ -330,16 +330,36 @@
     "english_tests_and_min_scores": "UCL seviyeleri: Level 1 (CS, Robotics & AI, Mechanical, MEngArch, Biomedical Engineering): IELTS Academic 6.5 genel, her bileşen en az 6.0; TOEFL iBT (21 Ocak 2026'dan itibaren geçerli yeni puanlar) 4.5 genel, reading/writing/speaking/listening 4.0. Level 2 (EEE): IELTS 7.0 genel, her bileşen 6.5; TOEFL iBT 5.0 genel, her bileşen 4.5. Level 4 (Biochemistry, Biological Sciences): IELTS 7.5 genel, her bileşen 7.0; TOEFL iBT 5.5 genel, her bileşen 5.0. IELTS Academic Online kabul ediliyor; IELTS One Skill Retake kabul edilmiyor. Eylül 2027 girişi için test 1 Eylül 2025 veya sonrasında alınmış olmalı; koşulları tamamlama son tarihi 1 Eylül 2027 17:00 UK. 21 Ocak 2026 öncesi TOEFL iBT için eski puan şartları geçerli.",
     "rc_english_medium_waiver_accepted": false,
     "local_language_requirement": null,
-    "notes": "UCL İngilizce muafiyeti yalnız belirli ülkelerin vatandaşları için (Antigua and Barbuda, Australia, Bahamas, Barbados, Belize, British overseas territories, Canada, Dominica, Grenada, Guyana, Ireland, Jamaica, Malta, New Zealand, St Kitts and Nevis, St Lucia, St Vincent and the Grenadines, Trinidad and Tobago, UK, USA). Türkiye listede yok. Alternatif '12 months education taught fully in English in an approved country' rotasındaki ülke listesinde de Türkiye yok; Robert Kolej İngilizce eğitimi otomatik muafiyet sağlamıyor. UCL seviyesi programa göre değişiyor (Level 1/2/4)."
+    "notes": "UCL İngilizce muafiyeti yalnız belirli ülkelerin vatandaşları için (Antigua and Barbuda, Australia, Bahamas, Barbados, Belize, British overseas territories, Canada, Dominica, Grenada, Guyana, Ireland, Jamaica, Malta, New Zealand, St Kitts and Nevis, St Lucia, St Vincent and the Grenadines, Trinidad and Tobago, UK, USA). Türkiye listede yok. Alternatif '12 months education taught fully in English in an approved country' rotasındaki ülke listesinde de Türkiye yok; İngilizce eğitim veren özel Türk lisesi İngilizce eğitimi otomatik muafiyet sağlamıyor. UCL seviyesi programa göre değişiyor (Level 1/2/4)."
   },
   "application_process": {
     "portal": "UCAS (UCL'in kendi ayrı ek formu yok; TARA ve MEngArch portfolyosu ayrı yürütülür)",
     "deadlines": [
-      { "round": "2027 girişi UCAS başvurusu (Equal Consideration)", "date": "13 Ocak 2027, 18:00 (UK saati)", "note": "UCL bu programlar için ortak son tarih; bazı kurslarda sonrasında da başvuru açık kalabilir; UCAS 2027 başvuruları 12 Mayıs 2026'da açıldı" },
-      { "round": "TARA ve ESAT Ocak 2027 oturumu kayıt son tarihi", "date": "21 Aralık 2026, 18:00 GMT", "note": "Test penceresi 4-8 Ocak 2027; sonuç 8 Şubat 2027. Ekim 2026 oturumu kaçırıldıysa 2027 girişi için son fırsat; kayıt 28 Ekim 2026'da açıldı. TARA (CS, Robotics & AI, Mechanical) ve ESAT (EEE) aynı oturum penceresini kullanır" },
-      { "round": "TARA Ekim 2026 oturumu", "date": "Test 12-16 Ekim 2026; kayıt 28 Eylül 2026 18:00 BST'de kapandı", "note": "2027 girişi için ilk oturum; sonuç 16 Kasım 2026" },
-      { "round": "MEngArch portfolyo ve mülakat", "date": "Başvuru ön değerlendirmesinden sonra UCL davetiyle belirlenir", "note": "Dijital portfolyo istenince hazırlama talimatlarıyla birlikte yüklenir; online Zoom mülakatı olabilir" },
-      { "round": "İngilizce koşulu son tarihi", "date": "1 Eylül 2027, 17:00 UK", "note": "2027 Eylül girişi için test 1 Eylül 2025 veya sonrasında alınmış olmalı" }
+      {
+        "round": "2027 girişi UCAS başvurusu (Equal Consideration)",
+        "date": "13 Ocak 2027, 18:00 (UK saati)",
+        "note": "UCL bu programlar için ortak son tarih; bazı kurslarda sonrasında da başvuru açık kalabilir; UCAS 2027 başvuruları 12 Mayıs 2026'da açıldı"
+      },
+      {
+        "round": "TARA ve ESAT Ocak 2027 oturumu kayıt son tarihi",
+        "date": "21 Aralık 2026, 18:00 GMT",
+        "note": "Test penceresi 4-8 Ocak 2027; sonuç 8 Şubat 2027. Ekim 2026 oturumu kaçırıldıysa 2027 girişi için son fırsat; kayıt 28 Ekim 2026'da açıldı. TARA (CS, Robotics & AI, Mechanical) ve ESAT (EEE) aynı oturum penceresini kullanır"
+      },
+      {
+        "round": "TARA Ekim 2026 oturumu",
+        "date": "Test 12-16 Ekim 2026; kayıt 28 Eylül 2026 18:00 BST'de kapandı",
+        "note": "2027 girişi için ilk oturum; sonuç 16 Kasım 2026"
+      },
+      {
+        "round": "MEngArch portfolyo ve mülakat",
+        "date": "Başvuru ön değerlendirmesinden sonra UCL davetiyle belirlenir",
+        "note": "Dijital portfolyo istenince hazırlama talimatlarıyla birlikte yüklenir; online Zoom mülakatı olabilir"
+      },
+      {
+        "round": "İngilizce koşulu son tarihi",
+        "date": "1 Eylül 2027, 17:00 UK",
+        "note": "2027 Eylül girişi için test 1 Eylül 2025 veya sonrasında alınmış olmalı"
+      }
     ],
     "reference_letters_count": "1 (UCAS academic reference)",
     "essays_or_personal_statement": "UCAS kişisel ifadesi zorunlu; UCL'e özel ayrı essay yok. UCL kişisel ifadenin akademik potansiyel, motivasyon ve derse ilgiyi değerlendirmede önemli olduğunu belirtiyor; UCL doğrudan veya yerine geçen Personal Statement kabul etmiyor.",
@@ -377,7 +397,12 @@
     "core_engineering": "Mechanical Engineering BEng (H300) / MEng (H301): A*AA Maths+Physics, TARA zorunlu, £44,400. Electronic and Electrical Engineering BEng (H600, 3 yıl) / MEng (H601, 4 yıl): A*AA A* Maths + Physics/Further Maths tercihli, ESAT zorunlu (Maths 1 + iki modül; TARA değil), giriş mülakatı yok ve resit kabul edilmiyor, Level 2 İngilizce, £44,400, IET akreditasyonu (MEng CEng akademik şartını tamamen, BEng kısmen karşılıyor). UCL Integrated Engineering Programme (IEP) disiplinler arası mühendislik çerçevesi sunuyor.",
     "design_3d_modeling": "Engineering and Architecture MEngArch (KH11, 5 yıl, £40,800): Bartlett School of Architecture öncülüğünde mimarlık + yapısal/çevresel mühendislik; tasarım stüdyolarında çizim ve modellemeden yapım, prototipleme, kodlama, test ve analize kadar tüm tasarım süreci. Klasik endüstriyel ürün tasarımı değil, yapılı çevre tasarımı; portfolyo + online mülakat gerekli; yeni 5 yıllık programın akreditasyonu henüz kesinleşmedi. Ürün/endüstriyel tasarım lisansı UCL'de teyit edilmedi.",
     "biomedical_bioeng": "Biomedical Engineering MEng (H160, 4 yıl, £44,400) ve BEng (HC60, 3 yıl; isteğe bağlı Year in Industry 4 yıla uzar). Medical Physics and Biomedical Engineering bölümü; protez, tıbbi cihazlar, görüntüleme/teşhis, giyilebilir sağlık teknolojileri ve AI destekli teşhis yazılımları; IEP kapsamında mühendislik eğitimi. A*AA A*A Maths/Physics; TARA yok, mülakat yok. Biyoloji'yle Physics değişimi GCSE Physics A/7 şartına bağlı.",
-    "molecular_compbio": "Biochemistry BSc (C700, 3 yıl) / MSci (CC70, 4 yıl) ve Biological Sciences BSc (C900, 3 yıl), Division of Biosciences. AAA; Biochemistry'de Biology+Chemistry+Mathematics zorunlu ve AP rotasında Calculus BC gerekli; Biological Sciences'ta birinci yıl sonunda Genetics, Human Genetics, Cell and Developmental Biology gibi uzmanlaşmalar ve BSc/MSci transfer seçeneği var. Level 4 İngilizce (IELTS 7.5/7.0); TARA ve mülakat yok. Ayrı biyoinformatik lisansı UCL sayfalarında teyit edilmedi."
+    "molecular_compbio": "Biochemistry BSc (C700, 3 yıl) / MSci (CC70, 4 yıl) ve Biological Sciences BSc (C900, 3 yıl), Division of Biosciences. AAA; Biochemistry'de Biology+Chemistry+Mathematics zorunlu ve AP rotasında Calculus BC gerekli; Biological Sciences'ta birinci yıl sonunda Genetics, Human Genetics, Cell and Developmental Biology gibi uzmanlaşmalar ve BSc/MSci transfer seçeneği var. Level 4 İngilizce (IELTS 7.5/7.0); TARA ve mülakat yok. Ayrı biyoinformatik lisansı UCL sayfalarında teyit edilmedi.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -396,7 +421,7 @@
       "Electronic and Electrical Engineering BEng/MEng (H600/H601) için TARA değil ESAT zorunlu (Maths 1 + Physics/Maths 2/Chemistry/Biology'den iki modül). UCL 'How we assess' sayfası EEE'yi TARA listesinde saymadığı için yalnız o sayfaya bakılırsa ESAT gözden kaçabilir; 2027 girişi için Ocak oturumu kayıt son tarihi 21 Aralık 2026 18:00 GMT ve kurs tekrar (resit) sonuçlarını kabul etmiyor",
       "Biomedical Engineering BEng (HC60) sayfasında 2027/28 uluslararası ücret 'N/A' görünüyor; BEng ücreti teyit edilmeli (MEng £44,400). BEng'de optional Year in Industry 4 yıla uzar ve bölüm onayı + rekabetçi yerleştirme gerektirir",
       "Biomedical Engineering'de Physics yerine Biology kullanmak GCSE Physics A/7 şartına bağlı; L10-L12'de Physics AP'si almak bu riski ortadan kaldırır",
-      "İngilizce seviyesi programa göre değişiyor: mühendislik/CS'de Level 1 (IELTS 6.5/6.0) iken Biosciences'ta Level 4 (IELTS 7.5/7.0). Robert Kolej için muafiyet yok",
+      "İngilizce seviyesi programa göre değişiyor: mühendislik/CS'de Level 1 (IELTS 6.5/6.0) iken Biosciences'ta Level 4 (IELTS 7.5/7.0). İngilizce eğitim veren özel Türk lisesi için muafiyet yok",
       "MEngArch yeni 5 yıllık program; akreditasyonu henüz onaylanmadı ve portfolyo + online mülakat gerektirir. Klasik ürün/3B tasarım değil, mimarlık-yapı mühendisliği ağırlıklı",
       "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döneminde (L12/YKS dönemi) tarihler, ücretler ve AP/SAT eşikleri resmi siteden güncellenmeli"
     ],
@@ -405,10 +430,10 @@
   "verification_gaps": [
     "Türk Lise Diploması + AP kombinasyonunun UCL'de doğrudan kabulü Türkiye sayfasında açıkça yazmıyor; Türkiye sayfası yalnız 1 yıl Lisans rotasını gösteriyor, AP için USA sayfasına yönlendiriyor (UNVERIFIED - Admissions teyidi gerekli)",
     "QS by Subject 2026 mühendislik/CS sıralaması UCL resmi sayfalarında teyit edilmedi (UNVERIFIED)",
-      "UCL 'How we assess your application' sayfası TARA'yı yalnız 6 kursa (CS, CS & Mathematics, Robotics & AI, Mechanical BEng/MEng) şart koşuyor ve 'listede olmayan kurslarda ek test/mülakat yok' diyor; buna karşın EEE BEng/MEng kurs sayfaları ve UCL Engineering fakültesi sayfası 2027 girişi için ESAT'ı zorunlu tutuyor. İki resmi sayfa tutarsız; UCL Undergraduate Admissions'dan yazılı teyit önerilir",
-      "ESAT modül içerikleri (UAT-UK test specification dokümanı) bu turda incelenmedi; yalnız format (modül başına 40 dk, 27 soru, hesap makinesiz, 1.0-9.0 puan) teyit edildi",
-      "UCL 2027/28 undergraduate fee schedule sayfasındaki kurs bazlı tablo dinamik filtreli olduğu için bu turda okunamadı; harçlar bireysel kurs sayfalarından teyit edildi",
-      "Student visa başvuru ücreti ve Immigration Health Surcharge tutarları UCL sayfalarında verilmiyor; resmi gov.uk/UKVI sayfasından kontrol edilmeli (UNVERIFIED)",
+    "UCL 'How we assess your application' sayfası TARA'yı yalnız 6 kursa (CS, CS & Mathematics, Robotics & AI, Mechanical BEng/MEng) şart koşuyor ve 'listede olmayan kurslarda ek test/mülakat yok' diyor; buna karşın EEE BEng/MEng kurs sayfaları ve UCL Engineering fakültesi sayfası 2027 girişi için ESAT'ı zorunlu tutuyor. İki resmi sayfa tutarsız; UCL Undergraduate Admissions'dan yazılı teyit önerilir",
+    "ESAT modül içerikleri (UAT-UK test specification dokümanı) bu turda incelenmedi; yalnız format (modül başına 40 dk, 27 soru, hesap makinesiz, 1.0-9.0 puan) teyit edildi",
+    "UCL 2027/28 undergraduate fee schedule sayfasındaki kurs bazlı tablo dinamik filtreli olduğu için bu turda okunamadı; harçlar bireysel kurs sayfalarından teyit edildi",
+    "Student visa başvuru ücreti ve Immigration Health Surcharge tutarları UCL sayfalarında verilmiyor; resmi gov.uk/UKVI sayfasından kontrol edilmeli (UNVERIFIED)",
     "Biomedical Engineering BEng (HC60) 2027/28 uluslararası ücreti kurs sayfasında N/A görünüyor; dinamik 2027/28 fee schedule sayfasından bu turda teyit edilemedi (UNVERIFIED; MEng H160 £44,400)",
     "Engineering and Architecture MEngArch için AP ders eşlemesi ve GCSE Maths/Physics A/7 şartının AP karşılığı kurs sayfasında ayrıntılı değil; portfolyo sayfa sınırı/süresi resmi kurs sayfasında yazmıyor, talimatlar davetle gönderiliyor (UNVERIFIED)",
     "Engineering and Architecture MEngArch 5 yıllık yeni programın akreditasyonu henüz onaylanmadı; 4 yıl sonunda alınan ara ödülün akreditasyonu da teyitli değil (resmi sayfa açıkça belirtiyor)",

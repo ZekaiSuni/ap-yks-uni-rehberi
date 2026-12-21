@@ -102,7 +102,7 @@
     "requires_yks_placement": "hayır (tablo olarak zorunlu değil; ancak diploma uygunluğu için ülkenin yükseköğretimine giriş hakkı göstermeli - Türkiye'de bu hak fiilen YKS yerleşmesiyle doğuyor, dosya değerlendirmesinde ayrıca teyit edilmeli)",
     "requires_foundation_or_studienkolleg": "UNVERIFIED - Aalto sayfalarında Türk diploması için hazırlık yılı tanımlı değil; SAT yolu esas rota",
     "minimum_gpa_percent": null,
-    "details": "Değerlendirme SAT toplam puanına göre sıralanıyor (ACT SAT'a çevriliyor); diploma notları Round A'da sıralamada kullanılmıyor. Öğrenci bağlamı: RC yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) - Aalto'da başvuru SAT/ACT puanıyla yapılıyor, AP/YKS zorunluluğu tanımlı değil ancak YKS yerleşmesi diploma uygunluğunu destekler."
+    "details": "Değerlendirme SAT toplam puanına göre sıralanıyor (ACT SAT'a çevriliyor); diploma notları Round A'da sıralamada kullanılmıyor. Öğrenci bağlamı: İngilizce eğitim veren özel Türk lisesi yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) - Aalto'da başvuru SAT/ACT puanıyla yapılıyor, AP/YKS zorunluluğu tanımlı değil ancak YKS yerleşmesi diploma uygunluğunu destekler."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "not_used_for_admission (Aalto kabulü SAT/ACT puanına Round A'da dayanıyor; AP sınavları kabul yolu olarak tanımlanmıyor. AP Chemistry/Seminar puanları Aalto başvurusunda kota oluşturmuyor)",
@@ -110,11 +110,21 @@
     "min_ap_scores": "AP puan şartı yok",
     "ap_calc_ab_accepted": "UNVERIFIED (Aalto'da AP kullanılmıyor - SAT Mathematics bölümü esas)",
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["AP şartı yok; SAT toplam ≥1350 + Matematik ≥700 (Science & Technology)"],
-      "core_engineering": ["AP şartı yok (aynı SAT eşikleri)"],
-      "design_3d_modeling": ["AP şartı yok (ön ödev + intake ödevleri + mülakat)"],
-      "biomedical_bioeng": ["AP şartı yok"],
-      "molecular_compbio": ["AP şartı yok (bkz. fit_by_field - bağımsız biyoinformatik lisansı yok)"]
+      "cs_software": [
+        "AP şartı yok; SAT toplam ≥1350 + Matematik ≥700 (Science & Technology)"
+      ],
+      "core_engineering": [
+        "AP şartı yok (aynı SAT eşikleri)"
+      ],
+      "design_3d_modeling": [
+        "AP şartı yok (ön ödev + intake ödevleri + mülakat)"
+      ],
+      "biomedical_bioeng": [
+        "AP şartı yok"
+      ],
+      "molecular_compbio": [
+        "AP şartı yok (bkz. fit_by_field - bağımsız biyoinformatik lisansı yok)"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Seminar (haftada 2 saat ders yükü) ve AP Chemistry (haftada 5 saat ders yükü) öğrencinin L10 dersleridir, puan değildir (sınavlar Mayıs 2027) ve Aalto SAT yolunda kullanılmıyor - çalışma SAT hazırlığına (özellikle matematik bölümü) yönlendirilmeli"
@@ -138,15 +148,31 @@
     "english_tests_and_min_scores": "İngilizce lisanslarda dil testi sonucu sunma şartı yok ('You are not required to submit a language test result' - öğrencilerin İngilizce'de okuyabilecek yeterliliğe sahip olması bekleniyor). Design and Media'da İngilizce yeterliliği ayrıca değerlendiriliyor (resmi test veya Finnish Matriculation/IB/EB/DIA-RP'de İngilizce ders notu veya tamamen İngilizce bitirilmiş derece gibi kanıtlarla gösterilebiliyor - FAQ)",
     "rc_english_medium_waiver_accepted": true,
     "local_language_requirement": "İngilizce programlarda Fince/İsveççe şartı yok",
-    "notes": "Aalto'da IELTS/TOEFL muafiyeti fiilen herkes için geçerli (test istenmiyor) - RC öğrencisi için SAT'ın Reading & Writing bölümü ve Design and Media mülakatı İngilizce yeterliliğin gerçek kanıtı olacak. Başvuru belgeleri (diploma/transkript) İngilizce/Fince/İsveççe değilse yetkili çeviri gerekli"
+    "notes": "Aalto'da IELTS/TOEFL muafiyeti fiilen herkes için geçerli (test istenmiyor) - İngilizce eğitim veren özel Türk lisesi öğrencisi için SAT'ın Reading & Writing bölümü ve Design and Media mülakatı İngilizce yeterliliğin gerçek kanıtı olacak. Başvuru belgeleri (diploma/transkript) İngilizce/Fince/İsveççe değilse yetkili çeviri gerekli"
   },
   "application_process": {
     "portal": "Studyinfo (opintopolku.fi) üzerinden başvuru - her round için ayrı başvuru formu; ek belgeler round bazında ayrı yükleniyor; SAT/ACT sonuçları test kuruluşundan doğrudan Aalto'ya",
     "deadlines": [
-      { "round": "Başvuru dönemi (Round A ve Round B aynı pencere)", "date": "7-22 Ocak 2027 (Studyinfo)", "note": "Ekim 2026 sayfalarında dönemin iki tur için de 7-22 Ocak 2027 olduğu belirtiliyor; sonuçlar Round A'da Mart 2027, Round B'de Mayıs 2027 civarında yayımlanıyor" },
-      { "round": "SAT/ACT resmi sonuç teslimi", "date": "29 Ocak 2027 23:59 (UTC+2)", "note": "Kuruluş kodu SAT 1700 / ACT 3008; ayrıca sonuç raporu kopyası + College Board/ACT ID başvuruya ekleniyor; yalnızca 1 Ocak 2025 sonrası testler geçerli" },
-      { "round": "Design and Media ön ödev teslimi", "date": "Başvuru döneminden yaklaşık bir hafta sonra (2026 örneğinde 29 Ocak); 2027 talimatları aralık ortasında yayımlanıyor", "note": "Tek BA seçeneği başvurusu bağlayıcı; seçim dönem sonunda değiştirilemiyor" },
-      { "round": "Technology, Business and Design ön ödevi", "date": "Yayın: 17 Aralık 2026; teslim: 29 Ocak 2027", "note": "Pass/fail aşaması; geçenler SAT puan sıralamasına giriyor" }
+      {
+        "round": "Başvuru dönemi (Round A ve Round B aynı pencere)",
+        "date": "7-22 Ocak 2027 (Studyinfo)",
+        "note": "Ekim 2026 sayfalarında dönemin iki tur için de 7-22 Ocak 2027 olduğu belirtiliyor; sonuçlar Round A'da Mart 2027, Round B'de Mayıs 2027 civarında yayımlanıyor"
+      },
+      {
+        "round": "SAT/ACT resmi sonuç teslimi",
+        "date": "29 Ocak 2027 23:59 (UTC+2)",
+        "note": "Kuruluş kodu SAT 1700 / ACT 3008; ayrıca sonuç raporu kopyası + College Board/ACT ID başvuruya ekleniyor; yalnızca 1 Ocak 2025 sonrası testler geçerli"
+      },
+      {
+        "round": "Design and Media ön ödev teslimi",
+        "date": "Başvuru döneminden yaklaşık bir hafta sonra (2026 örneğinde 29 Ocak); 2027 talimatları aralık ortasında yayımlanıyor",
+        "note": "Tek BA seçeneği başvurusu bağlayıcı; seçim dönem sonunda değiştirilemiyor"
+      },
+      {
+        "round": "Technology, Business and Design ön ödevi",
+        "date": "Yayın: 17 Aralık 2026; teslim: 29 Ocak 2027",
+        "note": "Pass/fail aşaması; geçenler SAT puan sıralamasına giriyor"
+      }
     ],
     "reference_letters_count": "Yok - Aalto İngilizce lisans başvurularında referans/ek faaliyet belgesi istenmiyor ve dikkate alınmıyor (FAQ: 'Do not submit any extra documents, as they are not taken into account')",
     "essays_or_personal_statement": "Yok - SAT tabanlı programlarda essay istenmiyor; Design and Media'da ön/intake ödevleri essay yerine geçiyor (mektup, özgün çalışmalar)",
@@ -186,7 +212,12 @@
     "core_engineering": "Mechanical and Civil Engineering/Computational Engineering (1430), Chemical Engineering (1410), Digital Systems and Design (1420), Quantum Technology (1450) - hepsi aynı SAT eşiği (1350+Matematik 700) ile yarışmalı; 2026 tabanları eşiğin belirgin üstünde.",
     "design_3d_modeling": "Design and Media BA (İngilizce, 43 kontenjan) - portfolyo yok, ön/intake ödevleri + mülakatla seçim; QS 2026 Art & Design #9 ile dünyada önde. Dijital Sistemler ve Tasarım majörü de EE-tasarım kesişiminde güçlü alternatif.",
     "biomedical_bioeng": "Bağımsız biyomedikal mühendisliği lisansı yok; biyomedikal kesişim Chemical Engineering üzerinden (sürdürülebilir süreçler/materyaller) ve master uzmanlaşmalarıyla takip ediliyor (örn. Biomedical Engineering master alanı - program bazında teyit edilmeli).",
-    "molecular_compbio": "Bağımsız moleküler biyoloji/biyoinformatik lisansı yok; hesaplamalı taraf Data Science majörü ve Computational Engineering üzerinden, moleküler içerik Chemical Engineering ve master programlarıyla."
+    "molecular_compbio": "Bağımsız moleküler biyoloji/biyoinformatik lisansı yok; hesaplamalı taraf Data Science majörü ve Computational Engineering üzerinden, moleküler içerik Chemical Engineering ve master programlarıyla.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [

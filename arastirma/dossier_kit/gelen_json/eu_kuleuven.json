@@ -59,7 +59,7 @@
     "requires_yks_placement": "true (pratikte sonuç belgesi) - KU Leuven Türkiye satırı YKS sonuçlarını zorunlu belge olarak sayıyor; yerleşme belgesi değil sınav sonuç belgesi isteniyor. AP/SAT bu şartın yerine geçmiyor (bkz. ap_requirements); SAT/ACT/OMPT yalnızca matematik yeterlilik kanıtı olarak ayrıca isteniyor",
     "requires_foundation_or_studienkolleg": "UNVERIFIED - KU Leuven sayfalarında Türk diploması için foundation yılı tanımlı değil; YKS'siz başvuru yolu bu turda belgelenmedi",
     "minimum_gpa_percent": null,
-    "details": "Değerlendirme programa göre değişiyor: Group T Engineering Technology için AB dışı diploma, verildiği ülkede denk lisansa kabul hakkı vermeli + İngilizce + matematik testi. Öğrenci bağlamı: RC yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) - başvuru Türkiye satırından yapılır; YKS sonuç belgesi L12'de alınmalı. Uygunluk kriterlerini karşılamak seçim garantisi değil."
+    "details": "Değerlendirme programa göre değişiyor: Group T Engineering Technology için AB dışı diploma, verildiği ülkede denk lisansa kabul hakkı vermeli + İngilizce + matematik testi. Öğrenci bağlamı: İngilizce eğitim veren özel Türk lisesi yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) - başvuru Türkiye satırından yapılır; YKS sonuç belgesi L12'de alınmalı. Uygunluk kriterlerini karşılamak seçim garantisi değil."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "not_used_for_group_t_admission (Group T matematik kanıtı SAT/ACT/OMPT-D ile sınırlı; AP Calculus bu programda kabul edilen matematik testleri arasında listelenmiyor. Diğer KU Leuven programlarında (örn. Business Engineering/Administration) AP Calculus AB ≥4 matematik kanıtı olarak kabul ediliyor - program bazlı farklılık)",
@@ -67,11 +67,21 @@
     "min_ap_scores": "Group T için AP puan şartı yok; FEB programlarında AP Calculus AB için minimum 4",
     "ap_calc_ab_accepted": "Group T'de hayır (listede yok); FEB programlarında evet (min 4)",
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["Group T Electronics-ICT uzmanlığı: AP şartı yok - SAT Math ≥730 / ACT Math ≥32 / OMPT-D ≥%60 zorunlu"],
-      "core_engineering": ["Engineering Technology (tüm uzmanlıklar): AP yerine SAT/ACT/OMPT-D matematik kanıtı"],
-      "design_3d_modeling": ["AP şartı yok (bkz. fit_by_field)"],
-      "biomedical_bioeng": ["AP şartı yok"],
-      "molecular_compbio": ["AP şartı yok"]
+      "cs_software": [
+        "Group T Electronics-ICT uzmanlığı: AP şartı yok - SAT Math ≥730 / ACT Math ≥32 / OMPT-D ≥%60 zorunlu"
+      ],
+      "core_engineering": [
+        "Engineering Technology (tüm uzmanlıklar): AP yerine SAT/ACT/OMPT-D matematik kanıtı"
+      ],
+      "design_3d_modeling": [
+        "AP şartı yok (bkz. fit_by_field)"
+      ],
+      "biomedical_bioeng": [
+        "AP şartı yok"
+      ],
+      "molecular_compbio": [
+        "AP şartı yok"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Seminar (2 sa/hafta ders yükü) ve AP Chemistry (5 sa/hafta ders yükü) öğrencinin L10 dersleridir, puan değildir (sınavlar Mayıs 2027). KU Leuven'de genel bir '4 AP kotası' kavramı yok: AP belgeleri varsa başvuru dosyasına eklenebiliyor (requested documents: AP'li diploma durumunda resmi AP sertifikası yükleniyor) ancak Group T kabulünde AP puanları YKS veya matematik testi yerine geçmiyor"
@@ -95,14 +105,26 @@
     "english_tests_and_min_scores": "Group T: TOEFL iBT ≥85 (bölüm başına min 20; 21 Ocak 2026 sonrası yeni ölçek eşdeğerleri: Reading 4, Listening 4.5, Speaking 4, Writing 4) VEYA IELTS Academic ≥6.5 (bölüm başına min 6.0) VEYA Cambridge CAE/CPE ≥176 (bölüm ≥169). KU Leuven genel minimumu TOEFL 79/IELTS 6.5 ancak programlar daha yüksek isteyebiliyor (Group T TOEFL 85 istiyor). Duolingo kabul edilmiyor",
     "rc_english_medium_waiver_accepted": false,
     "local_language_requirement": "İngilizce programda Hollandaca şartı yok. Hollandaca programlarda (Informatica, Bioscience Engineering) Hollandaca yeterlilik ayrıca gerekli (program sayfalarından teyit edilmeli)",
-    "notes": "İngilizce muafiyeti: yalnızca Avustralya/İngilizce konuşan Kanada/İrlanda/Yeni Zelanda/Birleşik Krallık/ABD'de alınmış diploma (tamamının İngilizce olduğunu doğrulayan transkriptle), Flanders diploması, EB'de haftada ≥16 saat İngilizce ders, IB'de derslerin en az yarısı İngilizce. RC Türk diploması bu listede yok - IELTS/TOEFL/Cambridge sertifikası zorunlu"
+    "notes": "İngilizce muafiyeti: yalnızca Avustralya/İngilizce konuşan Kanada/İrlanda/Yeni Zelanda/Birleşik Krallık/ABD'de alınmış diploma (tamamının İngilizce olduğunu doğrulayan transkriptle), Flanders diploması, EB'de haftada ≥16 saat İngilizce ders, IB'de derslerin en az yarısı İngilizce. İngilizce eğitim veren özel Türk lisesi diploması bu listede yok - IELTS/TOEFL/Cambridge sertifikası zorunlu"
   },
   "application_process": {
     "portal": "KU Leuven online başvuru sistemi (non-Flemish diploma sahipleri için zorunlu kabul süreci; program bazlı application window kontrol edilmeli)",
     "deadlines": [
-      { "round": "Engineering Technology - non-EEA (2027/28 YENİ tarih)", "date": "15 Ocak 2027", "note": "Eski broşürlerde 1 Mart yazıyordu; 2027-2028 için son tarihler değişti (15 Ocak 2027 non-EEA; 15 Haziran 2027 EEA/Belçika oturumlular). Tarihler kesin uygulanıyor; tüm belgeler son tarihten önce sistemde olmalı" },
-      { "round": "Diğer İngilizce/Hollandaca programlar (genel kural)", "date": "Hollandaca programlarda non-EEA için 1 Şubat; İngilizce programlarda programa göre sabit son tarih (application window aracı)", "note": "EEA adayları ve Belçika oturumlular Hollandaca programlara kayıt son tarihine (22 Eylül 2027) kadar başvurabiliyor" },
-      { "round": "Matematik testleri (Group T)", "date": "SAT en geç Haziran, ACT en geç Temmuz; OMPT-D çevrimiçi (5 yıl geçerli)", "note": "Non-EEA vize adaylarının positioning testine (Temmuz) güvenmesi tavsiye edilmiyor" }
+      {
+        "round": "Engineering Technology - non-EEA (2027/28 YENİ tarih)",
+        "date": "15 Ocak 2027",
+        "note": "Eski broşürlerde 1 Mart yazıyordu; 2027-2028 için son tarihler değişti (15 Ocak 2027 non-EEA; 15 Haziran 2027 EEA/Belçika oturumlular). Tarihler kesin uygulanıyor; tüm belgeler son tarihten önce sistemde olmalı"
+      },
+      {
+        "round": "Diğer İngilizce/Hollandaca programlar (genel kural)",
+        "date": "Hollandaca programlarda non-EEA için 1 Şubat; İngilizce programlarda programa göre sabit son tarih (application window aracı)",
+        "note": "EEA adayları ve Belçika oturumlular Hollandaca programlara kayıt son tarihine (22 Eylül 2027) kadar başvurabiliyor"
+      },
+      {
+        "round": "Matematik testleri (Group T)",
+        "date": "SAT en geç Haziran, ACT en geç Temmuz; OMPT-D çevrimiçi (5 yıl geçerli)",
+        "note": "Non-EEA vize adaylarının positioning testine (Temmuz) güvenmesi tavsiye edilmiyor"
+      }
     ],
     "reference_letters_count": "UNVERIFIED - Group T başvurusunda referans mektubu şartı özetlerde geçmiyor",
     "essays_or_personal_statement": "UNVERIFIED - motivasyon yazısı şartı bu turda görülmedi (başvuru dosyası diploma + testler + CV ağırlıklı)",
@@ -143,7 +165,12 @@
     "core_engineering": "Engineering Technology: Chemical / Electromechanical (Design and Manufacturing, Automation and Mechatronics seçenekleri) / Electronics-ICT uzmanlıkları - geniş mühendislik tabanı + proje odaklı Engineering Experience. Giriş şartı YKS + matematik testi (SAT730/ACT32/OMPT-D60) + İngilizce (TOEFL85/IELTS6.5).",
     "design_3d_modeling": "Bu üniversitede bu alanda İngilizce lisans yok. Bağımsız endüstriyel ürün tasarımı lisansı tespit edilmedi; tasarım içeriği Electromechanical içindeki Design and Manufacturing seçeneğinde ve Architecture fakültesinin Hollandaca programlarında takip edilebilir (bu turda lisans detayları çıkarılmadı).",
     "biomedical_bioeng": "Group T içinde Biochemical Engineering seçeneği (Chemical uzmanlığı) ve Bioscience Engineering'deki Human Health Engineering master köprüsü biyomedikal kesişimi temsil ediyor; bağımsız İngilizce biyomedikal mühendisliği lisansı yok (Bioscience Engineering Hollandaca).",
-    "molecular_compbio": "Bioscience Engineering (Hollandaca) içindeki Cell and Gene Technology seçeneği + İngilizce Master of Bioinformatics / Molecular Biology köprüleri mevcut; bağımsız İngilizce moleküler biyoloji/biyoinformatik lisansı yok."
+    "molecular_compbio": "Bioscience Engineering (Hollandaca) içindeki Cell and Gene Technology seçeneği + İngilizce Master of Bioinformatics / Molecular Biology köprüleri mevcut; bağımsız İngilizce moleküler biyoloji/biyoinformatik lisansı yok.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -158,11 +185,11 @@
       "Matematik testi bariyeri: Group T için SAT Math ≥730 / ACT Math ≥32 / OMPT-D ≥%60 zorunlu; AP Calculus bu programda kabul edilen matematik testleri arasında değil (FEB programlarında AP Calculus AB ≥4 kabul ediliyor - program farkına dikkat)",
       "Son tarih değişti: 2027/28 non-EEA başvurusu 1 Mart değil, 15 Ocak 2027 - eski broşürlere güvenilmemeli; application window aracından güncel tarih kontrol edilmeli",
       "Engineering Technology'de burs/muafiyet yok (program sayfası açıkça belirtiyor); genel muafiyetler oturum durumuna bağlı",
-      "İngilizce muafiyeti yok: TOEFL iBT 85 (bölüm ≥20) / IELTS 6.5 / Cambridge 176 gerekli; RC İngilizce eğitimi muafiyet listesinde değil",
+      "İngilizce muafiyeti yok: TOEFL iBT 85 (bölüm ≥20) / IELTS 6.5 / Cambridge 176 gerekli; İngilizce lise eğitimi eğitimi muafiyet listesinde değil",
       "Harç kademesinin Group T'ye uygulanan kesin tutarı bu turda calculator'dan doğrulanamadı (UNVERIFIED) - L11'de program+uyruk ile sorgulanmalı",
       "Başlangıç öncesi tanıtım kursu zorunlu ve erken başlıyor (yıldan ~3 hafta önce) - varış planına dahil edilmeli"
     ],
-    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) YKS: L12'de YKS'ye girip sonuç belgesini al - KU Leuven Türkiye rotası diploma+YKS istiyor (bazı programlarda belirli skor gerekebilir). AP çalışması bu rota için puan getirmiyor; L10 AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) ders yüküdür (sınavlar Mayıs 2027) - AP planını İngiltere/Hollanda-TU-e/Twente rotalarına ayır. (2) Matematik testi: OMPT-D (≥%60, çevrimiçi) veya SAT Math (≥730) hazırlığını L11'e yay - Group T için AP Calculus matematik kanıtı olarak sayılmıyor. (3) İngilizce: TOEFL iBT ≥85 (bölüm ≥20) veya IELTS ≥6.5 sertifikasını L11'de al; RC muafiyeti yok. (4) Takvim: non-EEA son tarihi 2027/28'de 15 Ocak - L12 güz döneminde başvuruyu tamamla; geç başvurular işleme alınmıyor. (5) Maddi plan: harç kademesini calculator'dan kesinleştir, blocked account için 1.100 EUR/ay (2026/27) hesabını güncel tutarla planla; burs olmadığını hesaba kat. (6) Uzmanlık seçimi: 2. aşamada Chemical/Electromechanical/Electronics-ICT seçimini L11'de ders ilgi alanlarına göre hazırla."
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) YKS: L12'de YKS'ye girip sonuç belgesini al - KU Leuven Türkiye rotası diploma+YKS istiyor (bazı programlarda belirli skor gerekebilir). AP çalışması bu rota için puan getirmiyor; L10 AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) ders yüküdür (sınavlar Mayıs 2027) - AP planını İngiltere/Hollanda-TU-e/Twente rotalarına ayır. (2) Matematik testi: OMPT-D (≥%60, çevrimiçi) veya SAT Math (≥730) hazırlığını L11'e yay - Group T için AP Calculus matematik kanıtı olarak sayılmıyor. (3) İngilizce: TOEFL iBT ≥85 (bölüm ≥20) veya IELTS ≥6.5 sertifikasını L11'de al; İngilizce lise muafiyeti yok. (4) Takvim: non-EEA son tarihi 2027/28'de 15 Ocak - L12 güz döneminde başvuruyu tamamla; geç başvurular işleme alınmıyor. (5) Maddi plan: harç kademesini calculator'dan kesinleştir, blocked account için 1.100 EUR/ay (2026/27) hesabını güncel tutarla planla; burs olmadığını hesaba kat. (6) Uzmanlık seçimi: 2. aşamada Chemical/Electromechanical/Electronics-ICT seçimini L11'de ders ilgi alanlarına göre hazırla."
   },
   "verification_gaps": [
     "2027/28 geçişinde Group T matematik testinin SAT Math 730 / ACT 32 / OMPT-D yerine OMPT-G (≥%60) olarak güncellendiği bağımsız doğrulamada (kuleuven.be) tespit edildi — başvuru yılındaki kesin kabul edilen test listesi L11 sonunda tekrar teyit edilmeli",

@@ -116,7 +116,7 @@
     "requires_yks_placement": false,
     "requires_foundation_or_studienkolleg": "hayır - kabul edilen başka bir yeterlilik (AP / A-level / IB) gerekiyor; foundation year önerilmiyor",
     "minimum_gpa_percent": null,
-    "details": "Oxford 'International qualifications' sayfasında Türkiye satırı: 'Not accepted - All school leaving certificates including Devlet Lise Diplomasi (State High School Diploma) and Lise Bitirme Diplomasi (Private High School Diploma)'. Yani Robert Kolej Türk Lise Diploması tek başına kabul edilmiyor. Sayfa: kabul edilmeyen yeterlilik için adayın kabul edilen başka bir yeterlilik (AP, A-level, IB vb.) alması gerektiğini belirtiyor. YKS yerleşme belgesi istenmiyor."
+    "details": "Oxford 'International qualifications' sayfasında Türkiye satırı: 'Not accepted - All school leaving certificates including Devlet Lise Diplomasi (State High School Diploma) and Lise Bitirme Diplomasi (Private High School Diploma)'. Yani İngilizce eğitim veren özel Türk lisesi Türk Lise Diploması tek başına kabul edilmiyor. Sayfa: kabul edilmeyen yeterlilik için adayın kabul edilen başka bir yeterlilik (AP, A-level, IB vb.) alması gerektiğini belirtiyor. YKS yerleşme belgesi istenmiyor."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "mandatory_for_tr_diploma",
@@ -177,9 +177,21 @@
   "application_process": {
     "portal": "UCAS (Oxford için ayrı kolej tercihi yapılır veya 'open' başvuru seçilir)",
     "deadlines": [
-      { "round": "2027 girişi ana başvuru (Oxford erken tarih)", "date": "15 Ekim 2026, 18:00 (BST)", "note": "UCAS formu Mayıs'tan itibaren doldurulabilir; tüm Oxford lisans kursları için tek tarih" },
-      { "round": "TMUA / ESAT testi", "date": "12-16 Ekim 2026", "note": "Rezervasyon 20 Temmuz - 28 Eylül 2026" },
-      { "round": "Reach Oxford Scholarship başvurusu", "date": "26 Ocak 2027, 12:00 (UK saati)", "note": "Teklif alındıktan sonra; seçim Nisan 2027, sonuç Mayıs 2027 sonu" }
+      {
+        "round": "2027 girişi ana başvuru (Oxford erken tarih)",
+        "date": "15 Ekim 2026, 18:00 (BST)",
+        "note": "UCAS formu Mayıs'tan itibaren doldurulabilir; tüm Oxford lisans kursları için tek tarih"
+      },
+      {
+        "round": "TMUA / ESAT testi",
+        "date": "12-16 Ekim 2026",
+        "note": "Rezervasyon 20 Temmuz - 28 Eylül 2026"
+      },
+      {
+        "round": "Reach Oxford Scholarship başvurusu",
+        "date": "26 Ocak 2027, 12:00 (UK saati)",
+        "note": "Teklif alındıktan sonra; seçim Nisan 2027, sonuç Mayıs 2027 sonu"
+      }
     ],
     "reference_letters_count": "1 (UCAS akademik referans; öğretmen/okul tarafından tahmini notlar dahil)",
     "essays_or_personal_statement": "UCAS kişisel ifadesi (tek ifade; 3 soruluk yapı: neden bu kurs, çalışmaların nasıl hazırladı, eğitim dışı hazırlık). Oxford'a özel ayrı essay yok.",
@@ -213,7 +225,12 @@
     "core_engineering": "Engineering Science MEng (H100) + aynı kurs içinde 8 dal (Mechanical H300, Electrical H620, Information H630, Biomedical H811 dahil); Materials Science MEng (FJ22) ayrı 4 yıllık MEng; ESAT Maths 1-2 + Physics (Materials'ta sınav yok).",
     "design_3d_modeling": null,
     "biomedical_bioeng": "Oxford'da ayrı Biyomedikal Mühendisliği bölümü yok; Engineering Science MEng içinde Biomedical engineering dalı (H811) mevcut. Ayrıca MBiomedSci/BA Biomedical Sciences (BC98) laboratuvar ağırlıklı biyomedikal bilim programı (ESAT ile).",
-    "molecular_compbio": "Biochemistry (Molecular and Cellular) MBiochem (C700): 4 yıllık, sınavsız, Chemistry + ikinci fen zorunlu. Biyoinformatik/hesaplamalı biyoloji adına ayrı lisans programı listede görülmedi; Computer Science yıl 4'te Computational biology seçeneği var."
+    "molecular_compbio": "Biochemistry (Molecular and Cellular) MBiochem (C700): 4 yıllık, sınavsız, Chemistry + ikinci fen zorunlu. Biyoinformatik/hesaplamalı biyoloji adına ayrı lisans programı listede görülmedi; Computer Science yıl 4'te Computational biology seçeneği var.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -224,7 +241,7 @@
     ],
     "risks_and_traps": [
       "Bu üniversitede 3B Modelleme / Endüstriyel Ürün Tasarımı alanında ayrı lisans programı YOK (lisans kurs listesinde tasarım programı bulunmuyor; Fine Art kapsam dışı). 'design_3d_modeling' alanı için Oxford uygun değil.",
-      "Türk Lise Diploması (Robert Kolej dahil tüm Lise Bitirme Diplomaları) kabul edilmiyor - AP/A-level/IB rotası zorunlu",
+      "Türk Lise Diploması (İngilizce eğitim veren özel Türk lisesi dahil tüm Lise Bitirme Diplomaları) kabul edilmiyor - AP/A-level/IB rotası zorunlu",
       "AP Capstone (Seminar/Research) teklif koşuluna sayılmıyor; Calculus AB+BC ayrı sayılmıyor",
       "TOEFL iBT: 21 Ocak 2026'dan itibaren alınan sınavlar şu an kabul edilmiyor - IELTS Academic 7.5 / bileşen 7.0 hedeflenmeli",
       "Son başvuru 15 Ekim 2026 (2027 girişi) - UK normal tarihinden çok erken; TMUA/ESAT 12-16 Ekim 2026",

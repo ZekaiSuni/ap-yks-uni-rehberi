@@ -21,7 +21,7 @@ import {
   StudentProfile,
   ValidationIssue,
 } from '../types/domain';
-import { MEB_GROUP_COURSES, RK_COURSES, RK_COURSES_BY_ID } from '../data/rkCatalog';
+import { MEB_GROUP_COURSES, RK_COURSES, RK_COURSES_BY_ID } from '../data/courseCatalog';
 import { PRESET_SCENARIOS } from '../data/presets';
 import {
   applySingleCourseSwap,
@@ -219,7 +219,7 @@ export const Step3CourseStudio: React.FC<Step3CourseStudioProps> = ({
           ))}
         </div>
 
-        {/* Canlı RK Kural Denetimi */}
+        {/* Canlı Kural Denetimi */}
         {errors.map((iss) => (
           <div key={iss.id} className="issue-box issue-error">
             <div className="issue-title">

@@ -100,7 +100,7 @@
     "requires_yks_placement": false,
     "requires_foundation_or_studienkolleg": false,
     "minimum_gpa_percent": null,
-    "details": "12 yıllık Türk MEB Lise Diploması (Robert Kolej) ile doğrudan 1. sınıf başvurusu yapılır; YKS veya hazırlık yılı gerekmez. Kritik yapısal fark: Cornell'de üniversite geneline değil 8 lisans fakültesinden TEK BİRİNE (ör. Duffield Engineering, Arts & Sciences, Human Ecology veya CALS) başvurulur; fakülte seçimi başvurunun akademik hikâyesini ve portfolyo/ders gereksinimlerini doğrudan belirler."
+    "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk lisesi) ile doğrudan 1. sınıf başvurusu yapılır; YKS veya hazırlık yılı gerekmez. Kritik yapısal fark: Cornell'de üniversite geneline değil 8 lisans fakültesinden TEK BİRİNE (ör. Duffield Engineering, Arts & Sciences, Human Ecology veya CALS) başvurulur; fakülte seçimi başvurunun akademik hikâyesini ve portfolyo/ders gereksinimlerini doğrudan belirler."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "accepted_optional_for_credit_and_placement (kabul için AP kotası yok; SAT/ACT zorunlu; kabul sonrası yüksek AP skorları fakülte tablosuna göre kredi ve placement verir)",
@@ -108,11 +108,21 @@
     "min_ap_scores": "Genellikle 4 veya 5 (ders bazında fakülte yıllık AP tablosu esas alınır; ör. AP Calculus BC 5 → MATH 1910, AP Physics C Mechanics 5 → PHYS 1112)",
     "ap_calc_ab_accepted": true,
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["Zorunlu AP yok; Duffield Engineering için lisede ileri Calculus + Fizik + Kimya güçlü rigor beklenir. AP Calculus BC ve AP CS A kredi/placement verebilir"],
-      "core_engineering": ["Zorunlu AP yok; AP Calculus BC (5 → MATH 1910) ve AP Physics C Mechanics (5 → PHYS 1112; bazı ilk yıl dersleri ayrı alınır) önemli kredi/placement sağlar"],
-      "design_3d_modeling": ["Zorunlu AP yok; DEA (Human Ecology) için asıl belirleyici zorunlu SlideRoom DEA Design Challenge portfolyosudur"],
-      "biomedical_bioeng": ["Zorunlu AP yok; Duffield Engineering için Calculus + Fizik + Kimya + Biyoloji temeli güçlü olmalıdır"],
-      "molecular_compbio": ["Zorunlu AP yok; CALS/A&S Biological Sciences için AP Chemistry ve AP Biology yüksek skorları placement/kredi açısından fakülte tablosuna tabidir"]
+      "cs_software": [
+        "Zorunlu AP yok; Duffield Engineering için lisede ileri Calculus + Fizik + Kimya güçlü rigor beklenir. AP Calculus BC ve AP CS A kredi/placement verebilir"
+      ],
+      "core_engineering": [
+        "Zorunlu AP yok; AP Calculus BC (5 → MATH 1910) ve AP Physics C Mechanics (5 → PHYS 1112; bazı ilk yıl dersleri ayrı alınır) önemli kredi/placement sağlar"
+      ],
+      "design_3d_modeling": [
+        "Zorunlu AP yok; DEA (Human Ecology) için asıl belirleyici zorunlu SlideRoom DEA Design Challenge portfolyosudur"
+      ],
+      "biomedical_bioeng": [
+        "Zorunlu AP yok; Duffield Engineering için Calculus + Fizik + Kimya + Biyoloji temeli güçlü olmalıdır"
+      ],
+      "molecular_compbio": [
+        "Zorunlu AP yok; CALS/A&S Biological Sciences için AP Chemistry ve AP Biology yüksek skorları placement/kredi açısından fakülte tablosuna tabidir"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Seminar ve AP Research: Duffield Engineering temel STEM/AP kredi eşdeğerliklerinde yer almaz",
@@ -137,7 +147,7 @@
     "english_tests_and_min_scores": "Muafiyet kapsamı dışındaki adaylar için rekabetçi minimumlar: IELTS Academic 7.5, TOEFL iBT (Ocak 2026+ yeni ölçek) 5.0 (önerilen 5.5; Ocak 2026 öncesi 100), Duolingo English Test 130, Cambridge C1/C2 191.",
     "rc_english_medium_waiver_accepted": true,
     "local_language_requirement": null,
-    "notes": "Tüm ortaöğretim boyunca eğitim dili İngilizce olan okullardan (Robert Kolej) gelen adaylar İngilizce yeterlilik sınavından muafiyet kapsamındadır; yine de başvuruda okul profiliyle İngilizce eğitim dili açıkça belgelenmelidir."
+    "notes": "Tüm ortaöğretim boyunca eğitim dili İngilizce olan okullardan (İngilizce eğitim veren özel Türk lisesi) gelen adaylar İngilizce yeterlilik sınavından muafiyet kapsamındadır; yine de başvuruda okul profiliyle İngilizce eğitim dili açıkça belgelenmelidir."
   },
   "application_process": {
     "portal": "Common Application (tek bir Cornell fakültesi seçilerek) + Cornell Applicant Portal + (DEA/Art/Arch için) SlideRoom",
@@ -185,14 +195,19 @@
     "core_engineering": "Duffield College of Engineering: Sibley Mechanical Engineering B.S., Materials Science & Engineering B.S., Electrical & Computer Engineering B.S. — Ivy League içindeki en kapsamlı klasik mühendislik fakültelerinden biridir.",
     "design_3d_modeling": "College of Human Ecology altında STEM-certified B.S. Design + Environmental Analysis (DEA — Human Centered Design); ancak Engineering'den FARKLI bir fakültedir ve SlideRoom'dan zorunlu DEA Design Challenge portfolyosu gerektirir.",
     "biomedical_bioeng": "Meinig School of Biomedical Engineering (B.S., Duffield Engineering) + Weill Cornell Medicine klinik gözlem iş birliği + Biological Engineering B.S.",
-    "molecular_compbio": "Biological Sciences (A&S B.A. veya CALS B.S.) içinde Molecular & Cell Biology, Genetics, Genomics & Development ve Biochemistry konsantrasyonları (Engineering'den farklı fakülte başvurusu gerektirir)."
+    "molecular_compbio": "Biological Sciences (A&S B.A. veya CALS B.S.) içinde Molecular & Cell Biology, Genetics, Genomics & Development ve Biochemistry konsantrasyonları (Engineering'den farklı fakülte başvurusu gerektirir).",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
       "QS 2026 #=16; Ivy League içinde klasik mühendislik yelpazesi (CS, ME, Materials, ECE, BME) en geniş ve laboratuvar altyapısı en güçlü kurumlardan biri (Duffield College of Engineering)",
       "Kabul oranları diğer üst Ivy'lere göre görece biraz daha yüksektir (Class of 2030 genel ~%9,2; 65.514 başvuruda 6.040 kabul — ancak Need-Aware uluslararası burs havuzu çok daha seçicidir)",
       "College of Human Ecology DEA (Design + Environmental Analysis) STEM-certified insan odaklı tasarım derecesi sunar; Engineering'de 1. yıl ortak çekirdek ile CS/ME/MSE/ECE/BME arası geçiş serbesttir",
-      "Robert Kolej İngilizce eğitim diliyle dil testi muafiyeti kapsamındadır; AP dersleri (en fazla 18 kredi) gerçek üniversite kredisi ve placement sağlayabilir"
+      "İngilizce eğitim veren özel Türk lisesi İngilizce eğitim diliyle dil testi muafiyeti kapsamındadır; AP dersleri (en fazla 18 kredi) gerçek üniversite kredisi ve placement sağlayabilir"
     ],
     "risks_and_traps": [
       "ULUSLARARASI NEED-AWARE + KREDİ İÇEREBİLİR: Mali yardım ihtiyacı kabul kararını etkiler; kabulde %100 ihtiyaç karşılansa da paketler MIT/Harvard/Yale/Princeton/Brown/Dartmouth gibi tam kredisiz (no-loan) değildir, makul öğrenci kredisi içerebilir",

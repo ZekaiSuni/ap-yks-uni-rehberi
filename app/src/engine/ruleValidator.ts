@@ -1,8 +1,8 @@
 import { CoursePlan, StudentProfile, ValidationIssue } from '../types/domain';
-import { MEB_GROUP_BY_ID, RK_COURSES_BY_ID } from '../data/rkCatalog';
+import { MEB_GROUP_BY_ID, RK_COURSES_BY_ID } from '../data/courseCatalog';
 
 /**
- * Robert Kolej 2027-2028 Resmi Ders Seçim Kural Motoru (Saf fonksiyon, yan etkisiz)
+ * Örnek 2027-2028 Lise Seçmeli Ders Kural Motoru (Saf fonksiyon, yan etkisiz)
  * Kaynak: RK_DERS_KATALOGU_2027-2028_TURKCE.pdf & 2027-2028_Secmeli_Dersler_-TR.pdf
  */
 export function validateCoursePlan(
@@ -20,7 +20,7 @@ export function validateCoursePlan(
       severity: 'error',
       grade: 'L11',
       title: `L11’de 5 saatlik seçmeli limiti aşıldı (${l11Courses.length}/4)`,
-      detail: 'Robert Kolej 2027–2028 çizelgesine göre L11’de 1 Zorunlu İngilizce + 3 diğer seçmeli olmak üzere toplam 4 adet 5 saatlik ders seçilebilir.',
+      detail: 'Örnek 2027–2028 çizelgesine göre L11’de 1 Zorunlu İngilizce + 3 diğer seçmeli olmak üzere toplam 4 adet 5 saatlik ders seçilebilir.',
       actionHint: 'En az 1 dersi L12’ye (5 slotluk daha geniş alana) kaydırın.',
     });
   } else if (l11Courses.length < 4) {
@@ -67,7 +67,7 @@ export function validateCoursePlan(
         grade,
         code: 'T2',
         title: `${grade} Tek İngilizce Olarak "AP Araştırma" Seçildi (Danışman Teyidi Gerekir — T2)`,
-        detail: 'AP Araştırma tabloda English Lang. and Lit. altında yer alsa da (sadece Dilbilimi hariç tutulmuş), tek başına zorunlu İngilizce yerine sayıldığı RK danışmanlığı ile teyit edilmelidir.',
+        detail: 'AP Araştırma tabloda English Lang. and Lit. altında yer alsa da (sadece Dilbilimi hariç tutulmuş), tek başına zorunlu İngilizce yerine sayıldığı okul danışmanlığı ile teyit edilmelidir.',
         actionHint: 'Danışman Teyit Formu madde T2’yi doğrulayın.',
       });
     }
@@ -141,7 +141,7 @@ export function validateCoursePlan(
       severity: 'error',
       grade: 'GENEL',
       title: 'Mezuniyet Sanat Zorunluluğu Karşılanmadı (L10–L12)',
-      detail: 'Katalog s. 3, 5 ve 53 uyarınca her RK öğrencisi mezun olmadan önce L10, L11 veya L12’de en az 1 adet 5 saatlik seçmeli sanat dersi (veya Modern Tiyatro / Güzel Konuşma / Türkçe Tiyatro) almak zorundadır.',
+      detail: 'Katalog s. 3, 5 ve 53 uyarınca her öğrenci mezun olmadan önce L10, L11 veya L12’de en az 1 adet 5 saatlik seçmeli sanat dersi (veya Modern Tiyatro / Güzel Konuşma / Türkçe Tiyatro) almak zorundadır.',
       actionHint: 'L11 veya L12’ye Resim Atölyesi, Seramik, Grafik Tasarım veya (T4 onayıyla) AP Çizim / AP 3D ekleyin.',
     });
   }

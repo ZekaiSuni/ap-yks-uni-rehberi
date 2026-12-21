@@ -361,7 +361,7 @@
     "requires_yks_placement": false,
     "requires_foundation_or_studienkolleg": "Türk Lise Diploması ile doğrudan giriş yok; alternatif yollar: A Levels, IB veya ABD (AP/SAT/ACT) yeterlilikleri; ya da International Foundation Programme (IFP). College of Science & Engineering Internal Admissions Test seçeneği sınırlı sayıda öğrenciye açık ve önümüzdeki yıllarda kaldırılıyor",
     "minimum_gpa_percent": "Türk Lise Diploması için GPA şartı tanımlı değil (diploma kabul edilmiyor). ABD rotasında CGPA 3.3/4.0 şartı yalnız ABD lise diplomalı Profil 3-5'te geçerli; AP tabanlı Profil 1 ve 2 için GPA şartı yazılmıyor",
-    "details": "Edinburgh'un Türkiye sayfası Türk ulusal yeterliliğini (Lise Diploması) doğrudan lisans girişi için kabul etmiyor: 'The University of Edinburgh does not currently accept the above national qualification for direct entry to undergraduate study.' Adayların A Levels, IB veya ABD yeterlilikleriyle başvurması ya da International Foundation Programme'ı tamamlaması bekleniyor. Sayfada YKS/ÖSS yerleşme şartı geçmiyor. AP rotası üniversite geneli ABD sayfasında tanımlanıyor: ABD dışında ABD tarzı müfredatla okuyan öğrenciler 'qualification profile 1 or 2 with AP test scores' ile değerlendirilebiliyor (Profil 1: birbirinden farklı 3 AP, her biri 4+; Profil 2: 2 AP 4+ + SAT 1290 veya ACT 27). Profil 1-2 için ABD lise diploması şartı yazılmıyor. Bu nedenle Robert Kolej öğrencisi için gerçekçi rota 3 AP (4+) veya 2 AP + SAT/ACT; ancak Türk Lise Diploması + AP kombinasyonunun 'US qualifications' kapsamında kabulü sayfada açıkça yazmadığı için başvuru öncesi Edinburgh Admissions'dan yazılı teyit alınmalı."
+    "details": "Edinburgh'un Türkiye sayfası Türk ulusal yeterliliğini (Lise Diploması) doğrudan lisans girişi için kabul etmiyor: 'The University of Edinburgh does not currently accept the above national qualification for direct entry to undergraduate study.' Adayların A Levels, IB veya ABD yeterlilikleriyle başvurması ya da International Foundation Programme'ı tamamlaması bekleniyor. Sayfada YKS/ÖSS yerleşme şartı geçmiyor. AP rotası üniversite geneli ABD sayfasında tanımlanıyor: ABD dışında ABD tarzı müfredatla okuyan öğrenciler 'qualification profile 1 or 2 with AP test scores' ile değerlendirilebiliyor (Profil 1: birbirinden farklı 3 AP, her biri 4+; Profil 2: 2 AP 4+ + SAT 1290 veya ACT 27). Profil 1-2 için ABD lise diploması şartı yazılmıyor. Bu nedenle İngilizce eğitim veren özel Türk lisesi öğrencisi için gerçekçi rota 3 AP (4+) veya 2 AP + SAT/ACT; ancak Türk Lise Diploması + AP kombinasyonunun 'US qualifications' kapsamında kabulü sayfada açıkça yazmadığı için başvuru öncesi Edinburgh Admissions'dan yazılı teyit alınmalı."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "mandatory_for_tr_diploma (Türk Lise Diploması kabul edilmediği için AP, A-level/IB/IFP'e alternatif ana rota)",
@@ -416,15 +416,31 @@
     "english_tests_and_min_scores": "Bu dosyadaki tüm programlarda aynı: IELTS Academic toplam 6.5, her bileşende en az 5.5 (tek oturumda karşılanmalı; IELTS One Skill Retake kabul edilmez; IELTS Academic Online kabul edilir). TOEFL-iBT (Home Edition dahil) 21 Ocak 2026 öncesi: toplam 92, her bileşende 20; 21 Ocak 2026'dan itibaren (yeni puan ölçeği): toplam 4.5, her bileşende 4.0 (MyBest Score kabul edilmez). C1 Advanced (CAE) / C2 Proficiency (CPE): toplam 176, her bileşende 162. Oxford ELLT: toplam 7, her bileşende 5 (Skill Retake kabul edilmez). Oxford Test of English Advanced: toplam 145, her bileşende 125. Okul yeterlilikleri: IB SL English 5 (veya HL 4; ab initio sayılmaz), GCSE English C/4, AP English Language and Composition veya English Literature and Composition 3. IELTS/TOEFL/Oxford testleri programın başladığı ayın ilk gününden geriye en fazla 2 yıl eski olmalı; diğer yeterlilikler en fazla 3,5 yıl.",
     "rc_english_medium_waiver_accepted": false,
     "local_language_requirement": null,
-    "notes": "Edinburgh: 'Regardless of your nationality or where you live, you must demonstrate a level of English language competency' - eğitim dili İngilizce olan lise (Robert Kolej) için genel bir 'medium of instruction' muafiyeti yayımlanmamış; İngilizce öğretim kanıtı muafiyeti yalnız çoğunluğu İngilizce konuşan ülkelerin vatandaşlarına özgü kurallarda geçiyor. AP English (3+) veya IELTS 6.5/5.5 ile karşılanır. Programın akademik ders şartı için İngilizce notu daha yüksek gerekebilir (ör. CS'te GCSE English C/4 eşdeğeri)."
+    "notes": "Edinburgh: 'Regardless of your nationality or where you live, you must demonstrate a level of English language competency' - eğitim dili İngilizce olan lise (İngilizce eğitim veren özel Türk lisesi) için genel bir 'medium of instruction' muafiyeti yayımlanmamış; İngilizce öğretim kanıtı muafiyeti yalnız çoğunluğu İngilizce konuşan ülkelerin vatandaşlarına özgü kurallarda geçiyor. AP English (3+) veya IELTS 6.5/5.5 ile karşılanır. Programın akademik ders şartı için İngilizce notu daha yüksek gerekebilir (ör. CS'te GCSE English C/4 eşdeğeri)."
   },
   "application_process": {
     "portal": "UCAS (Tüm uluslararası başvurular dahil)",
     "deadlines": [
-      { "round": "UCAS başvurularının açılması", "date": "1 Eylül 2026", "note": "2027 girişi başvuruları" },
-      { "round": "UCAS equal consideration son tarihi", "date": "13 Ocak 2027, 18:00 GMT", "note": "İngiltere, AB ve uluslararası tüm başvuranlar için ortak son tarih (Tıp ve Veteriner hariç: 15 Ekim 2026). Çoğu program bu tarihte kapanır; sonrası başvurular takdire bağlı" },
-      { "round": "Product Design dijital portfolyo gönderim penceresi", "date": "1 Aralık 2026 - 27 Ocak 2027, 12:00 (öğle) GMT", "note": "UCAS başvurusundan sonra ayrı sistemle yüklenir; süre kaçırılırsa başvuru başarısız olur" },
-      { "round": "Karar bildirimi", "date": "Nisan sonu (en geç 7 Mayıs 2027)", "note": "Product Design'da portfolyo değerlendirmesi sonrası; UCAS reject-by-default tarihi Mayıs" }
+      {
+        "round": "UCAS başvurularının açılması",
+        "date": "1 Eylül 2026",
+        "note": "2027 girişi başvuruları"
+      },
+      {
+        "round": "UCAS equal consideration son tarihi",
+        "date": "13 Ocak 2027, 18:00 GMT",
+        "note": "İngiltere, AB ve uluslararası tüm başvuranlar için ortak son tarih (Tıp ve Veteriner hariç: 15 Ekim 2026). Çoğu program bu tarihte kapanır; sonrası başvurular takdire bağlı"
+      },
+      {
+        "round": "Product Design dijital portfolyo gönderim penceresi",
+        "date": "1 Aralık 2026 - 27 Ocak 2027, 12:00 (öğle) GMT",
+        "note": "UCAS başvurusundan sonra ayrı sistemle yüklenir; süre kaçırılırsa başvuru başarısız olur"
+      },
+      {
+        "round": "Karar bildirimi",
+        "date": "Nisan sonu (en geç 7 Mayıs 2027)",
+        "note": "Product Design'da portfolyo değerlendirmesi sonrası; UCAS reject-by-default tarihi Mayıs"
+      }
     ],
     "reference_letters_count": "1 akademik referans (UCAS başvurusunun parçası)",
     "essays_or_personal_statement": "UCAS kişisel ifadesi (Edinburgh'a özel ayrı essay yok). Kişisel ifade ve akademik referans, başarılan/öngörülen notlarla birlikte değerlendirmenin parçası; eğitimini olumsuz etkileyen koşullar (challenging circumstances) kişisel ifadede veya referansta belirtilmeli ya da son tarihten önce e-postayla bildirilmeli. UCUStan dışarıdan ek belge (CV, ekstra sertifika vb.) gönderilmiyor.",
@@ -461,7 +477,12 @@
     "core_engineering": "School of Engineering: Mechanical Engineering BEng (H300) / MEng (H303, IMechE CEng), Electrical and Mechanical Engineering MEng (HHH6, IMechE + IET; 'mekatronik' adlı program yok, en yakın bu), Electronics and Electrical Engineering MEng (H601, IET CEng), genel giriş rotası Engineering BEng/MEng (H100; 2. sınıfta disiplin seçimi). AAA - ABB + Maths B + fen B (Physics tercih); İngiltere ilk 10 mühendislik okulu; Engineering Makerspace; MEng'de ücretli yerleştirme dönemi ve yurtdışı değişim. Malzeme bilimi lisansı yok.",
     "design_3d_modeling": "Edinburgh College of Art: Product Design BA (W240, 4 yıl) - stüdyo temelli ürün tasarımı: 2B/3B çizim, CAD, katmanlı üretim, atölye prototipleme, elektronik ve etkileşim, gerçek müşteri projeleri; dijital portfolyo zorunlu (27 Ocak 2027 12:00 GMT). ABB, ders şartı yok (ABD/AP: 3 AP 4+ veya 2 AP + SAT/ACT; AP Seminar ve AP Art & Design bu programda sayılır). Ayrıca Structural Engineering with Architecture MEng (H2KC, JBM akrediteli, mühendislik şartlarıyla). Endüstriyel tasarım mühendisliği (Design Engineering) lisansı yok.",
     "biomedical_bioeng": "Edinburgh'da Biomedical Engineering / Bioengineering lisans programı 2027 listesinde YOK (Engineering ve Biomedical Sciences konu listeleri kontrol edildi). En yakın alternatif laboratuvar temelli Biomedical Sciences BSc (C190, 4 yıl, AAB Biology + Chemistry) - tıbbi cihaz/biyomekanik/toku mühendisliği değil, biyomedikal araştırma bilimi. Biyomühendislik hedefi için lisans sonrası yüksek lisans (MSc) köprüsü düşünülebilir (bu turda incelenmedi).",
-    "molecular_compbio": "Biological Sciences BSc (C100) ve uzmanlıkları: Molecular Biology (C720), Molecular Genetics (C440), Genetics (C400), Biochemistry (C700), Biotechnology (J700), Cell Biology, Immunology, Development Regeneration and Stem Cells; 5 yıllık MBiol (C900, yıl boyu araştırma/sanayi projesi). AAA - ABB + Biology B + Chemistry B + biri A (ABD/AP: Biology + Chemistry AP'leri); ilk yıllarda alan keşfi, veri analizi ve programlama becerileri; QS Subject 2026'da dünya ilk 20. Ayrı biyoinformatik / hesaplamalı biyoloji lisansı 2027 listesinde yok; bu içerik program içi derslerle (bu turda ayrıntısı incelenmedi) takip edilebilir."
+    "molecular_compbio": "Biological Sciences BSc (C100) ve uzmanlıkları: Molecular Biology (C720), Molecular Genetics (C440), Genetics (C400), Biochemistry (C700), Biotechnology (J700), Cell Biology, Immunology, Development Regeneration and Stem Cells; 5 yıllık MBiol (C900, yıl boyu araştırma/sanayi projesi). AAA - ABB + Biology B + Chemistry B + biri A (ABD/AP: Biology + Chemistry AP'leri); ilk yıllarda alan keşfi, veri analizi ve programlama becerileri; QS Subject 2026'da dünya ilk 20. Ayrı biyoinformatik / hesaplamalı biyoloji lisansı 2027 listesinde yok; bu içerik program içi derslerle (bu turda ayrıntısı incelenmedi) takip edilebilir.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -480,7 +501,7 @@
       "AP Chemistry tek başına yetmez: en az 3 farklı AP'te 4+ gerekir; Calculus AB+BC, tüm Physics AP'leri ve tüm CS AP'leri tek ders sayılır",
       "CS (Informatics) ve mühendislikte zorunlu Calculus şartı: AP Calculus (CSE sayfasına göre Informatics 4+, mühendislik 4+); AP Statistics Calculus yerine geçmez",
       "Matematik yeterliliği girişten en fazla 2 akademik yıl önce alınmış olmalı (CS ve mühendislik sayfaları): yorumuma göre AP Calculus'un L11 veya L12'de (Mayıs 2028/2029) alınması güvenli; L10'da (Mayıs 2027) alınan bir puan 2029 girişi için bu kurala göre eski kalabilir - Edinburgh Admissions'dan teyit edilmeli",
-      "İngilizce: tüm programlarda IELTS 6.5 / 5.5; Robert Kolej'in İngilizce öğretim dili için genel bir muafiyet yok; AP English (3+) veya IELTS/TOEFL gerekir",
+      "İngilizce: tüm programlarda IELTS 6.5 / 5.5; İngilizce eğitim veren özel Türk liselerinin İngilizce öğretim dili için genel bir muafiyet yok; AP English (3+) veya IELTS/TOEFL gerekir",
       "Product Design'da portfolyo süreci zorunlu ve zamanı kritik: 1 Aralık 2026 - 27 Ocak 2027 12:00 GMT; süreyi kaçıran başvuru başarısız olur",
       "Computer Science alanına yılda yalnızca bir başvuru kabul ediliyor",
       "Biomedical Engineering lisansı yok; Biomedical Sciences biyomühendislik değildir. Ayrıca malzeme bilimi ve biyoinformatik lisansları da yok",

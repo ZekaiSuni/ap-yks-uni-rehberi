@@ -249,11 +249,11 @@ export const UniversityDossierModal: React.FC<UniversityDossierModalProps> = ({
             )}
           </section>
 
-          {/* 2. Türk Lise Diploması (RK) & AP Politikası */}
+          {/* 2. Türk Lise Diploması & AP Politikası */}
           <section className="dossier-section">
             <div className="dossier-section-title">
               <BookOpen size={18} color="#b58d3d" />
-              2. Türk Lise Diploması (Robert Kolej) &amp; AP Politikası
+              2. Türk Lise Diploması &amp; AP Politikası
             </div>
 
             <div className="dossier-kv-grid">
@@ -386,7 +386,7 @@ export const UniversityDossierModal: React.FC<UniversityDossierModalProps> = ({
               <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 6, marginBottom: 4 }}>
                 <strong>İngilizce Yeterlilik (IELTS / TOEFL):</strong>
                 <span className={`badge badge-${rcWaiver.tone === 'open' ? 'open' : 'elim'}`}>
-                  RK İngilizce Muafiyeti: {rcWaiver.text}
+                  İngilizce Eğitim Muafiyeti: {rcWaiver.text}
                 </span>
               </div>
               <div>{dossier.language_requirements.english_tests_and_min_scores}</div>
@@ -526,11 +526,11 @@ export const UniversityDossierModal: React.FC<UniversityDossierModalProps> = ({
             )}
           </section>
 
-          {/* 6. RK L11-L12 Ders Stratejisi, Avantajlar/Riskler, Verification Gaps & Canlı Kaynaklar */}
+          {/* 6. L11-L12 Ders Stratejisi, Avantajlar/Riskler, Verification Gaps & Canlı Kaynaklar */}
           <section className="dossier-section" style={{ marginBottom: 0 }}>
             <div className="dossier-section-title">
               <Globe2 size={18} color="#b58d3d" />
-              6. Robert Kolej L11–L12 Ders Stratejisi, Riskler &amp; Doğrulama Şeffaflığı
+              6. L11–L12 Ders Stratejisi, Riskler &amp; Doğrulama Şeffaflığı
             </div>
 
             <div
@@ -543,7 +543,7 @@ export const UniversityDossierModal: React.FC<UniversityDossierModalProps> = ({
                 marginBottom: 12,
               }}
             >
-              <strong style={{ color: '#0e2240' }}>Robert Kolej L11–L12 Ders Seçim Dengesi (5 Alana Eşit):</strong>
+              <strong style={{ color: '#0e2240' }}>L11–L12 Ders Seçim Dengesi (Genel):</strong>
               <div style={{ marginTop: 4, color: '#1e293b' }}>{dossier.general_notes.rk_l11_l12_course_advice}</div>
             </div>
 

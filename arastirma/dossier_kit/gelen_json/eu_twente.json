@@ -100,7 +100,7 @@
     "requires_yks_placement": "hayır (UT Türkiye için YKS belgesi istemiyor; yol Türk diploması + AP kombinasyonudur)",
     "requires_foundation_or_studienkolleg": "if_no_ap (AP'siz başvuruda toelatingsonderzoek (kabul sınavı) yolu var ancak önce Studielink başvurusu şart; alternatif: ek testler yalnızca 4 AP mevcutken eksik zorunlu ders için kullanılabiliyor - ek test AP'nin yerine geçemiyor)",
     "minimum_gpa_percent": null,
-    "details": "UT her başvuruyu bireysel inceliyor; tek kesin yol Studielink başvurusu + Osiris belgeleri sonrası UT'nin uygunluk bildirimidir. Diğer ülkelerin diploma+AP kombinasyonları vaka bazlı değerlendiriliyor (garanti yok), ancak ABD ve Türkiye diplomalari AP tablosunda açıkça kapsanıyor. Öğrenci bağlamı: RC yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) - AP tablosunun Türkiye ayağı RC için de geçerli."
+    "details": "UT her başvuruyu bireysel inceliyor; tek kesin yol Studielink başvurusu + Osiris belgeleri sonrası UT'nin uygunluk bildirimidir. Diğer ülkelerin diploma+AP kombinasyonları vaka bazlı değerlendiriliyor (garanti yok), ancak ABD ve Türkiye diplomalari AP tablosunda açıkça kapsanıyor. Öğrenci bağlamı: İngilizce eğitim veren özel Türk lisesi yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) - AP tablosunun Türkiye ayağı İngilizce eğitim veren özel Türk liseleri için de geçerli."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "mandatory_with_turkish_diploma (UT AP sayfası: Türkiye ulusal diploması sahipleri için min 4 AP CollegeBoard sınavı, her biri 3/4/5 skoruyla; program bazlı zorunlu AP dersleri ayrıca karşılanmalı)",
@@ -108,11 +108,22 @@
     "min_ap_scores": "Her AP için 3, 4 veya 5",
     "ap_calc_ab_accepted": false,
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["Technical Computer Science: matematik şartını yalnızca AP Calculus BC karşılıyor (AB yetmiyor)"],
-      "core_engineering": ["Mechanical Engineering / Electrical Engineering / Advanced Technology / Applied Physics / Industrial Design Engineering: Calculus BC + Physics seçenekleri (Physics 1+2 birlikte VEYA Physics C: Electricity & Magnetism VEYA Physics C: Mechanics)"],
-      "design_3d_modeling": ["Industrial Design Engineering: Calculus BC + Physics seçenekleri (yukarıdaki gibi)"],
-      "biomedical_bioeng": ["Biomedical Engineering (Technology): Calculus BC + Physics seçenekleri + AP Chemistry (üçü birden zorunlu)", "Technical Medicine: Calculus BC + Physics + Chemistry + Biology (dördü birden zorunlu)"],
-      "molecular_compbio": ["Chemical Science & Engineering: Calculus BC + Physics seçenekleri + (kimya şartı program ders tablosunda - AP satırı bu turda kesintili görüldü, UNVERIFIED)"]
+      "cs_software": [
+        "Technical Computer Science: matematik şartını yalnızca AP Calculus BC karşılıyor (AB yetmiyor)"
+      ],
+      "core_engineering": [
+        "Mechanical Engineering / Electrical Engineering / Advanced Technology / Applied Physics / Industrial Design Engineering: Calculus BC + Physics seçenekleri (Physics 1+2 birlikte VEYA Physics C: Electricity & Magnetism VEYA Physics C: Mechanics)"
+      ],
+      "design_3d_modeling": [
+        "Industrial Design Engineering: Calculus BC + Physics seçenekleri (yukarıdaki gibi)"
+      ],
+      "biomedical_bioeng": [
+        "Biomedical Engineering (Technology): Calculus BC + Physics seçenekleri + AP Chemistry (üçü birden zorunlu)",
+        "Technical Medicine: Calculus BC + Physics + Chemistry + Biology (dördü birden zorunlu)"
+      ],
+      "molecular_compbio": [
+        "Chemical Science & Engineering: Calculus BC + Physics seçenekleri + (kimya şartı program ders tablosunda - AP satırı bu turda kesintili görüldü, UNVERIFIED)"
+      ]
     },
     "excluded_ap_subjects": [
       "UT'nin kabul ettiği AP listesi kapalı bir listedir (yazılı sınavla biten dersler): Calculus AB, Calculus BC, Calculus AB subscore, Precalculus, Physics 1, Physics 2, Physics C E&M, Physics C Mechanics, Chemistry, Biology, Computer Science A/Principles, Statistics, English Language/Literature, diller ve sosyal bilimler dersleri. AP Seminar, AP Research, AP Capstone bu listede yok - sayılmıyor",
@@ -143,14 +154,26 @@
     "english_tests_and_min_scores": "IELTS Academic ≥6.0 (bölüm başına min 5.5; 2 yıldan eski olmayan; Online/Indicator/One Skill Retake/General Training kabul edilmiyor). TOEFL iBT (Ocak 2026 öncesi) ≥90 (bölüm başına min 21); Ocak 2026 sonrası yeni ölçekte overall 4.5 (okuma/dinleme/yazma min 4.5, konuşma min 4). Cambridge C1 Advanced (CAE) overall ≥169 (bölüm ≥162) veya C2 Proficiency (CPE) overall ≥169 (bölüm ≥162). MyBest skorları kabul edilmiyor. Geçerli sertifika olmadan başvuru işleme alınmıyor",
     "rc_english_medium_waiver_accepted": false,
     "local_language_requirement": "İngilizce programlarda Hollandaca şartı yok. Biomedical Technology ve Technical Medicine Hollandaca programlar: Technical Medicine için Hollandaca kanıtı zorunlu seçenekleri: Staatsexamen NT2 program II (B2-C1), CNaVT (Educatief Startbekwaam B2 veya Educatief Professioneel C1), veya VWO eşdeğeri sınavda Hollandaca. Biomedical Technology AP tablosunda 'Dutch: check Dutch language requirements' notu var",
-    "notes": "Ülke listesinde Türkiye İngilizce testi muafiyet ülkeleri arasında değil ('Türkiye is not one of the countries with a language exemption') - RC İngilizce öğretimi tek başına muafiyet sağlamıyor, IELTS/TOEFL/Cambridge sertifikası gerekli. Not: UT İngilizce şartı (IELTS 6.0) Delft/TU-e'ye (6.5) göre daha düşük."
+    "notes": "Ülke listesinde Türkiye İngilizce testi muafiyet ülkeleri arasında değil ('Türkiye is not one of the countries with a language exemption') - İngilizce lise eğitimi öğretimi tek başına muafiyet sağlamıyor, IELTS/TOEFL/Cambridge sertifikası gerekli. Not: UT İngilizce şartı (IELTS 6.0) Delft/TU-e'ye (6.5) göre daha düşük."
   },
   "application_process": {
     "portal": "Studielink kaydı (başvuru buradan başlıyor) + Osiris belgeleri; uygunluk kararı e-postayla bildiriliyor",
     "deadlines": [
-      { "round": "Zorunlu matching'li programlar (Non-EEA)", "date": "1 Mayıs (Advanced Technology, Biomedical Technology, Mechanical Engineering, Technical Computer Science)", "note": "EEA/Hollandalı adaylarda bazı programlarda 1 Temmuz / 1 Ağustos'a kadar uzatma var; Non-EU için 1 Mayıs esas" },
-      { "round": "Numerus fixus programları (Technical Medicine, Psychology EN)", "date": "15 Ocak (ulusal NF uygulaması; UT program sayfasından teyit edilmeli)", "note": "Technical Medicine'de kura (lottery) ile yerleştirme, 150 yer" },
-      { "round": "Normal programlar", "date": "1 Mayıs (çoğu program; kesin tarih program sayfasından)", "note": "Diploma 1 Eylül'den önce alınmış olmalı; son sınıftayken de başvurulabiliyor" }
+      {
+        "round": "Zorunlu matching'li programlar (Non-EEA)",
+        "date": "1 Mayıs (Advanced Technology, Biomedical Technology, Mechanical Engineering, Technical Computer Science)",
+        "note": "EEA/Hollandalı adaylarda bazı programlarda 1 Temmuz / 1 Ağustos'a kadar uzatma var; Non-EU için 1 Mayıs esas"
+      },
+      {
+        "round": "Numerus fixus programları (Technical Medicine, Psychology EN)",
+        "date": "15 Ocak (ulusal NF uygulaması; UT program sayfasından teyit edilmeli)",
+        "note": "Technical Medicine'de kura (lottery) ile yerleştirme, 150 yer"
+      },
+      {
+        "round": "Normal programlar",
+        "date": "1 Mayıs (çoğu program; kesin tarih program sayfasından)",
+        "note": "Diploma 1 Eylül'den önce alınmış olmalı; son sınıftayken de başvurulabiliyor"
+      }
     ],
     "reference_letters_count": "UNVERIFIED - lisans başvurularında referans mektubu şartı bu turda görülmedi",
     "essays_or_personal_statement": "UNVERIFIED - genel essay şartı görülmedi; zorunlu matching süreçleri programa göre motivasyon yazısı içerebiliyor (program sayfalarından teyit edilmeli)",
@@ -191,11 +214,16 @@
     "core_engineering": "Mechanical Engineering (İngilizce, Enschede veya Amsterdam/VU lokasyonu, NF yok, zorunlu matching), Electrical Engineering (İngilizce) ve Advanced Technology (İngilizce, zorunlu matching) güçlü seçenekler.",
     "design_3d_modeling": "Industrial Design Engineering B.Sc. (İngilizce, NF yok) - atölyede fiziksel/sanal ürün-sistem tasarımı ve üretimi; Calculus BC + Physics AP şartlarıyla. Hollanda'da İngilizce endüstriyel tasarım lisansı sunan iki 3TU okulundan biri (diğeri TU/e).",
     "biomedical_bioeng": "Biomedical Technology B.Sc. (Hollandaca program, zorunlu matching, Calculus BC+Physics+Chemistry AP şartı) ve Technical Medicine (Hollandaca, numerus fixus kura 150 yer, Calculus BC+Physics+Chemistry+Biology + Hollandaca NT2/CNaVT şartı) mevcut. Tamamen İngilizce biyomedikal lisansı yok.",
-    "molecular_compbio": "Bağımsız biyoinformatik/moleküler biyoloji lisansı yok (UT'de 19 lisans içinde bu başlık tespit edilmedi); moleküler içerik Chemical Science & Engineering (Calculus BC + Physics + Chemistry) üzerinden, hesaplamalı taraf Technical Computer Science/Applied Mathematics üzerinden takip edilebilir."
+    "molecular_compbio": "Bağımsız biyoinformatik/moleküler biyoloji lisansı yok (UT'de 19 lisans içinde bu başlık tespit edilmedi); moleküler içerik Chemical Science & Engineering (Calculus BC + Physics + Chemistry) üzerinden, hesaplamalı taraf Technical Computer Science/Applied Mathematics üzerinden takip edilebilir.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
-      "Türkiye rotası AP ile en açık belgeli yollardan biri: UT AP sayfası şartları açıkça ABD *veya Türkiye* diploması için tanımlıyor - RC Türk diploması + 4 AP (3/4/5) kombinasyonu uygulanabilir",
+      "Türkiye rotası AP ile en açık belgeli yollardan biri: UT AP sayfası şartları açıkça ABD *veya Türkiye* diploması için tanımlıyor - İngilizce eğitim veren özel Türk lisesi diploması + 4 AP (3/4/5) kombinasyonu uygulanabilir",
       "AP tablosu esnek yanlarıyla dikkat çekiyor: Calculus AB subscore ve Precalculus kabul edilen dersler arasında (ancak teknik programlarda matematik şartı yalnızca Calculus BC) - TU/e ve Delft'ten farklı yaklaşım",
       "İngilizce lisanslar geniş: Technical CS, Mechanical, Electrical, Industrial Design Engineering (hepsi NF'siz, yalnızca matching/sıradan başvuru) - 15 Ocak NF yarışı yok",
       "Harç Hollanda grubunun en düşüğü: Non-EU teknik programlarda 16.869 EUR/yıl (2027/28) - TU/e (22.400) ve Delft (20.563) altında",
@@ -208,10 +236,10 @@
       "Biomedical Technology ve Technical Medicine Hollandaca: Technical Medicine'de ayrıca Hollandaca NT2/CNaVT şartı ve kura (150 yer) var - İngilizce biyomedikal lisansı yok",
       "Lisans bursu neredeyse yok: UT lisans bursu vermiyor (FAQ istisnası yalnızca NL Scholarship'in İngilizce lisanslara açık olması; tutarı/koşulları doğrulanmalı); asıl burslar MSc düzeyinde (UTS/NL Scholarship)",
       "Zorunlu matching kaçırılırsa kabul geçersiz: Technical CS, Mechanical, Biomedical, Advanced Technology'de matching'e katılım zorunlu ve 1 Mayıs Non-EU son tarihi kaçırılmamalı",
-      "İngilizce muafiyeti yok: Türkiye muafiyet ülkesi değil - IELTS 6.0/TOEFL 90 sertifikası gerekli (RC İngilizce eğitimi tek başına yetmiyor)",
+      "İngilizce muafiyeti yok: Türkiye muafiyet ülkesi değil - IELTS 6.0/TOEFL 90 sertifikası gerekli (İngilizce lise eğitimi eğitimi tek başına yetmiyor)",
       "YKS bu rota için kullanılmıyor; AP planı ile Almanya/İtalya YKS planını karıştırmamak gerekir"
     ],
-    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) AP planı: Toplam 4 AP (≥3) + program zorunlularını L11 başında kesinleştir - teknik programlarda Calculus BC (AB yetmiyor) tümünde zorunlu; Mechanical/EE/Industrial Design için ayrıca Physics (1+2 birlikte tek AP sayılıyor veya Physics C), Biomedical/Technical Medicine/Chemical için Chemistry, Technical Medicine için ayrıca Biology ekle. AP Seminar kotaya sayılmıyor; AP Chemistry (L10, 5 sa/hafta ders yükü, sınav Mayıs 2027) kimya zorunlu programlarda işine yarar. (2) İngilizce: IELTS ≥6.0 (bölüm ≥5.5) veya TOEFL iBT ≥90/yeni ölçek 4.5 sertifikasını L11'de al; RC muafiyeti yok ama eşik diğer Hollanda okullarından düşük. (3) Takvim: Zorunlu matching programlarında Non-EEA son tarihi 1 Mayıs - Studielink + Osiris başvurularını L12 baharına yetiştir; Technical Medicine kurası için ayrıca erken plan yap (Hollandaca NT2 de gerekir). (4) Hollandaca: Biomedical/Technical Medicine düşünülüyorsa Hollandaca hazırlığını L10'dan başlatmak gerekir (mevcut Almanca A1 altı, Hollandaca ayrı çaba). (5) Maddi plan: Teknik program harcı 16.869 EUR/yıl (2027/28) diğer 3TU okullarından düşük; yaşam Enschede'de görece ucuz (~1.002 EUR/ay UT örneği) ve ilk yıl garantili konut avantajı bütçeye yansıtılmalı; lisans bursunun kısıtlı olduğunu not et."
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) AP planı: Toplam 4 AP (≥3) + program zorunlularını L11 başında kesinleştir - teknik programlarda Calculus BC (AB yetmiyor) tümünde zorunlu; Mechanical/EE/Industrial Design için ayrıca Physics (1+2 birlikte tek AP sayılıyor veya Physics C), Biomedical/Technical Medicine/Chemical için Chemistry, Technical Medicine için ayrıca Biology ekle. AP Seminar kotaya sayılmıyor; AP Chemistry (L10, 5 sa/hafta ders yükü, sınav Mayıs 2027) kimya zorunlu programlarda işine yarar. (2) İngilizce: IELTS ≥6.0 (bölüm ≥5.5) veya TOEFL iBT ≥90/yeni ölçek 4.5 sertifikasını L11'de al; İngilizce lise muafiyeti yok ama eşik diğer Hollanda okullarından düşük. (3) Takvim: Zorunlu matching programlarında Non-EEA son tarihi 1 Mayıs - Studielink + Osiris başvurularını L12 baharına yetiştir; Technical Medicine kurası için ayrıca erken plan yap (Hollandaca NT2 de gerekir). (4) Hollandaca: Biomedical/Technical Medicine düşünülüyorsa Hollandaca hazırlığını L10'dan başlatmak gerekir (mevcut Almanca A1 altı, Hollandaca ayrı çaba). (5) Maddi plan: Teknik program harcı 16.869 EUR/yıl (2027/28) diğer 3TU okullarından düşük; yaşam Enschede'de görece ucuz (~1.002 EUR/ay UT örneği) ve ilk yıl garantili konut avantajı bütçeye yansıtılmalı; lisans bursunun kısıtlı olduğunu not et."
   },
   "verification_gaps": [
     "QS by Subject 2026'da Twente'nin mühendislik/CS bireysel sıraları çıkarılmadı (UNVERIFIED); genel #203 U-Today haberinden alındı",

@@ -37,7 +37,7 @@
 6. **SIFIR KİŞİSEL VERİ & NÖTR DİL:**
    - Bu açık kaynaklı bir rehberdir. Herhangi bir öğrencinin adı, gerçek not ortalaması, özel hobisi veya tek bir okula özgü gizli bilgi **asla yazılmaz**.
    - Standart referans bağlamı: *"Türkiye'de 12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren, College Board AP seçmelileri sunan bir liseden) ve yalnızca T.C. vatandaşlığı (AB-dışı) bulunan genel bir aday."*
-   - JSON metinlerinde hiçbir belirli lise adı (Robert Kolej, RK, RC vb.) geçirilmez; İngilizce eğitim veren özel Türk liselerinden bahsedilirken yalnızca "İngilizce eğitim veren özel Türk liseleri" ifadesi kullanılır.
+   - JSON metinlerinde hiçbir belirli lise adı veya okul kısaltması geçirilmez; İngilizce eğitim veren özel Türk liselerinden bahsedilirken yalnızca "İngilizce eğitim veren özel Türk liseleri" ifadesi kullanılır.
 
 ---
 

@@ -107,8 +107,8 @@
   ],
   "turkish_diploma_policy": {
     "direct_entry_allowed": "true (koşullu: en az 12 yıllık lise diploması + YKS geçiş belgesi (TYT+AYT) + program giriş testi/seçimi + öğretim diline göre dil şartı)",
-    "requires_yks_placement": "true (Padova 'Entry requirements per Country 27-28' belgesi Türkiye için: Lise Diploması veya Mesleki ve Teknik Lisesi Diploması, İKİ şart birlikte - diploma + Yükseköğretim Kurumları Sınavı (YKS) geçiş belgesi (TYT - Temel Yeterlilik Testi ve AYT - Alan Yeterlilik Testleri dahil) veya yabancı uyruklular için YÖS belgesi. 2008'e kadar alınmış diplomalar için how-apply sayfasındaki telafi seçenekleri geçerli - RC 2009 sonrası 12 yıllık diploma verdiği için sorun yok)",
-    "requires_foundation_or_studienkolleg": "hayır (12 yıl için gerekmez; 11/10 yıllık sistemlerde 1-2 yıl üniversite + tüm sınavlar, üniversite dışı bir yıllık diploma veya Foundation Year telafisi var; Padova kendisi Foundation Year sunuyor - RC 12 yıllık olduğu için gerekmez)",
+    "requires_yks_placement": "true (Padova 'Entry requirements per Country 27-28' belgesi Türkiye için: Lise Diploması veya Mesleki ve Teknik Lisesi Diploması, İKİ şart birlikte - diploma + Yükseköğretim Kurumları Sınavı (YKS) geçiş belgesi (TYT - Temel Yeterlilik Testi ve AYT - Alan Yeterlilik Testleri dahil) veya yabancı uyruklular için YÖS belgesi. 2008'e kadar alınmış diplomalar için how-apply sayfasındaki telafi seçenekleri geçerli - İngilizce eğitim veren özel Türk lisesi 2009 sonrası 12 yıllık diploma verdiği için sorun yok)",
+    "requires_foundation_or_studienkolleg": "hayır (12 yıl için gerekmez; 11/10 yıllık sistemlerde 1-2 yıl üniversite + tüm sınavlar, üniversite dışı bir yıllık diploma veya Foundation Year telafisi var; Padova kendisi Foundation Year sunuyor - İngilizce eğitim veren özel Türk lisesi 12 yıllık olduğu için gerekmez)",
     "minimum_gpa_percent": null,
     "details": "Üniversiteye girişin yetenek sınavına bağlı olduğu ülkelerde (örn. YKS, Gao Kao, Selectividad) sınavı geçtiğini gösteren belge şart; alternatif olarak 1-2 yıl üniversiteyi tamamlamış olmak, üniversite dışı bir yıllık diploma veya Foundation Year de kabul edilebiliyor. Kayıtta diploma legalizasyonu (İtalyan konsolosluğu), Apostille veya CIMEA MyDiplome üzerindenverification bildirimi sunulmalı (çağrılardaki son tarih 31 Eki); comparability bildirimi gerekirse isteniyor."
   },
@@ -118,11 +118,21 @@
     "min_ap_scores": "Türkiye diploması için AP puan şartı yok",
     "ap_calc_ab_accepted": "AP kabulde kullanılmadığı için uygulanabilir değil (UNVERIFIED karşılığı yok)",
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["Türk Lise Diploması için AP dersi şartı yok"],
-      "core_engineering": ["Türk Lise Diploması için AP dersi şartı yok"],
-      "design_3d_modeling": ["Türk Lise Diploması için AP dersi şartı yok"],
-      "biomedical_bioeng": ["Türk Lise Diploması için AP dersi şartı yok"],
-      "molecular_compbio": ["Türk Lise Diploması için AP dersi şartı yok"]
+      "cs_software": [
+        "Türk Lise Diploması için AP dersi şartı yok"
+      ],
+      "core_engineering": [
+        "Türk Lise Diploması için AP dersi şartı yok"
+      ],
+      "design_3d_modeling": [
+        "Türk Lise Diploması için AP dersi şartı yok"
+      ],
+      "biomedical_bioeng": [
+        "Türk Lise Diploması için AP dersi şartı yok"
+      ],
+      "molecular_compbio": [
+        "Türk Lise Diploması için AP dersi şartı yok"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Seminar ve AP Research çağrılardaki giriş testleri listesinde yer almıyor; öğrencinin L10 AP Seminar dersi haftada 2 saat ders yüküdür, AP puanı değildir (sınavlar Mayıs 2027)",
@@ -147,17 +157,41 @@
     "english_tests_and_min_scores": "İngilizce programlarda B2 (CEFR) şartı, diploma ve B2 kanıtı 31 Temmuz'a kadar sunulmalı (2026 çağrıları). İngilizce curricula tablosunda B2 eşikleri: TOEFL iBT ≥80, IELTS Academic/General ≥6.0 (Cambridge vb. tabloda - sayfadan kontrol edilmeli). Kabul edilen sertifikalar, minimum puanlar ve muafiyetler unipd.it/en/language-requirement-admission-degree-programmes sayfasında",
     "rc_english_medium_waiver_accepted": false,
     "local_language_requirement": "İtalyanca öğretimli programlarda İtalyanca B2 (CEFR) veya dengi şart (örn. Ingegneria dell'Innovazione del Prodotto apply sayfası İtalyanca B2 istiyor)",
-    "notes": "B2 muafiyetleri dil şartı sayfasındaki listeye göre (örn. IB, İngilizce öğretim görmüş belirli diplomalar) - RC'nin Türk Lise Diploması tek başına muafiyet listesinde sayılmıyor; sertifika sunulmalı. Padova ayrıca okul bitirme diplomasının son iki yılının İngilizce öğretim gördüğünü gösteren okul belgesiyle muafiyet değerlendirmesi yapabiliyor olabilir ancak bu turda teyit edilmedi (UNVERIFIED)."
+    "notes": "B2 muafiyetleri dil şartı sayfasındaki listeye göre (örn. IB, İngilizce öğretim görmüş belirli diplomalar) - İngilizce eğitim veren özel Türk liselerinin Türk Lise Diploması tek başına muafiyet listesinde sayılmıyor; sertifika sunulmalı. Padova ayrıca okul bitirme diplomasının son iki yılının İngilizce öğretim gördüğünü gösteren okul belgesiyle muafiyet değerlendirmesi yapabiliyor olabilir ancak bu turda teyit edilmedi (UNVERIFIED)."
   },
   "application_process": {
     "portal": "apply.unipd.it (uluslararası başvurular; program başına yalnız bir başvuru/döngü) + CISIA CEnT-S kaydı (€55) + Uniweb (kayıt, ISEE/burs başvuruları için 'Application for Benefits/RdA') + Universitaly ön kayıt (vize)",
     "deadlines": [
-      { "round": "2027/28 genel uluslararası başvurular (2. pencere)", "date": "1 Mart 2027'de kapanıyor", "note": "1. pencere 15 Eyl-15 Kas 2026 (Excellence bursları ağırlıklı 1. çağrıdan)" },
-      { "round": "Information Engineering 2027/28 non-EU çağrısı", "date": "7 Oca-7 Mar 2027", "note": "EU/eşdeğer çağrısı 15 Mar-7 Nis 2027; CEnT-S makro dönemlerinde alınmalı (2027/28 ilk dönem: 26 Kas 2026, 17 Ara 2026, 12 Oca 2027); dersler 1 Eki 2027" },
-      { "round": "Information Engineering 2026/27 non-EU çağrısı (referans)", "date": "Başvuru 7 Oca-7 Mar 2026; CEnT-S 2. makro dönem sonu Mart 2026; sıralama 10 Nis 2026'dan itibaren", "note": "Diploma + B2 kanıtı 31 Tem 2026; legalizasyon/Apostille/CIMEA doğrulama 31 Eki 2026" },
-      { "round": "Biology of Human and Environmental Health 2026/27 non-EU çağrısı (referans)", "date": "Başvuru 7 Oca-7 Mar 2026; CEnT-S normalize ≥18, 2. makro dönem sonu Mart 2026", "note": "Diploma + B2 31 Tem 2026" },
-      { "round": "ESU bölgesel burs + ISEE başvurusu (2026/2027)", "date": "30 Eylül 2026 (tüm adımlar: Uniweb RdA onayı + ISEE parificato talebi + ilk taksit ödemesi)", "note": "Eksik adım yarışmadan elenmeye yol açar; kesin sıralama 25 Kas 2026" },
-      { "round": "Harç taksitleri (2026/27)", "date": "1. taksit kayıtta (ilk yıl €208); 2. taksit 15 Şub 2027; 3. taksit 15 May 2027", "note": "Öğrenci ücretleri üç taksitte; ertelenemez" }
+      {
+        "round": "2027/28 genel uluslararası başvurular (2. pencere)",
+        "date": "1 Mart 2027'de kapanıyor",
+        "note": "1. pencere 15 Eyl-15 Kas 2026 (Excellence bursları ağırlıklı 1. çağrıdan)"
+      },
+      {
+        "round": "Information Engineering 2027/28 non-EU çağrısı",
+        "date": "7 Oca-7 Mar 2027",
+        "note": "EU/eşdeğer çağrısı 15 Mar-7 Nis 2027; CEnT-S makro dönemlerinde alınmalı (2027/28 ilk dönem: 26 Kas 2026, 17 Ara 2026, 12 Oca 2027); dersler 1 Eki 2027"
+      },
+      {
+        "round": "Information Engineering 2026/27 non-EU çağrısı (referans)",
+        "date": "Başvuru 7 Oca-7 Mar 2026; CEnT-S 2. makro dönem sonu Mart 2026; sıralama 10 Nis 2026'dan itibaren",
+        "note": "Diploma + B2 kanıtı 31 Tem 2026; legalizasyon/Apostille/CIMEA doğrulama 31 Eki 2026"
+      },
+      {
+        "round": "Biology of Human and Environmental Health 2026/27 non-EU çağrısı (referans)",
+        "date": "Başvuru 7 Oca-7 Mar 2026; CEnT-S normalize ≥18, 2. makro dönem sonu Mart 2026",
+        "note": "Diploma + B2 31 Tem 2026"
+      },
+      {
+        "round": "ESU bölgesel burs + ISEE başvurusu (2026/2027)",
+        "date": "30 Eylül 2026 (tüm adımlar: Uniweb RdA onayı + ISEE parificato talebi + ilk taksit ödemesi)",
+        "note": "Eksik adım yarışmadan elenmeye yol açar; kesin sıralama 25 Kas 2026"
+      },
+      {
+        "round": "Harç taksitleri (2026/27)",
+        "date": "1. taksit kayıtta (ilk yıl €208); 2. taksit 15 Şub 2027; 3. taksit 15 May 2027",
+        "note": "Öğrenci ücretleri üç taksitte; ertelenemez"
+      }
     ],
     "reference_letters_count": "Yok - referans mektubu istenmiyor (Science School sayfaları İngilizce bazı programlarda Motivational Letter isteyebiliyor; Information Engineering/Biology çağrılarında istenmiyor - programa göre kontrol edilmeli)",
     "essays_or_personal_statement": "Information Engineering ve Biology çağrılarında niyet mektubu şartı yer almıyor; CV isteniyor (çağrı belge listesinde CV var)",
@@ -205,7 +239,12 @@
     "core_engineering": "İngilizce: Information Engineering (kontrol, elektronik, telekomünikasyon dalları). İtalyanca: Ingegneria Meccanica (127, IN2920), Ingegneria Meccatronica (130), Ingegneria dell'Informazione ailesi. Mekanik/ürün inovasyonuna İngilizce köprü yüksek lisansta (Mechanical Engineering for Product Innovation, Mechatronics Engineering).",
     "design_3d_modeling": "İngilizce endüstriyel ürün tasarımı lisansı yok. En yakın lisans Ingegneria dell'Innovazione del Prodotto (128, İtalyanca, İtalyanca B2); mimarlık/tasarım lisansları bu turda çıkarılmadı. 3B/maker içeriği Information Engineering laboratuvarlarında ve ürün inovasyonu yüksek lisansında takip edilebilir.",
     "biomedical_bioeng": "Ingegneria Biomedica lisansı (121, IN2914) İtalyanca; Bioingegneria yüksek lisansı (44) İtalyanca. İngilizce kapı: Biology of Human and Environmental Health (insan sağlığı biyolojisi, Padova-Bologna ortak) + Information Engineering'deki sinyal/ölçüm laboratuvarları. İngilizce biyomühendislik lisansı yok.",
-    "molecular_compbio": "Biology of Human and Environmental Health BSc (SC2978, tamamen İngilizce, Padova-Bologna ortak; non-EU 30 yer; CEnT-S ≥18). İnsan biyolojisi, moleküler ve çevresel sağlık kesişimi; genetik/biyoteknoloji lisansları (Biotecnologie, İtalyanca) ayrıca var. Ayrı biyoinformatik lisansı bu turda tespit edilmedi."
+    "molecular_compbio": "Biology of Human and Environmental Health BSc (SC2978, tamamen İngilizce, Padova-Bologna ortak; non-EU 30 yer; CEnT-S ≥18). İnsan biyolojisi, moleküler ve çevresel sağlık kesişimi; genetik/biyoteknoloji lisansları (Biotecnologie, İtalyanca) ayrıca var. Ayrı biyoinformatik lisansı bu turda tespit edilmedi.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -217,13 +256,13 @@
       "2027/28 başvuruları (2. pencere) 1 Mart 2027'ye açık - döngü başlangıcı yaklaşan adaylar için zaman var"
     ],
     "risks_and_traps": [
-      "YKS şartı kesin: Lise Diploması + YKS (TYT+AYT) geçiş belgesi birlikte sunulmalı; 2008 öncesi diploma telafileri RC için geçerli değil (2009+ 12 yıl)",
+      "YKS şartı kesin: Lise Diploması + YKS (TYT+AYT) geçiş belgesi birlikte sunulmalı; 2008 öncesi diploma telafileri İngilizce eğitim veren özel Türk liseleri için geçerli değil (2009+ 12 yıl)",
       "SAT Padova İngilizce lisans çağrılarında alternatif değil: çalışma CEnT-S'e (Matematik, Akıl Yürütme, Fizik, Kimya; Biology'de tüm bölümler) yönlendirilmeli",
       "Information Engineering eşiği yüksek: normalize ağırlıklı ≥38 VE Matematik ≥7 doğru; Biology'de ≥18 ve Matematik <5 doğru OFA getiriyor",
       "AP'ler kabulde kullanılmıyor: öğrencinin L10 AP Chemistry (haftada 5 saat) ve AP Seminar (haftada 2 saat) ders yükleridir, AP puanı değildir (Mayıs 2027 sınavları); İtalya rotası CEnT-S hazırlığı ister",
       "AB-dışı sabit harç Grup B €2.990/yıl ISEE ile indirilemiyor (yeniden hesaplanamayan); indirim yolu yalnız ESU burs uygunluğuyla açılıyor - burs için ISEE parificato ve tüm adımların 30 Eylül'e kadar tamamlanması şart, bir adım eksikse eleme",
       "ESU fonlarının yalnız %7'lik kısmı non-EU diplomayla gelen ilk yıl öğrencilerine ayrılıyor (ilk yıl fonunun %30'unun içinde) - rekabet dar",
-      "B2 kanıtı 31 Temmuz'a kadar sunulmalı; dil şartı sayfasındaki tabloya göre İngilizce curricula'da TOEFL iBT ≥80 / IELTS ≥6.0 eşikleri var - güncel tablo L11'de kontrol edilmeli; RC muafiyeti yok",
+      "B2 kanıtı 31 Temmuz'a kadar sunulmalı; dil şartı sayfasındaki tabloya göre İngilizce curricula'da TOEFL iBT ≥80 / IELTS ≥6.0 eşikleri var - güncel tablo L11'de kontrol edilmeli; İngilizce lise muafiyeti yok",
       "İtalyanca lisanslar (Ingegneria Biomedica, Meccanica, Informatica, Innovazione del Prodotto) İtalyanca B2 olmadan kapalı; ürün tasarımı/biomedikal lisansları İngilizce değil",
       "Excellence bursları ağırlıklı 1. çağrıdan veriliyor (2027/28 1. çağrı 15 Eyl-15 Kas 2026 idi); 2. çağrıdan burs şansı istisnai"
     ],
@@ -232,7 +271,7 @@
   "verification_gaps": [
     "QS by Subject 2026'da mühendislik/CS özel sıraları resmi sayfada çıkarılmadı (UNVERIFIED)",
     "Ingegneria Informatica non-EU 75 yer bilgisi apply sayfası özetinden alındı, 2026/27 çağrı belgesinden doğrulanmadı; İtalyanca mühendislik lisanslarının (Meccanica, Biomedica, Meccatronica, Innovazione del Prodotto) kontenjan ve test ayrıntıları çıkarılmadı",
-    "B2 sertifika tablosunun güncel minimum puanları (TOEFL 80/IELTS 6.0 İngilizce curricula) tek kaynaktan alındı; program bazlı farklılıklar dil şartı sayfasından ayrıca teyit edilmeli; RC için muafiyet durumu (okul belgesi ile) net değil",
+    "B2 sertifika tablosunun güncel minimum puanları (TOEFL 80/IELTS 6.0 İngilizce curricula) tek kaynaktan alındı; program bazlı farklılıklar dil şartı sayfasından ayrıca teyit edilmeli; İngilizce eğitim veren özel Türk liseleri için muafiyet durumu (okul belgesi ile) net değil",
     "Türkiye'nin düşük HDI ülkeleri listesindeki (DM 166/2025) yeri ve €930/€996,66 indirimli harca uygunluğu madde madde kontrol edilmedi",
     "Vize geçim kaynağı güncel tutarı ve Padova resmi yıllık yaşam gideri tahmini bulunamadı (UNVERIFIED)",
     "Tam harç muafiyeti (100 waiver) seçim ölçütleri ve tarihler çıkarılmadı; Excellence bursu ile ESU bursunun birlikte alınıp alınamayacağı teyit edilmedi",

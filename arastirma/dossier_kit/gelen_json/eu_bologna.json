@@ -108,7 +108,7 @@
   "turkish_diploma_policy": {
     "direct_entry_allowed": "true (koşullu: en az 12 yıllık eğitim + YKS geçiş belgesi (TYT+AYT) + program giriş testi/seçimi + öğretim diline göre dil şartı)",
     "requires_yks_placement": "true (Bologna ülke bazlı yeterlilik sayfası Türkiye için: nihai lise diploması (Lise Diplomasi) + yerel YKS giriş sınavlarını (TYT ve AYT bölümleri dahil) geçildiğini ve Türkiye'de üniversiteye erişim sağlayan puana ulaşıldığını gösteren belge; belgeler çevrilmeli ve orijinallik/değer onayı desteklenmeli). Bologna genel kuralı da üniversiteye girişin sınavla olduğu ülkelerde o sınavın geçilmesini istiyor",
-    "requires_foundation_or_studienkolleg": "hayır (12 yıl için gerekmez; 11/10 yıllık sistemlerde 1./2. yıl üniversite sınavları belgesi veya Foundation Year gibi telafi önlemleri var - Bologna Foundation Year sunmadığını belirtiyor; Robert Kolej 12 yıllık olduğu için gerekmez)",
+    "requires_foundation_or_studienkolleg": "hayır (12 yıl için gerekmez; 11/10 yıllık sistemlerde 1./2. yıl üniversite sınavları belgesi veya Foundation Year gibi telafi önlemleri var - Bologna Foundation Year sunmadığını belirtiyor; İngilizce eğitim veren özel Türk lisesi 12 yıllık olduğu için gerekmez)",
     "minimum_gpa_percent": null,
     "details": "Yabancı diploma en az 12 yıllık öğrenim sonunda alınmış ve alındığı ülkede benzer bir lisans programına erişim sağlamalı. Kayıtta: orijinal diploma (çeviri + orijinallik onayı), değer belgesi (Dichiarazione di Valore veya CIMEA/ARDI eşdeğeri), giriş sınavı ülkeleri için sınavı geçme belgesi (Türkiye için YKS), 10-11 yıllık sistemlerde ek akademik belge istenir. Değerlendirme kabul aşamasında temel yeterlilik testiyle, kayıt (matriculation) aşamasında International Student Administration Office'in resmî (başlık/süre/seviye/kurum) değerlendirmesiyle yapılır."
   },
@@ -118,11 +118,21 @@
     "min_ap_scores": "ABD diplomasında 3-5 puan arası, birbirinden farklı ve başvurulan programla ilgili derslerden en az 3 AP (College Board kodu 6993 ile resmi gönderim)",
     "ap_calc_ab_accepted": "Türk diploması yolunda AP kullanılmadığı için uygulanabilir değil; ABD diploması yolunda Calculus AB/BC ayrımı ülke sayfasında belirtilmemiş (UNVERIFIED)",
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["Türk Lise Diploması için AP dersi şartı yok"],
-      "core_engineering": ["Türk Lise Diploması için AP dersi şartı yok"],
-      "design_3d_modeling": ["Türk Lise Diploması için AP dersi şartı yok"],
-      "biomedical_bioeng": ["Türk Lise Diploması için AP dersi şartı yok"],
-      "molecular_compbio": ["Türk Lise Diploması için AP dersi şartı yok"]
+      "cs_software": [
+        "Türk Lise Diploması için AP dersi şartı yok"
+      ],
+      "core_engineering": [
+        "Türk Lise Diploması için AP dersi şartı yok"
+      ],
+      "design_3d_modeling": [
+        "Türk Lise Diploması için AP dersi şartı yok"
+      ],
+      "biomedical_bioeng": [
+        "Türk Lise Diploması için AP dersi şartı yok"
+      ],
+      "molecular_compbio": [
+        "Türk Lise Diploması için AP dersi şartı yok"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Seminar ve AP Research ülke sayfasındaki ilgili dersler arasında sayılmıyor; öğrencinin L10 AP Seminar dersi haftada 2 saat ders yüküdür, AP puanı değildir (sınav Mayıs 2027)",
@@ -159,19 +169,51 @@
     "english_tests_and_min_scores": "İngilizce programlarda B2 (CEFR) sertifikası İsteniyor: Genomics'te SAT yolunda B2 karşılanmış sayılıyor; diğer yollarda CLA tanınan sertifika listesi (1 Oca 2022 sonrası düzenlenmiş) ile B2 belgesi son tarihe kadar Studenti Online'a yüklenmeli. Building Construction'da B2 sertifikası çağrı annex'indeki CLA listesine göre zorunlu. Somut IELTS/TOEFL puan karşılıkları bu turda CLA tablosundan çıkarılmadı (UNVERIFIED) - başvuru öncesi CLA 'riconoscimento idoneità linguistica' tablosundan kontrol edilmeli",
     "rc_english_medium_waiver_accepted": false,
     "local_language_requirement": "İtalyanca öğretimli lisanslarda İtalyanca yeterlilik şartı (üniversitenin uluslararası öğrenciler dil doğrulama süreci); İtalyanca B2 fiilen gerekli",
-    "notes": "İngilizce muafiyetleri: IB Diploması, Amerikan Lise Diploması (sisteminde en az 2 yıl okumuş) veya İngilizce alınmış GCE (Genomics çağrısı). Robert Kolej yalnızca 12 yıllık Türk MEB Lise Diploması verdiği (ayrı ABD lise diploması vermediği) için bu muafiyetler uygulanmıyor; Genomics'te SAT yolu B2'yi karşılıyor, diğer yollarda B2 sertifikası gerekir. TOLC-I'deki ek İngilizce bölümü B2 kanıtı sayılmıyor."
+    "notes": "İngilizce muafiyetleri: IB Diploması, Amerikan Lise Diploması (sisteminde en az 2 yıl okumuş) veya İngilizce alınmış GCE (Genomics çağrısı). İngilizce eğitim veren özel Türk lisesi yalnızca 12 yıllık Türk MEB Lise Diploması verdiği (ayrı ABD lise diploması vermediği) için bu muafiyetler uygulanmıyor; Genomics'te SAT yolu B2'yi karşılıyor, diğer yollarda B2 sertifikası gerekir. TOLC-I'deki ek İngilizce bölümü B2 kanıtı sayılmıyor."
   },
   "application_process": {
     "portal": "Studenti Online (Bologna öğrenci portalı; seçim başvurusu ve €20 ücret PagoPA) + CISIA (TOLC/CEnT-S kayıt) / College Board (SAT, kod 6993) + Universitaly ön kayıt (vize) + ER.GO portalı (ISEE belgeleri, burs ve indirim başvuruları)",
     "deadlines": [
-      { "round": "Genomics 1. tur (non-EU yurt dışı, SAT)", "date": "Kayıt 22 Oca-25 May 2026 13:00; SAT skorları 25 May 2026'ya kadar ulaşmalı; sıralama 5 Haz 2026; kayıt 5-11 Haz 2026", "note": "€20 seçim ücreti; aynı ücret sonraki turlara da geçerli ancak her turda yeniden başvuru gerekir" },
-      { "round": "Genomics 2. tur (EU/eşdeğer, TOLC-I)", "date": "Kayıt 8 Haz-13 Tem 2026 13:00; TOLC-I 10 Tem 2026'ya kadar; sıralama 23 Tem 2026; kayıt 24-29 Tem 2026", "note": "Olağanüstü tur: kayıt 7-14 Eyl 2026, TOLC-I 11 Eyl 2026'ya kadar" },
-      { "round": "Building Construction Engineering 1. seçim", "date": "Başvuru 3 Mar-3 Nis 2026 13:00; CEnT-S 27 Kas 2025-31 Mar 2026; sıralama 21 Nis 2026", "note": "1. seçimde non-EU yurt dışı 150 + EU/eşdeğer 30 yer" },
-      { "round": "Building Construction Engineering 2. seçim", "date": "Başvuru 6 Nis-3 Tem 2026 13:00; CEnT-S 30 Haz 2026'ya kadar", "note": "2. seçimde non-EU yurt dışı 40 + EU/eşdeğer 30 yer" },
-      { "round": "Building Construction olağanüstü seçim (SAT)", "date": "Başvuru 2-18 Eyl 2026 13:00; SAT 1 Oca 2025-12 Eyl 2026; sıralama 15 Eki 2026", "note": "Yalnız EU/eşdeğer ve EU ile yarışan non-EU gruplarına açık" },
-      { "round": "ER.GO burs başvurusu (2026/2027)", "date": "Çevrimiçi başvuru 24 Ağu 2026 16:00'ya kadar", "note": "ER.GO burs başvurusu aynı zamanda tam harç muafiyeti (No Tax Area) başvurusunu da otomatik açar" },
-      { "round": "ISEE / yabancı gelir belgeleri (harç indirimi)", "date": "30 Eki 2026 18:00 (geç başvuruda 16 Kas 2026 18:00 + €100 mora); belgeler 20 Kas 2026'ya kadar yüklenebilir", "note": "ER.GO portalı üzerinden; belge sunulmazsa programın azami harcı uygulanır" },
-      { "round": "Universitaly ön kayıt ve vize", "date": "Program çağrılarına göre; MUR vize son tarihi 30 Kasım 2026 (2026/27) / 31 Ekim 2027 (2027/28)", "note": "Ön kayıt kabul/kontenjan garantisi değildir; Bologna akademik uygunluk mektubu (letter of academic eligibility) düzenlemiyor" }
+      {
+        "round": "Genomics 1. tur (non-EU yurt dışı, SAT)",
+        "date": "Kayıt 22 Oca-25 May 2026 13:00; SAT skorları 25 May 2026'ya kadar ulaşmalı; sıralama 5 Haz 2026; kayıt 5-11 Haz 2026",
+        "note": "€20 seçim ücreti; aynı ücret sonraki turlara da geçerli ancak her turda yeniden başvuru gerekir"
+      },
+      {
+        "round": "Genomics 2. tur (EU/eşdeğer, TOLC-I)",
+        "date": "Kayıt 8 Haz-13 Tem 2026 13:00; TOLC-I 10 Tem 2026'ya kadar; sıralama 23 Tem 2026; kayıt 24-29 Tem 2026",
+        "note": "Olağanüstü tur: kayıt 7-14 Eyl 2026, TOLC-I 11 Eyl 2026'ya kadar"
+      },
+      {
+        "round": "Building Construction Engineering 1. seçim",
+        "date": "Başvuru 3 Mar-3 Nis 2026 13:00; CEnT-S 27 Kas 2025-31 Mar 2026; sıralama 21 Nis 2026",
+        "note": "1. seçimde non-EU yurt dışı 150 + EU/eşdeğer 30 yer"
+      },
+      {
+        "round": "Building Construction Engineering 2. seçim",
+        "date": "Başvuru 6 Nis-3 Tem 2026 13:00; CEnT-S 30 Haz 2026'ya kadar",
+        "note": "2. seçimde non-EU yurt dışı 40 + EU/eşdeğer 30 yer"
+      },
+      {
+        "round": "Building Construction olağanüstü seçim (SAT)",
+        "date": "Başvuru 2-18 Eyl 2026 13:00; SAT 1 Oca 2025-12 Eyl 2026; sıralama 15 Eki 2026",
+        "note": "Yalnız EU/eşdeğer ve EU ile yarışan non-EU gruplarına açık"
+      },
+      {
+        "round": "ER.GO burs başvurusu (2026/2027)",
+        "date": "Çevrimiçi başvuru 24 Ağu 2026 16:00'ya kadar",
+        "note": "ER.GO burs başvurusu aynı zamanda tam harç muafiyeti (No Tax Area) başvurusunu da otomatik açar"
+      },
+      {
+        "round": "ISEE / yabancı gelir belgeleri (harç indirimi)",
+        "date": "30 Eki 2026 18:00 (geç başvuruda 16 Kas 2026 18:00 + €100 mora); belgeler 20 Kas 2026'ya kadar yüklenebilir",
+        "note": "ER.GO portalı üzerinden; belge sunulmazsa programın azami harcı uygulanır"
+      },
+      {
+        "round": "Universitaly ön kayıt ve vize",
+        "date": "Program çağrılarına göre; MUR vize son tarihi 30 Kasım 2026 (2026/27) / 31 Ekim 2027 (2027/28)",
+        "note": "Ön kayıt kabul/kontenjan garantisi değildir; Bologna akademik uygunluk mektubu (letter of academic eligibility) düzenlemiyor"
+      }
     ],
     "reference_letters_count": "Yok - referans mektubu istenmiyor",
     "essays_or_personal_statement": "Yok - kişisel ifade/niyet mektubu şartı çağrılarda yer almıyor (kabul test + sıralama temelli)",
@@ -207,7 +249,12 @@
     "core_engineering": "İngilizce çekirdek mühendislik lisansı: Building Construction Engineering (6623, Ravenna, L-23, tamamen İngilizce, 250 yer; non-EU yurt dışı kontenjanı 190 - toplam kontenjanın %76'sı; CEnT-S + B2 sertifikası şart, SAT yalnız olağanüstü seçimde). Diğer mühendislik lisansları (Mechanical, Civil, Electrical, Chemical vb.) İtalyanca ve TOLC-I'li. Automation ayrı bir İngilizce lisans olarak bulunamadı; Automation & Control yüksek lisans düzeyinde.",
     "design_3d_modeling": "Industrial Design (L-4, Bologna) İtalyanca ve TOLC-I'li kontenjanlı lisans; İngilizce ürün tasarımı lisansı yok. Architecture (LM-4 tek döngü) İtalyanca, ulusal kontenjanlı. Portfolyo şartı yok. Yapılı çevre tasarımına İngilizce yoldan en yakın kapı Building Construction Engineering (Ravenna).",
     "biomedical_bioeng": "Biomedical Engineering lisansı (6669, Cesena, L-8R) İtalyanca ve TOLC-I'li (150 yer bilgisi program sayfasında). İngilizce köprü aynı alanda yüksek lisansta (Biomedical Engineering LM-21, Cesena, İngilizce). Lisans düzeyinde İngilizce biyomedikal mühendisliği yok.",
-    "molecular_compbio": "Genomics (6343, L-2, Bologna, tamamen İngilizce, 60 yer; non-EU yurt dışı 12 yer yalnız 1. tur SAT ile, eşik ≥600/1600, kod 6993). Moleküler biyoloji/genetik/biyoteknoloji içeriği güçlü; biyoinformatik ayrı lisans olarak listelenmiyor ancak Genomics müfredatı hesaplamalı/genomik odaklı. QS 2027 #123."
+    "molecular_compbio": "Genomics (6343, L-2, Bologna, tamamen İngilizce, 60 yer; non-EU yurt dışı 12 yer yalnız 1. tur SAT ile, eşik ≥600/1600, kod 6993). Moleküler biyoloji/genetik/biyoteknoloji içeriği güçlü; biyoinformatik ayrı lisans olarak listelenmiyor ancak Genomics müfredatı hesaplamalı/genomik odaklı. QS 2027 #123.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -227,7 +274,7 @@
       "Türkiye Bologna flat-tax listelerinde yok (özellikle yoksul / non-OECD listeleri 2026 kontrol edildi): €500/€1.000 sabit harç indirimi uygulanamaz; ya ISEE belgeleriyle indirim/burs ya da azami harç (örn. Genomics €2.805 değişken + €157,04) yolu var",
       "ER.GO bursu için ISEE en fazla €25.000 ve ISPE en fazla €50.000 sınırı var; yabancı gelir belgelerinin eksik/hatalı olması hem bursu hem harç indirimini kaybettiriyor",
       "AP'ler Türkiye diploması yolunda kullanılmıyor: öğrencinin L10 AP Chemistry (haftada 5 saat) ve AP Seminar (haftada 2 saat) ders yükleridir, AP puanı değildir (Mayıs 2027 sınavları); Bologna hazırlığı CEnT-S/TOLC-I/SAT'a göre yapılmalı; AP Seminar/Research ABD diploması yolunda da ilgili dersler arasında sayılmıyor",
-      "İngilizce B2 muafiyetleri dar: SAT yolu (Genomics) hariç IB/Amerikan diploması/GCE gerekir; RC'nin İngilizce öğretimi/ABD diploması durumu muafiyet için ayrıca teyit edilmeli",
+      "İngilizce B2 muafiyetleri dar: SAT yolu (Genomics) hariç IB/Amerikan diploması/GCE gerekir; İngilizce eğitim veren özel Türk liselerinin İngilizce öğretimi/ABD diploması durumu muafiyet için ayrıca teyit edilmeli",
       "2026/27 döngüsünün çoğu son tarihleri geçmiş durumda; 2027/28 çağrıları (Genomics ön duyurusu hariç) bu turda yayımlanmamıştı - eşikler ve kontenjanlar değişebilir"
     ],
     "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) Bologna kabulü AP'ye değil teste bağlı: Genomics hedefliyorsan SAT (≥600, 1 Oca 2025 sonrası, kod 6993 gönderimi) ve Matematik ağırlıklı çalışma; Building Construction hedefliyorsan CEnT-S (Matematik <8/15 OFA getiriyor) + B2 sertifikası. (2) CS/Biyomedikal/Endüstriyel Tasarım lisansları İtalyanca: bu alanları açık tutmak için L11'den itibaren İtalyanca B2 hedefle ve TOLC-I formatına (Matematik 20, Fen 10, Sözel 10, Mantık 10) hazırlık yap. (3) L10'daki AP Chemistry (5 saat/hafta) ve AP Seminar (2 saat/hafta) dersleri Bologna için puan değil; Mayıs 2027 AP sınavları İngiltere/ABD rotası için anlamlı - İtalya planına CEnT-S/SAT hazırlığını ayrıca ekle. (4) YKS: L12'de TYT+AYT'ye girip üniversite erişim puanı almak ve belgeyi saklamak zorunlu; diploma belgelerini (çeviri/onay) L12 yazında tamamla. (5) İngilizce: CLA listesinde tanınan bir B2 sertifikasını (IELTS/TOEFL vb. - tabloyu L11'de kontrol et) L11-L12'de al; Genomics'te SAT yolu B2'yi karşılıyor ama Building Construction'da sertifika ayrıca şart. (6) Maddi plan: ER.GO için ailenin gelir/varlık belgelerini (konsolosluk onaylı + çevirili) ve ISEE hazırlığını L12 yazında başlat; burs başvurusu 2026/27'de 24 Ağustos'taydı - öğrenci döngüsünde benzer yaz sonu takvimi beklenir, erken hazırlık şart."
@@ -238,7 +285,7 @@
     "CLA B2 sertifika tablosunun somut IELTS/TOEFL puan karşılıkları çıkarılmadı",
     "Industrial Design 2026/27 kontenjan sayısı ve Biomedical Engineering yer sayısı program sayfalarında bu turda tam doğrulanamadı (Biomedical için 150 yer bilgisi arama sonucunda görüldü, çağrıdan teyit edilmedi)",
     "2027/2028 çağrıları (Genomics ön duyurusu dışında) yayımlanmadı; eşikler/kontenjanlar/takvim değişebilir",
-    "Robert Kolej yalnızca 12 yıllık Türk MEB Lise Diploması verir (ayrı ABD lise diploması vermez); bu nedenle ABD diploması muafiyet yolları uygulanmaz",
+    "İngilizce eğitim veren özel Türk lisesi yalnızca 12 yıllık Türk MEB Lise Diploması verir (ayrı ABD lise diploması vermez); bu nedenle ABD diploması muafiyet yolları uygulanmaz",
     "Vize geçim kaynağı 2026 güncel tutarı (2025: €7.000,97) ve Bologna resmi yıllık yaşam gideri tahmini bu turda bulunamadı",
     "AP ile kredi muafiyeti ve Bologna'nın need-blind olup olmadığı resmi sayfalarda belirtilmedi (UNVERIFIED)",
     "Automation'ın lisans düzeyinde ayrı program olup olmadığı tam taranmadı (yüksek lisans düzeyinde var)",

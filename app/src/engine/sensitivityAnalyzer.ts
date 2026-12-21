@@ -6,7 +6,7 @@ import {
   StudentProfile,
   ValidationIssue,
 } from '../types/domain';
-import { RK_COURSES_BY_ID } from '../data/rkCatalog';
+import { RK_COURSES_BY_ID } from '../data/courseCatalog';
 import { evaluateAllPathways } from './pathwayEvaluator';
 import { validateCoursePlan } from './ruleValidator';
 

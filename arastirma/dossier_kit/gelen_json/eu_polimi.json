@@ -230,7 +230,7 @@
     "requires_yks_placement": "UNVERIFIED - İtalyan Bakanlığı (MUR) genel kuralı: adayın kendi ülkesinde üniversiteye giriş için akademik yeterlilik sınavı (Türkiye'de YKS) öngörülüyorsa bu sınavı geçme belgesi gerekir; PoliMi'nin sayfalarında ve Bakanlık Ek 1'in PoliMi üzerindeki 2025/26 sürümünde Türkiye için ayrı bir satır yok",
     "requires_foundation_or_studienkolleg": "hayır (12 yıldan kısa öğrenim, eksik AP veya akademik yeterlilik sınavı belgesi gibi açıklar foundation course ya da üniversite sınavlarıyla telafi edilebiliyor)",
     "minimum_gpa_percent": null,
-    "details": "PoliMi'nin İtalyan olmayan diplomalar sayfası: lisans başvuru prosedürü herkes için aynıdır (giriş sınavı + kayıt); ayrıca öğrenim süresi ve 'akademik yeterlilik sınavı' yönünden Bakanlık (MUR) şartları aranır ve şartları her yıl Bakanlık belirler (Universitaly ve Bakanlık belgesi/ekleri). Toplam öğrenim en az 12 (veya 13) yıl olmalı. ABD lise diploması için Bakanlık Ek 1: en az 3 AP, 3-5 puan, üç farklı ve başvurulan programla ilgili dersten. Robert Kolej Lise Diploması 12 yıllık öğrenime dayanır; İngilizce öğretim yapıldığı için İngilizce programlarda İngilizce şartı, okul belgelerinde öğretim dilinin açıkça belirtilmesi koşuluyla karşılanıyor. İtalya'da oturum izni olmayan T.C. vatandaşı 'reserved places' (AB-dışı ayrı kontenjan) kategorisindedir; AB-dışı adaylar AB/eşdeğer adaylarla aynı terim ve takvimle başvurur (Mühendislik 2027/28 çağrısı Madde 7; Tasarım 2027/28 çağrısı), yerleştirme 'contingente riservato' için ayrı sıralama listeleriyle yapılır. YKS yerleştirme belgesinin Robert Kolej diploması için istenip istenmediği International Students Office'dan yazılı teyit edilmeli."
+    "details": "PoliMi'nin İtalyan olmayan diplomalar sayfası: lisans başvuru prosedürü herkes için aynıdır (giriş sınavı + kayıt); ayrıca öğrenim süresi ve 'akademik yeterlilik sınavı' yönünden Bakanlık (MUR) şartları aranır ve şartları her yıl Bakanlık belirler (Universitaly ve Bakanlık belgesi/ekleri). Toplam öğrenim en az 12 (veya 13) yıl olmalı. ABD lise diploması için Bakanlık Ek 1: en az 3 AP, 3-5 puan, üç farklı ve başvurulan programla ilgili dersten. İngilizce eğitim veren özel Türk lisesi Lise Diploması 12 yıllık öğrenime dayanır; İngilizce öğretim yapıldığı için İngilizce programlarda İngilizce şartı, okul belgelerinde öğretim dilinin açıkça belirtilmesi koşuluyla karşılanıyor. İtalya'da oturum izni olmayan T.C. vatandaşı 'reserved places' (AB-dışı ayrı kontenjan) kategorisindedir; AB-dışı adaylar AB/eşdeğer adaylarla aynı terim ve takvimle başvurur (Mühendislik 2027/28 çağrısı Madde 7; Tasarım 2027/28 çağrısı), yerleştirme 'contingente riservato' için ayrı sıralama listeleriyle yapılır. YKS yerleştirme belgesinin İngilizce eğitim veren özel Türk lisesi diploması için istenip istenmediği International Students Office'dan yazılı teyit edilmeli."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "not_used_for_admission (Türk Lise Diploması ile başvuruda AP şartı yok; AP yalnızca ABD lise diploması sahipleri için Bakanlık geçerlilik şartı)",
@@ -305,16 +305,56 @@
   "application_process": {
     "portal": "Politecnico di Milano Online Services (test kaydı, sınav sonucu kaydı, tercihler, kayıt) + öğrenci vizesi için Universitaly portalında ön kayıt",
     "deadlines": [
-      { "round": "Mühendislik 2027/28 - SAT/TOLC-I/CEnT-S puan kaydı (son sınıf öğrencileri ve mezunlar)", "date": "3 Haziran 2027, 11:59 (CEST)", "note": "1 Eylül 2026-3 Haziran 2027 arasında yapılan testler; sıralamasız ilk aşama için son sınıftan bir önceki yılda test alanların kayıt tarihi 31 Ağustos 2026 (geçti)" },
-      { "round": "Mühendislik 2027/28 - 1. aşama erken kayıt (sıralamasız)", "date": "3 Mayıs 2027 10:30 - 10 Haziran 2027 23:59:59", "note": "Yalnız İtalyanca programlar ve Civil Engineering; Engineering Science, Industrial Engineering ve Process Engineering için erken kayıt yok" },
-      { "round": "Mühendislik 2027/28 - 2. aşama (standart kayıt, sıralamalı)", "date": "Kontenjanlar 14 Haziran 2027; ilk sıralama için tercihler 17 Haziran 2027 11:59:59", "note": "Sıralama listeleri 21 Haziran, 28 Haziran, 5 Temmuz ve 12 Temmuz 2027; kayıt ve ilgi bildirimi tarihleri çağrıda" },
-      { "round": "Mühendislik 2027/28 - 3. aşama (kalan yerler)", "date": "Kontenjanlar 19 Temmuz 2027; tercih son tarihi 22 Temmuz 2027 11:59:59", "note": "Sıralamalar 26 Temmuz ve 2 Ağustos 2027" },
-      { "round": "Mühendislik 2027/28 - 4. aşama (diğer kalan yerler)", "date": "Kontenjanlar 23 Ağustos 2027; tercih son tarihi 26 Ağustos 2027 11:59:59", "note": "Sıralamalar 30 Ağustos ve 6 Eylül 2027; son kayıt 8 Eylül 2027 23:59:59" },
-      { "round": "Tasarım 2027/28 - TOLD (İngilizce: Interaction Design; İtalyanca: diğer Design programları)", "date": "İngilizce tek oturum 13 Mart-15 Mayıs 2027; İtalyanca 1 Mart-10 Nisan ve 11 Nisan-30 Mayıs 2027", "note": "İngilizce test yılda bir kez; kayıt 35 euro" },
-      { "round": "Tasarım 2027/28 - kayıt aşamaları", "date": "1. aşama 7 Haziran 2027 10:30 - 9 Haziran 2027; 2. aşama sıralama 6 Eylül 2027", "note": "1. aşamada beş sıralama (7 Haziran-5 Temmuz 2027); 2. aşama tercihler 2 Eylül 2027 11:59:59'a kadar, kayıt 6-8 Eylül 2027" },
-      { "round": "Mimarlık 2026/27 döngüsü (en son yayımlanan)", "date": "ARCHED kayıt 17 Haziran-16 Temmuz 2026; testler 23-24 Temmuz 2026", "note": "Sıralamalar 3, 24 ve 31 Ağustos 2026; 2027/28 takvimi yayımlanmadı (UNVERIFIED)" },
-      { "round": "DSU bursu başvurusu (2026/27 döngüsü)", "date": "5 Ağustos 2026, 12:00 (İtalya saati) - birinci yıl öğrencileri", "note": "Kayıttan veya giriş sınavından önce de mutlaka başvurulmalı; sonraki yıl öğrencileri için 21 Temmuz 2026; 2027/28 tarihi yayımlanmadı" },
-      { "round": "Öğrenci vizesi", "date": "Universitaly ön kaydı ve vize başvurusu: 2027/28 için Bakanlık son tarihi 31 Ekim 2027", "note": "PoliMi 2026/27 için Universitaly başvurusunu 31 Ağustos 2026'ya, konsolosluğa resmi başvuruyu 30 Kasım 2026'ya kadar istemişti; 2027/28 için Polimi'nin kendi tarihi yayımlanmadı" }
+      {
+        "round": "Mühendislik 2027/28 - SAT/TOLC-I/CEnT-S puan kaydı (son sınıf öğrencileri ve mezunlar)",
+        "date": "3 Haziran 2027, 11:59 (CEST)",
+        "note": "1 Eylül 2026-3 Haziran 2027 arasında yapılan testler; sıralamasız ilk aşama için son sınıftan bir önceki yılda test alanların kayıt tarihi 31 Ağustos 2026 (geçti)"
+      },
+      {
+        "round": "Mühendislik 2027/28 - 1. aşama erken kayıt (sıralamasız)",
+        "date": "3 Mayıs 2027 10:30 - 10 Haziran 2027 23:59:59",
+        "note": "Yalnız İtalyanca programlar ve Civil Engineering; Engineering Science, Industrial Engineering ve Process Engineering için erken kayıt yok"
+      },
+      {
+        "round": "Mühendislik 2027/28 - 2. aşama (standart kayıt, sıralamalı)",
+        "date": "Kontenjanlar 14 Haziran 2027; ilk sıralama için tercihler 17 Haziran 2027 11:59:59",
+        "note": "Sıralama listeleri 21 Haziran, 28 Haziran, 5 Temmuz ve 12 Temmuz 2027; kayıt ve ilgi bildirimi tarihleri çağrıda"
+      },
+      {
+        "round": "Mühendislik 2027/28 - 3. aşama (kalan yerler)",
+        "date": "Kontenjanlar 19 Temmuz 2027; tercih son tarihi 22 Temmuz 2027 11:59:59",
+        "note": "Sıralamalar 26 Temmuz ve 2 Ağustos 2027"
+      },
+      {
+        "round": "Mühendislik 2027/28 - 4. aşama (diğer kalan yerler)",
+        "date": "Kontenjanlar 23 Ağustos 2027; tercih son tarihi 26 Ağustos 2027 11:59:59",
+        "note": "Sıralamalar 30 Ağustos ve 6 Eylül 2027; son kayıt 8 Eylül 2027 23:59:59"
+      },
+      {
+        "round": "Tasarım 2027/28 - TOLD (İngilizce: Interaction Design; İtalyanca: diğer Design programları)",
+        "date": "İngilizce tek oturum 13 Mart-15 Mayıs 2027; İtalyanca 1 Mart-10 Nisan ve 11 Nisan-30 Mayıs 2027",
+        "note": "İngilizce test yılda bir kez; kayıt 35 euro"
+      },
+      {
+        "round": "Tasarım 2027/28 - kayıt aşamaları",
+        "date": "1. aşama 7 Haziran 2027 10:30 - 9 Haziran 2027; 2. aşama sıralama 6 Eylül 2027",
+        "note": "1. aşamada beş sıralama (7 Haziran-5 Temmuz 2027); 2. aşama tercihler 2 Eylül 2027 11:59:59'a kadar, kayıt 6-8 Eylül 2027"
+      },
+      {
+        "round": "Mimarlık 2026/27 döngüsü (en son yayımlanan)",
+        "date": "ARCHED kayıt 17 Haziran-16 Temmuz 2026; testler 23-24 Temmuz 2026",
+        "note": "Sıralamalar 3, 24 ve 31 Ağustos 2026; 2027/28 takvimi yayımlanmadı (UNVERIFIED)"
+      },
+      {
+        "round": "DSU bursu başvurusu (2026/27 döngüsü)",
+        "date": "5 Ağustos 2026, 12:00 (İtalya saati) - birinci yıl öğrencileri",
+        "note": "Kayıttan veya giriş sınavından önce de mutlaka başvurulmalı; sonraki yıl öğrencileri için 21 Temmuz 2026; 2027/28 tarihi yayımlanmadı"
+      },
+      {
+        "round": "Öğrenci vizesi",
+        "date": "Universitaly ön kaydı ve vize başvurusu: 2027/28 için Bakanlık son tarihi 31 Ekim 2027",
+        "note": "PoliMi 2026/27 için Universitaly başvurusunu 31 Ağustos 2026'ya, konsolosluğa resmi başvuruyu 30 Kasım 2026'ya kadar istemişti; 2027/28 için Polimi'nin kendi tarihi yayımlanmadı"
+      }
     ],
     "reference_letters_count": "Yok - referans mektubu istenmiyor (başvuru test kaydı ve belge yüklemeye dayanıyor; resmi sayfalarda referans maddesi yok)",
     "essays_or_personal_statement": "Yok - kişisel ifade veya essay şartı bu turda incelenen resmi sayfalarda yer almıyor (kabul test temelli)",
@@ -362,7 +402,12 @@
     "core_engineering": "İngilizce: Engineering Science (genel; Leonardo/Bovisa; 180/35), Industrial Engineering (Piacenza; 80/25), Process Engineering (Cremona; 80/25), Civil Engineering ENG track (Leonardo; 110/60). İtalyanca: Mechanical (Bovisa 645/15, Piacenza 120/10), Electronic (230/10), Materials and Nanotechnology (240/10), Automation (310/10); ayrıca Electrical, Energy, Aerospace, Chemical, Physics, Management and Production, Industrial Production, Building and Construction, Environmental and Land Planning (bu turda program sayfaları incelenmedi). QS by Subject 2026: Mechanical, Aeronautical and Manufacturing #14; Civil and Structural #14.",
     "design_3d_modeling": "Product Design (Design del Prodotto Industriale) İtalyanca (Bovisa; 300 yer, AB-dışı 20; TOLD İtalyanca); Interaction Design İngilizce (Lecco; 50 yer, AB-dışı 10; TOLD İngilizce; dijital ve fizik bileşenleri birleştiren ürün, hizmet ve etkileşimli sistem tasarımı); Architectural Design ENG track (Milano Leonardo 100/50, Piacenza 50/40; ARCHED İngilizce). QS by Subject 2026: Design #7, Architecture and the Built Environment #6. İngilizce öğretimli klasik 3B CAD / ürün tasarımı mühendisliği lisansı yok.",
     "biomedical_bioeng": "Biomedical Engineering (Ingegneria Biomedica) lisansı yalnız İtalyanca (540 yer, AB-dışı 10; 1. yıl Bovisa, 2.-3. yıl Leonardo). MEDTEC School: Humanitas University ile ortak, 6 yıllık tek aşamalı Tıp + Biyomedikal Mühendislik (İngilizce) - klinik tıp eğitimi içerir, öğrencinin ilgi alanı dışında. İngilizce öğretimli biyomühendislik lisansı yok.",
-    "molecular_compbio": "Bu üniversitede bu alanda (moleküler biyoloji, genetik, biyoinformatik) lisans yok: Polimi bir teknik üniversitedir; 29 lisans programının tümü mimarlık, tasarım, şehir planlama ve mühendislik alanlarında. En yakın içerik Process Engineering (kimya/farma endüstriyel süreçleri) ve Biomedical Engineering (İtalyanca)."
+    "molecular_compbio": "Bu üniversitede bu alanda (moleküler biyoloji, genetik, biyoinformatik) lisans yok: Polimi bir teknik üniversitedir; 29 lisans programının tümü mimarlık, tasarım, şehir planlama ve mühendislik alanlarında. En yakın içerik Process Engineering (kimya/farma endüstriyel süreçleri) ve Biomedical Engineering (İtalyanca).",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [

@@ -129,7 +129,7 @@
     "requires_yks_placement": false,
     "requires_foundation_or_studienkolleg": "hayır - kabul edilen başka bir yeterlilik kombinasyonu gerekiyor; foundation year önerilmiyor",
     "minimum_gpa_percent": "85 (pekiyi) - 5 AP (tamamı 5) ile birlikte Devlet Lise Diplomasi / Lise Bitirme Diplomasi / Anadolu Lisesi için istenen minimum",
-    "details": "Cambridge 'International entry requirements' Türkiye bölümü: Devlet Lise Diplomasi / Lise Bitirme Diplomasi / Anadolu Lisesi tek başına rekabetçi değil ve başarılı olma ihtimali düşük ('strongly recommended to undertake further study'). Kabul edilebilir örnekler: A Levels, IB, 5 veya daha fazla AP testinden 5 puan VE Devlet Lise Diplomasi/Lise Bitirme Diplomasi/Anadolu Lisesi'nde en az 85 (pekiyi) genel not ortalaması, veya UK dışında bir üniversitede birinci sınıf. 5 AP + Türk lise diplomasıyla başvurmayı düşünenlere kısa listedeki kolejlerle görüşmeleri öneriliyor. Robert Kolej Lise Bitirme Diploması bu kategoride; yüksek RK not ortalaması (~%90+) okul notu ≥85 koşulunu karşılar. YKS yerleşme belgesi istenmiyor."
+    "details": "Cambridge 'International entry requirements' Türkiye bölümü: Devlet Lise Diplomasi / Lise Bitirme Diplomasi / Anadolu Lisesi tek başına rekabetçi değil ve başarılı olma ihtimali düşük ('strongly recommended to undertake further study'). Kabul edilebilir örnekler: A Levels, IB, 5 veya daha fazla AP testinden 5 puan VE Devlet Lise Diplomasi/Lise Bitirme Diplomasi/Anadolu Lisesi'nde en az 85 (pekiyi) genel not ortalaması, veya UK dışında bir üniversitede birinci sınıf. 5 AP + Türk lise diplomasıyla başvurmayı düşünenlere kısa listedeki kolejlerle görüşmeleri öneriliyor. İngilizce eğitim veren özel Türk lisesi Lise Bitirme Diploması bu kategoride; yüksek İngilizce eğitim veren özel Türk lisesi not ortalaması (~%90+) okul notu ≥85 koşulunu karşılar. YKS yerleşme belgesi istenmiyor."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "mandatory_for_tr_diploma",
@@ -195,17 +195,41 @@
     "english_tests_and_min_scores": "Cambridge merkezi sayfası: IELTS Academic genellikle minimum 7.5 genel ve her bileşenden 7.0; mülakata katılım için başvuru anında önerilen seviye IELTS Academic 6.5 genel / her bileşen en az 6.0. Cambridge English: C2 Proficiency minimum 200 genel, hiçbir bileşen 185 altı değil; C1 Advanced minimum 193 genel, hiçbir bileşen 185 altı değil (diğer İngilizce kanıtlarıyla birlikte). C1 seviyesini gösteren okul bitirme yeterlilikleri (örnek: German Abitur, French Baccalauréat, Hong Kong DSE vb.) kabul edilebiliyor. Merkezi sayfada TOEFL minimumu listelenmiyor (UNVERIFIED); İngilizce koşulunu teklif veren kolej belirliyor.",
     "rc_english_medium_waiver_accepted": false,
     "local_language_requirement": null,
-    "notes": "Türkiye UK Home Office 'majority English-speaking country' listesinde değil; Robert Kolej İngilizce eğitim verse bile otomatik muafiyet resmi sayfada yazmıyor. Başvuruda resmi IELTS sonucu yoksa henüz eklenmesi gerekmiyor; teklif koşulu kolej tarafından yüksekokul notu veya onaylı İngilizce testi (IELTS 7.5/7.0 vb.) olarak belirlenebiliyor."
+    "notes": "Türkiye UK Home Office 'majority English-speaking country' listesinde değil; İngilizce eğitim veren özel Türk lisesi İngilizce eğitim verse bile otomatik muafiyet resmi sayfada yazmıyor. Başvuruda resmi IELTS sonucu yoksa henüz eklenmesi gerekmiyor; teklif koşulu kolej tarafından yüksekokul notu veya onaylı İngilizce testi (IELTS 7.5/7.0 vb.) olarak belirlenebiliyor."
   },
   "application_process": {
     "portal": "UCAS + My Cambridge Application (ek form); kolej tercihi yapılır veya 'open application' (kampüs kodu 9) seçilebilir",
     "deadlines": [
-      { "round": "2027 girişi UCAS ana başvuru", "date": "15 Ekim 2026, 18:00 (UK saati)", "note": "Cambridge ve Oxford'a aynı yıl birlikte başvurulamaz; Cambridge'e yılda tek başvuru" },
-      { "round": "ESAT / TMUA kayıt son tarihi", "date": "28 Eylül 2026", "note": "Test tarihleri 12-16 Ekim 2026; rezervasyon 20 Temmuz 2026'da açıldı" },
-      { "round": "My Cambridge Application ve transkript", "date": "22 Ekim 2026, 18:00 (UK saati)", "note": "UCAS'tan sonra 48 saat içinde e-posta ile link gelir; UK/İrlanda/Channel Islands/Isle of Man dışından başvuranlar için £60 ücret" },
-      { "round": "Design college admissions assessment", "date": "18 Kasım 2026", "note": "Tüm kolejlerde, ön kayıt yok" },
-      { "round": "Ana mülakat dönemi", "date": "7-18 Aralık 2026", "note": "Online veya yüz yüze, koleje göre" },
-      { "round": "Başvuru sonucu", "date": "27 Ocak 2027", "note": "Aralık 2026'da mülakat olanlar için" }
+      {
+        "round": "2027 girişi UCAS ana başvuru",
+        "date": "15 Ekim 2026, 18:00 (UK saati)",
+        "note": "Cambridge ve Oxford'a aynı yıl birlikte başvurulamaz; Cambridge'e yılda tek başvuru"
+      },
+      {
+        "round": "ESAT / TMUA kayıt son tarihi",
+        "date": "28 Eylül 2026",
+        "note": "Test tarihleri 12-16 Ekim 2026; rezervasyon 20 Temmuz 2026'da açıldı"
+      },
+      {
+        "round": "My Cambridge Application ve transkript",
+        "date": "22 Ekim 2026, 18:00 (UK saati)",
+        "note": "UCAS'tan sonra 48 saat içinde e-posta ile link gelir; UK/İrlanda/Channel Islands/Isle of Man dışından başvuranlar için £60 ücret"
+      },
+      {
+        "round": "Design college admissions assessment",
+        "date": "18 Kasım 2026",
+        "note": "Tüm kolejlerde, ön kayıt yok"
+      },
+      {
+        "round": "Ana mülakat dönemi",
+        "date": "7-18 Aralık 2026",
+        "note": "Online veya yüz yüze, koleje göre"
+      },
+      {
+        "round": "Başvuru sonucu",
+        "date": "27 Ocak 2027",
+        "note": "Aralık 2026'da mülakat olanlar için"
+      }
     ],
     "reference_letters_count": "1 (okul/college referansı zorunlu; referans olmadan başvuru değerlendirilmiyor)",
     "essays_or_personal_statement": "UCAS kişisel ifadesi zorunlu; Cambridge'a özel ayrı essay yok. My Cambridge Application'da eğitim geçmişi, transkript, ders içerikleri vb. isteniyor.",
@@ -248,7 +272,12 @@
     "core_engineering": "Engineering MEng (H100) 3. sınıftan itibaren Bioengineering dahil dallar; Chemical Engineering and Biotechnology (H810) kimya-biyoteknoloji kesişimi; her ikisi de ESAT (Engineering: Maths1+Maths2+Physics; ChemEng: Maths1 + 2 modül) ve A*A*A.",
     "design_3d_modeling": "Design BA/MDes (KH11) mevcut: tasarım stüdyosu merkezli, yapılı çevre ağırlıklı; fiziksel nesneler, uygulamalar, AI ve elektronik tasarımı da kapsıyor; Materials and Fabrication ve 3D/üretim pratiği var. Klasik endüstriyel ürün tasarımı değil, mimarlıkla ortak ilk yıl; Matematik A* zorunlu, grafik-uzamsal değerlendirme + sanat portfolyosu gerekli.",
     "biomedical_bioeng": "Ayrı Biomedical Engineering lisansı yok; Engineering MEng içinde Bioengineering uzmanlaşması (3. sınıftan itibaren) ve Chemical Engineering and Biotechnology (biyoproses/biyoteknoloji) var. Clinical medicine değil; biyomedikal mühendislik için Engineering H100 + Bioengineering dalı en doğrudan yol.",
-    "molecular_compbio": "Natural Sciences BA/MSci (BCF0): ilk yılda Biomedical Sciences ve Biomolecules and Cells seçenekleri; ileri yıllarda Mathematical and Computational Biology (veri bilimi, modelleme, biyoinformatik), Molecules to Cells (genetik, biyokimya, moleküler mühendislik), Biochemistry ve Genetics dahil. Ayrı biyoinformatik lisansı yok, Natural Sciences içinde modül/akış olarak sunuluyor."
+    "molecular_compbio": "Natural Sciences BA/MSci (BCF0): ilk yılda Biomedical Sciences ve Biomolecules and Cells seçenekleri; ileri yıllarda Mathematical and Computational Biology (veri bilimi, modelleme, biyoinformatik), Molecules to Cells (genetik, biyokimya, moleküler mühendislik), Biochemistry ve Genetics dahil. Ayrı biyoinformatik lisansı yok, Natural Sciences içinde modül/akış olarak sunuluyor.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -263,13 +292,13 @@
       "Cambridge ve Oxford'a AYNI YIL birlikte başvurulamaz - öğrencinin UK başvurusunda ikisi arasında seçim yapması gerekir",
       "Son başvuru 15 Ekim 2026 18:00 UK; My Cambridge Application 22 Ekim 2026 18:00 UK ve £60 ücret; ESAT/TMUA kaydı 28 Eylül 2026'da kapanıyor",
       "Mathematics ve Further Mathematics isteyen kurslarda AP Calculus BC güçlü tercih ediliyor; Further Maths muadili için Calculus BC alınmalı",
-      "İngilizce için Türkiye majority English-speaking ülke değil; Robert Kolej için otomatik muafiyet yazmıyor, IELTS 7.5/7.0 gerekebilir (teklif koşulunu kolej belirliyor)",
+      "İngilizce için Türkiye majority English-speaking ülke değil; İngilizce eğitim veren özel Türk lisesi için otomatik muafiyet yazmıyor, IELTS 7.5/7.0 gerekebilir (teklif koşulunu kolej belirliyor)",
       "Uluslararası ücretler yüksek (£46,872 CS/Mühendislik/Fen; £40,296 Design) + kolej ücreti ayrı; uluslararası burslar sınırlı ve çoğu kısmi/means-tested, tam burs çok az",
       "Design için portfolyo/sanat çalışması ve grafik-uzamsal sınav gerekli; St Catharine's ve Trinity Hall Design başvurusu kabul etmiyor, St John's ek yazılı eser istiyor",
       "Design yapılı çevre/mimarlık ağırlıklı; endüstriyel ürün/3B modelleme odaklı ayrı bir program değil",
       "2027 girişi verileri; öğrencinin gerçek başvuru döngüsünde güncelleme gerekir"
     ],
-    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) 5 AP 5 kotasını AP Seminar/Research DIŞINDA planla - mevcut AP Chemistry 5 sayılır; hedef AP seti: Calculus BC (CS ve mühendislik için Further Maths yerine güçlü tercih), Physics C: Mechanics ve Physics C: E&M (Engineering için resmi tercih), Chemistry (ChemEng/Natural Sciences/Biochemistry için) ve Biology veya dördüncü bir fen/matematik; (2) SAT 1500 / Math 750+ veya ACT 33 / Science 33 hedefi bilim kursları için güvenli olsun (Türk diploması + 5 AP yolunda SAT/ACT zorunluluğu net değil, kolejlerle teyit et); (3) Diploma notunu ≥85 pekiyi üzerinde tut (mevcut yüksek RK not ortalaması (~%90+) uygun); (4) Design'ı açık tutmak için portfolyo/sanat çalışmaları biriktir, grafik-uzamsal değerlendirmeye hazırlan ve Matematik A* seviyesini koru; (5) ESAT (Engineering/NatSci/ChemEng) ve TMUA (CS) için L12 başında (Eylül-Ekim) hazırlık; IELTS 7.5/7.0 hedefle; (6) Oxford ile aynı yıl başvurulamayacağını unutma, UK başvurusunda tercih stratejisini buna göre yap."
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) 5 AP 5 kotasını AP Seminar/Research DIŞINDA planla - mevcut AP Chemistry 5 sayılır; hedef AP seti: Calculus BC (CS ve mühendislik için Further Maths yerine güçlü tercih), Physics C: Mechanics ve Physics C: E&M (Engineering için resmi tercih), Chemistry (ChemEng/Natural Sciences/Biochemistry için) ve Biology veya dördüncü bir fen/matematik; (2) SAT 1500 / Math 750+ veya ACT 33 / Science 33 hedefi bilim kursları için güvenli olsun (Türk diploması + 5 AP yolunda SAT/ACT zorunluluğu net değil, kolejlerle teyit et); (3) Diploma notunu ≥85 pekiyi üzerinde tut (mevcut yüksek İngilizce eğitim veren özel Türk lisesi not ortalaması (~%90+) uygun); (4) Design'ı açık tutmak için portfolyo/sanat çalışmaları biriktir, grafik-uzamsal değerlendirmeye hazırlan ve Matematik A* seviyesini koru; (5) ESAT (Engineering/NatSci/ChemEng) ve TMUA (CS) için L12 başında (Eylül-Ekim) hazırlık; IELTS 7.5/7.0 hedefle; (6) Oxford ile aynı yıl başvurulamayacağını unutma, UK başvurusunda tercih stratejisini buna göre yap."
   },
   "verification_gaps": [
     "QS World University Rankings by Subject 2026 mühendislik/CS sıralaması resmi sayfada teyit edilemedi (UNVERIFIED); genel sıra #6 ve Biyolojik Bilimler #2, Kimya #2, Matematik #3 resmi kaynaklarla teyit edildi",

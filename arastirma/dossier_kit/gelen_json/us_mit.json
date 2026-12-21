@@ -138,7 +138,7 @@
     }
   ],
   "turkish_diploma_policy": {
-    "direct_entry_allowed": "true (holistik; MIT'in zorunlu lise dersi listesi yok, ülke kotası yok, notlar ABD sistemine çevrilmiyor. RC öğrencisi ABD vatandaşı/daimi oturumcusu olmadığı için 'uluslararası aday' sayılıyor - okulun ABD okulu olması bu tanımı değiştirmiyor)",
+    "direct_entry_allowed": "true (holistik; MIT'in zorunlu lise dersi listesi yok, ülke kotası yok, notlar ABD sistemine çevrilmiyor. İngilizce eğitim veren özel Türk lisesi öğrencisi ABD vatandaşı/daimi oturumcusu olmadığı için 'uluslararası aday' sayılıyor - okulun ABD okulu olması bu tanımı değiştirmiyor)",
     "requires_yks_placement": false,
     "requires_foundation_or_studienkolleg": "hayır",
     "minimum_gpa_percent": null,
@@ -150,11 +150,21 @@
     "min_ap_scores": "Kabulde minimum yok; kredi için ilgili AP'de 5 (düşük puana kısmi kredi yok; aynı sınav tekrarlanırsa yalnız yüksek skor sayılıyor)",
     "ap_calc_ab_accepted": true,
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["AP zorunlu değil; AP Computer Science sınavları kredi vermiyor; Calculus BC 5 → 18.01 kredisi; Calculus AB 5 → kredi yok, hızlandırılmış 18.01A/18.02A dizisine kayıt hakkı"],
-      "core_engineering": ["AP zorunlu değil; Physics C Mechanics ve Electricity & Magnetism ikisinde de 5 → 8.01 kredisi; Physics 1 ve Physics 2 kredi vermiyor"],
-      "design_3d_modeling": ["AP zorunlu değil; College Board'ın Arts, English, History & Social Sciences, World Languages & Cultures kategorilerindeki AP'lerde 5 → sınav başına 9 birim kısıtsız seçmeli kredi"],
-      "biomedical_bioeng": ["AP zorunlu değil; AP Biology ve AP Chemistry kredi vermiyor"],
-      "molecular_compbio": ["AP zorunlu değil; AP Biology ve AP Chemistry kredi vermiyor; Capstone ikilisi (Seminar + Research) 5+5 → toplam 9 birim kısıtsız seçmeli kredi"]
+      "cs_software": [
+        "AP zorunlu değil; AP Computer Science sınavları kredi vermiyor; Calculus BC 5 → 18.01 kredisi; Calculus AB 5 → kredi yok, hızlandırılmış 18.01A/18.02A dizisine kayıt hakkı"
+      ],
+      "core_engineering": [
+        "AP zorunlu değil; Physics C Mechanics ve Electricity & Magnetism ikisinde de 5 → 8.01 kredisi; Physics 1 ve Physics 2 kredi vermiyor"
+      ],
+      "design_3d_modeling": [
+        "AP zorunlu değil; College Board'ın Arts, English, History & Social Sciences, World Languages & Cultures kategorilerindeki AP'lerde 5 → sınav başına 9 birim kısıtsız seçmeli kredi"
+      ],
+      "biomedical_bioeng": [
+        "AP zorunlu değil; AP Biology ve AP Chemistry kredi vermiyor"
+      ],
+      "molecular_compbio": [
+        "AP zorunlu değil; AP Biology ve AP Chemistry kredi vermiyor; Capstone ikilisi (Seminar + Research) 5+5 → toplam 9 birim kısıtsız seçmeli kredi"
+      ]
     },
     "excluded_ap_subjects": [
       "Kredi VERMEYEN AP'ler (Class of 2030): Biology, Chemistry, Computer Science (tümü), Physics 1, Physics 2, Environmental Science, Statistics; ayrıca 5'in altındaki puanlar ve lisede alınan AP müfredatlı derslerin kendisi kredi vermiyor",
@@ -178,18 +188,38 @@
   },
   "language_requirements": {
     "english_tests_and_min_scores": "Zorunlu İngilizce testi yok. Sunulursa minimum/önerilen: TOEFL iBT (21 Ocak 2026 öncesi) 90/100; TOEFL (21 Ocak 2026 sonrası 1-6 ölçek) 5/5.5; IELTS 7.0/7.5; PTE Academic 65/70; Cambridge 185/190; DET 120/125. Skorlar başvuruda self-report ediliyor, resmi gönderim kayıtta doğrulanıyor",
-    "rc_english_medium_waiver_accepted": "false (resmi muafiyet mekanizması yok; İngilizce testi de zorunlu değil) - MIT, İngilizceyi beş yıldan kısa süredir kullanan veya evde/okulda İngilizce konuşmayan ana dili İngilizce olmayan adaylara test sunmayı sadece güçlü tavsiye ediyor. RC'de eğitim dili İngilizce olduğu için öğrenci bu tavsiye grubunun dışında kalıyor; okul diploması/İngilizce eğitim belgesiyle alınan bir 'waiver' süreci tanımlanmıyor",
+    "rc_english_medium_waiver_accepted": "false (resmi muafiyet mekanizması yok; İngilizce testi de zorunlu değil) - MIT, İngilizceyi beş yıldan kısa süredir kullanan veya evde/okulda İngilizce konuşmayan ana dili İngilizce olmayan adaylara test sunmayı sadece güçlü tavsiye ediyor. İngilizce eğitim veren özel Türk liselerinde eğitim dili İngilizce olduğu için öğrenci bu tavsiye grubunun dışında kalıyor; okul diploması/İngilizce eğitim belgesiyle alınan bir 'waiver' süreci tanımlanmıyor",
     "local_language_requirement": null,
     "notes": "İlk yıl yazma değerlendirmesi (FEE): AP English Language and Composition veya English Literature and Composition'da 5 alanlar FEE'den muaf kalıyor"
   },
   "application_process": {
     "portal": "MIT'in kendi başvurusu (catalog: 'MIT has its own application'; başvuru ortamı Ağustos ortasından Ocak'ın ilk haftasına kadar açık). Yılda tek başvuru: EA ya da RA; EA'da reddedilenler RA'ya başvuramıyor",
     "deadlines": [
-      { "round": "Early Action (non-binding, kısıtlayıcı olmayan)", "date": "1 Kasım (testler 30 Kasım'a kadar); kararlar Aralık ortası", "note": "Yerli ve uluslararası tüm adaylara açık; single-choice/bağlayıcı değil; erken başvuruya üstünlük yok (catalog). Ancak başka bir okulun 'single-choice' erken planına erken dönemde başvuran MIT'e EA ile aynı anda başvuramıyor; başka okula bağlayıcı erken planda kabul edilirse oraya gitmek zorunda. Kararlar: kabul / ret / erteleme (ertelenenler RA'da önyargısız yeniden değerlendiriliyor)" },
-      { "round": "Regular Action", "date": "4 Ocak (testler 31 Aralık'a kadar; İngilizce testleri Ocak oturumlarına kadar); kararlar Mart ortası", "note": "Başvuru ücreti 75 USD (zorluk durumunda fee waiver); kararlar kabul / ret / bekleme listesi" },
-      { "round": "Mali yardım başvurusu (kabul başvurusundan ayrı)", "date": "EA: 30 Kasım; RA: 15 Şubat (admissions sayfaları). SFS sayfasında EA tarihi CSS Profile/IDOC kesintisi nedeniyle 'Extended' (süre uzatıldı) olarak gösteriliyor; teklifler EA'da Ocak ortası, RA'da Mart ortası", "note": "Geç başvuru cezası yok; yardım başvurusu akademik yıl bitmeden (yalnız sonbahar döneminde olacaklar için Aralık ortası) tamamlanmalı" },
-      { "round": "February Updates & Notes (FUN) Formu", "date": "Şubat ortası", "note": "Ertelenen EA, kabul edilen EA ve RA adayları için yıl ortası notlarıyla birlikte" },
-      { "round": "Kayıt yanıtı", "date": "1 Mayıs", "note": "Kabul edilen adaylar için enrollment decision reply form" }
+      {
+        "round": "Early Action (non-binding, kısıtlayıcı olmayan)",
+        "date": "1 Kasım (testler 30 Kasım'a kadar); kararlar Aralık ortası",
+        "note": "Yerli ve uluslararası tüm adaylara açık; single-choice/bağlayıcı değil; erken başvuruya üstünlük yok (catalog). Ancak başka bir okulun 'single-choice' erken planına erken dönemde başvuran MIT'e EA ile aynı anda başvuramıyor; başka okula bağlayıcı erken planda kabul edilirse oraya gitmek zorunda. Kararlar: kabul / ret / erteleme (ertelenenler RA'da önyargısız yeniden değerlendiriliyor)"
+      },
+      {
+        "round": "Regular Action",
+        "date": "4 Ocak (testler 31 Aralık'a kadar; İngilizce testleri Ocak oturumlarına kadar); kararlar Mart ortası",
+        "note": "Başvuru ücreti 75 USD (zorluk durumunda fee waiver); kararlar kabul / ret / bekleme listesi"
+      },
+      {
+        "round": "Mali yardım başvurusu (kabul başvurusundan ayrı)",
+        "date": "EA: 30 Kasım; RA: 15 Şubat (admissions sayfaları). SFS sayfasında EA tarihi CSS Profile/IDOC kesintisi nedeniyle 'Extended' (süre uzatıldı) olarak gösteriliyor; teklifler EA'da Ocak ortası, RA'da Mart ortası",
+        "note": "Geç başvuru cezası yok; yardım başvurusu akademik yıl bitmeden (yalnız sonbahar döneminde olacaklar için Aralık ortası) tamamlanmalı"
+      },
+      {
+        "round": "February Updates & Notes (FUN) Formu",
+        "date": "Şubat ortası",
+        "note": "Ertelenen EA, kabul edilen EA ve RA adayları için yıl ortası notlarıyla birlikte"
+      },
+      {
+        "round": "Kayıt yanıtı",
+        "date": "1 Mayıs",
+        "note": "Kabul edilen adaylar için enrollment decision reply form"
+      }
     ],
     "reference_letters_count": "2 öğretmen tavsiye mektubu zorunlu (biri matematik/fen, biri beşeri/sosyal bilimler/dil öğretmeni öneriliyor; bu kombinasyon kesin şart değil) + Secondary School Report (okul danışmanı ya da eşdeğer okul görevlisi) + isteğe bağlı danışman tavsiye mektubu, okul profili ve ek tavsiye mektubu. Tavsiyeler MIT başvuru portalı üzerinden isteniyor; geç gelen materyaller kabul ediliyor",
     "essays_or_personal_statement": "MIT formundaki ana essay'ler: ilgi alanı (açılır listeden seçim) ve ona götüren yol; beklenenin dışında yapılan farklı bir şey; kişisel/akademik deneyimlerin MIT'de çözmek istediğin sorunlara etkisi; beklenmedik bir zorluğun yönetimi (her biri yaklaşık 100-200 kelime) + açık uçlu ek bilgi kutusu + kısa yanıtlar (her biri 40-50 kelime: eğlence için yapılan şey, hayran olunan kişi, saatlerce konuşulabilecek konu, generalist/specialist) + aktiviteler (yalnız 4 etkinlik, özgeçmiş değil form)",
@@ -226,7 +256,12 @@
     "core_engineering": "Course 2 Mechanical Engineering (+2-A esnek, 2-OE Mechanical and Ocean Engineering), Course 3 Materials Science and Engineering (+3-A), Course 6-1/6-2 (Elektrik). QS by Subject 2026: Mechanical, Aeronautical, and Manufacturing Engineering #1; Materials Science #1; Electrical and Electronic Engineering #1; Engineering and Technology #1.",
     "design_3d_modeling": "Bağımsız endüstriyel ürün tasarımı lisansı yok; kapılar Course 4-B Art and Design, Course 4 Architecture (QS by Subject 2026 Architecture/Built Environment #2) ve Course 2'nin tasarım dersleri (2.007/2.008 Design and Manufacturing, 2.009 The Product Engineering Process, 2.013 Engineering Systems Design, 2.750[J] Medical Device Design). Başvuruda isteğe bağlı Maker Portfolio ve Visual Art & Architecture Portfolio çizim/tasarım pratiği/3B/maker işlerini fakülte incelemesine taşıyor.",
     "biomedical_bioeng": "'Biomedical Engineering' adlı lisans yok; karşılığı Course 20 Biological Engineering (20.109 Laboratuvar Temelleri, 20.309[J] Biyolojik Sistemler için Ölçüm ve Enstrümantasyon, 20.380 Biological Engineering Design) ve Course 2'deki 2.750[J] Medical Device Design seçeneği. QS by Subject 2026 Biological Sciences #2.",
-    "molecular_compbio": "Course 6-7 Computer Science and Molecular Biology (hesaplamalı biyoloji kesişimi) ve Course 7 Biology; ilgili ortak derece Course 5-7 Chemistry-Biology (catalog listesi). QS by Subject 2026 Biological Sciences #2, Chemistry #1."
+    "molecular_compbio": "Course 6-7 Computer Science and Molecular Biology (hesaplamalı biyoloji kesişimi) ve Course 7 Biology; ilgili ortak derece Course 5-7 Chemistry-Biology (catalog listesi). QS by Subject 2026 Biological Sciences #2, Chemistry #1.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -243,7 +278,7 @@
       "Yardım olmaksızın dört yıllık maliyet 92.760 USD/yıl bütçesiyle yaklaşık 370.000 USD mertebesinde (seyahat hariç); burs CSS Profile + IDOC belgelerine göre belirleniyor, geç başvuru teklifi geciktiriyor",
       "Zorunlu İngilizce testi yok ama resmi 'waiver' belgesi de yok; ana dili İngilizce olmayan adaylardan beş yıldan kısa süredir İngilizce kullananlara test güçlü tavsiye. İstenirse eşikler: IELTS 7.0 (önerilen 7.5), TOEFL 90 (önerilen 100; yeni ölçekte 5/5.5)"
     ],
-    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) SAT/ACT: L10-L11'de hazırlan; SAT Math 780-800 bandı hedeflenmeli (EA için testler 30 Kasım, RA için 31 Aralık; superscore var, en iyi bölüm skorları birleşiyor). (2) AP planı: MIT'de kabul için AP kotası yok; kredi açısından anlamlı olanlar Calculus BC (5 → 18.01 kredisi) ve Physics C Mechanics + E&M ikilisi (5+5 → 8.01 kredisi). L10 AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) ders yüküdür, puan değil (sınavlar Mayıs 2027); AP Chemistry puanı MIT'de kredi vermez, AP Seminar yalnızca AP Research ile birlikte 5+5 olursa toplam 9 birim seçmeli kredi verir. CS, makine, malzeme, biyomühendislik ve moleküler biyoloji yolları için ortak zemin ileri matematik + fizik; alan seçimi başvuru anında bağlayıcı değil (major 1. yılın bahar döneminde bildiriliyor), bu yüzden L11-L12'de tek alana erken kilitlenmek yerine matematik-fizik-bilgisayar-biyoloji/kimya dengesi korunmalı. (3) İngilizce: RC'de eğitim dili İngilizce olduğu için MIT'in test tavsiye grubu dışında kalınıyor; yine de güçlü bir IELTS/TOEFL skoru dosyayı zorlamaz, istenirse IELTS 7.5 veya TOEFL 100 hedefi konforlu seviye. (4) Maker/El işi/Çizim: kendi tasarlayıp yapılan projeleri süreç fotoğraflarıyla belgeleyerek L11'den itibaren isteğe bağlı Maker Portfolio (en fazla 25 medya, 2 dakika video) ve Visual Art & Architecture Portfolio (en fazla 10 görsel) hazırlanabilir - portfolyo gerçekten 'truly optional'. (5) Finans: CSS Profile (kod 3514) + IDOC belgelerini erken topla (EA 30 Kasım, RA 15 Şubat); need-blind olduğu için yardım istemek kabul şansını etkilemiyor."
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) SAT/ACT: L10-L11'de hazırlan; SAT Math 780-800 bandı hedeflenmeli (EA için testler 30 Kasım, RA için 31 Aralık; superscore var, en iyi bölüm skorları birleşiyor). (2) AP planı: MIT'de kabul için AP kotası yok; kredi açısından anlamlı olanlar Calculus BC (5 → 18.01 kredisi) ve Physics C Mechanics + E&M ikilisi (5+5 → 8.01 kredisi). L10 AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) ders yüküdür, puan değil (sınavlar Mayıs 2027); AP Chemistry puanı MIT'de kredi vermez, AP Seminar yalnızca AP Research ile birlikte 5+5 olursa toplam 9 birim seçmeli kredi verir. CS, makine, malzeme, biyomühendislik ve moleküler biyoloji yolları için ortak zemin ileri matematik + fizik; alan seçimi başvuru anında bağlayıcı değil (major 1. yılın bahar döneminde bildiriliyor), bu yüzden L11-L12'de tek alana erken kilitlenmek yerine matematik-fizik-bilgisayar-biyoloji/kimya dengesi korunmalı. (3) İngilizce: İngilizce eğitim veren özel Türk liselerinde eğitim dili İngilizce olduğu için MIT'in test tavsiye grubu dışında kalınıyor; yine de güçlü bir IELTS/TOEFL skoru dosyayı zorlamaz, istenirse IELTS 7.5 veya TOEFL 100 hedefi konforlu seviye. (4) Maker/El işi/Çizim: kendi tasarlayıp yapılan projeleri süreç fotoğraflarıyla belgeleyerek L11'den itibaren isteğe bağlı Maker Portfolio (en fazla 25 medya, 2 dakika video) ve Visual Art & Architecture Portfolio (en fazla 10 görsel) hazırlanabilir - portfolyo gerçekten 'truly optional'. (5) Finans: CSS Profile (kod 3514) + IDOC belgelerini erken topla (EA 30 Kasım, RA 15 Şubat); need-blind olduğu için yardım istemek kabul şansını etkilemiyor."
   },
   "verification_gaps": [
     "F-1/I-20 için gereken güncel mali kanıt tutarı okunamadı (iso.mit.edu HTTP 403)",

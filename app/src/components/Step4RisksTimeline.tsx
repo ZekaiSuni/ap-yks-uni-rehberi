@@ -91,7 +91,7 @@ export const Step4RisksTimeline: React.FC<Step4RisksTimelineProps> = ({
               Adım 5 — Riskler, Avantajlar, GPA/OBP Barometresi ve YKS Açık Analizi
             </h2>
             <p className="card-desc">
-              Robert Kolej’de AP dersleri dâhil hiçbir dersin özel ağırlık katsayısı yoktur (Katalog s. 6). Bu nedenle iş yükü ile <strong>{profile.gpa} ortalama / {workload.estimatedObp} OBP</strong> dengesi kritik önemdedir.
+              Örnek lise kataloğunda AP dersleri dâhil hiçbir dersin özel ağırlık katsayısı yoktur (Katalog s. 6). Bu nedenle iş yükü ile <strong>{profile.gpa} ortalama / {workload.estimatedObp} OBP</strong> dengesi kritik önemdedir.
             </p>
           </div>
         </div>

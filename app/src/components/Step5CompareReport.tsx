@@ -1,7 +1,7 @@
 import React from 'react';
 import { Columns3, Printer, Trash2, ArrowUpRight, CheckCircle2, AlertTriangle, XCircle, Star } from 'lucide-react';
 import { CoursePlan, SavedScenario, StudentProfile } from '../types/domain';
-import { RK_COURSES_BY_ID } from '../data/rkCatalog';
+import { RK_COURSES_BY_ID } from '../data/courseCatalog';
 import { validateCoursePlan } from '../engine/ruleValidator';
 import { evaluateAllPathways } from '../engine/pathwayEvaluator';
 import { analyzeWorkloadAndGpa } from '../engine/riskAndYksAnalyzer';
@@ -205,7 +205,7 @@ export const Step5CompareReport: React.FC<Step5CompareReportProps> = ({
           <div style={{ padding: 12, background: '#f6f4ef', borderRadius: 8 }}>
             <strong style={{ color: '#0e2240' }}>Özet Göstergeler</strong>
             <ul style={{ margin: '6px 0 0 18px', fontSize: 13 }}>
-              <li>RK Kural Hataları: <strong>{activeIssues.filter((i) => i.severity === 'error').length}</strong></li>
+              <li>Kural Hataları: <strong>{activeIssues.filter((i) => i.severity === 'error').length}</strong></li>
               <li>Çekirdek AP (UK/NL): <strong>L11={activeCtx.totalCoreApByL11} / L12={activeCtx.totalCoreApByL12}</strong></li>
               <li>L11 Tempo: <strong>{activeWorkload.l11Score}/20 ({activeWorkload.l11Level})</strong></li>
               <li>AP Capstone (Seminer+Araştırma): <strong>{activeCtx.hasApCapstone ? 'Evet' : 'Hayır'}</strong></li>

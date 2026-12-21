@@ -59,7 +59,7 @@ export const StepNav: React.FC<StepNavProps> = ({
             </span>
           ) : (
             <span className="kpi-pill open" style={{ cursor: 'pointer' }} onClick={() => onSelectStep(3)}>
-              <CheckCircle2 size={13} /> RK Kurallarına Uygun
+              <CheckCircle2 size={13} /> Kurallara Uygun
             </span>
           )}
 

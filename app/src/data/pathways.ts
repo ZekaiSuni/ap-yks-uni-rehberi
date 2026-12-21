@@ -183,14 +183,14 @@ export const PATHWAYS: PathwayDefinition[] = [
       'Industrial Eng. (Piacenza, 25 Non-EU) & Process Eng. (Cremona, 25 Non-EU)',
       'Interaction Design (İng. — Lecco, 10 Non-EU; TOLD-EN) & Architectural Design ENG',
     ],
-    requiredExams: ['TOL / TOLC-I / CEnT-S / SAT (≥30/100; erken kayıt 75/100)', 'Interaction Design: TOLD-EN (Mart–Mayıs)', 'İngilizce (RK İng. lise belgesi geçerli!)'],
+    requiredExams: ['TOL / TOLC-I / CEnT-S / SAT (≥30/100; erken kayıt 75/100)', 'Interaction Design: TOLD-EN (Mart–Mayıs)', 'İngilizce (İngilizce eğitim veren özel Türk lisesi İng. lise belgesi geçerli!)'],
     deadlineNote: 'L12 Mart–Mayıs (Test) • 3 Haz SAT • DSU ~5 Ağu',
     sourceNote: 'Resmi 2027/28 Mühendislik & Tasarım Çağrıları Doğrulandı (polimi.it, 16.12.2026 — QS #98 / 2027 #87).',
     evaluate: (profile, _plan, ctx) => {
       const courseMatches: CourseMatchPill[] = [
         { label: 'L11 İleri Matematik (SAT/TOL)', met: ctx.hasApCalcAbOrBcByL11 || ctx.hasApCalcBcByL12, required: true },
         { label: 'L11/L12 Fizik (TOL/CEnT-S)', met: ctx.hasAnyPhysicsL11L12, required: true },
-        { label: 'İngilizce Lise Belgesi (RK ✓)', met: true, required: false },
+        { label: 'İngilizce Lise Belgesi (İngilizce eğitim veren özel Türk lisesi ✓)', met: true, required: false },
       ];
       if (profile.regionPriorities.EU === 'excluded') {
         return { status: 'eliminated', headline: 'Kıta Avrupası kapsam dışı bırakıldı', courseMatches, reasons: ['Adım 2’de Avrupa kapsam dışı seçildi.'], advantages: [], risks: [], bridgeActions: [], eliminatedAtStep: 2 };
@@ -208,10 +208,10 @@ export const PATHWAYS: PathwayDefinition[] = [
       }
       return {
         status: 'open',
-        headline: 'Tam Açık — QS #98 (2027 #87), DSU €5.8k–€8.2k & RK İngilizce Muafiyeti ✓',
+        headline: 'Tam Açık — QS #98 (2027 #87), DSU €5.8k–€8.2k & İngilizce lise eğitimi Muafiyeti ✓',
         courseMatches,
         reasons: ['12 yıllık Türk diploması + SAT / CEnT-S / TOL (≥30/100) ile kabul test temellidir; mülakat ve portfolyo şartı yoktur.'],
-        advantages: ['QS Subject 2026: Design #7, Architecture #6, Mechanical #14, Engineering #20.', 'ISEEU Parificato ile €157–€3.943 harç + DSU bursu (€5.857–€8.248); İngilizce öğretim yapan RK diploması dil şartını karşılar!'],
+        advantages: ['QS Subject 2026: Design #7, Architecture #6, Mechanical #14, Engineering #20.', 'ISEEU Parificato ile €157–€3.943 harç + DSU bursu (€5.857–€8.248); İngilizce öğretim yapan İngilizce eğitim veren özel Türk lisesi diploması dil şartını karşılar!'],
         risks: ['CS, Mechanical, Biomedical ve Product Design lisansları YALNIZ İtalyanca (kayıt öncesi B2); İngilizce programlarda da mezuniyet öncesi İtalyanca B2 (OFA) gerekir; YKS şartı International Office’ten yazılı teyit edilmeli.'],
         bridgeActions: ['L11/L12’de yüksek SAT (1400+) veya CEnT-S alıp Engineering Science (35 Non-EU) / Interaction Design (TOLD-EN) sıralamasına girin; DSU için ISEEU belgelerini ilkbaharda hazırlayın.'],
       };
@@ -240,7 +240,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'CEnT-S (@CASA dahil; Bioinformatics için tek yol!) veya SAT (ACSAI >960, kod 9038)',
       'YKS (TYT + AYT ≥ 0,5) + e-Devlet/ÖSYM Doğrulama + ARDI (KESİN ŞART!)',
-      'MoveIN Önseçim (GPA ≥75; son tarih ~15 Mayıs) + IELTS 5.5 / TOEFL 72–80 (RK muafiyeti yok)',
+      'MoveIN Önseçim (GPA ≥75; son tarih ~15 Mayıs) + IELTS 5.5 / TOEFL 72–80 (İngilizce lise muafiyeti yok)',
     ],
     deadlineNote: 'MoveIN ~15 May • Test ~18 Haz • Universitaly 30 Haz • DiSCo ~22 Tem',
     sourceNote: 'Resmi 2026/27 Çağrıları & 2027/28 MoveIN Doğrulandı (uniroma1.it, 17.12.2026 — QS #128).',
@@ -354,7 +354,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'YALNIZ CEnT-S (SAT KABUL EDİLMİYOR!) — Info Eng: ≥38 + Mat ≥7 | Bio: ≥18',
       'YKS (TYT + AYT) Geçiş Belgesi (2027/28 Ülke Belgesinde Kesin Şart!)',
-      'IELTS 6.0 / TOEFL iBT 80 (RK muafiyeti yok)',
+      'IELTS 6.0 / TOEFL iBT 80 (İngilizce lise muafiyeti yok)',
     ],
     deadlineNote: '2027/28: 1. Çağrı Eyl–Kas (Excellence!) • Info Eng Non-EU: 7 Oca–7 Mar',
     sourceNote: 'Resmi 2027/28 Apply & 2026/27 Çağrıları Doğrulandı (unipd.it, 17.12.2026 — QS #233).',
@@ -404,7 +404,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       '2027/28: CISIA TOLC@UNI / CEnT@UNI (Yüz Yüze — Uzaktan Kabul Edilmiyor!)',
       '2026/27 Ref: TIL-I (≥30, Garanti 60/100) veya SAT (Her İki Bölüm ≥650)',
-      'YKS Geçme Belgesi (3 Çağrıda Açıkça Zorunlu!) + IELTS ≥ 5.5 (RK Muafiyeti Yok!)',
+      'YKS Geçme Belgesi (3 Çağrıda Açıkça Zorunlu!) + IELTS ≥ 5.5 (İngilizce eğitim veren özel Türk lisesi Muafiyeti Yok!)',
     ],
     deadlineNote: 'L12 Şubat – 22 Mayıs (Non-EU Dil & Test) • EDISU: Tem–Eyl',
     sourceNote: 'Resmi 2026/27 Çağrıları & Harç Yönetmeliği (701/2026) Doğrulandı (polito.it, 16.12.2026 — 2027/28 CISIA geçişi).',
@@ -429,7 +429,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         courseMatches,
         reasons: ['Computer (85), Mechanical (110) ve Electronic & Comm (80) gibi çok geniş İngilizce Non-EU kontenjanlarıyla öne çıkar; mülakat/portfolyo/essay yoktur.'],
         advantages: ['QS 2027 #206, Engineering #53, Mechanical #30, EE #46!', 'Türkiye vatandaşlarına sabit €1.709 + €161/yıl harç; EDISU bursuyla (ISEE ≤ €26.306) €0 harç + €3.800–€7.983/yıl destek.'],
-        risks: ['2027/28’den itibaren TIL yerine yüz yüze CISIA (TOLC@UNI/CEnT@UNI) testine geçiliyor (uzaktan kabul edilmiyor); Biomedical, Aerospace, Materials ve Design yalnız İtalyanca; IELTS 5.5 şart (RK muafiyeti yok); YKS belgesi zorunlu!'],
+        risks: ['2027/28’den itibaren TIL yerine yüz yüze CISIA (TOLC@UNI/CEnT@UNI) testine geçiliyor (uzaktan kabul edilmiyor); Biomedical, Aerospace, Materials ve Design yalnız İtalyanca; IELTS 5.5 şart (İngilizce lise muafiyeti yok); YKS belgesi zorunlu!'],
         bridgeActions: ['2027/28 CISIA çağrısını ve SAT geçerliliğini yakından izleyin; IELTS 5.5+ ve YKS belgesini hazır tutun; EDISU için konsüler gelir belgelerini erken hazırlayın.'],
       };
     },
@@ -523,7 +523,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'Anabin UEQ: YKS 4 Yıllık Yerleşme + VPD (AP Kabul Edilen Testlerde YOK!)',
       'Aptitude Track: SAT (~1400+ / %95 Persentil) / ACT / TestAS + Video Mülakat VEYA Olympiad Track',
-      'İngilizce Testi (IELTS / TOEFL / Cambridge / PTE — RC Muafiyeti YOK!) + Sperrkonto €992/ay',
+      'İngilizce Testi (IELTS / TOEFL / Cambridge / PTE — İngilizce eğitim veren özel Türk lisesi Muafiyeti YOK!) + Sperrkonto €992/ay',
     ],
     deadlineNote: 'Erken Kabul: 15 Ocak / 15 Nisan • Ana Son Tarih: 15 Temmuz (SIC Portal)',
     sourceNote: 'Resmi 2026/27 Program, SIC FAQ & SS 2027 Dönem Ücreti Doğrulandı (uni-saarland.de, 17.12.2026).',
@@ -553,7 +553,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         courseMatches,
         reasons: ['Almanca şartı olmadan %100 İngilizce CS ve Cybersecurity lisansı + €0 öğrenim harcı (Non-EU farkı yok!).', 'Aptitude (SAT/TestAS/ACT + video mülakat) veya Olympiad track’ten biri seçilebilir (başvuru sonrası değiştirilemez).'],
         advantages: ['€0 harç + €412,30/dönem (Deutschlandticket dahil) + Saarbrücken düşük yurt maliyeti (€280–€380/ay)!', 'DFKI, Max Planck Enstitüleri ve CISPA aynı kampüste; 15 Ocak ve 15 Nisan erken kabul ara tarihleri; uyruktan bağımsız €300/ay Deutschlandstipendium (1–30 Haz).'],
-        risks: ['Koltuklar sıralamayla doluyor ve rekabet çok yüksek (geçmiş başarılı profiller SAT 1400+ / %95 persentil); RC Türk diploması İngilizce muafiyetine girmiyor (IELTS/TOEFL şart); AP puanları kullanılmıyor; Bioinformatics bile pratikte Almanca DSH-2 ister.'],
+        risks: ['Koltuklar sıralamayla doluyor ve rekabet çok yüksek (geçmiş başarılı profiller SAT 1400+ / %95 persentil); İngilizce eğitim veren özel Türk lisesi diploması İngilizce muafiyetine girmiyor (IELTS/TOEFL şart); AP puanları kullanılmıyor; Bioinformatics bile pratikte Almanca DSH-2 ister.'],
         bridgeActions: ['L11’de yüksek SAT (1400+) veya TestAS + IELTS/TOEFL sertifikasını tamamlayın; L12’de YKS yerleşmesiyle SIC portalından (mümkünse erken değerlendirme pencereleriyle) başvurun.'],
       };
     },
@@ -601,7 +601,7 @@ export const PATHWAYS: PathwayDefinition[] = [
           status: 'conditional',
           headline: 'Şartlı — Anabin HZB İçin YKS 4 Yıllık Yerleşme Belgesi Gerekir',
           courseMatches,
-          reasons: ['RWTH doğrudan girişinde Lise Diploması + YKS yerleşme sonucu ve ≤ 2.5 çevrilmiş HZB ortalaması (daha kötüyse TestAS) aranır; AP’ler RC Türk diplomasında YKS yerine geçmez.'],
+          reasons: ['RWTH doğrudan girişinde Lise Diploması + YKS yerleşme sonucu ve ≤ 2.5 çevrilmiş HZB ortalaması (daha kötüyse TestAS) aranır; AP’ler İngilizce eğitim veren özel Türk lisesi diplomasında YKS yerine geçmez.'],
           advantages: ['Non-EU ek harç YOK (€0 öğrenim harcı) + QS Mechanical #25; uni-assist ücreti olmadan doğrudan RWTHonline başvuru!'],
           risks: ['YKS yerleşme belgesi olmadan doğrudan lisans kabulü yok; lisanslar Almanca/karma olduğundan C1 Almanca gerekir.'],
           bridgeActions: ['L12’de YKS Sayısal yerleşme belgesi alın veya lisans sonrası %100 İngilizce RWTH M.Sc. (Data Science, Biomedical Systems) köprüsünü hedefleyin.'],
@@ -642,7 +642,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'Türkiye: Lise Diploması + ÖSYM/YKS Yerleşme Belgesi (AP YKS yerine GEÇMİYOR)',
       'CBS MEI İçin Zorunlu Test: SAT ≥ 1200 / ACT ≥ 24 / TestAS ≥ 75 + 1 Yıl Lise Mat & Fizik',
-      'CBS İngilizce Muafiyeti: Son 2 Yıl İngilizce Eğitim + Declaration (RC’ye Uygun!)',
+      'CBS İngilizce Muafiyeti: Son 2 Yıl İngilizce Eğitim + Declaration (İngilizce eğitim veren özel Türk liselerine Uygun!)',
     ],
     deadlineNote: 'CBS MEI (İngilizce): 30 Nisan • Düzenli Almanca Lisans (Non-EU): 15 Temmuz',
     sourceNote: 'Resmi 2026/27 & WS 2027/28 KIT/CBS Sayfaları Doğrulandı (kit.edu, 17.12.2026 — QS #110).',
@@ -650,7 +650,7 @@ export const PATHWAYS: PathwayDefinition[] = [
       const courseMatches: CourseMatchPill[] = [
         { label: 'Lise Diploması + YKS/ÖSYM', met: profile.regionPriorities.TR !== 'excluded', required: true },
         { label: 'Matematik + 1 Yıl Lise Fizik (CBS)', met: ctx.hasApCalcAbOrBcByL11 && ctx.hasAnyPhysicsL11L12, required: true },
-        { label: 'RC İngilizce Muafiyeti (CBS Declaration)', met: true, required: true },
+        { label: 'İngilizce lise eğitimi Muafiyeti (CBS Declaration)', met: true, required: true },
       ];
       if (profile.regionPriorities.EU === 'excluded') {
         return { status: 'eliminated', headline: 'Kıta Avrupası kapsam dışı bırakıldı', courseMatches, reasons: ['Adım 2’de Avrupa kapsam dışı.'], advantages: [], risks: [], bridgeActions: [], eliminatedAtStep: 2 };
@@ -661,7 +661,7 @@ export const PATHWAYS: PathwayDefinition[] = [
           headline: 'Şartlı — Türkiye YKS Yerleşmesi & Lise Fizik Şartı Kontrol Edilmeli',
           courseMatches,
           reasons: ['CBS MEI Türkiye satırında "Turkish Lise Diplomasi + ÖSYM/YKS" ister ve 1 yıl lise Fizik + Matematik şartı koyar (AP puanları SAT/ACT/TestAS yerine sayılmaz).'],
-          advantages: ['Robert Kolej son 2 yıl İngilizce öğretim Declaration formuyla CBS İngilizce test muafiyetine uygundur.'],
+          advantages: ['İngilizce eğitim veren özel Türk lisesi son 2 yıl İngilizce öğretim Declaration formuyla CBS İngilizce test muafiyetine uygundur.'],
           risks: ['YKS belgesi olmadan CBS veya düzenli KIT programlarına doğrudan kabul alınmaz.'],
           bridgeActions: ['L11/L12 Fizik dersini koruyun, SAT ≥ 1200 veya TestAS ≥ 75 ve YKS yerleşmesiyle başvurun.'],
         };
@@ -671,10 +671,10 @@ export const PATHWAYS: PathwayDefinition[] = [
         status: lowBudgetOnly ? 'conditional' : 'open',
         headline: lowBudgetOnly
           ? 'Bütçe Ayrımı — CBS İngilizce Paket Pahalı (~€72.7k/6 Dönem); Düzenli Almanca €1.500/Dönem'
-          : 'Tam Açık — CBS İngilizce Mechanical Eng. (RC Dil Muafiyetli, SAT ≥ 1200)',
+          : 'Tam Açık — CBS İngilizce Mechanical Eng. (İngilizce eğitim veren özel Türk lisesi Dil Muafiyetli, SAT ≥ 1200)',
         courseMatches,
         reasons: ['KIT’in tek İngilizce B.Sc. programı Carl Benz School Mechanical Engineering International (CBS)’dır; Informatics/Biomedical Eng./Biology lisansları Almancadır.'],
-        advantages: ['CBS’te son 2 yıl İngilizce eğitimle TOEFL/IELTS muafiyeti (RC’ye uygun!), 30 Nisan WS 2027/28 açık son tarihi ve dönem 1–4 ücrete konaklama dahil!', 'Düzenli KIT programları yalnız Baden-Württemberg €1.500/dönem harcındadır; İngilizce M.Sc. (Biomedical Eng., CS, Mechatronics) köprüsü güçlüdür.'],
+        advantages: ['CBS’te son 2 yıl İngilizce eğitimle TOEFL/IELTS muafiyeti (İngilizce eğitim veren özel Türk liselerine uygun!), 30 Nisan WS 2027/28 açık son tarihi ve dönem 1–4 ücrete konaklama dahil!', 'Düzenli KIT programları yalnız Baden-Württemberg €1.500/dönem harcındadır; İngilizce M.Sc. (Biomedical Eng., CS, Mechatronics) köprüsü güçlüdür.'],
         risks: ['CBS toplam maliyeti 6 dönem için ~€72.700 mertebesindedir (≤ €7.000/yıl bütçesini aşar); düzenli €1.500/dönem programlar ise Almanca C1 ister.'],
         bridgeActions: ['Düşük harç önceliğinde KIT’i lisans sonrası İngilizce M.Sc. adayı olarak tutun; CBS düşünülürse L11’de SAT ≥ 1200 alın ve 30 Nisan’a kadar başvurun.'],
       };
@@ -725,7 +725,7 @@ export const PATHWAYS: PathwayDefinition[] = [
             'Ayrıca Türkiye rotasında sınavlı adaylar bir yıl kaybeder (örn. Mart 2027 başvurusu → Eylül 2028 giriş); AP puanları Türkiye rotasında kullanılmaz (ABD diplomasında bile sınavı kaldırmaz).',
           ],
           advantages: ['QS Dünya #7 (Kıta Avrupası #1)!', 'M.Sc. programlarının çoğu İngilizce ve ESOP tam bursu HS27’den itibaren dönemlik CHF 13.500 + harç muafiyeti sağlıyor!'],
-          risks: ['HS 2025 üç katı harç (Grup 2: CHF 4.380/yıl) + Zürih toplam yaşam/eğitim ~CHF 28.100/yıl; RC diplomasının Anadolu/Fen Lisesi kategorisi teyit edilmeli.'],
+          risks: ['HS 2025 üç katı harç (Grup 2: CHF 4.380/yıl) + Zürih toplam yaşam/eğitim ~CHF 28.100/yıl; İngilizce eğitim veren özel Türk lisesi diplomasının Anadolu/Fen Lisesi kategorisi teyit edilmeli.'],
           bridgeActions: ['İki aşamalı strateji: İTÜ/ODTÜ/Boğaziçi/Koç/Sabancı veya PoliMi/Saarland’da güçlü lisans ortalaması yapıp İngilizce M.Sc. + ESOP bursu için ETH Zürich’e başvurun.'],
           eliminatedAtStep: 1,
         };
@@ -797,8 +797,8 @@ export const PATHWAYS: PathwayDefinition[] = [
         courseMatches,
         reasons: ['~%yüksek not ortalaması ortalama EPFL CMS %80 genel/Mat/Fizik eşiğini fazlasıyla karşılıyor; YKS ve AP şartı aranmıyor.'],
         advantages: ['QS #22; CMS’i başarıyla bitirenler 3.000 kişilik 1. sınıf kontenjan kısıtına rağmen doğrudan lisansa geçiş garantisi alır!'],
-        risks: ['RC transkriptinde 7 zorunlu ders grubunun (tarih/coğrafya/ekonomi, 2. modern dil vb.) ve Mat/Fizik en yüksek seviyenin belgelenmesi gerekir; dönemlik CHF 2.240 harç + ~CHF 29.000/yıl yaşam.'],
-        bridgeActions: ['DELF B2/DALF C1 sertifikasını 30 Nisan öncesi tamamlayın ve 7 ders grubu transkript uygunluğunu RK yönetimiyle kontrol edin.'],
+        risks: ['İngilizce eğitim veren özel Türk lisesi transkriptinde 7 zorunlu ders grubunun (tarih/coğrafya/ekonomi, 2. modern dil vb.) ve Mat/Fizik en yüksek seviyenin belgelenmesi gerekir; dönemlik CHF 2.240 harç + ~CHF 29.000/yıl yaşam.'],
+        bridgeActions: ['DELF B2/DALF C1 sertifikasını 30 Nisan öncesi tamamlayın ve 7 ders grubu transkript uygunluğunu İngilizce eğitim veren özel Türk lisesi yönetimiyle kontrol edin.'],
       };
     },
   },
@@ -825,7 +825,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'TR Lise Diploması VWO Denk DEĞİL! Resmi TR Yolu: Akredite Üni 1. Yıl (60 ECTS) + GPA ≥%75 (TR İçin 4-AP Yolu Sunulmuyor!)',
       'Zorunlu Dersler: Mat B + Fizik + Kimya + Biyoloji + Zorunlu Matching (YKS İstenmiyor)',
-      'IELTS 6.5 / TOEFL iBT 90 (yeni ölçek 5; RK muafiyeti yok)',
+      'IELTS 6.5 / TOEFL iBT 90 (yeni ölçek 5; İngilizce lise muafiyeti yok)',
     ],
     deadlineNote: '1 Nisan / NF Programları 15 Ocak • Ödeme: 1 Temmuz',
     sourceNote: 'Resmi 2026/27 & 2027/28 Ülke Listesi ve Harç Tablosu Doğrulandı (tudelft.nl, 17.12.2026 — QS #47).',
@@ -849,7 +849,7 @@ export const PATHWAYS: PathwayDefinition[] = [
             'Üstelik TU Delft Türkiye sayfası Türk Lise Diploması + 4 AP yolunu sunmuyor (AP yolu yalnız ABD lise diplomasına); Türkiye’den 60 ECTS üniversite 1. yılı (GPA ≥%75) şart!',
           ],
           advantages: ['QS #47 (Hollanda #1); TU Delft + Erasmus MC ortak Nanobiology programı ve M.Sc. aşamasında ~€60.000 Justus van Effen tam bursu.'],
-          risks: ['RK Türk MEB diplomasıyla liseden doğrudan geçiş Delft resmi tablosunda görünmüyor (TU/e ve Twente ise 4 AP ile açık!).'],
+          risks: ['İngilizce eğitim veren özel Türk lisesi Türk MEB diplomasıyla liseden doğrudan geçiş Delft resmi tablosunda görünmüyor (TU/e ve Twente ise 4 AP ile açık!).'],
           bridgeActions: ['Hollanda’da liseden doğrudan 4 AP ile giriş için TU/e veya Twente’yi; Delft için ise 1 yıl TR üniversitesi (60 ECTS, ≥%75) veya İngilizce M.Sc. köprüsünü değerlendirin.'],
           eliminatedAtStep: 1,
         };
@@ -857,7 +857,7 @@ export const PATHWAYS: PathwayDefinition[] = [
       return {
         status: 'conditional',
         headline: isEu
-          ? 'Şartlı (AB Harç €2.771 Ama RK Türk Diploması İçin 60 ECTS Üni 1. Yıl Şart!)'
+          ? 'Şartlı (AB Harç €2.771 Ama İngilizce eğitim veren özel Türk lisesi Türk Diploması İçin 60 ECTS Üni 1. Yıl Şart!)'
           : 'Şartlı — TR Diploması + 4 AP Sunulmuyor (60 ECTS + €20.563/yıl, Burs Yok)',
         courseMatches,
         reasons: [
@@ -892,7 +892,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'TR Lise Diploması VWO Denk DEĞİL → Akredite Üni 1. Yıl (60 ECTS) + GPA ≥%75 (TR’ye AP Yolu Yok!)',
       '15 Ocak Numerus Fixus (Studielink + Osiaan) + Online Matching & Seçim Testi (Şub–Mar)',
-      'IELTS 6.5 / TOEFL iBT 90 (RK muafiyeti yok)',
+      'IELTS 6.5 / TOEFL iBT 90 (İngilizce lise muafiyeti yok)',
     ],
     deadlineNote: 'L12 15 Ocak (Kesin NF!) • Sıralama: 15 Nisan • Ödeme: 1 Tem',
     sourceNote: 'Resmi 2026/27 & 2027/28 Ülke Listesi, NF & Harç Tablosu Doğrulandı (tudelft.nl, 17.12.2026 — QS #47).',
@@ -924,7 +924,7 @@ export const PATHWAYS: PathwayDefinition[] = [
       return {
         status: 'conditional',
         headline: isEu
-          ? 'Şartlı (AB Harç €2.771 Ama RK Türk Diploması İçin 60 ECTS Üni 1. Yıl Şart!)'
+          ? 'Şartlı (AB Harç €2.771 Ama İngilizce eğitim veren özel Türk lisesi Türk Diploması İçin 60 ECTS Üni 1. Yıl Şart!)'
           : 'Şartlı — TR Diploması İçin 60 ECTS (GPA ≥%75) + €20.563/yıl & 15 Ocak NF',
         courseMatches,
         reasons: ['TU Delft Türkiye sayfası Türk Lise Diploması + 4 AP yolunu sunmuyor; 60 ECTS 1. yıl üniversite + %75 GPA şartı nedeniyle liseden doğrudan geçiş kapalıdır.'],
@@ -957,7 +957,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'TR Sayfası Resmen Kabul Ediyor: Lise Diploması + Min. 4 AP (≥3; Calc AB/BC + Prog. Zorunluları; Seminar/Research/Art HARİÇ!)',
       'YKS İstenmiyor • NF (CSE, Mech, Chemical EN): 15 Ocak + Mart Online Testi | ID/EE: 1 Mayıs',
-      'IELTS 6.5 (bölüm ≥6.0) / TOEFL 90 (yeni ölçek 4.5) — RK Muafiyeti Yok',
+      'IELTS 6.5 (bölüm ≥6.0) / TOEFL 90 (yeni ölçek 4.5) — İngilizce eğitim veren özel Türk lisesi Muafiyeti Yok',
     ],
     deadlineNote: 'NF (CSE/Mech/Chem): 15 Ocak • Normal (ID/EE): 1 Mayıs • Garanti Ödeme: Mayıs',
     sourceNote: 'Resmi 2027/28 Türkiye Sayfası (10.09.2026) & Harç Duyurusu Doğrulandı (tue.nl, 17.12.2026 — QS #140).',
@@ -1035,7 +1035,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'UT AP Sayfası TR’yi Açıkça Kapsar: Türk Diploması + Min. 4 AP (3/4/5) — Teknik Programlarda YALNIZ AP Calc BC (AB YETMEZ!)',
       'YKS İstenmiyor • İng. Teknik Programlarda 15 Ocak NF YOK (1 Mayıs + Zorunlu Matching!)',
-      'IELTS 6.0 (bölüm ≥5.5 — 3TU En Düşük Dil Eşiği!) / TOEFL 90 — RK Muafiyeti Yok',
+      'IELTS 6.0 (bölüm ≥5.5 — 3TU En Düşük Dil Eşiği!) / TOEFL 90 — İngilizce eğitim veren özel Türk lisesi Muafiyeti Yok',
     ],
     deadlineNote: 'Non-EEA İng. Teknik Programlar: 1 Mayıs (Zorunlu Matching!) • TechMed NL NF: 15 Oca',
     sourceNote: 'Resmi 2026/27 & 2027/28 AP, Harç & Konut Sayfaları Doğrulandı (utwente.nl, 17.12.2026 — QS #203).',
@@ -1122,7 +1122,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'YKS & AP Kotası YOK (Holistik: Transkript + 2 Referans [1’i Matematik Öğretmeni] + Motivasyon)',
       '50 dk Online İngilizce Mülakat (30 dk Lise Matematiği + 20 dk Bilimsel Kültür/Motivasyon)',
-      'IELTS 6.5 (≥6.0) / TOEFL 90 (RK muafiyeti komite onayına bağlı — sertifika güvenli!)',
+      'IELTS 6.5 (≥6.0) / TOEFL 90 (İngilizce lise muafiyeti komite onayına bağlı — sertifika güvenli!)',
     ],
     deadlineNote: '3 Tur: 17 Eyl–20 Eki • 21 Eki–8 Oca • 8 Oca–8 Şub (Yılda Tek Başvuru!)',
     sourceNote: 'Resmi 2026/27 & 2027 Giriş Kabul, Mülakat ve Harç Sayfaları Doğrulandı (polytechnique.edu, 17.12.2026 — QS #41).',
@@ -1181,7 +1181,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'TR Şartı: Lise Diploması + YKS Sonuç Belgesi (AP’ler YKS veya Mat Testi Yerine GEÇMİYOR!)',
       'Zorunlu Mat Testi: SAT Math ≥730 / ACT 32 / OMPT-D ≥%60 (2027/28 geçişinde OMPT-G ≥%60 güncellemesi teyit edilmeli!)',
-      '2027/28 YENİ Son Tarih: 15 Ocak 2027 (Eski 1 Mart Kalktı!) • TOEFL 85 / IELTS 6.5 (RK Muafiyeti Yok)',
+      '2027/28 YENİ Son Tarih: 15 Ocak 2027 (Eski 1 Mart Kalktı!) • TOEFL 85 / IELTS 6.5 (İngilizce eğitim veren özel Türk lisesi Muafiyeti Yok)',
     ],
     deadlineNote: '2027/28 Non-EEA: 15 Ocak (Kesin!) • Tanıtım Kursu: Dönemden 3 Hafta Önce',
     sourceNote: 'Resmi 2026/27 & 2027/28 Kabul, Blocked Account & OMPT-D/G Takip Notu Doğrulandı (kuleuven.be, 17.12.2026 — QS #60).',
@@ -1241,7 +1241,7 @@ export const PATHWAYS: PathwayDefinition[] = [
           ? 'Tam Açık (AB Harcı €1.181/yıl — QS #60 & IMEC Ekosistemi!)'
           : 'Açık — QS #60 Group T (15 Ocak + SAT Math/OMPT + YKS Sonucu Şart)',
         courseMatches,
-        reasons: ['Group T için AP Calculus/AP Kimya zorunlu değildir; RK Matematik+Fen altyapısı, YKS sonuç belgesi ve SAT Math ≥730 / ACT 32 / OMPT-D (veya 2027/28 OMPT-G) ile başvurulur.'],
+        reasons: ['Group T için AP Calculus/AP Kimya zorunlu değildir; İngilizce eğitim veren özel Türk lisesi Matematik+Fen altyapısı, YKS sonuç belgesi ve SAT Math ≥730 / ACT 32 / OMPT-D (veya 2027/28 OMPT-G) ile başvurulur.'],
         advantages: ['QS #60, IMEC Ar-Ge ekosistemi, Hollanda’ya kıyasla yarı yarıya harç bandı, Leuven öğrenci odaları €375–€550/ay.'],
         risks: ['2027/28 non-EEA son tarihi 15 Ocak’a çekildi (eski 1 Mart geçersiz!); Group T’de AP Calculus sayılmıyor (OMPT-D → 2027/28 OMPT-G geçişi kontrol edilmeli); burs yok; blocked account €13.300/yıl; Informatica/Bioscience Hollandaca.'],
         bridgeActions: ['SAT Math ≥730 / OMPT-D (güncel OMPT-G kontrolüyle) ve TOEFL 85/IELTS 6.5 belgelerini 15 Ocak öncesi hazır edin; L12 YKS sonuç belgesini dosyaya ekleyin.'],
@@ -1271,7 +1271,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'Yol 1 — Early Admission (5 Eki–2 Nis Rolling, %8 Kontenjan): %90 Lise Not Ortalaması + %10 Liyakat! (YKS/PCE/AP Yok!)',
       'Yol 2 — UNED PCE (Min. 3 İspanyolca PCE Sınavı + Madrid Ön Kayıt) • Homologación Zorunlu!',
-      'Düşük Dil Eşiği: IELTS 5.5 / TOEFL 72 (veya UC3M Seviye Testi — RK Muafiyeti Teyide Bağlı)',
+      'Düşük Dil Eşiği: IELTS 5.5 / TOEFL 72 (veya UC3M Seviye Testi — İngilizce eğitim veren özel Türk lisesi Muafiyeti Teyide Bağlı)',
     ],
     deadlineNote: 'Early Admission: 5 Eki – 2 Nis (Rolling!) • Madrid Ön Kayıt: Haz–6 Tem',
     sourceNote: 'Resmi 2026/27 Non-EU Harç Tablosu & Early Admission Doğrulandı (uc3m.es, 17.12.2026 — QS CS #194).',
@@ -1302,7 +1302,7 @@ export const PATHWAYS: PathwayDefinition[] = [
           ? 'Tam Açık (AB Harcı ~€1.166/yıl + %100 İngilizce Robotics/Aero/Biomed!)'
           : 'Tam Açık — yüksek not ortalaması GPA ile Early Admission (%90 Not Ağırlığı) + €7.7k–€8.2k Harç!',
         courseMatches,
-        reasons: ['Early Admission yolunda %90 lise not ortalaması ağırlığı, yüksek not ortalaması ortalamalı RK profilini İspanyolca PCE sınavına girmeden çok avantajlı konuma taşır.'],
+        reasons: ['Early Admission yolunda %90 lise not ortalaması ağırlığı, yüksek not ortalaması ortalamalı İngilizce eğitim veren özel Türk lisesi profilini İspanyolca PCE sınavına girmeden çok avantajlı konuma taşır.'],
         advantages: [
           '%100 İngilizce Robotics, Aerospace, Biomedical Engineering ve 2028 yeni Biomedical Sciences (MolBio+Biyoinformatik)!',
           'Non-EU harcı Hollanda/Fransa’nın yarısından az (€7.714 / €8.186); Leganés/Getafe odaları €250–€500/ay; IELTS 5.5 düşük dil eşiği.',
@@ -1404,7 +1404,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'Seçim YALNIZ Lise GPA’sı (%10 Kabul Oranı! Essay/Referans/SAT/AP Etkisiz — YKS İstenmiyor)',
       'KRİTİK: 1. Tur (15 Ocak) Tahmini Not/Şartlı Kabul YOK — Tamamlanmış Lise Diploması Şart (Non-EU’da Mezuniyet Sonrası Tur)!',
-      'Math 4 + Physics 2 Eşdeğerliği (UHR) + IELTS 6.5 (5.5) / TOEFL 90 (RK Muafiyeti Yok)',
+      'Math 4 + Physics 2 Eşdeğerliği (UHR) + IELTS 6.5 (5.5) / TOEFL 90 (İngilizce eğitim veren özel Türk lisesi Muafiyeti Yok)',
     ],
     deadlineNote: 'Tur 1 (Non-EU): 16 Eki–15 Oca (Belgeler 1 Şub — Tam Diploma!) • Ödeme: 31 May',
     sourceNote: 'Resmi 2026/27 & 2027/28 Kabul, Harç ve UA Türkiye Talimatı Doğrulandı (kth.se, 17.12.2026 — QS #78).',
@@ -1428,7 +1428,7 @@ export const PATHWAYS: PathwayDefinition[] = [
             'Üstelik Non-EU için önerilen 15 Ocak Tur 1’de şartlı kabul/tahmini not yok — son sınıf öğrencisi başvuramadığından mezuniyet sonrası 1 yıl bekleniyor!',
           ],
           advantages: ['QS #78 (İsveç #2); yüksek not ortalaması GPA ile yalnız not bazlı seçimde çok rekabetçi; ücret ödeyene 1. yıl garantili konaklama + FAS+ sigorta.'],
-          risks: ['%10 kabul oranı; Mechanical/Industrial Design/Medical Eng. yalnız İsveççe; IELTS 6.5 şart (RK muafiyeti yok).'],
+          risks: ['%10 kabul oranı; Mechanical/Industrial Design/Medical Eng. yalnız İsveççe; IELTS 6.5 şart (İngilizce lise muafiyeti yok).'],
           bridgeActions: ['KTH’yi lisansta ara yıl + bütçe yerine, %100 İngilizce 50+ M.Sc. programı (+ KTH/SI bursları) için hedefleyin.'],
           eliminatedAtStep: 1,
         };
@@ -1470,7 +1470,7 @@ export const PATHWAYS: PathwayDefinition[] = [
       'M.Sc. Biomedicine / Biostatistics & Data Science / Toxicology (+ Swedish Institute & KI Master Bursları!)',
     ],
     requiredExams: [
-      'Özel Ders Şartları: Biology 2 + Chemistry 2 + Mathematics 4 (UHR) + English 6 (IELTS 6.5/5.5 — RK Muafiyeti Yok!)',
+      'Özel Ders Şartları: Biology 2 + Chemistry 2 + Mathematics 4 (UHR) + English 6 (IELTS 6.5/5.5 — İngilizce eğitim veren özel Türk lisesi Muafiyeti Yok!)',
       'Seçim 1. Turda YALNIZ Lise Notları (Essay/Referans/YKS Yok) — Tamamlanmış Lise Diploması Şart!',
       'L9 Biyoloji Açığını Kapatmak İçin L11/L12 Biyoloji veya AP Biology Şiddetle Önerilir!',
     ],
@@ -1576,7 +1576,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         courseMatches,
         reasons: [`L12 sonu ${ctx.totalCoreApByL12} çekirdek AP + AP Calc BC; Türk Lise Diploması tabloda olmadığından 5 AP (5,5,5,4,4) en güvenli yoldur.`],
         advantages: ['QS #2; Visual Computing & Robotics uzmanlaşması 3B grafik + yazılım ilgisiyle birebir örtüşür.', 'Imperial Inspires bursu (£15.000/yıl × 4 yıl) uluslararası öğrencilere açıktır.'],
-        risks: ['2027 harcı £47.800/yıl + Londra yaşam (£16.4k–£22.7k); RK İngilizce muafiyeti geçerli değil (IELTS 6.5/6.0).'],
+        risks: ['2027 harcı £47.800/yıl + Londra yaşam (£16.4k–£22.7k); İngilizce lise eğitimi muafiyeti geçerli değil (IELTS 6.5/6.0).'],
         bridgeActions: ['L11 yazında TMUA hazırlığı yapın ve UCAS 13 Ocak / Inspires 5 Şubat tarihlerini takip edin.'],
       };
     },
@@ -1619,7 +1619,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         courseMatches,
         reasons: ['Design Engineering (28G3) resmi başvuru portfolyosu istemez (mülakatta 2 dk proje sunumu teşvik edilir) ve ESAT’ta yalnızca Maths 1–2 ister!'],
         advantages: ['QS #2; 28G3 3. sınıfta 6 aylık ücretli endüstriyel staj (Dyson, Apple, JLR) sunar.', 'Imperial Inspires £15.000/yıl bursu mevcut.'],
-        risks: ['2027 harcı £47.800/yıl + Londra yaşam; Mechanical için ESAT Physics modülü zorunlu; RK İngilizce muafiyeti geçerli değil.'],
+        risks: ['2027 harcı £47.800/yıl + Londra yaşam; Mechanical için ESAT Physics modülü zorunlu; İngilizce lise eğitimi muafiyeti geçerli değil.'],
         bridgeActions: ['Design mülakatı için CAD/3B/çizim/tasarım pratiği projelerinden 2 dakikalık görsel sunum hazırlayın.'],
       };
     },
@@ -1661,7 +1661,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         courseMatches,
         reasons: [`Resmi 2027 sayfalarında doğrulandı: Imperial Bioengineering (BH9C, H160) ve Life Sciences (C700, C100) giriş testi KULLANMIYOR.`],
         advantages: ['QS #2; TMUA/ESAT sınav baskısı olmadan başvuru yapılabilen nadir Imperial bölümleridir.', 'L10 AP Kimya, H160 (Molecular Bioengineering) ve C700 (Biochemistry) için doğrudan güçlü temel oluşturur.'],
-        risks: ['İngilizce HIGHER seviye ister (IELTS 7.0 / alt 6.5 — RK muafiyeti geçerli değil); 2027 harcı £47.800/yıl.'],
+        risks: ['İngilizce HIGHER seviye ister (IELTS 7.0 / alt 6.5 — İngilizce lise muafiyeti geçerli değil); 2027 harcı £47.800/yıl.'],
         bridgeActions: ['AP ders eşlemesini Imperial Admissions’a yazılı teyit ettirin ve IELTS 7.0/6.5 hedefleyin.'],
       };
     },
@@ -1732,7 +1732,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         { label: 'L11 AP Kalkülüs BC', met: ctx.hasApCalcBcByL11, required: true },
         { label: 'AP Fizik C', met: ctx.hasApPhysicsCByL12, required: true },
         { label: 'Toplam 5 Çekirdek AP (5×5, Sem/Res Hariç!)', met: ctx.totalCoreApByL12 >= 5, required: true },
-        { label: 'RK Diploma ≥ 85 (Pekiyi)', met: profile.gpa >= 85, required: true },
+        { label: 'İngilizce eğitim veren özel Türk lisesi Diploma ≥ 85 (Pekiyi)', met: profile.gpa >= 85, required: true },
       ];
       if (profile.regionPriorities.UK === 'excluded') {
         return { status: 'eliminated', headline: 'İngiltere kapsam dışı bırakıldı', courseMatches, reasons: ['Adım 2’de İngiltere kapsam dışı.'], advantages: [], risks: [], bridgeActions: [], eliminatedAtStep: 2 };
@@ -1775,7 +1775,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'AP Rotası (USA Sayfası): 5 AP (5,5,5,5,5 / 5,5,5,5,4) veya 4 AP (5) / 2 AP (5,5) + SAT 1440–1500 + Lise Diploması',
       'AP Capstone (Seminar/Research) SAYILMAZ! CS & Biochemistry için AP Calc BC zorunlu',
-      'TARA (CS/Robotics/Mech) • ESAT (EEE) • IELTS 6.5–7.5 (RC Muafiyeti YOK!)',
+      'TARA (CS/Robotics/Mech) • ESAT (EEE) • IELTS 6.5–7.5 (İngilizce eğitim veren özel Türk lisesi Muafiyeti YOK!)',
     ],
     deadlineNote: 'L12 13 Ocak UCAS (TARA / ESAT Ekim veya Ocak oturumları)',
     sourceNote: 'Resmi 2027/28 Sayfaları & TARA/ESAT Giriş Kuralları Doğrulandı (ucl.ac.uk, 16.12.2026 — QS #9).',
@@ -1796,7 +1796,7 @@ export const PATHWAYS: PathwayDefinition[] = [
           courseMatches,
           reasons: ['4–5 çekirdek AP (Seminer/Research hariç!) + AP Calc BC ile UCL’in 5 alandaki programlarına başvurulabilir.', 'Biomedical Engineering ve Biological Sciences/Biochemistry için ayrı giriş sınavı yoktur; CS/Robotics/Mechanical’da TARA, EEE’de ESAT uygulanır.'],
           advantages: ['QS 2026 #9; mülakat yükü düşük, UCL Global Undergraduate Scholarship (ihtiyaç esaslı, T.C. açık) mevcut.'],
-          risks: ['Türkiye sayfası yalnızca 1 yıl lisans (CGPA 3.3 / %80) verir — Türk Lise Diploması + AP kombinasyonunun USA rotasıyla kabul edildiğine dair yazılı teyit önerilir; RK İngilizce muafiyeti geçerli değildir.'],
+          risks: ['Türkiye sayfası yalnızca 1 yıl lisans (CGPA 3.3 / %80) verir — Türk Lise Diploması + AP kombinasyonunun USA rotasıyla kabul edildiğine dair yazılı teyit önerilir; İngilizce lise eğitimi muafiyeti geçerli değildir.'],
           bridgeActions: ['Kabul ofisinden Türk diploması + AP rotası için yazılı teyit alın; CS/Mechanical hedeflenirse TARA oturumuna girin.'],
         };
       }
@@ -1835,7 +1835,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'AP Rotası (USA Sayfası): Profil 1 = 3 Farklı AP (4+) VEYA Profil 2 = 2 AP (4+) + SAT 1290 (650/620)',
       'AP Calc AB ve BC ikisi de kabul (4+); AP Seminar yalnız CAHSS (Product Design), STEM’de sayılmaz!',
-      'Giriş Sınavı YOK • Mülakat YOK • IELTS 6.5 (alt ≥ 5.5 — RC Muafiyeti YOK!)',
+      'Giriş Sınavı YOK • Mülakat YOK • IELTS 6.5 (alt ≥ 5.5 — İngilizce eğitim veren özel Türk lisesi Muafiyeti YOK!)',
     ],
     deadlineNote: 'L12 13 Ocak UCAS (Product Design W240 Portfolyo: 27 Ocak 2027)',
     sourceNote: 'Resmi 2027/28 Degree Finder & Kent Bursu Doğrulandı (ed.ac.uk, 16.12.2026 — QS #34).',
@@ -1855,7 +1855,7 @@ export const PATHWAYS: PathwayDefinition[] = [
           courseMatches,
           reasons: ['3 farklı çekirdek AP (4+) veya 2 AP + SAT 1290 ile Informatics (#22), Mechanical/EEE, Product Design W240 ve Biological Sciences (Molecular) sınavsız ve mülakatsız açıktır.'],
           advantages: ['Sabit £40.900/yıl harç + T.C. vatandaşlarına Defne-Muhtar Kent (£25.000/yıl) bursu!', 'Giriş sınavı (ESAT/TMUA) ve mülakat yok; AP Calc AB bile kabul ediliyor; Product Design W240 3B/çizim/tasarım pratiği profili için güçlü.'],
-          risks: ['2027’de ayrı BEng Bioengineering/Biomedical Engineering lisansı yoktur (en yakın Biomedical Sciences BSc); Defne-Muhtar Kent bursunun 2027/28 devamı ayrıca teyit edilmelidir; RK İngilizce muafiyeti yok; Türk diploması + AP için yazılı teyit önerilir.'],
+          risks: ['2027’de ayrı BEng Bioengineering/Biomedical Engineering lisansı yoktur (en yakın Biomedical Sciences BSc); Defne-Muhtar Kent bursunun 2027/28 devamı ayrıca teyit edilmelidir; İngilizce lise eğitimi muafiyeti yok; Türk diploması + AP için yazılı teyit önerilir.'],
           bridgeActions: ['Product Design hedeflenirse 27 Ocak dijital portfolyosunu hazırlayın; Defne-Muhtar Kent bursu ve AP kombinasyonu için kabul ofisinden teyit alın.'],
         };
       }
@@ -1892,15 +1892,15 @@ export const PATHWAYS: PathwayDefinition[] = [
       'Not: 2027’de bağımsız Biomedical Eng. BEng, Product Design ve Bioinformatics lisansı YOK',
     ],
     requiredExams: [
-      'Yol 1: Onaylı Özel Lise Diploması (%80–%90, Mat %87 + Fen %85 — RK liste teyidi gerekir)',
+      'Yol 1: Onaylı Özel Lise Diploması (%80–%90, Mat %87 + Fen %85 — İngilizce eğitim veren özel Türk lisesi liste teyidi gerekir)',
       'Yol 2: Lise Diploması + 3 AP (5,5,5 — Mühendislikte Calc BC + Physics 2/C Mech, AB & Physics 1 HARİÇ!)',
-      'Giriş Sınavı YOK • Mülakat YOK • IELTS 6.0–7.0 (EEE/Mechatronic 7.0; RC Muaf değil)',
+      'Giriş Sınavı YOK • Mülakat YOK • IELTS 6.0–7.0 (EEE/Mechatronic 7.0; İngilizce eğitim veren özel Türk lisesi Muaf değil)',
     ],
     deadlineNote: 'L12 13 Ocak UCAS • Global Futures (£12k/yıl): AP/IB/A-Level Şartlı',
     sourceNote: 'Resmi 2027/28 Giriş Şartları & Global Futures TR Bursu Doğrulandı (manchester.ac.uk, 16.12.2026).',
     evaluate: (profile, _plan, ctx) => {
       const courseMatches: CourseMatchPill[] = [
-        { label: 'Onaylı Özel Lise %87–90 (RK Teyit)', met: profile.gpa >= 90 && ctx.hasAnyPhysicsL11L12, required: false },
+        { label: 'Onaylı Özel Lise %87–90 (İngilizce eğitim veren özel Türk lisesi Teyit)', met: profile.gpa >= 90 && ctx.hasAnyPhysicsL11L12, required: false },
         { label: 'VEYA 3 AP (Müh: Calc BC + Physics C Mech)', met: ctx.totalCoreApByL12 >= 3 && ctx.hasApCalcBcByL12 && ctx.hasApPhysicsCByL12, required: false },
         { label: 'Sınavsız & Mülakatsız + £12k/yıl T.C. Bursu', met: true, required: false },
       ];
@@ -1915,8 +1915,8 @@ export const PATHWAYS: PathwayDefinition[] = [
           courseMatches,
           reasons: ['3 AP (5,5,5; mühendislikte Calc BC + Physics C Mech) ile doğrudan kabul + Türkiye Global Futures Bursu (£12.000/yıl × 3 yıl) koşulları sağlanır; giriş sınavı ve mülakat yoktur.'],
           advantages: ['Türkiye’de ikamet eden adaylara £12.000/yıl (3 yıl) Global Futures Bursu; giriş sınavı ve mülakat yok; yüksek not ortalaması ortalama onaylı lise eşiklerinin (%87–%90) çok üstünde.'],
-          risks: ['2027’de bağımsız Biomedical Engineering, Product Design, Molecular Biology ve Bioinformatics lisansı yoktur (en yakın Biochemistry BSc / Mechatronic Eng.); RK’nın onaylı listede olduğu kamuya açık değil (jamie.vegad@manchester.ac.uk); Global Futures bursu AP/IB/A-Level ister.'],
-          bridgeActions: ['jamie.vegad@manchester.ac.uk adresinden RK onaylı lise teyidi alın ve burs için AP yolunu koruyun.'],
+          risks: ['2027’de bağımsız Biomedical Engineering, Product Design, Molecular Biology ve Bioinformatics lisansı yoktur (en yakın Biochemistry BSc / Mechatronic Eng.); İngilizce eğitim veren özel Türk liselerinin onaylı listede olduğu kamuya açık değil (jamie.vegad@manchester.ac.uk); Global Futures bursu AP/IB/A-Level ister.'],
+          bridgeActions: ['jamie.vegad@manchester.ac.uk adresinden İngilizce eğitim veren özel Türk lisesi onaylı lise teyidi alın ve burs için AP yolunu koruyun.'],
         };
       }
       if (profile.gpa >= 90 && ctx.hasAnyPhysicsL11L12) {
@@ -1924,10 +1924,10 @@ export const PATHWAYS: PathwayDefinition[] = [
           status: 'conditional',
           headline: 'Şartlı — Onaylı Lise Diploması (%87–90) İle Kabul Mümkün (Burs İçin AP Gerekir)',
           courseMatches,
-          reasons: ['yüksek not ortalaması ortalama onaylı özel lise şartını aşar ancak Robert Kolej’in listede olduğu teyit edilmelidir ve Global Futures (£12k/yıl) bursu AP/IB/A-Level şartı arar.'],
+          reasons: ['yüksek not ortalaması ortalama onaylı özel lise şartını aşar ancak İngilizce eğitim veren özel Türk liselerinin listede olduğu teyit edilmelidir ve Global Futures (£12k/yıl) bursu AP/IB/A-Level şartı arar.'],
           advantages: ['Sınavsız ve mülakatsız giriş.'],
           risks: ['Onaylı listede değilse AP olmadan kabul alınmaz; mühendislikte AP Calc AB ve Physics 1 kabul edilmez.'],
-          bridgeActions: ['jamie.vegad@manchester.ac.uk adresinden RK onayını sorun.'],
+          bridgeActions: ['jamie.vegad@manchester.ac.uk adresinden İngilizce eğitim veren özel Türk lisesi onayını sorun.'],
         };
       }
       return { status: 'eliminated', headline: 'Mühendislik Fizik / Matematik Temeli Yetersiz', courseMatches, reasons: ['Matematik/Fizik derinliği eksik.'], advantages: [], risks: [], bridgeActions: ['AP Calc BC + Fizik ekleyin.'], eliminatedAtStep: 3 };
@@ -1955,7 +1955,7 @@ export const PATHWAYS: PathwayDefinition[] = [
       'BASc Design for Sustainable Innovation (W201 — Portfolyosuz) • Biochemistry BSc',
     ],
     requiredExams: [
-      'Yol 1: Onaylı Okul 4 Yıllık Ort. %80–%90 (RK teyidi: eurusca@warwick.ac.uk)',
+      'Yol 1: Onaylı Okul 4 Yıllık Ort. %80–%90 (İngilizce eğitim veren özel Türk lisesi teyidi: eurusca@warwick.ac.uk)',
       'Yol 2: 4–5 AP (5,5,5,5,5 / 5,5,5,4) — CS & TÜM Mühendislikte AP Calc BC 5 ZORUNLU (AB YOK!)',
       'TMUA (CS & Discrete Math; Ekim/Ocak) • Mülakat/Portfolyo YOK • IELTS 6.0/5.5 (Design 6.5)',
     ],
@@ -1972,7 +1972,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         return { status: 'eliminated', headline: 'İngiltere kapsam dışı bırakıldı', courseMatches, reasons: ['Adım 2’de İngiltere kapsam dışı.'], advantages: [], risks: [], bridgeActions: [], eliminatedAtStep: 2 };
       }
       if (!ctx.hasApCalcBcByL12 || !ctx.hasApPhysicsCByL12) {
-        return { status: 'conditional', headline: 'Şartlı — CS & Tüm Mühendislikte AP Calc BC 5 + Physics 5 Şartı', courseMatches, reasons: ['Warwick CS ve tüm mühendislik bölümlerinde AP Calculus BC 5 zorunludur (AB kabul edilmez).'], advantages: ['Mülakat ve portfolyo yok; IELTS eşiği Band A 6.0/5.5 ile daha ulaşılabilir.'], risks: ['AP Calc BC ve Physics eksikse yalnız onaylı lise notuyla kabul eurusca@warwick.ac.uk teyidine bağlıdır.'], bridgeActions: ['AP Calc BC + AP Physics C alın; RK onaylı lise durumunu eurusca@warwick.ac.uk üzerinden teyit edin.'], };
+        return { status: 'conditional', headline: 'Şartlı — CS & Tüm Mühendislikte AP Calc BC 5 + Physics 5 Şartı', courseMatches, reasons: ['Warwick CS ve tüm mühendislik bölümlerinde AP Calculus BC 5 zorunludur (AB kabul edilmez).'], advantages: ['Mülakat ve portfolyo yok; IELTS eşiği Band A 6.0/5.5 ile daha ulaşılabilir.'], risks: ['AP Calc BC ve Physics eksikse yalnız onaylı lise notuyla kabul eurusca@warwick.ac.uk teyidine bağlıdır.'], bridgeActions: ['AP Calc BC + AP Physics C alın; İngilizce eğitim veren özel Türk lisesi onaylı lise durumunu eurusca@warwick.ac.uk üzerinden teyit edin.'], };
       }
       return {
         status: ctx.totalCoreApByL12 >= 4 ? 'open' : 'conditional',
@@ -1981,7 +1981,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         reasons: ['Biomedical Systems Engineering (H161/H163), Computer Science (TMUA), Mechanical/Systems Engineering ve portfolyosuz Design W201 ile 5 eşit alana açıktır.'],
         advantages: ['Mülakat ve portfolyo yok; 2027/28 harç bantları (£21.950–£37.310) Oxford/Imperial’e göre daha düşüktür; IELTS 6.0 (AP English Lang 3 bile yeterli).'],
         risks: ['CS ve Discrete Mathematics’ta TMUA zorunludur (Computer Systems Eng. hariç); CS ve tüm mühendislikte AP Calculus AB kabul edilmez (BC 5 şart); Global Excellence 2027 burs döngüsü henüz yayımlanmadı.'],
-        bridgeActions: ['CS düşünülüyorsa TMUA’ya kaydolun; RK onaylı okul statüsünü eurusca@warwick.ac.uk adresinden teyit edin.'],
+        bridgeActions: ['CS düşünülüyorsa TMUA’ya kaydolun; İngilizce eğitim veren özel Türk lisesi onaylı okul statüsünü eurusca@warwick.ac.uk adresinden teyit edin.'],
       };
     },
   },
@@ -2247,8 +2247,8 @@ export const PATHWAYS: PathwayDefinition[] = [
     ],
     requiredExams: [
       'SAT veya ACT ZORUNLU (superscore; Class of 2030 orta %50: SAT Math 780–800, ERW 740–770, ACT 34–36)',
-      'Resmi AP kotası yok — RK rigor: L11 AP Calc BC → L12 LAMC + AP Physics C (kredi: yalnız Calc BC 5 & Physics C 5+5; Bio/Chem/CS kredi yok!)',
-      'İngilizce testi zorunlu değil (RC eğitim dili İngilizce → tavsiye grubu dışı; sunulursa IELTS 7.5 / TOEFL 100)',
+      'Resmi AP kotası yok — İngilizce eğitim veren özel Türk lisesi rigor: L11 AP Calc BC → L12 LAMC + AP Physics C (kredi: yalnız Calc BC 5 & Physics C 5+5; Bio/Chem/CS kredi yok!)',
+      'İngilizce testi zorunlu değil (İngilizce eğitim veren özel Türk lisesi eğitim dili İngilizce → tavsiye grubu dışı; sunulursa IELTS 7.5 / TOEFL 100)',
     ],
     deadlineNote: 'EA 1 Kasım (non-binding; Harvard REA ile çakışır; ret→RA kapalı!) • RA 4 Ocak • CSS+IDOC 30 Kas / 15 Şub',
     sourceNote: 'Resmi 2026/27 Mali Yardım, AP & Class of 2030 istatistikleri doğrulandı (mit.edu, 17.12.2026 — QS #1).',
@@ -2263,7 +2263,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         return { status: 'eliminated', headline: 'ABD kapsam dışı bırakıldı', courseMatches, reasons: ['Adım 2’de ABD kapsam dışı.'], advantages: [], risks: [], bridgeActions: [], eliminatedAtStep: 2 };
       }
       if (!ctx.hasApCalcBcByL11 || !ctx.hasApPhysicsCByL12) {
-        return { status: 'eliminated', headline: 'Zirve STEM Rigor Eşiğinin Altında (L11 Calc BC + Physics C Gerekli)', courseMatches, reasons: ['MIT uluslararası kabul oranı ~%1,9’dur (Class of 2030: 122/6.469); RK bağlamında L11 AP Calc BC + AP Physics C temel eşiktir.'], advantages: [], risks: [], bridgeActions: ['ABD son sırada olduğundan yalnızca yan fayda olarak açık tutun.'], eliminatedAtStep: 3 };
+        return { status: 'eliminated', headline: 'Zirve STEM Rigor Eşiğinin Altında (L11 Calc BC + Physics C Gerekli)', courseMatches, reasons: ['MIT uluslararası kabul oranı ~%1,9’dur (Class of 2030: 122/6.469); İngilizce eğitim veren özel Türk lisesi bağlamında L11 AP Calc BC + AP Physics C temel eşiktir.'], advantages: [], risks: [], bridgeActions: ['ABD son sırada olduğundan yalnızca yan fayda olarak açık tutun.'], eliminatedAtStep: 3 };
       }
       const allMet = courseMatches.every((m) => m.met);
       return {
@@ -2300,8 +2300,8 @@ export const PATHWAYS: PathwayDefinition[] = [
     ],
     requiredExams: [
       'SAT veya ACT ZORUNLU (self-report + Score Choice; SAT 3434 / ACT 1840; CDS 25–75: SAT Math 730–790, EBRW 720–770, ACT 33–35)',
-      'Resmi lise ders şartı yok — RK rigor hedefi: L11 AP Calc BC + L12 AP Physics C; 4 yıl Mat + 4 yıl Fen önerilir',
-      'İngilizce sınavı ZORUNLU DEĞİL (RC diploması yeterli) • AP lisans kredisi YOK (yalnızca placement)',
+      'Resmi lise ders şartı yok — İngilizce eğitim veren özel Türk lisesi rigor hedefi: L11 AP Calc BC + L12 AP Physics C; 4 yıl Mat + 4 yıl Fen önerilir',
+      'İngilizce sınavı ZORUNLU DEĞİL (İngilizce eğitim veren özel Türk lisesi diploması yeterli) • AP lisans kredisi YOK (yalnızca placement)',
     ],
     deadlineNote: 'REA 1 Kasım (kısıtlayıcı: MIT EA dahil özel EA/ED yasak!) • RD 1 Ocak • CSS+IDOC 1 Kas / 1 Şub',
     sourceNote: 'Resmi 2026/27 Mali Yardım, 2027-28 CSS/IDOC takvimi & CDS 2025-26 doğrulandı (harvard.edu, 17.12.2026 — QS #5).',
@@ -2316,7 +2316,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         return { status: 'eliminated', headline: 'ABD kapsam dışı bırakıldı', courseMatches, reasons: ['Adım 2’de ABD kapsam dışı.'], advantages: [], risks: [], bridgeActions: [], eliminatedAtStep: 2 };
       }
       if (!ctx.hasApCalcBcByL11 || !ctx.hasApPhysicsCByL12) {
-        return { status: 'eliminated', headline: 'Zirve STEM Rigor Eşiğinin Altında', courseMatches, reasons: ['Harvard resmi ders şartı koymuyor; ancak SAT/ACT zorunlu ve RK havuzunda L11 AP Calc BC + L12 Physics C rekabet için temel eşiktir.'], advantages: [], risks: [], bridgeActions: ['SAT/ACT + AP Calculus BC ve Physics C rigor’ıyla RD’de değerlendirin.'], eliminatedAtStep: 3 };
+        return { status: 'eliminated', headline: 'Zirve STEM Rigor Eşiğinin Altında', courseMatches, reasons: ['Harvard resmi ders şartı koymuyor; ancak SAT/ACT zorunlu ve İngilizce eğitim veren özel Türk lisesi havuzunda L11 AP Calc BC + L12 Physics C rekabet için temel eşiktir.'], advantages: [], risks: [], bridgeActions: ['SAT/ACT + AP Calculus BC ve Physics C rigor’ıyla RD’de değerlendirin.'], eliminatedAtStep: 3 };
       }
       const hasSpike = ctx.hasApCapstone || ctx.hasProjectOrDesignL11L12 || ctx.hasArtPortfolioL11L12;
       return {
@@ -2353,7 +2353,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     ],
     requiredExams: [
       'SAT veya ACT ZORUNLU (27 Mayıs 2026 duyurusu — test-flexible bitti; AP/IB artık SAT/ACT yerine GEÇMİYOR! Superscore var)',
-      'İngilizce sınavı MUAF (≥2 yıl İngilizce ortaöğretim → RC diploması yeterli; muaf değilse IELTS 7.0 / TOEFL 5+)',
+      'İngilizce sınavı MUAF (≥2 yıl İngilizce ortaöğretim → İngilizce eğitim veren özel Türk lisesi diploması yeterli; muaf değilse IELTS 7.0 / TOEFL 5+)',
       'AP yalnız hızlandırma (acceleration credit): Calc BC 5 & Physics C 5+5 kredi verir; AP Kimya / CS / Biyo kredi VERMEZ!',
     ],
     deadlineNote: 'SCEA 1 Kasım (kısıtlı: MIT EA/Harvard REA/Princeton SCEA/Brown ED yasak!) • RD 2 Oca • Ulusl. Burs: 1 Ara / 15 Şub',
@@ -2369,7 +2369,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         return { status: 'eliminated', headline: 'ABD kapsam dışı bırakıldı', courseMatches, reasons: ['Adım 2’de ABD kapsam dışı.'], advantages: [], risks: [], bridgeActions: [], eliminatedAtStep: 2 };
       }
       if (!ctx.hasApCalcBcByL11 || !ctx.hasApPhysicsCByL12) {
-        return { status: 'eliminated', headline: 'Zirve STEM Rigor Eşiğinin Altında', courseMatches, reasons: ['Yale 2027 girişinden itibaren SAT/ACT’yi yeniden zorunlu yaptı; RK havuzunda L11 AP Calc BC + L12 Physics C temel eşiktir.'], advantages: [], risks: [], bridgeActions: ['SAT/ACT + AP Calc BC ve Physics C rigor’ıyla RD’de değerlendirin.'], eliminatedAtStep: 3 };
+        return { status: 'eliminated', headline: 'Zirve STEM Rigor Eşiğinin Altında', courseMatches, reasons: ['Yale 2027 girişinden itibaren SAT/ACT’yi yeniden zorunlu yaptı; İngilizce eğitim veren özel Türk lisesi havuzunda L11 AP Calc BC + L12 Physics C temel eşiktir.'], advantages: [], risks: [], bridgeActions: ['SAT/ACT + AP Calc BC ve Physics C rigor’ıyla RD’de değerlendirin.'], eliminatedAtStep: 3 };
       }
       const hasSpike = ctx.hasArtPortfolioL11L12 || ctx.hasProjectOrDesignL11L12 || ctx.hasApCapstone;
       return {
@@ -2377,7 +2377,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         headline: hasSpike ? 'Rigor + Sanat/STEM Profili Hazır — Need-Blind %100 Burs (~%4,2 Kabul)' : 'Akademik Eşik Hazır — Arts / STEM Research Supplement Önerilir',
         courseMatches,
         reasons: ['Uluslararasılar dahil Need-Blind + %100 ihtiyaç bursu; kabul edilen uluslararası öğrenciler her yıl yeniden burs başvurusu yapmak zorunda değil!', 'Computing and the Arts B.S. (7 CS + 7 Sanat/Mimarlık), ABET ME/EE, BME (SEAS + Tıp Fak.) ve MB&B ile 5 eşit alanın tamamına güçlü kapı açar.'],
-        advantages: ['<$100k aile gelirinde ebeveyn katkısı $0 (+ yılda 2 gidiş-dönüş uçak + sağlık sigortası + $2.000 başlangıç bursu); <$200k en az harçsız.', 'RC diplomasıyla İngilizce sınavından muaf; Combined B.S./M.S. (CS, BME, MB&B) 4 yılda yüksek lisans olanağı; ayrı Graded Paper yok.'],
+        advantages: ['<$100k aile gelirinde ebeveyn katkısı $0 (+ yılda 2 gidiş-dönüş uçak + sağlık sigortası + $2.000 başlangıç bursu); <$200k en az harçsız.', 'İngilizce eğitim veren özel Türk lisesi diplomasıyla İngilizce sınavından muaf; Combined B.S./M.S. (CS, BME, MB&B) 4 yılda yüksek lisans olanağı; ayrı Graded Paper yok.'],
         risks: ['27 Mayıs 2026 kararıyla SAT/ACT kesin ZORUNLU (AP/IB artık ikame değil); Class of 2030 kabul ~%4,2 (54.919 / 2.328); SCEA diğer özel erken turlarla çakışır.', 'Ayrı Aerospace/Materials/Industrial Design major’ı yok; AP Kimya/CS/Biyo kredi vermez; 2026/27 COA ulaşım hariç 97.985 $/yıl.'],
         bridgeActions: ['SAT/ACT’yi SCEA için Ekim/Kasım, RD için Aralık’a tamamlayın; çizim/3B işleri için 5–8 eserlik Visual Art Supplement (8 Kas / 9 Oca) değerlendirin.'],
       };
@@ -2407,7 +2407,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     requiredExams: [
       'SAT veya ACT 2027–28 DÖNGÜSÜNDEN İTİBAREN ZORUNLU (öğrencimizin 2028–29 başvurusu dahil! SAT 2672 / ACT 2588)',
       'Graded Written Paper ZORUNLU (İngilizce özgün analitik yazı, son 3 yıl, not+yorum dahil — çeviri yasak!)',
-      'İngilizce sınavı MUAF (≥3 yıl İngilizce eğitim → RC muaf) • AP kredi vermez (yalnız placement: Calc BC 5, Chem 5, Bio 5; AB YOK!)',
+      'İngilizce sınavı MUAF (≥3 yıl İngilizce eğitim → İngilizce eğitim veren özel Türk lisesi muaf) • AP kredi vermez (yalnız placement: Calc BC 5, Chem 5, Bio 5; AB YOK!)',
     ],
     deadlineNote: 'SCEA 1 Kasım (kısıtlı!) / Arts 6 Kas / PFAA 9 Kas • RD 1 Ocak / Arts 8 Oca / PFAA 1 Şub',
     sourceNote: 'Resmi 2027/28 COA (98.698 $), PFAA, 2027/28+ SAT/ACT zorunluluğu & SEAS katalogları doğrulandı (princeton.edu, 17.12.2026 — QS #25).',
@@ -2430,7 +2430,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         headline: hasSpike ? 'Rigor + Yazı/Portfolyo Hazır — Need-Blind PFAA %100 Grant' : 'Akademik Eşik Hazır — Graded Paper & Arts/Araştırma Katmanı Planlanmalı',
         courseMatches,
         reasons: ['Uluslararasılar dahil Need-Blind + %100 geri ödemesiz grant (kredi yok); CSS Profile/IDOC yerine tamamen ücretsiz kendi PFAA formunu kullanır.', 'CS hem B.S.E. hem A.B.; MAE/EE/CBE ABET mühendislik; Omenn-Darling Bioengineering Minor; Molecular Biology A.B. (senior thesis) ile 5 alana dengeli erişim.'],
-        advantages: ['Ortalama grant $83.000, mezunların %89’u borçsuz; 2027–28 resmi COA şeffaf ($98.698); RC diplomasıyla İngilizce sınavından muaf.', 'AP Chemistry 5 bir dönem genel kimya, AP Calc BC 5 Math 103 placement sağlar; küçük sınıf mevcudu (~1.414 kayıt) ve zorunlu araştırma kültürü.'],
+        advantages: ['Ortalama grant $83.000, mezunların %89’u borçsuz; 2027–28 resmi COA şeffaf ($98.698); İngilizce eğitim veren özel Türk lisesi diplomasıyla İngilizce sınavından muaf.', 'AP Chemistry 5 bir dönem genel kimya, AP Calc BC 5 Math 103 placement sağlar; küçük sınıf mevcudu (~1.414 kayıt) ve zorunlu araştırma kültürü.'],
         risks: ['Class of 2029 uluslararası kabul ~%2,3 (250/10.897); SCEA başka özel erken turlarla çakışır; Graded Written Paper (İngilizce özgün analitik yazı) zorunlu.', 'Ayrı Biomedical Eng. veya Industrial Design major’ı yok (CBE Bioeng. track + Minor / Architecture & Practice of Art); ABD dışındaki ailelerde gelir eşiği yaşam maliyetine göre düzeltilir.'],
         bridgeActions: ['L11 İngilizce/Tarih/AP Seminar derslerinden notlu, öğretmen yorumlu güçlü bir İngilizce analitik ödev (Graded Written Paper) saklayın; PFAA belgelerini erken hazırlayın.'],
       };
@@ -2459,8 +2459,8 @@ export const PATHWAYS: PathwayDefinition[] = [
     ],
     requiredExams: [
       'SAT veya ACT ZORUNLU (superscore; SAT Math+ERW / ACT Math+Reading+English)',
-      'RK rigor hedefi: L11 AP Calc BC + L12 AP Physics C; AP Kimya/Biyo/CS ek kanıt (AP katalog kredisi mümkün)',
-      'İngilizce: SAT ERW ≥690 ise genellikle istenmez; altındaysa TOEFL yeni ölçek 5.0 / IELTS 7.0 önerilir — RC muafiyeti tanımlı değil',
+      'İngilizce eğitim veren özel Türk lisesi rigor hedefi: L11 AP Calc BC + L12 AP Physics C; AP Kimya/Biyo/CS ek kanıt (AP katalog kredisi mümkün)',
+      'İngilizce: SAT ERW ≥690 ise genellikle istenmez; altındaysa TOEFL yeni ölçek 5.0 / IELTS 7.0 önerilir — İngilizce lise muafiyeti tanımlı değil',
     ],
     deadlineNote: 'ED I 1 Kas (bağlayıcı) • ED II 2 Oca (bağlayıcı) • RD 2 Oca • Burs: ED I 15 Kas, ED II/RD 15 Oca',
     sourceNote: 'Resmi 2026/27 mali yardım, BME kabul & CDS doğrulandı (jhu.edu, 17.12.2026 — QS 2026 #24).',
@@ -2475,7 +2475,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         return { status: 'eliminated', headline: 'ABD kapsam dışı bırakıldı', courseMatches, reasons: ['Adım 2’de ABD kapsam dışı.'], advantages: [], risks: [], bridgeActions: [], eliminatedAtStep: 2 };
       }
       if (!ctx.hasApCalcBcByL11 || !ctx.hasApPhysicsCByL12) {
-        return { status: 'eliminated', headline: 'Zirve STEM Rigor Eşiğinin Altında', courseMatches, reasons: ['SAT/ACT zorunlu; L11 AP Calc BC + L12 AP Physics C RK havuzunda rekabet için temel eşiktir.'], advantages: [], risks: [], bridgeActions: ['Rigor tamamlanmadan JHU ED/RD başvurusu güçlü değildir.'], eliminatedAtStep: 3 };
+        return { status: 'eliminated', headline: 'Zirve STEM Rigor Eşiğinin Altında', courseMatches, reasons: ['SAT/ACT zorunlu; L11 AP Calc BC + L12 AP Physics C İngilizce eğitim veren özel Türk lisesi havuzunda rekabet için temel eşiktir.'], advantages: [], risks: [], bridgeActions: ['Rigor tamamlanmadan JHU ED/RD başvurusu güçlü değildir.'], eliminatedAtStep: 3 };
       }
       const hasSpike = ctx.hasApCapstone || ctx.hasProjectOrDesignL11L12;
       return {
@@ -2484,7 +2484,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         courseMatches,
         reasons: ['Whiting + Krieger çatısı altında CS, Mechanical/Materials, BME ve MCB aynı başvuruyla; BME first-choice seçilirse ayrı seçici değerlendirme yapılır (BME reddi ≠ üniversite reddi).', 'Uluslararasılar için need-aware ama kabul edilenlere %100 ihtiyaç karşılanır; kredi zorunlu değil.'],
         advantages: ['Hopkins Within Reach (2026/27): ≤$100k gelirde ebeveyn katkısı $0, ≤$200k’da harçsız; COA 2026/27 kampüs toplamı 94.858 $/yıl.', 'BME’de Johns Hopkins Hastanesi ve tıp fakültesi araştırma ekosistemi; ED I/ED II bağlayıcı turlarıyla erken karar seçeneği.'],
-        risks: ['Uluslararası öğrencilerin yalnızca ~%10’u mali yardım alıyor; yardım yalnızca birinci sınıf başvurusunda isteniyor (CSS Profile 5332 + COF zorunlu, sonradan başvuru yok).', 'ED I/ED II bağlayıcı; SAT/ACT zorunlu; İngilizce testi SAT ERW <690 ise öneriliyor (RC muafiyeti tanımlı değil).'],
+        risks: ['Uluslararası öğrencilerin yalnızca ~%10’u mali yardım alıyor; yardım yalnızca birinci sınıf başvurusunda isteniyor (CSS Profile 5332 + COF zorunlu, sonradan başvuru yok).', 'ED I/ED II bağlayıcı; SAT/ACT zorunlu; İngilizce testi SAT ERW <690 ise öneriliyor (İngilizce lise muafiyeti tanımlı değil).'],
         bridgeActions: ['Mali yardım gerekiyorsa CSS Profile (kod 5332) + COF’u ED I için 15 Kasım’a, ED II/RD için 15 Ocak’a kadar tamamlayın; BME hedefi için first-choice işaretleyin.'],
       };
     },
@@ -2512,7 +2512,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     ],
     requiredExams: [
       'SAT veya ACT ZORUNLU (2024–25’ten beri; superscore; orta %50: SAT 1470–1550, ACT 34–36; SAT 3094 / ACT 3800)',
-      'İngilizce sınavı MUAF (tüm ortaöğretim İngilizce → RC muaf; muaf değilse IELTS 8.0 / TOEFL 105!)',
+      'İngilizce sınavı MUAF (tüm ortaöğretim İngilizce → İngilizce eğitim veren özel Türk lisesi muaf; muaf değilse IELTS 8.0 / TOEFL 105!)',
       'AP kredi VERMEZ (yalnız 0.0 kredi placement notation: Calc BC, Chem, Bio; AP CS/İstatistik/Seminar notasyon YOK)',
     ],
     deadlineNote: 'ED 1 Kas (BAĞLAYICI! CSS 2 Kas, SlideRoom/Video 4 Kas) • RD 5 Oca (SlideRoom/Video 7 Oca, CSS 1 Şub)',
@@ -2528,7 +2528,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         return { status: 'eliminated', headline: 'ABD kapsam dışı bırakıldı', courseMatches, reasons: ['Adım 2’de ABD kapsam dışı.'], advantages: [], risks: [], bridgeActions: [], eliminatedAtStep: 2 };
       }
       if (!ctx.hasApCalcBcByL11 || !ctx.hasApPhysicsCByL12) {
-        return { status: 'eliminated', headline: 'Zirve STEM Rigor Eşiğinin Altında', courseMatches, reasons: ['Brown’da SAT/ACT zorunludur ve Sc.B. mühendislik/CS için L11 AP Calc BC + L12 Physics C RK bağlamında temel eşiktir.'], advantages: [], risks: [], bridgeActions: ['SAT/ACT + AP Calc BC/Physics C rigor’ıyla değerlendirin.'], eliminatedAtStep: 3 };
+        return { status: 'eliminated', headline: 'Zirve STEM Rigor Eşiğinin Altında', courseMatches, reasons: ['Brown’da SAT/ACT zorunludur ve Sc.B. mühendislik/CS için L11 AP Calc BC + L12 Physics C İngilizce eğitim veren özel Türk lisesi bağlamında temel eşiktir.'], advantages: [], risks: [], bridgeActions: ['SAT/ACT + AP Calc BC/Physics C rigor’ıyla değerlendirin.'], eliminatedAtStep: 3 };
       }
       const hasDesignOrBio = ctx.hasArtPortfolioL11L12 || ctx.hasProjectOrDesignL11L12;
       return {
@@ -2536,7 +2536,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         headline: hasDesignOrBio ? 'Open Curriculum + Design Eng./RISD Profili Hazır — Need-Blind %100 Burs' : 'Akademik Eşik Hazır — çizim/tasarım pratiği / 3B SlideRoom & 90 sn Video Önerilir',
         courseMatches,
         reasons: ['Class of 2029’dan itibaren uluslararası first-year adaylara Need-Blind + %100 ihtiyaç bursu (Brown Promise: kredisiz)!', 'Design Engineering Sc.B. (19 ders), Brown|RISD 5 Yıllık Çift Diploma, ABET EE/ME/Materials/BME, CS ve Biochem/MolBio ile 5 eşit alanın tamamında nadir birleşim sunar.'],
-        advantages: ['≤$125k gelirde harçsız, <$60k gelir & <$100k varlıkta harç+yurt+yemek tam kapsam (çoğunda veli katkısı $0); BCMS zorunlu ders kitaplarını karşılar.', 'Open Curriculum ile zorunlu genel eğitim çekirdeği yok; RC diploması İngilizce sınavından muaf; isteğe bağlı 90 sn video tanıtımı.'],
+        advantages: ['≤$125k gelirde harçsız, <$60k gelir & <$100k varlıkta harç+yurt+yemek tam kapsam (çoğunda veli katkısı $0); BCMS zorunlu ders kitaplarını karşılar.', 'Open Curriculum ile zorunlu genel eğitim çekirdeği yok; İngilizce eğitim veren özel Türk lisesi diploması İngilizce sınavından muaf; isteğe bağlı 90 sn video tanıtımı.'],
         risks: ['Class of 2030 kabul ~%5,35 (2.564/47.937; BRDD ~25 kabul); ED 1 Kasım BAĞLAYICI (başka ED/REA/SCEA yasak); uluslararası CSS Profile zorunlu ve Brown ücret muafiyeti vermiyor.', '2026/27 COA 99.994 $/yıl (ulaşım hariç); AP ders kredisi vermez (sadece 0.0 placement notation); mülakat yok.'],
         bridgeActions: ['çizim/3B çalışmalarınız için SlideRoom portfolyosunu (ED 4 Kas / RD 7 Oca) ve 90 sn videoyu hazırlayın; BRDD düşünüyorsanız Brown ve RISD’ye ayrı başvuru + 650 kelimelik denemeyi planlayın.'],
       };
@@ -2564,8 +2564,8 @@ export const PATHWAYS: PathwayDefinition[] = [
       'Biomedical Engineering Sciences A.B. • Biological Sciences (Cell & Molecular Biology)',
     ],
     requiredExams: [
-      'ABD dışı liselerde (RC!) esnek test: SAT/ACT VEYA 3 farklı AP sınavı (ancak diğer ABD okulları için SAT/ACT gerekecektir)',
-      'İngilizce sınavı MUAF (≥2 yıl İngilizce eğitim → RC muaf)',
+      'ABD dışı liselerde (İngilizce eğitim veren özel Türk lisesi!) esnek test: SAT/ACT VEYA 3 farklı AP sınavı (ancak diğer ABD okulları için SAT/ACT gerekecektir)',
+      'İngilizce sınavı MUAF (≥2 yıl İngilizce eğitim → İngilizce eğitim veren özel Türk lisesi muaf)',
       'AP Credit-on-Entrance (27 Mar 2026): Calc AB/BC, Chem, CS A, Physics C (4/5) placement verir (35 krediden düşmez); AP Bio/Seminar YOK',
     ],
     deadlineNote: 'ED 1 Kasım (BAĞLAYICI!) • RD 1 Ocak • CSS Profile (3351) veya ISFAA 1 Kas / 1 Şub + Peer Recommendation',
@@ -2589,7 +2589,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         headline: hasSpike ? 'Thayer + Tasarım Profili Hazır — Need-Blind No-Loan (~%5,8 Kabul)' : 'Akademik Eşik Hazır — Studio Art Supplement & Peer Rec Önerilir',
         courseMatches,
         reasons: ['Uluslararasılar dahil Need-Blind + %100 No-Loan burs (≤$125k $0 veli katkısı, ≤$175k tam harç + uçak ödeneği); CSS zorlarsa ISFAA kabul edilir.', 'Thayer A.B. + ABET B.E. (5. yıl burslu!), Human-Centered Design, CS+Digital Arts ve Biomedical Engineering ile 5 eşit alanın tamamını birleştirir.'],
-        advantages: ['ABD dışı liselere 3 AP test esnekliği, RC diplomasıyla İngilizce testi muafiyeti ve Calc BC/Physics C/Chem/CS A için 4/5 placement.', 'D-Plan 4 dönem esnekliğiyle staj/araştırma; 5. yıl B.E. ile Thayer M.Eng. hızlandırma köprüsü.'],
+        advantages: ['ABD dışı liselere 3 AP test esnekliği, İngilizce eğitim veren özel Türk lisesi diplomasıyla İngilizce testi muafiyeti ve Calc BC/Physics C/Chem/CS A için 4/5 placement.', 'D-Plan 4 dönem esnekliğiyle staj/araştırma; 5. yıl B.E. ile Thayer M.Eng. hızlandırma köprüsü.'],
         risks: ['Genel kabul ~%5,8 (uluslararası daha düşük); ED 1 Kasım BAĞLAYICI; profesyonel ABET B.E. için genelde +1–3 dönem ek süre gerekir.', 'AP Bio ve AP Seminar credit-on-entrance vermez; 2026–27 COA 98.427 $/yıl; küçük/kırsal Hanover kampüsü.'],
         bridgeActions: ['Güçlü bir Akran Tavsiye Mektubu (Peer Recommendation) ve çizim/tasarım işleri için isteğe bağlı Studio Art supplement planlayın.'],
       };
@@ -2618,7 +2618,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     ],
     requiredExams: [
       'SAT veya ACT ZORUNLU (Fall 2026+ tüm 8 fakültede geri döndü! Superscore; SAT 2098 / ACT 2726; ACT Science opsiyonel)',
-      'İngilizce sınavı MUAF (tam ortaöğretim İngilizce → RC muaf; aksi IELTS 7.5 / TOEFL yeni 5.0–5.5)',
+      'İngilizce sınavı MUAF (tam ortaöğretim İngilizce → İngilizce eğitim veren özel Türk lisesi muaf; aksi IELTS 7.5 / TOEFL yeni 5.0–5.5)',
       'Engineering’de en fazla 18 AP/ön-kredi (Calc BC 5 → MATH 1910, Physics C Mech 5 → PHYS 1112); DEA için SlideRoom Challenge ZORUNLU!',
     ],
     deadlineNote: 'ED 1 Kasım (BAĞLAYICI! Ulusl. CSS + DEA Portfolyo 1 Kas) • RD 2 Ocak (CSS + DEA Portfolyo 2 Oca)',
@@ -2642,7 +2642,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         headline: hasSpike ? 'Fakülte Odaklı Profil Hazır — Need-Aware (~%9,2 Genel Kabul)' : 'Akademik Eşik Hazır — Tek Fakülte Seçimi & DEA/Mühendislik Hikâyesi Netleştirilmeli',
         courseMatches,
         reasons: ['Duffield Engineering CS, Mechanical, Materials, ECE ve Biomedical Engineering’i ortak 1. yıl havuzunda sunar; Human Ecology DEA STEM-certified tasarım derecesidir.', 'Uluslararasılar için NEED-AWARE’dir ve kabul edilirse %100 ihtiyaç karşılanır ama paketler makul öğrenci kredisi içerebilir (tam no-loan değildir).'],
-        advantages: ['QS 2026 #=16; Ivy içindeki en geniş klasik mühendislik ve laboratuvar altyapısı; Class of 2030 genel kabul ~%9,2.', 'RC diplomasıyla İngilizce sınavı muafiyeti; Duffield’da 18 krediye kadar AP kredisi ve 4+1 M.Eng. köprüsü.'],
+        advantages: ['QS 2026 #=16; Ivy içindeki en geniş klasik mühendislik ve laboratuvar altyapısı; Class of 2030 genel kabul ~%9,2.', 'İngilizce eğitim veren özel Türk lisesi diplomasıyla İngilizce sınavı muafiyeti; Duffield’da 18 krediye kadar AP kredisi ve 4+1 M.Eng. köprüsü.'],
         risks: ['TEK ŞANS KURALI: İlk başvuruda CSS Profile (2098; ücret muafiyeti yok!) ile burs istenmezse 4 yıl boyunca Cornell kurumsal burs hakkı yanar.', 'FAKÜLTE KİLİDİ: Engineering (CS/ME/MSE/BME) ile Human Ecology (DEA Tasarım) veya CALS/A&S (Biological Sciences) aynı başvuruda seçilemez; DEA için SlideRoom Challenge zorunludur.'],
         bridgeActions: ['5 alandan ağırlığa göre fakülte kararını netleştirin: CS/ME/MSE/BME için Duffield Engineering, 3B/mekân tasarımı için Human Ecology DEA (+ SlideRoom); burs gerekiyorsa CSS 2098’i zamanında gönderin.'],
       };
@@ -2671,7 +2671,7 @@ export const PATHWAYS: PathwayDefinition[] = [
     ],
     requiredExams: [
       'SAT veya ACT ZORUNLU (superscore; self-report kabul; SAT 2926 / ACT 3732)',
-      'İngilizce sınavı OTOMATİK MUAF (≥3 yıl İngilizce eğitim → RC muaf)',
+      'İngilizce sınavı OTOMATİK MUAF (≥3 yıl İngilizce eğitim → İngilizce eğitim veren özel Türk lisesi muaf)',
       'SEAS AP Kredisi (yalnız 5 puan!): Calc BC, Physics C Mech/E&M, Chem (EAS 0091), CS A; Calc AB / Bio / Seminar KREDİ VERMEZ!',
     ],
     deadlineNote: 'ED 1 Kasım (BAĞLAYICI! Tek fakülte: SEAS vs SAS) • RD 5 Ocak (karar 1 Nis, yanıt 1 May)',
@@ -2695,7 +2695,7 @@ export const PATHWAYS: PathwayDefinition[] = [
         headline: hasDesign ? 'DMD / Visual Computing + SEAS Profili Hazır — T.C. Need-Aware (~%5 Kabul)' : 'Akademik Eşik Hazır — 3B/Görsel Tasarım Portfolyosu Önerilir',
         courseMatches,
         reasons: ['Penn Engineering (SEAS), CS + MEAM + Materials + Bioengineering yanında Fall 2027’de "Visual and Interactive Computing B.S.E." adını alacak eşsiz DMD (3B grafik/animasyon/CS) programını sunar.', 'UPenn Need-Blind statüsünü yalnız ABD/Kanada/Meksika’ya tanır; Türkiye dahil diğer uluslararasılar NEED-AWARE’dir ama kabulde %100 No-Loan ihtiyaç bursu verilir.'],
-        advantages: ['Quaker Commitment (kabulde): <$75k gelirde tüm faturalanan giderler + laptop/yaz desteği, ≤$200k’da tam harç (kredisiz!).', 'RC ≥3 yıl İngilizce eğitimle dil sınavı muafiyeti; SEAS’ta Calc BC, Physics C, Chem ve CS A (5) gerçek ders kredisi verir (eşdeğer ders alınırsa yanar).'],
+        advantages: ['Quaker Commitment (kabulde): <$75k gelirde tüm faturalanan giderler + laptop/yaz desteği, ≤$200k’da tam harç (kredisiz!).', 'İngilizce eğitim veren özel Türk lisesi ≥3 yıl İngilizce eğitimle dil sınavı muafiyeti; SEAS’ta Calc BC, Physics C, Chem ve CS A (5) gerçek ders kredisi verir (eşdeğer ders alınırsa yanar).'],
         risks: ['TEK ŞANS KURALI: 1. sınıfta CSS Profile (2933) ile burs istenmezse 8 dönem boyunca burs başvurusu kalıcı olarak kapanır!', 'Biochemistry B.A. ve Design B.A., Arts & Sciences altındadır (SEAS ile aynı anda başvurulamaz); IPD ise yüksek lisanstır; AP Bio/Calc AB/Seminar kredi vermez.'],
         bridgeActions: ['SEAS çatısında CS/MEAM/Visual Computing (DMD)/Bioengineering tek başvuruda birleşir; 3B grafik/çizim/tasarım pratiği portfolyosu ekleyin ve burs gerekiyorsa CSS 2933’ü başvuruda gönderin.'],
       };
@@ -2723,8 +2723,8 @@ export const PATHWAYS: PathwayDefinition[] = [
       'Tasarım: SEAS’ta bağımsız ürün tasarımı B.S. yok → ME capstone + SlideRoom Maker Portfolio veya CC Visual Arts / Architecture B.A.',
     ],
     requiredExams: [
-      '2027–28 DÖNGÜSÜNDE (Fall 2028 — RK L12!) SAT veya ACT YENİDEN ZORUNLU! (2026–27 son test-optional yıl; superscore var)',
-      'İngilizce sınavı MUAF (tüm ortaöğretim İngilizce → RC muaf veya SAT R&W ≥700)',
+      '2027–28 DÖNGÜSÜNDE (Fall 2028 — L12!) SAT veya ACT YENİDEN ZORUNLU! (2026–27 son test-optional yıl; superscore var)',
+      'İngilizce sınavı MUAF (tüm ortaöğretim İngilizce → İngilizce eğitim veren özel Türk lisesi muaf veya SAT R&W ≥700)',
       'SEAS maks. 16 AP kredisi (Calc BC, Physics C, Chem, CS A, Bio); AP Seminar/Research kredi VERMEZ!',
     ],
     deadlineNote: 'ED 1 Kasım (BAĞLAYICI! SEAS vs CC tek seçim) • RD 1 Ocak • SlideRoom Maker / Arts Portfolio',
@@ -2748,8 +2748,8 @@ export const PATHWAYS: PathwayDefinition[] = [
         headline: hasSpike ? 'SEAS & Maker Profili Hazır — Need-Aware No-Loan (~%4,2 Kabul)' : 'Akademik Eşik Hazır — SlideRoom Maker/Arts Portfolio Önerilir',
         courseMatches,
         reasons: ['Fu Foundation SEAS içinde CS, Mechanical, Electrical, Materials ve Biomedical Engineering ortak 1. yıl temeli paylaşır; SlideRoom Maker Portfolio doğrudan tasarım/üretim işlerini gösterir.', 'Uluslararası adaylar için NEED-AWARE’dir; kabul edilenlerin %100 ihtiyacı 4 yıl boyunca kredisiz (Columbia Grant) karşılanır.'],
-        advantages: ['QS 2026 #38; NYC araştırma ve Tıp Merkezi ekosistemi; RC tüm ortaöğretim İngilizce diliyle dil testinden muaf; SEAS max 16 AP kredisi kabul eder.', 'Maker Portfolio + Arts Portfolio ayrı kanalları ile çizim/robotik/3B projeler desteklenebilir.'],
-        risks: ['Class of 2030 kabul ~%4,23 (61.031 / 2.585) ve Need-Aware burs rekabeti; ED 1 Kasım bağlayıcı.', 'Ağustos 2027+ (RK L12 döngüsü) SAT/ACT ZORUNLU; SEAS (mühendislik/CS) ile Columbia College (MolBio/CompBio/Visual Arts) farklı başvurudur; AP Seminar kredi vermez.'],
+        advantages: ['QS 2026 #38; NYC araştırma ve Tıp Merkezi ekosistemi; İngilizce eğitim veren özel Türk lisesi tüm ortaöğretim İngilizce diliyle dil testinden muaf; SEAS max 16 AP kredisi kabul eder.', 'Maker Portfolio + Arts Portfolio ayrı kanalları ile çizim/robotik/3B projeler desteklenebilir.'],
+        risks: ['Class of 2030 kabul ~%4,23 (61.031 / 2.585) ve Need-Aware burs rekabeti; ED 1 Kasım bağlayıcı.', 'Ağustos 2027+ (L12 döngüsü) SAT/ACT ZORUNLU; SEAS (mühendislik/CS) ile Columbia College (MolBio/CompBio/Visual Arts) farklı başvurudur; AP Seminar kredi vermez.'],
         bridgeActions: ['El işi/robotik/3B tasarım projelerini süreç fotoğraflarıyla SlideRoom Maker Portfolio için belgeleyin; Ağustos 2027+ zorunlu SAT/ACT skorunu tamamlayın.'],
       };
     },

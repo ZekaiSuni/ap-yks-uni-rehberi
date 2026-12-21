@@ -515,7 +515,7 @@
     "requires_yks_placement": false,
     "requires_foundation_or_studienkolleg": "hayır (onaylı okul koşulu ya da not eşikleri sağlanmazsa Warwick International Foundation Programme (IFP) alternatifi; IFP'yi başarıyla tamamlayıp UCAS'tan başvuranlara seçili kurslarda garantili koşullu teklif)",
     "minimum_gpa_percent": "Genel ortalama 4 yılın kümülatif ortalaması: A*A*A için %90 (ilgili dersten A* şartı %88); A*AA için %88 (ilgili ders %88 veya %85); AAA için %85 (ilgili ders %85); AAB için %80 (ilgili ders %85 veya %80); ABB için %80 (ilgili ders %85 veya %80). Ders bazlı notlar 12. sınıf notlarına göre.",
-    "details": "Warwick Türkiye sayfası (son düzeltme 20 Temmuz 2026): 'We will consider students for direct entry onto our undergraduate programmes where they are studying at approved schools and are taking the Turkish Lise Diplomasi.' Genel yüzdeler 4 yıllık öğrenimin kümülatif ortalaması, ders bazlı şartlar 12. sınıf notları üzerinden. Okulun Approved School olup olmadığı yayımlanmıyor; eurusca@warwick.ac.uk adresine sorulmalı - Robert Kolej'in bu listede olup olmadığı UNVERIFIED. Sayfa, 'If you have studied A-levels, International Baccalaureate (IB) or American College Board, then you are eligible to apply for direct entry' diyor; bu nedenle Türk Lise Diploması + AP kombinasyonu AP rotası üzerinden de değerlendirilebilir, ancak hangi tablonun uygulanacağı (Türk Lise tablosu mu, 'ABD lise diploması olmayan adaylar' AP tablosu mu) resmi sayfada açıkça yazmıyor. Üniversite geneli uluslararası nitelikler sayfası, 2027/28 döngüsü için giriş şartlarının hâlâ gözden geçirildiğini ve yayımlanan şartların 'yalnızca rehber' olduğunu belirtiyor."
+    "details": "Warwick Türkiye sayfası (son düzeltme 20 Temmuz 2026): 'We will consider students for direct entry onto our undergraduate programmes where they are studying at approved schools and are taking the Turkish Lise Diplomasi.' Genel yüzdeler 4 yıllık öğrenimin kümülatif ortalaması, ders bazlı şartlar 12. sınıf notları üzerinden. Okulun Approved School olup olmadığı yayımlanmıyor; eurusca@warwick.ac.uk adresine sorulmalı - İngilizce eğitim veren özel Türk liselerinin bu listede olup olmadığı UNVERIFIED. Sayfa, 'If you have studied A-levels, International Baccalaureate (IB) or American College Board, then you are eligible to apply for direct entry' diyor; bu nedenle Türk Lise Diploması + AP kombinasyonu AP rotası üzerinden de değerlendirilebilir, ancak hangi tablonun uygulanacağı (Türk Lise tablosu mu, 'ABD lise diploması olmayan adaylar' AP tablosu mu) resmi sayfada açıkça yazmıyor. Üniversite geneli uluslararası nitelikler sayfası, 2027/28 döngüsü için giriş şartlarının hâlâ gözden geçirildiğini ve yayımlanan şartların 'yalnızca rehber' olduğunu belirtiyor."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "accepted_optional (Türk Lise Diploması onaylı okul koşulunu sağlamıyorsa doğrudan giriş için alternatif yol; Warwick Türkiye sayfası 'American College Board' alan adayları doğrudan girişe uygun sayıyor)",
@@ -569,17 +569,41 @@
     "english_tests_and_min_scores": "Kurslar İngilizce 'band' ile şart koyuyor; bu dosyadaki CS, mühendislik ve Life Sciences kursları Band A, Design for Sustainable Innovation Band B. Band A: IELTS Academic 6.0 genel, her bileşende en az 5.5. Band B: IELTS 6.5 genel, her bileşende en az 6.0. Band C: 7.0 / 6.5. IELTS tek oturumda tamamlanmalı, IELTS One Skill Retake kabul edilmez; Eylül 2027 girişi için test 1 Eylül 2025 veya sonrasında alınmalı ve TRF numarası başvuru ekibine bildirilmeli. TOEFL (21 Ocak 2026 ve sonrası, iBT veya iBT Home Edition): Band A ve B 4.5 genel / her bileşende 4.5; Band C 5.0 / 4.5 (MyBest kabul edilmez). TOEFL (21 Ocak 2026 öncesi): Band A iBT 87 (Listening 21, Writing 21, Reading 22, Speaking 23); Band B iBT 92 (aynı alt puanlar). Duolingo English Test: Band A 110 (her bileşende 100), Band B 120 (110). Cambridge C1 Advanced: Band A 170 (bileşende 165) veya 'A with no less than Borderline'. Birden fazla test varsa yalnız en yenisinin sonucu kabul ediliyor.",
     "rc_english_medium_waiver_accepted": false,
     "local_language_requirement": null,
-    "notes": "Warwick'ın kabul edilen İngilizce yeterlilikleri tablosunda Türkiye'den bir lise niteliği yok; Robert Kolej'in İngilizce öğretim dili otomatik muafiyet sağlamıyor. Alternatifler: USA satırına göre AP English Language and Composition'dan 3 puan Band A ve B'yi karşılıyor (sonuçlar College Board üzerinden paylaşılmalı); SAT 1340 (her bölüm ≥540) veya ACT 28 de Band A/B için yeterli; IB English A HL/SL 4; IGCSE English as a First Language C. IELTS/PTE gibi testler kurs başlangıcından en fazla 2 yıl 1 ay önce alınmış olmalı."
+    "notes": "Warwick'ın kabul edilen İngilizce yeterlilikleri tablosunda Türkiye'den bir lise niteliği yok; İngilizce eğitim veren özel Türk liselerinin İngilizce öğretim dili otomatik muafiyet sağlamıyor. Alternatifler: USA satırına göre AP English Language and Composition'dan 3 puan Band A ve B'yi karşılıyor (sonuçlar College Board üzerinden paylaşılmalı); SAT 1340 (her bölüm ≥540) veya ACT 28 de Band A/B için yeterli; IB English A HL/SL 4; IGCSE English as a First Language C. IELTS/PTE gibi testler kurs başlangıcından en fazla 2 yıl 1 ay önce alınmış olmalı."
   },
   "application_process": {
     "portal": "UCAS (kurum kodu W20); başvurular 1 Eylül 2026'da açıldı",
     "deadlines": [
-      { "round": "2027 girişi UCAS eşit değerlendirme son tarihi", "date": "13 Ocak 2027, 18:00 (UK saati)", "note": "Bu tarihten sonra yalnız kontenjanı olan az sayıda kurs başvuruyu değerlendirebilir; eşit değerlendirme uygulanmaz" },
-      { "round": "TMUA 1. oturum", "date": "12-16 Ekim 2026", "note": "CS ve Discrete Mathematics başvuranları; Pearson VUE test merkezlerinde" },
-      { "round": "TMUA 2. oturum kayıt kapanışı / test", "date": "Kayıt 21 Aralık 2026; test 4-8 Ocak 2027", "note": "Bir döngüde yalnız bir oturum kabul edilir; ücret İngiltere/İrlanda'da £78, dışında £133" },
-      { "round": "Karar tarihi", "date": "en geç 12 Mayıs 2027", "note": "13 Ocak 2027'ye kadar başvuranlar için; kararlar Ekim 2026'dan itibaren verilmeye başlanıyor" },
-      { "round": "Nitelik/sonuç belgesi teslimi", "date": "18 Temmuz 2027", "note": "Ağustos 2027'de açıklanan sonuçlar için 1 Eylül 2027" },
-      { "round": "Warwick Undergraduate Global Excellence Scholarship", "date": "2026 döngüsünde 27 Şubat 2026, 12:00", "note": "2027 döngüsü tarihi henüz yayımlanmadı (UNVERIFIED)" }
+      {
+        "round": "2027 girişi UCAS eşit değerlendirme son tarihi",
+        "date": "13 Ocak 2027, 18:00 (UK saati)",
+        "note": "Bu tarihten sonra yalnız kontenjanı olan az sayıda kurs başvuruyu değerlendirebilir; eşit değerlendirme uygulanmaz"
+      },
+      {
+        "round": "TMUA 1. oturum",
+        "date": "12-16 Ekim 2026",
+        "note": "CS ve Discrete Mathematics başvuranları; Pearson VUE test merkezlerinde"
+      },
+      {
+        "round": "TMUA 2. oturum kayıt kapanışı / test",
+        "date": "Kayıt 21 Aralık 2026; test 4-8 Ocak 2027",
+        "note": "Bir döngüde yalnız bir oturum kabul edilir; ücret İngiltere/İrlanda'da £78, dışında £133"
+      },
+      {
+        "round": "Karar tarihi",
+        "date": "en geç 12 Mayıs 2027",
+        "note": "13 Ocak 2027'ye kadar başvuranlar için; kararlar Ekim 2026'dan itibaren verilmeye başlanıyor"
+      },
+      {
+        "round": "Nitelik/sonuç belgesi teslimi",
+        "date": "18 Temmuz 2027",
+        "note": "Ağustos 2027'de açıklanan sonuçlar için 1 Eylül 2027"
+      },
+      {
+        "round": "Warwick Undergraduate Global Excellence Scholarship",
+        "date": "2026 döngüsünde 27 Şubat 2026, 12:00",
+        "note": "2027 döngüsü tarihi henüz yayımlanmadı (UNVERIFIED)"
+      }
     ],
     "reference_letters_count": "1 akademik referans (UCAS); referansı yazan kişinin adayın seçtiği konuyu bilmesi öneriliyor",
     "essays_or_personal_statement": "UCAS kişisel ifadesi zorunlu; ayrı essay yok. Değerlendirmede en önemli unsur akademik performans (alınmış ve tahmini notlar); kişisel ifade benzer nitelikteki adaylar arasında ayrım ve ortak onur programlarında her iki alana ilgi göstermek için kullanılabiliyor. Design for Sustainable Innovation'da tasarım ilgisi ve deneyimi kişisel ifadede açıklanmalı. EPQ teklifte avantaj sağlamıyor.",
@@ -616,19 +640,24 @@
     "core_engineering": "Tek 'School of Engineering' çatısı altında 10 derece: genel ilk yıl sonra Mechanical (H300/H302), Automotive (H330/H335, WMG ile), Electrical and Electronic (H605/H606), Manufacturing and Mechanical (HH73/HH37, WMG ile; CAD içeriği), Systems (HH35/HH31), Computer Systems (G406/G408), Engineering Business Management (HN12), Civil (H200/H202) ve genel Engineering (H100/H102). BEng AAA, MEng A*AA (Maths + Physics); AP rotasında Calculus BC 5 + Physics AP 5. '5th in the UK for General Engineering' (Complete University Guide 2027).",
     "design_3d_modeling": "Endüstriyel ürün tasarımı veya 3B CAD odaklı ayrı lisans yok. En yakın seçenekler: BASc Design for Sustainable Innovation (W201; AAB, portfolyo yok, genel tasarım derecesi) ve CAD/üretim içeriğiyle Manufacturing and Mechanical Engineering veya Automotive Engineering (tasarım mühendisliği, araç sistemleri). 3B modelleme hedefi için mühendislik derecesi içindeki tasarım/modül yolunu izlemek gerekiyor.",
     "biomedical_bioeng": "Biomedical Systems Engineering BEng/MEng (H161/H163): genel mühendislik ilk yılı sonrası biyomedikal sistemler (MRI, hareket analizi, ortoz tasarımı); IET ve InstMC akreditasyonlu. Ayrıca Life Sciences'ta Biomedical Sciences BSc/MBio (B900/C1A3). Klasik 'Biomedical Engineering' adıyla ayrı bir derece yok.",
-    "molecular_compbio": "School of Life Sciences: Biochemistry BSc/MBio (C700/C1A2; AAB veya AAA, Biology + Chemistry), Biological Sciences BSc/MBio (C100/C1A1; AAB veya AAA), Biomedical Sciences, Neuroscience (B140/B142); MSci Integrated Natural Sciences (kurs sayfası bu turda incelenmedi). 120 iMac'lik Interactive Computational Learning Suite ile biyoinformatik ve hesaplamalı beceri öğretimi var; ayrı biyoinformatik veya Molecular Biology lisans derecesi yok."
+    "molecular_compbio": "School of Life Sciences: Biochemistry BSc/MBio (C700/C1A2; AAB veya AAA, Biology + Chemistry), Biological Sciences BSc/MBio (C100/C1A1; AAB veya AAA), Biomedical Sciences, Neuroscience (B140/B142); MSci Integrated Natural Sciences (kurs sayfası bu turda incelenmedi). 120 iMac'lik Interactive Computational Learning Suite ile biyoinformatik ve hesaplamalı beceri öğretimi var; ayrı biyoinformatik veya Molecular Biology lisans derecesi yok.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
       "Beş alanın tamamında İngilizce lisans yolu var; tek mühendislik okulunda genel ilk yıl sonrası 8 dal arasında geçiş esnekliği",
-      "Türk Lise Diploması (onaylı okuldan) ile AP'siz doğrudan giriş mümkün: %80-90 aralığındaki eşikler, yüksek RK not ortalaması (~%90+) okul ortalaması için ulaşılabilir",
+      "Türk Lise Diploması (onaylı okuldan) ile AP'siz doğrudan giriş mümkün: %80-90 aralığındaki eşikler, yüksek İngilizce eğitim veren özel Türk lisesi not ortalaması (~%90+) okul ortalaması için ulaşılabilir",
       "CS ve mühendislikte mülakat yok; portfolyo ya da yazılı eser istenmiyor; Design programında bile portfolyo zorunlu değil",
       "AP rotası ABD lise diploması olmayanlar için 4-5 AP ile tanımlı; başvuru anında tüm AP sonuçlarının olması şart değil",
       "Overseas ücretler bant sistemiyle öngörülebilir (Band 1 £29,260; Band 2 £37,310) ve Global Excellence Scholarship kapsamlı (2025'te 6 tam ücret, 148 yarı ücret, 103 adet %25 ve 6 adet £2,000 ödül)",
       "İngilizce için IELTS'siz alternatifler var: AP English Language and Composition 3, SAT 1340 veya ACT 28 Band A/B'yi karşılıyor"
     ],
     "risks_and_traps": [
-      "Türk Lise Diploması ile doğrudan giriş tamamen okulun Warwick 'onaylı okul' listesinde olmasına bağlı; Robert Kolej'in durumu UNVERIFIED (eurusca@warwick.ac.uk)",
+      "Türk Lise Diploması ile doğrudan giriş tamamen okulun Warwick 'onaylı okul' listesinde olmasına bağlı; İngilizce eğitim veren özel Türk liselerinin durumu UNVERIFIED (eurusca@warwick.ac.uk)",
       "Genel ortalama 9-12. sınıfların kümülatif ortalaması üzerinden hesaplanıyor ve ders bazlı notlar 12. sınıf notlarına bakılıyor - L9-L10 notları da devreye giriyor",
       "CS ve tüm mühendislikte AP Calculus AB kabul edilmiyor; Calculus BC 5 ve (mühendislikte) Physics AP 5 zorunlu - Calculus BC'siz CS/mühendislik rotası kapanıyor",
       "CS ve Discrete Mathematics'ta TMUA zorunlu; eşik yayımlanmıyor ve TMUA'sız ve bağlamsal teklife uygun olmayan başvuranlar teklif için değerlendirilmeyebilir",
@@ -643,7 +672,7 @@
     "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) AP Calculus BC'yi L11 veya L12'de mutlaka al - Warwick'te CS ve tüm mühendislikte Calculus AB kabul edilmiyor, BC 5 isteniyor; (2) mühendislik ve biyomühendislik için Physics AP (tercihen Physics C: Mechanics; gerekirse E&M) hedefle; (3) moleküler biyoloji/biyokimya için AP Biology ve AP Chemistry (L10'da haftada 5 saat ders yüküyle alınıyor; sınavı Mayıs 2027) alanını koru; (4) çekirdek AP sayısını Seminar/Research DIŞINDA 4-5 ayrı dersle planla - aynı alandan iki AP (AB+BC, Micro+Macro) tek ders sayılır; (5) CS'yi açık tutmak istersen L12 başında (Ekim 2026 / Ocak 2027 örneğindeki gibi başvuru yılında) TMUA hazırlığı yap; (6) 9-12. sınıf kümülatif ortalamasını %90 üzerinde tut (CS için) ve 12. sınıf Matematik notunu %88 üzerinde tut; (7) İngilizce için AP English Language and Composition'dan 3 veya IELTS 6.0/5.5 (mühendislik/CS/fen) ve 6.5/6.0 (Design) hedefle; (8) tasarım ilgisini kişisel ifadede açıklamaya hazırlan. Ders saatleri AP sınav puanı değildir: L10'daki AP Chemistry haftada 5 saat, AP Seminar haftada 2 saat ders yüküdür; sınavlar Mayıs 2027'de."
   },
   "verification_gaps": [
-    "Robert Kolej'in Warwick'ın Türkiye için 'onaylı okul' listesinde olup olmadığı yayımlanmıyor; doğrudan giriş tamamen buna bağlı (eurusca@warwick.ac.uk)",
+    "İngilizce eğitim veren özel Türk liselerinin Warwick'ın Türkiye için 'onaylı okul' listesinde olup olmadığı yayımlanmıyor; doğrudan giriş tamamen buna bağlı (eurusca@warwick.ac.uk)",
     "Türk Lise Diploması + AP başvurusunun hangi tabloyla değerlendirileceği (Türk Lise tablosu mu, 'ABD lise diploması olmayan adaylar' AP tablosu mu) resmi sayfada açık değil; northamerica@warwick.ac.uk'dan yazılı teyit gerekli",
     "AP Seminar ve AP Research'ün (AP Capstone) çekirdek AP sayısına sayılıp sayılmadığı resmi USA/AP sayfasında yazmıyor (UNVERIFIED)",
     "Life Sciences kurslarında (Biochemistry, Biological Sciences, Biomedical Sciences) Biology/Chemistry şartını karşılayan AP'lerin hangileri olduğu açıkça listelenmemiş (UNVERIFIED)",

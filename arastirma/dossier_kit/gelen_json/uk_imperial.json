@@ -142,7 +142,7 @@
     "requires_yks_placement": false,
     "requires_foundation_or_studienkolleg": "if_no_ap",
     "minimum_gpa_percent": null,
-    "details": "Imperial'in resmi 'Accepted qualifications' tablosunda Türk Lise Diploması / Türkiye (Turkey) HİÇ YER ALMIYOR (sayfa metni taranarak doğrulandı; tabloda Turkey/Türkiye kaydı yok). İlgili sayfada 'Imperial does not accept school leaving qualifications from all countries' uyarısı var. Bu nedenle Robert Kolej Türk Lise Diploması tek başına kabul edilmiş bir ulusal okul bitirme belgesi değildir. Adayın 'Worldwide Advanced Placement' rotasıyla (5 AP: 5,5,5,4,4) veya kabul edilen başka bir diploma (A-level/IB vb.) ile başvurması gerekir. 3 AP (5,5,4) + okul diploması + SAT 1460/ACT 31 alternatifi, 'kabul edilen okul bitirme belgesi' şartına bağlı olduğundan Türk Lise Diplomasıyla güvenli görünmüyor (resmi teyit için Admissions'a yazılı soru önerilir; bu bir yorumdur). YKS yerleşme belgesi istenmiyor."
+    "details": "Imperial'in resmi 'Accepted qualifications' tablosunda Türk Lise Diploması / Türkiye (Turkey) HİÇ YER ALMIYOR (sayfa metni taranarak doğrulandı; tabloda Turkey/Türkiye kaydı yok). İlgili sayfada 'Imperial does not accept school leaving qualifications from all countries' uyarısı var. Bu nedenle İngilizce eğitim veren özel Türk lisesi Türk Lise Diploması tek başına kabul edilmiş bir ulusal okul bitirme belgesi değildir. Adayın 'Worldwide Advanced Placement' rotasıyla (5 AP: 5,5,5,4,4) veya kabul edilen başka bir diploma (A-level/IB vb.) ile başvurması gerekir. 3 AP (5,5,4) + okul diploması + SAT 1460/ACT 31 alternatifi, 'kabul edilen okul bitirme belgesi' şartına bağlı olduğundan Türk Lise Diplomasıyla güvenli görünmüyor (resmi teyit için Admissions'a yazılı soru önerilir; bu bir yorumdur). YKS yerleşme belgesi istenmiyor."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "mandatory_for_tr_diploma",
@@ -150,13 +150,25 @@
     "min_ap_scores": "5,5,5,4,4 (5 AP rotası) veya 5,5,4 + SAT 1460 / ACT 31 (3 AP rotası)",
     "ap_calc_ab_accepted": "UNVERIFIED",
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["UNVERIFIED - resmi sayfada AP ders eşlemesi yayımlanmamış; A-level eşdeğeri: Mathematics (A*) + iki ilgili ders. AP Calculus BC güçlü önerilir ancak resmi zorunluluk metni bulunamadı"],
-      "core_engineering": ["UNVERIFIED - A-level eşdeğeri: Mathematics (A*) + Physics (A/A*) + üçüncü ders. AP Calculus BC + AP Physics C önerilir, resmi zorunluluk metni bulunamadı"],
-      "design_3d_modeling": ["UNVERIFIED - A-level eşdeğeri: Mathematics (A*) + iki ders"],
-      "biomedical_bioeng": ["UNVERIFIED - Biomedical Eng. A-level eşdeğeri: Mathematics (A*) + Physics (A); Molecular Bioeng.: Mathematics (A*) + Chemistry (A)"],
-      "molecular_compbio": ["UNVERIFIED - A-level eşdeğeri: Chemistry (A) + Biology/Mathematics/Physics (A) + üçüncü ders"]
+      "cs_software": [
+        "UNVERIFIED - resmi sayfada AP ders eşlemesi yayımlanmamış; A-level eşdeğeri: Mathematics (A*) + iki ilgili ders. AP Calculus BC güçlü önerilir ancak resmi zorunluluk metni bulunamadı"
+      ],
+      "core_engineering": [
+        "UNVERIFIED - A-level eşdeğeri: Mathematics (A*) + Physics (A/A*) + üçüncü ders. AP Calculus BC + AP Physics C önerilir, resmi zorunluluk metni bulunamadı"
+      ],
+      "design_3d_modeling": [
+        "UNVERIFIED - A-level eşdeğeri: Mathematics (A*) + iki ders"
+      ],
+      "biomedical_bioeng": [
+        "UNVERIFIED - Biomedical Eng. A-level eşdeğeri: Mathematics (A*) + Physics (A); Molecular Bioeng.: Mathematics (A*) + Chemistry (A)"
+      ],
+      "molecular_compbio": [
+        "UNVERIFIED - A-level eşdeğeri: Chemistry (A) + Biology/Mathematics/Physics (A) + üçüncü ders"
+      ]
     },
-    "excluded_ap_subjects": ["UNVERIFIED - AP Seminar/AP Research hariç tutuluyor mu resmi sayfada belirtilmiyor"],
+    "excluded_ap_subjects": [
+      "UNVERIFIED - AP Seminar/AP Research hariç tutuluyor mu resmi sayfada belirtilmiyor"
+    ],
     "ap_seminar_research_counted": "UNVERIFIED",
     "ap_credit_exemption_note": "Resmi sayfada AP ile üniversite kredisi/muafiyeti hakkında bilgi bulunamadı (UNVERIFIED). AP yalnızca giriş yeterliliği olarak listeleniyor."
   },
@@ -186,9 +198,21 @@
   "application_process": {
     "portal": "UCAS (Imperial institution code: I50)",
     "deadlines": [
-      { "round": "2027 girişi ana başvuru (eşit değerlendirme)", "date": "13 Ocak 2027, 18:00 (UK saati)", "note": "Tüm lisans programları; MBBS için 15 Ekim 2026" },
-      { "round": "TMUA/ESAT 2. pencere", "date": "4-8 Ocak 2027", "note": "2026 Ekim penceresi kaçırıldıysa son fırsat (test başvurusu ayrı takvimde)" },
-      { "round": "Imperial Inspires Scholarship başvuru son tarihi", "date": "5 Şubat 2027", "note": "UCAS başvurusundan sonra davet gelirse" }
+      {
+        "round": "2027 girişi ana başvuru (eşit değerlendirme)",
+        "date": "13 Ocak 2027, 18:00 (UK saati)",
+        "note": "Tüm lisans programları; MBBS için 15 Ekim 2026"
+      },
+      {
+        "round": "TMUA/ESAT 2. pencere",
+        "date": "4-8 Ocak 2027",
+        "note": "2026 Ekim penceresi kaçırıldıysa son fırsat (test başvurusu ayrı takvimde)"
+      },
+      {
+        "round": "Imperial Inspires Scholarship başvuru son tarihi",
+        "date": "5 Şubat 2027",
+        "note": "UCAS başvurusundan sonra davet gelirse"
+      }
     ],
     "reference_letters_count": "1 (UCAS tek referans; okul/refere tarafından 3 bölümlü yapıda yazılır: okul hakkında genel ifade, istisnai durumlar, adaya özel destekleyici bilgi)",
     "essays_or_personal_statement": "UCAS kişisel ifadesi (tek ifade, 5 tercih için ortak; alternatif ifade kabul edilmiyor). 2027 girişi için 3 bölümlü yapı: (1) Bu dersi/alanı neden okumak istiyorsunuz? (2) Nitelikleriniz ve çalışmalarınız sizi bu alana nasıl hazırladı? (3) Eğitim dışında bu alana hazırlanmak için neler yaptınız?",
@@ -198,7 +222,7 @@
       "Okul not dökümü / tahmini notlar (predicted grades)",
       "AP puanları (Türk Lisesi diploması sahibi için 5 AP rotası) veya kabul edilen alternatif yeterlilik",
       "TMUA veya ESAT test kaydı ve sonucu (ilgili programlara göre)",
-      "İngilizce yeterlilik belgesi (Robert Kolej muafiyet sağlamıyor; test gerekli)",
+      "İngilizce yeterlilik belgesi (İngilizce eğitim veren özel Türk lisesi muafiyet sağlamıyor; test gerekli)",
       "Mülakat daveti (seçilen adaylar için online)"
     ]
   },
@@ -223,7 +247,12 @@
     "core_engineering": "Mechanical Engineering MEng (H301) + Nuclear varyantı; ayrıca Aeronautical, Electrical-Electronic, Chemical, Civil, Materials programları mevcut (Imperial Faculty of Engineering). ESAT (Maths 1-2 + Physics).",
     "design_3d_modeling": "Design Engineering MEng (28G3): CAD/CAE, hızlı prototipleme, insan-merkezli tasarım, hackspace/atölyeler; 3. sınıfta 6 aylık ücretli endüstriyel staj (Dyson, JLR, Apple örnekleri); 3B modelleme/tasarım için doğrudan hedef program. ESAT yalnızca Maths 1-2.",
     "biomedical_bioeng": "Department of Bioengineering: MEng Biomedical Engineering (BH9C) ve MEng Molecular Bioengineering (H160) + Biomaterials and Tissue Engineering MEng; giriş sınavı yok, mülakat; Higher İngilizce.",
-    "molecular_compbio": "MEng Molecular Bioengineering (H160) mühendislik+biyoloji kesişimi; BSc Biochemistry (C700), BSc Biological Sciences (C100), BSc Biotechnology, BSc Microbiology, BSc Medical Biosciences. Saf biyoinformatik/hesaplamalı biyoloji adında ayrı lisans programı bu taramada görülmedi."
+    "molecular_compbio": "MEng Molecular Bioengineering (H160) mühendislik+biyoloji kesişimi; BSc Biochemistry (C700), BSc Biological Sciences (C100), BSc Biotechnology, BSc Microbiology, BSc Medical Biosciences. Saf biyoinformatik/hesaplamalı biyoloji adında ayrı lisans programı bu taramada görülmedi.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -235,7 +264,7 @@
     "risks_and_traps": [
       "Türk Lise Diploması Imperial'in kabul edilen okul bitirme belgeleri tablosunda YOK; 5 AP (5,5,5,4,4) rotası zorunlu görünüyor",
       "AP ders eşlemesi (hangi AP'lerin hangi alana sayılacağı, AP Seminar/Research muafiyeti, AP Calculus AB/BC ayrımı) resmi sayfalarda yazılı değil; Admissions'a yazılı teyit şart",
-      "İngilizce muafiyeti Robert Kolej için geçerli değil (muafiyet yalnızca İngilizce ülkede UK derecesi eşdeğeri tamamlama vb.); Biomedical/Molecular Bioeng. ve Life Sciences programları HIGHER seviye istiyor (IELTS 7.0 / 6.5)",
+      "İngilizce muafiyeti İngilizce eğitim veren özel Türk lisesi için geçerli değil (muafiyet yalnızca İngilizce ülkede UK derecesi eşdeğeri tamamlama vb.); Biomedical/Molecular Bioeng. ve Life Sciences programları HIGHER seviye istiyor (IELTS 7.0 / 6.5)",
       "TMUA/ESAT test takvimi başvuru yılından önceki Ekim ve Ocak pencereleriyle sınırlı; Ekim penceresi kaçarsa Ocak son fırsat",
       "Kontenjan sabit; resmi sayfalarda bölüm başına kesin kişi sayısı değil yalnızca başvuru/yer oranı yayımlanıyor (ör. Computing 13:1, Molecular Bioengineering 7:1 - 2025)",
       "2026-12 itibarıyla sitede yayımlı olan veriler 2027 girişine aittir; öğrencinin gerçek başvuru döngüsünde (L10 2026-27 → yaklaşık 2029 girişi) koşullar değişebilir"

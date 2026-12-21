@@ -73,7 +73,7 @@
     "requires_yks_placement": "hayır (JHU için YKS şartı tanımlanmıyor)",
     "requires_foundation_or_studienkolleg": "hayır",
     "minimum_gpa_percent": null,
-    "details": "Başvuru Common Application veya Coalition on Scoir üzerinden (transkript, aktiviteler, personal essay, Hopkins supplement, iki tavsiye vb.). Öğrenci bağlamı: RC yalnızca 12 yıllık Türk MEB diploması veriyor (ABD diploması yok) - başvuruda resmi transkriptin İngilizce çevirisiyle sunulması gerekiyor; okul GPA/rank kullanmıyorsa bu belirtiliyor."
+    "details": "Başvuru Common Application veya Coalition on Scoir üzerinden (transkript, aktiviteler, personal essay, Hopkins supplement, iki tavsiye vb.). Öğrenci bağlamı: İngilizce eğitim veren özel Türk lisesi yalnızca 12 yıllık Türk MEB diploması veriyor (ABD diploması yok) - başvuruda resmi transkriptin İngilizce çevirisiyle sunulması gerekiyor; okul GPA/rank kullanmıyorsa bu belirtiliyor."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "accepted_optional_for_credit_and_placement (JHU, SAT/ACT ötesi testleri zorunlu tutmuyor; AP skorları dosyada güçlü alanları gösterebiliyor ve katalog tablosuna göre ders kredisi verebiliyor)",
@@ -81,11 +81,21 @@
     "min_ap_scores": "Kredi için ilgili derslerde 4-5 (tablo aşağıda); kabulde minimum skor şartı yok",
     "ap_calc_ab_accepted": true,
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["AP zorunlu değil; AP Computer Science A 5 → EN.500.112 (3 kredi)"],
-      "core_engineering": ["AP zorunlu değil; Calculus AB 5 → 4 kredi, BC 3-4 → 4, BC 5 → 8; Physics C Mechanics/E&M 4-5 → 4'er kredi"],
-      "design_3d_modeling": ["AP zorunlu değil (bağımsız tasarım lisansı yok)"],
-      "biomedical_bioeng": ["AP zorunlu değil; AP Biology 5 → 6 kredi, AP Chemistry 5 → 8 kredi (ders+lab), 4 → 4 kredi"],
-      "molecular_compbio": ["AP zorunlu değil (aynı AP Biology/Chemistry kredileri)"]
+      "cs_software": [
+        "AP zorunlu değil; AP Computer Science A 5 → EN.500.112 (3 kredi)"
+      ],
+      "core_engineering": [
+        "AP zorunlu değil; Calculus AB 5 → 4 kredi, BC 3-4 → 4, BC 5 → 8; Physics C Mechanics/E&M 4-5 → 4'er kredi"
+      ],
+      "design_3d_modeling": [
+        "AP zorunlu değil (bağımsız tasarım lisansı yok)"
+      ],
+      "biomedical_bioeng": [
+        "AP zorunlu değil; AP Biology 5 → 6 kredi, AP Chemistry 5 → 8 kredi (ders+lab), 4 → 4 kredi"
+      ],
+      "molecular_compbio": [
+        "AP zorunlu değil (aynı AP Biology/Chemistry kredileri)"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Seminar/Research/AP Capstone, JHU external credit tablosunda listelenmiyor (katalog tablosu belirli AP derslerini sayıyor) - bu derslerden kredi tanımlanmadı",
@@ -108,16 +118,28 @@
   },
   "language_requirements": {
     "english_tests_and_min_scores": "Bkz. standardized_and_entrance_tests (TOEFL yeni ölçekte min 5, IELTS her bant 7.0, DET 120, Cambridge 185+; alt skor tercihleri ayrıca belirtiliyor)",
-    "rc_english_medium_waiver_accepted": "koşullu (fiili) - JHU, son üç yıldır İngilizce okuluna gitmeyen adaylara test tavsiye ediyor; RC öğrencisi bu tanıma girmiyor (okulda İngilizce eğitim görüyor) ancak resmi muafiyet kategorisi tanımlı değil - SAT ERW ≥690 ise test genellikle gerekmiyor; ERW <690 veya ACT Reading/English <30 ise IELTS/TOEFL sunulması teşvik ediliyor",
+    "rc_english_medium_waiver_accepted": "koşullu (fiili) - JHU, son üç yıldır İngilizce okuluna gitmeyen adaylara test tavsiye ediyor; İngilizce eğitim veren özel Türk lisesi öğrencisi bu tanıma girmiyor (okulda İngilizce eğitim görüyor) ancak resmi muafiyet kategorisi tanımlı değil - SAT ERW ≥690 ise test genellikle gerekmiyor; ERW <690 veya ACT Reading/English <30 ise IELTS/TOEFL sunulması teşvik ediliyor",
     "local_language_requirement": null,
     "notes": "İngilizce programlarda ham okul notu tek başına kanıt değil; dil yeterliliği SAT/ACT bölüm skorları veya dil testiyle destekleniyor."
   },
   "application_process": {
     "portal": "Common Application veya Coalition on Scoir (tek-yıllık başvuru; Peabody başvuruları ayrı portal - bu dosya Krieger/Whiting lisanslarına odaklanıyor)",
     "deadlines": [
-      { "round": "Early Decision I (bağlayıcı - Binding ED)", "date": "1 Kasım 2026 başvuru; 15 Kasım mali yardım; karar 11 Aralık 2026; kayıt cevabı 15 Ocak 2027", "note": "ED kabulü bağlayıcıdır: yalnızca BME'ye reddedilip üniversiteye kabul edilen ED adayları ED anlaşmasından serbest bırakılma (withdraw) seçeneğine sahip olabiliyor" },
-      { "round": "Early Decision II (bağlayıcı)", "date": "2 Ocak 2027 başvuru; 15 Ocak mali yardım; karar 12 Şubat 2027; cevap 26 Şubat 2027", "note": "ED II de bağlayıcıdır" },
-      { "round": "Regular Decision", "date": "2 Ocak 2027 başvuru; 15 Ocak mali yardım; karar 24 Mart 2027; cevap 1 Mayıs 2027", "note": "Başvuru ücreti bilgisi bu turda çıkarılmadı (UNVERIFIED)" }
+      {
+        "round": "Early Decision I (bağlayıcı - Binding ED)",
+        "date": "1 Kasım 2026 başvuru; 15 Kasım mali yardım; karar 11 Aralık 2026; kayıt cevabı 15 Ocak 2027",
+        "note": "ED kabulü bağlayıcıdır: yalnızca BME'ye reddedilip üniversiteye kabul edilen ED adayları ED anlaşmasından serbest bırakılma (withdraw) seçeneğine sahip olabiliyor"
+      },
+      {
+        "round": "Early Decision II (bağlayıcı)",
+        "date": "2 Ocak 2027 başvuru; 15 Ocak mali yardım; karar 12 Şubat 2027; cevap 26 Şubat 2027",
+        "note": "ED II de bağlayıcıdır"
+      },
+      {
+        "round": "Regular Decision",
+        "date": "2 Ocak 2027 başvuru; 15 Ocak mali yardım; karar 24 Mart 2027; cevap 1 Mayıs 2027",
+        "note": "Başvuru ücreti bilgisi bu turda çıkarılmadı (UNVERIFIED)"
+      }
     ],
     "reference_letters_count": "UNVERIFIED - kesin tavsiye sayısı bu turda çıkarılmadı (Common App standartları: öğretmen tavsiyeleri bekleniyor - portal kontrol edilmeli)",
     "essays_or_personal_statement": "Var - personal statement (ortak essay) + Hopkins supplement (ek essay) zorunlu bileşenler",
@@ -157,7 +179,12 @@
     "core_engineering": "Whiting School: Mechanical, Materials Science and Engineering, Electrical and Computer Engineering, Chemical-Biomolecular - disiplinler arası geçişler kolay (BME hariç). AP Physics C Mechanics kredisi MechE'de Intro Mechanics II'yi geçemiyor notu önemli.",
     "design_3d_modeling": "Bu üniversitede bu alanda İngilizce lisans yok. Bağımsız endüstriyel ürün tasarımı lisansı yok; Peabody müzik/sanat ayrı portal. Tasarım içeriği mühendislik dersleri ve bağımsız projelerle sınırlı.",
     "biomedical_bioeng": "BME: ABD'nin en iyi sıralı programlarından (fakülte kendi sayfasında '#1 BME program in the nation' diyor - pazarlama iddiası olarak kaydedildi); ayrı seçici kabul (100-120/yıl hedefi), Design Team ve temel ders yalnızca BME öğrencilerine açık. İkinci yıl/sophomore girişi yok, transfer başvurusu yok.",
-    "molecular_compbio": "Molecular and Cellular Biology (Krieger, Biology bölümü) + Neuroscience ve Biophysics hatları; AP Biology'de 5 ile General Biology I-II kredisi (laboratuvar muafiyetiyle) alınabiliyor."
+    "molecular_compbio": "Molecular and Cellular Biology (Krieger, Biology bölümü) + Neuroscience ve Biophysics hatları; AP Biology'de 5 ile General Biology I-II kredisi (laboratuvar muafiyetiyle) alınabiliyor.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [

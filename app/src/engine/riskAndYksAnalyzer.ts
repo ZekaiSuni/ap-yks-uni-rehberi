@@ -9,7 +9,7 @@ import {
   YksGapItem,
   YksScoreType,
 } from '../types/domain';
-import { RK_COURSES_BY_ID } from '../data/rkCatalog';
+import { RK_COURSES_BY_ID } from '../data/courseCatalog';
 import { TRACKS } from '../data/tracks';
 
 function getWorkloadLabel(score: number): WorkloadAnalysis['l11Level'] {
@@ -59,7 +59,7 @@ export function analyzeWorkloadAndGpa(
 
   if (l11Score >= 17) {
     risks.push(
-      `L11 iş yükü puanı ${l11Score}/20 (${l11Level}). RK’da AP ağırlığı olmadığı için (s. 6) ${profile.gpa} ortalama, sınıf sıralaması ve OBP (~${estimatedObp}/60) üzerinde düşüş riski vardır.`
+      `L11 iş yükü puanı ${l11Score}/20 (${l11Level}). Örnek katalogda AP ağırlığı olmadığı için (s. 6) ${profile.gpa} ortalama, sınıf sıralaması ve OBP (~${estimatedObp}/60) üzerinde düşüş riski vardır.`
     );
   } else if (l11Score >= 15) {
     risks.push(
@@ -323,7 +323,7 @@ export function buildTwoYearTimeline(
     period: 'Ekim (L11 Başı)',
     title: 'PSAT / Pre-ACT Denemesi & L11 1. Dönem Not Sıralaması',
     category: 'OKUL',
-    detail: 'RK’da sınıf sıralaması L11 1. dönem sonunda bildirilir (s. 6). Ağırlıksız GPA’yı korumak hem YKS OBP hem yurtdışı için kritiktir.',
+    detail: 'Örnek katalogda sınıf sıralaması L11 1. dönem sonunda bildirilir (s. 6). Ağırlıksız GPA’yı korumak hem YKS OBP hem yurtdışı için kritiktir.',
     appliesTo: ['Okul', 'OBP', 'Yurtdışı'],
   });
 

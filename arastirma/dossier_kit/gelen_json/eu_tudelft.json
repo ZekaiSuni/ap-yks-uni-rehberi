@@ -117,7 +117,7 @@
     "requires_yks_placement": "hayır (Delft Türkiye için YKS belgesi istemiyor; şart 60 ECTS'lik üniversite ilk yılıdır. YKS yerleşmesi tek başına Delft yolunu açmıyor)",
     "requires_foundation_or_studienkolleg": "if_no_university_year (Hollanda'da 1 yıllık foundation yılı uygulaması Delft sayfalarında tanımlı değil; alternatifler: Türkiye'de 1 yıl lisans (60 ECTS, GPA ≥%75) veya VWO giriş sınavları (bazı diploma tipleri için sayfa 'deficient olabilir, programa göre VWO Entrance examinations gerekebilir' diyor) - Türkiye için kesin yol Contact Centre/uygunluk değerlendirmesiyle belirleniyor)",
     "minimum_gpa_percent": null,
-    "details": "Değerlendirme kayıttan sonra TU Delft tarafından yapılıyor ('TU Delft will determine this after registration'). Öğrenci bağlamı: Robert Kolej yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) - Türkiye satırına göre başvuru, diploma + 4 AP kombinasyonu Delft Türkiye şartında sunulmadığı için AP'ler bu rotayı kurtarmıyor (bkz. ap_requirements). Pratik yol: Türkiye'de ilgili alanda 1 yıl lisans okuyup 60 ECTS + %75 GPA ile başvurmak veya uygunluk ön-değerlendirmesi istemek."
+    "details": "Değerlendirme kayıttan sonra TU Delft tarafından yapılıyor ('TU Delft will determine this after registration'). Öğrenci bağlamı: İngilizce eğitim veren özel Türk lisesi yalnızca 12 yıllık Türk MEB Lise Diploması veriyor (ABD diploması yok) - Türkiye satırına göre başvuru, diploma + 4 AP kombinasyonu Delft Türkiye şartında sunulmadığı için AP'ler bu rotayı kurtarmıyor (bkz. ap_requirements). Pratik yol: Türkiye'de ilgili alanda 1 yıl lisans okuyup 60 ECTS + %75 GPA ile başvurmak veya uygunluk ön-değerlendirmesi istemek."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "mandatory_for_us_diploma_route_only (TU Delft: Amerikan lisesi diploması ancak akredite okuldan + en az 4 College Board AP sınavıyla (her biri min 3) kabul ediliyor; Türkiye diploması için bu kombinasyon sunulmuyor)",
@@ -125,15 +125,26 @@
     "min_ap_scores": "Her AP'den minimum 3",
     "ap_calc_ab_accepted": true,
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["Computer Science & Engineering: Calculus AB veya BC (BC tercih ediliyor) - zorunlu tek AP; ancak toplam 4 AP şartı ayrıca geçerli"],
-      "core_engineering": ["Aerospace: Calculus AB/BC (BC tercih) + Physics 1&2 veya Physics C: Mechanics", "Mechanical/Electrical (Hollandaca programlar): Calculus AB/BC (BC tercih) + Physics 1&2 veya Physics C: Mechanics"],
-      "design_3d_modeling": ["Industrial Design Engineering: Calculus AB/BC (BC tercih) + Physics 1&2 veya Physics C: Mechanics (Hollandaca program)"],
-      "biomedical_bioeng": ["Clinical Technology: Calculus AB/BC (BC tercih) + Physics 1&2 veya Physics C: Mechanics + Biology"],
-      "molecular_compbio": ["Nanobiology: Calculus AB/BC (BC tercih) + Physics 1&2 veya Physics C: Mechanics + Biology + Chemistry (dördü zorunlu)"]
+      "cs_software": [
+        "Computer Science & Engineering: Calculus AB veya BC (BC tercih ediliyor) - zorunlu tek AP; ancak toplam 4 AP şartı ayrıca geçerli"
+      ],
+      "core_engineering": [
+        "Aerospace: Calculus AB/BC (BC tercih) + Physics 1&2 veya Physics C: Mechanics",
+        "Mechanical/Electrical (Hollandaca programlar): Calculus AB/BC (BC tercih) + Physics 1&2 veya Physics C: Mechanics"
+      ],
+      "design_3d_modeling": [
+        "Industrial Design Engineering: Calculus AB/BC (BC tercih) + Physics 1&2 veya Physics C: Mechanics (Hollandaca program)"
+      ],
+      "biomedical_bioeng": [
+        "Clinical Technology: Calculus AB/BC (BC tercih) + Physics 1&2 veya Physics C: Mechanics + Biology"
+      ],
+      "molecular_compbio": [
+        "Nanobiology: Calculus AB/BC (BC tercih) + Physics 1&2 veya Physics C: Mechanics + Biology + Chemistry (dördü zorunlu)"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Capstone, AP Arts (and Design), AP Research, AP Seminar, AP Cybersecurity, AP Networking, AP Business with Personal Finance - kabul edilmeyen AP'ler olarak açıkça listeleniyor (TU Delft specific diploma requirements)",
-      "Öğrencinin L10 AP Seminar'ı (haftada 2 saat ders yükü, sınavlar Mayıs 2027) ve AP Chemistry'si (haftada 5 saat ders yükü) bu kotaya sayılmıyor: Seminar açıkça hariç tutulanlar arasında; Chemistry Nanobiology/Life Science & Technology gibi programlarda zorunlu ders olarak geçebilir ancak RC'nin ABD diploması olmadığı için AP yolu Türkiye rotasında uygulanmıyor"
+      "Öğrencinin L10 AP Seminar'ı (haftada 2 saat ders yükü, sınavlar Mayıs 2027) ve AP Chemistry'si (haftada 5 saat ders yükü) bu kotaya sayılmıyor: Seminar açıkça hariç tutulanlar arasında; Chemistry Nanobiology/Life Science & Technology gibi programlarda zorunlu ders olarak geçebilir ancak İngilizce eğitim veren özel Türk liselerinin ABD diploması olmadığı için AP yolu Türkiye rotasında uygulanmıyor"
     ],
     "ap_seminar_research_counted": false,
     "ap_credit_exemption_note": "UNVERIFIED - TU Delft sayfalarında AP ile kredi muafiyetine dair bu turda bilgi bulunamadı"
@@ -154,14 +165,26 @@
     "english_tests_and_min_scores": "İngilizce BSc programları (Aerospace English track, CSE English track, Earth Climate and Technology, Nanobiology): TOEFL iBT (21 Ocak 2026 öncesi raporlarda) ≥90; 21 Ocak 2026 sonrası raporlarda yeni ölçekte overall band 5; IELTS Academic ≥6.5 (Online/Indicator kabul edilmiyor); Cambridge C1 Advanced (CAE) ve üzeri. MyBest skorları kabul edilmiyor, skorlar tek testten gelmeli; sertifika 2 yıldan eski olamaz",
     "rc_english_medium_waiver_accepted": false,
     "local_language_requirement": "İngilizce track'lerde Hollandaca şartı yok ('There are no Dutch language requirements for these programmes'). Bilingual track'lerde (Aerospace, CSE) Hollandaca okuma/yazma yüksek standartta olmalı + Delft'in Hollandaca şartları (VWO diploması veya dil şartları sayfası). Hollandaca programlarda (Mechanical, Industrial Design, Clinical Technology vb.) Hollandaca yeterlilik ayrıca gerekli (sayfada 'Please refer to language requirements for Dutch and English' uyarısı)",
-    "notes": "İngilizce test muafiyeti: USA/UK/Ireland/Australia/New Zealand/Canada vatandaşları ve bu ülkelerden diploma sahipleri, British A-Level'lar, International USA High School diploması, EB/IB İngilizce istisnaları, İngilizce final sınavı geçilmiş Avrupa diploması, Surinam VWO. RC Türk diploması bu listede yok - İngilizce sertifika (IELTS 6.5 veya TOEFL 90) gerekli. Öğrencinin Almancası A1 altında; Hollandaca programlar için ek hazırlık (Hollandaca kursları) gerekir, İngilizce track'ler bu bariyeri aşıyor ancak seçim testleri rekabetçi."
+    "notes": "İngilizce test muafiyeti: USA/UK/Ireland/Australia/New Zealand/Canada vatandaşları ve bu ülkelerden diploma sahipleri, British A-Level'lar, International USA High School diploması, EB/IB İngilizce istisnaları, İngilizce final sınavı geçilmiş Avrupa diploması, Surinam VWO. İngilizce eğitim veren özel Türk lisesi diploması bu listede yok - İngilizce sertifika (IELTS 6.5 veya TOEFL 90) gerekli. Öğrencinin Almancası A1 altında; Hollandaca programlar için ek hazırlık (Hollandaca kursları) gerekir, İngilizce track'ler bu bariyeri aşıyor ancak seçim testleri rekabetçi."
   },
   "application_process": {
     "portal": "Studielink (ulusal kayıt) + MyTUDelft/Osiaan (üniversite kaydı) - numerus fixus programlarında önce Studielink, sonra seçim prosedürü; ikinci tercih programı da son tarihe kadar MyTUDelft'te tamamlanmalı (yalnızca birinci tercih işleme alınıyor)",
     "deadlines": [
-      { "round": "Numerus fixus programları (Aerospace, CSE, Architecture, Clinical Technology vb.)", "date": "15 Ocak", "note": "Studielink kaydı + Osiaan tamamlanması (uluslararası diploma). Sonuç sıralaması Nisan ortasında duyuruluyor; 1 Haziran'a kadar kontenjan içinde değilseniz NF başvurunuzu geri çekmeniz isteniyor, ardından ikinci tercih işleniyor" },
-      { "round": "Normal programlar (kontenjansız)", "date": "1 Nisan (broşür: 'Enroll via tudelft.studielink.nl before the first of April') - bazı programlarda 1 Mayıs uygulaması programa göre değişebilir (UNVERIFIED genel kural)", "note": "Program sayfasından kesin tarih teyit edilmeli" },
-      { "round": "Ödeme son tarihi (yabancı ön eğitimli ilk yıl öğrencileri / vize yardımı gerekenler)", "date": "1 Temmuz (23:59 CEST)", "note": "Financial letter'daki talimatlar izlenmeli; diğer öğrenciler için 31 Ağustos" }
+      {
+        "round": "Numerus fixus programları (Aerospace, CSE, Architecture, Clinical Technology vb.)",
+        "date": "15 Ocak",
+        "note": "Studielink kaydı + Osiaan tamamlanması (uluslararası diploma). Sonuç sıralaması Nisan ortasında duyuruluyor; 1 Haziran'a kadar kontenjan içinde değilseniz NF başvurunuzu geri çekmeniz isteniyor, ardından ikinci tercih işleniyor"
+      },
+      {
+        "round": "Normal programlar (kontenjansız)",
+        "date": "1 Nisan (broşür: 'Enroll via tudelft.studielink.nl before the first of April') - bazı programlarda 1 Mayıs uygulaması programa göre değişebilir (UNVERIFIED genel kural)",
+        "note": "Program sayfasından kesin tarih teyit edilmeli"
+      },
+      {
+        "round": "Ödeme son tarihi (yabancı ön eğitimli ilk yıl öğrencileri / vize yardımı gerekenler)",
+        "date": "1 Temmuz (23:59 CEST)",
+        "note": "Financial letter'daki talimatlar izlenmeli; diğer öğrenciler için 31 Ağustos"
+      }
     ],
     "reference_letters_count": "Lisans başvurularında referans mektubu şartı bu turda görülmedi (UNVERIFIED)",
     "essays_or_personal_statement": "UNVERIFIED - lisans başvurusunda essay şartı sayfalarda geçmiyor (seçim testleri ve matching aşaması esas)",
@@ -201,7 +224,12 @@
     "core_engineering": "Aerospace (İngilizce track 308 yer, seçim testli) en güçlü İngilizce seçenek; Mechanical Engineering ve Electrical Engineering Hollandaca (NL). QS 2026'da Delft genel #47, Hollanda'da 1.",
     "design_3d_modeling": "Industrial Design Engineering B.Sc. var ancak Hollandaca öğretiliyor ve numerus clausus listesinde (15 Ocak) - İngilizce lisans yok. M.Sc. düzeyinde Industrial Design mühendisliği İngilizce seçenekleri mevcut (köprü notuna bakınız).",
     "biomedical_bioeng": "Clinical Technology B.Sc. (Hollandaca, NF, TU Delft-Leiden-Erasmus MC ortaklığı) ve Health and Technology (Hollandaca, Erasmus MC) biyomedikal kesişimin lisans kapıları; Nanobiology (İngilizce, ortak program) fizik-biyoloji-tıp kesişiminde güçlü alternatif. Nanobiology'da zorunlu matching var, NC durumu değişiklik gösteriyor (gaps).",
-    "molecular_compbio": "Nanobiology B.Sc. (İngilizce, TU Delft-Erasmus ortak; hücre süreçlerinin modellenmesi, moleküler davranış, ileri mikroskopi+programlama) moleküler/hesaplama kesişiminde en güçlü lisans. Life Science & Technology ve Molecular Science & Technology Hollandaca alternatifler."
+    "molecular_compbio": "Nanobiology B.Sc. (İngilizce, TU Delft-Erasmus ortak; hücre süreçlerinin modellenmesi, moleküler davranış, ileri mikroskopi+programlama) moleküler/hesaplama kesişiminde en güçlü lisans. Life Science & Technology ve Molecular Science & Technology Hollandaca alternatifler.",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
@@ -212,14 +240,14 @@
       "Seçim prosedürünün tüm adımları uzaktan tamamlanabiliyor"
     ],
     "risks_and_traps": [
-      "Türk diploması tek başına VWO denkliği sağlamıyor: AP kombinasyonu Türkiye satırında sunulmuyor - RC öğrencisi için fiili yol Türkiye'de 1 yıl lisans (60 ECTS, %75 GPA) veya uygunluk ön-değerlendirmesi; bu, Hollanda grubundaki en sert diploma bariyeri",
-      "AP yolu ABD diplomasına bağlı: en az 4 AP (min 3) + program zorunluları; AP Seminar/Research/Capstone açıkça kabul dışı. RC'de ABD diploması olmadığı için AP'ler Delft kapısını açmıyor (Mayıs 2027 sınavları dahil)",
+      "Türk diploması tek başına VWO denkliği sağlamıyor: AP kombinasyonu Türkiye satırında sunulmuyor - İngilizce eğitim veren özel Türk lisesi öğrencisi için fiili yol Türkiye'de 1 yıl lisans (60 ECTS, %75 GPA) veya uygunluk ön-değerlendirmesi; bu, Hollanda grubundaki en sert diploma bariyeri",
+      "AP yolu ABD diplomasına bağlı: en az 4 AP (min 3) + program zorunluları; AP Seminar/Research/Capstone açıkça kabul dışı. İngilizce eğitim veren özel Türk liselerinde ABD diploması olmadığı için AP'ler Delft kapısını açmıyor (Mayıs 2027 sınavları dahil)",
       "Lisans bursu YOK: TU Delft bursları yalnızca MSc düzeyinde; Non-EU BSc harcı 2027/28'de 20.563 EUR/yıl - üç yıllık toplam ~62.000 EUR + yaşam",
       "Numerus fixus 15 Ocak son tarihi kritik: Studielink + Osiaan kaydı bu tarihe yetişmezse seçim prosedürüne girilemiyor; Nanobiology ve Industrial Design'ın güncel NF durumu sayfalar arasında çelişiyor (gaps)",
       "Hollandaca programlar (Mechanical, Industrial Design, Clinical Technology, EE) Hollandaca yeterlilik istiyor; İngilizce track'lerde Hollandaca şartı yok ancak bilingual track'lerde Hollandaca okuma/yazma şart",
       "IND yaşam gideri (14.200 EUR/yıl) Delft konut ortalamasının (909 €/ay) altında kalabilir; konut bulmak zor - erken ödeme şart"
     ],
-    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) Diploma bariyeri: Delft için Türkiye'de 1 yıl lisans (60 ECTS, GPA ≥%75) planını L11'de değerlendir - YKS yerleşmesi bu kapıyı açmıyor, AP'ler de Türkiye rotasında sayılmıyor. AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) L10 ders yüküdür, puan değildir (sınavlar Mayıs 2027); Delft ABD rotasındaki 4 AP kuralı RC'ye uygulanmıyor. (2) İngilizce: IELTS ≥6.5 veya TOEFL iBT ≥90 (tek test, 2 yıldan eski olmayan) sertifikasını L11'de al; RC muafiyeti yok. (3) Seçim testleri: Aerospace/CSE için matematik+fizik seçim testine hazırlığı L11-L12'ye yay (Calculus BC + Physics C düzeyi hedefle - AP'lerin kendisi puan olarak geçmese de içerik hazırlığı testlere yarar). (4) Takvim: NF programları 15 Ocak Studielink son tarihi - L12 güz döneminde kayıtları tamamla. (5) Maddi plan: 2027/28 BSc harcı 20.563 EUR/yıl + IND yaşam bütçesi (14.200 EUR) + konut zorluğu; bursun yalnızca MSc'de olduğunu hesaba kat. (6) Hollandaca alternatifleri (Mechanical, Industrial Design) açık tutmak istersen Hollandaca kurslarına L11'de başla."
+    "rk_l11_l12_course_advice": "Beş alanı eşit açık tutmak için: (1) Diploma bariyeri: Delft için Türkiye'de 1 yıl lisans (60 ECTS, GPA ≥%75) planını L11'de değerlendir - YKS yerleşmesi bu kapıyı açmıyor, AP'ler de Türkiye rotasında sayılmıyor. AP Chemistry (5 sa/hafta) ve AP Seminar (2 sa/hafta) L10 ders yüküdür, puan değildir (sınavlar Mayıs 2027); Delft ABD rotasındaki 4 AP kuralı İngilizce eğitim veren özel Türk liselerine uygulanmıyor. (2) İngilizce: IELTS ≥6.5 veya TOEFL iBT ≥90 (tek test, 2 yıldan eski olmayan) sertifikasını L11'de al; İngilizce lise muafiyeti yok. (3) Seçim testleri: Aerospace/CSE için matematik+fizik seçim testine hazırlığı L11-L12'ye yay (Calculus BC + Physics C düzeyi hedefle - AP'lerin kendisi puan olarak geçmese de içerik hazırlığı testlere yarar). (4) Takvim: NF programları 15 Ocak Studielink son tarihi - L12 güz döneminde kayıtları tamamla. (5) Maddi plan: 2027/28 BSc harcı 20.563 EUR/yıl + IND yaşam bütçesi (14.200 EUR) + konut zorluğu; bursun yalnızca MSc'de olduğunu hesaba kat. (6) Hollandaca alternatifleri (Mechanical, Industrial Design) açık tutmak istersen Hollandaca kurslarına L11'de başla."
   },
   "verification_gaps": [
     "Nanobiology ve Industrial Design Engineering'in güncel numerus fixus durumu: program sayfaları ile genel listeler arasında çelişki var (Nanobiology program sayfası NC yok diyor; eski listelerde var. Industrial Design genel NC listesinde var, bachelor listesinde etiket görünmüyor) - başvuru öncesi güncel durum teyit edilmeli",

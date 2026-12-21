@@ -113,7 +113,7 @@
     "requires_yks_placement": false,
     "requires_foundation_or_studienkolleg": false,
     "minimum_gpa_percent": null,
-    "details": "12 yıllık Türk MEB Lise Diploması (Robert Kolej) doğrudan geçerlidir; YKS veya hazırlık gerekmez. Başvuruda 4 lisans okulundan (Penn Engineering SEAS, College of Arts & Sciences, Wharton, Nursing) biri seçilir; fakülteler arası ders alma (One University) çok geniştir."
+    "details": "12 yıllık Türk MEB Lise Diploması (İngilizce eğitim veren özel Türk lisesi) doğrudan geçerlidir; YKS veya hazırlık gerekmez. Başvuruda 4 lisans okulundan (Penn Engineering SEAS, College of Arts & Sciences, Wharton, Nursing) biri seçilir; fakülteler arası ders alma (One University) çok geniştir."
   },
   "ap_requirements": {
     "ap_required_or_accepted": "accepted_optional_for_credit (kabulde AP kotası yok; SAT/ACT zorunlu; Penn Engineering'de seçili AP sınavlarından alınan 5 puanı ders kredisi ve muafiyet verir)",
@@ -121,11 +121,21 @@
     "min_ap_scores": "Penn Engineering (SEAS) için genellikle 5 zorunludur: Calculus BC 5 → MATH 1300 (1 c.u., 2025+); Physics C Mechanics 5 → PHYS 0150 (1.5 c.u.); Physics C E&M 5 → PHYS 0151 (1.5 c.u.); Chemistry 5 → EAS 0091 (1 c.u., yalnız Engineering); CS A 5 → CIS 1100 (1 c.u.). EŞDEĞER DERS PENN'DE ALINIRSA AP KREDİSİ YANAR (forfeited)!",
     "ap_calc_ab_accepted": false,
     "mandatory_ap_subjects_by_field": {
-      "cs_software": ["Zorunlu AP yok. AP CS A (5 → CIS 1100) ve AP Calculus BC (5 → MATH 1300) doğrudan kredi verir; AP Calculus AB KREDİ VERMEZ"],
-      "core_engineering": ["Zorunlu AP yok. AP Calculus BC (5), AP Physics C Mech (5), AP Physics C E&M (5) ve AP Chemistry (5 → EAS 0091) Engineering'de tam kredi/muafiyet sağlar"],
-      "design_3d_modeling": ["Zorunlu AP yok. Visual & Interactive Computing / DMD (SEAS) için AP CS A 5 ve Calculus BC 5 güçlü hazırlık + kredi sağlar"],
-      "biomedical_bioeng": ["Zorunlu AP yok. AP Calculus BC, Physics C ve Chemistry (5) kredi verir; AP Biology UPenn'de KREDİ VERMEZ"],
-      "molecular_compbio": ["Zorunlu AP yok (College of Arts & Sciences kendi AP tablosunu uygular; AP Biology kredi vermez)"]
+      "cs_software": [
+        "Zorunlu AP yok. AP CS A (5 → CIS 1100) ve AP Calculus BC (5 → MATH 1300) doğrudan kredi verir; AP Calculus AB KREDİ VERMEZ"
+      ],
+      "core_engineering": [
+        "Zorunlu AP yok. AP Calculus BC (5), AP Physics C Mech (5), AP Physics C E&M (5) ve AP Chemistry (5 → EAS 0091) Engineering'de tam kredi/muafiyet sağlar"
+      ],
+      "design_3d_modeling": [
+        "Zorunlu AP yok. Visual & Interactive Computing / DMD (SEAS) için AP CS A 5 ve Calculus BC 5 güçlü hazırlık + kredi sağlar"
+      ],
+      "biomedical_bioeng": [
+        "Zorunlu AP yok. AP Calculus BC, Physics C ve Chemistry (5) kredi verir; AP Biology UPenn'de KREDİ VERMEZ"
+      ],
+      "molecular_compbio": [
+        "Zorunlu AP yok (College of Arts & Sciences kendi AP tablosunu uygular; AP Biology kredi vermez)"
+      ]
     },
     "excluded_ap_subjects": [
       "AP Calculus AB: Penn'de ders kredisi VERMEZ (yalnızca hazırlık/placement)",
@@ -152,7 +162,7 @@
     "english_tests_and_min_scores": "Muafiyet dışındaki adaylar için TOEFL iBT (kod 2926; MyBest kabul edilmez), IELTS Academic (One Skill Retake kabul edilmez) veya DET zorunludur (testler 1 Nisan 2025 sonrası olmalı; sabit katı minimum taban puan yayımlanmamış — UNVERIFIED).",
     "rc_english_medium_waiver_accepted": true,
     "local_language_requirement": null,
-    "notes": "RESMİ MUAFİYET: Kayıt tarihine kadar en az 3 yıl boyunca ana eğitim dili İngilizce olan bir ortaöğretim kurumunda okumuş adaylar İngilizce yeterlilik sınavından OTOMATİK MUAFTIR. Robert Kolej öğrencileri doğrudan muaftır."
+    "notes": "RESMİ MUAFİYET: Kayıt tarihine kadar en az 3 yıl boyunca ana eğitim dili İngilizce olan bir ortaöğretim kurumunda okumuş adaylar İngilizce yeterlilik sınavından OTOMATİK MUAFTIR. İngilizce eğitim veren özel Türk lisesi öğrencileri doğrudan muaftır."
   },
   "application_process": {
     "portal": "Common Application, Coalition on Scoir veya QuestBridge (tek fakülte seçilerek) + Penn Applicant Portal",
@@ -200,13 +210,18 @@
     "core_engineering": "Mechanical Engineering & Applied Mechanics (MEAM) B.S.E. ve Materials Science & Engineering (MSE) B.S.E. — Penn Engineering içinde aynı fakülte havuzunda yer alır.",
     "design_3d_modeling": "Digital Media Design (DMD — Fall 2027'de Visual and Interactive Computing B.S.E. oluyor!): 3B bilgisayar grafikleri + animasyon + VR + tasarım kesişiminde dünyanın en özgün mühendislik lisanslarından biridir; ayrıca IPD yüksek lisans köprüsü vardır.",
     "biomedical_bioeng": "Bioengineering B.S.E. (SEAS): nöromühendislik, biyomekanik, tıbbi görüntüleme, biyomalzeme — DMD/Visual Computing, CS ve MEAM ile aynı SEAS havuzundadır.",
-    "molecular_compbio": "Biochemistry B.A. (1 yıl zorunlu laboratuvar araştırması) ve Biology Molecular/Genomics hatları — ancak College of Arts & Sciences (SAS) altındadır (SEAS'tan farklı fakülte başvurusu)."
+    "molecular_compbio": "Biochemistry B.A. (1 yıl zorunlu laboratuvar araştırması) ve Biology Molecular/Genomics hatları — ancak College of Arts & Sciences (SAS) altındadır (SEAS'tan farklı fakülte başvurusu).",
+    "econ_business_finance": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "humanities_arts_media": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "law_ir_politics": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "medicine_health": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır.",
+    "psychology_cogsci": "UNVERIFIED — Faz 1 dosyası ilk 5 STEM/tasarım alanı odaklı hazırlandı; bu alanın program/kabul detayları ayrıca doğrulanmamıştır."
   },
   "general_notes": {
     "advantages": [
       "QS 2026 #15; Digital Media Design → Visual & Interactive Computing B.S.E. programı 3B grafik/animasyon/tasarım + bilgisayar mühendisliği kesişiminde ABD'deki en seçkin lisans programıdır",
       "Kabul edilirse %100 demonstrated need KREDİSİZ (No-Loan) karşılanır (Quaker Commitment: ≤$200k harçsız, <$75k tam kapsam); Penn Engineering içinde CS, MEAM, MSE, Bioengineering ve DMD/Visual Computing aynı fakültededir",
-      "Robert Kolej ≥3 yıl İngilizce eğitim diliyle dil sınavından OTOMATİK MUAFTIR; AP Calculus BC, Physics C, Chemistry ve CS A (5) gerçek ders kredisi verir",
+      "İngilizce eğitim veren özel Türk lisesi ≥3 yıl İngilizce eğitim diliyle dil sınavından OTOMATİK MUAFTIR; AP Calculus BC, Physics C, Chemistry ve CS A (5) gerçek ders kredisi verir",
       "Class of 2029 ~%4,9 (72.500+ başvuru), Class of 2030 ~%5,4 (~61.000 başvuru)"
     ],
     "risks_and_traps": [
@@ -220,7 +235,7 @@
   "verification_gaps": [
     "2027-28 Cost of Attendance tablosu henüz yayımlanmamış; Trustee onaylı resmi 2026-27 COA (99.082 USD) kullanıldı",
     "QS by Subject 2026 disiplin sıralamaları doğrulanmadı",
-    "İngilizce testi (TOEFL/IELTS/DET) sabit sayısal taban puanı yayımlanmamış (RC öğrencisi ≥3 yıl İngilizce eğitimle zaten otomatik muaf)",
+    "İngilizce testi (TOEFL/IELTS/DET) sabit sayısal taban puanı yayımlanmamış (İngilizce eğitim veren özel Türk lisesi öğrencisi ≥3 yıl İngilizce eğitimle zaten otomatik muaf)",
     "Uluslararası adaylar için ayrı kabul oranı ve Türk vatandaşı kabul sayısı resmi sayfalarda ayrı verilmedi",
     "F-1/I-20 vize finansal kanıt tutarı ve Penn Student Insurance Plan (PSIP) 2026-27 primi ayrıntılı doğrulanmadı"
   ],
