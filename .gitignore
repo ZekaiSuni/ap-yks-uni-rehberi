@@ -2,6 +2,8 @@
 app/node_modules/
 app/dist/
 app/dist-standalone/
+.vite/
+app/.vite/
 
 # Kurumsal / üçüncü taraf PDF kaynakları asla repoya yüklenmez
 kaynaklar/*.pdf
