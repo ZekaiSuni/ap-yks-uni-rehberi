@@ -40,7 +40,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             title="Bu uygulama resmî bir okul uygulaması değildir ve karar verici değildir."
           >
             <ShieldAlert size={14} />
-            Bağımsız açık kaynak araçtır — Resmî okul uygulaması değildir; karar aile &amp; danışmanlığa aittir
+            Bağımsız açık kaynak araçtır — Resmî okul uygulaması değildir; karar öğrenci ve aileye aittir
           </span>
 
           <a

@@ -4,7 +4,7 @@ Lise ders seçimi, **AP + YKS** müfredat dengesi ve yurtiçi/yurtdışı ünive
 
 **Canlı Uygulama:** https://zekaisuni.github.io/ap-yks-uni-rehberi/
 
-> **Önemli Sorumluluk Reddi:** Bu uygulama **resmî bir okul veya kurum uygulaması değildir** ve karar verici değildir. Seçmeli ders kural motoru, örnek olarak *2027–2028 örnek AP/YKS uyumlu özel lise seçmeli ders çizelgesi* referans alınarak hazırlanmıştır. Kurallar, harçlar ve sınav tarihleri her yıl değişebilir; nihai kararlar öncesinde **okul danışmanlığı** ve ilgili üniversitelerin resmî web siteleri mutlaka kontrol edilmelidir.
+> **Önemli Sorumluluk Reddi:** Bu uygulama **resmî bir okul veya kurum uygulaması değildir** ve karar verici değildir. Seçmeli ders kural motoru, örnek olarak *2027–2028 örnek AP/YKS uyumlu özel lise seçmeli ders çizelgesi* referans alınarak hazırlanmıştır. Kurallar, harçlar ve sınav tarihleri her yıl değişebilir; nihai karar **öğrenci ve aileye** aittir; karar öncesinde güncel okul kuralları ve ilgili üniversitelerin resmî web siteleri mutlaka kontrol edilmelidir.
 
 ## Gizlilik (KVKK — Sıfır Veri)
 - Uygulama **%100 tarayıcı içinde (client-side)** çalışır.
