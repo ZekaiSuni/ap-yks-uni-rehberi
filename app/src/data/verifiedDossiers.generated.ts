@@ -12045,23 +12045,23 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 );
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
-  "totalPlanned": 37,
+  "totalPlanned": 70,
   "verifiedCount": 37,
   "byRegion": {
     "EU": {
-      "total": 20,
+      "total": 30,
       "done": 20
     },
     "UK": {
-      "total": 7,
+      "total": 12,
       "done": 7
     },
     "US": {
-      "total": 10,
+      "total": 18,
       "done": 10
     },
     "TR": {
-      "total": 0,
+      "total": 10,
       "done": 0
     }
   },
@@ -12435,6 +12435,336 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "official_domain": "columbia.edu",
       "status": "done",
       "verified_date": "2026-12-17"
+    },
+    {
+      "order": 38,
+      "id": "uk_lse",
+      "name": "London School of Economics and Political Science (LSE)",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "lse.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 39,
+      "id": "uk_kcl",
+      "name": "King's College London",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "kcl.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 40,
+      "id": "uk_bristol",
+      "name": "University of Bristol",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "bristol.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 41,
+      "id": "uk_durham",
+      "name": "Durham University",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "durham.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 42,
+      "id": "uk_ual",
+      "name": "University of the Arts London (UAL)",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "arts.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 43,
+      "id": "eu_bocconi",
+      "name": "Bocconi University",
+      "country": "İtalya",
+      "region": "EU",
+      "official_domain": "unibocconi.it",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 44,
+      "id": "eu_sciencespo",
+      "name": "Sciences Po Paris",
+      "country": "Fransa",
+      "region": "EU",
+      "official_domain": "sciencespo.fr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 45,
+      "id": "eu_eur",
+      "name": "Erasmus University Rotterdam (EUR)",
+      "country": "Hollanda",
+      "region": "EU",
+      "official_domain": "eur.nl",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 46,
+      "id": "eu_uva",
+      "name": "University of Amsterdam (UvA)",
+      "country": "Hollanda",
+      "region": "EU",
+      "official_domain": "uva.nl",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 47,
+      "id": "eu_leiden",
+      "name": "Leiden University",
+      "country": "Hollanda",
+      "region": "EU",
+      "official_domain": "universiteitleiden.nl",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 48,
+      "id": "eu_hsg",
+      "name": "University of St. Gallen (HSG)",
+      "country": "İsviçre",
+      "region": "EU",
+      "official_domain": "unisg.ch",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 49,
+      "id": "eu_ie",
+      "name": "IE University",
+      "country": "İspanya",
+      "region": "EU",
+      "official_domain": "ie.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 50,
+      "id": "eu_unimi",
+      "name": "University of Milan (Statale)",
+      "country": "İtalya",
+      "region": "EU",
+      "official_domain": "unimi.it",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 51,
+      "id": "eu_pavia",
+      "name": "University of Pavia",
+      "country": "İtalya",
+      "region": "EU",
+      "official_domain": "unipv.it",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 52,
+      "id": "eu_lmu",
+      "name": "LMU Munich (Ludwig-Maximilians-Universität)",
+      "country": "Almanya",
+      "region": "EU",
+      "official_domain": "lmu.de",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 53,
+      "id": "us_stanford",
+      "name": "Stanford University",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "stanford.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 54,
+      "id": "us_uchicago",
+      "name": "University of Chicago",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "uchicago.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 55,
+      "id": "us_nyu",
+      "name": "New York University (NYU)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "nyu.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 56,
+      "id": "us_duke",
+      "name": "Duke University",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "duke.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 57,
+      "id": "us_northwestern",
+      "name": "Northwestern University",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "northwestern.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 58,
+      "id": "us_ucberkeley",
+      "name": "University of California, Berkeley",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "berkeley.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 59,
+      "id": "us_cmu",
+      "name": "Carnegie Mellon University (CMU)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "cmu.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 60,
+      "id": "us_risd",
+      "name": "Rhode Island School of Design (RISD)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "risd.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 61,
+      "id": "tr_itu",
+      "name": "İstanbul Teknik Üniversitesi (İTÜ)",
+      "country": "Türkiye",
+      "region": "TR",
+      "official_domain": "itu.edu.tr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 62,
+      "id": "tr_odtu",
+      "name": "Orta Doğu Teknik Üniversitesi (ODTÜ)",
+      "country": "Türkiye",
+      "region": "TR",
+      "official_domain": "metu.edu.tr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 63,
+      "id": "tr_bogazici",
+      "name": "Boğaziçi Üniversitesi",
+      "country": "Türkiye",
+      "region": "TR",
+      "official_domain": "bogazici.edu.tr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 64,
+      "id": "tr_koc",
+      "name": "Koç Üniversitesi",
+      "country": "Türkiye",
+      "region": "TR",
+      "official_domain": "ku.edu.tr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 65,
+      "id": "tr_sabanci",
+      "name": "Sabancı Üniversitesi",
+      "country": "Türkiye",
+      "region": "TR",
+      "official_domain": "sabanciuniv.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 66,
+      "id": "tr_bilkent",
+      "name": "Bilkent Üniversitesi",
+      "country": "Türkiye",
+      "region": "TR",
+      "official_domain": "bilkent.edu.tr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 67,
+      "id": "tr_galatasaray",
+      "name": "Galatasaray Üniversitesi",
+      "country": "Türkiye",
+      "region": "TR",
+      "official_domain": "gsu.edu.tr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 68,
+      "id": "tr_hacettepe",
+      "name": "Hacettepe Üniversitesi",
+      "country": "Türkiye",
+      "region": "TR",
+      "official_domain": "hacettepe.edu.tr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 69,
+      "id": "tr_cerrahpasa",
+      "name": "İstanbul Üniversitesi-Cerrahpaşa",
+      "country": "Türkiye",
+      "region": "TR",
+      "official_domain": "iuc.edu.tr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 70,
+      "id": "tr_msgsu",
+      "name": "Mimar Sinan Güzel Sanatlar Üniversitesi",
+      "country": "Türkiye",
+      "region": "TR",
+      "official_domain": "msgsu.edu.tr",
+      "status": "pending",
+      "verified_date": null
     }
   ],
   "syncedAt": "2026-12-21"

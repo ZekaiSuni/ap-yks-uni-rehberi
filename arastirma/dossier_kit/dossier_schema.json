@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "AP-YKS Universite RehberiSingleUniversityDossier",
-  "description": "Tek bir üniversite için 5 eşit alana (CS/Yazılım, Çekirdek Mühendislik, 3B/Ürün Tasarımı, Biyomedikal/Biyomühendislik, Moleküler/Biyoinformatik) tarafsız yaklaşan resmi kayıt-kabul dosyası şeması.",
+  "title": "AP-YKS-Universite-Rehberi-SingleUniversityDossier-v2",
+  "description": "Tek bir üniversite için 10 eşit alana (CS/Yazılım, Çekirdek Müh., Mimarlık/3B Tasarım, Biyomedikal/Biyomüh., Moleküler/Temel Bilimler, Tıp/Diş/Sağlık, Ekonomi/İşletme/Finans, Hukuk/Siyaset/Uİ, Psikoloji/Bilişsel Bilim, Beşeri/Edebiyat/Medya/Sanat) tarafsız yaklaşan resmi kayıt-kabul dosyası şeması. Türkiye üniversitelerinde (region='TR') YKS puan türü/taban sıralama bilgileri standardized_and_entrance_tests ve programs[].subject_specific_prereqs içinde, AP 1. sınıf kredi muafiyeti ap_requirements.ap_credit_exemption_note içinde yer alır.",
   "type": "object",
   "required": [
     "id",
@@ -35,13 +35,33 @@
     "qs_2026_engineering_or_subject": { "type": ["string", "null"] },
     "programs": {
       "type": "array",
+      "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["field_category", "name", "degree_type", "duration_years", "language", "subject_specific_prereqs", "official_program_url"],
+        "required": [
+          "field_category",
+          "name",
+          "degree_type",
+          "duration_years",
+          "language",
+          "subject_specific_prereqs",
+          "official_program_url"
+        ],
         "properties": {
           "field_category": {
             "type": "string",
-            "enum": ["cs_software", "core_engineering", "design_3d_modeling", "biomedical_bioeng", "molecular_compbio"]
+            "enum": [
+              "cs_software",
+              "core_engineering",
+              "design_3d_modeling",
+              "biomedical_bioeng",
+              "molecular_compbio",
+              "medicine_health",
+              "econ_business_finance",
+              "law_ir_politics",
+              "psychology_cogsci",
+              "humanities_arts_media"
+            ]
           },
           "name": { "type": "string" },
           "ucas_or_program_code": { "type": ["string", "null"] },
@@ -63,13 +83,18 @@
     "masters_bridge_note": { "type": ["string", "null"] },
     "fit_by_field": {
       "type": "object",
-      "required": ["cs_software", "core_engineering", "design_3d_modeling", "biomedical_bioeng", "molecular_compbio"],
+      "minProperties": 1,
       "properties": {
         "cs_software": { "type": ["string", "null"] },
         "core_engineering": { "type": ["string", "null"] },
         "design_3d_modeling": { "type": ["string", "null"] },
         "biomedical_bioeng": { "type": ["string", "null"] },
-        "molecular_compbio": { "type": ["string", "null"] }
+        "molecular_compbio": { "type": ["string", "null"] },
+        "medicine_health": { "type": ["string", "null"] },
+        "econ_business_finance": { "type": ["string", "null"] },
+        "law_ir_politics": { "type": ["string", "null"] },
+        "psychology_cogsci": { "type": ["string", "null"] },
+        "humanities_arts_media": { "type": ["string", "null"] }
       }
     },
     "general_notes": {

@@ -70,7 +70,7 @@ describe('AP–YKS Üniversite Rehberi — Genel Kural & Topluluk Motoru', () =>
 
   it('37 doğrulanmış dosya + 12 bildirimsel topluluk kartı = 58 yolun tamamı geçerli alanlara bağlıdır', () => {
     expect(VERIFIED_DOSSIERS.length).toBe(37);
-    expect(DOSSIER_PROGRESS.totalPlanned).toBe(37);
+    expect(DOSSIER_PROGRESS.totalPlanned).toBe(70);
     expect(COMMUNITY_PATHWAYS.length).toBe(12);
     expect(ALL_PATHWAYS.length).toBe(58);
     expect(TRACKS.length).toBe(10);
