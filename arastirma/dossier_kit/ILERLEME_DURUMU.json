@@ -1215,7 +1215,7 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "birmingham.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "core_engineering",
@@ -1224,8 +1224,8 @@
         "law_ir_politics",
         "psychology_cogsci"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #76): Tıp (UCAT), Hukuk, Mühendislik, CS & Türk diploması/AP kabulü"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #76 (QS 2027 #68; Dentistry #19). 42 program, 71 canlı URL, 7 doğrulama boşluğu. Türk Lise Diploması (certain schools) 72–88/100 ile doğrudan giriş; AP rotasında 3 ayrı konu testi (A-level Math gerektirenlerde AP Calc BC şart, AB red!). Tıp MBChB (max 28 ulus., UCAT) & Diş BDS (max 3 ulus., UCAT); Hukuk LLB'de LNAT yok. 2027/28 harç: £24.840–£33.300 (Tıp £33.750/£53.880, Diş £30.180/£53.880). High Fliers Türkiye bursu £5.000 (15 Haz 2027). İngilizce özel lise muafiyeti yok; vize Londra dışı £10.827."
     },
     {
       "order": 72,
@@ -1234,7 +1234,7 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "gla.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "medicine_health",
         "law_ir_politics",
@@ -1244,8 +1244,8 @@
         "econ_business_finance",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #79): İskoç 4 yıllık lisans yapısı, Tıp (UCAT), Hukuk, CS, Mühendislik & AP"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #79 (QS 2027 #80; Dentistry UK #1, Law UK #2). 33 program (İskoç 4 yıllık yapı), 58 canlı URL, 8 doğrulama boşluğu. Türk 4 yıllık MEB diploması %75–85 ile doğrudan 1. sınıf girişi (YKS/GIC gerekmez); AP rotasında 3 AP (5,5,5 / 5,5,4 / 5,4,4) veya SAT 1280+2 AP. Tıp/Diş UCAT (15 Eki, IELTS 7.0/7.0); Scots/Common Law LNAT zorunlu. GSA ortak PDE portfolyosuz (£26.000/yıl). 2027/28 harç: £28.275–£33.708 (Vet £38.670, Diş £60.255, Tıp £67.112). World Changers Türkiye bursu £7.000–£10.000/yıl."
     },
     {
       "order": 73,
@@ -1254,7 +1254,7 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "leeds.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "core_engineering",
         "cs_software",
@@ -1264,8 +1264,8 @@
         "medicine_health",
         "humanities_arts_media"
       ],
-      "verified_date": null,
-      "notes": "Faz 2 (QS 2026 #86): Mühendislik, Tasarım/Medya, İşletme, Tıp (UCAT) & Türk diploması/AP"
+      "verified_date": "2026-12-21",
+      "notes": "QS 2026 #86 (QS 2027 #77; 5 geniş alan ilk 100). 39 program (10/10 alan), 60 canlı URL, 7 doğrulama boşluğu. Türk Lise Diploması (onaylı okullar) %72–88 doğrudan veya IFY Foundation (£25.500–£26.000; TR £5.000 otomatik indirim). AP rotası: 3 AP (4–5; LUBS AAA=5,5,5, AP Seminar/Research hariç, Calc AB/BC >=3). Tıp/Diş UCAT (15 Eki, IELTS 7.5/7.0); Hukuk LLB'de LNAT yok. 2027/28 sabit harç: £27.300–£33.800 (Tıp £50.500, Diş £53.900). Int. Excellence bursu £3.000–£16.000 (11 Nis 2027). 1 Tem öncesi yurt garantisi."
     },
     {
       "order": 74,

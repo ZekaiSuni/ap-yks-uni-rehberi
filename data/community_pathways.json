@@ -1562,5 +1562,137 @@
       "L10–L12 boyunca gözleme dayalı çizim, 3B çalışma ve süreç eskizlerini içeren 12–20 parçalık portfolyo oluşturun.",
       "BRDD hedefinde hem Brown hem RISD başvurularını (aynı ortak makaleyle) ayrı ayrı takip edin."
     ]
+  },
+  {
+    "id": "comm_uk_birmingham_direct",
+    "dossierId": "uk_birmingham",
+    "region": "UK",
+    "country": "İngiltere",
+    "university": "University of Birmingham",
+    "program": "CS / Mühendislik / Tıp (UCAT) / Hukuk (LNAT Yok) / Ekonomi / Psikoloji",
+    "qsRankLabel": "QS 2026 #76 • Dent #19",
+    "qsRankNumeric": 76,
+    "title": "Birmingham — TR Diploması (72–88) / 3 AP, LNAT'sız Hukuk & High Fliers Bursu",
+    "degreeDuration": "3–5 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "£24.840–£33.300/yıl (2027/28 sabit; Tıp £33.750/£53.880) • High Fliers TR £5.000",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["medicine_health", "core_engineering_cad", "cs_software_modeling", "biomed_medtech", "molbio_compbio", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "MBChB Medicine (max 28 ulus., UCAT) & BDS Dentistry (max 3 ulus., UCAT)",
+      "LLB Law (LNAT istenmez!) • BSc Economics / Accounting & Finance / IR / PPE",
+      "CS/AI, Mech/EE/Civil/Aero/Materials, Biomedical Science, Psychology & Humanities"
+    ],
+    "requiredExams": [
+      "Türk Lise Diploması (belirli okullar): A*AA=88, AAA=85, AAB=80, ABB=75, BBB=72/100",
+      "AP rotası: 3 ayrı konu testi (A-level Math gerekenlerde AP Calculus BC şart, AB red!)",
+      "Tıp/Diş: UCAT + 15 Ekim • Hukuk: LNAT yok • IELTS 6.0–7.0 (TR özel lise muaf değil)"
+    ],
+    "deadlineNote": "Tıp/Diş: 15 Eki • UCAS: 13 Oca • High Fliers TR bursu: 15 Haz 2027",
+    "sourceNote": "Resmî birmingham.ac.uk (71 canlı URL, 2027/28 harçlar) + QS 2026 #76 (QS 2027 #68) doğrulandı.",
+    "rules": {
+      "minGpa": 75,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "LNAT istemeyen Russell Group Hukuk ve Türk lise diplomasıyla (72–88) AP'siz doğrudan giriş imkânı.",
+      "High Fliers Türkiye bursu (£5.000) ve kayıt yılı boyunca sabitlenen öğrenim ücretleri."
+    ],
+    "risks": [
+      "A-level Math şartlı bölümlerde AP Calculus AB kesinlikle kabul edilmez (BC zorunlu); BDS Diş kotası yalnız 3 kişi.",
+      "UK kampüsünde bağımsız Mimarlık/Ürün Tasarımı ve BEng Biyomedikal Mühendisliği yoktur."
+    ],
+    "bridgeActions": [
+      "Matematik gerektiren bölümlerde AP Calculus BC planlayın; Hukuk/IR/Ekonomi için L12 ortalamasını ≥%85 tutun.",
+      "Tıp/Diş için UCAT'ı L11 yazında, High Fliers burs başvurusunu 15 Haziran öncesi tamamlayın."
+    ]
+  },
+  {
+    "id": "comm_uk_glasgow_direct",
+    "dossierId": "uk_glasgow",
+    "region": "UK",
+    "country": "İngiltere",
+    "university": "University of Glasgow",
+    "program": "İskoç 4 Yıl — Tıp/Diş/Vet / Hukuk (LNAT) / CS / Müh. / GSA Ortak PDE",
+    "qsRankLabel": "QS 2026 #79 • Dent #1 UK",
+    "qsRankNumeric": 79,
+    "title": "Glasgow — TR Diploması (%75–85), İskoç 4 Yıl & £10k World Changers Bursu",
+    "degreeDuration": "4–5 Yıl • İngilizce (İskoçya)",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "£28.275–£33.708/yıl (2027/28; PDE £26k, Vet £38.7k, Tıp £67.1k) • £7k–£10k/yıl burs",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["medicine_health", "law_ir_politics", "cs_software_modeling", "core_engineering_cad", "design_3d_industrial", "biomed_medtech", "molbio_compbio", "econ_business_finance", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "MBChB Medicine, BDS Dentistry (UK #1), BVMS Vet Med (AVMA akredite) — 15 Eki, UCAT",
+      "Scots Law & Common Law LLB (LNAT zorunlu; UK #2)",
+      "GSA ortak Product Design Engineering (portfolyosuz!), CS/AI/Software, Aero/Mech/EE/Biomed, Econ/Finance"
+    ],
+    "requiredExams": [
+      "Türk 4 yıllık MEB diploması: %75 (çoğu), %80 (Finans/Tıp), %85 (CS/AI/Hukuk) — YKS/GIC gerekmez",
+      "AP rotası: 3 AP (5,5,5 / 5,5,4 / 5,4,4) veya SAT 1280 / ACT 27 + 2 AP",
+      "IELTS 6.5/6.0 (Tıp/Diş 7.0/7.0) veya TOEFL yeni ölçek ≥92 (alt ≥4.5)"
+    ],
+    "deadlineNote": "Tıp/Diş/Vet: 15 Eki • UCAS: 13 Oca",
+    "sourceNote": "Resmî gla.ac.uk (58 canlı URL, 2027/28 harçlar, QS 2026 #79 / QS 2027 #80) doğrulandı.",
+    "rules": {
+      "minGpa": 75,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Türk 4 yıllık MEB diplomasıyla doğrudan 1. sınıf kabulü ve yıllık £7.000–£10.000 otomatik World Changers bursu.",
+      "GSA ortak Product Design Engineering (portfolyosuz!) ve 10/10 eşit alanda kapsamlı program yelpazesi."
+    ],
+    "risks": [
+      "Scots Law ve Common Law'a aynı anda başvurulamaz ve ikisinde de LNAT zorunludur; Tıp/Diş'te tekrar (resit) yasağı var.",
+      "World Changers bursu Tıp, Diş, Vet ve GSA PDE için geçerli değildir; bağımsız BArch Mimarlık yoktur."
+    ],
+    "bridgeActions": [
+      "CS/Hukuk hedefinde L12 ortalamasını ≥%85, diğer alanlarda ≥%80 bandında koruyun.",
+      "Tıp/Diş için UCAT, Hukuk için LNAT takvimini L12 sonbaharında tamamlayın."
+    ]
+  },
+  {
+    "id": "comm_uk_leeds_direct",
+    "dossierId": "uk_leeds",
+    "region": "UK",
+    "country": "İngiltere",
+    "university": "University of Leeds",
+    "program": "CS / Müh. / Mimarlık-Tasarım / Tıp-Diş / Hukuk (LNAT Yok) / İşletme / Medya",
+    "qsRankLabel": "QS 2026 #86 • 10/10 Alan",
+    "qsRankNumeric": 86,
+    "title": "Leeds — 10/10 Alan, TR Diploması (%72–88) / IFY (£5k), LNAT'sız Hukuk & Burs",
+    "degreeDuration": "3–5 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "£27.300–£33.800/yıl (2027/28 sabit; Tıp £50.5k, Diş £53.9k) • £3k–£16k burs",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "design_3d_industrial", "biomed_medtech", "molbio_compbio", "medicine_health", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "CS/AI, Mech/Aero/Auto/Civil/EEE/ChemEng, Biomedical/Medical Eng., Genetics/Biochem",
+      "Architecture, Product/Graphic/Fashion Design, Film/Media/Comm., Fine Art",
+      "MBChB Medicine & BChD Dentistry (UCAT) • LLB Law (LNAT yok!) • Economics/Finance/Business"
+    ],
+    "requiredExams": [
+      "Türk Lise Diploması (onaylı okullar %72–88) veya IFY Foundation (TR £5.000 otomatik indirim)",
+      "AP rotası: 3 AP (4–5; LUBS AAA=5,5,5, AP Seminar/Research hariç, Calc AB/BC ≥3)",
+      "IELTS 6.0–6.5 (Tıp 7.5/S7.5, Diş 7.0/LS7.5) veya TOEFL yeni 1–6 ölçeği"
+    ],
+    "deadlineNote": "Tıp/Diş: 15 Eki • UCAS: 13 Oca • Int. Excellence bursu: 11 Nis 2027 • Yurt: 1 Tem",
+    "sourceNote": "Resmî leeds.ac.uk (60 canlı URL, 2027/28 sabit harçlar, QS 2026 #86 / QS 2027 #77) doğrulandı.",
+    "rules": {
+      "minGpa": 72,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "10/10 alanda güçlü programlar, kayıt yılı boyunca sabit harç ve 1 Temmuz öncesi uluslararası yurt garantisi.",
+      "LNAT istemeyen Hukuk LLB, IFY'de £5.000 otomatik Türkiye indirimi ve £16.000'e kadar Excellence bursu."
+    ],
+    "risks": [
+      "Onaylı Türk lisesi listesi kamuya açık değil; İngilizce özel Türk liseleri muafiyet sağlamıyor.",
+      "Tıp (IELTS 7.5/S 7.5) ve Diş (L/S 7.5) yüksek dil eşiği ister; Fine Art'ta sanat dersi yoksa portfolyo zorunlu."
+    ],
+    "bridgeActions": [
+      "IFY gerekirse otomatik £5.000 Türkiye indirimini değerlendirin; doğrudan giriş için 3 AP veya %85+ ortalama hedefleyin.",
+      "Int. Excellence bursuna 11 Nisan 2027 öncesi, yurda 1 Temmuz öncesi başvurun."
+    ]
   }
 ]

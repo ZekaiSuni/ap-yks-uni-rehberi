@@ -1,0 +1,722 @@
+{
+  "id": "uk_glasgow",
+  "university_name": "University of Glasgow",
+  "country": "İngiltere (İskoçya / Birleşik Krallık)",
+  "region": "UK",
+  "official_domain": "gla.ac.uk",
+  "academic_year_checked": "2027 girişi (2026-2027 ve 2027-2028 resmî harç ve başvuru döngüleri dahil)",
+  "qs_2026_overall": "#79 dünya (1.501 kurum içinde, UK #12; gla.ac.uk resmî duyurusu, 19 Haziran 2025). Güncel QS World University Rankings 2027: #80 dünya (1.504 kurum içinde, UK #13, Avrupa #26; 18 Haziran 2026).",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (gla.ac.uk resmî duyurusu, 25 Mart 2026; 1.912 kurum, 55 dar alan): Life Sciences & Medicine #41 dünya, Arts & Humanities #66 dünya, Social Sciences & Management #85 dünya, Engineering & Technology #140 dünya, Natural Sciences #149 dünya. Toplam 46/55 dar alanda sıralandı (6 alan dünya ilk 50, 26 alan dünya ilk 100). Ek resmî program sayfası verileri: Medicine QS World Top 50 (Times & Sunday Times UK #3, CUG UK #5), Dentistry Times & Sunday Times UK #1 ve CUG UK #1, Law & Legal Studies QS World Top 100 (Times & Sunday Times UK #2, CUG UK top 10), Computing Science Times & Sunday Times UK top 15 ve CUG UK top 20.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computing Science",
+      "ucas_or_program_code": "G400 / G402",
+      "degree_type": "BSc (Hons) / MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "İskoç 4 yıllık Honours yapısı: BSc (Hons) G400 (4 yıl) | bütünleşik yüksek lisans MSci G402 (5 yıl); ayrıca MA / MA(SocSci) kombinasyonları mevcut",
+        "Türk diploması (2027 resmî ülke tablosu, country=382): 4 yıllık Lise Diploması (Devlet / Lise Bitirme / Anadolu Lisesi) min %85 + Matematik",
+        "ABD/AP rotası (country=388): AP-only 5,5,5 (Matematik dahil) | SAT 1280 + 2 AP (5,5) veya 11/12. sınıfta Honours/AP Matematik A | ACT 27 + 2 AP (5,5) | GPA 3.6",
+        "A-Level AAA (Matematik A) | IB 38 (6,6,6 HL; HL Math AA 6). Faster Route (2. yıldan başlama) için Türk diploması ve AP kabul edilmez (yalnız A-Level A*A*A vb.)",
+        "BCS akreditasyonu + Euro-Inf etiketi; 2027-28 uluslararası harç: £33,708/yıl (2026-27: £33,210/yıl)"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/computingscience/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Software Engineering",
+      "ucas_or_program_code": "G430 / G610",
+      "degree_type": "BSc (Hons) / MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "BSc (Hons) G430 (4 yıl) | MSci G610 (5 yıl) | İş yerleştirmeli MSci with Work Placement I300 (5 yıl)",
+        "Türk diploması: 4 yıllık Lise Diploması min %85 + Matematik | ABD/AP: AP-only 5,5,5 (Matematik dahil) | SAT 1280 / ACT 27 + 2 AP (5,5) | GPA 3.6",
+        "A-Level AAA (Matematik A) | IB 38 (6,6,6 HL; HL Math AA 6); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/softwareengineering/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Artificial Intelligence",
+      "ucas_or_program_code": "H763",
+      "degree_type": "BSc (Hons) / MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: 4 yıllık Lise Diploması min %85 + Matematik | ABD/AP: AP-only 5,5,5 (Matematik dahil) | SAT 1280 / ACT 27 + 2 AP (5,5) | GPA 3.6",
+        "A-Level AAA (Matematik A) | IB 38 (6,6,6 HL; HL Math AA 6); Advanced Entry / Faster Route Türk diploması ve AP'ye kapalıdır",
+        "2027-28 uluslararası harç: £33,708/yıl (World Changers Global Excellence £10,000/yıl uygun)"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/artificial-intelligence/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aeronautical Engineering",
+      "ucas_or_program_code": "H415 / H410",
+      "degree_type": "BEng / MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "James Watt School of Engineering: BEng H415 (4 yıl) | MEng H410 (5 yıl)",
+        "Türk diploması: 4 yıllık Lise Diploması min %75 + Matematik + Fizik",
+        "ABD/AP: AP-only 5,4,4 (Matematik ve Fizik dahil) | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Matematik A, Fizik A/B) | IB 36 (6,6,5 HL; HL Math AA 6, HL Physics 6/5); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/aeronauticalengineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering",
+      "ucas_or_program_code": "H300 / H302",
+      "degree_type": "BEng / MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "BEng H300 (4 yıl) | MEng H302 (5 yıl); ayrıca Mechanical Design Engineering (HH37) mevcut",
+        "Türk diploması: min %75 + Matematik + Fizik | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Matematik A, Fizik A/B) | IB 36 (6,6,5 HL); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/mechanicalengineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil Engineering",
+      "ucas_or_program_code": "H202",
+      "degree_type": "BEng / MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %75 + Matematik + Fizik | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Matematik A, Fizik A/B) | IB 36 (6,6,5 HL); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/civilengineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electronics & Electrical Engineering",
+      "ucas_or_program_code": "H600",
+      "degree_type": "BEng / MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %75 + Matematik + Fizik | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Matematik A, Fizik A/B) | IB 36 (6,6,5 HL); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/electronics/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Robotics & Artificial Intelligence",
+      "ucas_or_program_code": "H760",
+      "degree_type": "BEng / MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %75 + Matematik + Fizik | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Matematik A, Fizik A/B) | IB 36 (6,6,5 HL); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/robotics-artificial-intelligence/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Product Design Engineering (Joint with The Glasgow School of Art — GSA)",
+      "ucas_or_program_code": "H3W2 / H3WG",
+      "degree_type": "BEng / MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "University of Glasgow (James Watt School of Engineering) + The Glasgow School of Art (GSA) ortak derecesi: BEng H3W2 (4 yıl) | MEng H3WG (5 yıl)",
+        "PORTFOLYO MUAFİYETİ: GSA resmî başvuru kılavuzuna (2027 girişi) göre Product Design Engineering dışındaki tüm GSA programları 20 Ocak 2027'ye kadar 15 sayfalık dijital PDF portfolyo ister; PDE bu zorunluluktan AÇIKÇA MUAFTIR",
+        "Türk diploması: min %75 + Matematik + (Fizik veya 3D/Product Design) | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Matematik + Fizik veya 3D/Product Design) | IB 36 (6,6,5 HL; HL Math 6, HL Physics 5/6)",
+        "ÜCRET VE BURS FARKI: Harçlar GSA'ya ödenir! 2027-28 GSA uluslararası lisans harcı: £26,000/yıl (program süresince sabit; depozito £6,400). UofG World Changers Global Excellence listesinde YER ALMAZ"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/productdesignengineering/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Civil Engineering with Architecture",
+      "ucas_or_program_code": "H2KC",
+      "degree_type": "BEng / MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "UofG bünyesinde bağımsız BArch Mimarlık lisansı yoktur (Mimarlık GSA'da ayrıdır); UofG'deki en yakın mimarlık-mühendislik kombinasyonudur",
+        "Türk diploması: min %75 + Matematik + Fizik | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Matematik A, Fizik A/B) | IB 36 (6,6,5 HL); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/civilengineeringwitharchitecture/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Mechanical Design Engineering",
+      "ucas_or_program_code": "HH37",
+      "degree_type": "BEng / MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %75 + Matematik + Fizik | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Matematik A, Fizik A/B) | IB 36 (6,6,5 HL); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/mechanicaldesignengineering/"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Engineering",
+      "ucas_or_program_code": "J750 / J751",
+      "degree_type": "BEng / MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "BEng J750 (4 yıl) | MEng J751 (5 yıl); James Watt School of Engineering",
+        "Türk diploması: min %75 + Matematik + Fizik | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Matematik A, Fizik A/B) | IB 36 (6,6,5 HL); 2027-28 harç: £33,708/yıl (World Changers £10,000/yıl uygun)"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/biomedicalengineering/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Molecular & Cellular Biology",
+      "ucas_or_program_code": "C720",
+      "degree_type": "BSc (Hons) / MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "BSc (Hons) C720 (4 yıl) | MSci (5 yıl); QS Subject 2026 Life Sciences & Medicine #41 dünya",
+        "Türk diploması: min %75 + Biyoloji veya Kimya | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Biyoloji veya Kimya A) | IB 36 (6,6,5 HL); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/molecularcellularbiology/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc (Hons) / MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %75 + Kimya | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Kimya A) | IB 36 (6,6,5 HL; HL Chemistry 6); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/biochemistry/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Genetics",
+      "ucas_or_program_code": "C400",
+      "degree_type": "BSc (Hons) / MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %75 + Biyoloji veya Kimya | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (Biyoloji veya Kimya A) | IB 36 (6,6,5 HL); 2027-28 harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/genetics/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemistry / Physics / Mathematics",
+      "ucas_or_program_code": "F100 / F300 / G100",
+      "degree_type": "BSc (Hons) / MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Chemistry (F100): Türk diploması %75 + Kimya + Matematik | Physics (F300): %75 + Matematik + Fizik | Mathematics (G100): %75 + Matematik",
+        "ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4; A-Level ABB | IB 36 (6,6,5 HL)",
+        "2027-28 uluslararası harç: £33,708/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/chemistry/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine",
+      "ucas_or_program_code": "A100",
+      "degree_type": "MBChB",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "UCAS SON TARİH: 15 Ekim (kesin; geç başvuru kabul edilmez; en fazla 4 tıp fakültesi seçilebilir; Common App KABUL EDİLMEZ)",
+        "UCAT ZORUNLU (başvurudan önceki yaz alınmalı; istisna yok). Normalde ~1.100 aday mülakata davet edilir",
+        "Türk diploması (resmî Medicine sayfası tablosu): 4 yıllık Devlet / Lise Bitirme / Anadolu Lisesi min %80; zorunlu dersler (Kimya, Biyoloji ve Matematik/Fizik'ten biri) min %80 / 5",
+        "ABD/AP (resmî Medicine sayfası): AP-only min 3 AP tümü 5 (Kimya, Biyoloji ve Mat/Fizik dahil) | SAT 1280 + 2 AP (5) | ACT sayfasında metin hatası riski: '1280' [muhtemelen 27/28 yerine sehven yazılmış; ACT Math zorunlu Matematik yerine geçmez] — UNVERIFIED",
+        "Sınav tekrarı (resit) ve aynı düzeyde karma yeterlik KESİNLİKLE YASAK; tüm notlar tek oturum ve ilk denemede alınmalı",
+        "İngilizce: IELTS Academic 7.0 (her alt skor min 7.0; One Skill Retake kabul edilir; max 2 yıl geçerli — TOEFL/Duolingo/Academic Online Medicine sayfasında listelenmiyor!)",
+        "2027-28 uluslararası harç: £67,112/yıl (2026-27: £62,730/yıl; NHS Overseas levy dahildir). World Changers Global Excellence bursu kapsamı DIŞINDADIR"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/medicine/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Dentistry",
+      "ucas_or_program_code": "A200",
+      "degree_type": "BDS",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "Times & Sunday Times UK #1 ve Complete University Guide UK #1 [Dentistry]; GDC akredite; 3. yılda seçmeli (elective) dönem",
+        "UCAS SON TARİH: 15 Ekim (max 4 diş hekimliği okulu; Common App yok; ERTELEME/DEFERRED ENTRY YOK)",
+        "UCAT ZORUNLU + mülakat (Ocak sonu / Şubat başı). A-Level AAA (Kimya & Biyoloji A) | IB 36 (6,6,6 HL)",
+        "İngilizce: IELTS Academic 7.0 (her alt min 7.0; One Skill Retake kabul edilir; max 2 yıl)",
+        "Sağlık taraması (Hep B/C, HIV) ve PVG adli sicil kontrolü zorunlu; uluslararası mezunlara İskoç işgücü garantisi verilmez",
+        "2027-28 uluslararası harç: £60,255/yıl (2026-27: £58,500/yıl; NHS levy dahil). World Changers bursu DIŞINDADIR"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/dentistry/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Veterinary Medicine & Surgery",
+      "ucas_or_program_code": "D100",
+      "degree_type": "BVMS",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "RCVS (UK), EAEVE (Avrupa) ve AVMA (ABD/Kanada DVM denkliği!) üçlü akreditasyon",
+        "UCAS SON TARİH: 15 Ekim (max 4 veterinerlik okulu; Common App yok; normalde erteleme/deferred entry yok)",
+        "USA High School rotası: 3 AP sınavı (Kimya, Biyoloji ve Matematik/Fizik dahil) tümü 5/5 + pratik deneyim + mülakat",
+        "İngilizce: IELTS Academic 7.0 (her alt min 7.0; One Skill Retake kabul edilir)",
+        "2027-28 uluslararası harç: £38,670/yıl (2026-27: £37,350/yıl). World Changers bursu DIŞINDADIR"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/veterinarymedicine/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics",
+      "ucas_or_program_code": "L150",
+      "degree_type": "MA(SocSci) (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Adam Smith Business School — QS Subject 2026 Social Sciences & Management #85 dünya; ayrıca BSc/BAcc/MA kombinasyonları var",
+        "Türk diploması: 4 yıllık Lise Diploması min %75 + Matematik + İngilizce veya Beşeri Bilimler",
+        "ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4 | A-Level ABB (Matematik B) | IB 36 (HL Math AA 6)",
+        "Ek giriş sınavı (TMUA vb.) GEREKMEZ; 2027-28 harç: £28,275/yıl (World Changers £7,000/yıl uygun; garantili burs için AAA / IB 38)"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/economics/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Finance",
+      "ucas_or_program_code": "NL30",
+      "degree_type": "BFin (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %80 + Matematik + İngilizce (Economics/Business'tan daha yüksek eşik!)",
+        "ABD/AP: AP-only 5,5,4 | SAT 1280 / ACT 27 + 2 AP (5,4) | GPA 3.5",
+        "A-Level AAB (Matematik A) | IB 36+ (HL Math AA 6, SL English 5); 2027-28 harç: £28,275/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/finance/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Accountancy & Finance",
+      "ucas_or_program_code": "N400",
+      "degree_type": "BAcc (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %80 + Matematik + İngilizce | ABD/AP: AP-only 5,5,4 | SAT 1280 / ACT 27 + 2 AP (5,4) | GPA 3.5",
+        "A-Level AAB (Matematik A) | IB (HL Math AA 6, SL English 5); 2027-28 harç: £28,275/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/accountancy/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business & Management",
+      "ucas_or_program_code": "N200",
+      "degree_type": "MA(SocSci) (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %75 + İngilizce veya Beşeri Bilimler | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB | IB 36; 2027-28 harç: £28,275/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/businessmanagement/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Scots Law",
+      "ucas_or_program_code": "M114",
+      "degree_type": "LLB (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "İskoçya'da avukatlık/savunmanlık için Law Society of Scotland tam akreditasyonlu LLB (Ordinary 3 yıl, Honours 4 yıl; mezuniyet sonrası Fast Track 2 yıl)",
+        "LNAT ZORUNLU (lisans derecesi olmayan tüm LLB adayları: 95 dk çoktan seçmeli + 40 dk kompozisyon); 2026-27 döngüsünde Glasgow son kayıt 20 Ocak 2027 / son sınav 25 Ocak 2027",
+        "KRİTİK KURAL: Scots Law ve Common Law'a AYNI ANDA başvurulamaz (yalnız 1 LLB teklifi verilir); kayıt sonrası iki program arası geçiş YASAKTIR",
+        "Türk diploması: min %85 + İngilizce/Beşeri Bilimler + İngilizce Dil/Edebiyat + LNAT | ABD/AP: AP-only 5,5,5 + LNAT | SAT 1280 / ACT 27 + 2 AP (5,5) + LNAT | GPA 3.6",
+        "A-Level AAA | QS Law & Legal Studies World Top 100 (Times & Sunday Times UK #2); 2027-28 harç: £28,275/yıl (World Changers £7,000/yıl uygun; garantili eşik A*AA / IB 39)"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/scotslaw/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Common Law",
+      "ucas_or_program_code": "M100",
+      "degree_type": "LLB (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "İngiltere & Galler, Kuzey İrlanda, İrlanda, Kanada, Hindistan gibi Common Law yargı çevreleri için tasarlanmıştır; Law Society of Scotland akreditasyonu YOKTUR (İskoçya'da avukatlığa uygun değildir)",
+        "LNAT ZORUNLU (95 dk + 40 dk essay); Ordinary 3 yıl, Honours 4 yıl; Accelerated graduate entry 2 yıl (£28,275/yıl)",
+        "Scots Law ile birlikte başvurulamaz; kayıt sonrası geçiş yapılamaz",
+        "Türk diploması: min %85 + Beşeri Bilimler + İngilizce + LNAT | ABD/AP: AP-only 5,5,5 + LNAT | SAT 1280 / ACT 27 + 2 AP (5,5) + LNAT | GPA 3.6",
+        "2027-28 harç: £28,275/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/commonlaw/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "International Relations",
+      "ucas_or_program_code": "L250",
+      "degree_type": "MA(SocSci) (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LNAT gerekmez; Quantitative Methods rotası (L2G3, 4 yıl) mevcuttur",
+        "Türk diploması: min %75 + İngilizce veya Beşeri Bilimler | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "2027-28 harç: £28,275/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/internationalrelations/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Politics",
+      "ucas_or_program_code": "L202",
+      "degree_type": "MA(SocSci) (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LNAT gerekmez; Quantitative Methods (LG23) ve Scots/Common Law ortak seçenekleri mevcuttur",
+        "Türk diploması: min %75 + İngilizce veya Beşeri Bilimler | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "2027-28 harç: £28,275/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/politics/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology",
+      "ucas_or_program_code": "C800 / C801 / C802",
+      "degree_type": "BSc (Hons) / MA / MA(SocSci)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "BSc (Hons) C800 (MVLS — 2027-28 harç £33,708/yıl, World Changers £10,000/yıl) | MA C801 ve MA(SocSci) C802 (Arts/Social Sciences — £28,275/yıl, World Changers £7,000/yıl)",
+        "Türk diploması: min %75 + 2 Fen dersi (Science + Science) + Matematik",
+        "ABD/AP: AP-only 5,4,4 (2 Fen + Matematik dahil) | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB (2 Fen + GCSE Math B/5-6) | IB (2 HL Fen 5/6 + SL Math 4). Garantili World Changers eşiği: AAA / IB 38"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/psychology/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Neuroscience",
+      "ucas_or_program_code": "B140",
+      "degree_type": "BSc (Hons) / MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "BSc (Hons) B140 (4 yıl) | MSci (5 yıl); MVLS bünyesinde",
+        "Türk diploması: min %75 + Biyoloji veya Kimya | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "2027-28 harç: £33,708/yıl (World Changers £10,000/yıl uygun)"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/neuroscience/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film & Television Studies",
+      "ucas_or_program_code": "P390",
+      "degree_type": "MA (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "College of Arts & Humanities — QS Subject 2026 Arts & Humanities #66 dünya; 4 yıllık İskoç MA (Hons)",
+        "Türk diploması: min %75 + İngilizce veya Beşeri Bilimler | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "2027-28 harç: £28,275/yıl (World Changers £7,000/yıl uygun)"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/filmtelevisionstudies/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History of Art",
+      "ucas_or_program_code": "V350",
+      "degree_type": "MA (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %75 + İngilizce veya Beşeri Bilimler | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "2027-28 harç: £28,275/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/historyofart/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Digital Media & Information Studies",
+      "ucas_or_program_code": "I150",
+      "degree_type": "MA (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %75 + İngilizce veya Beşeri Bilimler | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "2027-28 harç: £28,275/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/digitalmedia/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English Literature / History / Liberal Arts",
+      "ucas_or_program_code": "Q301 / V100 / LA21",
+      "degree_type": "MA (Hons)",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Türk diploması: min %75 + İngilizce veya Beşeri Bilimler | ABD/AP: AP-only 5,4,4 | SAT 1280 / ACT 27 + 2 AP (4,4) | GPA 3.4",
+        "A-Level ABB | IB 36; 2027-28 harç: £28,275/yıl"
+      ],
+      "official_program_url": "https://www.gla.ac.uk/undergraduate/degrees/liberal-arts/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": true,
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_below_direct_entry_threshold",
+    "minimum_gpa_percent": "Çoğu lisans (Mühendislik, Fen, Moleküler/Genetik, Ekonomi, İşletme, IR/Siyaset, Psikoloji, Sinirbilim, Beşeri Bilimler): %75 | Finance, Accountancy & Finance ve Medicine (MBChB): %80 | Computing Science, Software Engineering, AI, Scots Law ve Common Law: %85",
+    "details": "University of Glasgow'un canlı 2027 ülke tablosu (country=382) Türk MEB Lise Diplomasını (4 yıllık Devlet Lise Diploması, 4 yıllık Lise Bitirme Diploması, 4 yıllık Anadolu Lisesi Diploması ve 2 yıllık Ön-Lisans Diploması) DOĞRUDAN 1. sınıf kabulünde tanımaktadır — YKS (TYT/AYT) zorunlu değildir ve doğrudan kabul eşiğini (%75–%85 + zorunlu alan dersleri) karşılayan adaylar için Foundation (GIC) zorunlu değildir. Not eşiğinin veya zorunlu ders/İngilizce şartının altında kalan öğrenciler için kampüs içi ortak kurum Glasgow International College (GIC — Kaplan International Pathways) üzerinden Foundation Certificate rotası sunulmaktadır. Türk diploması ve AP rotaları 2. yıldan doğrudan başlama (Advanced Entry / Faster Route) için kabul edilmemektedir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_alternative_route",
+    "min_ap_count": "AP-only rotasında 3 AP; SAT/ACT ile birlikte kullanıldığında 2 AP (veya 11/12. sınıfta Honours/AP zorunlu ders A notu)",
+    "min_ap_scores": "5,5,5 (Computing Science, Software Eng, AI, Scots Law, Common Law, Medicine, Veterinary Medicine — 3 AP); 5,5,4 (Finance, Accountancy & Finance); 5,4,4 (Mühendislik, PDE, Biyomedikal, Fen/Moleküler, Ekonomi, İşletme, IR, Siyaset, Psikoloji, Sinirbilim, Beşeri Bilimler)",
+    "ap_calc_ab_accepted": "UNVERIFIED",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["AP Mathematics (5 — Calculus AB/BC ayrımı belirtilmemiş)"],
+      "core_engineering": ["AP Mathematics + AP Physics"],
+      "design_3d_modeling": ["PDE: Matematik + (Fizik veya 3D/Product Design); Civil w/ Arch & Mech Design: Matematik + Fizik"],
+      "biomedical_bioeng": ["Mathematics + Physics"],
+      "molecular_compbio": ["Molecular/Genetics/Neuroscience: Biyoloji veya Kimya | Biochemistry: Kimya | Chemistry: Kimya + Matematik | Physics: Matematik + Fizik"],
+      "medicine_health": ["Medicine/Vet: 3 AP tümü 5 — Kimya, Biyoloji ve (Matematik veya Fizik)"],
+      "econ_business_finance": ["Economics/Finance/Accountancy: Mathematics (+ English/Humanities) | Business & Management: English veya Humanities"],
+      "law_ir_politics": ["Scots/Common Law: English veya Humanities (+ LNAT) | IR/Politics: English veya Humanities"],
+      "psychology_cogsci": ["Psychology: 2 Fen dersi + Matematik | Neuroscience: Biyoloji veya Kimya"],
+      "humanities_arts_media": ["English veya Humanities"]
+    },
+    "excluded_ap_subjects": [],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "Glasgow'da AP sınavları 1. sınıf ders muafiyeti veya 2. yıldan doğrudan başlama (Faster Route / Advanced Entry) için kabul edilmez; canlı 2027 ülke tablosu Advanced Entry'yi yalnızca A-Level (A*A*A) ve IB (40, 7/7/6 HL) gibi belirli yeterliklere açmaktadır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "ABD/AP rotasında (country=388) program eşiğine göre: SAT 1280 + 2 AP (5,5 / 5,4 / 4,4) veya ACT 27 + 2 AP (5,5 / 5,4 / 4,4) kabul edilir (çoğu mühendislik/fen/sosyal/beşeri bölümde 11–12. sınıf Honours/AP/College Prep zorunlu derste A notu da 2 AP yerine listelenmiştir). Tıp (MBChB) sayfasında SAT 1280 + 2 AP (5) açıkça yazılmış, ACT satırında ise muhtemel yazım hatasıyla '1280' basılmış ve 'ACT Maths zorunlu Matematik yerine geçmez' notu eklenmiştir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "UCAT (University Clinical Aptitude Test)",
+        "modules_or_topics": "4 süreli çoktan seçmeli alt test (Verbal Reasoning vb.); uluslararası adaylar ayrı havuzda değerlendirilir",
+        "test_dates": "2026 döngüsü (2027 girişi için): kayıt 20 Mayıs 2026, rezervasyon 23 Haziran–16 Eylül 2026, sınav penceresi 13 Temmuz–24 Eylül 2026, UCAS son tarihi 15 Ekim 2026 (2027 test takvimi Şubat 2027'de yayımlanacaktır)",
+        "applies_to_programs": "Medicine MBChB (A100) ve Dentistry BDS (A200) — zorunlu, istisna yok"
+      },
+      {
+        "exam_name": "LNAT (Law National Aptitude Test)",
+        "modules_or_topics": "95 dk çoktan seçmeli sözel akıl yürütme + 40 dk yazılı essay (toplam ~2 saat 15 dk, test merkezinde bilgisayarlı)",
+        "test_dates": "2026-27 döngüsü (2027 girişi): Glasgow için LNAT kayıt son tarihi 20 Ocak 2027, son sınav tarihi 25 Ocak 2027 (resmî lnat.ac.uk'ten teyit edilmelidir)",
+        "applies_to_programs": "Scots Law LLB (M114) ve Common Law LLB (M100) — lisans derecesi olmayan tüm adaylar için zorunlu (Fast Track/Accelerated hariç)"
+      }
+    ],
+    "interview_required": "Medicine MBChB (normalde ~1.100 aday mülakata çağrılır), Dentistry BDS (Ocak sonu/Şubat başı mülakat) ve Veterinary Medicine BVMS (tüm değerlendirilen adaylara mülakat) için ZORUNLUDUR. Diğer tüm lisans programlarında (CS, Mühendislik, PDE, Law, Ekonomi, Psikoloji, Beşeri Bilimler) standart mülakat yoktur."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "İki ayrı eşik vardır: (1) Standart Lisans Programları (CS, Mühendislik, PDE, Hukuk, Ekonomi, Finans, Psikoloji, Beşeri Bilimler): IELTS Academic / Academic Online 6.5 (her alt min 6.0; One Skill Retake kabul; 2 yıl 5 ay geçerli) | TOEFL iBT / MyBest / Home: 20 Ocak 2026 ve öncesi sınavlarda 90 (R20, L19, S19, W21); 21 Ocak 2026 VE SONRASI sınavlarda YENİ ÖLÇEK 92 genel ve hiçbir alt skor 4.5'in altında olmamalı (tek oturum kuralı) | PTE Academic 59 (alt 59) | Cambridge CAE/CPE 176 (alt 169) | Oxford ELLT 7 (alt 6) | LanguageCert Academic SELT 70 (alt 60) | Duolingo English Test 120 (Writing 120, diğer alt 110) | Password Skills Plus 6.5 (alt 6.0) | Trinity ISE II Distinction (her alt Distinction). (2) Klinik Programlar (Medicine MBChB, Dentistry BDS, Veterinary Medicine BVMS): IELTS Academic 7.0 (her alt skor min 7.0; One Skill Retake kabul; max 2 yıl geçerli; bu üç sayfada TOEFL/Duolingo/Academic Online listelenmemiştir).",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Türkiye ne UKVI 'majority English-speaking country' listesinde ne de Glasgow'un 'International School Qualifications' İngilizce muafiyet tablosundadır; bu nedenle İngilizce eğitim veren özel Türk liselerinden mezuniyet otomatik muafiyet SAĞLAMAZ (yalnızca IGCSE English First C / Second A, A-Level English C veya IB English A SL5/HL5 / B SL6/HL5 gibi uluslararası sertifikalar muafiyet sağlar). Lisans düzeyi için Glasgow kendi değerlendirmesini yapabildiğinden standart testler vize için de geçerlidir; ancak lisans altı pre-sessional/foundation için UKVI onaylı SELT şarttır."
+  },
+  "application_process": {
+    "portal": "UCAS (ucas.com) — tüm tam zamanlı lisans başvuruları için ana portal. İstisnai olarak Arts, Engineering, Law, Nursing, Science ve Social Sciences alanlarındaki uluslararası adaylar The Common Application (commonapp.org) üzerinden de başvurabilir (ancak birden fazla UK üniversitesine başvuruluyorsa UCAS önerilir). Medicine, Dentistry, Veterinary Medicine ve Education başvuruları YALNIZCA UCAS ile yapılabilir.",
+    "deadlines": [
+      { "round": "Medicine, Dentistry, Veterinary Medicine (ve Oxbridge dahil başvurular)", "date": "15 Ekim 2026 (2027 girişi için; her yıl 15 Ekim)", "note": "Kesin son tarih; geç başvuru alınmaz. Tıp/Diş/Veterinerlikte en fazla 4 okul seçilebilir." },
+      { "round": "UCAS Eşit Değerlendirme (Equal Consideration) Son Tarihi", "date": "13 Ocak 2027", "note": "Diğer tüm lisans programları için UK/önerilen eşit değerlendirme tarihi" },
+      { "round": "LNAT Son Tarihleri (Scots/Common Law)", "date": "20 Ocak 2027 (kayıt) / 25 Ocak 2027 (sınav)", "note": "2026-27 döngüsü (2027 girişi); lnat.ac.uk üzerinden teyit edilmelidir" },
+      { "round": "Uluslararası Öğrenci Genel Son Tarihi (Klinik dışı)", "date": "30 Haziran 2027", "note": "Programlarda kontenjan dolmadan erken başvuru önerilir; son tarihten sonra program/içerik değişikliği kabul edilmez" }
+    ],
+    "reference_letters_count": "UCAS kapsamında 1 akademik referans (öğretmen/okul danışmanı).",
+    "essays_or_personal_statement": "UCAS Personal Statement (Medicine/Dentistry/Vet için mesleki motivasyon ve yansıtıcı deneyim kritik; Common Law için neden Scots Law değil Common Law istendiği açıkça yazılmalı).",
+    "portfolio_or_maker_supplement": "GSA ortak Product Design Engineering (H3W2/H3WG) dahil tüm UofG lisans programlarında portfolyo İSTENMEZ (GSA resmî kılavuzunda PDE açıkça portfolyodan muaftır). Yalnız Glasgow School of Art'ın diğer bağımsız sanat/tasarım/mimarlık programları 20 Ocak 2027'ye kadar 15 sayfalık PDF portfolyo ister.",
+    "required_documents_checklist": [
+      "UCAS başvurusu (veya uygun alanlarda Common App) + doğru UCAS program kodu (Scots Law M114 veya Common Law M100'den yalnız biri)",
+      "Türk MEB Lise Diploması (veya tahminî not / ara sınıf transkripti) + resmî İngilizce çeviri",
+      "Varsa AP / SAT / ACT / IB / A-Level resmî skor raporları veya öngörülen notlar",
+      "Akademik referans mektubu (1 adet)",
+      "Personal Statement",
+      "Geçerli İngilizce yeterlik belgesi (standart: IELTS 6.5/alt 6.0 veya TOEFL 92/alt 4.5 [≥21 Ocak 2026]; klinik: IELTS Academic 7.0/alt 7.0)",
+      "Medicine/Dentistry için UCAT skoru; Scots/Common Law için LNAT kaydı ve skoru",
+      "Klinik programlarda (MBChB/BDS/BVMS) sağlık taraması (Hep B/C, HIV) ve PVG / adli sicil kontrolü",
+      "UK Student Visa aşaması: CAS, geçerli pasaport, 28 günlük finansal yeterlik kanıtı, gerekiyorsa TB testi ve IHS/vize ödemesi"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/28 resmî uluslararası lisans harçları (gla.ac.uk/undergraduate/fees/intlfees/): Arts & Social Sciences £28,275/yıl (2026/27: £27,720) | Science, Engineering, Nursing & MVLS non-clinical £33,708/yıl (2026/27: £33,210) | Law Graduate Entry Accelerated (M115) £28,275/yıl (2026/27: £27,720) | BVMS Veterinary Medicine £38,670/yıl (2026/27: £37,350) | BDS Dentistry £60,255/yıl (2026/27: £58,500) | MBChB Medicine & klinik £67,112/yıl (2026/27: £62,730; NHS Overseas levy dahildir) | Product Design Engineering (GSA'ya ödenir, 2027/28 sabit): £26,000/yıl (depozito £6,400).",
+    "annual_tuition_eu": "Brexit sonrası EU/EEA (yerleşik/pre-settled statüsü olmayan ve İrlanda Cumhuriyeti dışındaki) öğrenciler de uluslararası ücret tarifesine tabidir (yukarıdaki 2027/28 tutarları; ancak AB öğrencileri için ayrıca yıllık £5,000 World Changers Glasgow Scholarship UG (EU) indirimi vardır).",
+    "estimated_annual_living_cost": "2026-27 resmî UofG yurt ücretleri (39 haftalık sözleşme: 11 Eylül 2026 – 11 Haziran 2027; ısınma, faturalar, Wi-Fi ve eşya sigortası dahil; £200 ön ödeme): Cairncross House paylaşımlı £5,066.88 (£129.92/hf), tekli £6,552 (£168/hf), geniş tekli £6,939.66 | Murano Street / Kelvinhaugh Street / Winton Drive standart tekli £6,552 (£168/hf) | Kelvinhaugh Gate / Maclay / Queen Margaret en-suite £8,170.89 (£209.51/hf) | Kelvin Court / Thurso Street £8,503.95–£8,599.50 | Havannah House (51 hafta) £9,335.55–£12,209.40. Gıda, kişisel gider, kitap ve yerel ulaşım dahil toplam yıllık yaşam bütçesi yurt hariç/dahil yaklaşık £12,000–£18,000 bandındadır.",
+    "visa_blocked_account_or_proof": "Resmî GOV.UK Student Visa kuralı (gov.uk/student-visa/money — 30 Kasım 2026 ve sonrası başvurular): Londra dışı eğitim için £1,203/ay × 9 ay = £10,827 + CAS'te yazılı 1. yıl ödenmemiş öğrenim ücreti. Türkiye 'differential evidence requirement' listesinde YER ALMADIĞINDAN fonlar aralıksız 28 gün boyunca hesapta tutulmalı (bitiş tarihi vize başvurusundan en fazla 31 gün önce). Vize başvuru ücreti (UK dışı): £558 (+ IHS sağlık ek ücreti; karar genellikle 3 hafta; eVisa verilir).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "World Changers Global Excellence Scholarship (2027 girişi)",
+        "coverage": "College of Science & Engineering ve MVLS (klinik hariç): £10,000/yıl (4 yılda £40,000) | College of Arts & Humanities ve Social Sciences: £7,000/yıl (4 yılda £28,000). Yıllık harç indirimi (akademik başarıyla yenilenir).",
+        "criteria": "Türkiye resmî uygun ülkeler listesindedir! Ayrı başvuru formu YOK — teklif alanlar otomatik değerlendirilir (2 hafta içinde bildirim). Garantili eşikler: Arts/MVLS (klinik dışı)/Chem/Math/Phys/BEng/Social Sci çoğu AAB / IB 36; Adam Smith Business School ve Psychology AAA / IB 38; Computing Science (Year 1), MEng ve Law A*AA / IB 39; CS Faster Route A*A*A / IB 40. Türk diploması/AP denkliği ayrıca değerlendirilir. HARİÇ: Medicine, Dentistry, Vet Med ve GSA ortak Product Design Engineering.",
+        "deadline": "Ayrı son tarih yok (otomatik değerlendirme)"
+      },
+      {
+        "name": "World Changers Undergraduate Sport Excellence Scholarship",
+        "coverage": "Değişken harç indirimi + Performance Sport Programme desteği (resmî tutar UNVERIFIED)",
+        "criteria": "Uluslararası öğrenci-sporcular için akademik + sportif mükemmeliyet",
+        "deadline": "UNVERIFIED"
+      },
+      {
+        "name": "GIC Progression Scholarship (Glasgow International College)",
+        "coverage": "Foundation sonrası UofG lisans geçiş indirimi (kesin tutar UNVERIFIED)",
+        "criteria": "GIC Foundation Certificate üzerinden UofG'ye geçen uluslararası öğrenciler",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "İskoç 4 yıllık Honours sistemi sayesinde birçok BSc/BEng programı 5. yıl olarak bütünleşik yüksek lisans (MSci/MEng — ör. Computing Science MSci, Software Engineering MSci, Aeronautical/Mechanical/Biomedical/PDE MEng) seçeneği sunar. Ayrıca lisans diploması sahibi adaylar için 2 yıllık hızlandırılmış LLB (Scots Law M115 / Common Law Accelerated) mevcuttur.",
+  "fit_by_field": {
+    "cs_software": "Güçlü ve BCS/Euro-Inf akreditasyonlu: BSc/MSci Computing Science (G400/G402), Software Engineering (G430/G610) ve AI (H763). Dikkat: Türk diploması eşiği %85 ve AP-only 5,5,5 ile mühendislikten daha yüksektir; World Changers £10,000/yıl bursu mevcut.",
+    "core_engineering": "James Watt School of Engineering çok geniş yelpaze sunar: Aeronautical (H415/H410), Mechanical (H300/H302), Civil (H202), Electronics & Electrical (H600), Robotics & AI (H760). %75 Türk diploması / AP 5,4,4 + Mat & Fizik ile erişilebilir ve £10,000/yıl burs uygun.",
+    "design_3d_modeling": "En ayırt edici program: The Glasgow School of Art (GSA) ortaklı Product Design Engineering BEng/MEng (H3W2/H3WG) — PORTFOLYO MUAFİYETİ + £26,000/yıl sabit GSA harcı! Ancak bağımsız BArch Mimarlık lisansı UofG'de YOKTUR (en yakın alternatif: Civil Engineering with Architecture H2KC); ayrıca PDE World Changers bursu dışındadır.",
+    "biomedical_bioeng": "Biomedical Engineering BEng/MEng (J750/J751) güçlüdür (%75 Türk diploması / AP 5,4,4 + Mat & Fizik; 2027-28 £33,708/yıl; World Changers £10,000/yıl uygun).",
+    "molecular_compbio": "QS Subject 2026 Life Sciences & Medicine #41 dünya! Molecular & Cellular Biology (C720), Biochemistry (C700), Genetics (C400), Chemistry (F100), Physics (F300) ve Mathematics (G100) doğrudan %75 Türk diploması / AP 5,4,4 ile açıktır.",
+    "medicine_health": "Medicine MBChB (A100, £67,112/yıl), Dentistry BDS (A200, UK #1!, £60,255/yıl) ve Veterinary Medicine BVMS (D100, AVMA ABD denkliği!, £38,670/yıl) dünya çapında çok güçlüdür. Ancak 15 Ekim kesin son tarih, UCAT (Tıp/Diş), mülakat, IELTS Academic 7.0/alt 7.0, resit yasağı ve yüksek klinik ücretler ciddi bariyerdir; World Changers bursu uygulanmaz.",
+    "econ_business_finance": "Adam Smith Business School (QS Social Sciences & Management #85): Economics L150 ve Business & Management N200 (%75 / AP 5,4,4), Finance NL30 ve Accountancy N400 (%80 / AP 5,5,4). TMUA/ek sınav yok; £28,275/yıl ve £7,000/yıl World Changers bursu uygun.",
+    "law_ir_politics": "QS Law World Top 100 (UK #2)! Scots Law LLB (M114 — İskoçya akreditasyonlu) ve Common Law LLB (M100 — İngiltere/Kanada/Hindistan odaklı, İskoçya'da geçersiz) için LNAT ZORUNLU ve yalnız birine başvurulabilir (%85 / AP 5,5,5). IR (L250) ve Politics (L202) LNAT'sız %75 / AP 5,4,4 ile erişilebilir.",
+    "psychology_cogsci": "Psychology (BSc C800 / MA C801 / MA(SocSci) C802) ve Neuroscience (B140) güçlüdür. BSc C800 MVLS ücretine (£33,708, burs £10k) tabiyken MA/MA(SocSci) £28,275 (burs £7k) ücretlidir; Türk diplomasında %75 + 2 Fen + Matematik gerekir.",
+    "humanities_arts_media": "QS Subject 2026 Arts & Humanities #66 dünya! Film & Television Studies (P390), History of Art (V350), Digital Media & Information Studies (I150), English Literature (Q301), History (V100) ve esnek Liberal Arts (LA21) 4 yıllık İskoç MA (Hons) yapısıyla %75 / AP 5,4,4 ile erişilebilir."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS 2026 #79 dünya (QS 2027 #80; Life Sciences & Medicine #41, Arts & Humanities #66, Social Sciences & Management #85); Dentistry UK #1, Law UK #2, Medicine UK #3",
+      "Türk MEB Lise Diploması (4 yıllık) %75–%85 eşiklerle YKS ve Foundation gerekmeksizin DOĞRUDAN 1. sınıf kabulünde tanınıyor",
+      "Türkiye vatandaşlarına açık otomatik World Changers Global Excellence bursu: Fen/Mühendislik/MVLS (klinik dışı) £10,000/yıl, Sanat/Sosyal Bilimler £7,000/yıl",
+      "GSA ortak Product Design Engineering (H3W2/H3WG) portfolyodan MUAFTIR ve 2027-28 £26,000/yıl sabit harca sahiptir",
+      "İskoç 4 yıllık esnek derece yapısı (ilk 2 yılda yan alan seçme ve BEng→MEng / BSc→MSci geçiş imkânı) ve standart programlarda Duolingo 120 / TOEFL Home / IELTS One Skill Retake kabulü",
+      "Veterinary Medicine (BVMS) RCVS + EAEVE + AVMA (ABD/Kanada) üçlü akreditasyonuna sahiptir; Ekonomi/Finans/Psikoloji için TMUA gibi ek sınav yoktur"
+    ],
+    "risks_and_traps": [
+      "HUKUK LNAT VE TEK SEÇİM TUZAĞI: Hem Scots Law hem Common Law için LNAT ZORUNLUDUR; ikisine aynı anda başvurulamaz, kayıt sonrası geçiş yasaktır ve Common Law Law Society of Scotland akreditasyonuna sahip değildir",
+      "KİLİNİK BARİYER VE ÜCRET SIÇRAMASI: Medicine (£67,112/yıl), Dentistry (£60,255/yıl) ve Vet Med (£38,670/yıl) 15 Ekim kesin son tarih, UCAT (Tıp/Diş), IELTS Academic 7.0/alt 7.0 (TOEFL/Duolingo listelenmiyor!) ve resit yasağına tabidir; World Changers bursu DIŞINDADIR",
+      "İNGİLİZCE MUAFİYETİ YOK: İngilizce eğitim veren özel Türk liseleri muafiyet sağlamaz; ayrıca 21 Ocak 2026 sonrası TOEFL iBT yeni ölçeğinde 92 genel ve alt skor ≥4.5 şartı vardır",
+      "CS/LAW/FINANCE YÜKSEK EŞİKLERİ: Çoğu bölüm %75 iken Finance/Accountancy %80, CS/Software/AI ve Law %85 Türk diploması (AP-only 5,5,5) ister",
+      "FASTER ROUTE/ADVANCED ENTRY KISITI: Türk diploması ve AP rotaları 2. yıldan doğrudan başlama için kabul edilmez",
+      "PDE BURS İSTİSNASI & MİMARLIK YOKLUĞU: GSA ortak Product Design Engineering World Changers listesinde yoktur; bağımsız BArch Mimarlık UofG'de değil ayrı GSA başvurusu altındadır",
+      "KONUT VE VİZE FİNANSMANI: 30 Kasım 2026 sonrası GOV.UK Londra dışı geçim şartı £10,827 (9 ay) + ödenmemiş 1. yıl harçtır ve Türkiye için 28 günlük banka kanıtı zorunludur"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Glasgow hedefleyen adaylar için L11–L12 stratejisi: (1) Türk MEB lise diplomasının kendisi (%75–%85) doğrudan kabul sağlasa da güçlü bir profil ve World Changers Global Excellence (£7k–£10k/yıl) bursu denkliği için L11–L12'de hedeflenen alana uygun 3 AP (CS/Law/Tıp/Vet için hedef 5,5,5; diğerleri için 5,4,4+) veya IB (36–39+) alın. (2) Zorunlu ders eşlemesini erken kurun: Mühendislik/Biyomedikal/PDE için Matematik + Fizik; CS/AI/Software için ileri Matematik; Tıp/Diş/Vet için Kimya + Biyoloji + (Mat veya Fizik); Moleküler/Genetik/Sinirbilim için Biyoloji veya Kimya; Psikoloji için 2 Fen + Matematik; Finans/Ekonomi için Matematik + İngilizce/Sosyal. (3) Tıp/Diş/Veterinerlik düşünüyorsanız L11 yazında UCAT hazırlığını ve 15 Ekim UCAS takvimini planlayın; Medicine'da resit yasağına dikkat edin. (4) Scots Law veya Common Law için LNAT takvimini (20/25 Ocak) ve hangi yargı çevresini istediğinizi baştan netleştirin. (5) İngilizce eğitim veren özel Türk liseleri muafiyet sağlamadığından L11 sonu/L12 başında IELTS Academic (standart 6.5/alt 6.0; klinik 7.0/alt 7.0) veya yeni ölçek TOEFL iBT (92/alt 4.5, ≥21 Ocak 2026) tamamlayın."
+  },
+  "verification_gaps": [
+    "AP Calculus AB ile AP Calculus BC ayrımı University of Glasgow'un canlı 2027 ülke/program sayfalarında (country=388) açıkça belirtilmemiştir; yalnız 'Mathematics' zorunluluğu yazılı olduğundan ap_calc_ab_accepted='UNVERIFIED' olarak işaretlenmiştir.",
+    "AP Seminar ve AP Research (AP Capstone) sınavlarının 3 AP / 2 AP kontenjanına sayılıp sayılmadığı gla.ac.uk admissions-guidance ve country=388 sayfalarında açıkça düzenlenmemiştir (ap_seminar_research_counted='UNVERIFIED').",
+    "Medicine MBChB (A100) sayfasındaki ABD/AP tablosunun ACT satırında 'Minimum score of 1280 PLUS 2 AP at grade 5' ibaresi yer almaktadır (muhtemelen SAT puanının sehven kopyalanması; ACT ölçeği 1–36'dır). Resmî med-sch-admissions@glasgow.ac.uk teyidi gerekir.",
+    "Medicine (A100) ve Dentistry (A200) için uluslararası öğrenci kesin kontenjan yüzdesi (%7,5 / yıllık ~20–35 sandalye aralığı) ve yıllık uluslararası UCAT kesme puanı doğrudan okunan ana program HTML sayfalarında sayısal olarak verilmemiştir (MBChB Admissions Data PDF'inden ayrıca teyit edilmelidir).",
+    "Dentistry (A200) ve Veterinary Medicine (D100) programlarının canlı country=382 (Türkiye) browsedetails ekranları boş döndüğünden bu iki programda Türk Lise Diploması kesin % eşiği doğrudan doğrulanamamıştır (yalnız Medicine için %80 ve Vet için 3 AP 5/5 doğrulandı).",
+    "GSA ortak Product Design Engineering (H3W2/H3WG) için 2026/27 uluslararası harç tutarı GSA ücret sayfasında 'please contact Registry' olarak bırakılmış, 2027/28 sabit £26,000/yıl doğrudan doğrulanmıştır.",
+    "World Changers Global Excellence Scholarship'in Türk MEB Lise Diploması / AP için kesin sayısal 'local equivalent' tablosu resmî sayfada yayımlanmamıştır (yalnız A-Level ve IB eşikleri mevcuttur). Spor bursu ve GIC Progression Scholarship kesin £ tutarları da ana sayfalarda belirtilmemiştir.",
+    "LNAT 2026-27 Glasgow son kayıt/sınav tarihleri (20/25 Ocak 2027) arama özetlerinden derlenmiştir; lnat.ac.uk doğrudan HTTP isteğinde 403 döndürdüğü için resmi siteden manuel teyit edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.gla.ac.uk/news/archiveofnews/2025/june/headline_1189672_en.html",
+    "https://www.gla.ac.uk/news/archiveofnews/2026/march/headline_1256198_en.html",
+    "https://www.gla.ac.uk/news/archiveofnews/2026/june/headline_1278197_en.html",
+    "https://www.gla.ac.uk/international/country/turkiye/",
+    "https://www.gla.ac.uk/international/country/usa/",
+    "https://www.gla.ac.uk/international/englishlanguage/",
+    "https://www.gla.ac.uk/international/englishlanguage/requirements/",
+    "https://www.gla.ac.uk/undergraduate/how-to-apply-for-an-undergraduate-degree/",
+    "https://www.gla.ac.uk/undergraduate/how-to-apply-for-an-undergraduate-degree/entry-requirements/",
+    "https://www.gla.ac.uk/undergraduate/how-to-apply-for-an-undergraduate-degree/entry-requirements/admissions-guidance/",
+    "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
+    "https://www.gla.ac.uk/undergraduate/accommodation/fees/",
+    "https://www.gla.ac.uk/scholarships/worldchangersglobalexcellencescholarship/",
+    "https://www.gla.ac.uk/international/support/visasandimmigration/applyingforastudentvisaoutsidetheuk/",
+    "https://www.gla.ac.uk/undergraduate/degrees/computingscience/",
+    "https://www.gla.ac.uk/undergraduate/degrees/softwareengineering/",
+    "https://www.gla.ac.uk/undergraduate/degrees/artificial-intelligence/",
+    "https://www.gla.ac.uk/undergraduate/degrees/aeronauticalengineering/",
+    "https://www.gla.ac.uk/undergraduate/degrees/mechanicalengineering/",
+    "https://www.gla.ac.uk/undergraduate/degrees/civilengineering/",
+    "https://www.gla.ac.uk/undergraduate/degrees/electronics/",
+    "https://www.gla.ac.uk/undergraduate/degrees/robotics-artificial-intelligence/",
+    "https://www.gla.ac.uk/undergraduate/degrees/productdesignengineering/",
+    "https://www.gla.ac.uk/undergraduate/degrees/productdesignengineering/?card=browsedetails&ucasCode=H3W2&country=382",
+    "https://www.gla.ac.uk/undergraduate/degrees/civilengineeringwitharchitecture/",
+    "https://www.gla.ac.uk/undergraduate/degrees/mechanicaldesignengineering/",
+    "https://www.gla.ac.uk/undergraduate/degrees/biomedicalengineering/",
+    "https://www.gla.ac.uk/undergraduate/degrees/molecularcellularbiology/",
+    "https://www.gla.ac.uk/undergraduate/degrees/biochemistry/",
+    "https://www.gla.ac.uk/undergraduate/degrees/genetics/",
+    "https://www.gla.ac.uk/undergraduate/degrees/chemistry/",
+    "https://www.gla.ac.uk/undergraduate/degrees/physics/",
+    "https://www.gla.ac.uk/undergraduate/degrees/mathematics/",
+    "https://www.gla.ac.uk/undergraduate/degrees/medicine/",
+    "https://www.gla.ac.uk/undergraduate/degrees/dentistry/",
+    "https://www.gla.ac.uk/undergraduate/degrees/veterinarymedicine/",
+    "https://www.gla.ac.uk/undergraduate/degrees/economics/",
+    "https://www.gla.ac.uk/undergraduate/degrees/finance/",
+    "https://www.gla.ac.uk/undergraduate/degrees/accountancy/",
+    "https://www.gla.ac.uk/undergraduate/degrees/businessmanagement/",
+    "https://www.gla.ac.uk/undergraduate/degrees/scotslaw/",
+    "https://www.gla.ac.uk/undergraduate/degrees/commonlaw/",
+    "https://www.gla.ac.uk/undergraduate/degrees/internationalrelations/",
+    "https://www.gla.ac.uk/undergraduate/degrees/politics/",
+    "https://www.gla.ac.uk/undergraduate/degrees/psychology/",
+    "https://www.gla.ac.uk/undergraduate/degrees/neuroscience/",
+    "https://www.gla.ac.uk/undergraduate/degrees/filmtelevisionstudies/",
+    "https://www.gla.ac.uk/undergraduate/degrees/historyofart/",
+    "https://www.gla.ac.uk/undergraduate/degrees/digitalmedia/",
+    "https://www.gla.ac.uk/undergraduate/degrees/englishliterature/",
+    "https://www.gla.ac.uk/undergraduate/degrees/history/",
+    "https://www.gla.ac.uk/undergraduate/degrees/liberal-arts/",
+    "https://www.gsa.ac.uk/undergraduate-degrees/product-design-engineering",
+    "https://www.gsa.ac.uk/study-at-the-gsa/fees-finance",
+    "https://www.gsa.ac.uk/study-at-the-gsa/undergraduate-degrees/how-to-apply",
+    "https://www.kaplanpathways.com/colleges/glasgow-international-college/",
+    "https://www.ucat.ac.uk/about-ucat/ucat-test-dates/",
+    "https://www.gov.uk/student-visa/money"
+  ],
+  "verified_date": "2026-12-21"
+}

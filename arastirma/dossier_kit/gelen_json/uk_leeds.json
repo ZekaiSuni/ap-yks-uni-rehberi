@@ -1,0 +1,808 @@
+{
+  "id": "uk_leeds",
+  "university_name": "University of Leeds",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "leeds.ac.uk",
+  "academic_year_checked": "2027-2028 girişi (2026-2027 karşılaştırmalı harç ve güncel geçiş verileriyle)",
+  "qs_2026_overall": "#86 dünya (#13 UK, 90 UK kurumu arasında; 8. kez ilk 100 — leeds.ac.uk resmî duyurusu, Haziran 2025). Güncel QS World University Rankings 2027: #77 dünya (#12 UK, 93 UK kurumu arasında; 18 Haziran 2026 resmî duyurusu).",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (25 Mart 2026 resmî Leeds duyurusu): 47 bireysel alanda dünya ilk 200, 12 alanda ilk 50, 29 alanda ilk 100. 5 geniş alanın tamamı ilk 100'de: Arts & Humanities #53, Natural Sciences #76= (2025'te #105=), Social Sciences & Management #77, Life Sciences & Medicine #93=, Engineering and Technology #97=. Öne çıkan bireysel alanlar: Geology #11=, Earth Sciences #12, Geophysics #12, Development Studies #18, Petroleum Engineering #18, Law #69 (101-150'den yükseldi), Business & Management Studies #77 (102'den yükseldi). Diğer sıralamalar: QS Sustainability 2026 #24 dünya (#9= UK); THE Most International Universities 2026 #31; THE World University Rankings 2025 #118; Complete University Guide 2026 #21 (21 alanda UK ilk 10); ARWU 2025 ilk 200.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science",
+      "ucas_or_program_code": "G400",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA (Mathematics zorunlu). Türk diploması onaylı okul rotası / AP rotası (ABD dışı: min 3 AP, 4–5/5; Matematik için AP Calculus önerilir)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5) veya TOEFL iBT 2026 yeni ölçek 4 (her alt 4) / eski ölçek 80 (R18, L17, S20, W19)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl) — kayıt yılı boyunca sabittir"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/3260/computer-science-bsc"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science (Artificial Intelligence)",
+      "ucas_or_program_code": "G703",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA (özel ders şartları; Mathematics odaklı). İsteğe bağlı endüstriyel yerleştirme yılı mevcuttur",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5) veya resmî eşdeğeri",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/k108/computer-science-artificial-intelligence-bsc"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering",
+      "ucas_or_program_code": "H305",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: A*AA (Mathematics ve Physics veya Chemistry zorunlu). MEng entegre yüksek lisans seçeneği (4 yıl) mevcuttur",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/5200/mechanical-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Automotive Engineering",
+      "ucas_or_program_code": "H335",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: A*AA (Mathematics ve Physics veya Chemistry zorunlu)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/4794/automotive-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aeronautical and Aerospace Engineering",
+      "ucas_or_program_code": "H415",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: A*AA (Mathematics ve Physics veya Chemistry zorunlu). IMechE ve Royal Aeronautical Society akreditasyonlu",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/a225/aeronautical-and-aerospace-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechatronics and Robotics Engineering",
+      "ucas_or_program_code": "HH36",
+      "degree_type": "MEng, BEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA (Mathematics zorunlu). 4 yıllık entegre MEng/BEng programı",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/j915/mechatronics-and-robotics-engineering-meng-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil Engineering",
+      "ucas_or_program_code": "H203",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (Mathematics A zorunlu). Joint Board of Moderators (ICE/IStructE vb.) akreditasyonlu",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/i444/civil-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electronic and Electrical Engineering",
+      "ucas_or_program_code": "H605",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (Mathematics zorunlu)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/5000/electronic-and-electrical-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Chemical Engineering",
+      "ucas_or_program_code": "H800",
+      "degree_type": "MEng, BEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA (Mathematics ve Physics veya Chemistry zorunlu). IChemE akreditasyonlu",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/f463/chemical-engineering-meng-beng"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architecture",
+      "ucas_or_program_code": "K1H2",
+      "degree_type": "MEng, BEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA (Mathematics zorunlu) — klasik BA yerine mimarlık + yapı + bina fiziği bütünleşik mühendislik-mimarlık programı",
+        "Önemli akreditasyon geçiş notu: RIBA ve ARB Part 1 akreditasyonu mevcuttur; ancak resmî kurs sayfasına göre ARB Part 1 unvanı UK genelinde 2028 itibarıyla sonlandırılmaktadır (alternatif BTEC/diagnostik matematik + mülakat şartı bazı nitelikler için geçerli olabilir)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/g800/architecture-meng-beng"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Architectural Engineering (Industrial)",
+      "ucas_or_program_code": "HK23",
+      "degree_type": "MEng, BEng",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA (Mathematics zorunlu). 1 yıl endüstriyel staj dahil 5 yıllık entegre program (staj yılı harcı farklıdır)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/g652/architectural-engineering-industrial-meng-beng"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Product Design",
+      "ucas_or_program_code": "H795",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (Art & Design / Design Technology tercih edilir ama zorunlu değildir)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/a602/product-design-bsc"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Graphic and Communication Design",
+      "ucas_or_program_code": "W290",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: ABB (sanat/tasarım veya medya dersi dahil). Sanat/tasarım dersi almayan adaylardan portfolyo ve/veya mülakat/yazılı çalışma istenebilir",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £29,600/yıl (2026/27: £28,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/j760/graphic-and-communication-design-ba"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "Fashion Design Innovation",
+      "ucas_or_program_code": "W200",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: ABB (sanat/tasarım veya medya dersi dahil)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £29,600/yıl (2026/27: £28,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/j389/fashion-design-innovation-ba"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Medical Engineering",
+      "ucas_or_program_code": "HHH6",
+      "degree_type": "MEng, BEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: A*AA (Mathematics + Physics, Chemistry veya Biology'den biri zorunlu). 3 yıllık BEng seçeneği: HHH1 (courses.leeds.ac.uk/a239/medical-engineering-beng)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,700/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/f447/medical-engineering-meng-beng"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Sciences",
+      "ucas_or_program_code": "B100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (Biology veya Chemistry + ikinci bir fen dersi zorunlu). Mühendislik değil insan sağlığı/hastalığı odaklı temel biyomedikal bilim programıdır",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,800/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/j415/biomedical-sciences-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Genetics",
+      "ucas_or_program_code": "C400",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (Biology zorunlu; tercihen ikinci bir fen dersi)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,800/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/3360/genetics-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (Chemistry + ikinci bir fen dersi zorunlu)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,800/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/3130/biochemistry-bsc"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine and Surgery",
+      "ucas_or_program_code": "A100",
+      "degree_type": "MBChB",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "UCAS erken son tarih: 15 Ekim (2027 girişi için 15 Ekim 2026 18:00 UK saati); geç başvuru kabul edilmez",
+        "Zorunlu sınav: UCAT (başvuru yılında alınmalı; sabit baraj yok — 8 GCSE + 3 A-level/dengi akademik skor + UCAT puanı + bağlamsal bilgi birlikte sıralanır; mülakata çağrılanlara MMI uygulanır). BMAT/GAMSAT kabul edilmez",
+        "Akademik şart: A-level AAA (Chemistry ve Biology zorunlu). Seviye 2 ve Seviye 3 başına en fazla 1 yeniden sınav (resit) kabul edilir",
+        "Uluslararası kota: Birleşik Krallık tıp fakültelerinde devlet kaynaklı %7,5 uluslararası kontenjan sınırı uygulanır (kesin yıllık Leeds uluslararası kontenjan sayısı bu turda resmî Leeds sayfasında sayısal olarak doğrulanamamıştır — UNVERIFIED)",
+        "YÜKSEK İNGİLİZCE: IELTS Academic 7.5 genel, Spoken English en az 7.5! (TOEFL 2026 yeni ölçek 5.5 genel / Speaking min 5.5; eski ölçek 103 / Speaking 26)",
+        "International Excellence Scholarship kapsamı DIŞINDADIR; uluslararası harç 2027/28 £50,500/yıl (2026/27: £49,000/yıl; UK/Home 2027/28: £10,050/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/5580/medicine-and-surgery-mbchb"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Dental Surgery",
+      "ucas_or_program_code": "A200",
+      "degree_type": "BChD",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "UCAS erken son tarih: 15 Ekim (2027 girişi için 15 Ekim 2026 18:00 UK saati); geç başvuru kabul edilmez",
+        "Zorunlu sınav: UCAT (ucat.ac.uk resmî tablosunda Leeds L23 / A200 listelidir). Akademik + UCAT sıralaması mülakat daveti için kullanılır; mülakat sonrası karar mülakat performansına dayanır",
+        "Akademik şart: A-level AAA (Biology ve Chemistry zorunlu; General Studies ve Critical Thinking hariç); en fazla 1 resit denemesi kabul edilir",
+        "YÜKSEK İNGİLİZCE: IELTS Academic 7.0 genel (Listening 7.5, Speaking 7.5, Reading 6.0, Writing 6.0)! (TOEFL 2026 yeni ölçek 5 genel: L 5.5, S 5.0, R/W 4.5 veya eşdeğer tablo)",
+        "International Excellence Scholarship kapsamı DIŞINDADIR; uluslararası harç 2027/28 £53,900/yıl (2026/27: £52,250/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/j926/dental-surgery-bchd"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics",
+      "ucas_or_program_code": "L100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA; GCSE Mathematics min A/7. LUBS ABD/AP dış-ülke kuralı: 3 AP 5,5,5 (AP Seminar & AP Research hariç!); matematik için AP Calculus AB veya BC min 3/5 (ya da SAT Math 670 / ACT Math 28)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0) veya TOEFL iBT 2026 yeni ölçek 4.5 (alt 4) / eski ölçek 88 (R20, L19, S22, W21)",
+        "Uluslararası harç: 2027/28 £29,000/yıl (2026/27: £28,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/f836/economics-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics and Finance",
+      "ucas_or_program_code": "LN13",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA; GCSE Mathematics min A/7. LUBS dış-ABD AP kuralı: 3 AP 5,5,5 (AP Seminar & AP Research hariç)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £29,000/yıl (2026/27: £28,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/g048/economics-and-finance-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Accounting and Finance",
+      "ucas_or_program_code": "N420",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA; GCSE Mathematics min A/7. LUBS dış-ABD AP kuralı: 3 AP 5,5,5 (AP Seminar & AP Research hariç)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £31,300/yıl (2026/27: £31,000/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/f834/accounting-and-finance-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Banking and Finance",
+      "ucas_or_program_code": "N320",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA; GCSE Mathematics min A/7. LUBS dış-ABD AP kuralı: 3 AP 5,5,5 (AP Seminar & AP Research hariç)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £31,300/yıl (2026/27: £31,000/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/g986/banking-and-finance-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Management",
+      "ucas_or_program_code": "N200",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA; GCSE Mathematics min B/5–A/7 (program sayfasından teyit ediniz). LUBS dış-ABD AP kuralı: 3 AP 5,5,5 (AP Seminar & AP Research hariç)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £29,000/yıl (2026/27: £28,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/i475/business-management-ba"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "International Business",
+      "ucas_or_program_code": "N120",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA. LUBS dış-ABD AP kuralı: 3 AP 5,5,5 (AP Seminar & AP Research hariç)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £29,000/yıl (2026/27: £28,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/f831/international-business-bsc"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law",
+      "ucas_or_program_code": "M100",
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LNAT GEREKMEZ! University of Leeds resmî LNAT konsorsiyum listesinde (lnat.ac.uk) YOKTUR ve resmî Law LLB (M100) sayfasında LNAT şartı aranmamaktadır",
+        "Tipik A-level: AAA (en az iki ders geleneksel akademik konularda olmalıdır)",
+        "QS Subject 2026: Law #69 dünya!",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £27,600/yıl (2026/27: £26,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/3010/law-llb"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "International Relations",
+      "ucas_or_program_code": "L254",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (Siyaset/Politics A-level zorunlu değildir)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £27,300/yıl (2026/27: £26,500/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/a753/international-relations-ba"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Philosophy, Politics and Economics (PPE)",
+      "ucas_or_program_code": "1LV0",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA; GCSE Mathematics min 7/A zorunlu",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £29,600/yıl (2026/27: £28,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/g460/philosophy-politics-and-economics-ba"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Philosophy and Politics",
+      "ucas_or_program_code": "LV25",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £27,300/yıl (2026/27: £26,500/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/2120/philosophy-and-politics-ba"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology",
+      "ucas_or_program_code": "C800",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA (psikoloji, coğrafya, matematik, kimya, biyoloji, fizik, jeoloji, ekonomi, istatistik, çevre bilimi veya bilgisayar bilimlerinden en az biri zorunlu). British Psychological Society (BPS) akreditasyonlu",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £33,800/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/3670/psychology-bsc"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Advanced Psychology",
+      "ucas_or_program_code": "6L97",
+      "degree_type": "MPsyc, BSc",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAA (en az bir sayısal/fen/sosyal bilim dersi zorunlu). 4 yıllık entegre yüksek lisans",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £33,800/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/g492/advanced-psychology-mpsyc-bsc"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Neuroscience",
+      "ucas_or_program_code": "B140",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (Biology veya Chemistry + ikinci bir fen dersi zorunlu)",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £33,800/yıl (2026/27: £32,750/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/3539/neuroscience-bsc"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Communication and Media",
+      "ucas_or_program_code": "P900",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (sanat, beşeri veya sosyal bilim dersi dahil)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £27,300/yıl (2026/27: £26,500/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/g199/communication-and-media-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film Studies",
+      "ucas_or_program_code": "P303",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: ABB",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £27,300/yıl (2026/27: £26,500/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/j392/film-studies-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Fine Art",
+      "ucas_or_program_code": "W150",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: ABB. Portfolyo kuralı: Level 3'te (A-level/IB Visual Arts vb.) Güzel Sanatlar ilişkili ders alanlardan portfolyo istenmez; almayan adaylardan tatmin edici portfolyo (satisfactory portfolio) zorunludur",
+        "İngilizce: IELTS Academic 6.0 (her alt skor min 5.5)",
+        "Uluslararası harç: 2027/28 £27,300/yıl (2026/27: £26,500/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/e134/fine-art-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English Literature",
+      "ucas_or_program_code": "Q306",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (English Language, Literature veya Language & Literature A zorunlu)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £27,300/yıl (2026/27: £26,500/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/g153/english-literature-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English and History",
+      "ucas_or_program_code": "QV31",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (English A zorunlu)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £27,300/yıl (2026/27: £26,500/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/1100/english-and-history-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Liberal Arts",
+      "ucas_or_program_code": "Y000",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "Tipik A-level: AAB (disiplinlerarası beşeri ve sosyal bilimler)",
+        "İngilizce: IELTS Academic 6.5 (her alt skor min 6.0)",
+        "Uluslararası harç: 2027/28 £27,300/yıl (2026/27: £26,500/yıl)"
+      ],
+      "official_program_url": "https://courses.leeds.ac.uk/g809/liberal-arts-ba"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_approved_schools_or_AP",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_not_approved_school_or_no_ap",
+    "minimum_gpa_percent": "Lise Bitirme Diploması (yalnız onaylı okullar): %72–88 genel ortalama ve ders bazında %70–85. Leeds IFY (Devlet Lise Diploması): en az %60 (3/5) genel ve ilgili derslerde en az %70 (4/5).",
+    "details": "Resmî Türkiye ülke profiline (leeds.ac.uk/dir-record/profiles/21945/turkey) göre University of Leeds, Türk MEB Lise Bitirme Diploması ile doğrudan 1. sınıf lisans kabulünü YALNIZCA onaylı okullardan (approved schools only) mezun adaylar için %72–88 genel ortalama ve %70–85 ilgili ders notuyla kabul eder. Onaylı okul listesi kamuya açık web sayfasında yayımlanmadığından, adayların kendi okullarının onay durumunu doğrudan kabul ofisine (internationaloffice@leeds.ac.uk) teyit ettirmesi gerekir. Alternatif iki güvenli doğrudan giriş yolu: (1) College Board AP sınavları (ABD dışında yaşayan adaylar için en az 3 AP 4–5/5; LUBS'ta AAA için 5,5,5 ve AAB için 5,5,4; AP Seminar & AP Research hariç) / IB / A-level; VEYA (2) University of Leeds International Foundation Year (IFY — Devlet Lise Diploması min %60 genel ve ilgili derslerde %70; 2027/28 ilk yıl harcı Arts/Social Sciences/Business/Design £25,500, Engineering/Science/Healthcare £26,000; Türk pasaportu sahiplerine otomatik £5,000 bölgesel indirim mevcuttur!). YKS zorunlu değildir."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_route_for_direct_entry",
+    "min_ap_count": "En az 3 farklı AP dersi (ABD dışında yaşayan adaylar için resmî Leeds genel kuralı)",
+    "min_ap_scores": "5,5,5 (AAA dengi) / 5,5,4 (AAB dengi — Leeds University Business School resmî tablosu); genel dış-ABD profili: en az 3 AP, her biri 4 veya 5",
+    "ap_calc_ab_accepted": true,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": ["AP Calculus AB veya BC (mümkünse BC yüksek skor — A-level Mathematics eşdeğeri)"],
+      "core_engineering": ["AP Calculus AB/BC + AP Physics C (veya AP Chemistry; Chemical Eng için Chemistry/Physics)"],
+      "design_3d_modeling": ["Architecture & Arch Eng: AP Calculus AB/BC (Mathematics zorunlu); Graphic/Fashion: sanat/tasarım/medya dersi veya portfolyo"],
+      "biomedical_bioeng": ["Medical Eng: AP Calculus AB/BC + AP Physics/Chemistry/Biology; Biomedical Sciences: AP Biology veya Chemistry + ikinci fen AP"],
+      "molecular_compbio": ["Genetics: AP Biology (+ ikinci fen AP); Biochemistry: AP Chemistry (+ ikinci fen AP)"],
+      "medicine_health": ["Medicine MBChB & Dental Surgery BChD: AP Chemistry (5) + AP Biology (5) + 3. güçlü akademik AP (5); ayrıca UCAT ve 15 Ekim son tarihi"],
+      "econ_business_finance": ["LUBS resmî tablosu: 3 AP 5,5,5 (AAA dengi) veya 5,5,4 (AAB dengi); matematik şartı için AP Calculus AB veya BC min 3/5 (ya da SAT Math 670 / ACT Math 28)"],
+      "law_ir_politics": ["Law LLB: 3 güçlü geleneksel akademik AP (AAA dengi; LNAT YOK!); PPE: güçlü matematik (GCSE A/7 dengi)"],
+      "psychology_cogsci": ["Psychology BSc: fen/matematik/psikoloji/ekonomi/bilgisayar AP'lerinden en az biri; Neuroscience: AP Biology veya Chemistry + ikinci fen AP"],
+      "humanities_arts_media": ["English Lit / English & History: AP English Literature veya Language yüksek skor; Fine Art: sanat dersi yoksa portfolyo zorunlu"]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar (Leeds University Business School resmî dış-ülke AP tablosunda açıkça hariç tutulmuştur)",
+      "AP Research (Leeds University Business School resmî dış-ülke AP tablosunda açıkça hariç tutulmuştur)",
+      "General Studies ve Critical Thinking (Dental Surgery BChD başta olmak üzere çoğu Leeds programında kabul edilmez)"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "University of Leeds'te AP sınavları 1. sınıf kredi/ders muafiyeti (advanced standing) için değil, A-level denkliği (3 AP 4–5/5 veya LUBS 5,5,5 / 5,5,4) ile doğrudan 1. sınıfa giriş ve konu/İngilizce şartlarını (AP English Language/Literature min 3; LUBS matematik için AP Calculus AB/BC min 3) karşılamak için kullanılır."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT/ACT tek başına dış-ABD başvuru sahiplerinde AP yerine geçmez (min 3 AP zorunludur). Ancak resmî Leeds ABD ve LUBS sayfalarına göre İngilizce ve matematik önkoşulu kanıtı olarak kabul edilebilirler: İngilizce için SATR yeni 1290 (EBRW 650, Math 620) / ACT English 26 (LUBS'ta daha yüksek: SAT EBRW 700 / ACT English 28); Matematik için LUBS'ta SAT Math 670 / ACT Math 28. SATR/ACT superscore kabul edilir (toplam en fazla 2 sınav tarihi).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "UCAT (University Clinical Aptitude Test)",
+        "modules_or_topics": "3 bilişsel alt test (Verbal Reasoning, Decision Making, Quantitative Reasoning) + Situational Judgement Test (SJT). BMAT/GAMSAT kabul edilmez.",
+        "test_dates": "Başvuru yılında, 15 Ekim UCAS son tarihinden önce alınmalıdır (2027 girişi için UCAT 2026).",
+        "applies_to_programs": "Medicine and Surgery MBChB (A100), Gateway Year to Medicine (A101), Dental Surgery BChD (A200) — ucat.ac.uk resmî kodu: L23"
+      },
+      {
+        "exam_name": "LNAT — GEREKMİYOR",
+        "modules_or_topics": "University of Leeds, LNAT (Law National Aptitude Test) konsorsiyumuna (lnat.ac.uk) DAHİL DEĞİLDİR.",
+        "test_dates": "Uygulanmaz",
+        "applies_to_programs": "Law LLB (M100) — LNAT şartı yoktur"
+      }
+    ],
+    "interview_required": "Medicine MBChB (A100) ve Dental Surgery BChD (A200) için Multiple Mini Interviews (MMI) zorunludur (mülakat sonrası teklif kararı ağırlıklı/tamamen mülakat performansına dayanır). Diğer çoğu lisans programında mülakat yoktur (sanat/tasarım/mimarlık alternatif nitelik başvurularında istisnai olarak istenebilir)."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Sınav sonuçları program başlangıcında en fazla 2 yıl eski olmalı; sınav merkezinde tek oturumda alınmalıdır (MyBest, TOEFL Paper Edition, PTE Academic Online kabul edilmez; tek IELTS + One Skill Retake kabul edilir!). 21 Ocak 2026 sonrası TOEFL iBT yeni 1–6 ölçeği resmî olarak yayımlanmıştır: (1) Standart Lisans — IELTS 6.0 (her alt 5.5) | TOEFL iBT yeni 4 (her alt 4) / eski 80 (R18, L17, S20, W19) | PTE Academic 60 (alt 59) | LanguageCert Academic 65 (alt 60) | Cambridge 169 (alt 162) | Oxford ELLT Global 6 (alt 5). (2) LUBS (Ekonomi/İşletme/Finans), Law, IR, PPE, Psychology, Communication & Media, Film, English — IELTS 6.5 (her alt 6.0) | TOEFL iBT yeni 4.5 (her alt 4) / eski 88 (R20, L19, S22, W21) | PTE 64 (alt 60) | LanguageCert 70 (alt 65) | Cambridge 176 (alt 169). (3) Dental Surgery BChD (A200) — IELTS 7.0 (L7.5, S7.5, R6.0, W6.0) | TOEFL iBT yeni 5 (R/W 4.5, S 5.0, L 5.5) / eski 95 (R22, L24, S25, W22). (4) Medicine MBChB (A100) — IELTS 7.5 genel, Spoken English min 7.5 | TOEFL iBT yeni 5.5 genel (Speaking min 5.5) / eski 103 (Speaking min 26). Alternatif kanıt (genel liste): AP English Language veya Literature min 3/5; IGCSE English C/4; IB English A (4 HL/SL) veya English B (5 HL; 6 SL — IELTS 7.0+ isteyenlerde SL kabul edilmez!).",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "İngilizce eğitim veren özel Türk liseleri University of Leeds resmî Türkiye profilinde otomatik İngilizce muafiyeti sağlamaz. Vize (UKVI Student Visa) ve yüksek eşikli programlar (özellikle Tıp IELTS 7.5 / Diş IELTS 7.0) için onaylı sınav merkezinde IELTS Academic / IELTS for UKVI veya TOEFL iBT önerilir. AP English Language/Literature (3+) genel lisans listesinde yer alsa da Tıp/Diş için kabul edilip edilmediği mutlaka okul kabul ofisine doğrulatılmalıdır. Şartı karşılamayanlar için pre-sessional English kursları mevcuttur."
+  },
+  "application_process": {
+    "portal": "UCAS (ucas.com) — kurum kodu L23. 2027 girişi UCAS başvuru ücreti: £34.50 (en fazla 5 program seçimi; Tıp/Diş en fazla 4 seçim + 1 alternatif alan). International Excellence Scholarship için UCAS teklifi sonrası ayrıca Leeds çevrimiçi burs formu doldurulur.",
+    "deadlines": [
+      { "round": "UCAS Erken Son Tarih (Medicine MBChB A100 & Dental Surgery BChD A200)", "date": "15 Ekim 2026 18:00 UK saati", "note": "2027 girişi için kesindir; geç başvuru kabul edilmez (UCAT bu tarihten önce tamamlanmalıdır)" },
+      { "round": "UCAS Ana Eşit Değerlendirme (Equal Consideration) Son Tarihi", "date": "13 Ocak 2027 18:00 UK saati", "note": "2027 girişi diğer tüm lisans programları (CS, Müh., Mimarlık, Hukuk, Ekonomi, Psikoloji, Medya vb.)" },
+      { "round": "Undergraduate International Excellence Scholarships 2027", "date": "11 Nisan 2027", "note": "Koşullu veya koşulsuz teklif sahipleri için ayrı başvuru; 3 yıllık £8,000/yıl ödüller sınırlı olduğundan erken başvuru önerilir; sonuç en geç 10 Mayıs 2027" },
+      { "round": "Leeds Kampüs Yurdu Başvuru Garantisi Son Tarihi", "date": "1 Temmuz 2027", "note": "1 Kasım – 1 Temmuz arası; ilk gelen alır mantığı yoktur; 1. sınıf uluslararası lisans ve IFY öğrencilerine garanti edilir" }
+    ],
+    "reference_letters_count": "1 adet UCAS akademik referans mektubu (okul rehberlik/öğretmen tarafından sisteme girilir).",
+    "essays_or_personal_statement": "UCAS Personal Statement (en fazla 4.000 karakter / 2026+ yapılandırılmış 3 soru formatı). International Excellence Scholarship için ayrıca 100 kelimelik hedef ve motivasyon beyanı istenir.",
+    "portfolio_or_maker_supplement": "Fine Art BA (W150): Level 3'te sanat dersi almayan adaylardan tatmin edici portfolyo zorunludur (sanat dersi alanlardan istenmez). Graphic & Communication Design BA (W290): sanat/tasarım dersi olmayanlarda portfolyo ve/veya mülakat/yazılı çalışma istenebilir. Architecture/CS/Müh./Hukuk/Ekonomi için portfolyo istenmez.",
+    "required_documents_checklist": [
+      "UCAS başvurusu (Leeds kodu L23; 2027 ücreti £34.50) + akademik referans + Personal Statement",
+      "Türk MEB Lise Bitirme Diploması (veya mezuniyet öncesi güncel okul transkripti) + resmî İngilizce çeviri",
+      "College Board AP resmi skor/tahmini not kayıtları (alınmış ve alınacak tüm AP'ler UCAS 'not yet awarded' bölümüne girilir)",
+      "Sınav merkezinde alınmış İngilizce yeterlik belgesi (IELTS Academic/UKVI, TOEFL iBT, PTE, LanguageCert veya Cambridge; ≤2 yıl eski)",
+      "Tıp (A100) ve Diş (A200) için: aynı yıl alınmış UCAT skoru + varsa 15 Ekim'e kadar okul destek belgeleri",
+      "Fine Art / Graphic Design'da ilgili Level 3 dersi yoksa: PDF/dijital sanat portfolyosu",
+      "Burs başvurusu (teklif sonrası, 11 Nisan 2027'ye kadar): UCAS ID + 100 kelimelik burs motivasyon beyanı",
+      "UKVI Student Visa aşaması: CAS belgesi + geçerli pasaport + 28 gün kesintisiz banka hesap dökümü (£10,827 + ilk yıl harç) + £558 vize ücreti + Immigration Health Surcharge (IHS) + gerekirse TB testi"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/28 resmî uluslararası lisans harçları (courses.leeds.ac.uk — KAYIT YILI BOYUNCA SABİTTİR, sonraki yıllarda artmaz!): Humanities/Social Sciences/Media/Film/Fine Art/IR/Liberal Arts £27,300/yıl (2026/27: £26,500); Law LLB £27,600/yıl (2026/27: £26,750); Economics/Economics & Finance/Business Management/International Business £29,000/yıl (2026/27: £28,750); Graphic Design/Fashion/PPE £29,600/yıl (2026/27: £28,750); Accounting & Finance / Banking & Finance £31,300/yıl (2026/27: £31,000); CS/AI/Tüm Mühendislikler/Architecture/Product Design £33,700/yıl (2026/27: £32,750); Genetics/Biochemistry/Biomedical Sciences/Psychology/Neuroscience £33,800/yıl (2026/27: £32,750); Medicine MBChB £50,500/yıl (2026/27: £49,000); Dental Surgery BChD £53,900/yıl (2026/27: £52,250). Leeds International Foundation Year (2027/28 ilk yıl): Arts/Social Sciences/Business/Design £25,500; Engineering/Science/Healthcare £26,000.",
+    "annual_tuition_eu": "Brexit sonrası AB/EEA vatandaşları da uluslararası (overseas) ücret tarifesine tabidir. Yalnız UK/Home öğrencileri düzenlenmiş ücrete tabidir (2027/28 MBChB sayfasında görülen UK/Home ücreti: £10,050/yıl).",
+    "estimated_annual_living_cost": "Resmî Leeds Living Costs rehberi (2026/27 geçici oranlar — faturalar ve spor salonu üyeliği kampüs yurt kirasına DAHİLDİR!): Kampüs yurdu self-catered ortalama £198/hafta (£122–£273); catered ortalama £248/hafta (£213–£283, dönem içi haftada 12 öğün); özel sektör self-catered ortalama £210/hafta (£80–£339). Diğer haftalık giderler: market £36, kişisel £59 (ulaşım/sosyal/telefon), özel ev faturaları £17. Toplam tahmini bütçe: 39 haftalık akademik yıl ortalama £12,480 (düşük £6,670 – yüksek £18,170); 52 hafta ortalama £16,640 (harç hariç). Önemli avantaj: 1 Temmuz son tarihine kadar başvuran 1. sınıf uluslararası lisans ve IFY öğrencilerine ÜNİVERSİTE YURT GARANTİSİ verilir!",
+    "visa_blocked_account_or_proof": "GOV.UK resmî Student Visa mali yeterlik şartı (gov.uk/student-visa/money — 30 Kasım 2026 ve sonrası başvurular için): Londra DIŞI £1,203/ay × en fazla 9 ay = £10,827 + CAS'taki ilk akademik yıl öğrenim ücreti. Türkiye 'differential evidence requirement' muaf ülkeler listesinde YER ALMADIĞINDAN bu tutarın başvuru tarihinden önceki 31 gün içinde sonlanan en az 28 ardışık gün boyunca banka hesabında bulunduğunu gösteren belge ZORUNLUDUR. UK dışından Student Visa başvuru ücreti: £558 (+ Immigration Health Surcharge / IHS).",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Undergraduate International Excellence Scholarships 2027",
+        "coverage": "1. yıl için £3,000, £6,000 veya £16,000 harç indirimi VEYA sınırlı sayıda 3 yıl boyunca yılda £8,000'a kadar harç indirimi (toplam £24,000'a kadar)",
+        "criteria": "Uluslararası harç statüsü, Eylül 2027 Year 1 koşullu/koşulsuz teklif, öz-finansman/kısmi finansman, güçlü akademik başarı + ders dışı etkinlik + 100 kelimelik motivasyon beyanı. Tıp (MBChB) ve Diş (BChD) HARİÇTİR! Leeds IFY mezunları otomatik değerlendirilir.",
+        "deadline": "11 Nisan 2027 (sonuç en geç 10 Mayıs 2027)"
+      },
+      {
+        "name": "International Foundation Year Regional Scholarships 2027 (Türkiye Dahil)",
+        "coverage": "Otomatik £5,000 ilk yıl harç indirimi (yalnızca IFY başlangıç yılı için)",
+        "criteria": "Türkiye pasaportu sahibi olmak (ikamet değil vatandaşlık/pasaport şarttır!), uluslararası öz-finansmanlı öğrenci ve Eylül 2027 Leeds IFY koşullu/koşulsuz teklifi. Ayrı başvuru gerekmez; diğer IFY burslarıyla birleştirilemez.",
+        "deadline": "Otomatik (teklif aşamasında bildirilir; son tarih: Ongoing)"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "Mühendislik ve psikoloji/biyoloji alanlarının çoğunda Leeds 4 yıllık entegre yüksek lisans seçenekleri (MEng: Mechanical/Auto/Aero/Chemical/Medical/Architecture/Mechatronics; MPsyc: Advanced Psychology; MBiol: Biology/Genetics/Biochemistry/Biomedical Sciences) sunar; uluslararası harç kayıt yılı tutarında sabit kaldığı için entegre master güçlü bütçe öngörülebilirliği sağlar.",
+  "fit_by_field": {
+    "cs_software": "Güçlü ve doğrudan erişilebilir: Computer Science (G400) ve CS with AI (G703) — AAA (Matematik zorunlu), IELTS 6.0/5.5, 2027/28 £33,700/yıl sabit harç.",
+    "core_engineering": "Çok geniş Russell Group portföyü (QS Subject 2026 Engineering & Tech #97=, Petroleum Eng #18): Mechanical (H305), Automotive (H335), Aeronautical & Aerospace (H415), Mechatronics & Robotics (HH36), Civil (H203), Electronic & Electrical (H605), Chemical (H800). Tümü 2027/28 £33,700/yıl sabit.",
+    "design_3d_modeling": "Çeşitli ve hibrit güçlü: Architecture (K1H2, 4y bütünleşik MEng/BEng, Matematik zorunlu — ARB Part 1 2028 UK geçiş uyarısına dikkat!), Architectural Engineering (HK23), Product Design (H795, £33,700), Graphic & Communication Design (W290, £29,600) ve Fashion Design Innovation (W200, £29,600).",
+    "biomedical_bioeng": "Hem mühendislik hem bilim ayağı var: Medical Engineering (HHH6 MEng/BEng veya HHH1 BEng, £33,700) ve Biomedical Sciences (B100, £33,800).",
+    "molecular_compbio": "QS Subject 2026 Natural Sciences #76=: Genetics (C400) ve Biochemistry (C700) (£33,800/yıl, AAB).",
+    "medicine_health": "Çok rekabetçi ve pahalı: Medicine MBChB (A100, £50,500/yıl, IELTS 7.5 / Speaking 7.5!) ve Dental Surgery BChD (A200, £53,900/yıl, IELTS 7.0 / L&S 7.5!). İkisinde de 15 Ekim UCAS son tarihi, UCAT + MMI ve %7,5 uluslararası kota baskısı var; IES bursu hariç.",
+    "econ_business_finance": "Güçlü ve dengeli (QS Business & Management #77; LUBS): Economics (£29,000), Economics & Finance (£29,000), Accounting & Finance (£31,300), Banking & Finance (£31,300), Business Management (£29,000), International Business (£29,000). Dış-ABD AP kuralı açık: 3 AP 5,5,5 (Seminar/Research hariç).",
+    "law_ir_politics": "STRATEJİK AVANTAJ — Law LLB (M100, QS Subject 2026 #69 dünya!) için LNAT GEREKMİYOR! Üstelik 2027/28 £27,600/yıl sabit harçla Russell Group içinde çok rekabetçi. Ayrıca IR (L254), PPE (1LV0) ve Philosophy & Politics (LV25) mevcut.",
+    "psychology_cogsci": "Güçlü: BPS akreditasyonlu Psychology BSc (C800), 4 yıllık entegre Advanced Psychology (6L97) ve Neuroscience (B140) — hepsi £33,800/yıl.",
+    "humanities_arts_media": "QS Broad Arts & Humanities #53! Communication & Media (P900), Film Studies (P303), English Literature (Q306), English & History (QV31), Liberal Arts (Y000) ve Fine Art (W150 — Level 3 sanat dersi yoksa portfolyo şart) 2027/28'de sadece £27,300/yıl sabit harçla sunulur."
+  },
+  "general_notes": {
+    "advantages": [
+      "QS 2026 #86 dünya (#13 UK), QS 2027 #77 dünya (#12 UK)! 5 geniş alanın tamamı ilk 100'de (Arts & Humanities #53, Natural Sciences #76=, Social Sciences & Management #77, Life Sciences & Medicine #93=, Engineering & Tech #97=)",
+      "LNAT GEREKTİRMEYEN Russell Group Hukuk (Law LLB M100, QS Subject 2026 #69, 2027/28 £27,600/yıl)!",
+      "Sabit uluslararası harç politikası: Kayıt yılının ücreti standart program süresi boyunca ARTMAZ (bütçe öngörülebilirliği yüksek)",
+      "1 Temmuz son tarihine kadar başvuran 1. sınıf uluslararası lisans ve IFY öğrencilerine ÜNİVERSİTE YURT GARANTİSİ (faturalar ve spor salonu kiraya dahil; Londra'ya kıyasla makul yaşam maliyeti)",
+      "Uluslararası lisans bursları: International Excellence Scholarship (£3,000/£6,000/£16,000 veya 3 yıl £8,000/yıl) ve Türkiye pasaportu sahiplerine otomatik £5,000 IFY bölgesel indirimi",
+      "Türk lise diploması (onaylı okullar) veya dış-ABD AP rotası (3 AP 4–5/5) veya Leeds IFY (%60 genel / %70 ilgili ders) ile net üçlü giriş yolu; YKS zorunlu değil"
+    ],
+    "risks_and_traps": [
+      "ONAYLI OKUL BELİRSİZLİĞİ: Resmî Türkiye profili Lise Bitirme Diplomasını 'yalnız onaylı okullardan' (approved schools only) kabul eder; onaylı okul listesi kamuya açık değildir — başvuru öncesi mutlaka internationaloffice@leeds.ac.uk ile teyit edilmelidir",
+      "AP SEMINAR & RESEARCH TUZAĞI: Leeds University Business School resmî dış-ülke AP tablosunda AP Seminar ve AP Research açıkça HARİÇ tutulmuştur ve AAA için 5,5,5 / AAB için 5,5,4 istenir",
+      "TIP VE DİŞ ÇOK YÜKSEK İNGİLİZCE & BURS DIŞI: Medicine MBChB £50,500/yıl + IELTS 7.5 (Speaking min 7.5); Dental Surgery BChD £53,900/yıl + IELTS 7.0 (L/S 7.5); her ikisi de International Excellence Scholarship kapsamı dışındadır ve %7,5 uluslararası kota baskısı taşır",
+      "MİMARLIK ARB PART 1 GEÇİŞİ: Architecture MEng/BEng (K1H2) sayfasına göre UK genelinde ARB Part 1 unvanı 2028 itibarıyla kaldırılmaktadır; lisansüstü mimarlık ruhsat yolu önceden planlanmalıdır",
+      "İNGİLİZCE MUAFİYETİ YOK & 28 GÜN VİZE KURALI: İngilizce eğitim veren özel Türk liseleri otomatik muafiyet sağlamaz; Türkiye GOV.UK vize kolaylık listesinde olmadığından 28 günlük banka dökümü (£10,827 + 1. yıl harç) zorunludur",
+      "AB VATANDAŞI HARÇ FARKI YOK: AB/EEA pasaportu olsa bile UK/Home ücreti yerine uluslararası harç uygulanır"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre Leeds hedefleyen adaylar için L11–L12 stratejisi: (1) Okulunuzun Leeds'in 'approved schools' listesinde olup olmadığını erken teyit edin; riske girmemek için en az 3 akademik AP dersi (hedef 5,5,5 — AP Seminar ve AP Research HARİÇ!) planlayın. (2) Mühendislik/CS/Mimarlık için AP Calculus AB/BC + Physics/Chemistry (AAA–A*AA dengi), Tıp/Diş için AP Chemistry (5) + AP Biology (5) + 3. güçlü AP (5) + 15 Ekim öncesi UCAT şarttır. (3) Hukuk (LNAT yok!), IR, PPE, Medya, Beşeri Bilimler veya Ekonomi/İşletme için 3 geleneksel akademik AP (Ekonomi/İşletme'de matematik şartı için Calculus AB/BC 3+, tercihen yüksek skor) dengeli ve güçlü bir profil oluşturur. (4) İngilizce eğitim veren özel Türk liselerinde otomatik muafiyet olmadığından L11 sonu/L12 başında sınav merkezinde IELTS Academic / UKVI (standart 6.0/5.5; LUBS/Hukuk/Psikoloji/Medya 6.5/6.0; Diş 7.0/L-S 7.5; Tıp 7.5/S 7.5) veya 21 Ocak 2026 sonrası yeni ölçek TOEFL iBT tamamlayın. (5) Teklif aldıktan hemen sonra 11 Nisan 2027'den önce International Excellence Scholarship (3 yıllık £8,000/yıl sınırlı kontenjan!) ve 1 Temmuz'dan önce yurt başvurusu yapın."
+  },
+  "verification_gaps": [
+    "Leeds'in Türkiye için 'approved schools only' (onaylı okullar) listesi kamuya açık web sayfasında yayımlanmamıştır; adayın okulunun listede olup olmadığı internationaloffice@leeds.ac.uk adresinden bireysel teyit gerektirir.",
+    "Medicine MBChB (A100) ve Dental Surgery BChD (A200) için Leeds'in 2027/28 kesin yıllık uluslararası kontenjan sayısı ve son döngü minimum uluslararası UCAT davet skoru incelenen resmî Leeds sayfalarında açık sayısal tablo olarak yayımlanmamıştır (yalnız UK genel %7,5 tıp sınırı ve Leeds'in sabit baraj kullanmayıp birleşik puanlama yaptığı doğrulanmıştır).",
+    "2026/27 uluslararası harç rakamları ve bazı fakültelerde 2027/28 kesin UK/Home harç tutarları (MBChB sayfasında £10,050 doğrulandı) tüm bölümler için ayrı ayrı kontrol edilmemiştir; başvuru öncesi Course Search üzerinden son kez doğrulanmalıdır.",
+    "İngilizce dışındaki diğer alternatif yeterliliklerin (özellikle AP English Language/Literature min 3/5) Medicine MBChB (IELTS 7.5) ve Dental Surgery BChD (IELTS 7.0) gibi yüksek eşikli klinik programlarda kabul edilip edilmediği resmî kurs sayfalarında açıkça teyit edilmemiştir.",
+    "Fine Art BA dışındaki bazı tasarım/mimarlık programlarında (özellikle uluslararası AP/Türk diploması ile başvurularda) portfolyo veya mülakat talebinin ne zaman tetiklendiği başvuru sonrası kabul ofisi değerlendirmesine bağlıdır.",
+    "Engineering/Science fakültelerinin (EPS/FBS) dış-ABD AP sayımında AP Seminar & AP Research hakkında LUBS'taki kadar açık yazılı dışlama cümlesi bu turda ayrı bir fakülte sayfasında bulunamamıştır; güvenlik için iki dersin de çekirdek 3 AP dışında tutulması önerilir.",
+    "2026-2027 ve 2027-2028 verileri esas alınmıştır; sonraki başvuru döngülerinde harç, GOV.UK geçim standardı, vize ücreti (£558), UCAS ücreti (£34.50) ve burs son tarihleri yeniden kontrol edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.leeds.ac.uk/dir-record/profiles/21945/turkey",
+    "https://www.leeds.ac.uk/dir-record/profiles/21950/united-states-of-america",
+    "https://business.leeds.ac.uk/dir-record/lubs-qualifications/558/united-states-of-america-usa",
+    "https://www.leeds.ac.uk/international-applying/doc/entry-requirements",
+    "https://www.leeds.ac.uk/international-foundation-year",
+    "https://www.leeds.ac.uk/international-foundation-year/doc/ify-entry-requirements",
+    "https://www.leeds.ac.uk/international-foundation-year/doc/ify-fees-scholarships",
+    "https://www.leeds.ac.uk/scholarship/15/undergraduate-international-excellence-scholarships-2027",
+    "https://www.leeds.ac.uk/scholarship/39/international-foundation-year-regional-scholarships-2027",
+    "https://www.leeds.ac.uk/news-university/news/article/5804/leeds-ranked-86th-in-qs-world-university-rankings",
+    "https://www.leeds.ac.uk/news-global/news/article/5980/leeds-strengthens-global-top-100-position",
+    "https://www.leeds.ac.uk/news-university/news/article/5944/qs-world-university-rankings-by-subject-2026-recognise-leeds-excellence",
+    "https://www.leeds.ac.uk/research-fees/doc/living-expenses",
+    "https://accommodation.leeds.ac.uk/info/4/applying/2/undergraduate-applicants",
+    "https://accommodation.leeds.ac.uk/info/4/applying/3/deadlines-and-apply",
+    "https://medicinehealth.leeds.ac.uk/homepage/248/understanding-ucat",
+    "https://www.ucat.ac.uk/about-ucat/universities/",
+    "https://lnat.ac.uk/what-is-lnat/do-i-need-to-sit-the-test/",
+    "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+    "https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle",
+    "https://www.gov.uk/student-visa/money",
+    "https://courses.leeds.ac.uk/3260/computer-science-bsc",
+    "https://courses.leeds.ac.uk/k108/computer-science-artificial-intelligence-bsc",
+    "https://courses.leeds.ac.uk/5200/mechanical-engineering-beng",
+    "https://courses.leeds.ac.uk/4794/automotive-engineering-beng",
+    "https://courses.leeds.ac.uk/a225/aeronautical-and-aerospace-engineering-beng",
+    "https://courses.leeds.ac.uk/j915/mechatronics-and-robotics-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/i444/civil-engineering-beng",
+    "https://courses.leeds.ac.uk/5000/electronic-and-electrical-engineering-beng",
+    "https://courses.leeds.ac.uk/f463/chemical-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/g800/architecture-meng-beng",
+    "https://courses.leeds.ac.uk/g652/architectural-engineering-industrial-meng-beng",
+    "https://courses.leeds.ac.uk/a602/product-design-bsc",
+    "https://courses.leeds.ac.uk/j760/graphic-and-communication-design-ba",
+    "https://courses.leeds.ac.uk/j389/fashion-design-innovation-ba",
+    "https://courses.leeds.ac.uk/f447/medical-engineering-meng-beng",
+    "https://courses.leeds.ac.uk/j415/biomedical-sciences-bsc",
+    "https://courses.leeds.ac.uk/3360/genetics-bsc",
+    "https://courses.leeds.ac.uk/3130/biochemistry-bsc",
+    "https://courses.leeds.ac.uk/5580/medicine-and-surgery-mbchb",
+    "https://courses.leeds.ac.uk/j926/dental-surgery-bchd",
+    "https://courses.leeds.ac.uk/f836/economics-bsc",
+    "https://courses.leeds.ac.uk/g048/economics-and-finance-bsc",
+    "https://courses.leeds.ac.uk/f834/accounting-and-finance-bsc",
+    "https://courses.leeds.ac.uk/g986/banking-and-finance-bsc",
+    "https://courses.leeds.ac.uk/i475/business-management-ba",
+    "https://courses.leeds.ac.uk/f831/international-business-bsc",
+    "https://courses.leeds.ac.uk/3010/law-llb",
+    "https://courses.leeds.ac.uk/a753/international-relations-ba",
+    "https://courses.leeds.ac.uk/g460/philosophy-politics-and-economics-ba",
+    "https://courses.leeds.ac.uk/2120/philosophy-and-politics-ba",
+    "https://courses.leeds.ac.uk/3670/psychology-bsc",
+    "https://courses.leeds.ac.uk/g492/advanced-psychology-mpsyc-bsc",
+    "https://courses.leeds.ac.uk/3539/neuroscience-bsc",
+    "https://courses.leeds.ac.uk/g199/communication-and-media-ba",
+    "https://courses.leeds.ac.uk/j392/film-studies-ba",
+    "https://courses.leeds.ac.uk/e134/fine-art-ba",
+    "https://courses.leeds.ac.uk/g153/english-literature-ba",
+    "https://courses.leeds.ac.uk/1100/english-and-history-ba",
+    "https://courses.leeds.ac.uk/g809/liberal-arts-ba"
+  ],
+  "verified_date": "2026-12-21"
+}

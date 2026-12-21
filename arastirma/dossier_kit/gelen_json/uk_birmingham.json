@@ -1,0 +1,919 @@
+{
+  "id": "uk_birmingham",
+  "university_name": "University of Birmingham",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "birmingham.ac.uk",
+  "academic_year_checked": "2027-2028 girişi (güncel 2027/28 resmî harç, teklif ve tarihler; 2026/27 yaşam maliyeti verileriyle)",
+  "qs_2026_overall": "#76 dünya (QS World University Rankings 2026 — arama özetinden; güncel resmî Türkiye/ABD ülke sayfasında QS World University Rankings 2027: #68 dünya)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026 (resmî birmingham.ac.uk haber özetinden, 25 Mart 2026): 7 alanda dünya ilk 50 — Sport-related Subjects #9, Dentistry #19, Linguistics #19, Education #43, ayrıca English Language & Literature, Theology & Religious Studies, Anatomy & Physiology ilk 50. Ulusal güncel sıralamalar (birmingham.ac.uk/study/international/country/turkiye): Daily Mail University Guide 2027 'University of the Year', Complete University Guide 2027 #12 Birleşik Krallık.",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science",
+      "ucas_or_program_code": "G400",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: A*AA (A-level Mathematics en az A); IB: 7,6,6 HL (Maths 6, toplam min 32; SL English 5)",
+        "AP rotası: 3 ayrı konu testi; A-level Maths şartı için AP Calculus BC zorunlu (AP Calculus AB kabul edilmez)",
+        "STEP paper grade 2 ile 1 harf notu indirimli alternatif teklif (Maths min A); BTEC IT + CS A-Level birlikte kabul edilmez",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5) | TOEFL iBT Oca 2026 öncesi 80 / sonrası 4.5 (alt 4)",
+        "2027/28 uluslararası harç: £33,300/yıl (giriş yılı boyunca sabit; endüstri yılı %50)"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Artificial Intelligence (AI) and Computer Science",
+      "ucas_or_program_code": "GG47",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: A*AA (A-level Mathematics en az A); IB: 7,6,6 HL (Maths 6, toplam min 32; SL English 5)",
+        "AP rotası: AP Calculus BC zorunlu (AP Calculus AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £33,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-ai-computer-science-bsc"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "Computer Science/Software Engineering",
+      "ucas_or_program_code": "GG46",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: A*AA (A-level Mathematics en az A); IB: 7,6,6 HL (Maths 6, toplam min 32; SL English 5)",
+        "AP rotası: AP Calculus BC zorunlu (AP Calculus AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £33,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-software-engineering-meng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechanical Engineering",
+      "ucas_or_program_code": "H300",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (A-level Mathematics dahil; Physics ve Further Maths zorunlu değil ama avantajlı); IB: 6,6,5 HL (Maths dahil, toplam min 32)",
+        "AP rotası: AP Calculus BC zorunlu (AB kabul edilmez); Türk Lise tablosu AAB = 80/100 (yalnız belirli okullar)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £33,300/yıl (MEng 4 yıl seçeneği de mevcuttur)"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Electronic and Electrical Engineering",
+      "ucas_or_program_code": "H600",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (A-level Mathematics dahil); IB: 6,6,5 HL (Maths dahil, toplam min 32)",
+        "AP rotası: AP Calculus BC zorunlu (AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £33,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Mechatronic and Robotic Engineering",
+      "ucas_or_program_code": "H6H3",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (A-level Mathematics dahil); IB: 6,6,5 HL (Maths dahil, toplam min 32)",
+        "AP rotası: AP Calculus BC zorunlu (AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £33,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Computer Engineering",
+      "ucas_or_program_code": "HH64",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (A-level Mathematics dahil); IB: 6,6,5 HL (Maths dahil, toplam min 32)",
+        "AP rotası: AP Calculus BC zorunlu (AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £33,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/computer-engineering-bsc"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Aerospace Engineering",
+      "ucas_or_program_code": "H400",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Mathematics + Physics/Chemistry/Further Maths/CS); IB: 6,6,5 HL (Maths + CS/Physics/Chemistry, min 32)",
+        "AP rotası: AP Calculus BC zorunlu (AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £31,680/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/aerospace-engineering-courses/aerospace-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Civil Engineering",
+      "ucas_or_program_code": "H200",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (A-level Mathematics dahil); IB: 6,6,5 HL (Maths dahil, toplam min 32)",
+        "AP rotası: AP Calculus BC zorunlu (AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £33,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Materials Science and Engineering",
+      "ucas_or_program_code": "J5F2",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Mathematics + Further Maths/CS/Biology/Physics/Chemistry/Design Tech); IB: 6,6,5 HL (Maths + biri, min 32)",
+        "AP rotası: AP Calculus BC zorunlu (AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £31,680/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses/materials-science-and-engineering-beng"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "Chemical Engineering",
+      "ucas_or_program_code": "H800",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (Mathematics + Chemistry veya Physics); IB: 6,6,6 HL (Maths ve Chem/Phys 6; SL Maths 7 değerlendirilebilir, min 32)",
+        "AP rotası: AP Calculus BC + AP Chemistry/Physics (AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £33,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-beng"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Sciences",
+      "ucas_or_program_code": "B900",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (2 fen dersi: Biology veya Chemistry + Biology/Chemistry/Maths/Physics/Psychology); IB: 6,6,5 HL (en az 2 fen, min 32)",
+        "Not: Birmingham UK (Edgbaston) kampüsünde bağımsız BEng/MEng Biomedical Engineering/Bioengineering lisansı YOKTUR (yalnız Dubai kampüsünde Mechanical Engineering (Biomedical) BEng bulunur)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0) | TOEFL iBT Oca 2026 öncesi 88 / sonrası 4.5 (2 beceri 4.5, 2 beceri 4)",
+        "2027/28 uluslararası harç: £33,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/biomedical-science-bsc"
+    },
+    {
+      "field_category": "biomedical_bioeng",
+      "name": "Biomedical Sciences",
+      "ucas_or_program_code": "B902",
+      "degree_type": "MSci",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (2 fen: Biology veya Chemistry + biri Biology/Chemistry/Maths/Physics/Psychology); IB: 6,6,5 HL (en az 2 fen, min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £33,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/biomedical-science-msci"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biochemistry",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Chemistry + Maths/Further Maths/Statistics/Biology/Physics); IB: 6,6,5 HL (min 32)",
+        "İngilizce: Group A (Biosciences) — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biological Sciences",
+      "ucas_or_program_code": "C100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Biology/Human Biology + Maths/Further Maths/Statistics/Chemistry/Physics VEYA Biology/Human Biology'den A); IB: 6,6,5 HL (min 32)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Biotechnology",
+      "ucas_or_program_code": "J700",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Chemistry, Biology/Human Biology, Physics, Maths, Further Maths, Statistics içinden 2 ders); IB: 6,6,5 HL (min 32)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biotechnology-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Chemistry",
+      "ucas_or_program_code": "F100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (yalnız Chemistry) veya AAB (Chemistry + Maths/Further Maths/Physics/Biology/Computing); GCSE Maths min 6; IB: 6,6,6–6,6,5 HL (Chemistry HL, min 32)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Physics",
+      "ucas_or_program_code": "F300",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: A*AA veya AAAA (Mathematics + Physics A*A veya 4 A-level'de AA); IB: 7,6,6 HL (Maths + Physics, biri 7, min 32)",
+        "AP rotası: AP Calculus BC + AP Physics C (AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-bsc"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "Mathematics",
+      "ucas_or_program_code": "G100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (Maths veya Further Maths A); IB: 6,6,6 HL (Maths dahil, min 32)",
+        "İsteğe bağlı indirimli teklif sınavları (zorunlu değil!): STEP grade 2, TMUA 5.0+, Oxford MAT %60+ veya IMO katılımı ile 1 harf notu indirim",
+        "AP rotası: AP Calculus BC zorunlu (AB kabul edilmez)",
+        "İngilizce: Group A — IELTS 6.0 (alt 5.5)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-bsc"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Medicine and Surgery",
+      "ucas_or_program_code": "A100",
+      "degree_type": "MBChB",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "ULUSLARARASI KONTENJAN: En fazla 28 öğrenci (overseas fee-paying)",
+        "UCAS son tarih: 15 Ekim (kesinlikle geç başvuru, Extra veya Clearing yok; en fazla 4 Tıp tercihi)",
+        "UCAT ZORUNLU (başvuru yılında): Minimum kesme puanı ilan edilmez; uluslararası adaylara Home 45/40/15 formülü UYGULANMAZ — akademik eşik sonrası 3 bilişsel UCAT alt testi toplamına göre sıralama + Personal Statement değerlendirmesi yapılır; SJT bandı mülakat sonrası teklif aşamasında kullanılır (Band 1=tam puan, Band 2=2/3, Band 3=1/3, Band 4=0)",
+        "A-Level: AAA (tahmini min AAB; Chemistry + ikinci fen: Biology/Human Biology, Physics veya Maths). IB: 6,6,6 HL (Chem + ikinci fen, min 32; SL English, Bio, Maths). NOT: Resmî ABD ülke sayfasında Biology + Chemistry ifadesi geçtiğinden her iki dersin de alınması şiddetle önerilir!",
+        "Mülakat (uluslararası): Zoom üzerinden çevrimiçi MMI (en az 2 istasyon — 1 profesyonel rol-oynama dahil, her biri 8 dk/2 dk hazırlık + ayrı çevrimiçi hesaplama istasyonu). TEK HAK KURALI: Mülakat sonrası reddedilen adaylar tekrar başvuramaz! Resit ve Foundation/BTEC/Access kabul edilmez",
+        "İngilizce: Group D — IELTS 7.0 (her alt 7.0) | TOEFL iBT Oca 2026 öncesi 95 (alt 23) / sonrası 5 (her alt 5) | PTE 67–76 (MBChB sayfasında PTE 67 tüm beceriler, genel Group D tablosunda PTE 76 — güvenli hedef 76!) | Cambridge Proficiency 185 (alt 185)",
+        "2027/28 uluslararası harç: £33,750/yıl (pre-klinik 1–2. yıl) | £53,880/yıl (klinik 3–5. yıl) — klinik programlarda yıllık sabit ücret garantisi YOKTUR"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/medicine-and-surgery-mbchb"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Dental Surgery",
+      "ucas_or_program_code": "A200",
+      "degree_type": "BDS",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "AŞIRI SINIRLI ULUSLARARASI KONTENJAN: En fazla 3 öğrenci (overseas fee-paying)!",
+        "UCAS son tarih: 15 Ekim (en fazla 4 diş hekimliği tercihi; aynı yıl Tıp ile birlikte yazılamaz)",
+        "UCAT ZORUNLU: Minimum kesme puanı ilan edilmez; SJT bandı şu an hiçbir aşamada kullanılmaz",
+        "A-Level: AAA (Chemistry ve Biology zorunlu); IB: 6,6,6 HL (Chem ve Bio, min 32); giriş yılının 1 Ekim'inde 18 yaşını doldurmuş olma şartı",
+        "Mülakat: Birmingham Diş Hekimliği Okulu'nda yüz yüze MMI (4–10 istasyon, 5–10 dk, Şubat ara tatili; ~300 aday mülakat). Tek hak kuralı; resit ve Foundation/BTEC/Access kabul edilmez",
+        "2027/28 NHS uyarısı: İngiltere 10-Year Health Plan kapsamında 2027/28'den itibaren yeni başlayan diş hekimlerine mezuniyet sonrası asgari süre NHS'de çalışma zorunluluğu planlanmaktadır",
+        "İngilizce: Group D — IELTS 7.0 (her alt 7.0) | TOEFL iBT sonrası 5 (her alt 5) | Cambridge 185 (alt 185)",
+        "2027/28 uluslararası harç: £30,180/yıl (pre-klinik 1. yıl) | £53,880/yıl (klinik 2–5. yıl)"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/dentistry-courses/dental-surgery-bds"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Pharmacy",
+      "ucas_or_program_code": "B230",
+      "degree_type": "MPharm",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Chemistry + Biology/Mathematics/Physics); IB: 6,6,5 HL (Chem + biri, min 32)",
+        "Yeni GPhC eğitim standartları uyarınca mülakat zorunludur; DBS ve sağlık kontrolleri uygulanır",
+        "İngilizce: Group C — IELTS 7.0 (alt 6.5) | TOEFL iBT Oca 2026 öncesi 95 (alt 22) / sonrası 5 (alt 4.5)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/mpharm-pharmacy-4-year"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "Nursing (Adult)",
+      "ucas_or_program_code": "B703",
+      "degree_type": "BNurs",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: BBB (GCSE şartları eksiksiz karşılanmalı); IB: 5,5,5 HL (min 32); Türk Lise tablosu BBB = 72/100 (yalnız belirli okullar)",
+        "İngilizce: Group D — IELTS 7.0 (her alt 7.0)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/nursing-bnurs-adult"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Economics",
+      "ucas_or_program_code": "L100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (Mathematics dahil); IB: 6,6,6 HL (Maths dahil, min 32)",
+        "AP rotası: A-level Mathematics şartı için AP Calculus BC zorunlu (AP Calculus AB kabul edilmez!)",
+        "İngilizce: Business School özel eşiği (Group B+) — IELTS 6.5 (Writing & Speaking min 6.5, diğerleri min 6.0) | TOEFL iBT Oca 2026 öncesi 88 (W & S min 22) / sonrası 4.5 (W & S min 4.5, R & L min 4)",
+        "2027/28 uluslararası harç: £28,680/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/economics-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Mathematical Economics and Statistics",
+      "ucas_or_program_code": "LG13",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (Mathematics dahil); IB: 6,6,6 HL (Maths HL 6, min 32)",
+        "AP rotası: AP Calculus BC zorunlu (AB kabul edilmez)",
+        "İngilizce: Business School özel eşiği — IELTS 6.5 (W & S min 6.5, diğerleri 6.0)",
+        "2027/28 uluslararası harç: £28,680/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/mathematical-economics-and-statistics-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Money, Banking and Finance",
+      "ucas_or_program_code": "N300",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Mathematics dahil); IB: 6,6,5 HL (Maths dahil, min 32)",
+        "AP rotası: AP Calculus BC zorunlu (AB kabul edilmez)",
+        "İngilizce: Business School özel eşiği — IELTS 6.5 (W & S min 6.5, diğerleri 6.0)",
+        "2027/28 uluslararası harç: £28,680/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/money-banking-and-finance-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Business Management",
+      "ucas_or_program_code": "N200",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (zorunlu özel A-level dersi yok); IB: 6,6,5 HL (min 32)",
+        "İngilizce: Business School özel eşiği — IELTS 6.5 (W & S min 6.5, diğerleri 6.0)",
+        "2027/28 uluslararası harç: £28,680/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "Accounting and Finance",
+      "ucas_or_program_code": "N400",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (GCSE Mathematics min grade 6); IB: 6,6,6 HL (min 32)",
+        "İngilizce: Business School özel eşiği — IELTS 6.5 (W & S min 6.5, diğerleri 6.0)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/accounting-and-finance-courses/accounting-and-finance-bsc"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Law",
+      "ucas_or_program_code": "M100",
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LNAT GEREKMEZ: Birmingham Law School LNAT sınavını istemez VE değerlendirmeye almaz!",
+        "A-Level: AAA (General Studies kabul edilmez); IB: 6,6,6 HL (min 32); Türk Lise tablosu AAA = 85/100 (yalnız belirli okullar)",
+        "Transfer kabul edilmez; İkinci sınıfa/yurtdışına geçiş seçenekli varyantlar mevcuttur",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0) | TOEFL iBT sonrası 4.5 (2 beceri 4.5, 2 beceri 4)",
+        "2027/28 uluslararası harç: £26,220/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-llb"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "International Law and Globalisation",
+      "ucas_or_program_code": "M240",
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "LNAT GEREKMEZ: Birmingham Law School LNAT istemez ve değerlendirmez",
+        "A-Level: AAA; IB: 6,6,6 HL (min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £26,220/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/international-law-and-globalisation-llb"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "International Relations",
+      "ucas_or_program_code": "L250",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB; IB: 6,6,5 HL (min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £24,840/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-ba"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "Politics, Philosophy and Economics",
+      "ucas_or_program_code": "L0V0",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB; IB: 6,6,5 HL (English dahil, min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £24,840/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-philosophy-and-economics-ba"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Psychology",
+      "ucas_or_program_code": "C800",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Chemistry/Biology/Human Biology/Physics/Psychology/Maths/Further Maths/Statistics içinden biri); IB: 6,6,6–6,6,5 HL (min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/psychology-bsc"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "Human Neuroscience",
+      "ucas_or_program_code": "B140",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAA (Biology veya Human Biology dahil); IB: 6,6,6 HL (min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £30,180/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/human-neuroscience-bsc"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English Language and Linguistics",
+      "ucas_or_program_code": "Q310",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "QS Subject 2026: Linguistics #19 dünya!",
+        "A-Level: ABB; IB: 6,5,5 HL (min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £27,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/english-language-and-linguistics-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Digital Media and Communications",
+      "ucas_or_program_code": "P390",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB; IB: 6,6,5 HL (min 32); giriş portfolyosu gerekmez",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £27,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/digital-media-and-communications-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Film and Television",
+      "ucas_or_program_code": "W600",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: ABB; IB: 6,5,5 HL (min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £27,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/film-and-television-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History",
+      "ucas_or_program_code": "V100",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB; IB: 6,6,5 HL (min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £26,220/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/history-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Liberal Arts",
+      "ucas_or_program_code": "Y002",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB; IB: 6,6,5 HL (min 32); giriş portfolyosu gerekmez",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £26,220/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/liberal-arts-courses/liberal-arts-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "English Literature",
+      "ucas_or_program_code": "Q300",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB; IB: 6,6,5 HL (min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £27,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-literature-courses/english-literature-ba"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "Music",
+      "ucas_or_program_code": "W302",
+      "degree_type": "BMus",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: AAB (Music en az B); IB: 6,6,5 HL (HL Music 5, min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £26,220/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/music-courses/music-bmus"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "History of Art",
+      "ucas_or_program_code": "V350",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": false,
+      "subject_specific_prereqs": [
+        "A-Level: ABB; IB: 6,5,5 HL (min 32)",
+        "İngilizce: Group B — IELTS 6.5 (alt 6.0)",
+        "2027/28 uluslararası harç: £27,300/yıl"
+      ],
+      "official_program_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-of-art-courses/history-of-art-ba"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "conditional_selected_schools_or_with_AP_SAT_or_IB_ALevel",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_not_selected_school_and_no_ap_ib_alevel",
+    "minimum_gpa_percent": "Belirli okullardan Türk Lise Diploması (12. sınıf ortalaması, A-level karşılığı): A*AA = 88/100 | AAA = 85/100 | AAB = 80/100 | ABB = 75/100 | BBB = 72/100 (birmingham.ac.uk/study/international/country/turkiye). ABD/AP rotasında ağırlıksız GPA min 3.2/4.0 + 3 ayrı konu testi.",
+    "details": "University of Birmingham resmî Türkiye sayfasında (birmingham.ac.uk/study/international/country/turkiye) üç ana lisans giriş yolu tanımlanır: (1) Lise Diploması + uygun bir Foundation programı (örn. Birmingham International Academy Foundation Pathways), GCE A-Level veya IB Diploma; (2) 'Belirli okullardan' (certain schools — liste kamuya açık yayımlanmamıştır) alınan Türk Lise Diploması / Lise Bitirme Diploması ile 12. sınıf not ortalamasına göre doğrudan değerlendirme (A*AA→88, AAA→85, AAB→80, ABB→75, BBB→72); (3) Türk Lise Diploması yanında SAT ve College Board AP sınavlarıyla başvuru (detaylar için doğrudan ABD ülke sayfasına yönlendirilir). Medicine (MBChB) ve Dentistry (BDS) için Foundation kabul EDİLMEZ; ilgili özel kabul sayfaları geçerlidir. YKS (TYT/AYT) zorunlu tutulmaz."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_and_recommended_for_tr_diploma",
+    "min_ap_count": "3 ayrı konu testi (SAT-R 1350+ veya ACT 28+ zorunlu konu şartı olmayan 1 testin yerini alabilir)",
+    "min_ap_scores": "Resmî ABD A-level eşdeğerlik tablosu: A*=AP 5 (SAT-R 1380 / ACT 29) | A=AP 5 (SAT-R 1350 / ACT 28) | B=AP 4 (SAT-R 1350 / ACT 28) | C=AP 3 (SAT-R 1320 / ACT 27). College Board kurum kodu: 7390. SAT superscore kabul edilmez.",
+    "ap_calc_ab_accepted": false,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "AP Calculus BC (5 — A-level Maths A şartı için; AB kabul edilmez!) + 2 ayrı test"
+      ],
+      "core_engineering": [
+        "AP Calculus BC (4–5; AB kabul edilmez!) + Chemical Eng için Chemistry/Physics; Aerospace/Materials için ek fen/CS/FM"
+      ],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [
+        "Biomedical Sciences BSc/MSci: 2 fen (Biology veya Chemistry + Bio/Chem/Maths/Physics/Psychology)"
+      ],
+      "molecular_compbio": [
+        "Biochemistry: AP Chemistry + 1 fen/math | Biological Sciences: AP Biology + 1 fen/math (veya Bio 5) | Chemistry: AP Chemistry | Physics: AP Calculus BC + AP Physics C | Mathematics: AP Calculus BC"
+      ],
+      "medicine_health": [
+        "MBChB (A100): Chemistry + ikinci fen (Bio/Phys/Maths; güvenli hedef Bio+Chem 5,5) + 1 test (ACT 29+ / SAT-R 1380+ yalnız 3. testi ikame eder)",
+        "BDS (A200): Chemistry (5) + Biology (5) + 1 test",
+        "MPharm (B230): Chemistry + Bio/Maths/Physics"
+      ],
+      "econ_business_finance": [
+        "Economics / Math Econ & Stats / Money Banking & Finance: AP Calculus BC (4–5; AB kabul edilmez!)",
+        "Business Management / Accounting & Finance: zorunlu özel AP dersi yok (Accounting için GCSE Maths 6 dengi gerekir)"
+      ],
+      "law_ir_politics": [
+        "Law LLB / International Relations / PPE: zorunlu özel AP dersi yok (3 ayrı akademik test, AAA=5,5,5 / AAB=5,5,4)"
+      ],
+      "psychology_cogsci": [
+        "Psychology BSc: 1 fen/sayısal (Chem/Bio/Phys/Psych/Maths/Stats)",
+        "Human Neuroscience BSc: AP Biology (5)"
+      ],
+      "humanities_arts_media": [
+        "Music BMus: Music (min B dengi / AP Music Theory). Diğer beşeri/medya lisanslarında zorunlu özel AP yok (3 ayrı akademik test)."
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Calculus AB (A-level Mathematics gerektiren programlarda açıkça KABUL EDİLMEZ — yalnız AP Calculus BC veya IB HL Maths kabul edilir)",
+      "Sadece AP dersi almak yeterli değildir; sertifikalı resmî College Board AP sınav skoru şarttır",
+      "Honours ve College/Dual Level dersler ABD ülke sayfasında açıkça 'to be taken in the USA' olarak tanımlanmıştır; Türkiye'deki liselerde bu kategorilere güvenilmemelidir"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED",
+    "ap_credit_exemption_note": "University of Birmingham'da AP sınavları 1. sınıf kredi/ders muafiyeti için değil, A-level denkliğiyle lisans 1. sınıfa doğrudan kabul şartını sağlamak için kullanılır. (College Board kurum kodu: 7390.)"
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT-R (1350+, superscore YOK) veya ACT (28+) zorunlu konu şartı OLMAYAN 1 konu testinin (3 testten 1'inin) yerini alabilir. MBChB Tıp için bu eşik ACT 29+ / SAT-R 1380+'dir. GCSE Maths/English denkliği için SAT-R 670 veya ACT 28 veya AP min 4 kabul edilir.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "UCAT (University Clinical Aptitude Test)",
+        "modules_or_topics": "3 bilişsel alt test + Situational Judgement Test (SJT). MBChB'de SJT mülakat sonrası teklif aşamasında eşit ağırlıklı puanlanır (Band 1 tam, Band 4 sıfır). BDS'de SJT şu an kullanılmıyor.",
+        "test_dates": "2026 döngüsü (2027 girişi için): Kayıt 20 May–16 Eyl 2026 | Sınav 13 Tem–24 Eyl 2026 | UCAS son tarih 15 Eki 2026. 2027 döngüsü tarihleri Şub 2027'de yayımlanacaktır.",
+        "applies_to_programs": "Medicine and Surgery MBChB (A100), Dental Surgery BDS (A200)"
+      },
+      {
+        "exam_name": "STEP / TMUA / MAT (İSTEĞE BAĞLI indirimli teklif)",
+        "modules_or_topics": "ZORUNLU DEĞİLDİR! Mathematics BSc'de STEP 2, TMUA 5.0+ veya MAT %60+ (Computer Science BSc'de STEP 2) ile 1 harf notu indirimli alternatif teklif alınabilir.",
+        "test_dates": "İlgili sınav kurumlarının kendi takvimleri",
+        "applies_to_programs": "Mathematics BSc (G100), Computer Science BSc (G400 — STEP 2)"
+      }
+    ],
+    "interview_required": "Medicine MBChB (uluslararası): Zoom üzerinden çevrimiçi MMI (en az 2 istasyon, 1'i rol-oynama + ayrı hesaplama testi; Oca–Şub; tek hak kuralı). Dentistry BDS: Birmingham'da yüz yüze MMI (4–10 istasyon, Şub ara tatili, ~300 aday; tek hak kuralı). Pharmacy MPharm: yeni GPhC standartları uyarınca mülakat zorunlu. Hukuk (LLB — LNAT YOK!), CS, Mühendislik, Ekonomi, Psikoloji ve Beşeri Bilimlerde standart mülakat/LNAT yoktur."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Sınav başlangıç tarihinden en fazla 2 yıl eski olmalı; yalnız EN SON test skoru kabul edilir. Kabul edilen ek sınavlar (2027): TOEFL iBT & Home Edition, IELTS Academic / Academic Online / UKVI / One Skill Retake, PTE Academic / Online, Cambridge English, LanguageCert ESOL SELT (UKVI) & Academic, Trinity ISE II/III, Oxford International ELLT Global/Digital. — GRUP A (CS, Mühendislikler, Biosciences, Chemistry, Physics, Maths, Geography): IELTS 6.0 (alt 5.5) | TOEFL Oca 2026 öncesi 80 (R19 L19 S21 W19) / sonrası 4.5 (alt 4) | PTE 64 (alt 59) | Cambridge 169 (alt 162). — GRUP B (Biomedical Sciences, Law, IR, PPE, Psychology, Neuroscience, Humanities, Media, Linguistics, Liberal Arts): IELTS 6.5 (alt 6.0) | TOEFL öncesi 88 (R21 L20 S22 W21) / sonrası 4.5 (2×4.5, 2×4) | PTE 67 (alt 64) | Cambridge 176 (alt 169). — BUSINESS SCHOOL ÖZEL (Economics, Accounting, Business, Finance — Grup B+): IELTS 6.5 (W & S 6.5, diğerleri 6.0) | TOEFL öncesi 88 (W & S 22) / sonrası 4.5 (W & S 4.5, R & L 4) | PTE 67 (W & S 67) | Cambridge 176 (W & S 176). — GRUP C (Pharmacy, Physiotherapy, Dental Hygiene): IELTS 7.0 (alt 6.5) | TOEFL öncesi 95 (alt 22) / sonrası 5 (alt 4.5) | PTE 76 (alt 67) | Cambridge 185 (alt 176). — GRUP D (Medicine MBChB, Dentistry BDS, Nursing): IELTS 7.0 (her alt 7.0) | TOEFL öncesi 95 (alt 23) / sonrası 5 (her alt 5) | PTE 76 tüm beceriler (MBChB sayfasında PTE 67 ifadesi mevcut — güvenli hedef 76) | Cambridge 185 (her alt 185).",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Resmî international-entry-requirements sayfasındaki alternatif İngilizce muafiyet tablosu (GCSE/IGCSE/O-Level/AS/A-Level C/4+, IB English SL/HL 5+, HKDSE, India Standard XII, Malaysian SPM 1119) arasında Türkiye Lise Diploması veya İngilizce eğitim veren özel Türk liseleri YER ALMAMAKTADIR. Bu nedenle standart sınav (IELTS/TOEFL/PTE/Cambridge) veya IB English 5+ planlanmalıdır. Not: BIA 1 yıllık Foundation için TOEFL kabul edilmez; UKVI uyumlu IELTS/PTE gerekir."
+  },
+  "application_process": {
+    "portal": "UCAS (ucas.com) — University of Birmingham kurum kodu: B32. 2027 girişi UCAS başvuru ücreti: £34.50 (en fazla 5 tercih).",
+    "deadlines": [
+      { "round": "UCAT 2026 (2027 Tıp/Diş girişi için)", "date": "20 May – 16 Eyl 2026 (son test 24 Eyl 2026)", "note": "2027 test döngüsü tarihleri Şub 2027'de açıklanır" },
+      { "round": "UCAS Early Deadline (Medicine MBChB A100 & Dentistry BDS A200)", "date": "15 Ekim 2026 18:00 UK", "note": "Geç başvuru, Extra veya Clearing YOK; en fazla 4 Tıp veya 4 Diş tercihi" },
+      { "round": "UCAS Equal Consideration Deadline (diğer tüm lisanslar)", "date": "13 Ocak 2027 18:00 UK", "note": "Eşit değerlendirme garantisi" },
+      { "round": "High Fliers UG Scholarship for Türkiye başvurusu", "date": "15 Haziran 2027", "note": "Teklif sahibi olma şartı; Firm seçim + final sonuç teslimi 12 Temmuz 2027" },
+      { "round": "UCAS Final Application Deadline (sonrası Clearing)", "date": "30 Haziran 2027", "note": "Popüler bölümler erken kapanabilir" },
+      { "round": "BIA Progression Award for Academic Excellence", "date": "31 Ağustos 2027", "note": "Ayrı başvuru yok; otomatik değerlendirme" }
+    ],
+    "reference_letters_count": "1 adet akademik referans mektubu (UCAS üzerinden zorunlu; eksik referanslı Tıp/Diş başvurusu değerlendirilmez).",
+    "essays_or_personal_statement": "UCAS Personal Statement (özellikle MBChB ve BDS'de klinik/gönüllülük motivasyonu ve yansıtıcı deneyim kritik; Law/Diğer bölümlerde akademik ilgi).",
+    "portfolio_or_maker_supplement": "Yok (Digital Media, Film, Liberal Arts, Music dahil incelenen programlarda giriş portfolyosu istenmez; yalnız Music BMus için A-Level/IB Music dersi şarttır).",
+    "required_documents_checklist": [
+      "UCAS çevrimiçi başvurusu (kurum kodu B32, 2027 ücreti £34.50) + tam zamanlı akademik referans",
+      "Türk MEB Lise Diploması / transkript + resmî İngilizce çeviri (12. sınıf tahmini/kesin notları)",
+      "College Board sertifikalı AP sınav skorları ve/veya SAT-R / ACT raporu (kurum kodu 7390; IB/A-Level varsa ilgili sertifika/tahminler)",
+      "İngilizce yeterlik belgesi (IELTS Academic / TOEFL iBT — Jan 2026 yeni ölçek uyumlu / PTE / Cambridge; en fazla 2 yıl eski, yalnız en son skor)",
+      "MBChB/BDS için başvuru yılında alınmış UCAT sonucu + Tıp/Diş/Eczacılık teklif sonrası DBS/sabıka kaydı, sağlık ve hepatit B/C/HIV/TB/MMR tarama belgeleri",
+      "High Fliers Türkiye bursu için ayrı çevrimiçi burs başvuru formu (15 Haziran 2027) + 12 Temmuz'a kadar Firm seçim & final not teslimi",
+      "Vize aşaması: CAS belgesi, geçerli pasaport, GOV.UK finansal kanıt (28 gün kuralı; Türkiye differential evidence listesinde DEĞİL), £558 vize ücreti ve TB testi (gerekiyorsa)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/28 resmî uluslararası (overseas) yıllık lisans ücretleri (birmingham.ac.uk ders sayfalarından doğrudan doğrulandı; klinik ve Foundation hariç giriş yılı boyunca SABİT — enflasyon artışı yok!): IR/PPE £24,840 | Law/History/Liberal Arts/Music £26,220 | Linguistics/Digital Media/Film & TV/English Lit/History of Art £27,300 | Economics/Math Econ/MBF/Business Mgmt £28,680 | Sciences (Biochem/Bio/Biotech/Chem/Phys/Maths)/Pharmacy/Nursing/Psychology/Neuroscience/Accounting & Finance £30,180 | Aerospace Eng/Materials Eng £31,680 | CS/AI/Software Eng/Mech/EE/Mechatronics/Computer Eng/Civil/Chem Eng/Biomedical Sciences £33,300 | Medicine MBChB £33,750 (1–2. yıl) & £53,880 (3–5. yıl) | Dentistry BDS £30,180 (1. yıl) & £53,880 (2–5. yıl). Endüstri/yurtdışı yılı uluslararası ücret: %50.",
+    "annual_tuition_eu": "Brexit sonrası (2021 girişinden itibaren) AB vatandaşları (İrlanda hariç) uluslararası (overseas) harç öder. UK/İrlanda Home ücreti: 2026/27 £9,790/yıl | 2027/28 £10,050/yıl (Parlamento onayına bağlı).",
+    "estimated_annual_living_cost": "Resmî 2026/27 University of Birmingham verisi (living-costs sayfası): Haftalık £169–£378 (42 haftalık üniversite yurdunda paylaşımlı banyo £107–£213/hf, en-suite £189–£261/hf; faturalar + Wi-Fi dahil; market £50–£100/hf, çamaşır £7/hf, kişisel £5–£10/hf → 42 haftada ≈ £7,100–£15,876; ek günlük/sosyal/ulaşım/kitap harcamaları +£110–£150/hf). Özel Selly Oak paylaşımlı ev (52 hf): £158–£250/hf (faturalar hariç). Yurt ön ödemesi: max £550. Save the Student 2026: Birmingham ort. kira £454/ay (UK ort. £575, UCL £767, KCL £986).",
+    "visa_blocked_account_or_proof": "GOV.UK resmî UK Student Visa finansal şartı (gov.uk/student-visa/money): Londra DIŞI £1,203/ay × en fazla 9 ay = £10,827 + ilk yıl CAS öğrenim ücreti (28 gün kesintisiz hesapta tutulmalı, bitiş tarihi başvurudan en fazla 31 gün önce). TÜRKİYE 'differential evidence requirement' listesinde DEĞİLDİR (belge sunmak zorunludur!). İngiltere dışından Student Visa başvuru ücreti: £558. (UG uluslararası öğrenciler için CAS depozitosu sayfasında yalnız PGT depozito şartı belirtilmiştir.)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "High Fliers Undergraduate Scholarships for Türkiye (2027 girişi)",
+        "coverage": "£5,000 (yalnız 1. yıl harç indirimi; ertelenemez)",
+        "criteria": "Türkiye'de ikamet eden, overseas harç ödeyen, Birmingham UK kampüsünde tam zamanlı lisans 1. yıl teklifi almış adaylar (MBChB Medicine, BDS Dentistry, mevcut öğrenciler ve T.C. Büyükelçiliği/Bakanlık/dış burslular HARİÇ). Seçim akademik mükemmellik + başvuru formuna göre; elçilik/tanıtım katkısı şartı.",
+        "deadline": "15 Haziran 2027 (Firm seçim & final not teslimi: 12 Temmuz 2027; karar bildirimi sayfada 'Haziran sonu', SSS'de 'en geç 14 Ağustos' olarak yazılı)"
+      },
+      {
+        "name": "BIA Progression Award for Academic Excellence (2027 girişi)",
+        "coverage": "£5,000 (yalnız lisans 1. yıl harç indirimi)",
+        "criteria": "2026/27'de Birmingham International Academy (BIA) Foundation Pathway tamamlayıp final notu ≥%90 olan, kendini finanse eden uluslararası öğrenciler (rekabetçidir, otomatik garanti değil).",
+        "deadline": "31 Ağustos 2027 (ayrı başvuru yok; otomatik değerlendirme)"
+      },
+      {
+        "name": "Postgraduate Chancellor's Scholarship for Türkiye (BİLGİ — yalnız YL)",
+        "coverage": "£5,000 (yalnız 1. yıl PGT yüksek lisans; lisans için geçerli DEĞİL)",
+        "criteria": "Türkiye'de ikamet eden ve yerel temsilciler (Edcon, Edukas, IDP, SI-UK) üzerinden başvuran yüksek lisans adayları.",
+        "deadline": "31 Mayıs 2027"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": "University of Birmingham UK kampüsünde bağımsız BEng/MEng Biomedical Engineering lisansı bulunmadığından bu hedef için BSc Biomedical Sciences (B900) veya BEng Mechanical/Materials Engineering tamamlanıp ardından Birmingham'ın yüksek lisans (MSc) biyomedikal/robotik programlarına geçilebilir; ayrıca Birmingham mezunları yüksek lisansa dönerse £3,000 Alumni Scholarship indirimi alır (31 Tem 2027).",
+  "fit_by_field": {
+    "cs_software": "Çok güçlü: G400 Computer Science, GG47 AI & CS ve GG46 CS/Software Eng MEng (A*AA, AP Calculus BC zorunlu, 2027/28 £33,300, IELTS 6.0/alt 5.5). STEP 2 ile 1 harf notu indirim imkânı var.",
+    "core_engineering": "Çok güçlü ve geniş: Makine, EE, Mekatronik/Robotik, Bilgisayar Müh., Havacılık, İnşaat, Malzeme ve Kimya Mühendisliği (hepsi AAB, Kimya Müh. AAA; £31,680–£33,300; AP Calculus BC şart, IELTS 6.0).",
+    "design_3d_modeling": null,
+    "biomedical_bioeng": "UK (Edgbaston) kampüsünde bağımsız Biomedical Engineering/Bioengineering lisansı YOKTUR (yalnız Dubai kampüsünde Mechanical Eng (Biomedical) BEng vardır). UK kampüsündeki en yakın seçenekler BSc Biomedical Sciences (B900) ve MSci Biomedical Sciences (B902) (£33,300, IELTS 6.5).",
+    "molecular_compbio": "Güçlü ve dengeli: Biochemistry, Biological Sciences, Biotechnology, Chemistry, Physics ve Mathematics (hepsi £30,180, Group A IELTS 6.0). Mathematics için TMUA/STEP/MAT isteğe bağlı indirim sunar.",
+    "medicine_health": "Seçkin ancak aşırı rekabetçi: MBChB Medicine (A100, max 28 uluslararası, klinik £53,880, online MMI, UCAT şart) ve BDS Dentistry (A200, QS #19 dünya ama MAX 3 ULUSLARARASI KONTENJAN!!, klinik £53,880, yüz yüze MMI). Ayrıca Pharmacy MPharm (4 yıl, mülakatlı, £30,180) ve Nursing BNurs mevcut.",
+    "econ_business_finance": "Çok güçlü ve fiyat/performans açısından dengeli: Economics, Math Econ & Stats, Money Banking & Finance, Business Management (£28,680) ve Accounting & Finance (£30,180). Dikkat: Business School İngilizce eşiği daha yüksektir (IELTS 6.5, W&S 6.5!) ve sayısal Ekonomi/Finans dallarında AP Calculus BC zorunludur.",
+    "law_ir_politics": "LNAT'SIZ HUKUK AVANTAJI! Law LLB (M100) ve International Law LLB (M240) açıkça LNAT istemez ve değerlendirmez (£26,220!). International Relations BA ve PPE BA (£24,840!) Russell Group içinde en erişilebilir harçlardandır.",
+    "psychology_cogsci": "Güçlü: Psychology BSc (C800, AAB + 1 fen/sayısal) ve Human Neuroscience BSc (B140, AAA + Biology) (£30,180, IELTS 6.5).",
+    "humanities_arts_media": "Çok güçlü (özellikle Dilbilim #19 QS Subject 2026!): English Language & Linguistics, Digital Media & Communications, Film & TV, English Literature, History of Art (£27,300); History, Liberal Arts, Music BMus (£26,220). Giriş portfolyosu gerekmez."
+  },
+  "general_notes": {
+    "advantages": [
+      "Yüksek sıralama + görece uygun Russell Group maliyeti: QS 2026 #76 (QS 2027 #68, Complete University Guide 2027 #12); IR/PPE £24,840, Law £26,220, Economics £28,680 ve klinik/Foundation dışı uluslararası harçlar giriş yılı boyunca SABİT",
+      "LNAT'sız Russell Group Hukuk: Law LLB (M100) ve International Law LLB (M240) LNAT sınavını istemez ve değerlendirmeye almaz",
+      "Türkiye'ye özel High Fliers UG Bursu (£5,000, 1. yıl) ve Londra'ya kıyasla belirgin şekilde düşük yaşam maliyeti (Save the Student 2026 ort. kira £454/ay vs KCL £986/ay)",
+      "Belirli okullardan Türk MEB Lise Diploması ile 12. sınıf ortalaması (72–88/100) veya AP+SAT/ACT rotasıyla Foundation olmadan doğrudan 1. sınıfa kabul",
+      "Mühendislik, CS ve Temel Bilimlerde (Group A) IELTS 6.0 (alt 5.5) gibi ulaşılabilir İngilizce eşiği; Ocak 2026 yeni TOEFL ölçeği tabloları açıkça yayımlanmış",
+      "MBChB uluslararası mülakatları Zoom üzerinden çevrimiçi yapıldığından seyahat maliyeti oluşmaz; Matematik ve CS'de TMUA/STEP/MAT isteğe bağlı indirimli teklif sağlar"
+    ],
+    "risks_and_traps": [
+      "AP CALCULUS AB TUZAĞI: A-level Mathematics gerektiren TÜM bölümlerde (CS, AI, tüm mühendislikler, Fizik, Matematik, Ekonomi, Finans) AP Calculus AB açıkça KABUL EDİLMEZ — mutlaka AP Calculus BC gereklidir!",
+      "DİŞ HEKİMLİĞİ (BDS) MİKRO KONTENJAN: QS #19 olsa da uluslararası kontenjan yalnız EN FAZLA 3 KİŞİ'dir; MBChB Tıp'ta max 28 kişi; her ikisinde de klinik yıl harcı £53,880/yıl ve mülakat sonrası tek hak kuralı vardır (reddedilirseniz tekrar başvurulamaz!)",
+      "2027/28 DİŞ HEKİMLİĞİ NHS UYARISI: İngiltere 10-Year Health Plan uyarınca 2027/28'de başlayan BDS öğrencilerine mezuniyet sonrası asgari süre NHS'de çalışma zorunluluğu planlanmaktadır",
+      "MİMARLIK / ENDÜSTRİYEL TASARIM / UK BİYOMÜHENDİSLİK YOK: UK kampüsünde bağımsız Architecture, Product/Industrial Design veya BEng/MEng Biomedical Engineering lisansı yoktur",
+      "İNGİLİZCE MUAFİYETİ YOK & BUSINESS SCHOOL SÜRPRİZİ: İngilizce eğitim veren özel Türk liseleri muafiyet sağlamaz; Economics/Business/Finance bölümlerinde Writing & Speaking min 6.5 (diğerleri 6.0) istenir!",
+      "ABD HONOURS / DUAL TUZAĞI: Resmî ABD sayfasında Honors ve College/Dual Level dersler 'to be taken in the USA' olarak sınırlandırıldığından Türkiye'de sertifikalı AP sınavı şarttır; ayrıca 'certain schools' Türk lisesi listesi kamuya açık değildir",
+      "TÜRKİYE BURS İSTİSNASI & VİZE: High Fliers £5,000 bursu MBChB/BDS ve T.C. hükümet burslularına kapalıdır; ayrıca Türkiye UK Student Visa 'differential evidence' listesinde olmadığından 28 günlük banka dökümü zorunludur (£10,827 + ilk yıl harç)"
+    ],
+    "rk_l11_l12_course_advice": "10 eşit alana göre University of Birmingham hedefleyen adaylar için L11–L12 stratejisi: (1) En kritik kural: CS, AI, Mühendislik, Matematik, Fizik, Ekonomi ve Finans hedefliyorsanız AP Calculus AB'ye GÜVENMEYİN — mutlaka AP Calculus BC (hedef 5) planlayın! (2) 3 ayrı sertifikalı College Board AP sınavı (AAA=5,5,5; AAB=5,5,4; A*AA=5,5,5) en güvenli doğrudan kabul yoludur; SAT-R 1350+ / ACT 28+ yalnız zorunlu konu şartı OLMAYAN 1 AP'nin yerini tutar (Tıp için 1380+ / 29+). (3) Tıp (MBChB) ve Diş (BDS) hedefliyorsanız AP Chemistry (5) + AP Biology (5) ikilisini L11–L12'ye yerleştirin, UCAT'ı Temmuz–Eylül arasında tamamlayın ve 15 Ekim UCAS son tarihini kaçırmayın (BDS'de max 3, MBChB'de max 28 uluslararası kontenjan olduğunu bilerek plan yapın!). (4) Mimarlık/3B Tasarım veya UK'de Biyomühendislik hedefliyorsanız Birmingham UK kampüsünde bu bağımsız lisanslar olmadığını unutmayın. (5) Hukuk (LLB) adayları LNAT stresi olmadan güçlü AAA profili (5,5,5 veya belirli okullarda 85/100) + hukuk odaklı Personal Statement ile avantaj sağlar. (6) İngilizce eğitim veren özel Türk liseleri muafiyet sağlamadığından L11 sonu/L12 başında IELTS Academic (Mühendislik/CS/Fen 6.0, Hukuk/Sosyal/Beşeri 6.5, Business/Economics 6.5 W&S 6.5, Eczacılık 7.0/6.5, Tıp/Diş 7.0/7.0) skorunu alın; 15 Haziran High Fliers Türkiye (£5,000) burs takvimini kaçırmayın."
+  },
+  "verification_gaps": [
+    "QS World University Rankings 2026 genel sırası (#76) ve QS Subject 2026 detayları (Sport #9, Dentistry #19, Linguistics #19, Education #43 vb.) arama özetlerindeki resmî birmingham.ac.uk haberlerinden alınmıştır; 2025/Mart 2026 tarihli eski haber URL'leri bu oturumda doğrudan HTTP 200 ile açılamadığı için source_urls listesine eklenmemiştir. Güncel canlı ülke sayfası artık QS 2027 (#68) sırasını göstermektedir.",
+    "Türkiye sayfasındaki 'certain schools' (belirli okullardan Türk Lise Diploması ile 72–88/100 doğrudan giriş) ifadesinin kapsadığı resmî lise listesi kamuya açık web sayfasında yayımlanmamaktadır; başvuru öncesi Admissions / Türkiye ülke yöneticisi teyidi gerekir.",
+    "AP Seminar ve AP Research (AP Capstone) sınavlarının 3 ayrı konu testi kotasına sayılıp sayılmadığı resmî ABD/Türkiye ülke sayfalarında açıkça belirtilmemiştir.",
+    "2026/27 uluslararası ders bazlı harç tabloları artık canlı ders sayfalarında 2027/28 rakamlarıyla değiştirildiğinden bu dosyada yalnızca doğrudan doğrulanan 2027/28 uluslararası harçlar verilmiştir (yaşam maliyetleri ise canlı sayfada 2026/27 olarak yayımlıdır).",
+    "MBChB sayfasında Group D PTE eşiği 'PTE 67 in all four skills' yazarken, merkezi international-entry-requirements Group D tablosunda 'PTE 76 in all four skills' yazmaktadır; ayrıca High Fliers Türkiye burs sayfasında sonuç tarihi bir yerde 'Haziran sonu', SSS'de 'en geç 14 Ağustos' olarak geçmektedir. Başvuru yılında teyit edilmelidir.",
+    "Eski 'turkey-undergraduate-outstanding-achievement-scholarship.aspx' URL'si HTTP 404 döndürmektedir; 2027 girişi için aktif Türkiye lisans bursu olarak High Fliers Undergraduate Scholarships for Türkiye (£5,000) esas alınmıştır.",
+    "İrlanda/UK Home ücretleri dışında genel uluslararası lisans adayları için ayrı bir CAS depozito tutarı international-deposits sayfasında (yalnız PGT vurgusu var) açıkça belirtilmemiştir; teklif mektubundan teyit edilmelidir."
+  ],
+  "source_urls": [
+    "https://www.birmingham.ac.uk/study/international/country/turkiye",
+    "https://www.birmingham.ac.uk/study/international/country/usa",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects",
+    "https://www.birmingham.ac.uk/study/undergraduate/apply",
+    "https://www.birmingham.ac.uk/study/undergraduate/apply/entry-requirements",
+    "https://www.birmingham.ac.uk/study/undergraduate/apply/entry-requirements/international-entry-requirements",
+    "https://www.birmingham.ac.uk/study/undergraduate/fees-funding/tuition",
+    "https://www.birmingham.ac.uk/study/international/fees",
+    "https://www.birmingham.ac.uk/study/international/fees/scholarships",
+    "https://www.birmingham.ac.uk/study/international/fees/international-deposits",
+    "https://www.birmingham.ac.uk/study/student-experience/advice-support/money-advice/living-costs",
+    "https://www.birmingham.ac.uk/study/scholarships-funding/turkey-high-fliers-undergraduate-scholarships",
+    "https://www.birmingham.ac.uk/study/scholarships-funding/bia-progression-award-for-academic-excellence",
+    "https://www.birmingham.ac.uk/study/scholarships-funding/turkiye-postgraduate-chancellors-scholarship",
+    "https://www.birmingham.ac.uk/study/undergraduate/fees-funding/search-funding",
+    "https://www.birmingham.ac.uk/about/college-of-medicine-and-health/birmingham-medical-school/applying-to-medicine",
+    "https://www.birmingham.ac.uk/about/college-of-medicine-and-health/birmingham-medical-school/applying-to-medicine/entry-requirements-medicine-and-surgery-five-year",
+    "https://www.birmingham.ac.uk/about/college-of-medicine-and-health/birmingham-medical-school/applying-to-medicine/how-to-apply-and-key-dates",
+    "https://www.birmingham.ac.uk/about/college-of-medicine-and-health/birmingham-medical-school/applying-to-medicine/selection-for-interview",
+    "https://www.birmingham.ac.uk/about/college-of-medicine-and-health/birmingham-medical-school/applying-to-medicine/medicine-interviews",
+    "https://www.birmingham.ac.uk/about/college-of-medicine-and-health/dentistry/undergraduate/applying-to-dentistry",
+    "https://www.birmingham.ac.uk/about/college-of-medicine-and-health/dentistry/undergraduate/applying-to-dentistry/entry-requirements",
+    "https://www.birmingham.ac.uk/about/college-of-medicine-and-health/dentistry/undergraduate/applying-to-dentistry/how-to-apply",
+    "https://www.birmingham.ac.uk/about/college-of-medicine-and-health/dentistry/undergraduate/applying-to-dentistry/selection-for-interview",
+    "https://www.birmingham.ac.uk/about/college-of-medicine-and-health/dentistry/undergraduate/applying-to-dentistry/dentistry-interviews",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/artificial-intelligence-ai-computer-science-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/computer-science-courses/computer-science-software-engineering-meng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mechanical-engineering-courses/mechanical-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-electrical-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/mechatronic-robotic-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/electronic-electrical-and-systems-engineering-courses/computer-engineering-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/aerospace-engineering-courses/aerospace-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/civil-engineering-courses/civil-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/materials-science-and-engineering-courses/materials-science-and-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemical-engineering-courses/chemical-engineering-beng",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/biomedical-science-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/biomedical-science-msci",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biochemistry-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biological-sciences-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/biosciences-courses/biotechnology-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/chemistry-courses/chemistry-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/mathematics-courses/mathematics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/medicine-and-surgery-mbchb",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/mpharm-pharmacy-4-year",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/nursing-bnurs-adult",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/dentistry-courses/dental-surgery-bds",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/economics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/mathematical-economics-and-statistics-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/economics-courses/money-banking-and-finance-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/accounting-and-finance-courses/accounting-and-finance-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/law-llb",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/law-courses/international-law-and-globalisation-llb",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/international-relations-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-philosophy-and-economics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/psychology-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/psychology-and-neuroscience-courses/human-neuroscience-bsc",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/english-language-and-linguistics-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-language-and-linguistics-courses/digital-media-and-communications-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/film-creative-writing-courses/film-and-television-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-courses/history-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/liberal-arts-courses/liberal-arts-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/english-literature-courses/english-literature-ba",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/music-courses/music-bmus",
+    "https://www.birmingham.ac.uk/study/undergraduate/subjects/history-of-art-courses/history-of-art-ba",
+    "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+    "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-undergraduate-application",
+    "https://www.ucat.ac.uk/about-ucat/ucat-test-dates/",
+    "https://www.gov.uk/student-visa/money"
+  ],
+  "verified_date": "2026-12-21"
+}
