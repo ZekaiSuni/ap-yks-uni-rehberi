@@ -1,0 +1,353 @@
+{
+  "id": "uk_durham",
+  "university_name": "Durham University",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "durham.ac.uk",
+  "academic_year_checked": "2027 girişi, Eylül 2027 (2026-12-21 tarihinde resmi kurs sayfaları 'september-2027' döngüsüyle yayımlı; UCAS eşit değerlendirme son tarihi 13 Ocak 2027 18:00)",
+  "qs_2026_overall": "Resmi sayfada tekil sıra sayısı yayımlanmamış: Durham'ın kendi kurs sayfası 'World Top 100 University in the QS World University Rankings 2027' (BSc Computer Science sayfası) ve kurs veritabanı sayfası '22 subjects in the World Top 100 (QS World University Rankings by Subject 2026)' yazıyor. QS 2026 genel sırasının sayısı bu turda resmi kaynaktan teyit edilmedi (UNVERIFIED)",
+  "qs_2026_engineering_or_subject": "Law: Joint #49 - QS World University Rankings by Subject 2026 (Durham Law School resmi sayfası; ayrıca 5th The Complete University Guide 2027, 5th The Guardian 2027, 4th The Times and Sunday Times Good University Guide 2027). CS/mühendislik alan sıraları bu turda ayrı sayfadan teyit edilmedi (UNVERIFIED)",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "BSc Computer Science",
+      "ucas_or_program_code": "G400",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A; bağlamsal teklif AAB (Mathematics A)",
+        "GCSE eşdeğerleri: Lise Diplomasi ders notu A/7 için %80, B/6 için %70, C/4 için %60 (Türkiye tablosu)",
+        "İngilizce müfredatlı A-level fen derslerinde pratik bileşen geçme şartı (yalnız İngilizce sınav kurulu)",
+        "Mülakat yok; CS'de ek sınav şartı yok",
+        "Resmi link ağında yükseltilmiş yollar da yayımlı: computer-science-g406 (MSci) ve Computer Science and Mathematics (G411/G425) - ayrı kurs sayfaları bu turda açılmadı (UNVERIFIED)"
+      ],
+      "official_program_url": "https://www.durham.ac.uk/study/courses/computer-science-g400/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "General Engineering (BEng/MEng çatısı)",
+      "ucas_or_program_code": "H100",
+      "degree_type": "BEng (3 yıl) / MEng (4 yıl)",
+      "duration_years": "3-4",
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics ve Biology/Chemistry/Geology/Physics'ten biri; bağlamsal teklif AAB",
+        "Türkiye rotasında 'required subjects' (Matematik + fen) 11-12. sınıfta %85 bekleniyor",
+        "Bilim A-level pratik bileşeni geçme şartı (İngilizce sınav kurulu için)",
+        "Durham mühendisliği genel ilk yıl modeli: resmi link ağında branş kursları yayımlı - Aeronautical (H411), Civil (H211), Electrical (H511), Electronic (H711), Mechanical (H311); branş kurs sayfaları bu turda ayrıca açılmadı (UNVERIFIED)",
+        "Mülakat yok; ek sınav yok"
+      ],
+      "official_program_url": "https://www.durham.ac.uk/study/courses/general-engineering-h100/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "LLB Law",
+      "ucas_or_program_code": "M101",
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA (ders şartı yok); bağlamsal teklif AAB",
+        "LNAT ZORUNLU: 'Applicants are required to take the LNAT for entry'; Durham Law School LNAT'ı seçimde kullanıyor",
+        "LNAT takvimi (lnat.ac.uk Durham kuralı): kayıt 1 Ağustos 2026'da açılır; Bristol & Durham grubunda kayıt + rezervasyon + UCAS + sınavın TAMAMI 13 Ocak 2027'ye kadar; döngüde tek deneme",
+        "Deferred entry yalnız istisnai durumlarda; resit kabul (negatif etkilemez)",
+        "Placement year ve year abroad yolları var (3→4 yıl; kontenjan yoğunluğu yüksek)",
+        "Law #49 QS Subject 2026; mülakat yok",
+        "Law with Foundation (M102) ve Senior Status (M105) yolları resmi linklerde mevcut (ayrı sayfalar bu turda açılmadı)"
+      ],
+      "official_program_url": "https://www.durham.ac.uk/study/courses/law-m101/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BA Politics",
+      "ucas_or_program_code": "L200",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA (ders şartı yok); bağlamsal teklif ABB",
+        "Resit kabul; deferred entry kabul",
+        "Politics and International Relations (L253) ortak derecesi resmi link ağında yayımlı (ayrı sayfa bu turda açılmadı)",
+        "Mülakat ve ek sınav yok"
+      ],
+      "official_program_url": "https://www.durham.ac.uk/study/courses/politics-l200/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BA International Relations",
+      "ucas_or_program_code": "L250",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA (ders şartı yok); bağlamsal teklif ABB",
+        "Resit kabul; mülakat ve ek sınav yok",
+        "Politics and International Relations (L253) kombinasyonu da mevcut"
+      ],
+      "official_program_url": "https://www.durham.ac.uk/study/courses/international-relations-l250/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "BSc Psychology",
+      "ucas_or_program_code": "C800",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA (belirli ders şartı YOK; fen+beşeri ders kombinasyonu teşvik ediliyor); bağlamsal teklif ABB",
+        "Resit kabul; deferred entry kabul",
+        "Philosophy and Psychology (CV85) ve Psychology and Anthropology (CL86) ortak dereceleri resmi link ağında yayımlı (ayrı sayfalar bu turda açılmadı)",
+        "Mülakat ve ek sınav yok"
+      ],
+      "official_program_url": "https://www.durham.ac.uk/study/courses/psychology-c800/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA English Literature",
+      "ucas_or_program_code": "Q300",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, English Literature veya combined English Literature and Language'dan A; bağlamsal teklif AAB",
+        "Resit kabul (negatif etkilemez); deferred entry kabul",
+        "English Literature and History (QV21) ve English Literature and Philosophy (QV35) kombinasyonları resmi linklerde mevcut",
+        "Mülakat ve ek sınav yok"
+      ],
+      "official_program_url": "https://www.durham.ac.uk/study/courses/english-literature-q300/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA History",
+      "ucas_or_program_code": "V100",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, History dahil; bağlamsal teklif AAB",
+        "'Ancient History' dersinin yerine 'History' kabul edilmiyor (açık kural)",
+        "Ancient/Medieval/Modern History (V101) ve English Literature and History (QV21) kombinasyonları resmi linklerde mevcut",
+        "Resit kabul; mülakat ve ek sınav yok"
+      ],
+      "official_program_url": "https://www.durham.ac.uk/study/courses/history-v100/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Music",
+      "ucas_or_program_code": "W300",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAB; bağlamsal teklif BBB",
+        "Ana çalgıda Grade 7-8 'tavsiye edilir ama kesinlikle şart değil'; AUDITION YOK; klavye becerisi tavsiye",
+        "Resit kabul; mülakat yok"
+      ],
+      "official_program_url": "https://www.durham.ac.uk/study/courses/music-w300/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Visual Arts and Film",
+      "ucas_or_program_code": "VA01",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAB; bağlamsal teklif BBB; BTEC DDD; IB 35 puan (HL 6-6-5)",
+        "Ders bazlı ön şart yayımlanmamış; değerlendirme modülleri: essay, portfolyo, film üretimi, proje ve dissertation",
+        "Durham'da ayrı mimarlık/tasarım lisansı yok; görsel sanat-film bu alanın tek lisans kartı",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.durham.ac.uk/study/courses/visual-arts-and-film-va01/september-2027/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (koşullu) - Durham Türkiye tablosu Türk Lise Diplomasi'sini ONAYLI bir liseden gelmek ve 12. sınıf (Year 12) notunun belirtilmesi şartıyla kabul ediyor; A*AA için ≥%88, AAA için ≥%85 (gerekli derslerde %85), AAB için ≥%80, ABB için ≥%75 (11+12 ortalaması tablosu)",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_below_threshold - Eşikleri karşılayamayan öğrenciler için Durham University International Study Centre (ISC) International Foundation Year yolu resmi giriş şartları sayfasında tanımlı; ISC giriş şartları ve ücretleri ayrıca açılmadı (UNVERIFIED)",
+    "minimum_gpa_percent": "A*A*A ≥%90, A*AA ≥%88, AAA ≥%85 (gerekli dersler %85), AAB ≥%80, ABB ≥%75; ders bazlı A-level eşdeğeri: A* = %90, A = %85, B = %80; GCSE Maths eşdeğeri: A/7 = %80, B/6 = %70, C/4 = %60",
+    "details": "Durham'ın her kurs sayfasındaki Türkiye bloğu aynı tabloyu paylaşıyor: 'A Turkish Lise Diplomasi from an approved High School with the final year (Year 12) grade shown and with 85% in required subjects.' Kritik nokta: okulun Durham'ın onaylı lise listesinde olup olmadığı yayımlanmıyor ve sayfa 'emin değilsen bize yazın' diyor - İngilizce eğitim veren özel Türk liselerinin bu listede olup olmadığı UNVERIFIED (Ask Us formu ile teyit gerekiyor). Tablo birden fazla niteliği birleştirmeye izin veriyor: 'If you have multiple qualifications, these equivalencies apply' ve Türkiye bloğu 'Students studying A-Levels, IB, American APs/SATs, or other recognised international qualifications in addition to the Turkish Lise Diplomasi...' ifadesiyle Türk diploması + AP/SAT kombinasyonunu resmi olarak tanıyor. Bristol'in aksine Durham tablosu net ve eşikleri düşük (A*AA için %88; Bristol aralığı %74-90'da eşleştirme belirsiz). Postgraduate tablosu ayrı (Lisans Diplomasi kategorili)."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional - Türk Lise Diplomasi onaylı okuldan %85+ ile AP'sİZ değerlendirilebiliyor; ayrıca Türkiye bloğu Türk diplomasına EK American APs/SATs kombinasyonunu resmi olarak tanıyor. ABD okulları için iki yol: (1) AP müfredatı sunan okullar AP SINAVLARINI sunmak ZORUNDA; (2) AP müfredatı sunmayan okullarda honours dersleri kabul ediliyor",
+    "min_ap_count": "ABD/AP rotası (North America sayfası tablosu): A*A*A ve A*AA için 3 AP 5,5,5 (veya 2 AP 5,5 + bir ek nitelik); AAA için 3 AP 5,5,5 VEYA 4 AP 5,5,4,4 (veya 2 AP 5,5 + ek nitelik); AAB ve ABB için 3 AP 5,4,4 (veya 2 AP 5,4 + ek nitelik). Ek nitelik seçenekleri: Honours dersi (A+/A/B+), SAT I (1390/1350/1290 - RW ve Math alt eşiklerle), ACT (30/28), 1 yıllık Dual Enrolment/College dersi",
+    "min_ap_scores": "A*A*A/A*AA: 5,5,5; AAA: 5,5,5 veya 5,5,4,4; AAB/ABB: 5,4,4. Honours rotasında genel GPA 3.7 + 11. ve 12. sınıfta en az 2 yıl uzunlukta honours dersi şart",
+    "ap_calc_ab_accepted": "UNVERIFIED - Durham'ın ABD sayfasında AP Calculus AB/BC ayrımı için açık bir satır yok; 'subject specific requirements' matematik şartlı programlarda AP ile nasıl karşılanır ayrıca yazılmamış (North.America@durham.ac.uk'dan teyit gerekli)",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "BSc Computer Science Mathematics A şartı: AP rotasında hangi AP Calculus'un bu şartı karşıladığı resmi olarak yazılmamış (UNVERIFIED); Türk diploması rotasında ders şartı 12. sınıf Matematik %85 üzerinden"
+      ],
+      "core_engineering": [
+        "General Engineering Mathematics + fen şartı; AP rotasında Calculus + Physics eşlenmesi resmi sayfada açık değil (UNVERIFIED)"
+      ],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [],
+      "law_ir_politics": [
+        "LLB'de ders şartı yok; LNAT AP'lerin yerine geçmez (AP ile birlikte de LNAT zorunlu)"
+      ],
+      "psychology_cogsci": [
+        "Psychology'de ders şartı yok - AP kombinasyonu serbest"
+      ],
+      "humanities_arts_media": [
+        "English Literature'da English Literature A şartı: AP English Literature/Language 5'in bu şartı karşılayıp karşılamadığı yazılmamış (UNVERIFIED)"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research kuralı Durham'ın resmi sayfalarında yazmıyor (UNVERIFIED)",
+      "AP müfredatlı okuldan gelen adayın AP sınavı sunmaması: kabul edilmeme riski (resmi kural)"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED - Durham resmi sayfalarında AP Capstone/Seminar/Research için açık kural yok",
+    "ap_credit_exemption_note": "UNVERIFIED - Durham'da AP ile 1. sınıf ders muafiyeti/kredisine dair resmi tablo bu turda bulunamadı. AP sınavlarının başvuru anında tamamlanmış olması gerekmiyor: '12. sınıfta sınava giriyor' olan adaylar tamamlanmış + bekleyen skorlarla değerlendiriliyor (North America sayfası)."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "AP rotasında ek nitelik olarak SAT I 1390 (min 720 RW / 650 M), 1350 (min 700 RW / 650 M) veya 1290 (min 650 RW / 620 M); ACT 30 veya 28 - A-level eşik kademelerine göre. Honours rotasında GPA 3.7 temel şart. Türk diploması rotasında SAT/ACT şart değil ama 'ek nitelik' olarak tanınıyor (Türkiye bloğu APs/SATs kombinasyonunu yazıyor). İngilizce yeterliliği için SAT/ACT alternatifleri resmi olarak listelenmemiş (UNVERIFIED)",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "LNAT (Law National Aptitude Test) - LLB Law M101",
+        "modules_or_topics": "Çoktan seçmeli bölüm + essay; Durham Law School LNAT'ı kabul seçiminde kullanıyor; giriş şartları sayfası 'Law dersleri için kesinlikle önerilen ve teklif seçiminde kullanılan' tanımını veriyor, Law M101 sayfası ise 'required' diyor (iki ifade arasındaki ton farkı notlandı; M101 sayfası bağlayıcı)",
+        "test_dates": "Kayıtlar 1 Ağustos 2026'da açılıyor; Durham kuralı (lnat.ac.uk): kayıt, rezervasyon, UCAS gönderimi ve sınavın tamamı 13 Ocak 2027'ye kadar; döngüde tek deneme; ücretler (lnat.ac.uk 2025-26 etiketi): UK/EU £75, EU dışı £120",
+        "applies_to_programs": "Zorunlu: LLB Law (M101). Üniversite giriş şartları sayfası 'Law ve Mathematics için konu testi güçlü şekilde önerilir, teklif seçiminde kullanılır' der; Mathematics'te kullanılan test TMUA/STEP'tir (aşağıda)"
+      },
+      {
+        "exam_name": "TMUA veya STEP (opsiyonel) - Mathematics G100",
+        "modules_or_topics": "Durham Mathematics giriş sayfası: 'accepted mathematics test' (TMUA veya STEP) yeterince yüksek skor A-level veya eşdeğer şartlarında İNDİRİM (alternatif teklif) sağlayabilir; Mathematics and Statistics (G111/G114) için TMUA güçlü önerilir",
+        "test_dates": "TMUA 2026-27: oturumlar 12-16 Ekim 2026 / 4-8 Ocak 2027 (UAT-UK); STEP Haziran oturumu (Cambridge Assessment Admissions Testing); opsiyonel ders - şart değil",
+        "applies_to_programs": "Opsiyonel: Mathematics (G100) ve Mathematics and Statistics (G111/G114). Computer Science G400 için test şartı yok"
+      }
+    ],
+    "interview_required": "Hayır - incelenen tüm kurslarda mülakat yok (üniversite giriş şartları sayfası: mülakat yalnız Primary Education ve Foundation programlarında)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "UNVERIFIED (sayfa içeriği bu turda okunamadı) - Durham'ın İngilizce şartları sayfasındaki test skorları JavaScript ile yükleniyor; kesin IELTS/TOEFL eşikleri bu turda teyit edilmedi. Doğrulanabilen genel politika (giriş şartları sayfası): 'If you aren't studying in a majority English speaking country, then you will need to demonstrate English language proficiency through an accepted English language test' - yani Türkiye'den başvuran her aday için İngilizce testi bekleniyor; ayrı bir İngilizce-eğitim-dili muafiyet satırı görünmedi",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "Durham'ın kabul ettiği İngilizce testleri ve band skorları (IELTS/TOEFL/PTE/Cambridge) kurs sayfalarındaki İngilizce gereksinimler sekmesinden JS ile geliyor; sonraki turda kesin skorların çekilmesi gerekiyor. PTE Academic ve IELTS One Skill Retake gibi alternatifler de bu turda teyit edilmedi."
+  },
+  "application_process": {
+    "portal": "UCAS (Durham kurum kodu D86 - resmi Business School sayfası 'For Durham University choose D86')",
+    "deadlines": [
+      { "round": "UCAS eşit değerlendirme son tarihi", "date": "13 Ocak 2027, 18:00 (UK)", "note": "Tüm lisans kursları (ucas.com resmi)" },
+      { "round": "LNAT (Durham kuralı)", "date": "Kayıt 1 Ağustos 2026'dan itibaren; kayıt + rezervasyon + UCAS + sınav HEPSİ 13 Ocak 2027'ye kadar", "note": "Yalnız LLB (M101); tek deneme hakkı" },
+      { "round": "TMUA (opsiyonel, Mathematics)", "date": "12-16 Ekim 2026 veya 4-8 Ocak 2027", "note": "Alternatif (düşürülmüş) teklif hakkı için; şart değil" },
+      { "round": "UCAS döngüsü açılışı", "date": "Başvurular 2 Eylül 2026'da gönderilmeye açıldı", "note": "Kayıt/Hub oluşturma Mayıs 2026'dan beri açık (ucas.com)" }
+    ],
+    "reference_letters_count": "1 akademik referans (UCAS standardı)",
+    "essays_or_personal_statement": "UCAS kişisel ifadesi; incelenen kurs sayfalarında ek essay/form yok",
+    "portfolio_or_maker_supplement": "Yok - BA Music'te audition yok (resmi yazı), Visual Arts and Film'de başvuru portfolyosu şartı sayfada geçmiyor",
+    "required_documents_checklist": [
+      "UCAS başvurusu (D86) - 13 Ocak 2027 18:00",
+      "Türk Lise Diplomasi + 12. sınıf (Year 12) notu gösteren transkript (A*AA için ≥%88; AAA için ≥%85 ve gerekli derslerde %85) veya AP/SAT/ACT/honours rotası belgeleri",
+      "Onaylı okul listesi teyidi (Ask Us formu ile sorulmalı - liste yayımlanmıyor)",
+      "LLB için LNAT sonucu (her şey 13 Ocak 2027'ye kadar)",
+      "İngilizce yeterlilik testi (majority English speaking ülke dışından herkes; skor eşikleri sonraki turda teyit edilecek)",
+      "Mathematics için opsiyonel TMUA/STEP (alternatif teklif hakkı)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "UNVERIFIED - Durham kurs sayfalarındaki harç tabloları JavaScript ile yükleniyor ve 2027 girişi overseas tutarları bu turda statik HTML'den okunamadı. Sayfaların ortak politikası: 'The tuition fees shown for overseas and EU students are for one complete academic year of full-time study, are set according to the academic year of entry' ve sonraki yıllar hükümet belirlemeli enflasyon artışına tabi",
+    "annual_tuition_eu": "EU öğrencileri overseas (uluslararası) ücret statüsünde değerlendiriliyor (kurs sayfası metni: 'overseas and EU students')",
+    "estimated_annual_living_cost": "UNVERIFIED - Durham'ın resmi living-costs sayfası bu turda ayrıca açılamadı; UKVI vize kanıtı (Durham Londra dışı): £1,203/ay × 9 ay = £10,827 (gov.uk)",
+    "visa_blocked_account_or_proof": "£1,203/ay, kursun en fazla 9 ayı için + CAS'ta yazan harç; para en az 28 gün üst üste hesapta olmalı ve 28 günlük dönem başvurudan sonraki 31 gün içinde bitmeli (gov.uk)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Durham burs sistemi (genel)",
+        "coverage": "UNVERIFIED - Durham'ın lisans burs sayfaları (uch. International Scholarships) bu turda açılamadı; tutar/kontenjan/son tarih bilgisi eklenemedi",
+        "criteria": "Overseas ücret statüsü; ayrıca International Study Centre (ISC) pathway öğrencileri için ayrı burs şeması duyuruluyor (durhamisc.com - açılamadı)",
+        "deadline": "UNVERIFIED"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "BSc Computer Science (G400; A*AA Maths A) + resmi link ağında MSci Computer Science (G406) ve Computer Science and Mathematics (G411/G425). CS'de ek sınav yok; Bristol'in aksine Calculus BC benzeri AP zorunluluğu tanımlı değil. Durham CS 'World Top 100 (QS 2027)' ibaresiyle kendi sayfasında övünüyor.",
+    "core_engineering": "Tek giriş çatısı General Engineering (H100): A*AA (Maths + Bio/Chem/Geology/Physics); resmi link ağında 5 branş kursu yayımlı (Aeronautical H411, Civil H211, Electrical H511, Electronic H711, Mechanical H311). Durham'ın genel ilk yıl + branş seçimi modeli Bristol ortak ilk yıl modeline benziyor.",
+    "design_3d_modeling": null,
+    "biomedical_bioeng": null,
+    "molecular_compbio": "Durham Biosciences bölümü var (resmi bölüm sayfası açıldı; /departments/academic/biosciences/) ancak lisans kurs sayfaları (Biology/Biotechnology vb.) bu turda altyapı engeli nedeniyle açılamadı - program detayları UNVERIFIED. Sonraki turda 'durham.ac.uk/study/courses/' altındaki biosciences slug'ları bulunmalı.",
+    "medicine_health": null,
+    "econ_business_finance": "Durham Business School üç akreditasyonlu (triple accredited - resmi bölüm sayfası) ve lisans programları var (Economics/Accounting/Finance/Management kariyer sayfaları nav'da görünüyor) ancak kurs sayfalarının URL kalıbı bu turda çözülemedi (slug denemeleri 404) - program detayları UNVERIFIED. Ekonomi hedefi bu turda Durham'da belgelenemedi.",
+    "law_ir_politics": "Güçlü kart: LLB Law (M101; A*AA; LNAT zorunlu; Law #49 QS Subject 2026; placement/year abroad yolları), BA Politics (L200) ve BA International Relations (L250) - ikisi de AAA, ders şartsız; Politics and International Relations (L253) kombinasyonu da yayımlı.",
+    "psychology_cogsci": "BSc Psychology (C800; AAA, ders şartsız, fen+beşeri karışım teşvik edilir); Philosophy and Psychology (CV85) ve Psychology and Anthropology (CL86) kombinasyonları link ağında. Nöron/bilişsel bilim lisansı ayrıca yok (Neuroscience sayfası linklerde görünmedi).",
+    "humanities_arts_media": "BA English Literature (Q300; A*AA English Lit A), BA History (V100; A*AA History; Ancient History kabul edilmiyor), BA Music (W300; AAB, audition YOK), BA Visual Arts and Film (VA01; AAB; Durham'da mimarlık/tasarım yok). Kombinasyonlar: QV21, QV35, V101, RV92, R002."
+  },
+  "general_notes": {
+    "advantages": [
+      "Türk Lise Diploması için net ve yayınlanmış eşik tablosu: A*AA ≥%88 / AAA ≥%85 / AAB ≥%80 / ABB ≥%75 - Bristol'in belirsiz %74-90 aralığından daha öngörülebilir",
+      "Türk diploması + AP/SAT kombinasyonu resmi olarak tanınıyor ('in addition to the Turkish Lise Diplomasi') - orta ortalamayı AP'lerle güçlendirme yolu kapalı değil",
+      "Hukuk: LNAT zorunlu ama net takvim (her şey 13 Ocak 2027'ye kadar) ve Law #49 QS Subject 2026 ile bölgesel olarak güçlü hukuk okulu",
+      "Psychology ve Politics/IR'de ders şartı yok - AP konfigürasyonuna esneklik",
+      "Music'te audition yok; Visual Arts and Film AAB ile erişilebilir",
+      "Mathematics'te TMUA/STEP yüksek skorla A-level şartında İNDİRİM olasılığı (alternatif teklif) - Bristol/LSE'de yok",
+      "Resit (tekrar sınav) kabulü olumlu: 'Resitting will not negatively affect your application' (incelenen kursların çoğunda)",
+      "Genel mühendislik çatısı + 5 branş (Aero/Civil/Electrical/Electronic/Mechanical) - tek UCAS tercihinde esneklik"
+    ],
+    "risks_and_traps": [
+      "Onaylı lise listesi yayımlanmıyor: okulun (özel Türk liseleri dahil) Durham'ın 'approved High School' listesinde olup olmadığı başvuru öncesi Ask Us ile yazılı teyit gerektiriyor",
+      "Türkiye tablosunda 'required subjects' (Matematik/fen) 12. sınıfta %85 istiyor - CS ve mühendislikte Matematik 12. sınıf notu kritik",
+      "2027 overseas harçları bu turda okunamadı (JS yüklemesi) - bütçe planı için sonraki turda zorunlu teyit",
+      "Durham'ın İngilizce skor eşikleri de okunamadı; 'majority English speaking dışında herkes test vermeli' kuralı İngilizce eğitim veren özel Türk liselerine muafiyet tanımıyor gibi görünüyor (UNVERIFIED)",
+      "Economics/Business School ve Biosciences kurs sayfaları bu turda alınamadı - bu iki alan Durham'da belgelenmeden karar yapılmamalı",
+      "LNAT döngüde tek deneme ve 13 Ocak 2027 kesin sınırı; Aralık test merkezleri dolabiliyor",
+      "AP Seminar/Research ve Calculus AB/BC kuralları yazılmamış - AP planı yapılırken güvenilmemeli",
+      "QS 2026 genel sıra sayısı Durham'ın kendi sayfalarında yok (yalnız 'World Top 100' bant ifadeleri)",
+      "Bağımsız mimarlık/biyomedikal mühendisliği/tıp lisansı yok - bu alanlar Durham'da kapalı",
+      "Tıp/diş lisansı bu turda incelenen resmi kaynaklarda görünmüyor (Durham'ın kendi tıp fakültesi lisans programı sunmadığı bilinir; dosyada UNVERIFIED olarak işlendi)"
+    ],
+    "rk_l11_l12_course_advice": "Durham hedefi için: (1) 12. sınıf (Year 12) notlarını A*AA hedefi için ≥%88, gerekli derslerde (Matematik + fen) ≥%85 tut - Durham Türkiye tablosu Year 12 notuna bakıyor, 9-11. sınıflar kümülatife dahil değil (Bristol/Warwick'ten daha az gerilimli); (2) okulun onaylı liste durumunu L11'de Ask Us formu ile yazılı teyit ettir; (3) hukuk hedefinde LNAT'ı L12 Ekim-Aralık'ta bitir (13 Ocak 2027'ye kadar her şey); hukukta ders şartı olmadığından AP konfigürasyonu serbest; (4) matematik güçlüysen TMUA'ya gir - yüksek skor A-level şartında indirim sağlayabilir (Bristol'de olmayan avantaj); (5) CS/mühendislik için Matematik AP'si (Calculus BC 5) ve Türk diploması kombinasyonu Türkiye bloğuyla uyumlu; fen AP'leri (Biology/Chemistry/Physics) mühendislik 'required subjects' şartını güçlendirir; (6) Psychology/Politics/IR'de ders şartı olmadığından AP dağılımını diğer alanlarla paylaş; (7) İngilizce testini erken al (Durham eşikleri sonraki turda teyit edilecek; IELTS 6.5-7.0 bantlarını hedefle, sertifika garantili yol); (8) harçlar teyit edilene kadar Durham'ı bütçe planında yedek üniversite olarak konumlandır."
+  },
+  "verification_gaps": [
+    "2027 girişi overseas harç tutarları: Durham kurs sayfalarındaki harç bölümü JavaScript ile yükleniyor, statik HTML'de sayı yok (sonraki turda JS render veya farklı kaynak gerekli)",
+    "İngilizce dil şartlarının kesin skorları (IELTS/TOEFL/PTE/Cambridge bandları): İngilizce şartları sayfasındaki tablo JS ile yükleniyor (UNVERIFIED)",
+    "Onaylı lise listesi yayımlanmıyor: İngilizce eğitim veren özel Türk liseleri dahil okulların listede olup olmadığı Ask Us/North.America@durham.ac.uk üzerinden yazılı teyit gerektiriyor",
+    "Durham Business School lisans kursları (Economics, Accounting and Finance, Business and Management): slug desenleri (/study/courses/) çözülemedi, program detayları bu turda alınamadı",
+    "Durham Biosciences lisans kurs sayfaları açılamadı (molecular_compbio alanı boş kaldı)",
+    "AP Calculus AB/BC ayrımı ve matematik/fen şartlarının AP karşılıkları resmi sayfalarda eşlenmemiş",
+    "AP Seminar/Research'ün Durham değerlendirmesindeki durumu yazmıyor",
+    "QS 2026 genel sıra sayısı Durham resmi sayfalarında yayımlanmamış (yalnız 'World Top 100' bant ifadeleri var)",
+    "Branş mühendislik kurs sayfaları (H411/H211/H511/H711/H311) ve MSci/CS-Math varyantları (G406/G411/G425) açılmadı; yalnız çatı program H100 belgelendi",
+    "Durham ISC International Foundation Year giriş şartları ve ücretleri (durhamisc.com) açılamadı",
+    "Durham'ın lisans bursları sayfaları açılamadı (tutarlar/kontenjanlar UNVERIFIED)",
+    "Durham'ın resmi yaşam gider tahmini sayfası açılamadı (yalnız UKVI £1,203/ay kanıt kuralı doğrulandı)",
+    "Üniversitenin 'Law ve Mathematics için konu testi önerilir' ifadesiyle LLB sayfasındaki 'LNAT required' ifadesi arasındaki vurgu farkı kaynaklarda mevcut (M101 sayfası bağlayıcı alındı)",
+    "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.durham.ac.uk/study/undergraduate/how-to-apply/entry-requirements/",
+    "https://www.durham.ac.uk/study/international/regional-pages/europe-/",
+    "https://www.durham.ac.uk/study/international/regional-pages/north-america/",
+    "https://www.durham.ac.uk/study/courses/law-m101/",
+    "https://www.durham.ac.uk/study/courses/computer-science-g400/",
+    "https://www.durham.ac.uk/study/courses/general-engineering-h100/",
+    "https://www.durham.ac.uk/study/courses/politics-l200/",
+    "https://www.durham.ac.uk/study/courses/international-relations-l250/",
+    "https://www.durham.ac.uk/study/courses/psychology-c800/",
+    "https://www.durham.ac.uk/study/courses/english-literature-q300/",
+    "https://www.durham.ac.uk/study/courses/history-v100/",
+    "https://www.durham.ac.uk/study/courses/music-w300/",
+    "https://www.durham.ac.uk/study/courses/visual-arts-and-film-va01/september-2027/",
+    "https://www.durham.ac.uk/study/courses/law-m101/september-2027/",
+    "https://www.durham.ac.uk/law/",
+    "https://www.durham.ac.uk/business/programmes/undergraduate/",
+    "https://www.lnat.ac.uk/",
+    "https://www.lnat.ac.uk/registration/dates-and-deadlines/",
+    "https://www.lnat.ac.uk/registration/paying-for-your-test/",
+    "https://www.ucas.com/undergraduate/applying-university/ucas-undergraduate-when-apply",
+    "https://www.gov.uk/student-visa/money"
+  ],
+  "verified_date": "2026-12-21"
+}

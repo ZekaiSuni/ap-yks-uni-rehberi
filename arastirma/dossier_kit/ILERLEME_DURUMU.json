@@ -1,9 +1,9 @@
 {
   "protocol_version": "1.1",
-  "neutrality_rule": "5 alana (CS/Yazılım, Çekirdek Mühendislik, 3B/Ürün Tasarımı, Biyomedikal/Biyomühendislik, Moleküler/Biyoinformatik) kesinlikle eşit ağırlıkla yaklaşılacak; tek bir alana yönlendirme yapılmayacak.",
+  "neutrality_rule": "10 alana (CS/Yazılım, Çekirdek Mühendislik, 3B/Mimarlık/Tasarım, Biyomedikal/Biyomühendislik, Moleküler/Temel Bilimler, Tıp/Sağlık, Ekonomi/İşletme/Finans, Hukuk/Siyaset/Uİ, Psikoloji/Bilişsel Bilimler, Beşeri/Sanat/Medya) kesinlikle eşit ağırlıkla yaklaşılacak; tek bir alana yönlendirme yapılmayacak.",
   "max_universities_per_run": 3,
-  "output_directory": "AP-YKS Universite Rehberi/arastirma/dossier_kit/gelen_json",
-  "instruction_file": "AP-YKS Universite Rehberi/arastirma/dossier_kit/ARASTIRMA_TALIMATI_AGENT.md",
+  "output_directory": "arastirma/dossier_kit/gelen_json",
+  "instruction_file": "arastirma/dossier_kit/FAZ2_LLM_TALIMATI.md",
   "universities": [
     {
       "order": 1,
@@ -72,7 +72,7 @@
       ],
       "status": "done",
       "verified_date": "2026-12-16",
-      "notes": "2027 girişi sayfaları; önceki oturumda yazılıp kaydedilmemiş dosya tüm kaynaklarla yeniden denetlendi ve düzeltildi. Türkiye sayfası yalnız 1 yıl Lisans (CGPA 3.3/4.0 veya %80) rotası veriyor; AP rotası USA sayfasından: A*A*A→5 AP 5,5,5,5,5; A*AA→5,5,5,5,4; AAA→4 AP 5,5,5,5 veya 2 AP 5,5 + SAT 1440-1500 / ACT 32-34 + lise diploması. AP Capstone (Seminar/Research) sayılmıyor; CS ve Biochemistry'de Calculus BC zorunlu. TARA: CS, Robotics & AI, Mechanical. ESAT: EEE BEng/MEng (H600/H601) — eski dosyada 'sınav yok' yazıyordu, düzeltildi (UCL How-we-assess sayfasıyla tutarsızlık verification_gaps'te). IELTS seviyeye göre 6.5/6.0 - 7.0/6.5 - 7.5/7.0; RC muafiyeti yok. Overseas ücret £40,800-£48,600/yıl (2027/28). UCL Global Undergraduate Scholarship (ihtiyaç esaslı). QS 2026 #9."
+      "notes": "2027 girişi sayfaları; önceki oturumda yazılıp kaydedilmemiş dosya tüm kaynaklarla yeniden denetlendi ve düzeltildi. Türkiye sayfası yalnız 1 yıl Lisans (CGPA 3.3/4.0 veya %80) rotası veriyor; AP rotası USA sayfasından: A*A*A→5 AP 5,5,5,5,5; A*AA→5,5,5,5,4; AAA→4 AP 5,5,5,5 veya 2 AP 5,5 + SAT 1440-1500 / ACT 32-34 + lise diploması. AP Capstone (Seminar/Research) sayılmıyor; CS ve Biochemistry'de Calculus BC zorunlu. TARA: CS, Robotics & AI, Mechanical. ESAT: EEE BEng/MEng (H600/H601) — eski dosyada 'sınav yok' yazıyordu, düzeltildi (UCL How-we-assess sayfasıyla tutarsızlık verification_gaps'te). IELTS seviyeye göre 6.5/6.0 - 7.0/6.5 - 7.5/7.0; Ingilizce egitim veren ozel Turk lisesi muafiyeti yok. Overseas ücret £40,800-£48,600/yıl (2027/28). UCL Global Undergraduate Scholarship (ihtiyaç esaslı). QS 2026 #9."
     },
     {
       "order": 5,
@@ -89,7 +89,7 @@
       ],
       "status": "done",
       "verified_date": "2026-12-16",
-      "notes": "2027 girişi (Degree Finder) sayfaları. Türk Lise Diploması doğrudan kabul edilmiyor (Türkiye sayfası); AP rotası USA sayfası: Profil 1 = birbirinden farklı 3 AP 4+ veya Profil 2 = 2 AP 4+ + SAT 1290 (650/620) / ACT 27; ABD dışında ABD tarzı müfredat için yalnız bu iki profil. AP Research hiç sayılmaz; AP Seminar yalnız CAHSS'te (ör. Product Design) sayılır, CS/mühendislik/biyolojide sayılmaz. Zorunlu Calculus için AB ve BC kabul (CSE sayfası: Informatics 4+, mühendislik 4+; AB+BC tek ders). Giriş sınavı ve mülakat yok; Product Design'da dijital portfolyo (27 Ocak 2027 12:00 GMT). IELTS 6.5/5.5, RC muafiyeti yok. Overseas harç £40,900/yıl (2027/8, sabit). Biyomühendislik ve biyoinformatik lisansı yok (en yakın Biomedical Sciences BSc). T.C. uyruklu ve Türkiye'de ikamet edenlere Defne-Muhtar Kent Education Foundation bursu (yıllık £25,000 öğrenim ücreti; 2026'da 1 kontenjan, 2027/28 teyit edilmedi). QS 2026 #34; CS QS Subject #22."
+      "notes": "2027 girişi (Degree Finder) sayfaları. Türk Lise Diploması doğrudan kabul edilmiyor (Türkiye sayfası); AP rotası USA sayfası: Profil 1 = birbirinden farklı 3 AP 4+ veya Profil 2 = 2 AP 4+ + SAT 1290 (650/620) / ACT 27; ABD dışında ABD tarzı müfredat için yalnız bu iki profil. AP Research hiç sayılmaz; AP Seminar yalnız CAHSS'te (ör. Product Design) sayılır, CS/mühendislik/biyolojide sayılmaz. Zorunlu Calculus için AB ve BC kabul (CSE sayfası: Informatics 4+, mühendislik 4+; AB+BC tek ders). Giriş sınavı ve mülakat yok; Product Design'da dijital portfolyo (27 Ocak 2027 12:00 GMT). IELTS 6.5/5.5, Ingilizce egitim veren ozel Turk lisesi muafiyeti yok. Overseas harç £40,900/yıl (2027/8, sabit). Biyomühendislik ve biyoinformatik lisansı yok (en yakın Biomedical Sciences BSc). T.C. uyruklu ve Türkiye'de ikamet edenlere Defne-Muhtar Kent Education Foundation bursu (yıllık £25,000 öğrenim ücreti; 2026'da 1 kontenjan, 2027/28 teyit edilmedi). QS 2026 #34; CS QS Subject #22."
     },
     {
       "order": 6,
@@ -106,7 +106,7 @@
       ],
       "status": "done",
       "verified_date": "2026-12-16",
-      "notes": "2027 girişi sayfaları. Türk Lise Diploması, Manchester'ın onaylı özel liseler listesindeki okuldan gelirse doğrudan kabul ediliyor (11-12. sınıf ortalaması): genel eşdeğerlik A*A*A* %93 / A*A*A %90 / A*AA %87 / AAA %85 / AAB %80 / ABB %75 (ders bazında A* %87, A %85, B %80); bölüm bazlı Mechanical %90 + 12. sınıf Matematik ve Fizik %87, CS/EEE/Mechatronic %87 + Matematik %87 + fen %85, Materials/Fashion %80; Tıp, Diş, tüm Mathematics dersleri ve BSc Economics hariç. Onaylı listede olmayan okul için Lise Diploması + 3 AP (mühendislikte Calculus BC + Physics 2 veya Physics C: Mechanics + bir AP, 5,5,5; Calculus AB ve Physics 1 hariç; CS'de AB veya BC kabul). Robert Kolej'in onaylı listede olduğu ve AP Capstone kuralı resmi sayfada yok (UNVERIFIED). Giriş sınavı ve mülakat yok; Mimari'de dijital portfolyo. IELTS 6.0-7.0 (EEE/Mechatronic 7.0), RC muafiyeti yok. Overseas harç £33,000-£41,900/yıl (2027/28; sonraki yıl yılda en fazla %7 artış). Global Futures Scholarships: Türkiye'de ikamet edenlere yılda £12,000 (3 yıl), A-level/IB/AP şartı. Biyomühendislik, ürün tasarımı, Molecular Biology ve biyoinformatik lisansı yok. QS 2026 #35."
+      "notes": "2027 girişi sayfaları. Türk Lise Diploması, Manchester'ın onaylı özel liseler listesindeki okuldan gelirse doğrudan kabul ediliyor (11-12. sınıf ortalaması): genel eşdeğerlik A*A*A* %93 / A*A*A %90 / A*AA %87 / AAA %85 / AAB %80 / ABB %75 (ders bazında A* %87, A %85, B %80); bölüm bazlı Mechanical %90 + 12. sınıf Matematik ve Fizik %87, CS/EEE/Mechatronic %87 + Matematik %87 + fen %85, Materials/Fashion %80; Tıp, Diş, tüm Mathematics dersleri ve BSc Economics hariç. Onaylı listede olmayan okul için Lise Diploması + 3 AP (mühendislikte Calculus BC + Physics 2 veya Physics C: Mechanics + bir AP, 5,5,5; Calculus AB ve Physics 1 hariç; CS'de AB veya BC kabul). Robert Kolej'in onaylı listede olduğu ve AP Capstone kuralı resmi sayfada yok (UNVERIFIED). Giriş sınavı ve mülakat yok; Mimari'de dijital portfolyo. IELTS 6.0-7.0 (EEE/Mechatronic 7.0), Ingilizce egitim veren ozel Turk lisesi muafiyeti yok. Overseas harç £33,000-£41,900/yıl (2027/28; sonraki yıl yılda en fazla %7 artış). Global Futures Scholarships: Türkiye'de ikamet edenlere yılda £12,000 (3 yıl), A-level/IB/AP şartı. Biyomühendislik, ürün tasarımı, Molecular Biology ve biyoinformatik lisansı yok. QS 2026 #35."
     },
     {
       "order": 7,
@@ -122,7 +122,7 @@
       ],
       "status": "done",
       "verified_date": "2026-12-16",
-      "notes": "2027 girişi sayfaları. Türk Lise Diploması, Warwick'ın 'onaylı okul' listesindeki okuldan geliyorsa doğrudan kabul ediliyor: genel ortalama 4 yılın kümülatif ortalaması üzerinden (A*A*A %90, A*AA %88, AAA %85, AAB/ABB %80), ders bazlı notlar 12. sınıftan (A* %88, A %85, B %80). Robert Kolej'in onaylı listede olduğu UNVERIFIED (eurusca@warwick.ac.uk). AP rotası (ABD lise diploması olmayanlar): A*A*A 5 AP 5,5,5,5,5; A*AA 5,5,5,5; AAA 5,5,5,4; AAB 5,5,4,4; CS ve tüm mühendislikte AP Calculus BC 5 zorunlu (AB kabul edilmez), mühendislikte Physics AP 5; AP Capstone kuralı yayımlanmamış (UNVERIFIED). CS ve Discrete Mathematics'ta TMUA zorunlu (12-16 Ekim 2026 / 4-8 Ocak 2027; Computer Systems Engineering hariç); mülakat ve portfolyo yok. İngilizce Band A IELTS 6.0/5.5 (CS, mühendislik, Life Sciences), Band B 6.5/6.0 (Design); AP English Language and Composition 3 yeterli; RC muafiyeti yok. Overseas ücret bantları 2027/28: £21,950 / £29,260 / £37,310. UCAS eşit değerlendirme 13 Ocak 2027 18:00. Global Excellence Scholarship (2026 döngüsü: 27 Şubat; 2025'te 6 tam + 148 yarı ücret), 2027 döngüsü UNVERIFIED. Biomedical Systems Engineering H161/H163 var; 3B/ürün tasarımı lisansı yok (BASc Design for Sustainable Innovation W201, portfolyosuz). QS 2027 #68 (QS 2026 ayrıca teyit edilmedi)."
+      "notes": "2027 girişi sayfaları. Türk Lise Diploması, Warwick'ın 'onaylı okul' listesindeki okuldan geliyorsa doğrudan kabul ediliyor: genel ortalama 4 yılın kümülatif ortalaması üzerinden (A*A*A %90, A*AA %88, AAA %85, AAB/ABB %80), ders bazlı notlar 12. sınıftan (A* %88, A %85, B %80). Robert Kolej'in onaylı listede olduğu UNVERIFIED (eurusca@warwick.ac.uk). AP rotası (ABD lise diploması olmayanlar): A*A*A 5 AP 5,5,5,5,5; A*AA 5,5,5,5; AAA 5,5,5,4; AAB 5,5,4,4; CS ve tüm mühendislikte AP Calculus BC 5 zorunlu (AB kabul edilmez), mühendislikte Physics AP 5; AP Capstone kuralı yayımlanmamış (UNVERIFIED). CS ve Discrete Mathematics'ta TMUA zorunlu (12-16 Ekim 2026 / 4-8 Ocak 2027; Computer Systems Engineering hariç); mülakat ve portfolyo yok. İngilizce Band A IELTS 6.0/5.5 (CS, mühendislik, Life Sciences), Band B 6.5/6.0 (Design); AP English Language and Composition 3 yeterli; Ingilizce egitim veren ozel Turk lisesi muafiyeti yok. Overseas ücret bantları 2027/28: £21,950 / £29,260 / £37,310. UCAS eşit değerlendirme 13 Ocak 2027 18:00. Global Excellence Scholarship (2026 döngüsü: 27 Şubat; 2025'te 6 tam + 148 yarı ücret), 2027 döngüsü UNVERIFIED. Biomedical Systems Engineering H161/H163 var; 3B/ürün tasarımı lisansı yok (BASc Design for Sustainable Innovation W201, portfolyosuz). QS 2027 #68 (QS 2026 ayrıca teyit edilmedi)."
     },
     {
       "order": 8,
@@ -333,7 +333,7 @@
       ],
       "status": "done",
       "verified_date": "2026-12-17",
-      "notes": "2026/27-2027/28 sayfaları (Türkiye sayfası 10 Eyl 2026). Türkiye rotası AP ile açık: Lise Diplomasi + min 4 AP (min 3; CS/Data: Calculus AB veya BC; Mechanical/EE/Industrial Design: +Physics 1&2 tek AP sayılır veya Physics C; Biomedical/Chemical/Medical Sci: +Chemistry; Biology hiçbir programda zorunlu değil) VEYA 60 ECTS ilk yıl (YÖK, GPA ≥3.0/4.0). Hariç AP'ler: Seminar, Research, Capstone, Precalculus, Cybersecurity, Networking, Business/Personal Finance, Arts/Design. YKS istenmiyor. İngilizce şartı IELTS 6.5/TOEFL 90 (yeni ölçek 4.5); RC muafiyeti yok. İngilizce lisanslar: CSE (seçimli), Mechanical (seçimli), Electrical, Industrial Design (seçimsiz), Chemical Eng. EN track (seçimli); Biomedical kısmen Hollandaca (ek NL şartı). Seçimli son tarih 15 Oca (Mart çevrimiçi testleri), normal 1 May. Harç Non-EU BSc 2026/27 18.600 EUR -> 2027/28 22.400 EUR (kapasite artışı); EU statutory 2.694/2.771. Yaşam ~15.000 EUR/yıl; IND kanıtı 2026 13.600 (2027 tahmini 14.400); guarantee fee 2027/28 22.700 EUR. Lisans bursu YOK (yalnız MSc kısmi 7.500 EUR/dönem). QS 2026 #140, Eng&Tech #91."
+      "notes": "2026/27-2027/28 sayfaları (Türkiye sayfası 10 Eyl 2026). Türkiye rotası AP ile açık: Lise Diplomasi + min 4 AP (min 3; CS/Data: Calculus AB veya BC; Mechanical/EE/Industrial Design: +Physics 1&2 tek AP sayılır veya Physics C; Biomedical/Chemical/Medical Sci: +Chemistry; Biology hiçbir programda zorunlu değil) VEYA 60 ECTS ilk yıl (YÖK, GPA ≥3.0/4.0). Hariç AP'ler: Seminar, Research, Capstone, Precalculus, Cybersecurity, Networking, Business/Personal Finance, Arts/Design. YKS istenmiyor. İngilizce şartı IELTS 6.5/TOEFL 90 (yeni ölçek 4.5); Ingilizce egitim veren ozel Turk lisesi muafiyeti yok. İngilizce lisanslar: CSE (seçimli), Mechanical (seçimli), Electrical, Industrial Design (seçimsiz), Chemical Eng. EN track (seçimli); Biomedical kısmen Hollandaca (ek NL şartı). Seçimli son tarih 15 Oca (Mart çevrimiçi testleri), normal 1 May. Harç Non-EU BSc 2026/27 18.600 EUR -> 2027/28 22.400 EUR (kapasite artışı); EU statutory 2.694/2.771. Yaşam ~15.000 EUR/yıl; IND kanıtı 2026 13.600 (2027 tahmini 14.400); guarantee fee 2027/28 22.700 EUR. Lisans bursu YOK (yalnız MSc kısmi 7.500 EUR/dönem). QS 2026 #140, Eng&Tech #91."
     },
     {
       "order": 21,
@@ -365,7 +365,7 @@
       ],
       "status": "done",
       "verified_date": "2026-12-17",
-      "notes": "2026/27-2027/28 sayfaları. Tek İngilizce STEM lisansı: Group T Engineering Technology (180 ECTS; uzmanlıklar Chemical/Electromechanical/Electronics-ICT). Türkiye: Lise Diplomasi + YKS sonuçları (bazı programlarda belirli YKS skoru, kabul kararıyla bildiriliyor) + matematik testi SAT Math ≥730/ACT Math ≥32/OMPT-D ≥%60 (AP Calculus Group T'de kabul listesinde yok; FEB programlarında AP Calculus AB ≥4 kabul). Positioning test muafiyeti EB/IB/EU/GCE için (Türk diploması dahil değil). İngilizce: TOEFL iBT 85 (bölüm ≥20)/IELTS 6.5/Cambridge 176; RC muafiyeti yok. Son tarih DEĞİŞTİ: 2027/28 non-EEA 15 Oca 2027 (eski 1 Mart değil). Harç kademeli (2026/27 EEA 1.181,40 EUR; Non-EEA kademeleri 3.093/5.613/9.494 EUR — Group T kademesi calculator ile UNVERIFIED). Blocked account 1.100 EUR/ay + 100 EUR işlem (13.300 EUR/yıl). Engineering Technology'de burs/muafiyet YOK. Hollandaca: Informatica, Bioscience Engineering. QS 2026 #60."
+      "notes": "2026/27-2027/28 sayfaları. Tek İngilizce STEM lisansı: Group T Engineering Technology (180 ECTS; uzmanlıklar Chemical/Electromechanical/Electronics-ICT). Türkiye: Lise Diplomasi + YKS sonuçları (bazı programlarda belirli YKS skoru, kabul kararıyla bildiriliyor) + matematik testi SAT Math ≥730/ACT Math ≥32/OMPT-D ≥%60 (AP Calculus Group T'de kabul listesinde yok; FEB programlarında AP Calculus AB ≥4 kabul). Positioning test muafiyeti EB/IB/EU/GCE için (Türk diploması dahil değil). İngilizce: TOEFL iBT 85 (bölüm ≥20)/IELTS 6.5/Cambridge 176; Ingilizce egitim veren ozel Turk lisesi muafiyeti yok. Son tarih DEĞİŞTİ: 2027/28 non-EEA 15 Oca 2027 (eski 1 Mart değil). Harç kademeli (2026/27 EEA 1.181,40 EUR; Non-EEA kademeleri 3.093/5.613/9.494 EUR — Group T kademesi calculator ile UNVERIFIED). Blocked account 1.100 EUR/ay + 100 EUR işlem (13.300 EUR/yıl). Engineering Technology'de burs/muafiyet YOK. Hollandaca: Informatica, Bioscience Engineering. QS 2026 #60."
     },
     {
       "order": 23,
@@ -618,14 +618,14 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "lse.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "econ_business_finance",
         "law_ir_politics",
         "psychology_cogsci"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Ekonomi, Hukuk (LNAT), Uİ & TMUA öncelikli"
+      "verified_date": "2026-12-21",
+      "notes": "2027/28 girisi (2026-12-21) resmi sayfalar. Turkiye sayfasi: Devlet Lise Diplomasi/Lise Bitirme/Anadolu Lisesi KABUL EDILMIYOR; AP rotasi: en fazla 3 yilda >=5 AP (A*AA/AAA icin 5 AP 5 + GPA 3.7; AAB icin 3x5+2x4 + GPA 3.7; SAT 1450+/ACT 32+ alternatif; GPA sarti ABD lise diplomasina bagli, TR diplomasinda uygulama UNVERIFIED). AP Seminar/Research/Capstone kota disi; AB+BC birlikte yalniz biri; matematik gerektiren tum programlarda Calculus BC 5 (Maths A* esdegeri). TMUA ZORUNLU: BSc Economics (L101) ve Econometrics and Mathematical Economics (L140); 9 matematik/data programinda ONERILI (oturumlar 12-16 Eki 2026 / 4-8 Oca 2027; kayit 28 Eyl 2026 / 21 Ara 2026). LLB (M100): LNAT 1 Eyl-31 Ara 2026, yalniz coktan secmeli puan. IELTS 7.0/7.0/7.0/7.0 (tum programlar); TOEFL yeni olcek 5/5; AP English Ingilizce sartini KARSILAMIYOR; Ingilizce egitim veren ozel Turk lisesi muafiyeti yok. Mulakat ve portfolyo yok. Overseas 2027/28: 30,400-41,900 GBP (Ekonomi/Ekonometri 41,900); kayit yilinda sabit. Yasam: LSE en az 1,550 GBP/ay; vize Londra 1,570 GBP/ay x9 ay (gov.uk). Burslar once mali duruma gore; Uggla Family Scholars (yilda max 10, UK+Overseas). QS 2026 genel #56 (resmi birincil kaynak yok - gaps); QS Subject 2026 Economics #6. Lisede muhendislik/tasarim/biyomedikal/molekuler/hip yok (fit_by_field null)."
     },
     {
       "order": 39,
@@ -652,7 +652,7 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "bristol.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "core_engineering",
         "cs_software",
@@ -660,8 +660,8 @@
         "law_ir_politics",
         "econ_business_finance"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Mühendislik, Tıp (UCAT), Hukuk (LNAT) & Ekonomi"
+      "verified_date": "2026-12-21",
+      "notes": "2027 girisi (2026-12-21). KRITIK: Turkiye sayfasi Anadolu Lisesi ve Fen Lisesi Diplomasi ile DOGRUDAN girisi degerlendiriyor (11-12. sinif ortalamasi %74-%90; on-lisans GPA 3.1-3.5) - LSE/Oxford'un aksine AP'siz yol var. Devlet Lisesi/Ingilizce egitimli ozel lise listede yok (UNVERIFIED). AP rotasi (ABD): HS diploma GPA 3.2 (3.4 rekabetci) + 3 ek nitelik (AP 4+/SAT EBRW 650/ACT 28); matematik sartli her kursta AP Calculus BC 5 ZORUNLU; Physics 1/2/C kabul; AP Seminar/Research kurali yazilmiyor. UCAT: Medicine A100 (esik 2026: Home 2240/Overseas 2270) ve BDS A206 (2340/1970), testler 13 Tem-24 Eyl 2026, son kayit 16 Eyl 15:00; UCAS tip/dis 15 Eki 2026; mulakat Kas-Nis. LLB M100: LNAT Bristol kurali - kayit+rezervasyon+UCAS+sinav HEPSI 13 Oca 2027'ye kadar. Dil profilleri: A (English/Tip/Dis: IELTS 7.5/7.0), B (Hukuk/Psikoloji/Tarih/Muzik/Film/PPE: 7.0 W7.0/6.5), C (Pol&IR: 6.5/6.5), E (CS/muh/biyobilim: 6.5/6.0), G (Econ/isletme: 6.5 + R&L 7.0); Profile G'de AP English 3, B/C'de AP English 4, SAT/ACT alternatifleri kabul; Duolingo YOK. Biyomedikal muh. lisansi ve mimarlik YOK; Design Engineering H105/H100 (portfolyosuz urun tasarimi muhendisligi). Ucretler 2027/28: LLB/Pol&IR 26,500; econ/isletme/ingilizce/tarih 29,300; civil/design/film/muzik 32,500; mech/EEE 33,600; CS/muh-fen 34,700; tip 47,600; dis 51,600. Think Big: tek tur 19 Mar 2027 13:00, tutarlar 2027'de yayimlanmadi. Vize: 1,203 GBP/ay x9. QS 2026 #51 (resmi bulten yok - gaps). 32 program yazildi."
     },
     {
       "order": 41,
@@ -670,7 +670,7 @@
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "durham.ac.uk",
-      "status": "pending",
+      "status": "done",
       "priority_fields": [
         "law_ir_politics",
         "econ_business_finance",
@@ -678,8 +678,8 @@
         "psychology_cogsci",
         "molecular_compbio"
       ],
-      "verified_date": null,
-      "notes": "Faz 2: Hukuk (LNAT), Ekonomi, Beşeri Bilimler & Fen"
+      "verified_date": "2026-12-21",
+      "notes": "2027 girisi (2026-12-21). Turkiye: Lise Diplomasi ONAYLI okuldan + Year 12 notu ile kabul: A*AA >=%88, AAA >=%85 (gerekli derslerde %85), AAB >=%80, ABB >=%75; ders esdegerleri A*=90/A=85/B=80; GCSE esdegeri A/7=80, B/6=70, C/4=60. Turkiye blogu Turk diplomasina EK APs/SATs kombinasyonunu resmi taniyor. AP rotasi (North America): A*A*A/A*AA 3 AP 5,5,5; AAA 5,5,5 VEYA 4 AP 5,5,4,4; AAB/ABB 5,4,4; veya 2 AP + SAT (1390/1350/1290) / ACT (30/28) / honours / dual enrolment; AP mufredatli okul AP sinavi sunmak ZORUNDA, sunmayan okulda honours rotasi (GPA 3.7 + 2 honours). AP sinavlari basvuruda sart degil (Grade 12 pending kabul). LLB M101: A*AA, LNAT ZORUNLU (her sey 13 Oca 2027'ye kadar; tek deneme; UK/EU 75, EU disi 120 GBP); Law #49 QS Subject 2026. Maths G100 A*A*A: TMUA/STEP opsiyonel ama yuksek skor A-level sartinda INDIRIM. Ucretler ve Ingilizce skor esikleri JS ile yukleniyor - bu turda okunamadi (UNVERIFIED, gaps'te). Business School (triple accredited) ve Biosciences kurs sayfalari alinamadi - econ ve molecular alanlari programs[]'da bos, fit_by_field'de UNVERIFIED aciklama. Music audition yok. UCAS kodu D86, son tarih 13 Oca 2027 18:00. Vize: 1,203 GBP/ay x9 (Londra disi). 10 program yazildi."
     },
     {
       "order": 42,
@@ -1207,8 +1207,487 @@
       ],
       "verified_date": null,
       "notes": "Faz 2: Mimarlık, Endüstriyel Tasarım, Güzel Sanatlar & Özel Yetenek"
+    },
+    {
+      "order": 71,
+      "id": "uk_birmingham",
+      "name": "University of Birmingham",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "birmingham.ac.uk",
+      "status": "pending",
+      "priority_fields": [
+        "medicine_health",
+        "core_engineering",
+        "cs_software",
+        "econ_business_finance",
+        "law_ir_politics",
+        "psychology_cogsci"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #76): Tıp (UCAT), Hukuk, Mühendislik, CS & Türk diploması/AP kabulü"
+    },
+    {
+      "order": 72,
+      "id": "uk_glasgow",
+      "name": "University of Glasgow",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "gla.ac.uk",
+      "status": "pending",
+      "priority_fields": [
+        "medicine_health",
+        "law_ir_politics",
+        "cs_software",
+        "core_engineering",
+        "molecular_compbio",
+        "econ_business_finance",
+        "humanities_arts_media"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #79): İskoç 4 yıllık lisans yapısı, Tıp (UCAT), Hukuk, CS, Mühendislik & AP"
+    },
+    {
+      "order": 73,
+      "id": "uk_leeds",
+      "name": "University of Leeds",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "leeds.ac.uk",
+      "status": "pending",
+      "priority_fields": [
+        "core_engineering",
+        "cs_software",
+        "design_3d_modeling",
+        "econ_business_finance",
+        "law_ir_politics",
+        "medicine_health",
+        "humanities_arts_media"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #86): Mühendislik, Tasarım/Medya, İşletme, Tıp (UCAT) & Türk diploması/AP"
+    },
+    {
+      "order": 74,
+      "id": "uk_southampton",
+      "name": "University of Southampton",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "southampton.ac.uk",
+      "status": "pending",
+      "priority_fields": [
+        "core_engineering",
+        "cs_software",
+        "biomedical_bioeng",
+        "medicine_health",
+        "econ_business_finance",
+        "law_ir_politics"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #87): Havacılık/EE/CS, Tıp (UCAT), Hukuk & Türk diploması/AP"
+    },
+    {
+      "order": 75,
+      "id": "uk_sheffield",
+      "name": "University of Sheffield",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "sheffield.ac.uk",
+      "status": "pending",
+      "priority_fields": [
+        "core_engineering",
+        "design_3d_modeling",
+        "cs_software",
+        "biomedical_bioeng",
+        "medicine_health",
+        "law_ir_politics"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #92): Mimarlık, Makine/Havacılık/Biyomüh., Tıp (UCAT) & burslar"
+    },
+    {
+      "order": 76,
+      "id": "uk_nottingham",
+      "name": "University of Nottingham",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "nottingham.ac.uk",
+      "status": "pending",
+      "priority_fields": [
+        "medicine_health",
+        "core_engineering",
+        "design_3d_modeling",
+        "econ_business_finance",
+        "law_ir_politics",
+        "psychology_cogsci"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #97): Eczacılık/Tıp (UCAT), Mimarlık/Müh., Hukuk & Ekonomi"
+    },
+    {
+      "order": 77,
+      "id": "eu_psl",
+      "name": "Université PSL (Paris Sciences & Lettres)",
+      "country": "Fransa",
+      "region": "EU",
+      "official_domain": "psl.eu",
+      "status": "pending",
+      "priority_fields": [
+        "econ_business_finance",
+        "cs_software",
+        "molecular_compbio",
+        "law_ir_politics",
+        "humanities_arts_media"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #28): Dauphine/ENS/CPES lisansları, Fransızca vs İngilizce track & harç"
+    },
+    {
+      "order": 78,
+      "id": "eu_parissaclay",
+      "name": "Université Paris-Saclay",
+      "country": "Fransa",
+      "region": "EU",
+      "official_domain": "universite-paris-saclay.fr",
+      "status": "pending",
+      "priority_fields": [
+        "cs_software",
+        "core_engineering",
+        "molecular_compbio",
+        "medicine_health",
+        "econ_business_finance",
+        "law_ir_politics"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #70): Matematik/Fizik/CS, Hukuk/Ekonomi, Fransızca lisanslar & Campus France"
+    },
+    {
+      "order": 79,
+      "id": "eu_sorbonne",
+      "name": "Sorbonne University",
+      "country": "Fransa",
+      "region": "EU",
+      "official_domain": "sorbonne-universite.fr",
+      "status": "pending",
+      "priority_fields": [
+        "humanities_arts_media",
+        "molecular_compbio",
+        "cs_software",
+        "core_engineering",
+        "medicine_health"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #72): Fen, Mühendislik, Tıp & Beşeri Bilimler — Fransızca B2/C1 & Campus France"
+    },
+    {
+      "order": 80,
+      "id": "eu_lund",
+      "name": "Lund University",
+      "country": "İsveç",
+      "region": "EU",
+      "official_domain": "lunduniversity.lu.se",
+      "status": "pending",
+      "priority_fields": [
+        "econ_business_finance",
+        "law_ir_politics",
+        "molecular_compbio",
+        "cs_software",
+        "core_engineering",
+        "humanities_arts_media"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #72): İngilizce lisanslar, UniversityAdmissions.se & burslar"
+    },
+    {
+      "order": 81,
+      "id": "eu_tcd",
+      "name": "Trinity College Dublin",
+      "country": "İrlanda",
+      "region": "EU",
+      "official_domain": "tcd.ie",
+      "status": "pending",
+      "priority_fields": [
+        "cs_software",
+        "core_engineering",
+        "medicine_health",
+        "law_ir_politics",
+        "econ_business_finance",
+        "psychology_cogsci",
+        "humanities_arts_media"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #75): AB içi %100 İngilizce 10 alan, Türk diploması + AP/SAT, Tıp & harç"
+    },
+    {
+      "order": 82,
+      "id": "eu_heidelberg",
+      "name": "Heidelberg University (Universität Heidelberg)",
+      "country": "Almanya",
+      "region": "EU",
+      "official_domain": "uni-heidelberg.de",
+      "status": "pending",
+      "priority_fields": [
+        "medicine_health",
+        "molecular_compbio",
+        "law_ir_politics",
+        "econ_business_finance",
+        "psychology_cogsci",
+        "humanities_arts_media"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #80): BW €1.500/dönem harç, Tıp/Moleküler Biyoloji/Hukuk, C1 Almanca + YKS"
+    },
+    {
+      "order": 83,
+      "id": "eu_fuberlin",
+      "name": "Freie Universität Berlin",
+      "country": "Almanya",
+      "region": "EU",
+      "official_domain": "fu-berlin.de",
+      "status": "pending",
+      "priority_fields": [
+        "law_ir_politics",
+        "humanities_arts_media",
+        "psychology_cogsci",
+        "molecular_compbio",
+        "econ_business_finance",
+        "cs_software"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #88): €0 harç, Hukuk/Siyaset/Beşeri/Biyoinformatik, uni-assist + YKS & C1 Almanca"
+    },
+    {
+      "order": 84,
+      "id": "eu_uppsala",
+      "name": "Uppsala University",
+      "country": "İsveç",
+      "region": "EU",
+      "official_domain": "uu.se",
+      "status": "pending",
+      "priority_fields": [
+        "cs_software",
+        "design_3d_modeling",
+        "econ_business_finance",
+        "law_ir_politics",
+        "molecular_compbio",
+        "humanities_arts_media"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #93): İngilizce lisanslar (Game Design, Energy Transition vb.), UniversityAdmissions"
+    },
+    {
+      "order": 85,
+      "id": "eu_uzh",
+      "name": "University of Zurich (UZH)",
+      "country": "İsviçre",
+      "region": "EU",
+      "official_domain": "uzh.ch",
+      "status": "pending",
+      "priority_fields": [
+        "econ_business_finance",
+        "law_ir_politics",
+        "psychology_cogsci",
+        "molecular_compbio",
+        "cs_software",
+        "medicine_health",
+        "humanities_arts_media"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #100): İsviçre kapsamlı üniversite, Ekonomi/Hukuk/Tıp/CS, Almanca C1 + TR kabul"
+    },
+    {
+      "order": 86,
+      "id": "us_caltech",
+      "name": "California Institute of Technology (Caltech)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "caltech.edu",
+      "status": "pending",
+      "priority_fields": [
+        "cs_software",
+        "core_engineering",
+        "biomedical_bioeng",
+        "molecular_compbio"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #10): REA, SAT/ACT politikası, uluslararası Need-Aware %100 need"
+    },
+    {
+      "order": 87,
+      "id": "us_umich",
+      "name": "University of Michigan–Ann Arbor",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "umich.edu",
+      "status": "pending",
+      "priority_fields": [
+        "cs_software",
+        "core_engineering",
+        "econ_business_finance",
+        "design_3d_modeling",
+        "biomedical_bioeng",
+        "psychology_cogsci",
+        "law_ir_politics",
+        "humanities_arts_media"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #45): Ross, CoE, Taubman Mimarlık, LSA, EA/RD & uluslararası kamu ücreti"
+    },
+    {
+      "order": 88,
+      "id": "us_ucla",
+      "name": "University of California, Los Angeles (UCLA)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "ucla.edu",
+      "status": "pending",
+      "priority_fields": [
+        "cs_software",
+        "core_engineering",
+        "biomedical_bioeng",
+        "molecular_compbio",
+        "econ_business_finance",
+        "psychology_cogsci",
+        "humanities_arts_media",
+        "design_3d_modeling"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #46): UC test-blind politikası, Film/Medya/Samueli Eng./Ekonomi & non-resident ücret"
+    },
+    {
+      "order": 89,
+      "id": "us_ucsd",
+      "name": "University of California, San Diego (UCSD)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "ucsd.edu",
+      "status": "pending",
+      "priority_fields": [
+        "cs_software",
+        "core_engineering",
+        "biomedical_bioeng",
+        "molecular_compbio",
+        "psychology_cogsci",
+        "econ_business_finance"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #66): UC test-blind, Biyomühendislik/Bilişsel Bilim/CS/Jacobs Eng. & ücret"
+    },
+    {
+      "order": 90,
+      "id": "us_utaustin",
+      "name": "University of Texas at Austin",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "utexas.edu",
+      "status": "pending",
+      "priority_fields": [
+        "cs_software",
+        "core_engineering",
+        "econ_business_finance",
+        "design_3d_modeling",
+        "biomedical_bioeng",
+        "humanities_arts_media"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #68): McCombs, Cockrell Eng., CS, SAT/ACT zorunlu & uluslararası ücret/burs"
+    },
+    {
+      "order": 91,
+      "id": "us_uiuc",
+      "name": "University of Illinois Urbana-Champaign (UIUC)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "illinois.edu",
+      "status": "pending",
+      "priority_fields": [
+        "cs_software",
+        "core_engineering",
+        "econ_business_finance",
+        "biomedical_bioeng",
+        "design_3d_modeling",
+        "psychology_cogsci"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #70): Grainger Eng. (CS + CS+X), Gies Business, EA/RD & uluslararası ücret"
+    },
+    {
+      "order": 92,
+      "id": "us_uw",
+      "name": "University of Washington (Seattle)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "washington.edu",
+      "status": "pending",
+      "priority_fields": [
+        "cs_software",
+        "core_engineering",
+        "biomedical_bioeng",
+        "molecular_compbio",
+        "econ_business_finance",
+        "design_3d_modeling"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #81): Paul G. Allen CS (Direct to Major), Foster Business, Bioengineering & ücret"
+    },
+    {
+      "order": 93,
+      "id": "us_pennstate",
+      "name": "Pennsylvania State University (University Park)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "psu.edu",
+      "status": "pending",
+      "priority_fields": [
+        "core_engineering",
+        "cs_software",
+        "econ_business_finance",
+        "design_3d_modeling",
+        "biomedical_bioeng",
+        "psychology_cogsci"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #82): Smeal Business, Mühendislik, Mimarlık, EA/Rolling & uluslararası ücret"
+    },
+    {
+      "order": 94,
+      "id": "us_bu",
+      "name": "Boston University",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "bu.edu",
+      "status": "pending",
+      "priority_fields": [
+        "econ_business_finance",
+        "humanities_arts_media",
+        "biomedical_bioeng",
+        "cs_software",
+        "core_engineering",
+        "law_ir_politics",
+        "psychology_cogsci"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #88): Questrom, COM İletişim, BME, ED1/ED2/RD & Trustee/Presidential bursları"
+    },
+    {
+      "order": 95,
+      "id": "us_purdue",
+      "name": "Purdue University (West Lafayette)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "purdue.edu",
+      "status": "pending",
+      "priority_fields": [
+        "core_engineering",
+        "cs_software",
+        "biomedical_bioeng",
+        "design_3d_modeling",
+        "econ_business_finance"
+      ],
+      "verified_date": null,
+      "notes": "Faz 2 (QS 2026 #88): First-Year Engineering/Havacılık/CS, SAT/ACT zorunlu, EA & görece düşük ABD ücreti"
     }
   ],
-  "phase": "Faz 2 — 70 Üniversite (10 Eşit Alan)",
+  "phase": "Faz 2 — 95 Üniversite (Tam QS 2026 İlk 100 UK/Avrupa/ABD + 10 Eşit Alan)",
   "last_updated": "2026-12-21"
 }

@@ -1,0 +1,766 @@
+{
+  "id": "uk_bristol",
+  "university_name": "University of Bristol",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "bristol.ac.uk",
+  "academic_year_checked": "2027 girişi (2026-12-21 tarihinde resmi sitede yayımlı döngü; tüm kurs ücretleri 'Year 1 fee 2027/28' etiketiyle yayımlı, UCAS eşit değerlendirme son tarihi 13 Ocak 2027 18:00)",
+  "qs_2026_overall": "#51 (QS World University Rankings 2026; İngiltere #8) - ikincil kaynaklardan; Bristol'in kendi resmi bülteni bu turda bulunamadı (UNVERIFIED). Bristol resmi lisans sayfası '8th best university in the UK (QS World University Rankings 2027)' yazıyor",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026: Bristol'in 43 dersi dünya ilk 20'de (ikincil kaynak; resmi Bristol bülteni açılamadı - UNVERIFIED). Mühendislik/CS alanına özel sıra bu turda teyit edilmedi",
+  "programs": [
+    {
+      "field_category": "cs_software",
+      "name": "BSc Computer Science",
+      "ucas_or_program_code": "G400",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*; bağlamsal teklif AAB (Mathematics A)",
+        "IB: 38 puan, HL 18 toplam (Mathematics şartı dahil)",
+        "GCSE profile şartı (numaralandırma gereksinimi) mevcut",
+        "İngilizce yeterliliği: Profile E (IELTS 6.5 genel, en düşük 6.0)",
+        "İçerik: high-performance computing, machine learning, cryptography, AI, algoritmalar; Windows/Linux/GPU laboratuvarları + makerspace (dijital fabrikasyon, elektronik, ürün tasarımı)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc Computer Science with Artificial Intelligence",
+      "ucas_or_program_code": "G405",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*; bağlamsal teklif AAB (Mathematics A)",
+        "IB: 38 puan",
+        "İngilizce yeterliliği: Profile E (IELTS 6.5/6.0)",
+        "MEng varyantı G406 ve Study Abroad varyantları da mevcut",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science-with-artificial-intelligence/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "MEng Computer Science",
+      "ucas_or_program_code": "G403",
+      "degree_type": "MEng",
+      "duration_years": 4,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*; bağlamsal teklif AAB (Mathematics A)",
+        "İngilizce yeterliliği: Profile E",
+        "Varyantlar: MEng CS with AI (G406), with Innovation (G404), with Study Abroad; ortak derece MEng/BSc Mathematics and Computer Science (GG1K/GG14)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science/"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BEng Artificial Intelligence (Engineering Mathematics)",
+      "ucas_or_program_code": "G164",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics dahil; bağlamsal teklif AAB (Mathematics A)",
+        "İngilizce yeterliliği: Profile E",
+        "Engineering Mathematics bölümü içinde AI uygulaması (robotik, finans, üretim, sağlık uygulamaları); MEng Engineering Mathematics (G161) yükseltilmiş yolu",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/artificial-intelligence/beng-artificial-intelligence/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Mechanical Engineering",
+      "ucas_or_program_code": "H305",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics ve şunlardan biri (her sırayla) A*: Further Mathematics, Physics, Chemistry, Biology, Computer Science; bağlamsal teklif AAB (AA)",
+        "Yoğun başvuru durumunda üçünü üst listeden alan adaylara öncelik verilebilir (Mathematics dahil)",
+        "İngilizce yeterliliği: Profile E",
+        "Aerospace/Civil/Mechanical/Mechanical-Electrical/Design Engineering ortak teknik ilk yıl; MEng H300 ve Year in Industry varyantı",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/beng-mechanical-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Aerospace Engineering",
+      "ucas_or_program_code": "H405",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics + (FM/Physics/Chemistry/Biology/CS'den biri) A*; bağlamsal teklif AAB",
+        "İngilizce yeterliliği: Profile E",
+        "MEng H410, Study Abroad ve Year in Industry varyantları; ortak mühendislik ilk yılı",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/beng-aerospace-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Civil Engineering",
+      "ucas_or_program_code": "H205",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics + fen-ilgili dersten A* (Biology, Chemistry, Computer Science, Further Mathematics, Geography, Geology, Physics, Electronics, Design & Technology (PD/DE)); bağlamsal teklif AAB",
+        "İngilizce yeterliliği: Profile E",
+        "MEng H200; Avrupa'nın en gelişmiş deprem sarsma masalarından biri; ortak mühendislik ilk yılı",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/beng-civil-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Electrical and Electronic Engineering",
+      "ucas_or_program_code": "H600",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Mathematics dahil; bağlamsal teklif ABB (Mathematics A)",
+        "IB: 36 puan, HL Mathematics (AA veya AI) 6",
+        "İngilizce yeterliliği: Profile E",
+        "MEng H606; ortak BEng Mechanical and Electrical Engineering (H361 / MEng H360) programı da var",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-electrical-and-electronic-engineering/"
+    },
+    {
+      "field_category": "core_engineering",
+      "name": "BEng Engineering Mathematics",
+      "ucas_or_program_code": "G162",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Mathematics dahil VEYA A*AB, Mathematics'ten A; bağlamsal teklif ABB (Mathematics A)",
+        "İngilizce yeterliliği: Profile E",
+        "MEng G161; robotik/AI/finansal matematik uygulamaları; BEng AI (G164) bu bölümde",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/beng-engineering-mathematics/"
+    },
+    {
+      "field_category": "design_3d_modeling",
+      "name": "BEng Design Engineering",
+      "ucas_or_program_code": "H105",
+      "degree_type": "BEng",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics ve STEM-ilgili dersten (her sırayla) A*A; STEM dersleri: Chemistry, Physics, Further Mathematics, Biology, Computer Science, Electronics, Design & Technology (Product Design veya Design Engineering); bağlamsal teklif AAB (AA)",
+        "İngilizce yeterliliği: Profile E",
+        "Ürün/endüstriyel tasarım odaklı mühendislik derecesi; makerspace'te dijital fabrikasyon ve ürün tasarımı; ortak mühendislik ilk yılı; MEng H100 ve Year in Industry varyantı",
+        "Portfolyo şartı yok; mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/beng-design-engineering/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Biochemistry",
+      "ucas_or_program_code": "C700",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Chemistry ve başka bir çekirdek fen/matematik dersi (Biology, Further Mathematics, Human Biology, Mathematics, Physics); bağlamsal teklif ABB (Chemistry A + diğer B)",
+        "İngilizce yeterliliği: Profile E",
+        "Varyantlar: with Medical Biochemistry (C720), with Molecular Biology and Biotechnology (C790), with Study in Industry (C701), MSci varyantları",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Biomedical Sciences",
+      "ucas_or_program_code": "B900",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Chemistry + başka çekirdek fen/matematik dersi; bağlamsal teklif ABB (Chemistry B + diğeri B)",
+        "İngilizce yeterliliği: Profile E",
+        "Araştırma odaklı biyomedikal bilimler; with Study in Industry varyantı (B901)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/biomedical-sciences/bsc-biomedical-sciences/"
+    },
+    {
+      "field_category": "molecular_compbio",
+      "name": "BSc Cellular and Molecular Medicine",
+      "ucas_or_program_code": "B130",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAB, Chemistry + başka çekirdek fen/matematik dersi (6,5 HL IB eşdeğeri); bağlamsal teklif BBB",
+        "İngilizce yeterliliği: Profile E",
+        "Aynı bölümde: Cancer Biology and Immunology (B131), Medical Microbiology (C521), Virology and Immunology (C540) ve MSci varyantları",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cellular-and-molecular-medicine/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "MB ChB Medicine",
+      "ucas_or_program_code": "A100",
+      "degree_type": "MB ChB",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Chemistry + Biology/Physics/Mathematics/Further Mathematics'ten biri; bağlamsal teklif ABB (Chemistry A + diğeri B)",
+        "IB: 36 puan, HL 18; HL Chemistry 6 + HL Biology/Physics/Mathematics 6",
+        "UCAT ZORUNLU: alt testlerin toplamı (Situational Judgement hariç); 2026 girişi mülakat eşiği: Home 2240 / Overseas 2270 (her yıl değişir)",
+        "Mülakat: başvurudan sonraki Kasım-Nisan arası ulaşılabilir olmak zorunlu; GMC akreditasyonlu; klinik yerleşimler ve genel muayenehane eğitimi",
+        "GCSE: literacy şartı (GCSE English 4/C veya eşdeğeri)",
+        "İngilizce yeterliliği: Profile A (IELTS 7.5 genel, tüm beceriler 7.0)",
+        "UCAS son tarihi: 15 Ekim 2026; UCAS 5 tercihten en fazla 4'ü tıp için",
+        "Work experience şart değil ama teşvik ediliyor"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/medicine/mb-chb-medicine/"
+    },
+    {
+      "field_category": "medicine_health",
+      "name": "BDS Dentistry",
+      "ucas_or_program_code": "A206",
+      "degree_type": "BDS",
+      "duration_years": 5,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Chemistry + Biology/Physics/Mathematics/Further Mathematics'ten biri; bağlamsal teklif ABB",
+        "IB: 36 puan, HL 18; HL Chemistry 6 + HL Biology/Physics/Mathematics 6",
+        "UCAT ZORUNLU; 2026 girişi mülakat eşiği: Home 2340 / Overseas 1970 (yıl değişkendir)",
+        "Mülakat Kasım-Nisan; DBS (suç kaydı) kontrolü; GDC akreditasyonu",
+        "GCSE: literacy şartı (English 4/C)",
+        "İngilizce yeterliliği: Profile A (IELTS 7.5/7.0)",
+        "UCAS son tarihi: 15 Ekim 2026; Gateway to Medicine (A108) / Gateway to Dentistry (A208) genişletilmiş yollar ayrı",
+        "Work experience şart değil ama teşvik ediliyor"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/dentistry/bds-dentistry/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics",
+      "ucas_or_program_code": "L100",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics dahil; bağlamsal teklif AAB (Mathematics A)",
+        "IB: 38 puan, HL 18; HL Mathematics (AA veya AI) 6 veya SL Mathematics AA 7",
+        "GCSE higher numeracy şartı (GCSE Maths 6/B veya eşdeğeri)",
+        "İngilizce yeterliliği: Profile G (IELTS 6.5 genel; Reading ve Listening 7.0; diğer beceriler min 6.0)",
+        "Zorunlu birimler: makro, mikro, matematik, istatistik, ekonometri; BA Economics (L150 - Maths şartsız AAB) alternatif",
+        "Mülakat ve giriş sınavı yok (TMUA istenmiyor)"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics and Econometrics",
+      "ucas_or_program_code": "L140",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics dahil; bağlamsal teklif AAB",
+        "İngilizce yeterliliği: Profile G",
+        "Ekonometri ağırlıklı; Study Abroad varyantı (L142); Economics and Mathematics (LG11) ortak derecesi de var",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-econometrics/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics and Data Science",
+      "ucas_or_program_code": "L1G1",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA; bağlamsal teklif AAB",
+        "İngilizce yeterliliği: Profile G",
+        "Zorunlu: coding for economics and data analysis, machine learning, ekonometri, matematik, mikro/makro",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-data-science/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics and Politics",
+      "ucas_or_program_code": "LL12",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Mathematics + essay temelli bir ders (Economics, History, English, Government and Politics, Philosophy vb. listeden); bağlamsal teklif ABB",
+        "İngilizce yeterliliği: Profile G",
+        "Study Abroad varyantı LL14; Political Economy içerikleri",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-politics/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Accounting and Finance",
+      "ucas_or_program_code": "NN43",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA; bağlamsal teklif ABB",
+        "İngilizce yeterliliği: Profile G",
+        "Temple Quarter kampüsü; Professional Placement ve Study Abroad varyantları; Economics and Accounting (LN14) ve Economics and Finance (LN13) ortak dereceleri de mevcut",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-finance/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Finance",
+      "ucas_or_program_code": "N300",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA; bağlamsal teklif ABB",
+        "İngilizce yeterliliği: Profile G",
+        "1. yıl teknik olmayan finans + kantitatif eğitim; kripto, FinTech, Big Data modülleri; MSci Finance with Innovation (N305) yükseltilmiş yolu",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-finance/"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Business and Management",
+      "ucas_or_program_code": "N200",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA; bağlamsal teklif ABB",
+        "GCSE higher numeracy şartı (Maths 6/B)",
+        "İngilizce yeterliliği: Profile G",
+        "Temple Quarter kampüsü; Business Analytics (N100), International Business Management ve Study Abroad varyantları",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-and-management/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "LLB Law",
+      "ucas_or_program_code": "M100",
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA veya A*A*B; bağlamsal teklif AAB",
+        "IB: 38 puan, HL 18",
+        "LNAT ZORUNLU (Law National Aptitude Test); LNAT kuralları Bristol için özel: kayıt, test rezervasyonu, UCAS gönderimi ve sınavın TAMAMI 13 Ocak 2027'ye kadar yapılmış olmalı",
+        "İngilizce yeterliliği: Profile B (IELTS 7.0 genel; Writing 7.0, diğer beceriler 6.5)",
+        "Wills Memorial Building'deki geleneksel hukuk kütüphanesi ve mahkeme simülasyonu",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BSc Politics and International Relations",
+      "ucas_or_program_code": "L200",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, essay temelli bir ders dahil (listeden: Economics, History, English, Government and Politics, Philosophy, Sociology vb.); bağlamsal teklif ABB",
+        "İngilizce yeterliliği: Profile C (IELTS 6.5, tüm beceriler 6.5)",
+        "Study Abroad varyantı L201; Politics and Sociology (LL23), Social Policy and Politics (LL42) ortak dereceleri",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/bsc-politics-and-international-relations/"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BA Politics, Philosophy and Economics (PPE)",
+      "ucas_or_program_code": "VL20",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, essay temelli bir ders dahil; bağlamsal teklif ABB",
+        "Mathematics A-level şartı YOK (ekonomi bileşeni başlangıç düzeyinde matematik içerir)",
+        "İngilizce yeterliliği: Profile B (IELTS 7.0; Writing 7.0, diğerleri 6.5)",
+        "Bristol PPE'nin ana kodu VL20 (Philosophy bölümü çatısı altında); Politics and Philosophy (VL52), Philosophy and Economics (VL51) ortak dereceleri de var",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/ba-politics-philosophy-and-economics/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "BSc Psychology",
+      "ucas_or_program_code": "C801",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, fen-ilgili dersten A (Biology, Chemistry, Computer Science, Further Mathematics, Geography, Mathematics, Physics, Psychology, Statistics); bağlamsal teklif AAB",
+        "GCSE higher numeracy şartı (GCSE Maths 6/B veya eşdeğeri)",
+        "İngilizce yeterliliği: Profile B (IELTS 7.0; Writing 7.0, diğerleri 6.5)",
+        "MSci Psychology and Neuroscience (CB81) ve MSci Psychology with Innovation yükseltilmiş yolları",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/psychology/bsc-psychology/"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "BSc Neuroscience",
+      "ucas_or_program_code": "B140",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, iki çekirdek fen/matematik dersi (Psychology, Biology/Human Biology, Chemistry, Physics, Mathematics/Further Mathematics); bağlamsal teklif ABB (AB)",
+        "İngilizce yeterliliği: Profile E",
+        "Merkezi sinir sistemi nörofizyolojisi, ilaç farmakolojisi; with Study in Industry (B141) ve MSci varyantları",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/bsc-neuroscience/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA English",
+      "ucas_or_program_code": "Q300",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAB; bağlamsal teklif BBB; BTEC DDD kabul",
+        "IB: 34 puan, HL 17",
+        "İngilizce yeterliliği: Profile A - Bristol'in EN YÜKSEK dil şartı (IELTS 7.5 genel, tüm beceriler 7.0)",
+        "Yaratıcı yazma ve disiplinler arası seçmeler; Study Abroad (Q301) ve joint honours varyantları (English and History QV31, English and Philosophy QV35, Film and English 6T3X)",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA History",
+      "ucas_or_program_code": "V100",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA; bağlamsal teklif ABB",
+        "IB: 36 puan, HL 18",
+        "İngilizce yeterliliği: Profile B (IELTS 7.0; Writing 7.0)",
+        "Ortaçağdan günümüze + yeni sosyal/kültürel/politik/çevresel tarihler; Study Abroad V102; History of Art ayrı alan",
+        "Mülakat ve giriş sınavı yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/history/ba-history/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Film and Television",
+      "ucas_or_program_code": "4M5N",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAB; bağlamsal teklif BBB; BTEC DDD",
+        "IB: 34 puan",
+        "İngilizce yeterliliği: Profile B",
+        "Bristol UNESCO City of Film (2017'den beri); kritik + pratik yaklaşım (sinematografi, senaryo yazımı, kısa film üretimi); son yılda yerleşim veya endüstri projesi",
+        "Portfolyo şartı resmi sayfada belirtilmemiş (UNVERIFIED); mülakat yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/film-television/ba-film-and-television/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Music",
+      "ucas_or_program_code": "W300",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAB; bağlamsal teklif BBB",
+        "İngilizce yeterliliği: Profile B",
+        "Müzik tarihi, akustik ve elektroakustik kompozisyon, performans, kayıt/produksiyon; bire bir profesyonel çalgı eğitimi ve yıl sonu resitali",
+        "Girişte sınav/audition şartı resmi sayfada yazmıyor (UNVERIFIED); part-time seçeneği var (6 yıl)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/music/ba-music/"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Theatre and Performance Studies",
+      "ucas_or_program_code": "2Q3W",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAB (Ba Film and Television ile aynı bant - ayrı sayfa bu turda açılmadı, UNVERIFIED); bağlamsal teklif BBB",
+        "İngilizce yeterliliği: Profile B (bant kardeş kurslardan)",
+        "Theatre and English (4CC8), Theatre and Film (4KDU), Theatre and Modern Languages (WR40) varyantları",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "true (koşullu) - Bristol Türkiye sayfası 'Anadolu Lisesi Diplomasi' ve 'Fen Lisesi Diplomasi' ile DOĞRUDAN GİRİŞİ değerlendiriyor: 11-12. sınıf ortalaması %74-%90 arası (kursun A-level eşdeğerine göre); Ön-Lisans Diplomasi GPA 3.1-3.5",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_below_threshold - ortalama eşikleri karşılanamazsa Bristol International Foundation Programme (IFP) rotası; IFP için Türkiye'de Lise Diplomasi ~%70 genel ortalama (tıp/diş IFP'sinde ilgili fen derslerinde ~%70) (Arama özetinden; IFP sayfası bu turda ayrıca açılmadı - UNVERIFIED)",
+    "minimum_gpa_percent": "%74-%90 (11-12. sınıf ortalaması; hangi ortalamanın hangi A-level teklifine karşılık geldiği kursa göre değişiyor ve resmi eşleştirme tablosu yayımlanmamış)",
+    "details": "Türkiye ülke sayfası yalnızca üç nitelik listeliyor: Anadolu Lisesi Diplomasi (%74-90, 11+12 ortalaması), Fen Lisesi Diplomasi (%74-90) ve Ön-Lisans Diplomasi (GPA 3.1-3.5). Devlet Lisesi / Kız-Erkek Lisesi ve diğer lise türleri sayfada YOK - bu tür diplomaların değerlendirilip değerlendirilmeyeceği UNVERIFIED. İngilizce eğitim veren özel liselerin diplomasına özel bir satır da yok. 'Bu nitelik bir teklif garantisi değildir' uyarısı sayfada mevcut; rekabet yoğun. UCAS kurum kodu BRISL B78. Bristol, İngiltere'nin Türk lise diplomasını bu kadar geniş kabul eden az sayıdaki yüksek seçici üniversitesinden biri (LSE ve Oxford Türk diplomasını hiç kabul etmiyor)."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_optional - Türk Anadolu/Fen Lisesi diploması %74+ ortalamayla AP'sİZ doğrudan giriş için değerlendiriliyor. AP, Bristol'in 'ABD yükseköğrenim rotası'nda nitelik olarak kabul ediliyor: US High School Diploma (min GPA 3.2; rekabetçi kurslarda 3.4) + onaylı listeden 3 ek nitelik (AP ≥4, SAT EBRW ≥650, ACT ≥28, Honors, Dual enrollment, IB HL, A-level kombinasyonları). Türk diploması + AP kombinasyonu için ayrı tanımlı bir tablo yok (UNVERIFIED)",
+    "min_ap_count": "Sabit AP adedi yayımlanmamış; ABD rotasında lise diploması + 'üç ek nitelik' kuralı geçerli ve AP Testler 'en az 4 (çoğunlukla 5)' skorla ek nitelik sayılıyor. ABD associate degree rotasında A-level eşdeğeri GPA tablosu: A*A*A→3.5, A*AA→3.4, AAA→3.3, AAB→3.2, ABB→3.0",
+    "min_ap_scores": "AP 4+ (çoğunlukla 5 bekleniyor). Kursun matematik şartı varsa AP Calculus BC 5 zorunlu; fizik için AP Physics 1, AP Physics 2 veya her iki AP Physics C kabul",
+    "ap_calc_ab_accepted": false,
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "ABD rotasında Mathematics şartı için AP Calculus BC 5 zorunlu ('Any course asking for maths must have specifically AP Calculus BC at grade 5'); Türk lise rotasında şart yok"
+      ],
+      "core_engineering": [
+        "ABD rotasında Calculus BC 5; fizik şartı AP Physics 1/2 veya Physics C ikilisiyle karşılanabiliyor",
+        "Mechanical/Aerospace/Civil A*AA+şartları için lise fen/matematik notları üzerinden değerlendirme (Türk rotası)"
+      ],
+      "design_3d_modeling": [
+        "Design Engineering Mathematics+STEM şartı; ABD rotasında Calculus BC 5 + STEM AP'si; Türk rotasında 11-12 ortalaması"
+      ],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [
+        "Chemistry + ikinci fen şartı: ABD rotasında hangi fen AP'lerinin (Biology/Chemistry) sayılacağı resmi sayfada ayrıca listelenmemiş (UNVERIFIED); Calculus BC kuralı matematik şartlı kurslarda geçerli"
+      ],
+      "medicine_health": [
+        "UCAT zorunlu (AP ile ilişkisi yok); Chemistry+ikinci fen şartının AP karşılığı UNVERIFIED"
+      ],
+      "econ_business_finance": [
+        "ABD rotasında Calculus BC 5 (Mathematics şartlı Economics kurslarında); Türk rotasında Maths şartı lise Matematik notuyla değerlendirilir"
+      ],
+      "law_ir_politics": [
+        "Ders bazlı AP şartı yok; essay-based subject şartı A-level konsepti, AP başvurularında eşdeğer değerlendirme UNVERIFIED"
+      ],
+      "psychology_cogsci": [
+        "fen-ilgili ders şartı: AP Biology/Chemistry/Physics/Calculus/Statistics beklenen adaylar; resmi AP eşdeğerlik listesi yok (UNVERIFIED)"
+      ],
+      "humanities_arts_media": [
+        "Ders bazlı AP şartı yayımlanmamış"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research kuralı Bristol'in resmi sayfalarında açıkça yazmıyor (UNVERIFIED) - çekirdek niteliğe sayılma ihtimali belirsiz, güvenilmemeli",
+      "AP Calculus AB: matematik şartlı hiçbir kursta kabul edilmiyor (yalnız BC 5)"
+    ],
+    "ap_seminar_research_counted": "UNVERIFIED - Bristol ABD sayfasında AP Seminar/Research için açık kural yok",
+    "ap_credit_exemption_note": "UNVERIFIED - Bristol'in AP ile 1. sınıf ders muafiyeti/kredi tablosu bu turda bulunamadı. AP skorları College Board kodu 5371 ile gönderiliyor (ABD sayfası)."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "ABD yükseköğrenim rotasında SAT (Evidence-Based Reading and Writing ≥650) veya ACT (≥28), AP'nin alternatifi olarak 'ek nitelik' sayılıyor; Türk lise diploması rotasında SAT/ACT şart değil. İngilizce yeterliliği için SAT/ACT alternatifleri profil bazında kabul: Profile G SAT Reading 33 + Writing 33; Profile B SAT R33/W35 veya ACT 28 English + 7 Writing; Profile C SAT R33/W32, ACT 23 English + 6 Writing (AP English 3/4 ile birlikte).",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "UCAT (University Clinical Aptitude Test) - Medicine A100 ve Dentistry A206",
+        "modules_or_topics": "Dört çoktan seçmeli alt test (Verbal Reasoning, Decision Making, Quantitative Reasoning, Situational Judgement); Bristol değerlendirmede SJT HARİÇ alt testlerin toplam skorunu kullanıyor",
+        "test_dates": "2026 döngüsü: kayıt ve burs başvuruları 20 Mayıs 2026 14:00; rezervasyon 23 Haziran 2026 14:00; testler 13 Temmuz - 24 Eylül 2026; son kayıt/rezervasyon 16 Eylül 2026 15:00; erişim düzenlemeleri 10 Eylül 15:00; sonuçlar Kasım başında üniversitelere iletiliyor",
+        "applies_to_programs": "MB ChB Medicine (A100): 2026 girişi mülakat eşiği Home 2240 / Overseas 2270. BDS Dentistry (A206): Home 2340 / Overseas 1970. Eşikler her yıl değişiyor (2027 döngüsü için güncellenecek)"
+      },
+      {
+        "exam_name": "LNAT (Law National Aptitude Test) - LLB Law M100",
+        "modules_or_topics": "Çoktan seçmeli + essay; Bristol değerlendirme ağırlığı resmi sayfada ayrıca açıklanmıyor",
+        "test_dates": "Bristol özel kuralı (lnat.ac.uk): kayıt, test rezervasyonu, UCAS gönderimi ve sınav - HEPSİ 13 Ocak 2027'ye kadar; test merkezi boş kalmaması için erken rezervasyon öneriliyor; LNAT bir döngüde tek deneme",
+        "applies_to_programs": "Zorunlu: LLB Law (M100) tüm başvuranlar"
+      }
+    ],
+    "interview_required": "Yalnız Tıp ve Diş: mülakat zorunlu, adaylar başvurudan sonraki Kasım-Nisan döneminde mülakata ulaşılabilir olmalı. Diğer tüm programlarda mülakat yok."
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Bristol 'profil' sistemi kullanıyor (bu dosyadaki kurslar): Profile A (BA English, MB ChB, BDS): IELTS 7.5 genel + tüm beceriler 7.0; TOEFL (20 Oca 2026'ya kadar) 103 (R24 L22 S25 W24), (21 Oca 2026 sonrası yeni ölçek) 5.5 genel/5 her beceri; PTE 78/71; Cambridge C1/C2 184 her beceri. Profile B (LLB, Psychology, History, Music, Film and TV, PPE): IELTS 7.0 genel + Writing 7.0 + diğerleri 6.5; TOEFL (eski) 95 (UG W24; R22 L21 S23), (yeni) 5 genel/5 W/4.5 diğer; PTE 71 (W71, diğer 67); Cambridge C1 Grade C veya B2 184 W/176 diğer. Profile C (Politics and IR): IELTS 6.5 + tüm beceriler 6.5; TOEFL (eski) 88 (R22 L21 S23 W22), (yeni) 4.5/4.5; PTE 67/67; AP English 4, SAT R33/W32, ACT 23E+6W kabul. Profile E (CS, tüm mühendislik, Biochemistry, Biomedical Sciences, Cellular and Molecular Medicine, Neuroscience): IELTS 6.5 genel, en düşük 6.0; TOEFL (eski) 88 (R20 L19 S22 W22), (yeni) 4.5/4.5; PTE 67 (min 64); Cambridge C1 Grade B veya C+168. Profile G (Economics kursları, Accounting and Finance, Finance, Business and Management): IELTS 6.5 genel + Reading 7.0 + Listening 7.0 + diğer min 6.0; TOEFL (eski) 88 (R24 L22 S22 W22), (yeni ölçek) 5 R&L / 4.5 S&W; PTE 67 (R&L 71, diğer 64); AP English Language/Literature and Composition 3, SAT R33/W33, ACT 23E+7W kabul. Tüm profillerde tek oturum kuralı; testler kurs başlangıcından itibaren 2 yıl içinde; okul nitelikleri 7 yıl geçerli",
+    "rc_english_medium_waiver_accepted": "KISMEN - Bristol'in profil sayfaları 'English Medium of Instruction' mektubu ve 'son 4 yılı İngilizce tamamlanan lise eğitimi' (7 yıl geçerlilik) rotaları tanımlıyor; ancak bu rotaların hangi ülkelere uygulandığı (Türkiye dahil mi) profil sayfalarında açıkça listelenmemiş (UNVERIFIED). Majority English-speaking ülke vatandaşları genel muafiyet. Sertifika (IELTS) güvenli yol.",
+    "local_language_requirement": null,
+    "notes": "Duolingo English Test hiçbir profilde kabul edilmiyor. IGCSE English as a Second Language Profile A'da kabul edilmiyor. IB English A Literature SL/HL 6; A-level English C gibi okul nitelikleri de kabul listelerinde."
+  },
+  "application_process": {
+    "portal": "UCAS (kurum kodu BRISL B78); AP/SAT skorları College Board kodu 5371 ile gönderilir",
+    "deadlines": [
+      { "round": "UCAS eşit değerlendirme son tarihi", "date": "13 Ocak 2027, 18:00 (UK)", "note": "Çoğu kurs için (ucas.com resmi)" },
+      { "round": "Tıp ve Diş UCAS son tarihi", "date": "15 Ekim 2026, 18:00", "note": "MB ChB A100 ve BDS A206; 5 tercihten en fazla 4'ü tıp/diş olabilir; aynı tarihte Oxford/Cambridge son tarihi" },
+      { "round": "UCAT", "date": "Kayıt 20 Mayıs 2026; testler 13 Temmuz - 24 Eylül 2026", "note": "Başvurudan ÖNCE alınmalı; son rezervasyon 16 Eylül 15:00" },
+      { "round": "LNAT (Bristol kuralı)", "date": "13 Ocak 2027'ye kadar kayıt + rezervasyon + UCAS + sınav", "note": "Yalnız LLB; her şey tek tarihe kadar bitmiş olmalı" },
+      { "round": "Think Big başvuru (tek tur)", "date": "19 Mart 2027, 13:00 UK", "note": "Sonuçlar Mayıs 2027 sonu; Eylül 2027 başlangıçlı uygun kurslara kabul öncesi de başvurulabilir" },
+      { "round": "Tıp/Diş mülakatları", "date": "Kasım 2026 - Nisan 2027", "note": "Bu aralıkta ulaşılabilir olmak zorunlu" }
+    ],
+    "reference_letters_count": "1 akademik referans (UCAS standardı)",
+    "essays_or_personal_statement": "UCAS kişisel ifadesi; Bristol ayrı essay/ek form istemiyor (kurs sayfalarında ek essay yok)",
+    "portfolio_or_maker_supplement": "Kurs sayfalarında portfolyo veya maker supplement şartı görünmüyor; Film/Television ve Music'te pratik yetenek önemli ancak zorunlu portfolyo/audition şartı bu turda resmi olarak teyit edilmedi (UNVERIFIED)",
+    "required_documents_checklist": [
+      "UCAS başvurusu (B78) - tıp/diş için 15 Ekim 2026, diğerleri için 13 Ocak 2027",
+      "Anadolu/Fen Lisesi Diplomasi (11-12. sınıf ortalaması %74-90 arası hedef) veya AP/SAT/ACT tabanlı ABD rotası belgeleri",
+      "UCAT sonucu (tıp/diş; testler 13 Temmuz-24 Eylül 2026)",
+      "LNAT (yalnız LLB; her şey 13 Ocak 2027'ye kadar)",
+      "İngilizce yeterliliği (kursun profil seviyesine göre IELTS/PTE/TOEFL veya kabul edilen alternatif)",
+      "GCSE profile eşdeğerleri (numeracy şartı olan kurslarda matematik kanıtı)",
+      "Think Big burs başvurusu (19 Mart 2027 13:00)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/28 1. yıl ücretleri kursa göre: £26,500 - LLB Law (M100), BSc Politics and International Relations (L200); £29,300 - BA English, BA History, BSc Economics (tüm varyantlar), BSc Accounting and Finance, BSc Finance, BSc Business and Management, BA PPE; £32,500 - BEng Civil, BEng Design Engineering, BA Film and Television, BA Music; £33,600 - BEng Mechanical, BEng Electrical and Electronic; £34,700 - BSc/MEng Computer Science, BEng AI, BEng Aerospace, BEng Engineering Mathematics, BSc Biochemistry, BSc Biomedical Sciences, BSc Cellular and Molecular Medicine, BSc Neuroscience, BSc Psychology; £47,600 - MB ChB Medicine; £51,600 - BDS Dentistry (tümü resmi kurs sayfalarından 'Year 1 fee 2027/28')",
+    "annual_tuition_eu": "Home ücreti £10,050/yıl (UK hükümeti tavanı); AB vatandaşları Brexit sonrası genellikle overseas ücret statüsünde",
+    "estimated_annual_living_cost": "Bristol'in resmi vize para sayfası: £1,203/ay (kursun en fazla 9 ayı) = 9 ay için £10,827; özel konutta paylaşımlı oda £600-£900+/ay (Bristol konut sayfası); üniversite konaklama ödemelerinden vize kanıtında indirim yapılabiliyor (sayfada £1,529 ve £1,570 iki farklı tavan yazıyor - tutarsızlık gaps'te)",
+    "visa_blocked_account_or_proof": "£1,203/ay × 9 ay £10,827 + CAS'ta yazan 1 yıl harç; para 28 gün üst üste hesapta olmalı (gov.uk genel kuralı); Bristol sayfası CAS'ta ödenmiş harç ve üniversite konaklama ödemelerinin indirilebileceğini belirtiyor",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Think Big Undergraduate Scholarships",
+        "coverage": "Öğrenim ücreti indirimi; önceki döngülerde yıllık £6,500 veya £13,000 (4 yıla kadar yenilenebilir - toplam £52,000'a kadar); 2027 sayfasında tutarlar ayrıca listelenmemiş (UNVERIFIED)",
+        "criteria": "Overseas ücret statüsünde olmak; Eylül 2027'de uygun (yüz yüze, 4 yıla kadar) lisans kursuna başvurmuş olmak (teklif şart değil); uzaktan/online/part-time hariç; tek başvuru Think Big + GREAT Scholarships + M S Siriwardena + Michael Wong Pakshong ödüllerini birlikte kapsıyor",
+        "deadline": "19 Mart 2027, 13:00 UK (tek tur); sonuçlar Mayıs 2027 sonu"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "BSc Computer Science (G400; A*AA Maths A*), CS with AI (G405), MEng CS (G403), BEng Artificial Intelligence (G164) + BSc/MEng Mathematics and Computer Science (GG14/GG1K). Maker space (dijital fabrikasyon, elektronik, ürün tasarımı), GPU laboratuvarları. İngilizce profili düşük (E: 6.5/6.0).",
+    "core_engineering": "Ortak teknik ilk yıllı 5 dal: Mechanical (H305/H300), Aerospace (H405/H410), Civil (H205/H200), Electrical and Electronic (H600/H606) + Mechanical and Electrical (H361/H360). Mühendislik matematiği ayrı güçlü bölüm (G162/G161). Mechanical/Aero/Civil A*AA (Maths+ikinci dersten A*) - Bristol'in en yüksek mühendislik şartı; EEE AAA.",
+    "design_3d_modeling": "BEng/MEng Design Engineering (H105/H100): ürün/industrial design odaklı mühendislik derecesi; Mathematics+STEM A*A şartı; portfolyo istenmiyor; makerspace'te dijital fabrikasyon ve ürün tasarımı. Bristol'de mimarlık lisansı yok.",
+    "biomedical_bioeng": null,
+    "molecular_compbio": "FENS biyobilim ağırlıklı: Biochemistry (C700 + Medical Bio C720 + MolBio&Biotech C790 + MSci), Biomedical Sciences (B900), Cellular and Molecular Medicine (B130; en düşük şart AAB), Cancer Biology and Immunology (B131), Medical Microbiology (C521), Virology and Immunology (C540). Hepsi Chemistry + ikinci fen şartlı.",
+    "medicine_health": "MB ChB Medicine (A100; 5 yıl; UCAT + Kasım-Nisan mülakatı; GMC akreditasyonlu; overseas £47,600; 2026 mülakat eşiği Home 2240/Overseas 2270) ve BDS Dentistry (A206; UCAT; DBS; GDC; £51,600; eşik 2340/1970). Gateway yolları (A108/A208) bağlamsal. Diş hijyen/terapi ayrı programlar.",
+    "econ_business_finance": "School of Economics geniş: BSc Economics (L100; A*AA Maths), Econ and Econometrics (L140), Econ and Data Science (L1G1), Econ and Politics (LL12), Econ and Mathematics (LG11), Maths'sız BA Economics (L150); Accounting and Finance (NN43), Finance (N300), Business and Management (N200) Temple Quarter'da. TMUA/ek sınav yok; İngilizce Profile G'de AP English 3/SAT/ACT kabulü.",
+    "law_ir_politics": "LLB Law (M100; A*AA veya A*A*B; LNAT Bristol özel kuralı - her şey 13 Oca 2027'ye kadar; £26,500 en düşük ücretlerden), Politics and International Relations (L200; AAA essay-based; Profile C en esnek İngilizce), PPE (VL20; Maths'sız AAA essay-based). Law with Study Abroad/Crancontinental varyantları.",
+    "psychology_cogsci": "BSc Psychology (C801; A*AA fen-ilgili dersten A; GCSE maths şartı; Profile B), BSc Neuroscience (B140; AAA iki fen/matematik; Profile E), MSci Psychology and Neuroscience (CB81).",
+    "humanities_arts_media": "BA English (Q300 - Profile A ile Bristol'in en yüksek dil şartı), History (V100), Film and Television (4M5N - UNESCO City of Film), Music (W300 - bire bir çalgı eğitimi), Theatre and Performance Studies (2Q3W) ve çok sayıda joint honours. Portfolyo/audition şartları resmi sayfalarda belirtilmemiş (UNVERIFIED)."
+  },
+  "general_notes": {
+    "advantages": [
+      "Türk Anadolu ve Fen Lisesi diploması %74+ ortalamayla AP'sİZ doğrudan kabul - İngiltere'nin yüksek seçici üniversitelerinde nadir (LSE/Oxford Türk diplomasını hiç kabul etmiyor)",
+      "BEng Design Engineering: 3B/ürün tasarımı alanında portfolyosuz, mühendislik-tabanlı gerçek lisans (Bristol'e özgü güçlü kart)",
+      "Mühendislikte ortak teknik ilk yıl: Aerospace/Civil/Mechanical/Design Engineering arasında geçiş esnekliği",
+      "Tıp ve diş için UCAT mülakat eşikleri resmî olarak yayımlanıyor (2026: tıp 2240/2270, diş 2340/1970) - hedefleme mümkün",
+      "İngilizce profillerinde AP English (3/4), SAT ve ACT alternatifleri kabul ediliyor (Profile G'de AP English 3; Profile B/C'de 4); IELTS'siz yollar mevcut",
+      "Think Big bursu her yıl tek tur (19 Mart 2027) ve tek form ile 4 ödül programını kapsıyor",
+      "LLB ve Politics and IR £26,500 ile İngiltere'nin benzer kalibredeki okulları arasında göreli düşük ücret",
+      "Film and Television: UNESCO City of Film ekosistemi; English bölümünde Profile A yüksek akademik prestij"
+    ],
+    "risks_and_traps": [
+      "Türkiye listesinde yalnız Anadolu Lisesi, Fen Lisesi ve Ön-Lisans var: Devlet Lisesi ve İngilizce eğitim veren özel liseler için açık satır yok - okul türü önceden yazılı teyit edilmeli",
+      "%74-%90 aralığının hangi kursa hangi ortalamayla giriş sağladığı eşlenmemiş; A*AA isteyen kurslar (CS, Mech/Aero/Civil, Ekonomi, LLB) büyük olasılıkla aralığın üst ucuna (%88-90+) bakıyor",
+      "Tıp/diş: UCAT'ın başvurudan ÖNCE (en geç 24 Eylül 2026 test tarihi) tamamlanması ve 15 Ekim 2026 UCAS son tarihi - L11 yazına kaydırılamaz; UCAS'ta 5 tercihten en fazla 4 tıp/diş",
+      "LNAT Bristol'de kayıt+rezervasyon+UCAS+sınavın hepsi 13 Ocak 2027'ye sığdırılmalı; Aralık testi fiilen son hafta",
+      "Biyomedikal mühendisliği lisansı YOK (biomedical_bioeng alanı boş); en yakın yol Design Engineering veya FENS biyobilimler",
+      "Bristol'de mimarlık lisansı yok (tasarım hedefi için tek seçenek Design Engineering)",
+      "AP Seminar/AP Research'ün sayılıp sayılmadığı yazılmıyor - güvenilmemeli",
+      "Mechanical/Aerospace/Civil A*AA Mathematics+ikinci dersten A* ister - Türk lise notlarında 11-12 Matematik ve fen notlarının çok yüksek olması gerekir",
+      "Vize para sayfasında konaklama indirimi için iki farklı tavan (£1,529 / £1,570) yazıyor - güncel kural teyit edilmeli",
+      "QS 2026 #51 ve subject sıraları resmi Bristol bülteninden teyit edilmedi",
+      "Think Big 2027 tutarları sayfada yayımlanmadı (önceki döngü £6,500/£13,000 referans)"
+    ],
+    "rk_l11_l12_course_advice": "Bristol'i açık tutmak için: (1) L11-L12 11-12. sınıf ortalamasını mümkünse %88-92 bandında tut - A*AA şartlı kurslar (CS, Mechanical, Aerospace, Civil, Economics, LLB) üst bandı bekler; Matematik ve fen derslerinde tek tek çok yüksek notlar kritik; (2) AP Calculus BC + AP Physics yine de sun: Türk diploması + AP kombinasyonu resmi olarak eşlenmemiş olsa da ek kanıt güçlendirir ve İngilizce profillerini (AP English 3/4) kapatabilir; (3) tıp/diş hedefin varsa UCAT'a L11 yazında (Temmuz-Eylül 2026 penceresi) gir ve 15 Ekim 2026 UCAS son tarihine göre 4 tercihi planla - Bristol eşikleri (2026: 2240/2270) referans; (4) hukuk için LNAT'ı L12 Ekim-Aralık'ta bitir (Bristol kuralı: her şey 13 Ocak 2027'ye kadar); (5) tasarım ilgin varsa BEng Design Engineering'i hedefle - portfolyo istenmiyor, Mathematics+STEM şartını (Design & Technology dahil STEM listesi) ders seçimine göre kur; (6) İngilizce: hedef kursun profilini bil - CS/müh/fen Profile E (6.5/6.0), Psikoloji/Hukuk Profile B (7.0 W), İngilizce/Tıp/Diş Profile A (7.5/7.0); AP English veya SAT ile Profile G/B/C alternatifleri değerlendir; (7) ekonomi rotasında Maths şartsız BA Economics (L150, AAB) düşük riskli yedek; (8) 19 Mart 2027 Think Big son tarihini takvime yaz (kabul öncesi başvurulabilir)."
+  },
+  "verification_gaps": [
+    "Türkiye sayfasındaki %74-%90 aralığının tek tek kursların A-level tekliflerine (ABB...A*A*A) nasıl eşlendiği resmi eşleştirme tablosu olarak yayımlanmamış; Undergraduate Admissions'dan yazılı teyit önerilir",
+    "Devlet Lisesi ve İngilizce eğitim veren özel Türk lisesi diplomalarının Bristol Türkiye değerlendirmesindeki yeri açıklanmamış (Türkiye sayfası yalnız Anadolu/Fen/Ön-Lisans listeliyor)",
+    "AP Seminar ve AP Research'ün Bristol değerlendirmesindeki durumu resmi sayfalarda yazmıyor (UNVERIFIED)",
+    "Türk diploması + AP kombinasyonu için ayrı bir değerlendirme tablosu yok; AP'nin lise ortalamasına eklenen ağırlığı UNVERIFIED",
+    "Chemistry+ikinci fen şartlı kurslarda (Biochemistry, Biomedical Sciences, Medicine, Dentistry, Cellular and Molecular Medicine) hangi AP sınavlarının şartı karşıladığı listelenmemiş",
+    "English Medium of Instruction mektubu ve 'son 4 yıl İngilizce lise' rotalarının Türkiye için geçerli olup olmadığı profil sayfalarında ülke listesiyle açık değil (UNVERIFIED)",
+    "Film and Television ve Music'te zorunlu portfolyo/audition şartı bu turda resmi olarak teyit edilmedi (kurs sayfalarında şart görünmüyor)",
+    "Think Big 2027 ödül tutarları ve adetleri resmi sayfada yayımlanmadı (önceki döngülerde yıllık £6,500/£13,000)",
+    "QS 2026 genel sırası (#51) ve subject sıraları Bristol'in kendi resmi bülteninden teyit edilemedi; Bristol lisans sayfasındaki '8th in the UK (QS 2027)' ifadesi teyit edildi",
+    "Bristol'in kendi resmi yıllık yaşam gideri tahmini ayrı bir sayfadan çekilemedi; yalnız UKVI £1,203/ay (9 ay £10,827) ve özel konut £600-£900+/ay resmi kayıtlar var",
+    "Vize kanıtında üniversite konaklama indirimi tavanı sayfada £1,529 ve £1,570 olarak iki farklı yazıyor - içsel tutarsızlık",
+    "UCAT mülakat eşikleri 2026 girişi değerleri; 2027 döngüsü eşikleri sınav sonuçlarına göre güncellenecek",
+    "Bristol International Foundation Programme'ın Türkiye şartı (~%70) arama özetinden; IFP sayfası ayrıca açılmadı (UNVERIFIED)",
+    "Theatre and Performance Studies (2Q3W) ayrı kurs sayfası açılmadı; şartlar kardeş kurs bantlarından (UNVERIFIED)",
+    "Tıp/dişte uluslararası (overseas fee status) kontenjan sınırının yayımlanmış bir sayısı bulunamadı",
+    "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.bristol.ac.uk/study/undergraduate/",
+    "https://www.bristol.ac.uk/study/undergraduate/subjects/",
+    "https://www.bristol.ac.uk/international/countries/turkey.html",
+    "https://www.bristol.ac.uk/international/countries/usa.html",
+    "https://www.bristol.ac.uk/study/language-requirements/profile-a/",
+    "https://www.bristol.ac.uk/study/language-requirements/profile-b/",
+    "https://www.bristol.ac.uk/study/language-requirements/profile-c/",
+    "https://www.bristol.ac.uk/study/language-requirements/profile-e/",
+    "https://www.bristol.ac.uk/study/language-requirements/profile-g/",
+    "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships",
+    "https://www.bristol.ac.uk/directory/visas/student-visa/apply/money",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science-with-artificial-intelligence/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/artificial-intelligence/beng-artificial-intelligence/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/beng-mechanical-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/beng-aerospace-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/beng-civil-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-electrical-and-electronic-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/beng-engineering-mathematics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/beng-design-engineering/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/biomedical-sciences/bsc-biomedical-sciences/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cellular-and-molecular-medicine/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/medicine/mb-chb-medicine/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/dentistry/bds-dentistry/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-econometrics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-data-science/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-politics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-finance/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-finance/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-and-management/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/bsc-politics-and-international-relations/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/ba-politics-philosophy-and-economics/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/psychology/bsc-psychology/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/bsc-neuroscience/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/history/ba-history/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/film-television/ba-film-and-television/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/music/ba-music/",
+    "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/",
+    "https://www.ucat.ac.uk/about-ucat/ucat-test-dates/",
+    "https://www.lnat.ac.uk/registration/dates-and-deadlines/",
+    "https://www.ucas.com/undergraduate/applying-university/ucas-undergraduate-when-apply"
+  ],
+  "verified_date": "2026-12-21"
+}

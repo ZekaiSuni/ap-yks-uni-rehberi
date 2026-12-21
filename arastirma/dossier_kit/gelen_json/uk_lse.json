@@ -1,0 +1,552 @@
+{
+  "id": "uk_lse",
+  "university_name": "London School of Economics and Political Science (LSE)",
+  "country": "İngiltere",
+  "region": "UK",
+  "official_domain": "lse.ac.uk",
+  "academic_year_checked": "2027/28 girişi (2026-12-21 tarihinde resmi sitede yayımlı döngü; ders başlangıcı 27 Eylül 2027, UCAS eşit değerlendirme son tarihi 13 Ocak 2027 18:00 GMT)",
+  "qs_2026_overall": "#56 (QS World University Rankings 2026, 19 Haziran 2025 yayımlandı) - birden fazla ikincil kaynak 50'den 56'ya düştüğünü gösteriyor; LSE'nin kendi resmi sitesinde bu baskı için genel sıra yayımlanmadığından resmi birincil kaynakla teyit edilmedi (UNVERIFIED)",
+  "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026: Economics & Econometrics #6 dünya (BSc Economics resmi program sayfası), Social Sciences & Management #5 (LSE 'Why LSE' bloğu). Mühendislik sıralaması yok (LSE'de mühendislik fakültesi yok).",
+  "programs": [
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics",
+      "ucas_or_program_code": "L101",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*; bağlamsal teklif A*AB (Mathematics A*)",
+        "IB: 39 puan, HL 7-6-6 ve HL Mathematics 7",
+        "GCSE: birkaç GCSE A (7)/A* (8-9); en az GCSE English Language ve Mathematics B (6)",
+        "TMUA ZORUNLU (tüm başvuranlar)",
+        "2025 istatistikleri: 2.885 başvuru / 217 kontenjan (13:1); CIMA akreditasyonu ile 4 sertifika modülü muafiyeti",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Econometrics and Mathematical Economics",
+      "ucas_or_program_code": "L140",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*",
+        "IB: 39 puan, HL 7-6-6 ve HL Mathematics 7",
+        "TMUA ZORUNLU (tüm başvuranlar)",
+        "Bölüm sayfası: Department of Economics üç tek-anadal derece sunuyor (Economics; Econometrics and Mathematical Economics; Economics with Economic History)",
+        "Başvuru/kontenjan istatistikleri program sayfasında yayımlanmamış (UNVERIFIED)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-econometrics-and-mathematical-economics"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Economics and Economic History",
+      "ucas_or_program_code": "VL31",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Economics veya History ve Mathematics'ten A dahil",
+        "IB: 38 puan, HL 7-6-6; HL Economics veya History ve HL Mathematics dahil",
+        "TMUA şart değil (yalnız Economics ve Econometrics zorunlu; bu programda öneri listesinde de yok)",
+        "2025: 544 başvuru / 36 kontenjan (15:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-economic-history"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Accounting and Finance",
+      "ucas_or_program_code": "NN34",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A; bağlamsal teklif AAA (Mathematics A)",
+        "IB: 39 puan, HL 7-6-6 ve HL Mathematics 6",
+        "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+        "A-level Mathematics zorunlu; daha önce muhasebe çalışılmış olması gerekmiyor",
+        "2025: 2.849 başvuru / 156 kontenjan (18:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-accounting-and-finance"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Finance",
+      "ucas_or_program_code": "N300",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*",
+        "IB: 39 puan, HL 7-6-6 ve HL Mathematics 7",
+        "TMUA şart değil (öneri listesinde de yok)",
+        "2025: 1.526 başvuru / 69 kontenjan (22:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-finance"
+    },
+    {
+      "field_category": "econ_business_finance",
+      "name": "BSc Management",
+      "ucas_or_program_code": "N200",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA, Mathematics'ten A dahil",
+        "IB: 38 puan, HL 7-6-6 ve HL Mathematics dahil",
+        "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+        "2025: 2.407 başvuru / 163 kontenjan (15:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-management"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "LLB Bachelor of Laws",
+      "ucas_or_program_code": "M100",
+      "degree_type": "LLB",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA; bağlamsal teklif AAB",
+        "IB: 39 puan, HL 7-6-6; bağlamsal teklif 37 puan, HL 6-6-6",
+        "GCSE: birkaç GCSE A (7)/A* (8-9); English Language ve Mathematics en az B (6)",
+        "LNAT ZORUNLU: Eylül 2027 girişi (veya ertelenmiş Eylül 2028) için sınav 1 Eylül 2026 - 31 Aralık 2026 arasında yapılmış olmalı; LSE değerlendirmede yalnız çoktan seçmeli puanı kullanıyor (essay çoğu aday için dikkate alınmıyor)",
+        "Okuma/araştırma ağırlıklı derece: post-16 ders seçimlerinde yüksek okuma-yazma becerisi bekleniyor; EPQ teklife dahil edilmiyor",
+        "2025: 3.102 başvuru / 193 kontenjan (16:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/llb-bachelor-of-laws"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BSc Politics and International Relations",
+      "ucas_or_program_code": "L290",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA",
+        "IB: 38 puan, HL 7-6-6",
+        "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+        "2025: 1.100 başvuru / 33 kontenjan (33:1 - bu listedeki en seçici oran)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics-and-international-relations"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BSc International Relations",
+      "ucas_or_program_code": "L250",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA",
+        "IB: 38 puan, HL 7-6-6",
+        "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+        "2025: 830 başvuru / 60 kontenjan (14:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BSc Politics",
+      "ucas_or_program_code": "L230",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA",
+        "IB: 38 puan, HL 7-6-6",
+        "2025: 319 başvuru / 37 kontenjan (9:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics"
+    },
+    {
+      "field_category": "law_ir_politics",
+      "name": "BSc Philosophy, Politics and Economics (PPE)",
+      "ucas_or_program_code": "L0V0",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*",
+        "IB: 39 puan, HL 7-6-6 ve HL Mathematics 7",
+        "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+        "TMUA şart değil; ancak matematik ağırlıklı profille başvurularda LSE 'en az iki tam A-level (veya eşdeğeri) geleneksel akademik ders' genel kuralını uyguluyor",
+        "2025: 1.183 başvuru / 49 kontenjan (24:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-philosophy-politics-and-economics"
+    },
+    {
+      "field_category": "psychology_cogsci",
+      "name": "BSc Psychological and Behavioural Science",
+      "ucas_or_program_code": "C800",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, en az biri şunlardan: Biology, Chemistry, Physics, Mathematics, Psychology",
+        "IB: 39 puan, HL 7-6-6; HL derslerden en az biri Biology/Chemistry/Physics/Mathematics/Psychology",
+        "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+        "Klasik 'BSc Psychology' derecesi değil; davranışsal bilim/psikoloji odaklı sosyal bilim derecesi (Department of Psychological and Behavioural Science)",
+        "2025: 1.125 başvuru / 66 kontenjan (17:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-psychological-and-behavioural-science"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc Data Science",
+      "ucas_or_program_code": "N3UD",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*; okulda sunuluyorsa AS/A-level Further Mathematics alınması ve A alınması bekleniyor",
+        "IB: 39 puan, HL 7-6-6 ve HL 'Mathematics: Analysis and Approaches' 7",
+        "TMUA ÖNERİLİ (zorunlu değil): 'iyi bir skor başvuruyu rekabetçi kılabilir'",
+        "2025: 482 başvuru / 20 kontenjan (24:1 - kontenjan çok küçük)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-data-science"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc Economics and Data Science",
+      "ucas_or_program_code": "L1N3",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*; sunuluyorsa Further Mathematics A bekleniyor",
+        "IB: 39 puan, HL 7-6-6 ve HL 'Mathematics: Analysis and Approaches' 7",
+        "TMUA ÖNERİLİ (zorunlu değil)",
+        "Ekonomi ve veri analizi yöntemlerini birleştiren ortak anadal; mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-data-science"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc Mathematics, Statistics, and Business",
+      "ucas_or_program_code": "G0N0",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*; sunuluyorsa Further Mathematics A bekleniyor",
+        "IB: 39 puan, HL 7-6-6 ve HL 'Mathematics: Analysis and Approaches' 7",
+        "TMUA ÖNERİLİ (zorunlu değil)",
+        "2025: 543 başvuru / 57 kontenjan (10:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-statistics-and-business"
+    },
+    {
+      "field_category": "cs_software",
+      "name": "BSc Mathematics with Data Science",
+      "ucas_or_program_code": "G140",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: A*AA, Mathematics'ten A*; sunuluyorsa Further Mathematics A bekleniyor",
+        "IB: 39 puan, HL 7-6-6 ve HL 'Mathematics: Analysis and Approaches' 7",
+        "TMUA ÖNERİLİ (zorunlu değil)",
+        "2025: 634 başvuru / 30 kontenjan (21:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-with-data-science"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA History",
+      "ucas_or_program_code": "V146",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA; bağlamsal teklif AAB",
+        "IB: 38 puan, HL 7-6-6; bağlamsal teklif 37, HL 6-6-6",
+        "GCSE: A/A* ağırlıklı güçlü pre-16 profil; English ve Mathematics en az B (6)",
+        "A-level History zorunlu değil; tipik dersler History, English, Economics, Government and Politics, Sociology, modern diller, Philosophy; Maths+Further Maths ancak essay temelli bir dersle birlikte değerlendiriliyor",
+        "2025: 522 başvuru / 46 kontenjan (11:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-history"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BSc History and Politics",
+      "ucas_or_program_code": "LV21",
+      "degree_type": "BSc",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA",
+        "IB: 38 puan, HL 7-6-6",
+        "2025: 462 başvuru / 28 kontenjan (17:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-history-and-politics"
+    },
+    {
+      "field_category": "humanities_arts_media",
+      "name": "BA Geography",
+      "ucas_or_program_code": "L702",
+      "degree_type": "BA",
+      "duration_years": 3,
+      "language": "İngilizce",
+      "numerus_fixus_or_capped": true,
+      "subject_specific_prereqs": [
+        "A-level teklifi: AAA; bağlamsal teklif ABB",
+        "IB: 38 puan, HL 7-6-6; bağlamsal teklif 36, HL 6-6-5",
+        "GCSE: A/A* ağırlıklı güçlü profil; English Language ve Mathematics en az B (6)",
+        "Sabit ders kombinasyonu yok; Maths+Further Maths+tek ders kombinasyonu bu program için daha az rekabetçi bulunuyor",
+        "2025: 430 başvuru / 33 kontenjan (13:1)",
+        "Mülakat yok"
+      ],
+      "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-geography"
+    }
+  ],
+  "turkish_diploma_policy": {
+    "direct_entry_allowed": "false - LSE Türkiye ülke sayfası: 'Devlet Lise Diplomasi / Lise Bitirme Diplomasi / Anadolu Lisesi' diploması 'are not acceptable as an entry qualification for LSE'; Türkiye'deki yabancı okulların 'Diplôme Lycée pour les écoles étrangères en Turquie' diploması vaka bazında değerlendiriliyor",
+    "requires_yks_placement": false,
+    "requires_foundation_or_studienkolleg": "if_no_ap - Türk lise diploması kabul edilmediğinden adayın kabul edilen uluslararası niteliklerden biri olması gerekiyor: (1) en fazla 3 yıl içinde alınmış en az 5 AP, (2) yalnızca UK kurumlarının verdiği International Foundation Programme, (3) başka kurumun lisans programında 1 yıl üniversite eğitimi (normalde B+/2:1 eşdeğeri). LSE yalnız İngiltere'de verilen IFP'leri kabul ediyor",
+    "minimum_gpa_percent": null,
+    "details": "AP rotasının resmi koşulları (ABD sayfası): A*AA/AAA eşdeğeri için 3.7 GPA'lı lise diploması + 5 AP 5; AAB için GPA 3.7 + 3 AP 5 + 2 AP 4; SAT 1450+/ACT 32+ (veya AAB için 1400+/30+) AP'lerin bir kısmının yerine geçebiliyor ve matematik gerektiren programlarda AP Calculus BC 5 şartı korunuyor. ABD sayfasındaki GPA 3.7 şartı US High School Diploma bağlamında yazılmış; Türk lise diploması + AP kombinasyonunda lise ortalama eşdeğerliğinin nasıl değerlendirileceği resmi sayfada açıklanmıyor (verification_gaps). Genel giriş şartları sayfası 'At least five Advanced Placement subjects taken over a maximum of three years' ifadesiyle AP'yi uluslararası nitelik olarak tanımlıyor ve ABD sayfasına yönlendiriyor. GCSE (English Language ve Mathematics B/6) eşdeğerliği için başvuru formunda GCSE eşdeğeri tüm uluslararası niteliklerin beyan edilmesi isteniyor; Türk liselerinde karşılık oluşup oluşmadığı açıklanmamış (UNVERIFIED). 2026'da LSE ~34.000 başvuru / ~1.900 yer aldı; standart teklifin karşılanması teklif garantisi değil."
+  },
+  "ap_requirements": {
+    "ap_required_or_accepted": "accepted_as_international_qualification - Türk lise diploması kabul edilmediğinden AP rotası LSE'ye girişin ana yolu; ABD lise diploması tek başına yeterli değil, 5 AP ile birlikte değerlendiriliyor",
+    "min_ap_count": "En az 5 AP (en fazla 3 yıllık dönem içinde) - genel uluslararası nitelik kuralı. A*AA/AAA eşdeğeri: 5 AP; AAB eşdeğeri: 5 AP (3x5 + 2x4). Tüm alınmış ve iptal edilmiş AP sonuçlarının beyan edilmesi zorunlu; beyan edilmemesi başvurunun/teklifin geri çekilmesine yol açabilir",
+    "min_ap_scores": "A*AA/AAA: 5,5,5,5,5 (GPA 3.7 ile); AAB: 5,5,5,4,4 (GPA 3.7 ile). Dersler AP tarafından 'ayrı dersler' olmalı; LSE geniş AP ders karışımı tercih ediyor",
+    "ap_calc_ab_accepted": "Kısmen - 'Only one of AP Calculus AB or BC may count' (ikisi birden çekirdek sayılmaz). Matematik gerektiren programlarda (Ekonomi, Ekonometri, Finans, Data Science, Matematik ağırlıklı tüm programlar, PPE) AP Calculus BC 5 zorunlu; bu programlarda AB tek başına Mathematics A* eşdeğerliğini karşılamıyor",
+    "mandatory_ap_subjects_by_field": {
+      "cs_software": [
+        "Data Science / Mathematics ağırlıklı programlar: AP Calculus BC 5 (Mathematics A* eşdeğeri) + Further Mathematics A şartına karşılık ek matematik AP'si beklenmesi olası (resmi AP eşdeğerlik tablosu yayımlanmamış - UNVERIFIED)"
+      ],
+      "core_engineering": [],
+      "design_3d_modeling": [],
+      "biomedical_bioeng": [],
+      "molecular_compbio": [],
+      "medicine_health": [],
+      "econ_business_finance": [
+        "AP Calculus BC 5 (matematik gerektiren tüm programlarda Mathematics A* eşdeğeri; Ekonomi L101, Ekonometri L140, Finans N300, Accounting and Finance NN34, PPE L0V0 bu kapsamda)"
+      ],
+      "law_ir_politics": [
+        "LLB (M100) ve Politics/IR programlarında ders bazlı zorunlu AP yayımlanmamış; Calculus BC şartı yalnız matematik gerektiren programlarda (PPE)",
+        "GCSE English Language B (6) eşdeğerinin AP ile nasıl karşılanacağı açıklanmamış (AP English LSE'nin kabul edilen İngilizce nitelikler listesinde yok)"
+      ],
+      "psychology_cogsci": [
+        "PBS (C800) 'en az bir fen' şartı (Biology/Chemistry/Physics/Mathematics/Psychology) için hangi AP'lerin sayılacağı açıkça listelenmemiş (AP Biology/AP Chemistry/AP Psychology/AP Calculus beklenen adaylar - UNVERIFIED)"
+      ],
+      "humanities_arts_media": [
+        "BA History / BA Geography'de ders bazlı AP şartı yayımlanmamış; geniş ders karışımı tercih ediliyor (essay temelli AP'ler plus matematik karışımı uygun profildir)"
+      ]
+    },
+    "excluded_ap_subjects": [
+      "AP Seminar ve AP Research (ve AP Capstone programı): 'AP Seminar, AP Capstone and AP Research don't count toward the AP requirement' (ABD sayfası) - çekirdek 5 AP kotasına SAYILMAZ",
+      "AP Calculus AB ve BC birlikte: yalnız biri sayılır",
+      "AP Languages/Culture dersleri: adayın belirgin önceki dil maruziyeti varsa dışlanabilir",
+      "Aynı konuyu tekrar eden resit'ler: ilk denemede alınmış güçlü notlar tercih ediliyor"
+    ],
+    "ap_seminar_research_counted": false,
+    "ap_credit_exemption_note": "UNVERIFIED - AP ile ders muafiyeti veya üniversite kredisine dair resmi bir LSE tablosu bulunamadı; LSE AP'yi yalnız giriş niteliği olarak değerlendiriyor gibi görünüyor. Matematik gerektiren programlarda Calculus BC 5'in 'Mathematics A* eşdeğeri' olarak açıkça yazılması nitelik kabulünde kullanıldığını gösteriyor; mezuniyet kredisi bilgisi yok."
+  },
+  "standardized_and_entrance_tests": {
+    "sat_act_policy": "SAT/ACT yalnız ABD lise diploması bağlamında AP yerine geçen alternatif olarak tanımlı: A*AA/AAA için SAT 1450+ / ACT 32+ (GPA 3.7 + matematik gerektiren programlarda AP Calculus BC 5 korunur); AAB için SAT 1400+ / ACT 30+. Türk diploması + AP kombinasyonu için SAT/ACT rotası resmi olarak tanımlı değil (UNVERIFIED); sunulması durumunda değerlendirmede tamamlayıcı bilgi olarak görülmesi muhtemel ancak garantisi yok.",
+    "subject_entrance_tests": [
+      {
+        "exam_name": "TMUA (Test of Mathematics for University Admission) - UAT-UK",
+        "modules_or_topics": "İki bölüm, her biri 75 dakika ve 20 çoktan seçmeli soru; hesap makinesi ve sözlük yok; yanlış cevap puan kaybettirmez; skor 1-9 arası doğru cevap sayısına göre",
+        "test_dates": "2027 girişi: 1. oturum 12-16 Ekim 2026 (kayıt 20 Temmuz 2026'da açıldı, 28 Eylül 2026'da kapandı) veya 2. oturum 4-8 Ocak 2027 (kayıt 26 Ekim 2026'da açılıyor, 21 Aralık 2026 18:00 GMT'de kapanıyor); bir döngüde yalnız bir oturum kabul edilir; ücret £78 (UK/İrlanda) veya £133 (dışındaki ülkeler); sonuçlar ~4 hafta sonra UAT-UK hesabında ve kurumlara otomatik iletiliyor",
+        "applies_to_programs": "ZORUNLU: BSc Economics (L101) ve BSc Econometrics and Mathematical Economics (L140). ÖNERİLİ (iyi skor rekabetçi kılabilir): BSc Mathematics and Economics (GL11), BSc Mathematics with Economics (G1L1), BSc Financial Mathematics and Statistics (GN13), BSc Mathematics with Data Science (G140), BSc Mathematics, Statistics, and Business (G0N0), BSc Data Science (N3UD), BSc Economics and Data Science (L1N3), BSc Actuarial Science (N321) ve Actuarial Science placement varyantı"
+      },
+      {
+        "exam_name": "LNAT (Law National Admissions Test)",
+        "modules_or_topics": "Çoktan seçmeli bölüm + essay; LSE değerlendirmede yalnız çoktan seçmeli LNAT puanını kullanıyor; essay yalnız normalde UGAA'ya girmesi gereken adaylarda seçici tarafından değerlendirilebiliyor",
+        "test_dates": "Eylül 2027 girişi (veya ertelenmiş Eylül 2028): sınav 1 Eylül 2026 - 31 Aralık 2026 arasında yapılmalı; LNAT kayıtları 1 Ağustos 2026'da açılıyor, test merkezleri İngiltere ve yurt dışında var; adayın LNAT hesabında LSE'yi seçmesi gerekiyor; LNAT bir döngüde yalnız bir kez yapılabilir (1 Eylül 2026 - 31 Temmuz 2027 penceresinde ikinci otomatik geçersiz)",
+        "applies_to_programs": "ZORUNLU: LLB Bachelor of Laws (M100) - tüm başvuranlar; UGAA LLB için gerekli değil"
+      },
+      {
+        "exam_name": "UGAA (Undergraduate Admissions Assessment)",
+        "modules_or_topics": "LSE'nin kendi değerlendirme sınavı; standart olmayan nitelik yolları (UK foundation programı, bazı BTEC yolları, üniversite eğitimi temelli başvurular) için kullanılıyor",
+        "test_dates": "2027 girişi: davetiyeler Mart 2027 başında gönderiliyor, sınav Mart 2027 sonunda yapılıyor; davetli olmayanlar giremiyor",
+        "applies_to_programs": "Yalnız davetle; foundation/üniversite yolu adaylarında final karar UGAA performansına + UCAS formuna dayanıyor. Standart AP/IB/A-level başvuranları için gerekli değil"
+      }
+    ],
+    "interview_required": "Hayır - 'We do not interview applicants for any of our programmes at LSE' (resmi How to Apply sayfası)"
+  },
+  "language_requirements": {
+    "english_tests_and_min_scores": "Tüm lisans programlarında aynı şart: IELTS Academic 7.0 genel + her bileşende 7.0 (tek oturum); TOEFL iBT (Home ve Paper dahil) 5 genel + her bileşende 5 (yeni ölçek; tek oturum); PTE Academic 70 genel + 70 her bileşen (yalnız yüz yüze); Cambridge C1 Advanced veya C2 Proficiency 185 genel + 185 her bileşen; Trinity ISE/ISE Digital 105 + 105. IELTS/TOEFL/PTE/Trinity program başlangıcından (1 Eylül) en fazla 2 yıl önce alınmış olmalı; CAE/CPE ömür boyu geçerli. GCSE English Language B/6 ve IB English A (HL her not; SL Literature 6+) vb. alternatif nitelikler kabul ediliyor",
+    "rc_english_medium_waiver_accepted": false,
+    "local_language_requirement": null,
+    "notes": "İngilizce kanıtı başvuru aşamasında istenmiyor; tekliften sonra Temmuz son tarihi (2027 için 30 Temmuz) kadar sunuluyor. Muafiyet yalnız majority English-speaking ülke vatandaşlarına (UK, ABD, Kanada, İrlanda, Avustralya, NZ vb.) veya listelenen niteliklere tanınıyor; İngilizce öğretim yapılan Türk lisesi diploması muafiyet listesinde yok - İngilizce eğitim veren özel Türk liseleri için de sertifika gerekli. AP English Language/Composition LSE'nin kabul edilen İngilizce nitelikleri listesinde YOK (Warwick'ten farklı olarak)."
+  },
+  "application_process": {
+    "portal": "UCAS (kurum kodu L72, campus code yok); LSE'ye doğrudan başvuru kabul edilmiyor; LSE UCAS Extra ve Clearing'e katılmıyor",
+    "deadlines": [
+      { "round": "UCAS döngüsü açılışı", "date": "2 Eylül 2026", "note": "2027 girişi başvuruları" },
+      { "round": "TMUA 1. oturum", "date": "Kayıt 20 Temmuz - 28 Eylül 2026; sınav 12-16 Ekim 2026", "note": "Ekonomi L101 ve Ekonometri L140 başvuranları (zorunlu); ilk oturum en geniş slot seçeneği için öneriliyor" },
+      { "round": "TMUA 2. oturum", "date": "Kayıt 26 Ekim 2026 - 21 Aralık 2026 18:00 GMT; sınav 4-8 Ocak 2027", "note": "Bir döngüde yalnız bir oturum kabul edilir" },
+      { "round": "LNAT", "date": "1 Eylül 2026 - 31 Aralık 2026", "note": "Yalnız LLB (M100) başvuranları; eşit değerlendirme için 31 Aralık 2026'ya kadar sınav yapılmış olmalı" },
+      { "round": "UCAS eşit değerlendirme son tarihi", "date": "13 Ocak 2027, 18:00 GMT", "note": "LSE'nin 'zamanında' başvuru son tarihi; sonrası yalnız yer kaldıysa ve nadiren değerlendiriliyor" },
+      { "round": "Kararlar", "date": "Kasım 2026'dan itibaren; son karar hedefi 5 Mayıs 2027 (UCAS nihai karar tarihi 12 Mayıs 2027)", "note": "Kararlar UCAS Hub üzerinden haftalık iletiliyor" },
+      { "round": "UGAA", "date": "Davet Mart 2027 başı; sınav Mart 2027 sonu", "note": "Yalnız standart olmayan nitelik yolları" },
+      { "round": "UCAS yanıt (firm/insurance)", "date": "2 Haziran 2027", "note": "Teclif sahipleri için" },
+      { "round": "İngilizce/önceki nitelik belgeleri", "date": "30 Temmuz 2027", "note": "Koşulsuz kabulün belgelendirilmesi; IB dışı extenuating circumstances aynı tarih" },
+      { "round": "Kayıt", "date": "Eylül 2027 sonu; ders başlangıcı 27 Eylül 2027", "note": "CAS Haziran sonunda verilir" }
+    ],
+    "reference_letters_count": "1 akademik referans zorunlu (referanssız başvuru eksik sayılıp başarısız işleniyor); okul referansı tahmini notları içermeli (post-qualified adaylar hariç)",
+    "essays_or_personal_statement": "UCAS kişisel ifadesi tek essay; programa özgü ve odaklı olmalı; LSE ek/tamamlayıcı kişisel ifade KABUL ETMİYOR; birden fazla LSE programına başvuru şansı artırmıyor (en fazla bir teklif); UCAS 2027 döngüsünden itibaren UCAS belge yükleme servisi LSE tarafından resmi/doğrulanmış sayılmıyor",
+    "portfolio_or_maker_supplement": "Yok - hiçbir lisans programında portfolyo, maker supplement veya yazılı eser talep edilmiyor",
+    "required_documents_checklist": [
+      "UCAS başvurusu (L72; tüm nitelikler eksiksiz beyan edilmeli - GCSE eşdeğerleri dahil)",
+      "1 okul referansı + tahmini notlar",
+      "AP sonuc raporları (College Board; tüm alınmış ve iptal edilmiş sonuçlar beyan edilmeli)",
+      "Matematik gerektiren programlarda AP Calculus BC 5 kanıtı",
+      "Ekonomi/Ekonometri için TMUA sonucu (Ekim 2026 veya Ocak 2027 oturumu)",
+      "LLB için LNAT (1 Eylül - 31 Aralık 2026; hesapta LSE seçili olmalı)",
+      "İngilizce yeterlilik belgesi (tekliften sonra; IELTS 7.0/7.0 vb.)",
+      "Pasaporta uygun kimlik bilgileri (vize sürecine doğrudan aktarılıyor)"
+    ]
+  },
+  "costs_and_scholarships": {
+    "annual_tuition_non_eu": "2027/28 Overseas ücretleri programa göre (yıllık): £30,400 - BA History, BSc History and Politics, BSc Social Anthropology; £32,300 - BA Geography, BSc Politics, BSc Politics and Economics, BSc Politics and Philosophy, BSc Sociology, BSc Actuarial Science; £33,800 - BSc Economics and Economic History, BSc International Relations, BSc Politics and International Relations, BSc PPE, BSc Philosophy and Economics, BSc Psychological and Behavioural Science, BSc Mathematics Statistics and Business; £37,500 - BSc Management, BSc Data Science, BSc Economics and Data Science, LLB; £39,300 - BSc Finance, BSc Accounting and Finance, BSc Mathematics and Economics, BSc Mathematics with Economics, BSc Mathematics with Data Science, BSc Financial Mathematics and Statistics; £41,900 - BSc Economics, BSc Econometrics and Mathematical Economics. Ücret kayıt olduğun yıldaki tutarda sabit kalıyor (sonraki yıllar için artış yazılmamış)",
+    "annual_tuition_eu": "AB vatandaşları da Overseas ücretini ödüyor; Home (£10,050/yıl, UK hükümeti tavanı) yalnız UK ücret statüsü olanlara",
+    "estimated_annual_living_cost": "LSE resmi tahmini: 'ayda en az £1,550' tüm yaşam giderleri (barınma, ulaşım, yemek, kişisel) - yıllık yaklaşık £18,600",
+    "visa_blocked_account_or_proof": "Student visa (Londra kursu): £1,570/ay × 9 ay = £14,130 + 1 akademik yıl harç tutarı CAS'ta yazıyor; para en az 28 gün üst üste hesapta durmalı ve 28 günlük dönem başvuru tarihinden sonraki 31 gün içinde bitmeli (gov.uk)",
+    "scholarships_for_tr_citizens": [
+      {
+        "name": "Uggla Family Scholars Programme",
+        "coverage": "Lisans boyunca finansal destek + mentorluk + koçluk; yılda en fazla 10 burs; tutar detayı ana sayfada yayımlanmıyor (detay sayfasında teyit edilmeli)",
+        "criteria": "UK ve Overseas öğrenciler; 'underrepresented backgrounds' (az temsil edilen kesimler) - T.C. vatandaşı adaylar için uygunluk detayı UNVERIFIED",
+        "deadline": "Yayımlanmamış (UNVERIFIED); tek LSE Undergraduate Scholarship Application formu tüm bursları kapsıyor"
+      },
+      {
+        "name": "LSE Overseas öğrenci burs havuzu (LSE-financial-support-Overseas-students)",
+        "coverage": "Özel bağışlarla fonlanan değişken burslar; ör. The Beacon Scholarship, Bluemoon Foundation Scholarship Fund, Global School of Sustainability Scholarships, LSE Undergraduate Support Scheme, Pestalozzi International Scholarship, Zygmunt Gasiorowski Scholarship Fund; sayı/tutar/kriterler her yıl değişiyor",
+        "criteria": "Tüm burslar ÖNCE mali duruma göre (means-tested) veriliyor, akademik liyakat ikincil; tek ortak başvuru formu tüm uygun bursları kapsıyor",
+        "deadline": "Genel sayfada yayımlanmamış (UNVERIFIED); burs sonuçları genelde tekliflerle birlikte çıkmıyor, ayrı duyuruluyor"
+      }
+    ],
+    "need_blind_for_internationals": false
+  },
+  "masters_bridge_note": null,
+  "fit_by_field": {
+    "cs_software": "LSE'de klasik CS/yazılım mühendisliği derecesi yok; en yakın seçenekler veri odaklı: BSc Data Science (N3UD; 2025'te 482 başvuru/20 kontenjan, 24:1), BSc Economics and Data Science (L1N3), BSc Mathematics, Statistics, and Business (G0N0) ve BSc Mathematics with Data Science (G140). A*AA (Maths A*, Further Maths A bekleniyor) + önerilen TMUA. Kodlama ağırlıklı yerine istatistik/optimizasyon ağırlıklı profil.",
+    "core_engineering": null,
+    "design_3d_modeling": null,
+    "biomedical_bioeng": null,
+    "molecular_compbio": null,
+    "medicine_health": null,
+    "econ_business_finance": "LSE'nin amiral gemisi alanı: BSc Economics (L101; TMUA zorunlu; 2025'te 2.885 başvuru/217 kontenjan), BSc Econometrics and Mathematical Economics (L140; TMUA zorunlu), Economics and Economic History (VL31), Accounting and Finance (NN34), Finance (N300), Management (N200). QS Subject 2026'da Economics & Econometrics #6. AP rotasında Calculus BC 5 şartı tüm matematik gerektiren programlarda geçerli.",
+    "law_ir_politics": "LLB (M100; LNAT zorunlu, çoktan seçmeli puan esas), BSc Politics and International Relations (L290; 2025'te 33:1 - kontenjan 33), International Relations (L250), Politics (L230) ve PPE (L0V0). Sosyal politika/uluslararası tarih kombinasyonları da mevcut. LNAT son tarihi (31 Aralık 2026) UCAS'tan önce biter - erken plan şart.",
+    "psychology_cogsci": "BSc Psychological and Behavioural Science (C800): klasik klinik psikoloji değil, davranışsal/psikolojik bilim odaklı sosyal bilim derecesi; A*AA + en az bir fen/matematik/psikoloji dersi; 2025'te 1.125 başvuru/66 kontenjan. Sinirbilim ve bilişsel bilim lisansı yok.",
+    "humanities_arts_media": "Sosyal bilim odaklı beşeri alanlar: BA History (V146), BSc History and Politics (LV21), BA Geography (L702), BSc Social Anthropology (L603), BSc Sociology (L301). Güzel sanatlar, sanat tarihi, medya/sinema ve müzik lisansı YOK (LSE'nin Media and Communications bölümü yalnız lisansüstü)."
+  },
+  "general_notes": {
+    "advantages": [
+      "Dünyanın önde gelen sosyal bilimler kurumu; QS Subject 2026'da Economics #6, Social Sciences & Management #5; Times/Sunday Times Good University Guide 2027 'Russell Group University of the Year' ve İngiltere 2.'si",
+      "Ekonomi, finans, hukuk, siyaset ve veri biliminde çok geniş tek-anadal/kombinasyon havuzu (PPE dahil); 2027 girişiyle yeni Ekonometri ve Data Science programları eklendi",
+      "Mülakat yok, portfolyo yok; değerlendirme tamamen belge bazlı ve şeffaf (başvuru/kontenjan oranları program sayfalarında açıkça yayımlanıyor)",
+      "Overseas ücret kayıt yılında sabitleniyor (yıllık artış belirsizliği yok)",
+      "LNAT/TMUA sonuçları kuruma otomatik iletiliyor; TMUA Ekim/Ocak iki oturum sunuyor",
+      "LSE burs havuzu tek ortak form ile başvuruluyor; Uggla Family Scholars Programme UK+Overseas öğrencilere açık"
+    ],
+    "risks_and_traps": [
+      "Türk Devlet Lise Diplomasi / Anadolu Lisesi diploması LSE'ye girişte KABUL EDİLMİYOR - aday en az 5 AP (3 yıl içinde) rotasını mutlaka planlamalı; İngilizce eğitim veren özel Türk lisesi diplomaları da listede yok",
+      "Ekonomi ve Ekonometri'de TMUA zorunlu: kayıt Ekim oturumu için 28 Eylül 2026'da kapanıyor - L11/L12 sonbaharında sınav şartı",
+      "LLB'de LNAT sınavı 31 Aralık 2026'ya kadar bitmiş olmalı (UCAS'tan önce); LNAT döngüde tek deneme hakkı var",
+      "IELTS şartı yüksek: 7.0 genel + her bileşende 7.0; AP English veya İngilizce eğitim diline dayalı muafiyet yok (Warwick'ten farklı)",
+      "AP Seminar/AP Research/AP Capstone kota dışı; Calculus AB+BC birlikte yalnız biri sayılıyor; tüm AP sonuçları (iptal edilenler dahil) beyan edilmeli - eksik beyan teklifi iptal ettirebilir",
+      "Rekabet çok yüksek: 2026'da ~34.000 başvuruya ~1.900 yer; program bazında 9:1 ile 33:1 arasında değişen oranlar; standart teklif karşılamak teklif garantisi değil",
+      "Popüler programlarda kontenjanlar küçük (Data Science 20, Politics and IR 33, History and Politics 28)",
+      "Mühendislik, mimarlık/tasarım, biyoloji, tıp ve PSB dışındaki doğa bilimleri alanlarında lisans YOK - bu alanlar LSE'de hiç karşılık bulmuyor",
+      "Burslar önce mali duruma göre veriliyor; liyakat bursu garanti değil ve tutarlar/tarihler her yıl değişiyor",
+      "GCSE (English/Maths B6) eşdeğerlik değerlendirmesi Türk lise notları için açıklanmamış; 2027 döngüsünden itibaren UCAS belge yüklemeleri LSE tarafından resmi sayılmıyor - beyan hataları riskli",
+      "QS 2026 genel sırası #56 olarak ikincil kaynaklardan görünse de LSE resmi sayfası genel sıralamayı yayımlamıyor; karar için subject sıralamaları (Economics #6) daha anlamlı"
+    ],
+    "rk_l11_l12_course_advice": "LSE hedefi için AP rotası planı: (1) AP Calculus BC'yi L11 veya L12'de mutlaka al ve 5 hedefle - Ekonomi, Finans, Ekonometri, Data Science ve PPE'de zorunlu Mathematics A* eşdeğeri bu; AB tek başına yetmez ve AB+BC birlikte yalnız biri sayılır; (2) çekirdek AP setini Seminar/Research OLMADAN 5 ayrı derse tamamla (ör. Microeconomics, Macroeconomics veya Government and Politics, bir dil yerine geniş karışım için History/Physics/Statistics); (3) Ekonomi/Ekonometri hedefliyorsan başvuru yılının Eylül-Ekim'inde TMUA'ya hazırlan (kayıt Eylül sonunda kapanıyor) ve Ocak oturumunu yedek tut; (4) Hukuk hedefliyorsan LNAT'ı L12 sonbaharında (Ekim-Aralık arası, ideal Aralık öncesi) tek denemede bitir; çoktan seçmeli ağırlıklı çalış; (5) İngilizce için IELTS Academic 7.0/7.0/7.0/7.0 profilini L11 yazı veya L12 başında planla - AP English LSE'de İngilizce şartını karşılamıyor; (6) lise kümülatif profilini GCSE eşdeğeri 'English ve Maths B6+' ve genel A/A* profilini gösterecek biçimde belgelendir (özellikle L9-L10 matematik ve İngilizce notları); (7) PBS (psikoloji) hedefin varsa en az bir fen/matematik AP'sini (Biology, Chemistry, Physics, Calculus veya Psychology) sete koy; (8) kişisel ifadede tek programa odaklan - LSE ek essay kabul etmiyor ve birden fazla program başvurusu şansı artırmıyor."
+  },
+  "verification_gaps": [
+    "Türk lise diploması + AP kombinasyonunda US High School Diploma'ya bağlı GPA 3.7 şartının nasıl uygulanacağı ve GCSE (English/Maths B6) eşdeğerliğinin Türk lise notlarıyla nasıl karşılanacağı resmi sayfalarda açıklanmıyor; Undergraduate Admissions'tan yazılı teyit gerekli",
+    "QS World University Rankings 2026 genel sırası (#56) LSE'nin kendi resmi sitesinden teyit edilemedi; ikincil kaynaklar 19 Haziran 2025 tarihli QS 2026'da 56. sırayı gösteriyor",
+    "AP ile ders muafiyeti/kredisi için resmi LSE tablosu yok (yalnız 'Calculus BC 5 = Mathematics A* eşdeğeri' nitelik kabulü açık)",
+    "BSc Psychological and Behavioural Science'daki 'en az bir fen' şartının hangi AP sınavlarıyla sağlanacağı listelenmemiş",
+    "BSc Econometrics and Mathematical Economics (L140) için başvuru/kontenjan istatistikleri program sayfasında yayımlanmamış",
+    "LSE burslarının (Uggla Family Scholars Programme dahil) tutarları, kontenjanları ve 2027 döngüsü son tarihleri genel sayfalarda yayımlanmıyor; tek tek burs sayfaları ve Financial Support Office teyidi gerekli",
+    "TOEFL şartı yeni ölçekle (5 genel/5 her bileşen) yayımlanmış; 21 Ocak 2026 öncesi eski iBT ölçeği karşılığı LSE sayfasında listelenmiyor",
+    "LNAT ve UCAS başvuru ücretlerinin güncel tutarları bu turda kontrol edilmedi (lnat.ac.uk ödeme sayfası ve ucas.com)",
+    "TMUA 'önerilen' program listesinde iyi skorun değerlendirmedeki fiilî etkisi ve herhangi bir minimum eşik yayımlanmamış",
+    "Türkiye'deki yabancı okul diploması ('Diplôme Lycée pour les écoles étrangères en Turquie') vaka bazında değerlendirme ölçütleri ayrıca açıklanmamış",
+    "2027/28 verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+  ],
+  "source_urls": [
+    "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/Entry-Requirements",
+    "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply",
+    "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/Admissions-Calendar",
+    "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/Completing-the-UCAS-form",
+    "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/Test-of-Mathematics-for-University-Admission-TMUA",
+    "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/English-language-requirements",
+    "https://www.lse.ac.uk/study-at-lse/international-students",
+    "https://www.lse.ac.uk/study-at-lse/international-students/country-pages/turkey",
+    "https://www.lse.ac.uk/study-at-lse/international-students/country-pages/united-states-of-america",
+    "https://www.lse.ac.uk/study-at-lse/Undergraduate/fees-and-funding",
+    "https://www.lse.ac.uk/study-at-lse/Undergraduate/fees-and-funding/LSE-financial-support-Overseas-students",
+    "https://www.lse.ac.uk/study-at-lse/Undergraduate/fees-and-funding/uggla-family-scholarships",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-econometrics-and-mathematical-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-economic-history",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-accounting-and-finance",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-finance",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-management",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/llb-bachelor-of-laws",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics-and-international-relations",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-philosophy-politics-and-economics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-psychological-and-behavioural-science",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-data-science",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-data-science",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-statistics-and-business",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-with-data-science",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-history",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-history-and-politics",
+    "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-geography",
+    "https://www.lnat.ac.uk/",
+    "https://www.lnat.ac.uk/registration/dates-and-deadlines/",
+    "https://esat-tmua.ac.uk/",
+    "https://www.gov.uk/student-visa/money"
+  ],
+  "verified_date": "2026-12-21"
+}

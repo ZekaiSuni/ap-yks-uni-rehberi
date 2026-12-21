@@ -20,6 +20,7 @@ export interface DeclarativeRuleConfig {
 
 export interface DeclarativePathwayEntry {
   id: string;
+  dossierId?: string;
   region: RegionId;
   country: string;
   university: string;
@@ -58,6 +59,7 @@ export function compileDeclarativePathway(
 ): PathwayDefinition {
   return {
     id: entry.id,
+    dossierId: entry.dossierId,
     region: entry.region,
     country: entry.country,
     university: entry.university,
@@ -74,7 +76,7 @@ export function compileDeclarativePathway(
     requiredExams: entry.requiredExams,
     deadlineNote: entry.deadlineNote,
     sourceNote: entry.sourceNote,
-    verificationStatus: 'community_starter',
+    verificationStatus: entry.dossierId ? 'verified_dossier' : 'community_starter',
     evaluate: (profile, plan, ctx: EvaluationContext) => {
       const r = entry.rules || {};
       const courseMatches: CourseMatchPill[] = [];

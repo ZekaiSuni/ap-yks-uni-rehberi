@@ -126,45 +126,51 @@
   },
   {
     "id": "comm_uk_lse_econ_law",
+    "dossierId": "uk_lse",
     "region": "UK",
     "country": "İngiltere",
-    "university": "LSE & Birleşik Krallık Zirve Sosyal Bilimler (LSE, Oxford PPE, UCL, Warwick)",
-    "program": "Economics / PPE / Politics & IR / Management",
-    "qsRankLabel": "UK Sosyal Bilimler",
-    "qsRankNumeric": 50,
-    "title": "LSE & UK Ekonomi, Siyaset ve Uluslararası İlişkiler",
+    "university": "London School of Economics and Political Science (LSE)",
+    "program": "Economics / Econometrics / Finance / LLB / Data Science / PPE / PBS",
+    "qsRankLabel": "QS 2026 #56 • Econ #6",
+    "qsRankNumeric": 56,
+    "title": "LSE — Ekonomi, Hukuk, Siyaset, Veri Bilimi & Davranışsal Bilim",
     "degreeDuration": "3 Yıl • İngilizce",
     "tuitionBand": "high_self_funded",
-    "tuitionLabel": "Yüksek uluslararası harç + sınırlı burs (resmi sayfalardan teyit ediniz)",
+    "tuitionLabel": "£30.400–£41.900/yıl (2027/28, kayıt yılında sabit) + Londra yaşam ~£18.600/yıl",
     "instructionLanguage": "EN",
-    "relevantTrackIds": ["econ_business_finance", "law_ir_politics"],
+    "relevantTrackIds": ["econ_business_finance", "law_ir_politics", "psychology_cogsci", "cs_software_modeling", "humanities_arts_media"],
     "examplePrograms": [
-      "B.Sc. Economics (TMUA zorunlu/önerilen)",
-      "Philosophy, Politics and Economics (PPE)",
-      "International Relations / Management"
+      "BSc Economics (L101) & BSc Econometrics & Math. Econ. (L140) — TMUA zorunlu",
+      "LLB Bachelor of Laws (M100) — LNAT zorunlu (31 Aralık'a kadar)",
+      "BSc Finance / Accounting & Finance / Management / PPE / PBS",
+      "BSc Data Science / Economics & Data Science / BA History / BA Geography"
     ],
     "requiredExams": [
-      "4–5 Çekirdek AP (Ekonomi için AP Calculus BC + AP Econ kritik; AP Seminar/Research hariç)",
-      "TMUA (LSE/Cambridge/Warwick Ekonomi) • TSA (Oxford PPE)",
-      "IELTS Academic (genellikle 7.0–7.5)"
+      "Türk Lise Diploması kabul edilmez → en az 5 Çekirdek AP (A*AA/AAA: 5×5; AAB: 3×5+2×4; AP Seminar/Research hariç)",
+      "Matematik şartlı programlarda AP Calculus BC (5) zorunlu (AB tek başına yetmez)",
+      "TMUA (Ekonomi/Ekonometri zorunlu; Data Science önerili) • LNAT (LLB zorunlu, 31 Aralık)",
+      "IELTS Academic 7.0 genel + her bileşende 7.0 (AP English muafiyet sağlamaz)"
     ],
-    "deadlineNote": "Oxford: 15 Ekim • LSE/UCL/Warwick: Ocak (UCAS)",
-    "sourceNote": "Topluluk başlangıç kartı — resmi dosya katkısına açıktır (gelen_json formatında eklenebilir).",
+    "deadlineNote": "TMUA 1. oturum: 12–16 Ekim (2. oturum: 4–8 Ocak) • LNAT: 31 Aralık • UCAS: 13 Ocak",
+    "sourceNote": "Resmî lse.ac.uk (2027/28 döngüsü) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
     "rules": {
-      "minCoreAp": 4,
+      "minCoreAp": 5,
       "requiresEconOrStats": true,
-      "minGpa": 86,
+      "minGpa": 88,
       "budgetGate": "flexible_top"
     },
     "advantages": [
-      "Küresel finans, diplomasi ve politika ağlarına doğrudan erişim; 3 yılda mezuniyet."
+      "QS Subject 2026 Economics & Econometrics #6, Social Sciences & Management #5; mülakat ve portfolyo yok.",
+      "Uluslararası öğrenim ücreti kayıt olunan yılda sabitlenir; burslar tek form üzerinden (means-tested) başvurulur."
     ],
     "risks": [
-      "Ekonomi bölümleri AP Calculus BC'yi güçlü şekilde bekler; yalnız sözel/sosyal AP'ler yeterli olmayabilir.",
-      "RK İngilizce eğitimi çoğu UK okulunda IELTS muafiyeti sağlamaz."
+      "Türk Devlet/Anadolu veya İngilizce eğitim veren özel Türk lisesi diploması tek başına kabul edilmez — 5 AP rotası şarttır.",
+      "IELTS 7.0/7.0 şartı yüksektir; İngilizce eğitim veren özel Türk liseleri muafiyet listesinde yoktur.",
+      "Mühendislik, mimarlık/tasarım, biyoloji ve tıp lisansı bulunmaz."
     ],
     "bridgeActions": [
-      "Ekonomi hedefinde AP Calc BC + AP Mikro/Makro Ekonomi + AP İstatistik kombinasyonunu değerlendirin."
+      "5 ayrı çekirdek AP (Seminar/Research hariç) ve matematik gerektiren bölümler için AP Calculus BC (5) planlayın.",
+      "Ekonomi/Ekonometri için TMUA, Hukuk için LNAT sınavlarını L12 sonbaharında tamamlayın."
     ]
   },
   {
@@ -267,7 +273,7 @@
     ],
     "requiredExams": [
       "Türk Lise Diploması + en az 4 AP (program bazlı Matematik/İstatistik şartı; teyit gerekir)",
-      "IELTS 6.5–7.0 (RK İngilizce eğitimi genelde muafiyet sağlamaz)"
+      "IELTS 6.5–7.0 (İngilizce eğitim veren özel Türk liseleri genelde muafiyet sağlamaz)"
     ],
     "deadlineNote": "Psikoloji/NF: 15 Ocak • Normal Programlar: 1 Nisan / 1 Mayıs",
     "sourceNote": "Topluluk başlangıç kartı — hangi AP derslerinin ve AB/Non-EU ücretlerinin geçerli olduğu her okulun kendi sayfasından teyit edilmelidir.",
@@ -478,10 +484,105 @@
       "Sadece sınav puanıyla değil özgün çizim, 3B model, film ve yaratıcı portfolyo ile kabul şansı."
     ],
     "risks": [
-      "L10/L11'de sanat dersi veya 2 yıllık kulüp yoksa RK'da AP Çizim/3D için Sanat Bölümü portfolyo onayı (T4) gerekir."
+      "L10/L11'de sanat dersi veya 2 yıllık kulüp yoksa AP Çizim/3D için Sanat Bölümü portfolyo onayı (T4) gerekir."
     ],
     "bridgeActions": [
       "Resim/Seramik/Grafik/Sinema 1 ile erken portfolyo biriktirin; AP Çizim/3D için Sanat Bölümüyle önceden görüşün (T4)."
+    ]
+  },
+  {
+    "id": "comm_uk_bristol_direct",
+    "dossierId": "uk_bristol",
+    "region": "UK",
+    "country": "İngiltere",
+    "university": "University of Bristol",
+    "program": "CS / Mühendislik / Design Eng. / Tıp-Diş / Ekonomi / Hukuk / Psikoloji / Sanat",
+    "qsRankLabel": "QS 2026 #51",
+    "qsRankNumeric": 51,
+    "title": "Bristol — AP'siz Türk Diploması Rotası & Geniş 9 Alan Kapsamı",
+    "degreeDuration": "3–5 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "£26.500–£34.700/yıl (2027/28; Tıp £47.600, Diş £51.600) • Think Big bursu",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["cs_software_modeling", "core_engineering_cad", "design_3d_industrial", "molbio_compbio", "medicine_health", "econ_business_finance", "law_ir_politics", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "BSc/MEng Computer Science, AI & Ortak Mühendislik (Mech, Aero, Civil, EEE)",
+      "BEng/MEng Design Engineering (portfolyosuz ürün tasarımı mühendisliği)",
+      "MB ChB Medicine (UCAT) & BDS Dentistry (UCAT) • LLB Law (LNAT)",
+      "BSc Economics / Finance / Psychology / Neuroscience / BA Film & TV"
+    ],
+    "requiredExams": [
+      "Anadolu/Fen Lisesi Diploması 11–12. sınıf ortalaması %74–%90 ile AP'siz doğrudan değerlendirme",
+      "ABD/AP rotasında matematik şartlı tüm kurslarda AP Calculus BC (5) zorunlu (AB kabul edilmez)",
+      "Tıp/Diş: UCAT (13 Tem–24 Eyl) + 15 Ekim UCAS • Hukuk: LNAT (13 Ocak'a kadar)",
+      "İngilizce profiline göre IELTS 6.5–7.5 (Profile G/C/B için AP English / SAT alternatifi mevcut)"
+    ],
+    "deadlineNote": "Tıp/Diş: 15 Ekim • LNAT & UCAS: 13 Ocak • Think Big: 19 Mart",
+    "sourceNote": "Resmî bristol.ac.uk (2027 girişi) doğrulandı — ayrıntılar için 'Resmî Dosyayı İncele' penceresine bakınız.",
+    "rules": {
+      "minGpa": 80,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "İngiltere'de nadir: Anadolu ve Fen Lisesi diploması %74–%90 ile AP'siz doğrudan kabulde değerlendirilir.",
+      "Portfolyosuz BEng Design Engineering ve Think Big bursu (tek tur, 19 Mart) güçlü avantaj sunar.",
+      "Tıp/Diş için UCAT mülakat eşikleri şeffaf biçimde yayımlanır."
+    ],
+    "risks": [
+      "%74–%90 aralığının kurs bazlı eşleşmesi resmi tabloda yayımlanmamış; A*AA kurslar üst ucu (%88–90+) bekler.",
+      "İngilizce eğitim veren özel Türk liseleri için açık satır yoktur; başvuru öncesi yazılı teyit önerilir.",
+      "Ayrı Biyomedikal Mühendisliği ve Mimarlık lisansı yoktur."
+    ],
+    "bridgeActions": [
+      "L11–L12 ortalamasını %88+ bandında tutun; mühendislik/CS için AP Calculus BC (5) profili güçlendirir.",
+      "Tıp hedefinde L11 yazında UCAT'ı, Hukuk hedefinde L12 sonbaharında LNAT'ı tamamlayın."
+    ]
+  },
+  {
+    "id": "comm_uk_durham_direct",
+    "dossierId": "uk_durham",
+    "region": "UK",
+    "country": "İngiltere",
+    "university": "Durham University",
+    "program": "LLB Law / Computer Science / General Engineering / Psychology / Beşeri",
+    "qsRankLabel": "QS 2026 #94 • Law #49",
+    "qsRankNumeric": 94,
+    "title": "Durham — Net Türk Lise Tablosu + Hukuk (#49) & Genel Mühendislik",
+    "degreeDuration": "3–4 Yıl • İngilizce",
+    "tuitionBand": "high_self_funded",
+    "tuitionLabel": "Yüksek uluslararası harç (2027 kesin bantları resmî kurs sayfasından teyit edilmelidir)",
+    "instructionLanguage": "EN",
+    "relevantTrackIds": ["law_ir_politics", "cs_software_modeling", "core_engineering_cad", "psychology_cogsci", "humanities_arts_media"],
+    "examplePrograms": [
+      "LLB Law (M101 — QS Subject 2026 #49, LNAT zorunlu)",
+      "BSc Computer Science (G400) & General Engineering (H100 — 5 branş)",
+      "BSc Psychology (C800) • BA Politics / International Relations",
+      "BA English Literature / History / Music (audition yok) / Visual Arts & Film"
+    ],
+    "requiredExams": [
+      "Onaylı Türk Lisesi Year 12 notu: A*A*A ≥%90, A*AA ≥%88, AAA ≥%85, AAB ≥%80 (gerekli ders %85)",
+      "Türk Lise Diploması + AP/SAT kombinasyonu resmî olarak tanınır",
+      "LLB Law: LNAT zorunlu (kayıt + sınav + UCAS tamamı 13 Ocak'a kadar)",
+      "İngilizce testi zorunlu (kesin IELTS bantları teyit edilmeli)"
+    ],
+    "deadlineNote": "UCAS & LNAT: 13 Ocak (döngüde tek LNAT denemesi)",
+    "sourceNote": "Resmî durham.ac.uk (Eylül 2027 girişi) doğrulandı — 2027 kesin harç/IELTS bantları için resmi sayfayı kontrol ediniz.",
+    "rules": {
+      "minGpa": 80,
+      "budgetGate": "flexible_top"
+    },
+    "advantages": [
+      "Year 12 notuna dayalı net eşik tablosu (%88/%85/%80) ve AP/SAT kombinasyonunun resmî olarak tanınması.",
+      "QS Subject 2026 Law #49; Psikoloji ve Siyaset/Uİ programlarında katı ders şartı yoktur."
+    ],
+    "risks": [
+      "Onaylı Türk lisesi listesi yayımlanmıyor; okulun listede olduğu Ask Us ile yazılı teyit edilmelidir.",
+      "2027 overseas harçları ve kesin IELTS bantları JS yüklemesi nedeniyle dosya turunda UNVERIFIED bırakıldı.",
+      "Mimarlık, biyomedikal mühendisliği ve tıp lisansı yoktur."
+    ],
+    "bridgeActions": [
+      "Year 12 genel ortalamasını ≥%88 ve CS/Mühendislik için Matematik+Fen notlarını ≥%85 tutun.",
+      "Okulunuzun Durham onaylı listesinde olup olmadığını L11'de yazılı teyit edin; Hukuk için LNAT'ı 13 Ocak öncesi tamamlayın."
     ]
   }
 ]

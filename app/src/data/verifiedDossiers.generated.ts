@@ -12037,6 +12037,1757 @@ export const VERIFIED_DOSSIERS: UniversityDossier[] = [
       "https://www.topuniversities.com/universities/columbia-university"
     ],
     "verified_date": "2026-12-17"
+  },
+  {
+    "id": "uk_lse",
+    "university_name": "London School of Economics and Political Science (LSE)",
+    "country": "İngiltere",
+    "region": "UK",
+    "official_domain": "lse.ac.uk",
+    "academic_year_checked": "2027/28 girişi (2026-12-21 tarihinde resmi sitede yayımlı döngü; ders başlangıcı 27 Eylül 2027, UCAS eşit değerlendirme son tarihi 13 Ocak 2027 18:00 GMT)",
+    "qs_2026_overall": "#56 (QS World University Rankings 2026, 19 Haziran 2025 yayımlandı) - birden fazla ikincil kaynak 50'den 56'ya düştüğünü gösteriyor; LSE'nin kendi resmi sitesinde bu baskı için genel sıra yayımlanmadığından resmi birincil kaynakla teyit edilmedi (UNVERIFIED)",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026: Economics & Econometrics #6 dünya (BSc Economics resmi program sayfası), Social Sciences & Management #5 (LSE 'Why LSE' bloğu). Mühendislik sıralaması yok (LSE'de mühendislik fakültesi yok).",
+    "programs": [
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Economics",
+        "ucas_or_program_code": "L101",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*; bağlamsal teklif A*AB (Mathematics A*)",
+          "IB: 39 puan, HL 7-6-6 ve HL Mathematics 7",
+          "GCSE: birkaç GCSE A (7)/A* (8-9); en az GCSE English Language ve Mathematics B (6)",
+          "TMUA ZORUNLU (tüm başvuranlar)",
+          "2025 istatistikleri: 2.885 başvuru / 217 kontenjan (13:1); CIMA akreditasyonu ile 4 sertifika modülü muafiyeti",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Econometrics and Mathematical Economics",
+        "ucas_or_program_code": "L140",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*",
+          "IB: 39 puan, HL 7-6-6 ve HL Mathematics 7",
+          "TMUA ZORUNLU (tüm başvuranlar)",
+          "Bölüm sayfası: Department of Economics üç tek-anadal derece sunuyor (Economics; Econometrics and Mathematical Economics; Economics with Economic History)",
+          "Başvuru/kontenjan istatistikleri program sayfasında yayımlanmamış (UNVERIFIED)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-econometrics-and-mathematical-economics"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Economics and Economic History",
+        "ucas_or_program_code": "VL31",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Economics veya History ve Mathematics'ten A dahil",
+          "IB: 38 puan, HL 7-6-6; HL Economics veya History ve HL Mathematics dahil",
+          "TMUA şart değil (yalnız Economics ve Econometrics zorunlu; bu programda öneri listesinde de yok)",
+          "2025: 544 başvuru / 36 kontenjan (15:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-economic-history"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Accounting and Finance",
+        "ucas_or_program_code": "NN34",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A; bağlamsal teklif AAA (Mathematics A)",
+          "IB: 39 puan, HL 7-6-6 ve HL Mathematics 6",
+          "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+          "A-level Mathematics zorunlu; daha önce muhasebe çalışılmış olması gerekmiyor",
+          "2025: 2.849 başvuru / 156 kontenjan (18:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-accounting-and-finance"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Finance",
+        "ucas_or_program_code": "N300",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*",
+          "IB: 39 puan, HL 7-6-6 ve HL Mathematics 7",
+          "TMUA şart değil (öneri listesinde de yok)",
+          "2025: 1.526 başvuru / 69 kontenjan (22:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-finance"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Management",
+        "ucas_or_program_code": "N200",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Mathematics'ten A dahil",
+          "IB: 38 puan, HL 7-6-6 ve HL Mathematics dahil",
+          "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+          "2025: 2.407 başvuru / 163 kontenjan (15:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-management"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "LLB Bachelor of Laws",
+        "ucas_or_program_code": "M100",
+        "degree_type": "LLB",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA; bağlamsal teklif AAB",
+          "IB: 39 puan, HL 7-6-6; bağlamsal teklif 37 puan, HL 6-6-6",
+          "GCSE: birkaç GCSE A (7)/A* (8-9); English Language ve Mathematics en az B (6)",
+          "LNAT ZORUNLU: Eylül 2027 girişi (veya ertelenmiş Eylül 2028) için sınav 1 Eylül 2026 - 31 Aralık 2026 arasında yapılmış olmalı; LSE değerlendirmede yalnız çoktan seçmeli puanı kullanıyor (essay çoğu aday için dikkate alınmıyor)",
+          "Okuma/araştırma ağırlıklı derece: post-16 ders seçimlerinde yüksek okuma-yazma becerisi bekleniyor; EPQ teklife dahil edilmiyor",
+          "2025: 3.102 başvuru / 193 kontenjan (16:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/llb-bachelor-of-laws"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BSc Politics and International Relations",
+        "ucas_or_program_code": "L290",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA",
+          "IB: 38 puan, HL 7-6-6",
+          "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+          "2025: 1.100 başvuru / 33 kontenjan (33:1 - bu listedeki en seçici oran)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics-and-international-relations"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BSc International Relations",
+        "ucas_or_program_code": "L250",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA",
+          "IB: 38 puan, HL 7-6-6",
+          "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+          "2025: 830 başvuru / 60 kontenjan (14:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BSc Politics",
+        "ucas_or_program_code": "L230",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA",
+          "IB: 38 puan, HL 7-6-6",
+          "2025: 319 başvuru / 37 kontenjan (9:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BSc Philosophy, Politics and Economics (PPE)",
+        "ucas_or_program_code": "L0V0",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*",
+          "IB: 39 puan, HL 7-6-6 ve HL Mathematics 7",
+          "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+          "TMUA şart değil; ancak matematik ağırlıklı profille başvurularda LSE 'en az iki tam A-level (veya eşdeğeri) geleneksel akademik ders' genel kuralını uyguluyor",
+          "2025: 1.183 başvuru / 49 kontenjan (24:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-philosophy-politics-and-economics"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "BSc Psychological and Behavioural Science",
+        "ucas_or_program_code": "C800",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, en az biri şunlardan: Biology, Chemistry, Physics, Mathematics, Psychology",
+          "IB: 39 puan, HL 7-6-6; HL derslerden en az biri Biology/Chemistry/Physics/Mathematics/Psychology",
+          "GCSE: birkaç A/A*; English Language ve Mathematics en az B (6)",
+          "Klasik 'BSc Psychology' derecesi değil; davranışsal bilim/psikoloji odaklı sosyal bilim derecesi (Department of Psychological and Behavioural Science)",
+          "2025: 1.125 başvuru / 66 kontenjan (17:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-psychological-and-behavioural-science"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BSc Data Science",
+        "ucas_or_program_code": "N3UD",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*; okulda sunuluyorsa AS/A-level Further Mathematics alınması ve A alınması bekleniyor",
+          "IB: 39 puan, HL 7-6-6 ve HL 'Mathematics: Analysis and Approaches' 7",
+          "TMUA ÖNERİLİ (zorunlu değil): 'iyi bir skor başvuruyu rekabetçi kılabilir'",
+          "2025: 482 başvuru / 20 kontenjan (24:1 - kontenjan çok küçük)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-data-science"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BSc Economics and Data Science",
+        "ucas_or_program_code": "L1N3",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*; sunuluyorsa Further Mathematics A bekleniyor",
+          "IB: 39 puan, HL 7-6-6 ve HL 'Mathematics: Analysis and Approaches' 7",
+          "TMUA ÖNERİLİ (zorunlu değil)",
+          "Ekonomi ve veri analizi yöntemlerini birleştiren ortak anadal; mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-data-science"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BSc Mathematics, Statistics, and Business",
+        "ucas_or_program_code": "G0N0",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*; sunuluyorsa Further Mathematics A bekleniyor",
+          "IB: 39 puan, HL 7-6-6 ve HL 'Mathematics: Analysis and Approaches' 7",
+          "TMUA ÖNERİLİ (zorunlu değil)",
+          "2025: 543 başvuru / 57 kontenjan (10:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-statistics-and-business"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BSc Mathematics with Data Science",
+        "ucas_or_program_code": "G140",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*; sunuluyorsa Further Mathematics A bekleniyor",
+          "IB: 39 puan, HL 7-6-6 ve HL 'Mathematics: Analysis and Approaches' 7",
+          "TMUA ÖNERİLİ (zorunlu değil)",
+          "2025: 634 başvuru / 30 kontenjan (21:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-with-data-science"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA History",
+        "ucas_or_program_code": "V146",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA; bağlamsal teklif AAB",
+          "IB: 38 puan, HL 7-6-6; bağlamsal teklif 37, HL 6-6-6",
+          "GCSE: A/A* ağırlıklı güçlü pre-16 profil; English ve Mathematics en az B (6)",
+          "A-level History zorunlu değil; tipik dersler History, English, Economics, Government and Politics, Sociology, modern diller, Philosophy; Maths+Further Maths ancak essay temelli bir dersle birlikte değerlendiriliyor",
+          "2025: 522 başvuru / 46 kontenjan (11:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-history"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BSc History and Politics",
+        "ucas_or_program_code": "LV21",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA",
+          "IB: 38 puan, HL 7-6-6",
+          "2025: 462 başvuru / 28 kontenjan (17:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-history-and-politics"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA Geography",
+        "ucas_or_program_code": "L702",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA; bağlamsal teklif ABB",
+          "IB: 38 puan, HL 7-6-6; bağlamsal teklif 36, HL 6-6-5",
+          "GCSE: A/A* ağırlıklı güçlü profil; English Language ve Mathematics en az B (6)",
+          "Sabit ders kombinasyonu yok; Maths+Further Maths+tek ders kombinasyonu bu program için daha az rekabetçi bulunuyor",
+          "2025: 430 başvuru / 33 kontenjan (13:1)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-geography"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "false - LSE Türkiye ülke sayfası: 'Devlet Lise Diplomasi / Lise Bitirme Diplomasi / Anadolu Lisesi' diploması 'are not acceptable as an entry qualification for LSE'; Türkiye'deki yabancı okulların 'Diplôme Lycée pour les écoles étrangères en Turquie' diploması vaka bazında değerlendiriliyor",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "if_no_ap - Türk lise diploması kabul edilmediğinden adayın kabul edilen uluslararası niteliklerden biri olması gerekiyor: (1) en fazla 3 yıl içinde alınmış en az 5 AP, (2) yalnızca UK kurumlarının verdiği International Foundation Programme, (3) başka kurumun lisans programında 1 yıl üniversite eğitimi (normalde B+/2:1 eşdeğeri). LSE yalnız İngiltere'de verilen IFP'leri kabul ediyor",
+      "minimum_gpa_percent": null,
+      "details": "AP rotasının resmi koşulları (ABD sayfası): A*AA/AAA eşdeğeri için 3.7 GPA'lı lise diploması + 5 AP 5; AAB için GPA 3.7 + 3 AP 5 + 2 AP 4; SAT 1450+/ACT 32+ (veya AAB için 1400+/30+) AP'lerin bir kısmının yerine geçebiliyor ve matematik gerektiren programlarda AP Calculus BC 5 şartı korunuyor. ABD sayfasındaki GPA 3.7 şartı US High School Diploma bağlamında yazılmış; Türk lise diploması + AP kombinasyonunda lise ortalama eşdeğerliğinin nasıl değerlendirileceği resmi sayfada açıklanmıyor (verification_gaps). Genel giriş şartları sayfası 'At least five Advanced Placement subjects taken over a maximum of three years' ifadesiyle AP'yi uluslararası nitelik olarak tanımlıyor ve ABD sayfasına yönlendiriyor. GCSE (English Language ve Mathematics B/6) eşdeğerliği için başvuru formunda GCSE eşdeğeri tüm uluslararası niteliklerin beyan edilmesi isteniyor; Türk liselerinde karşılık oluşup oluşmadığı açıklanmamış (UNVERIFIED). 2026'da LSE ~34.000 başvuru / ~1.900 yer aldı; standart teklifin karşılanması teklif garantisi değil."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_as_international_qualification - Türk lise diploması kabul edilmediğinden AP rotası LSE'ye girişin ana yolu; ABD lise diploması tek başına yeterli değil, 5 AP ile birlikte değerlendiriliyor",
+      "min_ap_count": "En az 5 AP (en fazla 3 yıllık dönem içinde) - genel uluslararası nitelik kuralı. A*AA/AAA eşdeğeri: 5 AP; AAB eşdeğeri: 5 AP (3x5 + 2x4). Tüm alınmış ve iptal edilmiş AP sonuçlarının beyan edilmesi zorunlu; beyan edilmemesi başvurunun/teklifin geri çekilmesine yol açabilir",
+      "min_ap_scores": "A*AA/AAA: 5,5,5,5,5 (GPA 3.7 ile); AAB: 5,5,5,4,4 (GPA 3.7 ile). Dersler AP tarafından 'ayrı dersler' olmalı; LSE geniş AP ders karışımı tercih ediyor",
+      "ap_calc_ab_accepted": "Kısmen - 'Only one of AP Calculus AB or BC may count' (ikisi birden çekirdek sayılmaz). Matematik gerektiren programlarda (Ekonomi, Ekonometri, Finans, Data Science, Matematik ağırlıklı tüm programlar, PPE) AP Calculus BC 5 zorunlu; bu programlarda AB tek başına Mathematics A* eşdeğerliğini karşılamıyor",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "Data Science / Mathematics ağırlıklı programlar: AP Calculus BC 5 (Mathematics A* eşdeğeri) + Further Mathematics A şartına karşılık ek matematik AP'si beklenmesi olası (resmi AP eşdeğerlik tablosu yayımlanmamış - UNVERIFIED)"
+        ],
+        "core_engineering": [],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [
+          "AP Calculus BC 5 (matematik gerektiren tüm programlarda Mathematics A* eşdeğeri; Ekonomi L101, Ekonometri L140, Finans N300, Accounting and Finance NN34, PPE L0V0 bu kapsamda)"
+        ],
+        "law_ir_politics": [
+          "LLB (M100) ve Politics/IR programlarında ders bazlı zorunlu AP yayımlanmamış; Calculus BC şartı yalnız matematik gerektiren programlarda (PPE)",
+          "GCSE English Language B (6) eşdeğerinin AP ile nasıl karşılanacağı açıklanmamış (AP English LSE'nin kabul edilen İngilizce nitelikler listesinde yok)"
+        ],
+        "psychology_cogsci": [
+          "PBS (C800) 'en az bir fen' şartı (Biology/Chemistry/Physics/Mathematics/Psychology) için hangi AP'lerin sayılacağı açıkça listelenmemiş (AP Biology/AP Chemistry/AP Psychology/AP Calculus beklenen adaylar - UNVERIFIED)"
+        ],
+        "humanities_arts_media": [
+          "BA History / BA Geography'de ders bazlı AP şartı yayımlanmamış; geniş ders karışımı tercih ediliyor (essay temelli AP'ler plus matematik karışımı uygun profildir)"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar ve AP Research (ve AP Capstone programı): 'AP Seminar, AP Capstone and AP Research don't count toward the AP requirement' (ABD sayfası) - çekirdek 5 AP kotasına SAYILMAZ",
+        "AP Calculus AB ve BC birlikte: yalnız biri sayılır",
+        "AP Languages/Culture dersleri: adayın belirgin önceki dil maruziyeti varsa dışlanabilir",
+        "Aynı konuyu tekrar eden resit'ler: ilk denemede alınmış güçlü notlar tercih ediliyor"
+      ],
+      "ap_seminar_research_counted": false,
+      "ap_credit_exemption_note": "UNVERIFIED - AP ile ders muafiyeti veya üniversite kredisine dair resmi bir LSE tablosu bulunamadı; LSE AP'yi yalnız giriş niteliği olarak değerlendiriyor gibi görünüyor. Matematik gerektiren programlarda Calculus BC 5'in 'Mathematics A* eşdeğeri' olarak açıkça yazılması nitelik kabulünde kullanıldığını gösteriyor; mezuniyet kredisi bilgisi yok."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "SAT/ACT yalnız ABD lise diploması bağlamında AP yerine geçen alternatif olarak tanımlı: A*AA/AAA için SAT 1450+ / ACT 32+ (GPA 3.7 + matematik gerektiren programlarda AP Calculus BC 5 korunur); AAB için SAT 1400+ / ACT 30+. Türk diploması + AP kombinasyonu için SAT/ACT rotası resmi olarak tanımlı değil (UNVERIFIED); sunulması durumunda değerlendirmede tamamlayıcı bilgi olarak görülmesi muhtemel ancak garantisi yok.",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "TMUA (Test of Mathematics for University Admission) - UAT-UK",
+          "modules_or_topics": "İki bölüm, her biri 75 dakika ve 20 çoktan seçmeli soru; hesap makinesi ve sözlük yok; yanlış cevap puan kaybettirmez; skor 1-9 arası doğru cevap sayısına göre",
+          "test_dates": "2027 girişi: 1. oturum 12-16 Ekim 2026 (kayıt 20 Temmuz 2026'da açıldı, 28 Eylül 2026'da kapandı) veya 2. oturum 4-8 Ocak 2027 (kayıt 26 Ekim 2026'da açılıyor, 21 Aralık 2026 18:00 GMT'de kapanıyor); bir döngüde yalnız bir oturum kabul edilir; ücret £78 (UK/İrlanda) veya £133 (dışındaki ülkeler); sonuçlar ~4 hafta sonra UAT-UK hesabında ve kurumlara otomatik iletiliyor",
+          "applies_to_programs": "ZORUNLU: BSc Economics (L101) ve BSc Econometrics and Mathematical Economics (L140). ÖNERİLİ (iyi skor rekabetçi kılabilir): BSc Mathematics and Economics (GL11), BSc Mathematics with Economics (G1L1), BSc Financial Mathematics and Statistics (GN13), BSc Mathematics with Data Science (G140), BSc Mathematics, Statistics, and Business (G0N0), BSc Data Science (N3UD), BSc Economics and Data Science (L1N3), BSc Actuarial Science (N321) ve Actuarial Science placement varyantı"
+        },
+        {
+          "exam_name": "LNAT (Law National Admissions Test)",
+          "modules_or_topics": "Çoktan seçmeli bölüm + essay; LSE değerlendirmede yalnız çoktan seçmeli LNAT puanını kullanıyor; essay yalnız normalde UGAA'ya girmesi gereken adaylarda seçici tarafından değerlendirilebiliyor",
+          "test_dates": "Eylül 2027 girişi (veya ertelenmiş Eylül 2028): sınav 1 Eylül 2026 - 31 Aralık 2026 arasında yapılmalı; LNAT kayıtları 1 Ağustos 2026'da açılıyor, test merkezleri İngiltere ve yurt dışında var; adayın LNAT hesabında LSE'yi seçmesi gerekiyor; LNAT bir döngüde yalnız bir kez yapılabilir (1 Eylül 2026 - 31 Temmuz 2027 penceresinde ikinci otomatik geçersiz)",
+          "applies_to_programs": "ZORUNLU: LLB Bachelor of Laws (M100) - tüm başvuranlar; UGAA LLB için gerekli değil"
+        },
+        {
+          "exam_name": "UGAA (Undergraduate Admissions Assessment)",
+          "modules_or_topics": "LSE'nin kendi değerlendirme sınavı; standart olmayan nitelik yolları (UK foundation programı, bazı BTEC yolları, üniversite eğitimi temelli başvurular) için kullanılıyor",
+          "test_dates": "2027 girişi: davetiyeler Mart 2027 başında gönderiliyor, sınav Mart 2027 sonunda yapılıyor; davetli olmayanlar giremiyor",
+          "applies_to_programs": "Yalnız davetle; foundation/üniversite yolu adaylarında final karar UGAA performansına + UCAS formuna dayanıyor. Standart AP/IB/A-level başvuranları için gerekli değil"
+        }
+      ],
+      "interview_required": "Hayır - 'We do not interview applicants for any of our programmes at LSE' (resmi How to Apply sayfası)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Tüm lisans programlarında aynı şart: IELTS Academic 7.0 genel + her bileşende 7.0 (tek oturum); TOEFL iBT (Home ve Paper dahil) 5 genel + her bileşende 5 (yeni ölçek; tek oturum); PTE Academic 70 genel + 70 her bileşen (yalnız yüz yüze); Cambridge C1 Advanced veya C2 Proficiency 185 genel + 185 her bileşen; Trinity ISE/ISE Digital 105 + 105. IELTS/TOEFL/PTE/Trinity program başlangıcından (1 Eylül) en fazla 2 yıl önce alınmış olmalı; CAE/CPE ömür boyu geçerli. GCSE English Language B/6 ve IB English A (HL her not; SL Literature 6+) vb. alternatif nitelikler kabul ediliyor",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "İngilizce kanıtı başvuru aşamasında istenmiyor; tekliften sonra Temmuz son tarihi (2027 için 30 Temmuz) kadar sunuluyor. Muafiyet yalnız majority English-speaking ülke vatandaşlarına (UK, ABD, Kanada, İrlanda, Avustralya, NZ vb.) veya listelenen niteliklere tanınıyor; İngilizce öğretim yapılan Türk lisesi diploması muafiyet listesinde yok - İngilizce eğitim veren özel Türk liseleri için de sertifika gerekli. AP English Language/Composition LSE'nin kabul edilen İngilizce nitelikleri listesinde YOK (Warwick'ten farklı olarak)."
+    },
+    "application_process": {
+      "portal": "UCAS (kurum kodu L72, campus code yok); LSE'ye doğrudan başvuru kabul edilmiyor; LSE UCAS Extra ve Clearing'e katılmıyor",
+      "deadlines": [
+        {
+          "round": "UCAS döngüsü açılışı",
+          "date": "2 Eylül 2026",
+          "note": "2027 girişi başvuruları"
+        },
+        {
+          "round": "TMUA 1. oturum",
+          "date": "Kayıt 20 Temmuz - 28 Eylül 2026; sınav 12-16 Ekim 2026",
+          "note": "Ekonomi L101 ve Ekonometri L140 başvuranları (zorunlu); ilk oturum en geniş slot seçeneği için öneriliyor"
+        },
+        {
+          "round": "TMUA 2. oturum",
+          "date": "Kayıt 26 Ekim 2026 - 21 Aralık 2026 18:00 GMT; sınav 4-8 Ocak 2027",
+          "note": "Bir döngüde yalnız bir oturum kabul edilir"
+        },
+        {
+          "round": "LNAT",
+          "date": "1 Eylül 2026 - 31 Aralık 2026",
+          "note": "Yalnız LLB (M100) başvuranları; eşit değerlendirme için 31 Aralık 2026'ya kadar sınav yapılmış olmalı"
+        },
+        {
+          "round": "UCAS eşit değerlendirme son tarihi",
+          "date": "13 Ocak 2027, 18:00 GMT",
+          "note": "LSE'nin 'zamanında' başvuru son tarihi; sonrası yalnız yer kaldıysa ve nadiren değerlendiriliyor"
+        },
+        {
+          "round": "Kararlar",
+          "date": "Kasım 2026'dan itibaren; son karar hedefi 5 Mayıs 2027 (UCAS nihai karar tarihi 12 Mayıs 2027)",
+          "note": "Kararlar UCAS Hub üzerinden haftalık iletiliyor"
+        },
+        {
+          "round": "UGAA",
+          "date": "Davet Mart 2027 başı; sınav Mart 2027 sonu",
+          "note": "Yalnız standart olmayan nitelik yolları"
+        },
+        {
+          "round": "UCAS yanıt (firm/insurance)",
+          "date": "2 Haziran 2027",
+          "note": "Teclif sahipleri için"
+        },
+        {
+          "round": "İngilizce/önceki nitelik belgeleri",
+          "date": "30 Temmuz 2027",
+          "note": "Koşulsuz kabulün belgelendirilmesi; IB dışı extenuating circumstances aynı tarih"
+        },
+        {
+          "round": "Kayıt",
+          "date": "Eylül 2027 sonu; ders başlangıcı 27 Eylül 2027",
+          "note": "CAS Haziran sonunda verilir"
+        }
+      ],
+      "reference_letters_count": "1 akademik referans zorunlu (referanssız başvuru eksik sayılıp başarısız işleniyor); okul referansı tahmini notları içermeli (post-qualified adaylar hariç)",
+      "essays_or_personal_statement": "UCAS kişisel ifadesi tek essay; programa özgü ve odaklı olmalı; LSE ek/tamamlayıcı kişisel ifade KABUL ETMİYOR; birden fazla LSE programına başvuru şansı artırmıyor (en fazla bir teklif); UCAS 2027 döngüsünden itibaren UCAS belge yükleme servisi LSE tarafından resmi/doğrulanmış sayılmıyor",
+      "portfolio_or_maker_supplement": "Yok - hiçbir lisans programında portfolyo, maker supplement veya yazılı eser talep edilmiyor",
+      "required_documents_checklist": [
+        "UCAS başvurusu (L72; tüm nitelikler eksiksiz beyan edilmeli - GCSE eşdeğerleri dahil)",
+        "1 okul referansı + tahmini notlar",
+        "AP sonuc raporları (College Board; tüm alınmış ve iptal edilmiş sonuçlar beyan edilmeli)",
+        "Matematik gerektiren programlarda AP Calculus BC 5 kanıtı",
+        "Ekonomi/Ekonometri için TMUA sonucu (Ekim 2026 veya Ocak 2027 oturumu)",
+        "LLB için LNAT (1 Eylül - 31 Aralık 2026; hesapta LSE seçili olmalı)",
+        "İngilizce yeterlilik belgesi (tekliften sonra; IELTS 7.0/7.0 vb.)",
+        "Pasaporta uygun kimlik bilgileri (vize sürecine doğrudan aktarılıyor)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2027/28 Overseas ücretleri programa göre (yıllık): £30,400 - BA History, BSc History and Politics, BSc Social Anthropology; £32,300 - BA Geography, BSc Politics, BSc Politics and Economics, BSc Politics and Philosophy, BSc Sociology, BSc Actuarial Science; £33,800 - BSc Economics and Economic History, BSc International Relations, BSc Politics and International Relations, BSc PPE, BSc Philosophy and Economics, BSc Psychological and Behavioural Science, BSc Mathematics Statistics and Business; £37,500 - BSc Management, BSc Data Science, BSc Economics and Data Science, LLB; £39,300 - BSc Finance, BSc Accounting and Finance, BSc Mathematics and Economics, BSc Mathematics with Economics, BSc Mathematics with Data Science, BSc Financial Mathematics and Statistics; £41,900 - BSc Economics, BSc Econometrics and Mathematical Economics. Ücret kayıt olduğun yıldaki tutarda sabit kalıyor (sonraki yıllar için artış yazılmamış)",
+      "annual_tuition_eu": "AB vatandaşları da Overseas ücretini ödüyor; Home (£10,050/yıl, UK hükümeti tavanı) yalnız UK ücret statüsü olanlara",
+      "estimated_annual_living_cost": "LSE resmi tahmini: 'ayda en az £1,550' tüm yaşam giderleri (barınma, ulaşım, yemek, kişisel) - yıllık yaklaşık £18,600",
+      "visa_blocked_account_or_proof": "Student visa (Londra kursu): £1,570/ay × 9 ay = £14,130 + 1 akademik yıl harç tutarı CAS'ta yazıyor; para en az 28 gün üst üste hesapta durmalı ve 28 günlük dönem başvuru tarihinden sonraki 31 gün içinde bitmeli (gov.uk)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Uggla Family Scholars Programme",
+          "coverage": "Lisans boyunca finansal destek + mentorluk + koçluk; yılda en fazla 10 burs; tutar detayı ana sayfada yayımlanmıyor (detay sayfasında teyit edilmeli)",
+          "criteria": "UK ve Overseas öğrenciler; 'underrepresented backgrounds' (az temsil edilen kesimler) - T.C. vatandaşı adaylar için uygunluk detayı UNVERIFIED",
+          "deadline": "Yayımlanmamış (UNVERIFIED); tek LSE Undergraduate Scholarship Application formu tüm bursları kapsıyor"
+        },
+        {
+          "name": "LSE Overseas öğrenci burs havuzu (LSE-financial-support-Overseas-students)",
+          "coverage": "Özel bağışlarla fonlanan değişken burslar; ör. The Beacon Scholarship, Bluemoon Foundation Scholarship Fund, Global School of Sustainability Scholarships, LSE Undergraduate Support Scheme, Pestalozzi International Scholarship, Zygmunt Gasiorowski Scholarship Fund; sayı/tutar/kriterler her yıl değişiyor",
+          "criteria": "Tüm burslar ÖNCE mali duruma göre (means-tested) veriliyor, akademik liyakat ikincil; tek ortak başvuru formu tüm uygun bursları kapsıyor",
+          "deadline": "Genel sayfada yayımlanmamış (UNVERIFIED); burs sonuçları genelde tekliflerle birlikte çıkmıyor, ayrı duyuruluyor"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": null,
+    "fit_by_field": {
+      "cs_software": "LSE'de klasik CS/yazılım mühendisliği derecesi yok; en yakın seçenekler veri odaklı: BSc Data Science (N3UD; 2025'te 482 başvuru/20 kontenjan, 24:1), BSc Economics and Data Science (L1N3), BSc Mathematics, Statistics, and Business (G0N0) ve BSc Mathematics with Data Science (G140). A*AA (Maths A*, Further Maths A bekleniyor) + önerilen TMUA. Kodlama ağırlıklı yerine istatistik/optimizasyon ağırlıklı profil.",
+      "core_engineering": null,
+      "design_3d_modeling": null,
+      "biomedical_bioeng": null,
+      "molecular_compbio": null,
+      "medicine_health": null,
+      "econ_business_finance": "LSE'nin amiral gemisi alanı: BSc Economics (L101; TMUA zorunlu; 2025'te 2.885 başvuru/217 kontenjan), BSc Econometrics and Mathematical Economics (L140; TMUA zorunlu), Economics and Economic History (VL31), Accounting and Finance (NN34), Finance (N300), Management (N200). QS Subject 2026'da Economics & Econometrics #6. AP rotasında Calculus BC 5 şartı tüm matematik gerektiren programlarda geçerli.",
+      "law_ir_politics": "LLB (M100; LNAT zorunlu, çoktan seçmeli puan esas), BSc Politics and International Relations (L290; 2025'te 33:1 - kontenjan 33), International Relations (L250), Politics (L230) ve PPE (L0V0). Sosyal politika/uluslararası tarih kombinasyonları da mevcut. LNAT son tarihi (31 Aralık 2026) UCAS'tan önce biter - erken plan şart.",
+      "psychology_cogsci": "BSc Psychological and Behavioural Science (C800): klasik klinik psikoloji değil, davranışsal/psikolojik bilim odaklı sosyal bilim derecesi; A*AA + en az bir fen/matematik/psikoloji dersi; 2025'te 1.125 başvuru/66 kontenjan. Sinirbilim ve bilişsel bilim lisansı yok.",
+      "humanities_arts_media": "Sosyal bilim odaklı beşeri alanlar: BA History (V146), BSc History and Politics (LV21), BA Geography (L702), BSc Social Anthropology (L603), BSc Sociology (L301). Güzel sanatlar, sanat tarihi, medya/sinema ve müzik lisansı YOK (LSE'nin Media and Communications bölümü yalnız lisansüstü)."
+    },
+    "general_notes": {
+      "advantages": [
+        "Dünyanın önde gelen sosyal bilimler kurumu; QS Subject 2026'da Economics #6, Social Sciences & Management #5; Times/Sunday Times Good University Guide 2027 'Russell Group University of the Year' ve İngiltere 2.'si",
+        "Ekonomi, finans, hukuk, siyaset ve veri biliminde çok geniş tek-anadal/kombinasyon havuzu (PPE dahil); 2027 girişiyle yeni Ekonometri ve Data Science programları eklendi",
+        "Mülakat yok, portfolyo yok; değerlendirme tamamen belge bazlı ve şeffaf (başvuru/kontenjan oranları program sayfalarında açıkça yayımlanıyor)",
+        "Overseas ücret kayıt yılında sabitleniyor (yıllık artış belirsizliği yok)",
+        "LNAT/TMUA sonuçları kuruma otomatik iletiliyor; TMUA Ekim/Ocak iki oturum sunuyor",
+        "LSE burs havuzu tek ortak form ile başvuruluyor; Uggla Family Scholars Programme UK+Overseas öğrencilere açık"
+      ],
+      "risks_and_traps": [
+        "Türk Devlet Lise Diplomasi / Anadolu Lisesi diploması LSE'ye girişte KABUL EDİLMİYOR - aday en az 5 AP (3 yıl içinde) rotasını mutlaka planlamalı; İngilizce eğitim veren özel Türk lisesi diplomaları da listede yok",
+        "Ekonomi ve Ekonometri'de TMUA zorunlu: kayıt Ekim oturumu için 28 Eylül 2026'da kapanıyor - L11/L12 sonbaharında sınav şartı",
+        "LLB'de LNAT sınavı 31 Aralık 2026'ya kadar bitmiş olmalı (UCAS'tan önce); LNAT döngüde tek deneme hakkı var",
+        "IELTS şartı yüksek: 7.0 genel + her bileşende 7.0; AP English veya İngilizce eğitim diline dayalı muafiyet yok (Warwick'ten farklı)",
+        "AP Seminar/AP Research/AP Capstone kota dışı; Calculus AB+BC birlikte yalnız biri sayılıyor; tüm AP sonuçları (iptal edilenler dahil) beyan edilmeli - eksik beyan teklifi iptal ettirebilir",
+        "Rekabet çok yüksek: 2026'da ~34.000 başvuruya ~1.900 yer; program bazında 9:1 ile 33:1 arasında değişen oranlar; standart teklif karşılamak teklif garantisi değil",
+        "Popüler programlarda kontenjanlar küçük (Data Science 20, Politics and IR 33, History and Politics 28)",
+        "Mühendislik, mimarlık/tasarım, biyoloji, tıp ve PSB dışındaki doğa bilimleri alanlarında lisans YOK - bu alanlar LSE'de hiç karşılık bulmuyor",
+        "Burslar önce mali duruma göre veriliyor; liyakat bursu garanti değil ve tutarlar/tarihler her yıl değişiyor",
+        "GCSE (English/Maths B6) eşdeğerlik değerlendirmesi Türk lise notları için açıklanmamış; 2027 döngüsünden itibaren UCAS belge yüklemeleri LSE tarafından resmi sayılmıyor - beyan hataları riskli",
+        "QS 2026 genel sırası #56 olarak ikincil kaynaklardan görünse de LSE resmi sayfası genel sıralamayı yayımlamıyor; karar için subject sıralamaları (Economics #6) daha anlamlı"
+      ],
+      "rk_l11_l12_course_advice": "LSE hedefi için AP rotası planı: (1) AP Calculus BC'yi L11 veya L12'de mutlaka al ve 5 hedefle - Ekonomi, Finans, Ekonometri, Data Science ve PPE'de zorunlu Mathematics A* eşdeğeri bu; AB tek başına yetmez ve AB+BC birlikte yalnız biri sayılır; (2) çekirdek AP setini Seminar/Research OLMADAN 5 ayrı derse tamamla (ör. Microeconomics, Macroeconomics veya Government and Politics, bir dil yerine geniş karışım için History/Physics/Statistics); (3) Ekonomi/Ekonometri hedefliyorsan başvuru yılının Eylül-Ekim'inde TMUA'ya hazırlan (kayıt Eylül sonunda kapanıyor) ve Ocak oturumunu yedek tut; (4) Hukuk hedefliyorsan LNAT'ı L12 sonbaharında (Ekim-Aralık arası, ideal Aralık öncesi) tek denemede bitir; çoktan seçmeli ağırlıklı çalış; (5) İngilizce için IELTS Academic 7.0/7.0/7.0/7.0 profilini L11 yazı veya L12 başında planla - AP English LSE'de İngilizce şartını karşılamıyor; (6) lise kümülatif profilini GCSE eşdeğeri 'English ve Maths B6+' ve genel A/A* profilini gösterecek biçimde belgelendir (özellikle L9-L10 matematik ve İngilizce notları); (7) PBS (psikoloji) hedefin varsa en az bir fen/matematik AP'sini (Biology, Chemistry, Physics, Calculus veya Psychology) sete koy; (8) kişisel ifadede tek programa odaklan - LSE ek essay kabul etmiyor ve birden fazla program başvurusu şansı artırmıyor."
+    },
+    "verification_gaps": [
+      "Türk lise diploması + AP kombinasyonunda US High School Diploma'ya bağlı GPA 3.7 şartının nasıl uygulanacağı ve GCSE (English/Maths B6) eşdeğerliğinin Türk lise notlarıyla nasıl karşılanacağı resmi sayfalarda açıklanmıyor; Undergraduate Admissions'tan yazılı teyit gerekli",
+      "QS World University Rankings 2026 genel sırası (#56) LSE'nin kendi resmi sitesinden teyit edilemedi; ikincil kaynaklar 19 Haziran 2025 tarihli QS 2026'da 56. sırayı gösteriyor",
+      "AP ile ders muafiyeti/kredisi için resmi LSE tablosu yok (yalnız 'Calculus BC 5 = Mathematics A* eşdeğeri' nitelik kabulü açık)",
+      "BSc Psychological and Behavioural Science'daki 'en az bir fen' şartının hangi AP sınavlarıyla sağlanacağı listelenmemiş",
+      "BSc Econometrics and Mathematical Economics (L140) için başvuru/kontenjan istatistikleri program sayfasında yayımlanmamış",
+      "LSE burslarının (Uggla Family Scholars Programme dahil) tutarları, kontenjanları ve 2027 döngüsü son tarihleri genel sayfalarda yayımlanmıyor; tek tek burs sayfaları ve Financial Support Office teyidi gerekli",
+      "TOEFL şartı yeni ölçekle (5 genel/5 her bileşen) yayımlanmış; 21 Ocak 2026 öncesi eski iBT ölçeği karşılığı LSE sayfasında listelenmiyor",
+      "LNAT ve UCAS başvuru ücretlerinin güncel tutarları bu turda kontrol edilmedi (lnat.ac.uk ödeme sayfası ve ucas.com)",
+      "TMUA 'önerilen' program listesinde iyi skorun değerlendirmedeki fiilî etkisi ve herhangi bir minimum eşik yayımlanmamış",
+      "Türkiye'deki yabancı okul diploması ('Diplôme Lycée pour les écoles étrangères en Turquie') vaka bazında değerlendirme ölçütleri ayrıca açıklanmamış",
+      "2027/28 verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+    ],
+    "source_urls": [
+      "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/Entry-Requirements",
+      "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply",
+      "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/Admissions-Calendar",
+      "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/Completing-the-UCAS-form",
+      "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/Test-of-Mathematics-for-University-Admission-TMUA",
+      "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/English-language-requirements",
+      "https://www.lse.ac.uk/study-at-lse/international-students",
+      "https://www.lse.ac.uk/study-at-lse/international-students/country-pages/turkey",
+      "https://www.lse.ac.uk/study-at-lse/international-students/country-pages/united-states-of-america",
+      "https://www.lse.ac.uk/study-at-lse/Undergraduate/fees-and-funding",
+      "https://www.lse.ac.uk/study-at-lse/Undergraduate/fees-and-funding/LSE-financial-support-Overseas-students",
+      "https://www.lse.ac.uk/study-at-lse/Undergraduate/fees-and-funding/uggla-family-scholarships",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-econometrics-and-mathematical-economics",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-economic-history",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-accounting-and-finance",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-finance",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-management",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/llb-bachelor-of-laws",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics-and-international-relations",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-philosophy-politics-and-economics",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-psychological-and-behavioural-science",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-data-science",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics-and-data-science",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-statistics-and-business",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-mathematics-with-data-science",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-history",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-history-and-politics",
+      "https://www.lse.ac.uk/study-at-lse/undergraduate/ba-geography",
+      "https://www.lnat.ac.uk/",
+      "https://www.lnat.ac.uk/registration/dates-and-deadlines/",
+      "https://esat-tmua.ac.uk/",
+      "https://www.gov.uk/student-visa/money"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "uk_bristol",
+    "university_name": "University of Bristol",
+    "country": "İngiltere",
+    "region": "UK",
+    "official_domain": "bristol.ac.uk",
+    "academic_year_checked": "2027 girişi (2026-12-21 tarihinde resmi sitede yayımlı döngü; tüm kurs ücretleri 'Year 1 fee 2027/28' etiketiyle yayımlı, UCAS eşit değerlendirme son tarihi 13 Ocak 2027 18:00)",
+    "qs_2026_overall": "#51 (QS World University Rankings 2026; İngiltere #8) - ikincil kaynaklardan; Bristol'in kendi resmi bülteni bu turda bulunamadı (UNVERIFIED). Bristol resmi lisans sayfası '8th best university in the UK (QS World University Rankings 2027)' yazıyor",
+    "qs_2026_engineering_or_subject": "QS World University Rankings by Subject 2026: Bristol'in 43 dersi dünya ilk 20'de (ikincil kaynak; resmi Bristol bülteni açılamadı - UNVERIFIED). Mühendislik/CS alanına özel sıra bu turda teyit edilmedi",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "BSc Computer Science",
+        "ucas_or_program_code": "G400",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*; bağlamsal teklif AAB (Mathematics A)",
+          "IB: 38 puan, HL 18 toplam (Mathematics şartı dahil)",
+          "GCSE profile şartı (numaralandırma gereksinimi) mevcut",
+          "İngilizce yeterliliği: Profile E (IELTS 6.5 genel, en düşük 6.0)",
+          "İçerik: high-performance computing, machine learning, cryptography, AI, algoritmalar; Windows/Linux/GPU laboratuvarları + makerspace (dijital fabrikasyon, elektronik, ürün tasarımı)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BSc Computer Science with Artificial Intelligence",
+        "ucas_or_program_code": "G405",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*; bağlamsal teklif AAB (Mathematics A)",
+          "IB: 38 puan",
+          "İngilizce yeterliliği: Profile E (IELTS 6.5/6.0)",
+          "MEng varyantı G406 ve Study Abroad varyantları da mevcut",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science-with-artificial-intelligence/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "MEng Computer Science",
+        "ucas_or_program_code": "G403",
+        "degree_type": "MEng",
+        "duration_years": 4,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A*; bağlamsal teklif AAB (Mathematics A)",
+          "İngilizce yeterliliği: Profile E",
+          "Varyantlar: MEng CS with AI (G406), with Innovation (G404), with Study Abroad; ortak derece MEng/BSc Mathematics and Computer Science (GG1K/GG14)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science/"
+      },
+      {
+        "field_category": "cs_software",
+        "name": "BEng Artificial Intelligence (Engineering Mathematics)",
+        "ucas_or_program_code": "G164",
+        "degree_type": "BEng",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics dahil; bağlamsal teklif AAB (Mathematics A)",
+          "İngilizce yeterliliği: Profile E",
+          "Engineering Mathematics bölümü içinde AI uygulaması (robotik, finans, üretim, sağlık uygulamaları); MEng Engineering Mathematics (G161) yükseltilmiş yolu",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/artificial-intelligence/beng-artificial-intelligence/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "BEng Mechanical Engineering",
+        "ucas_or_program_code": "H305",
+        "degree_type": "BEng",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics ve şunlardan biri (her sırayla) A*: Further Mathematics, Physics, Chemistry, Biology, Computer Science; bağlamsal teklif AAB (AA)",
+          "Yoğun başvuru durumunda üçünü üst listeden alan adaylara öncelik verilebilir (Mathematics dahil)",
+          "İngilizce yeterliliği: Profile E",
+          "Aerospace/Civil/Mechanical/Mechanical-Electrical/Design Engineering ortak teknik ilk yıl; MEng H300 ve Year in Industry varyantı",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/beng-mechanical-engineering/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "BEng Aerospace Engineering",
+        "ucas_or_program_code": "H405",
+        "degree_type": "BEng",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics + (FM/Physics/Chemistry/Biology/CS'den biri) A*; bağlamsal teklif AAB",
+          "İngilizce yeterliliği: Profile E",
+          "MEng H410, Study Abroad ve Year in Industry varyantları; ortak mühendislik ilk yılı",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/beng-aerospace-engineering/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "BEng Civil Engineering",
+        "ucas_or_program_code": "H205",
+        "degree_type": "BEng",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics + fen-ilgili dersten A* (Biology, Chemistry, Computer Science, Further Mathematics, Geography, Geology, Physics, Electronics, Design & Technology (PD/DE)); bağlamsal teklif AAB",
+          "İngilizce yeterliliği: Profile E",
+          "MEng H200; Avrupa'nın en gelişmiş deprem sarsma masalarından biri; ortak mühendislik ilk yılı",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/beng-civil-engineering/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "BEng Electrical and Electronic Engineering",
+        "ucas_or_program_code": "H600",
+        "degree_type": "BEng",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Mathematics dahil; bağlamsal teklif ABB (Mathematics A)",
+          "IB: 36 puan, HL Mathematics (AA veya AI) 6",
+          "İngilizce yeterliliği: Profile E",
+          "MEng H606; ortak BEng Mechanical and Electrical Engineering (H361 / MEng H360) programı da var",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-electrical-and-electronic-engineering/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "BEng Engineering Mathematics",
+        "ucas_or_program_code": "G162",
+        "degree_type": "BEng",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Mathematics dahil VEYA A*AB, Mathematics'ten A; bağlamsal teklif ABB (Mathematics A)",
+          "İngilizce yeterliliği: Profile E",
+          "MEng G161; robotik/AI/finansal matematik uygulamaları; BEng AI (G164) bu bölümde",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/beng-engineering-mathematics/"
+      },
+      {
+        "field_category": "design_3d_modeling",
+        "name": "BEng Design Engineering",
+        "ucas_or_program_code": "H105",
+        "degree_type": "BEng",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics ve STEM-ilgili dersten (her sırayla) A*A; STEM dersleri: Chemistry, Physics, Further Mathematics, Biology, Computer Science, Electronics, Design & Technology (Product Design veya Design Engineering); bağlamsal teklif AAB (AA)",
+          "İngilizce yeterliliği: Profile E",
+          "Ürün/endüstriyel tasarım odaklı mühendislik derecesi; makerspace'te dijital fabrikasyon ve ürün tasarımı; ortak mühendislik ilk yılı; MEng H100 ve Year in Industry varyantı",
+          "Portfolyo şartı yok; mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/beng-design-engineering/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "BSc Biochemistry",
+        "ucas_or_program_code": "C700",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Chemistry ve başka bir çekirdek fen/matematik dersi (Biology, Further Mathematics, Human Biology, Mathematics, Physics); bağlamsal teklif ABB (Chemistry A + diğer B)",
+          "İngilizce yeterliliği: Profile E",
+          "Varyantlar: with Medical Biochemistry (C720), with Molecular Biology and Biotechnology (C790), with Study in Industry (C701), MSci varyantları",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "BSc Biomedical Sciences",
+        "ucas_or_program_code": "B900",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Chemistry + başka çekirdek fen/matematik dersi; bağlamsal teklif ABB (Chemistry B + diğeri B)",
+          "İngilizce yeterliliği: Profile E",
+          "Araştırma odaklı biyomedikal bilimler; with Study in Industry varyantı (B901)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/biomedical-sciences/bsc-biomedical-sciences/"
+      },
+      {
+        "field_category": "molecular_compbio",
+        "name": "BSc Cellular and Molecular Medicine",
+        "ucas_or_program_code": "B130",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAB, Chemistry + başka çekirdek fen/matematik dersi (6,5 HL IB eşdeğeri); bağlamsal teklif BBB",
+          "İngilizce yeterliliği: Profile E",
+          "Aynı bölümde: Cancer Biology and Immunology (B131), Medical Microbiology (C521), Virology and Immunology (C540) ve MSci varyantları",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cellular-and-molecular-medicine/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "MB ChB Medicine",
+        "ucas_or_program_code": "A100",
+        "degree_type": "MB ChB",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Chemistry + Biology/Physics/Mathematics/Further Mathematics'ten biri; bağlamsal teklif ABB (Chemistry A + diğeri B)",
+          "IB: 36 puan, HL 18; HL Chemistry 6 + HL Biology/Physics/Mathematics 6",
+          "UCAT ZORUNLU: alt testlerin toplamı (Situational Judgement hariç); 2026 girişi mülakat eşiği: Home 2240 / Overseas 2270 (her yıl değişir)",
+          "Mülakat: başvurudan sonraki Kasım-Nisan arası ulaşılabilir olmak zorunlu; GMC akreditasyonlu; klinik yerleşimler ve genel muayenehane eğitimi",
+          "GCSE: literacy şartı (GCSE English 4/C veya eşdeğeri)",
+          "İngilizce yeterliliği: Profile A (IELTS 7.5 genel, tüm beceriler 7.0)",
+          "UCAS son tarihi: 15 Ekim 2026; UCAS 5 tercihten en fazla 4'ü tıp için",
+          "Work experience şart değil ama teşvik ediliyor"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/medicine/mb-chb-medicine/"
+      },
+      {
+        "field_category": "medicine_health",
+        "name": "BDS Dentistry",
+        "ucas_or_program_code": "A206",
+        "degree_type": "BDS",
+        "duration_years": 5,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Chemistry + Biology/Physics/Mathematics/Further Mathematics'ten biri; bağlamsal teklif ABB",
+          "IB: 36 puan, HL 18; HL Chemistry 6 + HL Biology/Physics/Mathematics 6",
+          "UCAT ZORUNLU; 2026 girişi mülakat eşiği: Home 2340 / Overseas 1970 (yıl değişkendir)",
+          "Mülakat Kasım-Nisan; DBS (suç kaydı) kontrolü; GDC akreditasyonu",
+          "GCSE: literacy şartı (English 4/C)",
+          "İngilizce yeterliliği: Profile A (IELTS 7.5/7.0)",
+          "UCAS son tarihi: 15 Ekim 2026; Gateway to Medicine (A108) / Gateway to Dentistry (A208) genişletilmiş yollar ayrı",
+          "Work experience şart değil ama teşvik ediliyor"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/dentistry/bds-dentistry/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Economics",
+        "ucas_or_program_code": "L100",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics dahil; bağlamsal teklif AAB (Mathematics A)",
+          "IB: 38 puan, HL 18; HL Mathematics (AA veya AI) 6 veya SL Mathematics AA 7",
+          "GCSE higher numeracy şartı (GCSE Maths 6/B veya eşdeğeri)",
+          "İngilizce yeterliliği: Profile G (IELTS 6.5 genel; Reading ve Listening 7.0; diğer beceriler min 6.0)",
+          "Zorunlu birimler: makro, mikro, matematik, istatistik, ekonometri; BA Economics (L150 - Maths şartsız AAB) alternatif",
+          "Mülakat ve giriş sınavı yok (TMUA istenmiyor)"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Economics and Econometrics",
+        "ucas_or_program_code": "L140",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics dahil; bağlamsal teklif AAB",
+          "İngilizce yeterliliği: Profile G",
+          "Ekonometri ağırlıklı; Study Abroad varyantı (L142); Economics and Mathematics (LG11) ortak derecesi de var",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-econometrics/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Economics and Data Science",
+        "ucas_or_program_code": "L1G1",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA; bağlamsal teklif AAB",
+          "İngilizce yeterliliği: Profile G",
+          "Zorunlu: coding for economics and data analysis, machine learning, ekonometri, matematik, mikro/makro",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-data-science/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Economics and Politics",
+        "ucas_or_program_code": "LL12",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, Mathematics + essay temelli bir ders (Economics, History, English, Government and Politics, Philosophy vb. listeden); bağlamsal teklif ABB",
+          "İngilizce yeterliliği: Profile G",
+          "Study Abroad varyantı LL14; Political Economy içerikleri",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-politics/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Accounting and Finance",
+        "ucas_or_program_code": "NN43",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA; bağlamsal teklif ABB",
+          "İngilizce yeterliliği: Profile G",
+          "Temple Quarter kampüsü; Professional Placement ve Study Abroad varyantları; Economics and Accounting (LN14) ve Economics and Finance (LN13) ortak dereceleri de mevcut",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-finance/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Finance",
+        "ucas_or_program_code": "N300",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA; bağlamsal teklif ABB",
+          "İngilizce yeterliliği: Profile G",
+          "1. yıl teknik olmayan finans + kantitatif eğitim; kripto, FinTech, Big Data modülleri; MSci Finance with Innovation (N305) yükseltilmiş yolu",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-finance/"
+      },
+      {
+        "field_category": "econ_business_finance",
+        "name": "BSc Business and Management",
+        "ucas_or_program_code": "N200",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA; bağlamsal teklif ABB",
+          "GCSE higher numeracy şartı (Maths 6/B)",
+          "İngilizce yeterliliği: Profile G",
+          "Temple Quarter kampüsü; Business Analytics (N100), International Business Management ve Study Abroad varyantları",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-and-management/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "LLB Law",
+        "ucas_or_program_code": "M100",
+        "degree_type": "LLB",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA veya A*A*B; bağlamsal teklif AAB",
+          "IB: 38 puan, HL 18",
+          "LNAT ZORUNLU (Law National Aptitude Test); LNAT kuralları Bristol için özel: kayıt, test rezervasyonu, UCAS gönderimi ve sınavın TAMAMI 13 Ocak 2027'ye kadar yapılmış olmalı",
+          "İngilizce yeterliliği: Profile B (IELTS 7.0 genel; Writing 7.0, diğer beceriler 6.5)",
+          "Wills Memorial Building'deki geleneksel hukuk kütüphanesi ve mahkeme simülasyonu",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BSc Politics and International Relations",
+        "ucas_or_program_code": "L200",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, essay temelli bir ders dahil (listeden: Economics, History, English, Government and Politics, Philosophy, Sociology vb.); bağlamsal teklif ABB",
+          "İngilizce yeterliliği: Profile C (IELTS 6.5, tüm beceriler 6.5)",
+          "Study Abroad varyantı L201; Politics and Sociology (LL23), Social Policy and Politics (LL42) ortak dereceleri",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/bsc-politics-and-international-relations/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BA Politics, Philosophy and Economics (PPE)",
+        "ucas_or_program_code": "VL20",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, essay temelli bir ders dahil; bağlamsal teklif ABB",
+          "Mathematics A-level şartı YOK (ekonomi bileşeni başlangıç düzeyinde matematik içerir)",
+          "İngilizce yeterliliği: Profile B (IELTS 7.0; Writing 7.0, diğerleri 6.5)",
+          "Bristol PPE'nin ana kodu VL20 (Philosophy bölümü çatısı altında); Politics and Philosophy (VL52), Philosophy and Economics (VL51) ortak dereceleri de var",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/ba-politics-philosophy-and-economics/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "BSc Psychology",
+        "ucas_or_program_code": "C801",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, fen-ilgili dersten A (Biology, Chemistry, Computer Science, Further Mathematics, Geography, Mathematics, Physics, Psychology, Statistics); bağlamsal teklif AAB",
+          "GCSE higher numeracy şartı (GCSE Maths 6/B veya eşdeğeri)",
+          "İngilizce yeterliliği: Profile B (IELTS 7.0; Writing 7.0, diğerleri 6.5)",
+          "MSci Psychology and Neuroscience (CB81) ve MSci Psychology with Innovation yükseltilmiş yolları",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/psychology/bsc-psychology/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "BSc Neuroscience",
+        "ucas_or_program_code": "B140",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA, iki çekirdek fen/matematik dersi (Psychology, Biology/Human Biology, Chemistry, Physics, Mathematics/Further Mathematics); bağlamsal teklif ABB (AB)",
+          "İngilizce yeterliliği: Profile E",
+          "Merkezi sinir sistemi nörofizyolojisi, ilaç farmakolojisi; with Study in Industry (B141) ve MSci varyantları",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/bsc-neuroscience/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA English",
+        "ucas_or_program_code": "Q300",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAB; bağlamsal teklif BBB; BTEC DDD kabul",
+          "IB: 34 puan, HL 17",
+          "İngilizce yeterliliği: Profile A - Bristol'in EN YÜKSEK dil şartı (IELTS 7.5 genel, tüm beceriler 7.0)",
+          "Yaratıcı yazma ve disiplinler arası seçmeler; Study Abroad (Q301) ve joint honours varyantları (English and History QV31, English and Philosophy QV35, Film and English 6T3X)",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA History",
+        "ucas_or_program_code": "V100",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA; bağlamsal teklif ABB",
+          "IB: 36 puan, HL 18",
+          "İngilizce yeterliliği: Profile B (IELTS 7.0; Writing 7.0)",
+          "Ortaçağdan günümüze + yeni sosyal/kültürel/politik/çevresel tarihler; Study Abroad V102; History of Art ayrı alan",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/history/ba-history/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA Film and Television",
+        "ucas_or_program_code": "4M5N",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAB; bağlamsal teklif BBB; BTEC DDD",
+          "IB: 34 puan",
+          "İngilizce yeterliliği: Profile B",
+          "Bristol UNESCO City of Film (2017'den beri); kritik + pratik yaklaşım (sinematografi, senaryo yazımı, kısa film üretimi); son yılda yerleşim veya endüstri projesi",
+          "Portfolyo şartı resmi sayfada belirtilmemiş (UNVERIFIED); mülakat yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/film-television/ba-film-and-television/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA Music",
+        "ucas_or_program_code": "W300",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAB; bağlamsal teklif BBB",
+          "İngilizce yeterliliği: Profile B",
+          "Müzik tarihi, akustik ve elektroakustik kompozisyon, performans, kayıt/produksiyon; bire bir profesyonel çalgı eğitimi ve yıl sonu resitali",
+          "Girişte sınav/audition şartı resmi sayfada yazmıyor (UNVERIFIED); part-time seçeneği var (6 yıl)",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/music/ba-music/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA Theatre and Performance Studies",
+        "ucas_or_program_code": "2Q3W",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAB (Ba Film and Television ile aynı bant - ayrı sayfa bu turda açılmadı, UNVERIFIED); bağlamsal teklif BBB",
+          "İngilizce yeterliliği: Profile B (bant kardeş kurslardan)",
+          "Theatre and English (4CC8), Theatre and Film (4KDU), Theatre and Modern Languages (WR40) varyantları",
+          "Mülakat yok"
+        ],
+        "official_program_url": "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "true (koşullu) - Bristol Türkiye sayfası 'Anadolu Lisesi Diplomasi' ve 'Fen Lisesi Diplomasi' ile DOĞRUDAN GİRİŞİ değerlendiriyor: 11-12. sınıf ortalaması %74-%90 arası (kursun A-level eşdeğerine göre); Ön-Lisans Diplomasi GPA 3.1-3.5",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "if_below_threshold - ortalama eşikleri karşılanamazsa Bristol International Foundation Programme (IFP) rotası; IFP için Türkiye'de Lise Diplomasi ~%70 genel ortalama (tıp/diş IFP'sinde ilgili fen derslerinde ~%70) (Arama özetinden; IFP sayfası bu turda ayrıca açılmadı - UNVERIFIED)",
+      "minimum_gpa_percent": "%74-%90 (11-12. sınıf ortalaması; hangi ortalamanın hangi A-level teklifine karşılık geldiği kursa göre değişiyor ve resmi eşleştirme tablosu yayımlanmamış)",
+      "details": "Türkiye ülke sayfası yalnızca üç nitelik listeliyor: Anadolu Lisesi Diplomasi (%74-90, 11+12 ortalaması), Fen Lisesi Diplomasi (%74-90) ve Ön-Lisans Diplomasi (GPA 3.1-3.5). Devlet Lisesi / Kız-Erkek Lisesi ve diğer lise türleri sayfada YOK - bu tür diplomaların değerlendirilip değerlendirilmeyeceği UNVERIFIED. İngilizce eğitim veren özel liselerin diplomasına özel bir satır da yok. 'Bu nitelik bir teklif garantisi değildir' uyarısı sayfada mevcut; rekabet yoğun. UCAS kurum kodu BRISL B78. Bristol, İngiltere'nin Türk lise diplomasını bu kadar geniş kabul eden az sayıdaki yüksek seçici üniversitesinden biri (LSE ve Oxford Türk diplomasını hiç kabul etmiyor)."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_optional - Türk Anadolu/Fen Lisesi diploması %74+ ortalamayla AP'sİZ doğrudan giriş için değerlendiriliyor. AP, Bristol'in 'ABD yükseköğrenim rotası'nda nitelik olarak kabul ediliyor: US High School Diploma (min GPA 3.2; rekabetçi kurslarda 3.4) + onaylı listeden 3 ek nitelik (AP ≥4, SAT EBRW ≥650, ACT ≥28, Honors, Dual enrollment, IB HL, A-level kombinasyonları). Türk diploması + AP kombinasyonu için ayrı tanımlı bir tablo yok (UNVERIFIED)",
+      "min_ap_count": "Sabit AP adedi yayımlanmamış; ABD rotasında lise diploması + 'üç ek nitelik' kuralı geçerli ve AP Testler 'en az 4 (çoğunlukla 5)' skorla ek nitelik sayılıyor. ABD associate degree rotasında A-level eşdeğeri GPA tablosu: A*A*A→3.5, A*AA→3.4, AAA→3.3, AAB→3.2, ABB→3.0",
+      "min_ap_scores": "AP 4+ (çoğunlukla 5 bekleniyor). Kursun matematik şartı varsa AP Calculus BC 5 zorunlu; fizik için AP Physics 1, AP Physics 2 veya her iki AP Physics C kabul",
+      "ap_calc_ab_accepted": false,
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "ABD rotasında Mathematics şartı için AP Calculus BC 5 zorunlu ('Any course asking for maths must have specifically AP Calculus BC at grade 5'); Türk lise rotasında şart yok"
+        ],
+        "core_engineering": [
+          "ABD rotasında Calculus BC 5; fizik şartı AP Physics 1/2 veya Physics C ikilisiyle karşılanabiliyor",
+          "Mechanical/Aerospace/Civil A*AA+şartları için lise fen/matematik notları üzerinden değerlendirme (Türk rotası)"
+        ],
+        "design_3d_modeling": [
+          "Design Engineering Mathematics+STEM şartı; ABD rotasında Calculus BC 5 + STEM AP'si; Türk rotasında 11-12 ortalaması"
+        ],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [
+          "Chemistry + ikinci fen şartı: ABD rotasında hangi fen AP'lerinin (Biology/Chemistry) sayılacağı resmi sayfada ayrıca listelenmemiş (UNVERIFIED); Calculus BC kuralı matematik şartlı kurslarda geçerli"
+        ],
+        "medicine_health": [
+          "UCAT zorunlu (AP ile ilişkisi yok); Chemistry+ikinci fen şartının AP karşılığı UNVERIFIED"
+        ],
+        "econ_business_finance": [
+          "ABD rotasında Calculus BC 5 (Mathematics şartlı Economics kurslarında); Türk rotasında Maths şartı lise Matematik notuyla değerlendirilir"
+        ],
+        "law_ir_politics": [
+          "Ders bazlı AP şartı yok; essay-based subject şartı A-level konsepti, AP başvurularında eşdeğer değerlendirme UNVERIFIED"
+        ],
+        "psychology_cogsci": [
+          "fen-ilgili ders şartı: AP Biology/Chemistry/Physics/Calculus/Statistics beklenen adaylar; resmi AP eşdeğerlik listesi yok (UNVERIFIED)"
+        ],
+        "humanities_arts_media": [
+          "Ders bazlı AP şartı yayımlanmamış"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar ve AP Research kuralı Bristol'in resmi sayfalarında açıkça yazmıyor (UNVERIFIED) - çekirdek niteliğe sayılma ihtimali belirsiz, güvenilmemeli",
+        "AP Calculus AB: matematik şartlı hiçbir kursta kabul edilmiyor (yalnız BC 5)"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED - Bristol ABD sayfasında AP Seminar/Research için açık kural yok",
+      "ap_credit_exemption_note": "UNVERIFIED - Bristol'in AP ile 1. sınıf ders muafiyeti/kredi tablosu bu turda bulunamadı. AP skorları College Board kodu 5371 ile gönderiliyor (ABD sayfası)."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "ABD yükseköğrenim rotasında SAT (Evidence-Based Reading and Writing ≥650) veya ACT (≥28), AP'nin alternatifi olarak 'ek nitelik' sayılıyor; Türk lise diploması rotasında SAT/ACT şart değil. İngilizce yeterliliği için SAT/ACT alternatifleri profil bazında kabul: Profile G SAT Reading 33 + Writing 33; Profile B SAT R33/W35 veya ACT 28 English + 7 Writing; Profile C SAT R33/W32, ACT 23 English + 6 Writing (AP English 3/4 ile birlikte).",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "UCAT (University Clinical Aptitude Test) - Medicine A100 ve Dentistry A206",
+          "modules_or_topics": "Dört çoktan seçmeli alt test (Verbal Reasoning, Decision Making, Quantitative Reasoning, Situational Judgement); Bristol değerlendirmede SJT HARİÇ alt testlerin toplam skorunu kullanıyor",
+          "test_dates": "2026 döngüsü: kayıt ve burs başvuruları 20 Mayıs 2026 14:00; rezervasyon 23 Haziran 2026 14:00; testler 13 Temmuz - 24 Eylül 2026; son kayıt/rezervasyon 16 Eylül 2026 15:00; erişim düzenlemeleri 10 Eylül 15:00; sonuçlar Kasım başında üniversitelere iletiliyor",
+          "applies_to_programs": "MB ChB Medicine (A100): 2026 girişi mülakat eşiği Home 2240 / Overseas 2270. BDS Dentistry (A206): Home 2340 / Overseas 1970. Eşikler her yıl değişiyor (2027 döngüsü için güncellenecek)"
+        },
+        {
+          "exam_name": "LNAT (Law National Aptitude Test) - LLB Law M100",
+          "modules_or_topics": "Çoktan seçmeli + essay; Bristol değerlendirme ağırlığı resmi sayfada ayrıca açıklanmıyor",
+          "test_dates": "Bristol özel kuralı (lnat.ac.uk): kayıt, test rezervasyonu, UCAS gönderimi ve sınav - HEPSİ 13 Ocak 2027'ye kadar; test merkezi boş kalmaması için erken rezervasyon öneriliyor; LNAT bir döngüde tek deneme",
+          "applies_to_programs": "Zorunlu: LLB Law (M100) tüm başvuranlar"
+        }
+      ],
+      "interview_required": "Yalnız Tıp ve Diş: mülakat zorunlu, adaylar başvurudan sonraki Kasım-Nisan döneminde mülakata ulaşılabilir olmalı. Diğer tüm programlarda mülakat yok."
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "Bristol 'profil' sistemi kullanıyor (bu dosyadaki kurslar): Profile A (BA English, MB ChB, BDS): IELTS 7.5 genel + tüm beceriler 7.0; TOEFL (20 Oca 2026'ya kadar) 103 (R24 L22 S25 W24), (21 Oca 2026 sonrası yeni ölçek) 5.5 genel/5 her beceri; PTE 78/71; Cambridge C1/C2 184 her beceri. Profile B (LLB, Psychology, History, Music, Film and TV, PPE): IELTS 7.0 genel + Writing 7.0 + diğerleri 6.5; TOEFL (eski) 95 (UG W24; R22 L21 S23), (yeni) 5 genel/5 W/4.5 diğer; PTE 71 (W71, diğer 67); Cambridge C1 Grade C veya B2 184 W/176 diğer. Profile C (Politics and IR): IELTS 6.5 + tüm beceriler 6.5; TOEFL (eski) 88 (R22 L21 S23 W22), (yeni) 4.5/4.5; PTE 67/67; AP English 4, SAT R33/W32, ACT 23E+6W kabul. Profile E (CS, tüm mühendislik, Biochemistry, Biomedical Sciences, Cellular and Molecular Medicine, Neuroscience): IELTS 6.5 genel, en düşük 6.0; TOEFL (eski) 88 (R20 L19 S22 W22), (yeni) 4.5/4.5; PTE 67 (min 64); Cambridge C1 Grade B veya C+168. Profile G (Economics kursları, Accounting and Finance, Finance, Business and Management): IELTS 6.5 genel + Reading 7.0 + Listening 7.0 + diğer min 6.0; TOEFL (eski) 88 (R24 L22 S22 W22), (yeni ölçek) 5 R&L / 4.5 S&W; PTE 67 (R&L 71, diğer 64); AP English Language/Literature and Composition 3, SAT R33/W33, ACT 23E+7W kabul. Tüm profillerde tek oturum kuralı; testler kurs başlangıcından itibaren 2 yıl içinde; okul nitelikleri 7 yıl geçerli",
+      "rc_english_medium_waiver_accepted": "KISMEN - Bristol'in profil sayfaları 'English Medium of Instruction' mektubu ve 'son 4 yılı İngilizce tamamlanan lise eğitimi' (7 yıl geçerlilik) rotaları tanımlıyor; ancak bu rotaların hangi ülkelere uygulandığı (Türkiye dahil mi) profil sayfalarında açıkça listelenmemiş (UNVERIFIED). Majority English-speaking ülke vatandaşları genel muafiyet. Sertifika (IELTS) güvenli yol.",
+      "local_language_requirement": null,
+      "notes": "Duolingo English Test hiçbir profilde kabul edilmiyor. IGCSE English as a Second Language Profile A'da kabul edilmiyor. IB English A Literature SL/HL 6; A-level English C gibi okul nitelikleri de kabul listelerinde."
+    },
+    "application_process": {
+      "portal": "UCAS (kurum kodu BRISL B78); AP/SAT skorları College Board kodu 5371 ile gönderilir",
+      "deadlines": [
+        {
+          "round": "UCAS eşit değerlendirme son tarihi",
+          "date": "13 Ocak 2027, 18:00 (UK)",
+          "note": "Çoğu kurs için (ucas.com resmi)"
+        },
+        {
+          "round": "Tıp ve Diş UCAS son tarihi",
+          "date": "15 Ekim 2026, 18:00",
+          "note": "MB ChB A100 ve BDS A206; 5 tercihten en fazla 4'ü tıp/diş olabilir; aynı tarihte Oxford/Cambridge son tarihi"
+        },
+        {
+          "round": "UCAT",
+          "date": "Kayıt 20 Mayıs 2026; testler 13 Temmuz - 24 Eylül 2026",
+          "note": "Başvurudan ÖNCE alınmalı; son rezervasyon 16 Eylül 15:00"
+        },
+        {
+          "round": "LNAT (Bristol kuralı)",
+          "date": "13 Ocak 2027'ye kadar kayıt + rezervasyon + UCAS + sınav",
+          "note": "Yalnız LLB; her şey tek tarihe kadar bitmiş olmalı"
+        },
+        {
+          "round": "Think Big başvuru (tek tur)",
+          "date": "19 Mart 2027, 13:00 UK",
+          "note": "Sonuçlar Mayıs 2027 sonu; Eylül 2027 başlangıçlı uygun kurslara kabul öncesi de başvurulabilir"
+        },
+        {
+          "round": "Tıp/Diş mülakatları",
+          "date": "Kasım 2026 - Nisan 2027",
+          "note": "Bu aralıkta ulaşılabilir olmak zorunlu"
+        }
+      ],
+      "reference_letters_count": "1 akademik referans (UCAS standardı)",
+      "essays_or_personal_statement": "UCAS kişisel ifadesi; Bristol ayrı essay/ek form istemiyor (kurs sayfalarında ek essay yok)",
+      "portfolio_or_maker_supplement": "Kurs sayfalarında portfolyo veya maker supplement şartı görünmüyor; Film/Television ve Music'te pratik yetenek önemli ancak zorunlu portfolyo/audition şartı bu turda resmi olarak teyit edilmedi (UNVERIFIED)",
+      "required_documents_checklist": [
+        "UCAS başvurusu (B78) - tıp/diş için 15 Ekim 2026, diğerleri için 13 Ocak 2027",
+        "Anadolu/Fen Lisesi Diplomasi (11-12. sınıf ortalaması %74-90 arası hedef) veya AP/SAT/ACT tabanlı ABD rotası belgeleri",
+        "UCAT sonucu (tıp/diş; testler 13 Temmuz-24 Eylül 2026)",
+        "LNAT (yalnız LLB; her şey 13 Ocak 2027'ye kadar)",
+        "İngilizce yeterliliği (kursun profil seviyesine göre IELTS/PTE/TOEFL veya kabul edilen alternatif)",
+        "GCSE profile eşdeğerleri (numeracy şartı olan kurslarda matematik kanıtı)",
+        "Think Big burs başvurusu (19 Mart 2027 13:00)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "2027/28 1. yıl ücretleri kursa göre: £26,500 - LLB Law (M100), BSc Politics and International Relations (L200); £29,300 - BA English, BA History, BSc Economics (tüm varyantlar), BSc Accounting and Finance, BSc Finance, BSc Business and Management, BA PPE; £32,500 - BEng Civil, BEng Design Engineering, BA Film and Television, BA Music; £33,600 - BEng Mechanical, BEng Electrical and Electronic; £34,700 - BSc/MEng Computer Science, BEng AI, BEng Aerospace, BEng Engineering Mathematics, BSc Biochemistry, BSc Biomedical Sciences, BSc Cellular and Molecular Medicine, BSc Neuroscience, BSc Psychology; £47,600 - MB ChB Medicine; £51,600 - BDS Dentistry (tümü resmi kurs sayfalarından 'Year 1 fee 2027/28')",
+      "annual_tuition_eu": "Home ücreti £10,050/yıl (UK hükümeti tavanı); AB vatandaşları Brexit sonrası genellikle overseas ücret statüsünde",
+      "estimated_annual_living_cost": "Bristol'in resmi vize para sayfası: £1,203/ay (kursun en fazla 9 ayı) = 9 ay için £10,827; özel konutta paylaşımlı oda £600-£900+/ay (Bristol konut sayfası); üniversite konaklama ödemelerinden vize kanıtında indirim yapılabiliyor (sayfada £1,529 ve £1,570 iki farklı tavan yazıyor - tutarsızlık gaps'te)",
+      "visa_blocked_account_or_proof": "£1,203/ay × 9 ay £10,827 + CAS'ta yazan 1 yıl harç; para 28 gün üst üste hesapta olmalı (gov.uk genel kuralı); Bristol sayfası CAS'ta ödenmiş harç ve üniversite konaklama ödemelerinin indirilebileceğini belirtiyor",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Think Big Undergraduate Scholarships",
+          "coverage": "Öğrenim ücreti indirimi; önceki döngülerde yıllık £6,500 veya £13,000 (4 yıla kadar yenilenebilir - toplam £52,000'a kadar); 2027 sayfasında tutarlar ayrıca listelenmemiş (UNVERIFIED)",
+          "criteria": "Overseas ücret statüsünde olmak; Eylül 2027'de uygun (yüz yüze, 4 yıla kadar) lisans kursuna başvurmuş olmak (teklif şart değil); uzaktan/online/part-time hariç; tek başvuru Think Big + GREAT Scholarships + M S Siriwardena + Michael Wong Pakshong ödüllerini birlikte kapsıyor",
+          "deadline": "19 Mart 2027, 13:00 UK (tek tur); sonuçlar Mayıs 2027 sonu"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": null,
+    "fit_by_field": {
+      "cs_software": "BSc Computer Science (G400; A*AA Maths A*), CS with AI (G405), MEng CS (G403), BEng Artificial Intelligence (G164) + BSc/MEng Mathematics and Computer Science (GG14/GG1K). Maker space (dijital fabrikasyon, elektronik, ürün tasarımı), GPU laboratuvarları. İngilizce profili düşük (E: 6.5/6.0).",
+      "core_engineering": "Ortak teknik ilk yıllı 5 dal: Mechanical (H305/H300), Aerospace (H405/H410), Civil (H205/H200), Electrical and Electronic (H600/H606) + Mechanical and Electrical (H361/H360). Mühendislik matematiği ayrı güçlü bölüm (G162/G161). Mechanical/Aero/Civil A*AA (Maths+ikinci dersten A*) - Bristol'in en yüksek mühendislik şartı; EEE AAA.",
+      "design_3d_modeling": "BEng/MEng Design Engineering (H105/H100): ürün/industrial design odaklı mühendislik derecesi; Mathematics+STEM A*A şartı; portfolyo istenmiyor; makerspace'te dijital fabrikasyon ve ürün tasarımı. Bristol'de mimarlık lisansı yok.",
+      "biomedical_bioeng": null,
+      "molecular_compbio": "FENS biyobilim ağırlıklı: Biochemistry (C700 + Medical Bio C720 + MolBio&Biotech C790 + MSci), Biomedical Sciences (B900), Cellular and Molecular Medicine (B130; en düşük şart AAB), Cancer Biology and Immunology (B131), Medical Microbiology (C521), Virology and Immunology (C540). Hepsi Chemistry + ikinci fen şartlı.",
+      "medicine_health": "MB ChB Medicine (A100; 5 yıl; UCAT + Kasım-Nisan mülakatı; GMC akreditasyonlu; overseas £47,600; 2026 mülakat eşiği Home 2240/Overseas 2270) ve BDS Dentistry (A206; UCAT; DBS; GDC; £51,600; eşik 2340/1970). Gateway yolları (A108/A208) bağlamsal. Diş hijyen/terapi ayrı programlar.",
+      "econ_business_finance": "School of Economics geniş: BSc Economics (L100; A*AA Maths), Econ and Econometrics (L140), Econ and Data Science (L1G1), Econ and Politics (LL12), Econ and Mathematics (LG11), Maths'sız BA Economics (L150); Accounting and Finance (NN43), Finance (N300), Business and Management (N200) Temple Quarter'da. TMUA/ek sınav yok; İngilizce Profile G'de AP English 3/SAT/ACT kabulü.",
+      "law_ir_politics": "LLB Law (M100; A*AA veya A*A*B; LNAT Bristol özel kuralı - her şey 13 Oca 2027'ye kadar; £26,500 en düşük ücretlerden), Politics and International Relations (L200; AAA essay-based; Profile C en esnek İngilizce), PPE (VL20; Maths'sız AAA essay-based). Law with Study Abroad/Crancontinental varyantları.",
+      "psychology_cogsci": "BSc Psychology (C801; A*AA fen-ilgili dersten A; GCSE maths şartı; Profile B), BSc Neuroscience (B140; AAA iki fen/matematik; Profile E), MSci Psychology and Neuroscience (CB81).",
+      "humanities_arts_media": "BA English (Q300 - Profile A ile Bristol'in en yüksek dil şartı), History (V100), Film and Television (4M5N - UNESCO City of Film), Music (W300 - bire bir çalgı eğitimi), Theatre and Performance Studies (2Q3W) ve çok sayıda joint honours. Portfolyo/audition şartları resmi sayfalarda belirtilmemiş (UNVERIFIED)."
+    },
+    "general_notes": {
+      "advantages": [
+        "Türk Anadolu ve Fen Lisesi diploması %74+ ortalamayla AP'sİZ doğrudan kabul - İngiltere'nin yüksek seçici üniversitelerinde nadir (LSE/Oxford Türk diplomasını hiç kabul etmiyor)",
+        "BEng Design Engineering: 3B/ürün tasarımı alanında portfolyosuz, mühendislik-tabanlı gerçek lisans (Bristol'e özgü güçlü kart)",
+        "Mühendislikte ortak teknik ilk yıl: Aerospace/Civil/Mechanical/Design Engineering arasında geçiş esnekliği",
+        "Tıp ve diş için UCAT mülakat eşikleri resmî olarak yayımlanıyor (2026: tıp 2240/2270, diş 2340/1970) - hedefleme mümkün",
+        "İngilizce profillerinde AP English (3/4), SAT ve ACT alternatifleri kabul ediliyor (Profile G'de AP English 3; Profile B/C'de 4); IELTS'siz yollar mevcut",
+        "Think Big bursu her yıl tek tur (19 Mart 2027) ve tek form ile 4 ödül programını kapsıyor",
+        "LLB ve Politics and IR £26,500 ile İngiltere'nin benzer kalibredeki okulları arasında göreli düşük ücret",
+        "Film and Television: UNESCO City of Film ekosistemi; English bölümünde Profile A yüksek akademik prestij"
+      ],
+      "risks_and_traps": [
+        "Türkiye listesinde yalnız Anadolu Lisesi, Fen Lisesi ve Ön-Lisans var: Devlet Lisesi ve İngilizce eğitim veren özel liseler için açık satır yok - okul türü önceden yazılı teyit edilmeli",
+        "%74-%90 aralığının hangi kursa hangi ortalamayla giriş sağladığı eşlenmemiş; A*AA isteyen kurslar (CS, Mech/Aero/Civil, Ekonomi, LLB) büyük olasılıkla aralığın üst ucuna (%88-90+) bakıyor",
+        "Tıp/diş: UCAT'ın başvurudan ÖNCE (en geç 24 Eylül 2026 test tarihi) tamamlanması ve 15 Ekim 2026 UCAS son tarihi - L11 yazına kaydırılamaz; UCAS'ta 5 tercihten en fazla 4 tıp/diş",
+        "LNAT Bristol'de kayıt+rezervasyon+UCAS+sınavın hepsi 13 Ocak 2027'ye sığdırılmalı; Aralık testi fiilen son hafta",
+        "Biyomedikal mühendisliği lisansı YOK (biomedical_bioeng alanı boş); en yakın yol Design Engineering veya FENS biyobilimler",
+        "Bristol'de mimarlık lisansı yok (tasarım hedefi için tek seçenek Design Engineering)",
+        "AP Seminar/AP Research'ün sayılıp sayılmadığı yazılmıyor - güvenilmemeli",
+        "Mechanical/Aerospace/Civil A*AA Mathematics+ikinci dersten A* ister - Türk lise notlarında 11-12 Matematik ve fen notlarının çok yüksek olması gerekir",
+        "Vize para sayfasında konaklama indirimi için iki farklı tavan (£1,529 / £1,570) yazıyor - güncel kural teyit edilmeli",
+        "QS 2026 #51 ve subject sıraları resmi Bristol bülteninden teyit edilmedi",
+        "Think Big 2027 tutarları sayfada yayımlanmadı (önceki döngü £6,500/£13,000 referans)"
+      ],
+      "rk_l11_l12_course_advice": "Bristol'i açık tutmak için: (1) L11-L12 11-12. sınıf ortalamasını mümkünse %88-92 bandında tut - A*AA şartlı kurslar (CS, Mechanical, Aerospace, Civil, Economics, LLB) üst bandı bekler; Matematik ve fen derslerinde tek tek çok yüksek notlar kritik; (2) AP Calculus BC + AP Physics yine de sun: Türk diploması + AP kombinasyonu resmi olarak eşlenmemiş olsa da ek kanıt güçlendirir ve İngilizce profillerini (AP English 3/4) kapatabilir; (3) tıp/diş hedefin varsa UCAT'a L11 yazında (Temmuz-Eylül 2026 penceresi) gir ve 15 Ekim 2026 UCAS son tarihine göre 4 tercihi planla - Bristol eşikleri (2026: 2240/2270) referans; (4) hukuk için LNAT'ı L12 Ekim-Aralık'ta bitir (Bristol kuralı: her şey 13 Ocak 2027'ye kadar); (5) tasarım ilgin varsa BEng Design Engineering'i hedefle - portfolyo istenmiyor, Mathematics+STEM şartını (Design & Technology dahil STEM listesi) ders seçimine göre kur; (6) İngilizce: hedef kursun profilini bil - CS/müh/fen Profile E (6.5/6.0), Psikoloji/Hukuk Profile B (7.0 W), İngilizce/Tıp/Diş Profile A (7.5/7.0); AP English veya SAT ile Profile G/B/C alternatifleri değerlendir; (7) ekonomi rotasında Maths şartsız BA Economics (L150, AAB) düşük riskli yedek; (8) 19 Mart 2027 Think Big son tarihini takvime yaz (kabul öncesi başvurulabilir)."
+    },
+    "verification_gaps": [
+      "Türkiye sayfasındaki %74-%90 aralığının tek tek kursların A-level tekliflerine (ABB...A*A*A) nasıl eşlendiği resmi eşleştirme tablosu olarak yayımlanmamış; Undergraduate Admissions'dan yazılı teyit önerilir",
+      "Devlet Lisesi ve İngilizce eğitim veren özel Türk lisesi diplomalarının Bristol Türkiye değerlendirmesindeki yeri açıklanmamış (Türkiye sayfası yalnız Anadolu/Fen/Ön-Lisans listeliyor)",
+      "AP Seminar ve AP Research'ün Bristol değerlendirmesindeki durumu resmi sayfalarda yazmıyor (UNVERIFIED)",
+      "Türk diploması + AP kombinasyonu için ayrı bir değerlendirme tablosu yok; AP'nin lise ortalamasına eklenen ağırlığı UNVERIFIED",
+      "Chemistry+ikinci fen şartlı kurslarda (Biochemistry, Biomedical Sciences, Medicine, Dentistry, Cellular and Molecular Medicine) hangi AP sınavlarının şartı karşıladığı listelenmemiş",
+      "English Medium of Instruction mektubu ve 'son 4 yıl İngilizce lise' rotalarının Türkiye için geçerli olup olmadığı profil sayfalarında ülke listesiyle açık değil (UNVERIFIED)",
+      "Film and Television ve Music'te zorunlu portfolyo/audition şartı bu turda resmi olarak teyit edilmedi (kurs sayfalarında şart görünmüyor)",
+      "Think Big 2027 ödül tutarları ve adetleri resmi sayfada yayımlanmadı (önceki döngülerde yıllık £6,500/£13,000)",
+      "QS 2026 genel sırası (#51) ve subject sıraları Bristol'in kendi resmi bülteninden teyit edilemedi; Bristol lisans sayfasındaki '8th in the UK (QS 2027)' ifadesi teyit edildi",
+      "Bristol'in kendi resmi yıllık yaşam gideri tahmini ayrı bir sayfadan çekilemedi; yalnız UKVI £1,203/ay (9 ay £10,827) ve özel konut £600-£900+/ay resmi kayıtlar var",
+      "Vize kanıtında üniversite konaklama indirimi tavanı sayfada £1,529 ve £1,570 olarak iki farklı yazıyor - içsel tutarsızlık",
+      "UCAT mülakat eşikleri 2026 girişi değerleri; 2027 döngüsü eşikleri sınav sonuçlarına göre güncellenecek",
+      "Bristol International Foundation Programme'ın Türkiye şartı (~%70) arama özetinden; IFP sayfası ayrıca açılmadı (UNVERIFIED)",
+      "Theatre and Performance Studies (2Q3W) ayrı kurs sayfası açılmadı; şartlar kardeş kurs bantlarından (UNVERIFIED)",
+      "Tıp/dişte uluslararası (overseas fee status) kontenjan sınırının yayımlanmış bir sayısı bulunamadı",
+      "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+    ],
+    "source_urls": [
+      "https://www.bristol.ac.uk/study/undergraduate/",
+      "https://www.bristol.ac.uk/study/undergraduate/subjects/",
+      "https://www.bristol.ac.uk/international/countries/turkey.html",
+      "https://www.bristol.ac.uk/international/countries/usa.html",
+      "https://www.bristol.ac.uk/study/language-requirements/profile-a/",
+      "https://www.bristol.ac.uk/study/language-requirements/profile-b/",
+      "https://www.bristol.ac.uk/study/language-requirements/profile-c/",
+      "https://www.bristol.ac.uk/study/language-requirements/profile-e/",
+      "https://www.bristol.ac.uk/study/language-requirements/profile-g/",
+      "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships",
+      "https://www.bristol.ac.uk/directory/visas/student-visa/apply/money",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science-with-artificial-intelligence/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/meng-computer-science/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/artificial-intelligence/beng-artificial-intelligence/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/mechanical-engineering/beng-mechanical-engineering/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/beng-aerospace-engineering/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/civil-engineering/beng-civil-engineering/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/electrical-electronic-engineering/beng-electrical-and-electronic-engineering/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/engineering-maths/beng-engineering-mathematics/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/design-engineering/beng-design-engineering/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/biochemistry/bsc-biochemistry/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/biomedical-sciences/bsc-biomedical-sciences/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/cellular-molecular/bsc-cellular-and-molecular-medicine/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/medicine/mb-chb-medicine/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/dentistry/bds-dentistry/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-econometrics/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-data-science/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/economics/bsc-economics-and-politics/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-accounting-and-finance/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/accounting-finance/bsc-finance/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/business-and-management/bsc-business-and-management/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/law/llb-law/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/politics-international-relations/bsc-politics-and-international-relations/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/ba-politics-philosophy-and-economics/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/psychology/bsc-psychology/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/neuroscience/bsc-neuroscience/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/english/ba-english/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/history/ba-history/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/film-television/ba-film-and-television/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/music/ba-music/",
+      "https://www.bristol.ac.uk/study/undergraduate/2027/theatre/",
+      "https://www.ucat.ac.uk/about-ucat/ucat-test-dates/",
+      "https://www.lnat.ac.uk/registration/dates-and-deadlines/",
+      "https://www.ucas.com/undergraduate/applying-university/ucas-undergraduate-when-apply"
+    ],
+    "verified_date": "2026-12-21"
+  },
+  {
+    "id": "uk_durham",
+    "university_name": "Durham University",
+    "country": "İngiltere",
+    "region": "UK",
+    "official_domain": "durham.ac.uk",
+    "academic_year_checked": "2027 girişi, Eylül 2027 (2026-12-21 tarihinde resmi kurs sayfaları 'september-2027' döngüsüyle yayımlı; UCAS eşit değerlendirme son tarihi 13 Ocak 2027 18:00)",
+    "qs_2026_overall": "Resmi sayfada tekil sıra sayısı yayımlanmamış: Durham'ın kendi kurs sayfası 'World Top 100 University in the QS World University Rankings 2027' (BSc Computer Science sayfası) ve kurs veritabanı sayfası '22 subjects in the World Top 100 (QS World University Rankings by Subject 2026)' yazıyor. QS 2026 genel sırasının sayısı bu turda resmi kaynaktan teyit edilmedi (UNVERIFIED)",
+    "qs_2026_engineering_or_subject": "Law: Joint #49 - QS World University Rankings by Subject 2026 (Durham Law School resmi sayfası; ayrıca 5th The Complete University Guide 2027, 5th The Guardian 2027, 4th The Times and Sunday Times Good University Guide 2027). CS/mühendislik alan sıraları bu turda ayrı sayfadan teyit edilmedi (UNVERIFIED)",
+    "programs": [
+      {
+        "field_category": "cs_software",
+        "name": "BSc Computer Science",
+        "ucas_or_program_code": "G400",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics'ten A; bağlamsal teklif AAB (Mathematics A)",
+          "GCSE eşdeğerleri: Lise Diplomasi ders notu A/7 için %80, B/6 için %70, C/4 için %60 (Türkiye tablosu)",
+          "İngilizce müfredatlı A-level fen derslerinde pratik bileşen geçme şartı (yalnız İngilizce sınav kurulu)",
+          "Mülakat yok; CS'de ek sınav şartı yok",
+          "Resmi link ağında yükseltilmiş yollar da yayımlı: computer-science-g406 (MSci) ve Computer Science and Mathematics (G411/G425) - ayrı kurs sayfaları bu turda açılmadı (UNVERIFIED)"
+        ],
+        "official_program_url": "https://www.durham.ac.uk/study/courses/computer-science-g400/"
+      },
+      {
+        "field_category": "core_engineering",
+        "name": "General Engineering (BEng/MEng çatısı)",
+        "ucas_or_program_code": "H100",
+        "degree_type": "BEng (3 yıl) / MEng (4 yıl)",
+        "duration_years": "3-4",
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, Mathematics ve Biology/Chemistry/Geology/Physics'ten biri; bağlamsal teklif AAB",
+          "Türkiye rotasında 'required subjects' (Matematik + fen) 11-12. sınıfta %85 bekleniyor",
+          "Bilim A-level pratik bileşeni geçme şartı (İngilizce sınav kurulu için)",
+          "Durham mühendisliği genel ilk yıl modeli: resmi link ağında branş kursları yayımlı - Aeronautical (H411), Civil (H211), Electrical (H511), Electronic (H711), Mechanical (H311); branş kurs sayfaları bu turda ayrıca açılmadı (UNVERIFIED)",
+          "Mülakat yok; ek sınav yok"
+        ],
+        "official_program_url": "https://www.durham.ac.uk/study/courses/general-engineering-h100/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "LLB Law",
+        "ucas_or_program_code": "M101",
+        "degree_type": "LLB",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA (ders şartı yok); bağlamsal teklif AAB",
+          "LNAT ZORUNLU: 'Applicants are required to take the LNAT for entry'; Durham Law School LNAT'ı seçimde kullanıyor",
+          "LNAT takvimi (lnat.ac.uk Durham kuralı): kayıt 1 Ağustos 2026'da açılır; Bristol & Durham grubunda kayıt + rezervasyon + UCAS + sınavın TAMAMI 13 Ocak 2027'ye kadar; döngüde tek deneme",
+          "Deferred entry yalnız istisnai durumlarda; resit kabul (negatif etkilemez)",
+          "Placement year ve year abroad yolları var (3→4 yıl; kontenjan yoğunluğu yüksek)",
+          "Law #49 QS Subject 2026; mülakat yok",
+          "Law with Foundation (M102) ve Senior Status (M105) yolları resmi linklerde mevcut (ayrı sayfalar bu turda açılmadı)"
+        ],
+        "official_program_url": "https://www.durham.ac.uk/study/courses/law-m101/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BA Politics",
+        "ucas_or_program_code": "L200",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA (ders şartı yok); bağlamsal teklif ABB",
+          "Resit kabul; deferred entry kabul",
+          "Politics and International Relations (L253) ortak derecesi resmi link ağında yayımlı (ayrı sayfa bu turda açılmadı)",
+          "Mülakat ve ek sınav yok"
+        ],
+        "official_program_url": "https://www.durham.ac.uk/study/courses/politics-l200/"
+      },
+      {
+        "field_category": "law_ir_politics",
+        "name": "BA International Relations",
+        "ucas_or_program_code": "L250",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA (ders şartı yok); bağlamsal teklif ABB",
+          "Resit kabul; mülakat ve ek sınav yok",
+          "Politics and International Relations (L253) kombinasyonu da mevcut"
+        ],
+        "official_program_url": "https://www.durham.ac.uk/study/courses/international-relations-l250/"
+      },
+      {
+        "field_category": "psychology_cogsci",
+        "name": "BSc Psychology",
+        "ucas_or_program_code": "C800",
+        "degree_type": "BSc",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAA (belirli ders şartı YOK; fen+beşeri ders kombinasyonu teşvik ediliyor); bağlamsal teklif ABB",
+          "Resit kabul; deferred entry kabul",
+          "Philosophy and Psychology (CV85) ve Psychology and Anthropology (CL86) ortak dereceleri resmi link ağında yayımlı (ayrı sayfalar bu turda açılmadı)",
+          "Mülakat ve ek sınav yok"
+        ],
+        "official_program_url": "https://www.durham.ac.uk/study/courses/psychology-c800/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA English Literature",
+        "ucas_or_program_code": "Q300",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, English Literature veya combined English Literature and Language'dan A; bağlamsal teklif AAB",
+          "Resit kabul (negatif etkilemez); deferred entry kabul",
+          "English Literature and History (QV21) ve English Literature and Philosophy (QV35) kombinasyonları resmi linklerde mevcut",
+          "Mülakat ve ek sınav yok"
+        ],
+        "official_program_url": "https://www.durham.ac.uk/study/courses/english-literature-q300/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA History",
+        "ucas_or_program_code": "V100",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: A*AA, History dahil; bağlamsal teklif AAB",
+          "'Ancient History' dersinin yerine 'History' kabul edilmiyor (açık kural)",
+          "Ancient/Medieval/Modern History (V101) ve English Literature and History (QV21) kombinasyonları resmi linklerde mevcut",
+          "Resit kabul; mülakat ve ek sınav yok"
+        ],
+        "official_program_url": "https://www.durham.ac.uk/study/courses/history-v100/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA Music",
+        "ucas_or_program_code": "W300",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAB; bağlamsal teklif BBB",
+          "Ana çalgıda Grade 7-8 'tavsiye edilir ama kesinlikle şart değil'; AUDITION YOK; klavye becerisi tavsiye",
+          "Resit kabul; mülakat yok"
+        ],
+        "official_program_url": "https://www.durham.ac.uk/study/courses/music-w300/"
+      },
+      {
+        "field_category": "humanities_arts_media",
+        "name": "BA Visual Arts and Film",
+        "ucas_or_program_code": "VA01",
+        "degree_type": "BA",
+        "duration_years": 3,
+        "language": "İngilizce",
+        "numerus_fixus_or_capped": true,
+        "subject_specific_prereqs": [
+          "A-level teklifi: AAB; bağlamsal teklif BBB; BTEC DDD; IB 35 puan (HL 6-6-5)",
+          "Ders bazlı ön şart yayımlanmamış; değerlendirme modülleri: essay, portfolyo, film üretimi, proje ve dissertation",
+          "Durham'da ayrı mimarlık/tasarım lisansı yok; görsel sanat-film bu alanın tek lisans kartı",
+          "Mülakat ve giriş sınavı yok"
+        ],
+        "official_program_url": "https://www.durham.ac.uk/study/courses/visual-arts-and-film-va01/september-2027/"
+      }
+    ],
+    "turkish_diploma_policy": {
+      "direct_entry_allowed": "true (koşullu) - Durham Türkiye tablosu Türk Lise Diplomasi'sini ONAYLI bir liseden gelmek ve 12. sınıf (Year 12) notunun belirtilmesi şartıyla kabul ediyor; A*AA için ≥%88, AAA için ≥%85 (gerekli derslerde %85), AAB için ≥%80, ABB için ≥%75 (11+12 ortalaması tablosu)",
+      "requires_yks_placement": false,
+      "requires_foundation_or_studienkolleg": "if_below_threshold - Eşikleri karşılayamayan öğrenciler için Durham University International Study Centre (ISC) International Foundation Year yolu resmi giriş şartları sayfasında tanımlı; ISC giriş şartları ve ücretleri ayrıca açılmadı (UNVERIFIED)",
+      "minimum_gpa_percent": "A*A*A ≥%90, A*AA ≥%88, AAA ≥%85 (gerekli dersler %85), AAB ≥%80, ABB ≥%75; ders bazlı A-level eşdeğeri: A* = %90, A = %85, B = %80; GCSE Maths eşdeğeri: A/7 = %80, B/6 = %70, C/4 = %60",
+      "details": "Durham'ın her kurs sayfasındaki Türkiye bloğu aynı tabloyu paylaşıyor: 'A Turkish Lise Diplomasi from an approved High School with the final year (Year 12) grade shown and with 85% in required subjects.' Kritik nokta: okulun Durham'ın onaylı lise listesinde olup olmadığı yayımlanmıyor ve sayfa 'emin değilsen bize yazın' diyor - İngilizce eğitim veren özel Türk liselerinin bu listede olup olmadığı UNVERIFIED (Ask Us formu ile teyit gerekiyor). Tablo birden fazla niteliği birleştirmeye izin veriyor: 'If you have multiple qualifications, these equivalencies apply' ve Türkiye bloğu 'Students studying A-Levels, IB, American APs/SATs, or other recognised international qualifications in addition to the Turkish Lise Diplomasi...' ifadesiyle Türk diploması + AP/SAT kombinasyonunu resmi olarak tanıyor. Bristol'in aksine Durham tablosu net ve eşikleri düşük (A*AA için %88; Bristol aralığı %74-90'da eşleştirme belirsiz). Postgraduate tablosu ayrı (Lisans Diplomasi kategorili)."
+    },
+    "ap_requirements": {
+      "ap_required_or_accepted": "accepted_optional - Türk Lise Diplomasi onaylı okuldan %85+ ile AP'sİZ değerlendirilebiliyor; ayrıca Türkiye bloğu Türk diplomasına EK American APs/SATs kombinasyonunu resmi olarak tanıyor. ABD okulları için iki yol: (1) AP müfredatı sunan okullar AP SINAVLARINI sunmak ZORUNDA; (2) AP müfredatı sunmayan okullarda honours dersleri kabul ediliyor",
+      "min_ap_count": "ABD/AP rotası (North America sayfası tablosu): A*A*A ve A*AA için 3 AP 5,5,5 (veya 2 AP 5,5 + bir ek nitelik); AAA için 3 AP 5,5,5 VEYA 4 AP 5,5,4,4 (veya 2 AP 5,5 + ek nitelik); AAB ve ABB için 3 AP 5,4,4 (veya 2 AP 5,4 + ek nitelik). Ek nitelik seçenekleri: Honours dersi (A+/A/B+), SAT I (1390/1350/1290 - RW ve Math alt eşiklerle), ACT (30/28), 1 yıllık Dual Enrolment/College dersi",
+      "min_ap_scores": "A*A*A/A*AA: 5,5,5; AAA: 5,5,5 veya 5,5,4,4; AAB/ABB: 5,4,4. Honours rotasında genel GPA 3.7 + 11. ve 12. sınıfta en az 2 yıl uzunlukta honours dersi şart",
+      "ap_calc_ab_accepted": "UNVERIFIED - Durham'ın ABD sayfasında AP Calculus AB/BC ayrımı için açık bir satır yok; 'subject specific requirements' matematik şartlı programlarda AP ile nasıl karşılanır ayrıca yazılmamış (North.America@durham.ac.uk'dan teyit gerekli)",
+      "mandatory_ap_subjects_by_field": {
+        "cs_software": [
+          "BSc Computer Science Mathematics A şartı: AP rotasında hangi AP Calculus'un bu şartı karşıladığı resmi olarak yazılmamış (UNVERIFIED); Türk diploması rotasında ders şartı 12. sınıf Matematik %85 üzerinden"
+        ],
+        "core_engineering": [
+          "General Engineering Mathematics + fen şartı; AP rotasında Calculus + Physics eşlenmesi resmi sayfada açık değil (UNVERIFIED)"
+        ],
+        "design_3d_modeling": [],
+        "biomedical_bioeng": [],
+        "molecular_compbio": [],
+        "medicine_health": [],
+        "econ_business_finance": [],
+        "law_ir_politics": [
+          "LLB'de ders şartı yok; LNAT AP'lerin yerine geçmez (AP ile birlikte de LNAT zorunlu)"
+        ],
+        "psychology_cogsci": [
+          "Psychology'de ders şartı yok - AP kombinasyonu serbest"
+        ],
+        "humanities_arts_media": [
+          "English Literature'da English Literature A şartı: AP English Literature/Language 5'in bu şartı karşılayıp karşılamadığı yazılmamış (UNVERIFIED)"
+        ]
+      },
+      "excluded_ap_subjects": [
+        "AP Seminar ve AP Research kuralı Durham'ın resmi sayfalarında yazmıyor (UNVERIFIED)",
+        "AP müfredatlı okuldan gelen adayın AP sınavı sunmaması: kabul edilmeme riski (resmi kural)"
+      ],
+      "ap_seminar_research_counted": "UNVERIFIED - Durham resmi sayfalarında AP Capstone/Seminar/Research için açık kural yok",
+      "ap_credit_exemption_note": "UNVERIFIED - Durham'da AP ile 1. sınıf ders muafiyeti/kredisine dair resmi tablo bu turda bulunamadı. AP sınavlarının başvuru anında tamamlanmış olması gerekmiyor: '12. sınıfta sınava giriyor' olan adaylar tamamlanmış + bekleyen skorlarla değerlendiriliyor (North America sayfası)."
+    },
+    "standardized_and_entrance_tests": {
+      "sat_act_policy": "AP rotasında ek nitelik olarak SAT I 1390 (min 720 RW / 650 M), 1350 (min 700 RW / 650 M) veya 1290 (min 650 RW / 620 M); ACT 30 veya 28 - A-level eşik kademelerine göre. Honours rotasında GPA 3.7 temel şart. Türk diploması rotasında SAT/ACT şart değil ama 'ek nitelik' olarak tanınıyor (Türkiye bloğu APs/SATs kombinasyonunu yazıyor). İngilizce yeterliliği için SAT/ACT alternatifleri resmi olarak listelenmemiş (UNVERIFIED)",
+      "subject_entrance_tests": [
+        {
+          "exam_name": "LNAT (Law National Aptitude Test) - LLB Law M101",
+          "modules_or_topics": "Çoktan seçmeli bölüm + essay; Durham Law School LNAT'ı kabul seçiminde kullanıyor; giriş şartları sayfası 'Law dersleri için kesinlikle önerilen ve teklif seçiminde kullanılan' tanımını veriyor, Law M101 sayfası ise 'required' diyor (iki ifade arasındaki ton farkı notlandı; M101 sayfası bağlayıcı)",
+          "test_dates": "Kayıtlar 1 Ağustos 2026'da açılıyor; Durham kuralı (lnat.ac.uk): kayıt, rezervasyon, UCAS gönderimi ve sınavın tamamı 13 Ocak 2027'ye kadar; döngüde tek deneme; ücretler (lnat.ac.uk 2025-26 etiketi): UK/EU £75, EU dışı £120",
+          "applies_to_programs": "Zorunlu: LLB Law (M101). Üniversite giriş şartları sayfası 'Law ve Mathematics için konu testi güçlü şekilde önerilir, teklif seçiminde kullanılır' der; Mathematics'te kullanılan test TMUA/STEP'tir (aşağıda)"
+        },
+        {
+          "exam_name": "TMUA veya STEP (opsiyonel) - Mathematics G100",
+          "modules_or_topics": "Durham Mathematics giriş sayfası: 'accepted mathematics test' (TMUA veya STEP) yeterince yüksek skor A-level veya eşdeğer şartlarında İNDİRİM (alternatif teklif) sağlayabilir; Mathematics and Statistics (G111/G114) için TMUA güçlü önerilir",
+          "test_dates": "TMUA 2026-27: oturumlar 12-16 Ekim 2026 / 4-8 Ocak 2027 (UAT-UK); STEP Haziran oturumu (Cambridge Assessment Admissions Testing); opsiyonel ders - şart değil",
+          "applies_to_programs": "Opsiyonel: Mathematics (G100) ve Mathematics and Statistics (G111/G114). Computer Science G400 için test şartı yok"
+        }
+      ],
+      "interview_required": "Hayır - incelenen tüm kurslarda mülakat yok (üniversite giriş şartları sayfası: mülakat yalnız Primary Education ve Foundation programlarında)"
+    },
+    "language_requirements": {
+      "english_tests_and_min_scores": "UNVERIFIED (sayfa içeriği bu turda okunamadı) - Durham'ın İngilizce şartları sayfasındaki test skorları JavaScript ile yükleniyor; kesin IELTS/TOEFL eşikleri bu turda teyit edilmedi. Doğrulanabilen genel politika (giriş şartları sayfası): 'If you aren't studying in a majority English speaking country, then you will need to demonstrate English language proficiency through an accepted English language test' - yani Türkiye'den başvuran her aday için İngilizce testi bekleniyor; ayrı bir İngilizce-eğitim-dili muafiyet satırı görünmedi",
+      "rc_english_medium_waiver_accepted": false,
+      "local_language_requirement": null,
+      "notes": "Durham'ın kabul ettiği İngilizce testleri ve band skorları (IELTS/TOEFL/PTE/Cambridge) kurs sayfalarındaki İngilizce gereksinimler sekmesinden JS ile geliyor; sonraki turda kesin skorların çekilmesi gerekiyor. PTE Academic ve IELTS One Skill Retake gibi alternatifler de bu turda teyit edilmedi."
+    },
+    "application_process": {
+      "portal": "UCAS (Durham kurum kodu D86 - resmi Business School sayfası 'For Durham University choose D86')",
+      "deadlines": [
+        {
+          "round": "UCAS eşit değerlendirme son tarihi",
+          "date": "13 Ocak 2027, 18:00 (UK)",
+          "note": "Tüm lisans kursları (ucas.com resmi)"
+        },
+        {
+          "round": "LNAT (Durham kuralı)",
+          "date": "Kayıt 1 Ağustos 2026'dan itibaren; kayıt + rezervasyon + UCAS + sınav HEPSİ 13 Ocak 2027'ye kadar",
+          "note": "Yalnız LLB (M101); tek deneme hakkı"
+        },
+        {
+          "round": "TMUA (opsiyonel, Mathematics)",
+          "date": "12-16 Ekim 2026 veya 4-8 Ocak 2027",
+          "note": "Alternatif (düşürülmüş) teklif hakkı için; şart değil"
+        },
+        {
+          "round": "UCAS döngüsü açılışı",
+          "date": "Başvurular 2 Eylül 2026'da gönderilmeye açıldı",
+          "note": "Kayıt/Hub oluşturma Mayıs 2026'dan beri açık (ucas.com)"
+        }
+      ],
+      "reference_letters_count": "1 akademik referans (UCAS standardı)",
+      "essays_or_personal_statement": "UCAS kişisel ifadesi; incelenen kurs sayfalarında ek essay/form yok",
+      "portfolio_or_maker_supplement": "Yok - BA Music'te audition yok (resmi yazı), Visual Arts and Film'de başvuru portfolyosu şartı sayfada geçmiyor",
+      "required_documents_checklist": [
+        "UCAS başvurusu (D86) - 13 Ocak 2027 18:00",
+        "Türk Lise Diplomasi + 12. sınıf (Year 12) notu gösteren transkript (A*AA için ≥%88; AAA için ≥%85 ve gerekli derslerde %85) veya AP/SAT/ACT/honours rotası belgeleri",
+        "Onaylı okul listesi teyidi (Ask Us formu ile sorulmalı - liste yayımlanmıyor)",
+        "LLB için LNAT sonucu (her şey 13 Ocak 2027'ye kadar)",
+        "İngilizce yeterlilik testi (majority English speaking ülke dışından herkes; skor eşikleri sonraki turda teyit edilecek)",
+        "Mathematics için opsiyonel TMUA/STEP (alternatif teklif hakkı)"
+      ]
+    },
+    "costs_and_scholarships": {
+      "annual_tuition_non_eu": "UNVERIFIED - Durham kurs sayfalarındaki harç tabloları JavaScript ile yükleniyor ve 2027 girişi overseas tutarları bu turda statik HTML'den okunamadı. Sayfaların ortak politikası: 'The tuition fees shown for overseas and EU students are for one complete academic year of full-time study, are set according to the academic year of entry' ve sonraki yıllar hükümet belirlemeli enflasyon artışına tabi",
+      "annual_tuition_eu": "EU öğrencileri overseas (uluslararası) ücret statüsünde değerlendiriliyor (kurs sayfası metni: 'overseas and EU students')",
+      "estimated_annual_living_cost": "UNVERIFIED - Durham'ın resmi living-costs sayfası bu turda ayrıca açılamadı; UKVI vize kanıtı (Durham Londra dışı): £1,203/ay × 9 ay = £10,827 (gov.uk)",
+      "visa_blocked_account_or_proof": "£1,203/ay, kursun en fazla 9 ayı için + CAS'ta yazan harç; para en az 28 gün üst üste hesapta olmalı ve 28 günlük dönem başvurudan sonraki 31 gün içinde bitmeli (gov.uk)",
+      "scholarships_for_tr_citizens": [
+        {
+          "name": "Durham burs sistemi (genel)",
+          "coverage": "UNVERIFIED - Durham'ın lisans burs sayfaları (uch. International Scholarships) bu turda açılamadı; tutar/kontenjan/son tarih bilgisi eklenemedi",
+          "criteria": "Overseas ücret statüsü; ayrıca International Study Centre (ISC) pathway öğrencileri için ayrı burs şeması duyuruluyor (durhamisc.com - açılamadı)",
+          "deadline": "UNVERIFIED"
+        }
+      ],
+      "need_blind_for_internationals": false
+    },
+    "masters_bridge_note": null,
+    "fit_by_field": {
+      "cs_software": "BSc Computer Science (G400; A*AA Maths A) + resmi link ağında MSci Computer Science (G406) ve Computer Science and Mathematics (G411/G425). CS'de ek sınav yok; Bristol'in aksine Calculus BC benzeri AP zorunluluğu tanımlı değil. Durham CS 'World Top 100 (QS 2027)' ibaresiyle kendi sayfasında övünüyor.",
+      "core_engineering": "Tek giriş çatısı General Engineering (H100): A*AA (Maths + Bio/Chem/Geology/Physics); resmi link ağında 5 branş kursu yayımlı (Aeronautical H411, Civil H211, Electrical H511, Electronic H711, Mechanical H311). Durham'ın genel ilk yıl + branş seçimi modeli Bristol ortak ilk yıl modeline benziyor.",
+      "design_3d_modeling": null,
+      "biomedical_bioeng": null,
+      "molecular_compbio": "Durham Biosciences bölümü var (resmi bölüm sayfası açıldı; /departments/academic/biosciences/) ancak lisans kurs sayfaları (Biology/Biotechnology vb.) bu turda altyapı engeli nedeniyle açılamadı - program detayları UNVERIFIED. Sonraki turda 'durham.ac.uk/study/courses/' altındaki biosciences slug'ları bulunmalı.",
+      "medicine_health": null,
+      "econ_business_finance": "Durham Business School üç akreditasyonlu (triple accredited - resmi bölüm sayfası) ve lisans programları var (Economics/Accounting/Finance/Management kariyer sayfaları nav'da görünüyor) ancak kurs sayfalarının URL kalıbı bu turda çözülemedi (slug denemeleri 404) - program detayları UNVERIFIED. Ekonomi hedefi bu turda Durham'da belgelenemedi.",
+      "law_ir_politics": "Güçlü kart: LLB Law (M101; A*AA; LNAT zorunlu; Law #49 QS Subject 2026; placement/year abroad yolları), BA Politics (L200) ve BA International Relations (L250) - ikisi de AAA, ders şartsız; Politics and International Relations (L253) kombinasyonu da yayımlı.",
+      "psychology_cogsci": "BSc Psychology (C800; AAA, ders şartsız, fen+beşeri karışım teşvik edilir); Philosophy and Psychology (CV85) ve Psychology and Anthropology (CL86) kombinasyonları link ağında. Nöron/bilişsel bilim lisansı ayrıca yok (Neuroscience sayfası linklerde görünmedi).",
+      "humanities_arts_media": "BA English Literature (Q300; A*AA English Lit A), BA History (V100; A*AA History; Ancient History kabul edilmiyor), BA Music (W300; AAB, audition YOK), BA Visual Arts and Film (VA01; AAB; Durham'da mimarlık/tasarım yok). Kombinasyonlar: QV21, QV35, V101, RV92, R002."
+    },
+    "general_notes": {
+      "advantages": [
+        "Türk Lise Diploması için net ve yayınlanmış eşik tablosu: A*AA ≥%88 / AAA ≥%85 / AAB ≥%80 / ABB ≥%75 - Bristol'in belirsiz %74-90 aralığından daha öngörülebilir",
+        "Türk diploması + AP/SAT kombinasyonu resmi olarak tanınıyor ('in addition to the Turkish Lise Diplomasi') - orta ortalamayı AP'lerle güçlendirme yolu kapalı değil",
+        "Hukuk: LNAT zorunlu ama net takvim (her şey 13 Ocak 2027'ye kadar) ve Law #49 QS Subject 2026 ile bölgesel olarak güçlü hukuk okulu",
+        "Psychology ve Politics/IR'de ders şartı yok - AP konfigürasyonuna esneklik",
+        "Music'te audition yok; Visual Arts and Film AAB ile erişilebilir",
+        "Mathematics'te TMUA/STEP yüksek skorla A-level şartında İNDİRİM olasılığı (alternatif teklif) - Bristol/LSE'de yok",
+        "Resit (tekrar sınav) kabulü olumlu: 'Resitting will not negatively affect your application' (incelenen kursların çoğunda)",
+        "Genel mühendislik çatısı + 5 branş (Aero/Civil/Electrical/Electronic/Mechanical) - tek UCAS tercihinde esneklik"
+      ],
+      "risks_and_traps": [
+        "Onaylı lise listesi yayımlanmıyor: okulun (özel Türk liseleri dahil) Durham'ın 'approved High School' listesinde olup olmadığı başvuru öncesi Ask Us ile yazılı teyit gerektiriyor",
+        "Türkiye tablosunda 'required subjects' (Matematik/fen) 12. sınıfta %85 istiyor - CS ve mühendislikte Matematik 12. sınıf notu kritik",
+        "2027 overseas harçları bu turda okunamadı (JS yüklemesi) - bütçe planı için sonraki turda zorunlu teyit",
+        "Durham'ın İngilizce skor eşikleri de okunamadı; 'majority English speaking dışında herkes test vermeli' kuralı İngilizce eğitim veren özel Türk liselerine muafiyet tanımıyor gibi görünüyor (UNVERIFIED)",
+        "Economics/Business School ve Biosciences kurs sayfaları bu turda alınamadı - bu iki alan Durham'da belgelenmeden karar yapılmamalı",
+        "LNAT döngüde tek deneme ve 13 Ocak 2027 kesin sınırı; Aralık test merkezleri dolabiliyor",
+        "AP Seminar/Research ve Calculus AB/BC kuralları yazılmamış - AP planı yapılırken güvenilmemeli",
+        "QS 2026 genel sıra sayısı Durham'ın kendi sayfalarında yok (yalnız 'World Top 100' bant ifadeleri)",
+        "Bağımsız mimarlık/biyomedikal mühendisliği/tıp lisansı yok - bu alanlar Durham'da kapalı",
+        "Tıp/diş lisansı bu turda incelenen resmi kaynaklarda görünmüyor (Durham'ın kendi tıp fakültesi lisans programı sunmadığı bilinir; dosyada UNVERIFIED olarak işlendi)"
+      ],
+      "rk_l11_l12_course_advice": "Durham hedefi için: (1) 12. sınıf (Year 12) notlarını A*AA hedefi için ≥%88, gerekli derslerde (Matematik + fen) ≥%85 tut - Durham Türkiye tablosu Year 12 notuna bakıyor, 9-11. sınıflar kümülatife dahil değil (Bristol/Warwick'ten daha az gerilimli); (2) okulun onaylı liste durumunu L11'de Ask Us formu ile yazılı teyit ettir; (3) hukuk hedefinde LNAT'ı L12 Ekim-Aralık'ta bitir (13 Ocak 2027'ye kadar her şey); hukukta ders şartı olmadığından AP konfigürasyonu serbest; (4) matematik güçlüysen TMUA'ya gir - yüksek skor A-level şartında indirim sağlayabilir (Bristol'de olmayan avantaj); (5) CS/mühendislik için Matematik AP'si (Calculus BC 5) ve Türk diploması kombinasyonu Türkiye bloğuyla uyumlu; fen AP'leri (Biology/Chemistry/Physics) mühendislik 'required subjects' şartını güçlendirir; (6) Psychology/Politics/IR'de ders şartı olmadığından AP dağılımını diğer alanlarla paylaş; (7) İngilizce testini erken al (Durham eşikleri sonraki turda teyit edilecek; IELTS 6.5-7.0 bantlarını hedefle, sertifika garantili yol); (8) harçlar teyit edilene kadar Durham'ı bütçe planında yedek üniversite olarak konumlandır."
+    },
+    "verification_gaps": [
+      "2027 girişi overseas harç tutarları: Durham kurs sayfalarındaki harç bölümü JavaScript ile yükleniyor, statik HTML'de sayı yok (sonraki turda JS render veya farklı kaynak gerekli)",
+      "İngilizce dil şartlarının kesin skorları (IELTS/TOEFL/PTE/Cambridge bandları): İngilizce şartları sayfasındaki tablo JS ile yükleniyor (UNVERIFIED)",
+      "Onaylı lise listesi yayımlanmıyor: İngilizce eğitim veren özel Türk liseleri dahil okulların listede olup olmadığı Ask Us/North.America@durham.ac.uk üzerinden yazılı teyit gerektiriyor",
+      "Durham Business School lisans kursları (Economics, Accounting and Finance, Business and Management): slug desenleri (/study/courses/) çözülemedi, program detayları bu turda alınamadı",
+      "Durham Biosciences lisans kurs sayfaları açılamadı (molecular_compbio alanı boş kaldı)",
+      "AP Calculus AB/BC ayrımı ve matematik/fen şartlarının AP karşılıkları resmi sayfalarda eşlenmemiş",
+      "AP Seminar/Research'ün Durham değerlendirmesindeki durumu yazmıyor",
+      "QS 2026 genel sıra sayısı Durham resmi sayfalarında yayımlanmamış (yalnız 'World Top 100' bant ifadeleri var)",
+      "Branş mühendislik kurs sayfaları (H411/H211/H511/H711/H311) ve MSci/CS-Math varyantları (G406/G411/G425) açılmadı; yalnız çatı program H100 belgelendi",
+      "Durham ISC International Foundation Year giriş şartları ve ücretleri (durhamisc.com) açılamadı",
+      "Durham'ın lisans bursları sayfaları açılamadı (tutarlar/kontenjanlar UNVERIFIED)",
+      "Durham'ın resmi yaşam gider tahmini sayfası açılamadı (yalnız UKVI £1,203/ay kanıt kuralı doğrulandı)",
+      "Üniversitenin 'Law ve Mathematics için konu testi önerilir' ifadesiyle LLB sayfasındaki 'LNAT required' ifadesi arasındaki vurgu farkı kaynaklarda mevcut (M101 sayfası bağlayıcı alındı)",
+      "2027 girişi verileri kullanıldı; öğrencinin gerçek başvuru döngüsü (2029 civarı) için resmi güncelleme gerekli"
+    ],
+    "source_urls": [
+      "https://www.durham.ac.uk/study/undergraduate/how-to-apply/entry-requirements/",
+      "https://www.durham.ac.uk/study/international/regional-pages/europe-/",
+      "https://www.durham.ac.uk/study/international/regional-pages/north-america/",
+      "https://www.durham.ac.uk/study/courses/law-m101/",
+      "https://www.durham.ac.uk/study/courses/computer-science-g400/",
+      "https://www.durham.ac.uk/study/courses/general-engineering-h100/",
+      "https://www.durham.ac.uk/study/courses/politics-l200/",
+      "https://www.durham.ac.uk/study/courses/international-relations-l250/",
+      "https://www.durham.ac.uk/study/courses/psychology-c800/",
+      "https://www.durham.ac.uk/study/courses/english-literature-q300/",
+      "https://www.durham.ac.uk/study/courses/history-v100/",
+      "https://www.durham.ac.uk/study/courses/music-w300/",
+      "https://www.durham.ac.uk/study/courses/visual-arts-and-film-va01/september-2027/",
+      "https://www.durham.ac.uk/study/courses/law-m101/september-2027/",
+      "https://www.durham.ac.uk/law/",
+      "https://www.durham.ac.uk/business/programmes/undergraduate/",
+      "https://www.lnat.ac.uk/",
+      "https://www.lnat.ac.uk/registration/dates-and-deadlines/",
+      "https://www.lnat.ac.uk/registration/paying-for-your-test/",
+      "https://www.ucas.com/undergraduate/applying-university/ucas-undergraduate-when-apply",
+      "https://www.gov.uk/student-visa/money"
+    ],
+    "verified_date": "2026-12-21"
   }
 ];
 
@@ -12045,19 +13796,19 @@ export const VERIFIED_DOSSIERS_BY_ID: Record<string, UniversityDossier> = Object
 );
 
 export const DOSSIER_PROGRESS: DossierProgressSummary = {
-  "totalPlanned": 70,
-  "verifiedCount": 37,
+  "totalPlanned": 95,
+  "verifiedCount": 40,
   "byRegion": {
     "EU": {
-      "total": 30,
+      "total": 39,
       "done": 20
     },
     "UK": {
-      "total": 12,
-      "done": 7
+      "total": 18,
+      "done": 10
     },
     "US": {
-      "total": 18,
+      "total": 28,
       "done": 10
     },
     "TR": {
@@ -12443,8 +14194,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "lse.ac.uk",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 39,
@@ -12463,8 +14214,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "bristol.ac.uk",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 41,
@@ -12473,8 +14224,8 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "İngiltere",
       "region": "UK",
       "official_domain": "durham.ac.uk",
-      "status": "pending",
-      "verified_date": null
+      "status": "done",
+      "verified_date": "2026-12-21"
     },
     {
       "order": 42,
@@ -12763,6 +14514,256 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "country": "Türkiye",
       "region": "TR",
       "official_domain": "msgsu.edu.tr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 71,
+      "id": "uk_birmingham",
+      "name": "University of Birmingham",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "birmingham.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 72,
+      "id": "uk_glasgow",
+      "name": "University of Glasgow",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "gla.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 73,
+      "id": "uk_leeds",
+      "name": "University of Leeds",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "leeds.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 74,
+      "id": "uk_southampton",
+      "name": "University of Southampton",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "southampton.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 75,
+      "id": "uk_sheffield",
+      "name": "University of Sheffield",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "sheffield.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 76,
+      "id": "uk_nottingham",
+      "name": "University of Nottingham",
+      "country": "İngiltere",
+      "region": "UK",
+      "official_domain": "nottingham.ac.uk",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 77,
+      "id": "eu_psl",
+      "name": "Université PSL (Paris Sciences & Lettres)",
+      "country": "Fransa",
+      "region": "EU",
+      "official_domain": "psl.eu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 78,
+      "id": "eu_parissaclay",
+      "name": "Université Paris-Saclay",
+      "country": "Fransa",
+      "region": "EU",
+      "official_domain": "universite-paris-saclay.fr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 79,
+      "id": "eu_sorbonne",
+      "name": "Sorbonne University",
+      "country": "Fransa",
+      "region": "EU",
+      "official_domain": "sorbonne-universite.fr",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 80,
+      "id": "eu_lund",
+      "name": "Lund University",
+      "country": "İsveç",
+      "region": "EU",
+      "official_domain": "lunduniversity.lu.se",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 81,
+      "id": "eu_tcd",
+      "name": "Trinity College Dublin",
+      "country": "İrlanda",
+      "region": "EU",
+      "official_domain": "tcd.ie",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 82,
+      "id": "eu_heidelberg",
+      "name": "Heidelberg University (Universität Heidelberg)",
+      "country": "Almanya",
+      "region": "EU",
+      "official_domain": "uni-heidelberg.de",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 83,
+      "id": "eu_fuberlin",
+      "name": "Freie Universität Berlin",
+      "country": "Almanya",
+      "region": "EU",
+      "official_domain": "fu-berlin.de",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 84,
+      "id": "eu_uppsala",
+      "name": "Uppsala University",
+      "country": "İsveç",
+      "region": "EU",
+      "official_domain": "uu.se",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 85,
+      "id": "eu_uzh",
+      "name": "University of Zurich (UZH)",
+      "country": "İsviçre",
+      "region": "EU",
+      "official_domain": "uzh.ch",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 86,
+      "id": "us_caltech",
+      "name": "California Institute of Technology (Caltech)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "caltech.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 87,
+      "id": "us_umich",
+      "name": "University of Michigan–Ann Arbor",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "umich.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 88,
+      "id": "us_ucla",
+      "name": "University of California, Los Angeles (UCLA)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "ucla.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 89,
+      "id": "us_ucsd",
+      "name": "University of California, San Diego (UCSD)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "ucsd.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 90,
+      "id": "us_utaustin",
+      "name": "University of Texas at Austin",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "utexas.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 91,
+      "id": "us_uiuc",
+      "name": "University of Illinois Urbana-Champaign (UIUC)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "illinois.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 92,
+      "id": "us_uw",
+      "name": "University of Washington (Seattle)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "washington.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 93,
+      "id": "us_pennstate",
+      "name": "Pennsylvania State University (University Park)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "psu.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 94,
+      "id": "us_bu",
+      "name": "Boston University",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "bu.edu",
+      "status": "pending",
+      "verified_date": null
+    },
+    {
+      "order": 95,
+      "id": "us_purdue",
+      "name": "Purdue University (West Lafayette)",
+      "country": "ABD",
+      "region": "US",
+      "official_domain": "purdue.edu",
       "status": "pending",
       "verified_date": null
     }
