@@ -18,4 +18,4 @@
 4. İşlem sonrası `node app/scripts/sync-dossiers.mjs` çalıştırılarak şema doğrulanır.
 
 ## Başka LLM'e Verilecek Kısa Komut
-> `C:\Users\hukuk\.gemini\antigravity\scratch\ap-yks-uni-rehberi\arastirma\dossier_kit\FAZ2B_MEVCUT_DOSYA_GENISLETME.md` dosyasını oku. Mevcut doğrulanmış alanlara dokunmadan yalnızca `uk_oxford.json` ve `uk_cambridge.json` dosyalarına eksik 5 alanı (Tıp/UCAT, Ekonomi/TMUA-PPE, Hukuk/LNAT, Psikoloji, Beşeri/Sanat) resmî sitelerden ekleyip rapor ver.
+> `arastirma/dossier_kit/FAZ2B_MEVCUT_DOSYA_GENISLETME.md` dosyasını oku. Mevcut doğrulanmış alanlara dokunmadan yalnızca `uk_oxford.json` ve `uk_cambridge.json` dosyalarına eksik 5 alanı (Tıp/UCAT, Ekonomi/TMUA-PPE, Hukuk/LNAT, Psikoloji, Beşeri/Sanat) resmî sitelerden ekleyip rapor ver.

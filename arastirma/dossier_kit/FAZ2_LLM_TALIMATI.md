@@ -193,7 +193,7 @@ Hata alınırsa **yalnızca kendi yazdığı JSON dosyasını** düzeltip yenide
 ## 5. BAŞKA LLM'LERE VERECEĞİNİZ HAZIR KOMUTLAR
 
 ### Tek LLM ile sıradan ilerlemek için:
-> `C:\Users\hukuk\.gemini\antigravity\scratch\ap-yks-uni-rehberi\arastirma\dossier_kit\FAZ2_LLM_TALIMATI.md` dosyasını oku. Tüm sınırlı iş, 10 alana eşit tarafsızlık, sıfır kişisel veri ve sıfır halüsinasyon kurallarına uyarak `ILERLEME_DURUMU.json` dosyasındaki sıradaki 3 `pending` üniversiteyi tek tek araştır, her birini `gelen_json/<id>.json` olarak kaydet, JSON doğrulaması yap ve 3. üniversiteden sonra durup bana rapor ver.
+> `arastirma/dossier_kit/FAZ2_LLM_TALIMATI.md` dosyasını oku. Tüm sınırlı iş, 10 alana eşit tarafsızlık, sıfır kişisel veri ve sıfır halüsinasyon kurallarına uyarak `ILERLEME_DURUMU.json` dosyasındaki sıradaki 3 `pending` üniversiteyi tek tek araştır, her birini `gelen_json/<id>.json` olarak kaydet, JSON doğrulaması yap ve 3. üniversiteden sonra durup bana rapor ver.
 
 ### 3 farklı LLM'i çakışmadan paralel çalıştırmak için (önerilen hızlı yöntem):
 - **LLM-1 (ABD İlk 100):** `... yalnızca #86 us_caltech, #87 us_umich, #88 us_ucla üniversitelerini araştır...`

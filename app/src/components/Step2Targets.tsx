@@ -14,23 +14,23 @@ interface Step2TargetsProps {
 const REGION_META: Array<{ id: RegionId; name: string; desc: string }> = [
   {
     id: 'EU',
-    name: 'Kıta Avrupası (Doğrulanmış STEM + Topluluk EA/Tıp/Hukuk Kartları)',
-    desc: 'İtalya (PoliMi, PoliTo, Sapienza, Bologna, Padova, Bocconi, IMAT Tıp), Almanya (TUM, RWTH, KIT, Saarland), İsviçre (ETH, EPFL), Hollanda (TU Delft, TU/e, Twente, EUR/UvA/Leiden), Fransa (Polytechnique, Sciences Po), Belçika, İspanya & İskandinavya.',
+    name: 'Kıta Avrupası (39 Doğrulanmış Üniversite — STEM, Tıp, EA, Sözel & Sanat)',
+    desc: 'İtalya (PoliMi, PoliTo, Sapienza, Bologna, Padova, Bocconi, UniMi, Pavia), Almanya (TUM, RWTH, KIT, Saarland, LMU, Heidelberg, FU Berlin), İsviçre (ETH, EPFL, HSG, UZH), Hollanda (TU Delft, TU/e, Twente, EUR, UvA, Leiden), Fransa (Polytechnique, Sciences Po, PSL, Paris-Saclay, Sorbonne), İrlanda (TCD), Belçika, İspanya & İskandinavya.',
   },
   {
     id: 'TR',
-    name: 'Türkiye (YKS SAY / EA / SÖZ)',
-    desc: 'İTÜ, ODTÜ, Boğaziçi, Koç, Sabancı, Bilkent (Mühendislik/CS/MBG) ve topluluk kartlarıyla Türkiye Tıp & Eşit Ağırlık (Galatasaray, Hacettepe, Cerrahpaşa vb.). Aynı zamanda Almanya ve İtalya için temel anahtar.',
+    name: 'Türkiye (10 Doğrulanmış Üniversite — YKS SAY / EA / SÖZ)',
+    desc: 'İTÜ, ODTÜ, Boğaziçi, Koç, Sabancı, Bilkent, Galatasaray, Hacettepe, İstanbul-Cerrahpaşa ve MSGSÜ. Aynı zamanda Almanya ve İtalya başvuruları için temel anahtar.',
   },
   {
     id: 'UK',
-    name: 'İngiltere (7 Doğrulanmış STEM + Tıp/Hukuk/Ekonomi Kartları)',
-    desc: 'Imperial, Oxford, Cambridge, UCL, Edinburgh, Manchester, Warwick + topluluk kartlarıyla LSE/PPE, UCAT Tıp ve LNAT Hukuk yolları.',
+    name: 'İngiltere (18 Doğrulanmış Üniversite — STEM, Tıp/UCAT, Hukuk/LNAT, Ekonomi & Sanat)',
+    desc: 'Oxford, Cambridge, Imperial, UCL, LSE, KCL, Edinburgh, Manchester, Warwick, Bristol, Durham, UAL, Birmingham, Glasgow, Leeds, Southampton, Sheffield ve Nottingham.',
   },
   {
     id: 'US',
-    name: 'ABD (10 Doğrulanmış MIT/Ivy/JHU + Sosyal Bilimler Kartı)',
-    desc: 'Uluslararası Need-Blind (6 okul): MIT, Harvard, Yale, Princeton, Brown, Dartmouth. Need-Aware tam ihtiyaç (4 okul): JHU, Cornell, UPenn, Columbia. Ayrıca sosyal bilimler & liberal arts başlangıç kartı.',
+    name: 'ABD (28 Doğrulanmış Üniversite — Ivy, MIT/Stanford/Caltech, Eyalet & Sanat)',
+    desc: 'Uluslararası Need-Blind: MIT, Harvard, Yale, Princeton, Brown, Dartmouth. Need-Aware & önde gelen özel/eyalet: Stanford, UChicago, NYU, Duke, Northwestern, UC Berkeley, UCLA, UCSD, Caltech, UMich, UIUC, UT Austin, UW, CMU, RISD, JHU, Cornell, UPenn, Columbia, BU, Penn State ve Purdue.',
   },
 ];
 
