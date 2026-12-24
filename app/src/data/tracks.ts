@@ -65,6 +65,7 @@ export const TRACKS: TrackDefinition[] = [
     ],
     keyCourseIds: [
       'art_ap_3d',
+      'art_ap_2d',
       'art_ap_cizim',
       'art_resim',
       'art_seramik',
@@ -228,6 +229,7 @@ export const TRACKS: TrackDefinition[] = [
       'soc_ap_euro',
       'art_ap_sanat_tarihi',
       'art_ap_cizim',
+      'art_ap_2d',
     ],
     yksScoreType: 'SOZ',
   },

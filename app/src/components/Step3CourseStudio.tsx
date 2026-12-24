@@ -56,7 +56,9 @@ interface Step3CourseStudioProps {
   onNext: () => void;
 }
 
-const DEPT_FILTERS: Array<'RECOMMENDED' | 'ALL' | Department> = [
+const DEPT_FILTERS: Array<'ALL' | 'AP_ONLY' | 'RECOMMENDED' | Department> = [
+  'ALL',
+  'AP_ONLY',
   'RECOMMENDED',
   'Matematik',
   'Fen Bilimleri',
@@ -66,7 +68,6 @@ const DEPT_FILTERS: Array<'RECOMMENDED' | 'ALL' | Department> = [
   'Yabancı Diller',
   'Sosyal Bilimler',
   'Türk Dili ve Edebiyatı',
-  'ALL',
 ];
 
 export const Step3CourseStudio: React.FC<Step3CourseStudioProps> = ({
@@ -80,7 +81,7 @@ export const Step3CourseStudio: React.FC<Step3CourseStudioProps> = ({
   onNext,
 }) => {
   const [editingGrade, setEditingGrade] = useState<'L11' | 'L12'>('L11');
-  const [deptFilter, setDeptFilter] = useState<'RECOMMENDED' | 'ALL' | Department>('RECOMMENDED');
+  const [deptFilter, setDeptFilter] = useState<'ALL' | 'AP_ONLY' | 'RECOMMENDED' | Department>('ALL');
   const [searchTerm, setSearchTerm] = useState('');
   const [saveName, setSaveName] = useState('');
   const [showWhatIf, setShowWhatIf] = useState(true);
@@ -117,11 +118,14 @@ export const Step3CourseStudio: React.FC<Step3CourseStudioProps> = ({
           );
         }
         if (deptFilter === 'ALL') return true;
+        if (deptFilter === 'AP_ONLY') return c.apExams.length > 0;
         if (deptFilter === 'RECOMMENDED') {
           return (
+            c.apExams.length > 0 ||
             c.department === 'Matematik' ||
             c.department === 'Fen Bilimleri' ||
             c.department === 'Bilişim Teknolojileri' ||
+            c.department === 'Yabancı Diller' ||
             c.id === 'eng_edebiyat_tek' ||
             c.id === 'eng_ap_research' ||
             c.id === 'eng_ap_lang' ||
@@ -137,6 +141,7 @@ export const Step3CourseStudio: React.FC<Step3CourseStudioProps> = ({
             c.id === 'art_seramik' ||
             c.id === 'art_grafik' ||
             c.id === 'art_ap_cizim' ||
+            c.id === 'art_ap_2d' ||
             c.id === 'art_ap_3d' ||
             c.id === 'art_ap_sanat_tarihi'
           );
@@ -471,7 +476,7 @@ export const Step3CourseStudio: React.FC<Step3CourseStudioProps> = ({
                     </div>
                   ) : (
                     <div style={{ fontSize: 12.5, color: '#556171' }}>
-                      Bu dersi tek başına çıkarmak mevcut 46 üniversite yolunun statüsünü düşürmüyor.
+                      Bu dersi tek başına çıkarmak mevcut üniversite yollarının statüsünü düşürmüyor.
                     </div>
                   )}
 
@@ -604,10 +609,12 @@ export const Step3CourseStudio: React.FC<Step3CourseStudioProps> = ({
               className={`dept-tab ${deptFilter === d ? 'active' : ''}`}
               onClick={() => setDeptFilter(d)}
             >
-              {d === 'RECOMMENDED'
-                ? '★ Profille Öne Çıkanlar'
-                : d === 'ALL'
+              {d === 'ALL'
                 ? 'Tüm Katalog'
+                : d === 'AP_ONLY'
+                ? 'Sadece AP Dersleri'
+                : d === 'RECOMMENDED'
+                ? '★ Profille Öne Çıkanlar'
                 : d}
             </button>
           ))}
