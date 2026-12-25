@@ -41,6 +41,14 @@ export function validateCoursePlan(
       title: `L12’de 5 saatlik seçmeli limiti aşıldı (${l12Courses.length}/5)`,
       detail: 'L12’de 1 Zorunlu İngilizce + 4 diğer seçmeli olmak üzere toplam 5 adet 5 saatlik ders seçilebilir.',
     });
+  } else if (l12Courses.length < 5) {
+    issues.push({
+      id: 'l12_slot_underflow',
+      severity: 'warning',
+      grade: 'L12',
+      title: `L12’de eksik ana seçmeli slotu (${l12Courses.length}/5)`,
+      detail: 'L12 için toplam 5 adet 5 saatlik ana seçmeli ders tanımlanmalıdır.',
+    });
   }
 
   // 2. Zorunlu Seçmeli İngilizce Kontrolü (Dilbilimi hariç, AP Araştırma T2 teyitli)

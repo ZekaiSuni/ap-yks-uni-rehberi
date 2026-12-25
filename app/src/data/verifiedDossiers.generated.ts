@@ -46272,5 +46272,5 @@ export const DOSSIER_PROGRESS: DossierProgressSummary = {
       "verified_date": "2026-12-21"
     }
   ],
-  "syncedAt": "2026-12-22"
+  "syncedAt": "2026-12-25"
 };
